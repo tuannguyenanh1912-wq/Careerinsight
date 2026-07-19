@@ -1,0 +1,694 @@
+{
+    "context": {
+        "field": "X\u00e2y d\u1ef1ng \u2013 Ki\u1ebfn tr\u00fac \u2013 N\u1ed9i th\u1ea5t",
+        "fieldUrl": "/linh-vuc/xay-dung-kien-truc-noi-that",
+        "type": "H\u1ed3 s\u01a1 ngh\u1ec1 nghi\u1ec7p"
+    },
+    "title": "BIM",
+    "lead": "BIM l\u00e0 ngh\u1ec1 ph\u00f9 h\u1ee3p v\u1edbi ng\u01b0\u1eddi th\u00edch c\u00f4ng ngh\u1ec7, b\u1ea3n v\u1ebd, m\u00f4 h\u00ecnh 3D, quy tr\u00ecnh ph\u1ed1i h\u1ee3p thi\u1ebft k\u1ebf \u2013 thi c\u00f4ng v\u00e0 qu\u1ea3n l\u00fd d\u1eef li\u1ec7u c\u00f4ng tr\u00ecnh. \u0110\u00e2y l\u00e0 h\u01b0\u1edbng ngh\u1ec1 \u0111ang t\u0103ng nhu c\u1ea7u trong c\u00e1c c\u00f4ng ty thi\u1ebft k\u1ebf, t\u1ed5ng th\u1ea7u, t\u01b0 v\u1ea5n qu\u1ea3n l\u00fd d\u1ef1 \u00e1n, ch\u1ee7 \u0111\u1ea7u t\u01b0 v\u00e0 d\u1ef1 \u00e1n qu\u1ed1c t\u1ebf. \u0110\u1ec3 \u0111i xa, ng\u01b0\u1eddi l\u00e0m BIM kh\u00f4ng ch\u1ec9 d\u1ef1ng m\u00f4 h\u00ecnh m\u00e0 c\u1ea7n hi\u1ec3u k\u1ef9 thu\u1eadt c\u00f4ng tr\u00ecnh, ti\u00eau chu\u1ea9n tri\u1ec3n khai, ph\u1ed1i h\u1ee3p \u0111a b\u1ed9 m\u00f4n, ki\u1ec3m tra xung \u0111\u1ed9t, qu\u1ea3n l\u00fd d\u1eef li\u1ec7u v\u00e0 quy tr\u00ecnh BIM cho to\u00e0n d\u1ef1 \u00e1n.",
+    "planUrl": "/cong-cu/ke-hoach-thang-tien",
+    "compareUrl": "/cong-cu/so-sanh-nghe",
+    "metrics": [
+        {
+            "icon": "ci-icon-stability",
+            "value": "8/10",
+            "label": "\u0110\u1ed9 \u1ed5n \u0111\u1ecbnh"
+        },
+        {
+            "icon": "ci-icon-income",
+            "value": "9/10",
+            "label": "Thu nh\u1eadp d\u00e0i h\u1ea1n"
+        },
+        {
+            "icon": "ci-icon-ai",
+            "value": "6/10",
+            "label": "AI \u1ea3nh h\u01b0\u1edfng"
+        },
+        {
+            "icon": "ci-icon-competition",
+            "value": "7/10",
+            "label": "\u00c1p l\u1ef1c c\u00f4ng vi\u1ec7c"
+        }
+    ],
+    "fit": {
+        "chips": [
+            [
+                "Th\u00edch c\u00f4ng ngh\u1ec7",
+                "ci-good"
+            ],
+            [
+                "T\u01b0 duy kh\u00f4ng gian t\u1ed1t",
+                "ci-good"
+            ],
+            [
+                "C\u1ea9n th\u1eadn v\u1edbi chi ti\u1ebft",
+                "ci-good"
+            ],
+            [
+                "D\u1ec5 \u00e1p l\u1ef1c khi s\u00e1t h\u1ea1n ph\u1ed1i h\u1ee3p",
+                "ci-warn"
+            ],
+            [
+                "Kh\u00f4ng h\u1ee3p ng\u01b0\u1eddi ng\u1ea1i h\u1ecdc ph\u1ea7n m\u1ec1m m\u1edbi",
+                "ci-risk"
+            ]
+        ],
+        "scores": [
+            [
+                "H\u01b0\u1edbng n\u1ed9i",
+                "Trung b\u00ecnh \u2013 cao"
+            ],
+            [
+                "T\u01b0 duy k\u1ef9 thu\u1eadt",
+                "Cao"
+            ],
+            [
+                "T\u01b0 duy kh\u00f4ng gian",
+                "R\u1ea5t cao"
+            ],
+            [
+                "Giao ti\u1ebfp ph\u1ed1i h\u1ee3p",
+                "Trung b\u00ecnh \u2013 cao"
+            ]
+        ],
+        "success_traits": [
+            "D\u1ef1ng m\u00f4 h\u00ecnh ch\u00ednh x\u00e1c, s\u1ea1ch, \u0111\u00fang ti\u00eau chu\u1ea9n v\u00e0 d\u1ec5 ki\u1ec3m so\u00e1t.",
+            "Hi\u1ec3u b\u1ea3n v\u1ebd, c\u1ea5u t\u1ea1o c\u00f4ng tr\u00ecnh v\u00e0 logic ph\u1ed1i h\u1ee3p gi\u1eefa ki\u1ebfn tr\u00fac, k\u1ebft c\u1ea5u, c\u01a1 \u0111i\u1ec7n.",
+            "Bi\u1ebft ph\u00e1t hi\u1ec7n xung \u0111\u1ed9t, sai l\u1ec7ch v\u00e0 r\u1ee7i ro tr\u01b0\u1edbc khi ra c\u00f4ng tr\u01b0\u1eddng.",
+            "C\u00f3 kh\u1ea3 n\u0103ng chu\u1ea9n h\u00f3a quy tr\u00ecnh, \u0111\u1eb7t t\u00ean, ph\u00e2n l\u1edbp, qu\u1ea3n l\u00fd d\u1eef li\u1ec7u v\u00e0 ph\u1ed1i h\u1ee3p nhi\u1ec1u b\u1ed9 m\u00f4n."
+        ]
+    },
+    "profile": [
+        [
+            "T\u00ean ngh\u1ec1",
+            "BIM"
+        ],
+        [
+            "T\u00ean qu\u1ed1c t\u1ebf",
+            "Building Information Modeling"
+        ],
+        [
+            "L\u0129nh v\u1ef1c",
+            "X\u00e2y d\u1ef1ng \u2013 ki\u1ebfn tr\u00fac \u2013 n\u1ed9i th\u1ea5t"
+        ],
+        [
+            "Nh\u00f3m t\u00ednh ch\u1ea5t",
+            "C\u00f4ng ngh\u1ec7 x\u00e2y d\u1ef1ng, m\u00f4 h\u00ecnh s\u1ed1, ph\u1ed1i h\u1ee3p thi\u1ebft k\u1ebf \u2013 thi c\u00f4ng"
+        ],
+        [
+            "Th\u1eddi gian \u1ed5n \u0111\u1ecbnh",
+            "3\u20135 n\u0103m"
+        ],
+        [
+            "\u0110\u1ed9 tu\u1ed5i ph\u00e1t tri\u1ec3n m\u1ea1nh",
+            "23\u201340"
+        ],
+        [
+            "M\u00f4i tr\u01b0\u1eddng",
+            "V\u0103n ph\u00f2ng thi\u1ebft k\u1ebf, v\u0103n ph\u00f2ng d\u1ef1 \u00e1n, t\u1ed5ng th\u1ea7u, t\u01b0 v\u1ea5n, ch\u1ee7 \u0111\u1ea7u t\u01b0"
+        ],
+        [
+            "M\u1ee9c \u0111\u1ed9 c\u0103ng th\u1eb3ng",
+            "Trung b\u00ecnh \u2013 cao"
+        ],
+        [
+            "C\u1eadp nh\u1eadt c\u00f4ng ngh\u1ec7/ph\u1ea7n m\u1ec1m",
+            "R\u1ea5t cao"
+        ],
+        [
+            "M\u1ea1ng l\u01b0\u1edbi quan h\u1ec7 c\u1ea7n x\u00e2y d\u1ef1ng",
+            "Ki\u1ebfn tr\u00fac s\u01b0, k\u1ef9 s\u01b0 k\u1ebft c\u1ea5u, k\u1ef9 s\u01b0 c\u01a1 \u0111i\u1ec7n, QS, QAQC, thi c\u00f4ng hi\u1ec7n tr\u01b0\u1eddng, qu\u1ea3n l\u00fd d\u1ef1 \u00e1n, ch\u1ee7 \u0111\u1ea7u t\u01b0, t\u01b0 v\u1ea5n thi\u1ebft k\u1ebf"
+        ]
+    ],
+    "path": [
+        {
+            "key": "bim-modeler",
+            "title": "BIM Modeler",
+            "income": "10\u201318 tri\u1ec7u/th\u00e1ng",
+            "desc": "C\u1ea5p kh\u1edfi \u0111\u1ea7u trong ngh\u1ec1 BIM, t\u1eadp trung d\u1ef1ng m\u00f4 h\u00ecnh theo b\u1ea3n v\u1ebd, c\u1eadp nh\u1eadt th\u00f4ng tin m\u00f4 h\u00ecnh v\u00e0 h\u1ed7 tr\u1ee3 xu\u1ea5t b\u1ea3n v\u1ebd, kh\u1ed1i l\u01b0\u1ee3ng ho\u1eb7c t\u00e0i li\u1ec7u ph\u1ed1i h\u1ee3p.",
+            "insight": "Giai \u0111o\u1ea1n n\u00e0y kh\u00f4ng n\u00ean ch\u1ec9 h\u1ecdc thao t\u00e1c ph\u1ea7n m\u1ec1m. Ng\u01b0\u1eddi m\u1edbi c\u1ea7n hi\u1ec3u b\u1ea3n v\u1ebd, c\u1ea5u t\u1ea1o c\u00f4ng tr\u00ecnh, ti\u00eau chu\u1ea9n m\u00f4 h\u00ecnh v\u00e0 c\u00e1ch m\u00f4 h\u00ecnh \u0111\u01b0\u1ee3c d\u00f9ng trong thi\u1ebft k\u1ebf, thi c\u00f4ng, b\u00f3c t\u00e1ch kh\u1ed1i l\u01b0\u1ee3ng v\u00e0 ki\u1ec3m tra xung \u0111\u1ed9t.",
+            "tasks": [
+                "D\u1ef1ng m\u00f4 h\u00ecnh ki\u1ebfn tr\u00fac, k\u1ebft c\u1ea5u ho\u1eb7c c\u01a1 \u0111i\u1ec7n theo b\u1ea3n v\u1ebd",
+                "C\u1eadp nh\u1eadt m\u00f4 h\u00ecnh theo thay \u0111\u1ed5i thi\u1ebft k\u1ebf",
+                "Xu\u1ea5t b\u1ea3n v\u1ebd, m\u1eb7t b\u1eb1ng, m\u1eb7t c\u1eaft v\u00e0 chi ti\u1ebft t\u1eeb m\u00f4 h\u00ecnh",
+                "H\u1ed7 tr\u1ee3 ki\u1ec3m tra l\u1ed7i m\u00f4 h\u00ecnh v\u00e0 d\u1eef li\u1ec7u c\u01a1 b\u1ea3n"
+            ],
+            "skills": [
+                "Revit",
+                "\u0110\u1ecdc b\u1ea3n v\u1ebd",
+                "T\u01b0 duy kh\u00f4ng gian",
+                "C\u1ea9n th\u1eadn v\u1edbi chi ti\u1ebft m\u00f4 h\u00ecnh"
+            ],
+            "next": [
+                "N\u1eafm ch\u1eafc ti\u00eau chu\u1ea9n d\u1ef1ng m\u00f4 h\u00ecnh c\u1ee7a c\u00f4ng ty ho\u1eb7c d\u1ef1 \u00e1n",
+                "Hi\u1ec3u c\u1ea5u t\u1ea1o c\u00f4ng tr\u00ecnh v\u00e0 ph\u1ed1i h\u1ee3p gi\u1eefa c\u00e1c b\u1ed9 m\u00f4n",
+                "Bi\u1ebft ki\u1ec3m tra l\u1ed7i m\u00f4 h\u00ecnh c\u01a1 b\u1ea3n tr\u01b0\u1edbc khi b\u00e0n giao",
+                "R\u00e8n k\u1ef9 n\u0103ng qu\u1ea3n l\u00fd t\u1ec7p, \u0111\u1eb7t t\u00ean, ph\u00e2n l\u1edbp v\u00e0 xu\u1ea5t b\u1ea3n v\u1ebd"
+            ],
+            "fdi": {
+                "salary": "15\u201330 tri\u1ec7u/th\u00e1ng",
+                "english": "\u0110\u1ecdc hi\u1ec3u b\u1ea3n v\u1ebd, ti\u00eau chu\u1ea9n m\u00f4 h\u00ecnh, ghi ch\u00fa k\u1ef9 thu\u1eadt v\u00e0 email c\u00f4ng vi\u1ec7c b\u1eb1ng ti\u1ebfng Anh l\u00e0 l\u1ee3i th\u1ebf.",
+                "skills": "Revit t\u1ed1t, bi\u1ebft Navisworks ho\u1eb7c ph\u1ea7n m\u1ec1m ki\u1ec3m tra xung \u0111\u1ed9t l\u00e0 l\u1ee3i th\u1ebf.",
+                "discipline": "Y\u00eau c\u1ea7u cao v\u1ec1 chu\u1ea9n m\u00f4 h\u00ecnh, c\u00e1ch \u0111\u1eb7t t\u00ean, qu\u1ea3n l\u00fd d\u1eef li\u1ec7u v\u00e0 tu\u00e2n th\u1ee7 quy tr\u00ecnh ph\u1ed1i h\u1ee3p."
+            }
+        },
+        {
+            "key": "bim-engineer",
+            "title": "BIM Engineer",
+            "income": "18\u201335 tri\u1ec7u/th\u00e1ng",
+            "desc": "V\u1ecb tr\u00ed chuy\u00ean m\u00f4n cao h\u01a1n, kh\u00f4ng ch\u1ec9 d\u1ef1ng m\u00f4 h\u00ecnh m\u00e0 c\u00f2n ki\u1ec3m tra ch\u1ea5t l\u01b0\u1ee3ng m\u00f4 h\u00ecnh, h\u1ed7 tr\u1ee3 ph\u1ed1i h\u1ee3p k\u1ef9 thu\u1eadt, x\u1eed l\u00fd xung \u0111\u1ed9t v\u00e0 t\u1ed1i \u01b0u quy tr\u00ecnh m\u00f4 h\u00ecnh h\u00f3a.",
+            "insight": "BIM Engineer c\u1ea7n hi\u1ec3u k\u1ef9 thu\u1eadt c\u00f4ng tr\u00ecnh s\u00e2u h\u01a1n BIM Modeler. \u0110\u00e2y l\u00e0 b\u01b0\u1edbc chuy\u1ec3n t\u1eeb ng\u01b0\u1eddi d\u1ef1ng m\u00f4 h\u00ecnh sang ng\u01b0\u1eddi gi\u1ea3i quy\u1ebft v\u1ea5n \u0111\u1ec1 k\u1ef9 thu\u1eadt v\u00e0 ph\u1ed1i h\u1ee3p m\u00f4 h\u00ecnh cho d\u1ef1 \u00e1n.",
+            "tasks": [
+                "Ki\u1ec3m tra ch\u1ea5t l\u01b0\u1ee3ng m\u00f4 h\u00ecnh theo ti\u00eau chu\u1ea9n d\u1ef1 \u00e1n",
+                "Ph\u1ed1i h\u1ee3p m\u00f4 h\u00ecnh gi\u1eefa ki\u1ebfn tr\u00fac, k\u1ebft c\u1ea5u v\u00e0 c\u01a1 \u0111i\u1ec7n",
+                "Ph\u00e1t hi\u1ec7n v\u00e0 x\u1eed l\u00fd xung \u0111\u1ed9t m\u00f4 h\u00ecnh",
+                "H\u1ed7 tr\u1ee3 xu\u1ea5t kh\u1ed1i l\u01b0\u1ee3ng, b\u1ea3n v\u1ebd, d\u1eef li\u1ec7u v\u00e0 b\u00e1o c\u00e1o k\u1ef9 thu\u1eadt"
+            ],
+            "skills": [
+                "Revit n\u00e2ng cao",
+                "Navisworks",
+                "Ki\u1ec3m tra xung \u0111\u1ed9t",
+                "Hi\u1ec3u k\u1ef9 thu\u1eadt c\u00f4ng tr\u00ecnh"
+            ],
+            "next": [
+                "C\u00f3 kh\u1ea3 n\u0103ng ph\u1ed1i h\u1ee3p nhi\u1ec1u b\u1ed9 m\u00f4n trong m\u1ed9t m\u00f4 h\u00ecnh t\u1ed5ng h\u1ee3p",
+                "Bi\u1ebft l\u1eadp quy tr\u00ecnh ki\u1ec3m tra m\u00f4 h\u00ecnh v\u00e0 b\u00e1o c\u00e1o xung \u0111\u1ed9t",
+                "Hi\u1ec3u nhu c\u1ea7u c\u1ee7a thi\u1ebft k\u1ebf, QS, thi c\u00f4ng v\u00e0 qu\u1ea3n l\u00fd d\u1ef1 \u00e1n",
+                "R\u00e8n k\u1ef9 n\u0103ng h\u01b0\u1edbng d\u1eabn BIM Modeler v\u00e0 ki\u1ec3m so\u00e1t ch\u1ea5t l\u01b0\u1ee3ng m\u00f4 h\u00ecnh"
+            ],
+            "fdi": {
+                "salary": "30\u201355 tri\u1ec7u/th\u00e1ng",
+                "english": "C\u1ea7n \u0111\u1ecdc hi\u1ec3u t\u00e0i li\u1ec7u k\u1ef9 thu\u1eadt v\u00e0 c\u00f3 th\u1ec3 trao \u0111\u1ed5i c\u00f4ng vi\u1ec7c b\u1eb1ng ti\u1ebfng Anh.",
+                "skills": "Revit, Navisworks, Dynamo ho\u1eb7c c\u00f4ng c\u1ee5 t\u1ef1 \u0111\u1ed9ng h\u00f3a l\u00e0 l\u1ee3i th\u1ebf.",
+                "discipline": "Y\u00eau c\u1ea7u l\u00e0m vi\u1ec7c theo quy tr\u00ecnh r\u00f5 r\u00e0ng, b\u00e1o c\u00e1o xung \u0111\u1ed9t \u0111\u1ea7y \u0111\u1ee7 v\u00e0 ki\u1ec3m so\u00e1t phi\u00ean b\u1ea3n ch\u1eb7t ch\u1ebd."
+            }
+        },
+        {
+            "key": "bim-coordinator",
+            "title": "BIM Coordinator",
+            "income": "30\u201360 tri\u1ec7u/th\u00e1ng",
+            "desc": "Vai tr\u00f2 \u0111i\u1ec1u ph\u1ed1i BIM c\u1ea5p d\u1ef1 \u00e1n, ch\u1ecbu tr\u00e1ch nhi\u1ec7m ph\u1ed1i h\u1ee3p m\u00f4 h\u00ecnh \u0111a b\u1ed9 m\u00f4n, t\u1ed5 ch\u1ee9c h\u1ecdp ph\u1ed1i h\u1ee3p, ki\u1ec3m tra xung \u0111\u1ed9t, qu\u1ea3n l\u00fd d\u1eef li\u1ec7u v\u00e0 \u0111\u1ea3m b\u1ea3o nh\u00f3m l\u00e0m \u0111\u00fang quy tr\u00ecnh BIM.",
+            "insight": "BIM Coordinator l\u00e0 b\u01b0\u1edbc ngo\u1eb7t t\u1eeb chuy\u00ean vi\u00ean k\u1ef9 thu\u1eadt sang vai tr\u00f2 \u0111i\u1ec1u ph\u1ed1i. Ng\u01b0\u1eddi l\u00e0m t\u1ed1t c\u1ea7n giao ti\u1ebfp t\u1ed1t, hi\u1ec3u nhi\u1ec1u b\u1ed9 m\u00f4n v\u00e0 bi\u1ebft bi\u1ebfn m\u00f4 h\u00ecnh th\u00e0nh c\u00f4ng c\u1ee5 gi\u1ea3m r\u1ee7i ro cho d\u1ef1 \u00e1n.",
+            "tasks": [
+                "\u0110i\u1ec1u ph\u1ed1i m\u00f4 h\u00ecnh ki\u1ebfn tr\u00fac, k\u1ebft c\u1ea5u, c\u01a1 \u0111i\u1ec7n v\u00e0 c\u00e1c b\u1ed9 m\u00f4n li\u00ean quan",
+                "T\u1ed5 ch\u1ee9c ki\u1ec3m tra xung \u0111\u1ed9t v\u00e0 theo d\u00f5i x\u1eed l\u00fd l\u1ed7i",
+                "Qu\u1ea3n l\u00fd ti\u00eau chu\u1ea9n m\u00f4 h\u00ecnh, l\u1ecbch n\u1ed9p v\u00e0 phi\u00ean b\u1ea3n d\u1eef li\u1ec7u",
+                "L\u00e0m vi\u1ec7c v\u1edbi thi\u1ebft k\u1ebf, thi c\u00f4ng, QS, QAQC v\u00e0 qu\u1ea3n l\u00fd d\u1ef1 \u00e1n"
+            ],
+            "skills": [
+                "\u0110i\u1ec1u ph\u1ed1i BIM",
+                "Qu\u1ea3n l\u00fd d\u1eef li\u1ec7u m\u00f4 h\u00ecnh",
+                "Giao ti\u1ebfp \u0111a b\u1ed9 m\u00f4n",
+                "Ki\u1ec3m so\u00e1t ti\u1ebfn \u0111\u1ed9 ph\u1ed1i h\u1ee3p"
+            ],
+            "next": [
+                "Bi\u1ebft x\u00e2y d\u1ef1ng k\u1ebf ho\u1ea1ch tri\u1ec3n khai BIM cho d\u1ef1 \u00e1n",
+                "C\u00f3 n\u0103ng l\u1ef1c qu\u1ea3n l\u00fd nh\u00f3m BIM nh\u1ecf",
+                "Hi\u1ec3u y\u00eau c\u1ea7u c\u1ee7a ch\u1ee7 \u0111\u1ea7u t\u01b0, t\u01b0 v\u1ea5n, t\u1ed5ng th\u1ea7u v\u00e0 c\u00f4ng tr\u01b0\u1eddng",
+                "R\u00e8n k\u1ef9 n\u0103ng qu\u1ea3n l\u00fd quy tr\u00ecnh, ti\u00eau chu\u1ea9n, r\u1ee7i ro v\u00e0 ch\u1ea5t l\u01b0\u1ee3ng d\u1eef li\u1ec7u"
+            ],
+            "fdi": {
+                "salary": "50\u201390 tri\u1ec7u/th\u00e1ng",
+                "english": "C\u1ea7n ti\u1ebfng Anh l\u00e0m vi\u1ec7c t\u1ed1t \u0111\u1ec3 h\u1ecdp ph\u1ed1i h\u1ee3p, vi\u1ebft b\u00e1o c\u00e1o v\u00e0 x\u1eed l\u00fd y\u00eau c\u1ea7u t\u1eeb d\u1ef1 \u00e1n qu\u1ed1c t\u1ebf.",
+                "skills": "Qu\u1ea3n l\u00fd ph\u1ed1i h\u1ee3p m\u00f4 h\u00ecnh, Navisworks, h\u1ec7 th\u1ed1ng d\u1eef li\u1ec7u chung, ti\u00eau chu\u1ea9n BIM, t\u1ef1 \u0111\u1ed9ng h\u00f3a quy tr\u00ecnh.",
+                "discipline": "\u00c1p l\u1ef1c cao v\u1ec1 ph\u1ed1i h\u1ee3p, \u0111\u00fang h\u1ea1n, ki\u1ec3m so\u00e1t phi\u00ean b\u1ea3n, ch\u1ea5t l\u01b0\u1ee3ng m\u00f4 h\u00ecnh v\u00e0 giao ti\u1ebfp nhi\u1ec1u b\u00ean."
+            }
+        },
+        {
+            "key": "bim-manager",
+            "title": "BIM Manager",
+            "income": "50\u2013100 tri\u1ec7u/th\u00e1ng",
+            "desc": "Qu\u1ea3n l\u00fd BIM c\u1ea5p d\u1ef1 \u00e1n ho\u1eb7c c\u1ea5p c\u00f4ng ty, ch\u1ecbu tr\u00e1ch nhi\u1ec7m x\u00e2y d\u1ef1ng quy tr\u00ecnh, ti\u00eau chu\u1ea9n, ngu\u1ed3n l\u1ef1c, c\u00f4ng c\u1ee5, ch\u1ea5t l\u01b0\u1ee3ng d\u1eef li\u1ec7u v\u00e0 hi\u1ec7u qu\u1ea3 \u1ee9ng d\u1ee5ng BIM.",
+            "insight": "BIM Manager kh\u00f4ng ch\u1ec9 gi\u1ecfi ph\u1ea7n m\u1ec1m m\u00e0 ph\u1ea3i hi\u1ec3u chi\u1ebfn l\u01b0\u1ee3c tri\u1ec3n khai, n\u0103ng l\u1ef1c \u0111\u1ed9i ng\u0169, y\u00eau c\u1ea7u h\u1ee3p \u0111\u1ed3ng, chi ph\u00ed, ti\u1ebfn \u0111\u1ed9 v\u00e0 m\u1ee5c ti\u00eau c\u1ee7a t\u1eebng d\u1ef1 \u00e1n.",
+            "tasks": [
+                "X\u00e2y d\u1ef1ng k\u1ebf ho\u1ea1ch v\u00e0 ti\u00eau chu\u1ea9n tri\u1ec3n khai BIM",
+                "Qu\u1ea3n l\u00fd \u0111\u1ed9i ng\u0169 BIM v\u00e0 ph\u00e2n b\u1ed5 ngu\u1ed3n l\u1ef1c",
+                "Ki\u1ec3m so\u00e1t ch\u1ea5t l\u01b0\u1ee3ng m\u00f4 h\u00ecnh v\u00e0 d\u1eef li\u1ec7u d\u1ef1 \u00e1n",
+                "L\u00e0m vi\u1ec7c v\u1edbi ban d\u1ef1 \u00e1n, ch\u1ee7 \u0111\u1ea7u t\u01b0, t\u01b0 v\u1ea5n, thi\u1ebft k\u1ebf v\u00e0 t\u1ed5ng th\u1ea7u"
+            ],
+            "skills": [
+                "Qu\u1ea3n l\u00fd BIM",
+                "X\u00e2y d\u1ef1ng quy tr\u00ecnh",
+                "L\u00e3nh \u0111\u1ea1o \u0111\u1ed9i nh\u00f3m",
+                "Qu\u1ea3n l\u00fd ch\u1ea5t l\u01b0\u1ee3ng d\u1eef li\u1ec7u"
+            ],
+            "next": [
+                "C\u00f3 n\u0103ng l\u1ef1c tri\u1ec3n khai BIM cho nhi\u1ec1u d\u1ef1 \u00e1n",
+                "Hi\u1ec3u chi\u1ebfn l\u01b0\u1ee3c chuy\u1ec3n \u0111\u1ed5i s\u1ed1 trong doanh nghi\u1ec7p x\u00e2y d\u1ef1ng",
+                "Bi\u1ebft \u0111\u00e1nh gi\u00e1 hi\u1ec7u qu\u1ea3 \u0111\u1ea7u t\u01b0 ph\u1ea7n m\u1ec1m, nh\u00e2n s\u1ef1 v\u00e0 quy tr\u00ecnh",
+                "Ph\u00e1t tri\u1ec3n t\u01b0 duy qu\u1ea3n tr\u1ecb c\u1ea5p ph\u00f2ng ban"
+            ],
+            "fdi": {
+                "salary": "80\u2013160 tri\u1ec7u/th\u00e1ng",
+                "english": "C\u1ea7n ti\u1ebfng Anh chuy\u00ean nghi\u1ec7p \u0111\u1ec3 l\u00e0m vi\u1ec7c v\u1edbi ch\u1ee7 \u0111\u1ea7u t\u01b0, t\u01b0 v\u1ea5n qu\u1ed1c t\u1ebf, t\u1eadp \u0111o\u00e0n v\u00e0 nh\u00f3m d\u1ef1 \u00e1n \u0111a qu\u1ed1c gia.",
+                "skills": "Chi\u1ebfn l\u01b0\u1ee3c BIM, qu\u1ea3n l\u00fd quy tr\u00ecnh, ti\u00eau chu\u1ea9n d\u1eef li\u1ec7u, ph\u1ed1i h\u1ee3p \u0111a d\u1ef1 \u00e1n, \u0111\u00e0o t\u1ea1o \u0111\u1ed9i ng\u0169.",
+                "discipline": "Y\u00eau c\u1ea7u cao v\u1ec1 chu\u1ea9n h\u00f3a, ki\u1ec3m so\u00e1t ch\u1ea5t l\u01b0\u1ee3ng, b\u00e1o c\u00e1o, b\u1ea3o m\u1eadt d\u1eef li\u1ec7u v\u00e0 hi\u1ec7u qu\u1ea3 tri\u1ec3n khai."
+            }
+        },
+        {
+            "key": "bim-director",
+            "title": "Gi\u00e1m \u0111\u1ed1c BIM",
+            "income": "100\u2013250+ tri\u1ec7u/th\u00e1ng",
+            "desc": "C\u1ea5p cao nh\u1ea5t trong l\u1ed9 tr\u00ecnh BIM, ch\u1ecbu tr\u00e1ch nhi\u1ec7m chi\u1ebfn l\u01b0\u1ee3c BIM, chuy\u1ec3n \u0111\u1ed5i s\u1ed1 x\u00e2y d\u1ef1ng, ti\u00eau chu\u1ea9n d\u1eef li\u1ec7u, n\u1ec1n t\u1ea3ng c\u00f4ng ngh\u1ec7, n\u0103ng l\u1ef1c \u0111\u1ed9i ng\u0169 v\u00e0 \u1ee9ng d\u1ee5ng m\u00f4 h\u00ecnh s\u1ed1 \u1edf c\u1ea5p doanh nghi\u1ec7p ho\u1eb7c t\u1eadp \u0111o\u00e0n.",
+            "insight": "\u1ede c\u1ea5p Gi\u00e1m \u0111\u1ed1c BIM, tr\u1ecdng t\u00e2m kh\u00f4ng c\u00f2n l\u00e0 d\u1ef1ng m\u00f4 h\u00ecnh m\u00e0 l\u00e0 \u0111\u01b0a BIM tr\u1edf th\u00e0nh n\u0103ng l\u1ef1c c\u1ea1nh tranh c\u1ee7a doanh nghi\u1ec7p: gi\u1ea3m l\u1ed7i, gi\u1ea3m chi ph\u00ed, t\u0103ng hi\u1ec7u qu\u1ea3 thi\u1ebft k\u1ebf \u2013 thi c\u00f4ng \u2013 v\u1eadn h\u00e0nh v\u00e0 chu\u1ea9n h\u00f3a d\u1eef li\u1ec7u c\u00f4ng tr\u00ecnh.",
+            "tasks": [
+                "X\u00e2y d\u1ef1ng chi\u1ebfn l\u01b0\u1ee3c BIM v\u00e0 chuy\u1ec3n \u0111\u1ed5i s\u1ed1 cho doanh nghi\u1ec7p",
+                "Qu\u1ea3n l\u00fd h\u1ec7 th\u1ed1ng ti\u00eau chu\u1ea9n, c\u00f4ng c\u1ee5, d\u1eef li\u1ec7u v\u00e0 nh\u00e2n s\u1ef1 BIM",
+                "\u0110\u1ecbnh h\u01b0\u1edbng \u1ee9ng d\u1ee5ng m\u00f4 h\u00ecnh s\u1ed1 trong thi\u1ebft k\u1ebf, thi c\u00f4ng, chi ph\u00ed v\u00e0 v\u1eadn h\u00e0nh",
+                "L\u00e0m vi\u1ec7c v\u1edbi ban l\u00e3nh \u0111\u1ea1o, \u0111\u1ed1i t\u00e1c c\u00f4ng ngh\u1ec7, ch\u1ee7 \u0111\u1ea7u t\u01b0 v\u00e0 c\u00e1c kh\u1ed1i d\u1ef1 \u00e1n"
+            ],
+            "skills": [
+                "Chi\u1ebfn l\u01b0\u1ee3c BIM",
+                "Chuy\u1ec3n \u0111\u1ed5i s\u1ed1 x\u00e2y d\u1ef1ng",
+                "Qu\u1ea3n tr\u1ecb c\u00f4ng ngh\u1ec7",
+                "L\u00e3nh \u0111\u1ea1o c\u1ea5p cao"
+            ],
+            "next": [
+                "Gi\u00e1m \u0111\u1ed1c chuy\u1ec3n \u0111\u1ed5i s\u1ed1 ng\u00e0nh x\u00e2y d\u1ef1ng",
+                "Gi\u00e1m \u0111\u1ed1c c\u00f4ng ngh\u1ec7 trong doanh nghi\u1ec7p x\u00e2y d\u1ef1ng",
+                "T\u01b0 v\u1ea5n chi\u1ebfn l\u01b0\u1ee3c BIM",
+                "\u0110i\u1ec1u h\u00e0nh \u0111\u01a1n v\u1ecb t\u01b0 v\u1ea5n BIM ho\u1eb7c c\u00f4ng ngh\u1ec7 x\u00e2y d\u1ef1ng"
+            ],
+            "fdi": {
+                "salary": "150\u2013350+ tri\u1ec7u/th\u00e1ng t\u00f9y quy m\u00f4 doanh nghi\u1ec7p",
+                "english": "C\u1ea7n ti\u1ebfng Anh chuy\u00ean nghi\u1ec7p \u1edf c\u1ea5p chi\u1ebfn l\u01b0\u1ee3c, c\u00f3 th\u1ec3 l\u00e0m vi\u1ec7c v\u1edbi t\u1eadp \u0111o\u00e0n, ch\u1ee7 \u0111\u1ea7u t\u01b0 qu\u1ed1c t\u1ebf v\u00e0 \u0111\u1ed1i t\u00e1c c\u00f4ng ngh\u1ec7.",
+                "skills": "Chi\u1ebfn l\u01b0\u1ee3c chuy\u1ec3n \u0111\u1ed5i s\u1ed1, qu\u1ea3n tr\u1ecb d\u1eef li\u1ec7u, ti\u00eau chu\u1ea9n BIM, qu\u1ea3n l\u00fd danh m\u1ee5c d\u1ef1 \u00e1n, ph\u00e1t tri\u1ec3n n\u0103ng l\u1ef1c t\u1ed5 ch\u1ee9c.",
+                "discipline": "\u00c1p l\u1ef1c r\u1ea5t cao v\u1ec1 hi\u1ec7u qu\u1ea3 \u0111\u1ea7u t\u01b0, chu\u1ea9n h\u00f3a to\u00e0n h\u1ec7 th\u1ed1ng, thay \u0111\u1ed5i v\u0103n h\u00f3a l\u00e0m vi\u1ec7c v\u00e0 tr\u00e1ch nhi\u1ec7m chi\u1ebfn l\u01b0\u1ee3c."
+            }
+        }
+    ],
+    "jobs": [
+        {
+            "key": "bim-modeler",
+            "title": "BIM Modeler",
+            "short": "D\u1ef1ng m\u00f4 h\u00ecnh c\u00f4ng tr\u00ecnh theo b\u1ea3n v\u1ebd v\u00e0 ti\u00eau chu\u1ea9n d\u1ef1 \u00e1n.",
+            "subtitle": "V\u1ecb tr\u00ed n\u1ec1n t\u1ea3ng cho ng\u01b0\u1eddi m\u1edbi v\u00e0o ngh\u1ec1 BIM.",
+            "role": "D\u1ef1ng, c\u1eadp nh\u1eadt v\u00e0 ki\u1ec3m tra m\u00f4 h\u00ecnh c\u00f4ng tr\u00ecnh ph\u1ee5c v\u1ee5 thi\u1ebft k\u1ebf, ph\u1ed1i h\u1ee3p k\u1ef9 thu\u1eadt, b\u00f3c t\u00e1ch kh\u1ed1i l\u01b0\u1ee3ng ho\u1eb7c thi c\u00f4ng.",
+            "responsibilities": [
+                "\u0110\u1ea3m b\u1ea3o m\u00f4 h\u00ecnh \u0111\u00fang b\u1ea3n v\u1ebd v\u00e0 \u0111\u00fang ti\u00eau chu\u1ea9n d\u1ef1ng h\u00ecnh.",
+                "C\u1eadp nh\u1eadt m\u00f4 h\u00ecnh theo thay \u0111\u1ed5i thi\u1ebft k\u1ebf.",
+                "H\u1ed7 tr\u1ee3 xu\u1ea5t b\u1ea3n v\u1ebd, d\u1eef li\u1ec7u v\u00e0 kh\u1ed1i l\u01b0\u1ee3ng t\u1eeb m\u00f4 h\u00ecnh."
+            ],
+            "tasks": [
+                "D\u1ef1ng m\u00f4 h\u00ecnh ki\u1ebfn tr\u00fac, k\u1ebft c\u1ea5u ho\u1eb7c c\u01a1 \u0111i\u1ec7n.",
+                "C\u1eadp nh\u1eadt m\u00f4 h\u00ecnh theo b\u1ea3n v\u1ebd m\u1edbi.",
+                "Ki\u1ec3m tra l\u1ed7i h\u00ecnh h\u1ecdc v\u00e0 th\u00f4ng tin c\u01a1 b\u1ea3n.",
+                "Xu\u1ea5t b\u1ea3n v\u1ebd, m\u1eb7t b\u1eb1ng, m\u1eb7t c\u1eaft v\u00e0 b\u1ea3ng th\u1ed1ng k\u00ea."
+            ],
+            "skills": [
+                "Revit",
+                "\u0110\u1ecdc b\u1ea3n v\u1ebd",
+                "T\u01b0 duy kh\u00f4ng gian",
+                "Qu\u1ea3n l\u00fd t\u1ec7p m\u00f4 h\u00ecnh"
+            ],
+            "degree": [
+                "Cao \u0111\u1eb3ng ho\u1eb7c \u0111\u1ea1i h\u1ecdc ki\u1ebfn tr\u00fac, x\u00e2y d\u1ef1ng, k\u1ebft c\u1ea5u, c\u01a1 \u0111i\u1ec7n, n\u1ed9i th\u1ea5t ho\u1eb7c ng\u00e0nh k\u1ef9 thu\u1eadt li\u00ean quan.",
+                "C\u00f3 th\u1ec3 h\u1ecdc chuy\u1ec3n sang BIM n\u1ebfu c\u00f3 n\u1ec1n t\u1ea3ng b\u1ea3n v\u1ebd v\u00e0 k\u1ef9 thu\u1eadt c\u00f4ng tr\u00ecnh."
+            ],
+            "day": [
+                "S\u00e1ng ki\u1ec3m tra b\u1ea3n v\u1ebd, y\u00eau c\u1ea7u m\u00f4 h\u00ecnh v\u00e0 danh s\u00e1ch vi\u1ec7c c\u1ea7n x\u1eed l\u00fd.",
+                "Trong ng\u00e0y d\u1ef1ng ho\u1eb7c c\u1eadp nh\u1eadt m\u00f4 h\u00ecnh, ki\u1ec3m tra l\u1ed7i v\u00e0 trao \u0111\u1ed5i v\u1edbi b\u1ed9 m\u00f4n li\u00ean quan.",
+                "Cu\u1ed1i ng\u00e0y l\u01b0u phi\u00ean b\u1ea3n, xu\u1ea5t t\u00e0i li\u1ec7u v\u00e0 b\u00e1o c\u00e1o ph\u1ea7n vi\u1ec7c \u0111\u00e3 ho\u00e0n th\u00e0nh."
+            ],
+            "next": "Mu\u1ed1n l\u00ean BIM Engineer c\u1ea7n hi\u1ec3u s\u00e2u h\u01a1n k\u1ef9 thu\u1eadt c\u00f4ng tr\u00ecnh, ki\u1ec3m tra xung \u0111\u1ed9t, ti\u00eau chu\u1ea9n m\u00f4 h\u00ecnh v\u00e0 ph\u1ed1i h\u1ee3p \u0111a b\u1ed9 m\u00f4n."
+        },
+        {
+            "key": "bim-engineer",
+            "title": "BIM Engineer",
+            "short": "Ki\u1ec3m so\u00e1t m\u00f4 h\u00ecnh, x\u1eed l\u00fd k\u1ef9 thu\u1eadt v\u00e0 h\u1ed7 tr\u1ee3 ph\u1ed1i h\u1ee3p BIM trong d\u1ef1 \u00e1n.",
+            "subtitle": "Vai tr\u00f2 k\u1ebft n\u1ed1i gi\u1eefa d\u1ef1ng m\u00f4 h\u00ecnh v\u00e0 gi\u1ea3i quy\u1ebft v\u1ea5n \u0111\u1ec1 k\u1ef9 thu\u1eadt.",
+            "role": "Ki\u1ec3m tra ch\u1ea5t l\u01b0\u1ee3ng m\u00f4 h\u00ecnh, x\u1eed l\u00fd xung \u0111\u1ed9t k\u1ef9 thu\u1eadt v\u00e0 h\u1ed7 tr\u1ee3 tri\u1ec3n khai BIM cho c\u00e1c b\u1ed9 m\u00f4n trong d\u1ef1 \u00e1n.",
+            "responsibilities": [
+                "\u0110\u1ea3m b\u1ea3o m\u00f4 h\u00ecnh c\u00f3 ch\u1ea5t l\u01b0\u1ee3ng k\u1ef9 thu\u1eadt t\u1ed1t.",
+                "Ph\u00e1t hi\u1ec7n sai l\u1ec7ch, xung \u0111\u1ed9t v\u00e0 l\u1ed7i ph\u1ed1i h\u1ee3p gi\u1eefa c\u00e1c b\u1ed9 m\u00f4n.",
+                "H\u1ed7 tr\u1ee3 nh\u00f3m thi\u1ebft k\u1ebf, thi c\u00f4ng ho\u1eb7c QS s\u1eed d\u1ee5ng d\u1eef li\u1ec7u t\u1eeb m\u00f4 h\u00ecnh."
+            ],
+            "tasks": [
+                "Ki\u1ec3m tra m\u00f4 h\u00ecnh theo ti\u00eau chu\u1ea9n d\u1ef1 \u00e1n.",
+                "Ch\u1ea1y ki\u1ec3m tra xung \u0111\u1ed9t gi\u1eefa c\u00e1c b\u1ed9 m\u00f4n.",
+                "L\u1eadp b\u00e1o c\u00e1o l\u1ed7i v\u00e0 theo d\u00f5i x\u1eed l\u00fd.",
+                "H\u1ed7 tr\u1ee3 xu\u1ea5t kh\u1ed1i l\u01b0\u1ee3ng, b\u1ea3n v\u1ebd v\u00e0 d\u1eef li\u1ec7u t\u1eeb m\u00f4 h\u00ecnh."
+            ],
+            "skills": [
+                "Revit n\u00e2ng cao",
+                "Navisworks",
+                "Ki\u1ec3m tra xung \u0111\u1ed9t",
+                "Hi\u1ec3u k\u1ef9 thu\u1eadt c\u00f4ng tr\u00ecnh"
+            ],
+            "degree": [
+                "\u0110\u1ea1i h\u1ecdc ki\u1ebfn tr\u00fac, x\u00e2y d\u1ef1ng, k\u1ebft c\u1ea5u, c\u01a1 \u0111i\u1ec7n, qu\u1ea3n l\u00fd x\u00e2y d\u1ef1ng ho\u1eb7c ng\u00e0nh li\u00ean quan.",
+                "\u01afu ti\u00ean ng\u01b0\u1eddi t\u1eebng l\u00e0m thi\u1ebft k\u1ebf, thi c\u00f4ng ho\u1eb7c QS tr\u01b0\u1edbc khi chuy\u1ec3n sang BIM."
+            ],
+            "day": [
+                "S\u00e1ng ki\u1ec3m tra tr\u1ea1ng th\u00e1i m\u00f4 h\u00ecnh v\u00e0 c\u00e1c l\u1ed7i c\u1ea7n x\u1eed l\u00fd.",
+                "Trong ng\u00e0y ph\u1ed1i h\u1ee3p v\u1edbi c\u00e1c b\u1ed9 m\u00f4n, ki\u1ec3m tra xung \u0111\u1ed9t v\u00e0 c\u1eadp nh\u1eadt m\u00f4 h\u00ecnh.",
+                "Cu\u1ed1i ng\u00e0y l\u1eadp b\u00e1o c\u00e1o l\u1ed7i, c\u1eadp nh\u1eadt ti\u1ebfn \u0111\u1ed9 x\u1eed l\u00fd v\u00e0 l\u01b0u phi\u00ean b\u1ea3n."
+            ],
+            "next": "C\u00f3 th\u1ec3 ph\u00e1t tri\u1ec3n l\u00ean BIM Coordinator n\u1ebfu c\u00f3 kh\u1ea3 n\u0103ng \u0111i\u1ec1u ph\u1ed1i, giao ti\u1ebfp v\u00e0 ki\u1ec3m so\u00e1t quy tr\u00ecnh BIM."
+        },
+        {
+            "key": "bim-coordinator",
+            "title": "BIM Coordinator",
+            "short": "\u0110i\u1ec1u ph\u1ed1i m\u00f4 h\u00ecnh \u0111a b\u1ed9 m\u00f4n v\u00e0 qu\u1ea3n l\u00fd quy tr\u00ecnh ph\u1ed1i h\u1ee3p BIM c\u1ea5p d\u1ef1 \u00e1n.",
+            "subtitle": "V\u1ecb tr\u00ed quan tr\u1ecdng trong c\u00e1c d\u1ef1 \u00e1n c\u00f3 nhi\u1ec1u b\u1ed9 m\u00f4n v\u00e0 nhi\u1ec1u b\u00ean tham gia.",
+            "role": "T\u1ed5 ch\u1ee9c ph\u1ed1i h\u1ee3p m\u00f4 h\u00ecnh, ki\u1ec3m so\u00e1t xung \u0111\u1ed9t, qu\u1ea3n l\u00fd d\u1eef li\u1ec7u v\u00e0 \u0111\u1ea3m b\u1ea3o c\u00e1c nh\u00f3m l\u00e0m \u0111\u00fang quy tr\u00ecnh BIM c\u1ee7a d\u1ef1 \u00e1n.",
+            "responsibilities": [
+                "\u0110\u1ea3m b\u1ea3o m\u00f4 h\u00ecnh c\u00e1c b\u1ed9 m\u00f4n \u0111\u01b0\u1ee3c ph\u1ed1i h\u1ee3p \u0111\u00fang ti\u1ebfn \u0111\u1ed9.",
+                "Qu\u1ea3n l\u00fd quy tr\u00ecnh ki\u1ec3m tra xung \u0111\u1ed9t v\u00e0 x\u1eed l\u00fd l\u1ed7i.",
+                "L\u00e0m c\u1ea7u n\u1ed1i gi\u1eefa thi\u1ebft k\u1ebf, thi c\u00f4ng, QS, QAQC, ch\u1ee7 \u0111\u1ea7u t\u01b0 v\u00e0 qu\u1ea3n l\u00fd d\u1ef1 \u00e1n."
+            ],
+            "tasks": [
+                "T\u1ed5ng h\u1ee3p m\u00f4 h\u00ecnh c\u00e1c b\u1ed9 m\u00f4n.",
+                "T\u1ed5 ch\u1ee9c ki\u1ec3m tra xung \u0111\u1ed9t \u0111\u1ecbnh k\u1ef3.",
+                "Theo d\u00f5i danh s\u00e1ch l\u1ed7i v\u00e0 tr\u00e1ch nhi\u1ec7m x\u1eed l\u00fd.",
+                "Qu\u1ea3n l\u00fd phi\u00ean b\u1ea3n, ti\u00eau chu\u1ea9n v\u00e0 l\u1ecbch n\u1ed9p m\u00f4 h\u00ecnh."
+            ],
+            "skills": [
+                "\u0110i\u1ec1u ph\u1ed1i BIM",
+                "Giao ti\u1ebfp \u0111a b\u1ed9 m\u00f4n",
+                "Qu\u1ea3n l\u00fd d\u1eef li\u1ec7u",
+                "Ki\u1ec3m so\u00e1t ti\u1ebfn \u0111\u1ed9 ph\u1ed1i h\u1ee3p"
+            ],
+            "degree": [
+                "\u0110\u1ea1i h\u1ecdc ki\u1ebfn tr\u00fac, x\u00e2y d\u1ef1ng, k\u1ebft c\u1ea5u, c\u01a1 \u0111i\u1ec7n, qu\u1ea3n l\u00fd x\u00e2y d\u1ef1ng ho\u1eb7c ng\u00e0nh k\u1ef9 thu\u1eadt li\u00ean quan.",
+                "C\u1ea7n kinh nghi\u1ec7m th\u1ef1c t\u1ebf v\u1edbi nhi\u1ec1u b\u1ed9 m\u00f4n m\u00f4 h\u00ecnh."
+            ],
+            "day": [
+                "S\u00e1ng r\u00e0 so\u00e1t l\u1ecbch n\u1ed9p m\u00f4 h\u00ecnh, l\u1ed7i t\u1ed3n v\u00e0 k\u1ebf ho\u1ea1ch ph\u1ed1i h\u1ee3p.",
+                "Trong ng\u00e0y h\u1ecdp v\u1edbi c\u00e1c b\u1ed9 m\u00f4n, ki\u1ec3m tra xung \u0111\u1ed9t v\u00e0 theo d\u00f5i x\u1eed l\u00fd.",
+                "Cu\u1ed1i ng\u00e0y c\u1eadp nh\u1eadt b\u00e1o c\u00e1o ph\u1ed1i h\u1ee3p, phi\u00ean b\u1ea3n m\u00f4 h\u00ecnh v\u00e0 c\u00e1c v\u1ea5n \u0111\u1ec1 c\u1ea7n c\u1ea3nh b\u00e1o."
+            ],
+            "next": "Mu\u1ed1n l\u00ean BIM Manager c\u1ea7n h\u1ecdc qu\u1ea3n l\u00fd quy tr\u00ecnh, ti\u00eau chu\u1ea9n, ngu\u1ed3n l\u1ef1c, d\u1eef li\u1ec7u v\u00e0 chi\u1ebfn l\u01b0\u1ee3c tri\u1ec3n khai BIM."
+        },
+        {
+            "key": "bim-manager",
+            "title": "BIM Manager",
+            "short": "Qu\u1ea3n l\u00fd chi\u1ebfn l\u01b0\u1ee3c BIM, quy tr\u00ecnh, ti\u00eau chu\u1ea9n, nh\u00e2n s\u1ef1 v\u00e0 ch\u1ea5t l\u01b0\u1ee3ng d\u1eef li\u1ec7u m\u00f4 h\u00ecnh.",
+            "subtitle": "Vai tr\u00f2 qu\u1ea3n l\u00fd BIM c\u1ea5p d\u1ef1 \u00e1n l\u1edbn ho\u1eb7c c\u1ea5p c\u00f4ng ty.",
+            "role": "X\u00e2y d\u1ef1ng, tri\u1ec3n khai v\u00e0 ki\u1ec3m so\u00e1t h\u1ec7 th\u1ed1ng BIM nh\u1eb1m ph\u1ee5c v\u1ee5 thi\u1ebft k\u1ebf, thi c\u00f4ng, chi ph\u00ed, ti\u1ebfn \u0111\u1ed9 v\u00e0 qu\u1ea3n l\u00fd d\u1eef li\u1ec7u c\u00f4ng tr\u00ecnh.",
+            "responsibilities": [
+                "X\u00e2y d\u1ef1ng k\u1ebf ho\u1ea1ch tri\u1ec3n khai BIM cho d\u1ef1 \u00e1n ho\u1eb7c doanh nghi\u1ec7p.",
+                "Qu\u1ea3n l\u00fd ti\u00eau chu\u1ea9n, quy tr\u00ecnh, c\u00f4ng c\u1ee5 v\u00e0 \u0111\u1ed9i ng\u0169 BIM.",
+                "\u0110\u1ea3m b\u1ea3o BIM t\u1ea1o ra gi\u00e1 tr\u1ecb th\u1ef1c t\u1ebf cho thi\u1ebft k\u1ebf, thi c\u00f4ng, chi ph\u00ed v\u00e0 qu\u1ea3n l\u00fd d\u1ef1 \u00e1n."
+            ],
+            "tasks": [
+                "L\u1eadp k\u1ebf ho\u1ea1ch tri\u1ec3n khai BIM.",
+                "X\u00e2y d\u1ef1ng ti\u00eau chu\u1ea9n m\u00f4 h\u00ecnh v\u00e0 quy tr\u00ecnh ph\u1ed1i h\u1ee3p.",
+                "Qu\u1ea3n l\u00fd nh\u00e2n s\u1ef1 BIM v\u00e0 ph\u00e2n b\u1ed5 ngu\u1ed3n l\u1ef1c.",
+                "B\u00e1o c\u00e1o ch\u1ea5t l\u01b0\u1ee3ng m\u00f4 h\u00ecnh, ti\u1ebfn \u0111\u1ed9 v\u00e0 hi\u1ec7u qu\u1ea3 tri\u1ec3n khai."
+            ],
+            "skills": [
+                "Qu\u1ea3n l\u00fd BIM",
+                "L\u00e3nh \u0111\u1ea1o \u0111\u1ed9i nh\u00f3m",
+                "X\u00e2y d\u1ef1ng quy tr\u00ecnh",
+                "T\u01b0 duy h\u1ec7 th\u1ed1ng"
+            ],
+            "degree": [
+                "\u0110\u1ea1i h\u1ecdc ki\u1ebfn tr\u00fac, x\u00e2y d\u1ef1ng, c\u01a1 \u0111i\u1ec7n, qu\u1ea3n l\u00fd x\u00e2y d\u1ef1ng ho\u1eb7c ng\u00e0nh li\u00ean quan.",
+                "\u01afu ti\u00ean ng\u01b0\u1eddi c\u00f3 kinh nghi\u1ec7m d\u1ef1 \u00e1n l\u1edbn, nhi\u1ec1u b\u1ed9 m\u00f4n v\u00e0 t\u1eebng \u0111i\u1ec1u ph\u1ed1i BIM."
+            ],
+            "day": [
+                "S\u00e1ng r\u00e0 so\u00e1t t\u00ecnh tr\u1ea1ng tri\u1ec3n khai BIM, ngu\u1ed3n l\u1ef1c v\u00e0 r\u1ee7i ro d\u1ef1 \u00e1n.",
+                "Trong ng\u00e0y h\u1ecdp v\u1edbi ban d\u1ef1 \u00e1n, \u0111\u1ed9i BIM, thi\u1ebft k\u1ebf, thi c\u00f4ng v\u00e0 ch\u1ee7 \u0111\u1ea7u t\u01b0.",
+                "Cu\u1ed1i ng\u00e0y ki\u1ec3m tra b\u00e1o c\u00e1o, ti\u00eau chu\u1ea9n, ch\u1ea5t l\u01b0\u1ee3ng d\u1eef li\u1ec7u v\u00e0 vi\u1ec7c c\u1ea7n \u0111i\u1ec1u ch\u1ec9nh."
+            ],
+            "next": "C\u00f3 th\u1ec3 ph\u00e1t tri\u1ec3n l\u00ean Gi\u00e1m \u0111\u1ed1c BIM, t\u01b0 v\u1ea5n chi\u1ebfn l\u01b0\u1ee3c BIM ho\u1eb7c qu\u1ea3n l\u00fd chuy\u1ec3n \u0111\u1ed5i s\u1ed1 trong doanh nghi\u1ec7p x\u00e2y d\u1ef1ng."
+        }
+    ],
+    "skills": [
+        {
+            "name": "Revit",
+            "level": "95%",
+            "percent": "95%",
+            "url": ""
+        },
+        {
+            "name": "\u0110\u1ecdc b\u1ea3n v\u1ebd",
+            "level": "92%",
+            "percent": "92%",
+            "url": ""
+        },
+        {
+            "name": "Ph\u1ed1i h\u1ee3p \u0111a b\u1ed9 m\u00f4n",
+            "level": "88%",
+            "percent": "88%",
+            "url": ""
+        },
+        {
+            "name": "Ki\u1ec3m tra xung \u0111\u1ed9t m\u00f4 h\u00ecnh",
+            "level": "85%",
+            "percent": "85%",
+            "url": ""
+        },
+        {
+            "name": "Qu\u1ea3n l\u00fd d\u1eef li\u1ec7u BIM",
+            "level": "80%",
+            "percent": "80%",
+            "url": ""
+        }
+    ],
+    "tools": [
+        {
+            "label": "Ph\u1ea7n m\u1ec1m",
+            "items": [
+                {
+                    "text": "Revit",
+                    "url": ""
+                },
+                {
+                    "text": "Navisworks",
+                    "url": ""
+                },
+                {
+                    "text": "AutoCAD",
+                    "url": ""
+                },
+                {
+                    "text": "Dynamo",
+                    "url": ""
+                },
+                {
+                    "text": "BIM 360 / Autodesk Construction Cloud",
+                    "url": ""
+                },
+                {
+                    "text": "Solibri",
+                    "url": ""
+                }
+            ]
+        },
+        {
+            "label": "Ch\u1ee9ng ch\u1ec9",
+            "items": [
+                {
+                    "text": "Ch\u1ee9ng ch\u1ec9 Revit",
+                    "url": ""
+                },
+                {
+                    "text": "Ch\u1ee9ng ch\u1ec9 BIM theo ti\u00eau chu\u1ea9n ISO 19650",
+                    "url": ""
+                },
+                {
+                    "text": "Ch\u1ee9ng ch\u1ec9 qu\u1ea3n l\u00fd d\u1ef1 \u00e1n x\u00e2y d\u1ef1ng",
+                    "url": ""
+                },
+                {
+                    "text": "Ch\u1ee9ng ch\u1ec9 ph\u1ed1i h\u1ee3p BIM",
+                    "url": ""
+                }
+            ]
+        },
+        {
+            "label": "L\u1ee3i th\u1ebf th\u00eam",
+            "items": [
+                {
+                    "text": "Ti\u1ebfng Anh k\u1ef9 thu\u1eadt x\u00e2y d\u1ef1ng",
+                    "url": ""
+                },
+                {
+                    "text": "L\u1eadp tr\u00ecnh t\u1ef1 \u0111\u1ed9ng h\u00f3a b\u1eb1ng Dynamo ho\u1eb7c Python",
+                    "url": ""
+                },
+                {
+                    "text": "Hi\u1ec3u thi\u1ebft k\u1ebf, thi c\u00f4ng v\u00e0 b\u00f3c t\u00e1ch kh\u1ed1i l\u01b0\u1ee3ng",
+                    "url": ""
+                }
+            ]
+        }
+    ],
+    "ai": [
+        [
+            "D\u1ef1ng m\u00f4 h\u00ecnh l\u1eb7p l\u1ea1i",
+            "Trung b\u00ecnh \u2013 cao",
+            "AI v\u00e0 c\u00f4ng c\u1ee5 t\u1ef1 \u0111\u1ed9ng h\u00f3a c\u00f3 th\u1ec3 h\u1ed7 tr\u1ee3 t\u1ea1o m\u00f4 h\u00ecnh, nh\u1eadn di\u1ec7n \u0111\u1ed1i t\u01b0\u1ee3ng v\u00e0 gi\u1ea3m thao t\u00e1c th\u1ee7 c\u00f4ng trong c\u00e1c ph\u1ea7n vi\u1ec7c l\u1eb7p l\u1ea1i."
+        ],
+        [
+            "Ki\u1ec3m tra l\u1ed7i m\u00f4 h\u00ecnh",
+            "Trung b\u00ecnh",
+            "Ph\u1ea7n m\u1ec1m v\u00e0 AI c\u00f3 th\u1ec3 ph\u00e1t hi\u1ec7n xung \u0111\u1ed9t, thi\u1ebfu d\u1eef li\u1ec7u ho\u1eb7c l\u1ed7i h\u00ecnh h\u1ecdc, nh\u01b0ng v\u1eabn c\u1ea7n ng\u01b0\u1eddi hi\u1ec3u k\u1ef9 thu\u1eadt \u0111\u1ec3 \u0111\u00e1nh gi\u00e1 m\u1ee9c \u0111\u1ed9 nghi\u00eam tr\u1ecdng."
+        ],
+        [
+            "Xu\u1ea5t b\u1ea3n v\u1ebd v\u00e0 b\u1ea3ng th\u1ed1ng k\u00ea",
+            "Trung b\u00ecnh",
+            "Nhi\u1ec1u thao t\u00e1c xu\u1ea5t b\u1ea3n v\u1ebd, th\u1ed1ng k\u00ea kh\u1ed1i l\u01b0\u1ee3ng v\u00e0 ki\u1ec3m tra \u0111\u1ecbnh d\u1ea1ng c\u00f3 th\u1ec3 \u0111\u01b0\u1ee3c t\u1ef1 \u0111\u1ed9ng h\u00f3a n\u1ebfu m\u00f4 h\u00ecnh \u0111\u01b0\u1ee3c chu\u1ea9n h\u00f3a."
+        ],
+        [
+            "\u0110i\u1ec1u ph\u1ed1i BIM v\u00e0 qu\u1ea3n l\u00fd quy tr\u00ecnh",
+            "Th\u1ea5p \u2013 trung b\u00ecnh",
+            "AI c\u00f3 th\u1ec3 h\u1ed7 tr\u1ee3 b\u00e1o c\u00e1o v\u00e0 c\u1ea3nh b\u00e1o r\u1ee7i ro, nh\u01b0ng \u0111i\u1ec1u ph\u1ed1i nhi\u1ec1u b\u00ean, x\u1eed l\u00fd xung \u0111\u1ed9t l\u1ee3i \u00edch v\u00e0 ra quy\u1ebft \u0111\u1ecbnh v\u1eabn c\u1ea7n con ng\u01b0\u1eddi."
+        ]
+    ],
+    "ai_future": {
+        "survival": [
+            "Kh\u00f4ng ch\u1ec9 h\u1ecdc thao t\u00e1c ph\u1ea7n m\u1ec1m, c\u1ea7n hi\u1ec3u k\u1ef9 thu\u1eadt thi\u1ebft k\u1ebf, thi c\u00f4ng v\u00e0 m\u1ee5c ti\u00eau s\u1eed d\u1ee5ng m\u00f4 h\u00ecnh.",
+            "H\u1ecdc t\u1ef1 \u0111\u1ed9ng h\u00f3a b\u1eb1ng Dynamo, Python ho\u1eb7c c\u00e1c c\u00f4ng c\u1ee5 h\u1ed7 tr\u1ee3 \u0111\u1ec3 gi\u1ea3m c\u00f4ng vi\u1ec7c l\u1eb7p l\u1ea1i.",
+            "N\u00e2ng c\u1ea5p t\u1eeb d\u1ef1ng m\u00f4 h\u00ecnh sang ki\u1ec3m so\u00e1t ch\u1ea5t l\u01b0\u1ee3ng d\u1eef li\u1ec7u, ph\u1ed1i h\u1ee3p \u0111a b\u1ed9 m\u00f4n v\u00e0 qu\u1ea3n l\u00fd quy tr\u00ecnh BIM.",
+            "Hi\u1ec3u ti\u00eau chu\u1ea9n BIM, h\u1ec7 th\u1ed1ng d\u1eef li\u1ec7u chung v\u00e0 c\u00e1ch b\u00e0n giao th\u00f4ng tin cho thi c\u00f4ng, QS, QAQC ho\u1eb7c v\u1eadn h\u00e0nh.",
+            "Ph\u00e1t tri\u1ec3n ti\u1ebfng Anh k\u1ef9 thu\u1eadt \u0111\u1ec3 l\u00e0m vi\u1ec7c v\u1edbi d\u1ef1 \u00e1n FDI, t\u01b0 v\u1ea5n qu\u1ed1c t\u1ebf ho\u1eb7c ti\u00eau chu\u1ea9n n\u01b0\u1edbc ngo\u00e0i."
+        ]
+    },
+    "forecast": [
+        [
+            "BIM tr\u1edf th\u00e0nh ti\u00eau chu\u1ea9n trong d\u1ef1 \u00e1n l\u1edbn",
+            "C\u00e1c d\u1ef1 \u00e1n cao t\u1ea7ng, h\u1ea1 t\u1ea7ng, c\u00f4ng nghi\u1ec7p, s\u00e2n bay, b\u1ec7nh vi\u1ec7n v\u00e0 d\u1ef1 \u00e1n c\u00f3 y\u1ebfu t\u1ed1 qu\u1ed1c t\u1ebf ng\u00e0y c\u00e0ng y\u00eau c\u1ea7u m\u00f4 h\u00ecnh s\u1ed1 \u0111\u1ec3 ph\u1ed1i h\u1ee3p v\u00e0 ki\u1ec3m so\u00e1t r\u1ee7i ro."
+        ],
+        [
+            "Ng\u01b0\u1eddi ch\u1ec9 d\u1ef1ng m\u00f4 h\u00ecnh s\u1ebd ch\u1ecbu \u00e1p l\u1ef1c c\u1ea1nh tranh",
+            "C\u00e1c thao t\u00e1c d\u1ef1ng h\u00ecnh l\u1eb7p l\u1ea1i s\u1ebd d\u1ea7n \u0111\u01b0\u1ee3c h\u1ed7 tr\u1ee3 b\u1edfi m\u1eabu, th\u01b0 vi\u1ec7n, t\u1ef1 \u0111\u1ed9ng h\u00f3a v\u00e0 AI. Gi\u00e1 tr\u1ecb cao h\u01a1n n\u1eb1m \u1edf ph\u1ed1i h\u1ee3p, d\u1eef li\u1ec7u v\u00e0 ki\u1ec3m so\u00e1t ch\u1ea5t l\u01b0\u1ee3ng."
+        ],
+        [
+            "BIM g\u1eafn ch\u1eb7t v\u1edbi chuy\u1ec3n \u0111\u1ed5i s\u1ed1 x\u00e2y d\u1ef1ng",
+            "BIM kh\u00f4ng ch\u1ec9 ph\u1ee5c v\u1ee5 thi\u1ebft k\u1ebf m\u00e0 c\u00f2n li\u00ean quan \u0111\u1ebfn ti\u1ebfn \u0111\u1ed9, chi ph\u00ed, nghi\u1ec7m thu, v\u1eadn h\u00e0nh, d\u1eef li\u1ec7u t\u00e0i s\u1ea3n v\u00e0 qu\u1ea3n l\u00fd v\u00f2ng \u0111\u1eddi c\u00f4ng tr\u00ecnh."
+        ]
+    ],
+    "transitions": [
+        {
+            "title": "Thi\u1ebft k\u1ebf k\u1ebft c\u1ea5u",
+            "url": "/nghe-nghiep/thiet-ke-ket-cau",
+            "desc": "Ph\u00f9 h\u1ee3p ng\u01b0\u1eddi l\u00e0m BIM k\u1ebft c\u1ea5u mu\u1ed1n chuy\u1ec3n s\u00e2u sang t\u00ednh to\u00e1n, thi\u1ebft k\u1ebf v\u00e0 ki\u1ec3m so\u00e1t gi\u1ea3i ph\u00e1p k\u1ebft c\u1ea5u."
+        },
+        {
+            "title": "Ki\u1ebfn tr\u00fac s\u01b0",
+            "url": "/nghe-nghiep/kien-truc-su",
+            "desc": "Ph\u00f9 h\u1ee3p ng\u01b0\u1eddi c\u00f3 n\u1ec1n t\u1ea3ng ki\u1ebfn tr\u00fac, t\u01b0 duy kh\u00f4ng gian t\u1ed1t v\u00e0 mu\u1ed1n tham gia nhi\u1ec1u h\u01a1n v\u00e0o \u00fd t\u01b0\u1edfng, thi\u1ebft k\u1ebf v\u00e0 th\u1ea9m m\u1ef9 c\u00f4ng tr\u00ecnh."
+        },
+        {
+            "title": "K\u1ef9 s\u01b0 c\u01a1 \u0111i\u1ec7n c\u00f4ng tr\u00ecnh",
+            "url": "/nghe-nghiep/ky-su-co-dien-cong-trinh",
+            "desc": "Ph\u00f9 h\u1ee3p ng\u01b0\u1eddi l\u00e0m BIM c\u01a1 \u0111i\u1ec7n mu\u1ed1n ph\u00e1t tri\u1ec3n sang thi\u1ebft k\u1ebf, ph\u1ed1i h\u1ee3p v\u00e0 tri\u1ec3n khai h\u1ec7 th\u1ed1ng \u0111i\u1ec7n, n\u01b0\u1edbc, \u0111i\u1ec1u h\u00f2a, ph\u00f2ng ch\u00e1y ch\u1eefa ch\u00e1y."
+        }
+    ],
+    "market": [
+        [
+            "TP.HCM m\u1edf r\u1ed9ng",
+            "R\u1ea5t cao",
+            "Nhi\u1ec1u c\u00f4ng ty thi\u1ebft k\u1ebf, t\u1ed5ng th\u1ea7u, ch\u1ee7 \u0111\u1ea7u t\u01b0, d\u1ef1 \u00e1n cao t\u1ea7ng, nh\u00e0 x\u01b0\u1edfng, h\u1ea1 t\u1ea7ng v\u00e0 n\u1ed9i th\u1ea5t c\u1ea7n nh\u00e2n s\u1ef1 BIM."
+        ],
+        [
+            "H\u00e0 N\u1ed9i",
+            "R\u1ea5t cao",
+            "T\u1eadp trung nhi\u1ec1u vi\u1ec7n thi\u1ebft k\u1ebf, c\u00f4ng ty t\u01b0 v\u1ea5n, t\u1ed5ng th\u1ea7u, ch\u1ee7 \u0111\u1ea7u t\u01b0 v\u00e0 d\u1ef1 \u00e1n c\u00f4ng tr\u00ecnh l\u1edbn."
+        ],
+        [
+            "B\u00ecnh D\u01b0\u01a1ng m\u1edbi",
+            "Cao",
+            "Nhu c\u1ea7u t\u0103ng trong d\u1ef1 \u00e1n nh\u00e0 x\u01b0\u1edfng, c\u00f4ng nghi\u1ec7p, logistics, FDI v\u00e0 c\u00f4ng tr\u00ecnh c\u00f3 y\u00eau c\u1ea7u ph\u1ed1i h\u1ee3p k\u1ef9 thu\u1eadt cao."
+        ],
+        [
+            "\u0110\u1ed3ng Nai m\u1edbi",
+            "Cao",
+            "C\u00f3 nhu c\u1ea7u \u1edf d\u1ef1 \u00e1n c\u00f4ng nghi\u1ec7p, h\u1ea1 t\u1ea7ng, s\u00e2n bay, logistics v\u00e0 khu \u0111\u00f4 th\u1ecb m\u1edbi."
+        ],
+        [
+            "\u0110\u00e0 N\u1eb5ng",
+            "Trung b\u00ecnh \u2013 cao",
+            "C\u00f3 c\u01a1 h\u1ed9i trong thi\u1ebft k\u1ebf, kh\u00e1ch s\u1ea1n, du l\u1ecbch, h\u1ea1 t\u1ea7ng, n\u1ed9i th\u1ea5t v\u00e0 c\u00e1c d\u1ef1 \u00e1n \u0111\u00f4 th\u1ecb."
+        ]
+    ],
+    "career_life": [
+        {
+            "title": "\u00c1p l\u1ef1c c\u00f4ng vi\u1ec7c",
+            "items": [
+                "\u00c1p l\u1ef1c t\u0103ng m\u1ea1nh v\u00e0o giai \u0111o\u1ea1n ch\u1ed1t h\u1ed3 s\u01a1 thi\u1ebft k\u1ebf, ph\u1ed1i h\u1ee3p xung \u0111\u1ed9t, n\u1ed9p m\u00f4 h\u00ecnh ho\u1eb7c b\u00e0n giao d\u1eef li\u1ec7u.",
+                "Sai s\u00f3t trong m\u00f4 h\u00ecnh c\u00f3 th\u1ec3 \u1ea3nh h\u01b0\u1edfng \u0111\u1ebfn b\u1ea3n v\u1ebd, kh\u1ed1i l\u01b0\u1ee3ng, ti\u1ebfn \u0111\u1ed9 v\u00e0 thi c\u00f4ng th\u1ef1c t\u1ebf.",
+                "C\u00f4ng vi\u1ec7c \u0111\u00f2i h\u1ecfi t\u1eadp trung cao, ki\u1ec3m tra nhi\u1ec1u l\u1edbp v\u00e0 c\u1eadp nh\u1eadt li\u00ean t\u1ee5c khi thi\u1ebft k\u1ebf thay \u0111\u1ed5i."
+            ]
+        },
+        {
+            "title": "Th\u1eddi gian cho gia \u0111\u00ecnh",
+            "items": [
+                "Ph\u1ea7n l\u1edbn c\u00f4ng vi\u1ec7c di\u1ec5n ra t\u1ea1i v\u0103n ph\u00f2ng n\u00ean c\u00e2n b\u1eb1ng h\u01a1n thi c\u00f4ng hi\u1ec7n tr\u01b0\u1eddng.",
+                "D\u1ef1 \u00e1n l\u1edbn ho\u1eb7c s\u00e1t h\u1ea1n n\u1ed9p h\u1ed3 s\u01a1 c\u00f3 th\u1ec3 ph\u1ea3i l\u00e0m th\u00eam gi\u1edd, \u0111\u1eb7c bi\u1ec7t khi nhi\u1ec1u b\u1ed9 m\u00f4n thay \u0111\u1ed5i c\u00f9ng l\u00fac.",
+                "Vai tr\u00f2 qu\u1ea3n l\u00fd BIM c\u00f3 quy\u1ec1n ch\u1ee7 \u0111\u1ed9ng cao h\u01a1n nh\u01b0ng \u00e1p l\u1ef1c ph\u1ed1i h\u1ee3p v\u00e0 tr\u00e1ch nhi\u1ec7m d\u1eef li\u1ec7u l\u1edbn h\u01a1n."
+            ]
+        },
+        {
+            "title": "\u1ea2nh h\u01b0\u1edfng s\u1ee9c kh\u1ecfe",
+            "items": [
+                "Ng\u1ed3i m\u00e1y t\u00ednh l\u00e2u d\u1ec5 g\u00e2y m\u1ecfi m\u1eaft, \u0111au c\u1ed5, \u0111au l\u01b0ng v\u00e0 c\u0103ng th\u1eb3ng tinh th\u1ea7n.",
+                "L\u00e0m vi\u1ec7c v\u1edbi m\u00f4 h\u00ecnh n\u1eb7ng, deadline g\u1ea5p v\u00e0 l\u1ed7i ph\u1ed1i h\u1ee3p k\u00e9o d\u00e0i c\u00f3 th\u1ec3 g\u00e2y \u00e1p l\u1ef1c t\u00e2m l\u00fd.",
+                "C\u1ea7n ch\u1ee7 \u0111\u1ed9ng ngh\u1ec9 m\u1eaft, v\u1eadn \u0111\u1ed9ng, qu\u1ea3n l\u00fd th\u1eddi gian v\u00e0 s\u1eafp x\u1ebfp file l\u00e0m vi\u1ec7c khoa h\u1ecdc."
+            ]
+        },
+        {
+            "title": "S\u1ef1 th\u1eadt \u00edt ng\u01b0\u1eddi n\u00f3i",
+            "items": [
+                "Bi\u1ebft ph\u1ea7n m\u1ec1m ch\u01b0a \u0111\u1ee7 \u0111\u1ec3 tr\u1edf th\u00e0nh nh\u00e2n s\u1ef1 BIM gi\u1ecfi.",
+                "Ng\u01b0\u1eddi kh\u00f4ng hi\u1ec3u k\u1ef9 thu\u1eadt c\u00f4ng tr\u00ecnh r\u1ea5t d\u1ec5 d\u1ef1ng m\u00f4 h\u00ecnh \u0111\u1eb9p nh\u01b0ng kh\u00f4ng d\u00f9ng \u0111\u01b0\u1ee3c cho ph\u1ed1i h\u1ee3p ho\u1eb7c thi c\u00f4ng.",
+                "Thu nh\u1eadp cao th\u01b0\u1eddng thu\u1ed9c v\u1ec1 ng\u01b0\u1eddi bi\u1ebft \u0111i\u1ec1u ph\u1ed1i, ti\u00eau chu\u1ea9n, d\u1eef li\u1ec7u, quy tr\u00ecnh v\u00e0 giao ti\u1ebfp v\u1edbi nhi\u1ec1u b\u1ed9 m\u00f4n."
+            ]
+        }
+    ],
+    "mistakes": [
+        "Ch\u1ec9 h\u1ecdc thao t\u00e1c Revit m\u00e0 kh\u00f4ng hi\u1ec3u b\u1ea3n v\u1ebd v\u00e0 k\u1ef9 thu\u1eadt c\u00f4ng tr\u00ecnh.",
+        "D\u1ef1ng m\u00f4 h\u00ecnh kh\u00f4ng theo ti\u00eau chu\u1ea9n, \u0111\u1eb7t t\u00ean v\u00e0 qu\u1ea3n l\u00fd d\u1eef li\u1ec7u l\u1ed9n x\u1ed9n.",
+        "Kh\u00f4ng ki\u1ec3m tra xung \u0111\u1ed9t v\u00e0 l\u1ed7i m\u00f4 h\u00ecnh tr\u01b0\u1edbc khi b\u00e0n giao.",
+        "Kh\u00f4ng hi\u1ec3u nhu c\u1ea7u c\u1ee7a thi c\u00f4ng, QS, QAQC ho\u1eb7c qu\u1ea3n l\u00fd d\u1ef1 \u00e1n khi s\u1eed d\u1ee5ng m\u00f4 h\u00ecnh.",
+        "Kh\u00f4ng c\u1eadp nh\u1eadt ph\u1ea7n m\u1ec1m, ti\u00eau chu\u1ea9n BIM, t\u1ef1 \u0111\u1ed9ng h\u00f3a v\u00e0 ti\u1ebfng Anh k\u1ef9 thu\u1eadt."
+    ],
+    "faq": [
+        [
+            "Ngh\u1ec1 BIM c\u00f3 d\u1ec5 xin vi\u1ec7c kh\u00f4ng?",
+            "C\u00f3, \u0111\u1eb7c bi\u1ec7t \u1edf c\u00e1c th\u00e0nh ph\u1ed1 l\u1edbn v\u00e0 doanh nghi\u1ec7p l\u00e0m d\u1ef1 \u00e1n cao t\u1ea7ng, c\u00f4ng nghi\u1ec7p, h\u1ea1 t\u1ea7ng ho\u1eb7c d\u1ef1 \u00e1n qu\u1ed1c t\u1ebf. Tuy nhi\u00ean, v\u1ecb tr\u00ed t\u1ed1t th\u01b0\u1eddng y\u00eau c\u1ea7u d\u00f9ng ph\u1ea7n m\u1ec1m t\u1ed1t, hi\u1ec3u b\u1ea3n v\u1ebd, bi\u1ebft ph\u1ed1i h\u1ee3p v\u00e0 c\u00f3 t\u01b0 duy k\u1ef9 thu\u1eadt."
+        ],
+        [
+            "BIM c\u00f3 ph\u1ea3i ch\u1ec9 l\u00e0 d\u00f9ng Revit kh\u00f4ng?",
+            "Kh\u00f4ng. Revit ch\u1ec9 l\u00e0 m\u1ed9t c\u00f4ng c\u1ee5 ph\u1ed5 bi\u1ebfn. BIM c\u00f2n bao g\u1ed3m quy tr\u00ecnh ph\u1ed1i h\u1ee3p, ti\u00eau chu\u1ea9n m\u00f4 h\u00ecnh, qu\u1ea3n l\u00fd d\u1eef li\u1ec7u, ki\u1ec3m tra xung \u0111\u1ed9t, b\u00f3c t\u00e1ch th\u00f4ng tin v\u00e0 h\u1ed7 tr\u1ee3 thi\u1ebft k\u1ebf \u2013 thi c\u00f4ng \u2013 v\u1eadn h\u00e0nh."
+        ],
+        [
+            "Ng\u01b0\u1eddi tr\u00e1i ng\u00e0nh c\u00f3 h\u1ecdc BIM \u0111\u01b0\u1ee3c kh\u00f4ng?",
+            "C\u00f3 th\u1ec3, nh\u01b0ng c\u1ea7n b\u1ed5 sung n\u1ec1n t\u1ea3ng b\u1ea3n v\u1ebd, c\u1ea5u t\u1ea1o c\u00f4ng tr\u00ecnh v\u00e0 t\u01b0 duy k\u1ef9 thu\u1eadt. Ng\u01b0\u1eddi c\u00f3 n\u1ec1n t\u1ea3ng ki\u1ebfn tr\u00fac, x\u00e2y d\u1ef1ng, c\u01a1 \u0111i\u1ec7n ho\u1eb7c n\u1ed9i th\u1ea5t s\u1ebd h\u1ecdc nhanh h\u01a1n."
+        ],
+        [
+            "M\u1ea5t bao l\u00e2u \u0111\u1ec3 l\u00ean BIM Coordinator?",
+            "Th\u00f4ng th\u01b0\u1eddng c\u1ea7n kho\u1ea3ng 3\u20136 n\u0103m n\u1ebfu c\u00f3 kinh nghi\u1ec7m d\u1ef1ng m\u00f4 h\u00ecnh nhi\u1ec1u b\u1ed9 m\u00f4n, bi\u1ebft ki\u1ec3m tra xung \u0111\u1ed9t, hi\u1ec3u quy tr\u00ecnh ph\u1ed1i h\u1ee3p v\u00e0 giao ti\u1ebfp t\u1ed1t v\u1edbi c\u00e1c b\u00ean li\u00ean quan."
+        ],
+        [
+            "AI c\u00f3 l\u00e0m ngh\u1ec1 BIM m\u1ea5t vi\u1ec7c kh\u00f4ng?",
+            "AI s\u1ebd thay th\u1ebf ho\u1eb7c h\u1ed7 tr\u1ee3 nhi\u1ec1u thao t\u00e1c l\u1eb7p l\u1ea1i nh\u01b0 d\u1ef1ng h\u00ecnh, ki\u1ec3m tra l\u1ed7i v\u00e0 xu\u1ea5t b\u00e1o c\u00e1o. Nh\u01b0ng ng\u01b0\u1eddi hi\u1ec3u k\u1ef9 thu\u1eadt, quy tr\u00ecnh, d\u1eef li\u1ec7u, ph\u1ed1i h\u1ee3p \u0111a b\u1ed9 m\u00f4n v\u00e0 qu\u1ea3n l\u00fd BIM v\u1eabn c\u00f3 gi\u00e1 tr\u1ecb cao."
+        ]
+    ],
+    "schools": [
+        {
+            "name": "\u0110\u1ea1i h\u1ecdc X\u00e2y d\u1ef1ng H\u00e0 N\u1ed9i",
+            "strength": "M\u1ea1nh v\u1ec1 x\u00e2y d\u1ef1ng, k\u1ebft c\u1ea5u, qu\u1ea3n l\u00fd x\u00e2y d\u1ef1ng v\u00e0 n\u1ec1n t\u1ea3ng k\u1ef9 thu\u1eadt c\u00f4ng tr\u00ecnh ph\u00f9 h\u1ee3p \u0111\u1ec3 ph\u00e1t tri\u1ec3n BIM.",
+            "url": ""
+        },
+        {
+            "name": "\u0110\u1ea1i h\u1ecdc Ki\u1ebfn tr\u00fac TP.HCM",
+            "strength": "Ph\u00f9 h\u1ee3p ng\u01b0\u1eddi mu\u1ed1n theo BIM ki\u1ebfn tr\u00fac, n\u1ed9i th\u1ea5t, thi\u1ebft k\u1ebf v\u00e0 ph\u1ed1i h\u1ee3p m\u00f4 h\u00ecnh c\u00f4ng tr\u00ecnh.",
+            "url": ""
+        },
+        {
+            "name": "\u0110\u1ea1i h\u1ecdc B\u00e1ch khoa TP.HCM",
+            "strength": "C\u00f3 n\u1ec1n t\u1ea3ng k\u1ef9 thu\u1eadt m\u1ea1nh v\u1ec1 x\u00e2y d\u1ef1ng, c\u01a1 \u0111i\u1ec7n, h\u1ea1 t\u1ea7ng v\u00e0 t\u01b0 duy h\u1ec7 th\u1ed1ng.",
+            "url": ""
+        },
+        {
+            "name": "\u0110\u1ea1i h\u1ecdc Giao th\u00f4ng V\u1eadn t\u1ea3i",
+            "strength": "Ph\u00f9 h\u1ee3p ng\u01b0\u1eddi mu\u1ed1n theo BIM trong c\u00f4ng tr\u00ecnh giao th\u00f4ng, h\u1ea1 t\u1ea7ng, c\u1ea7u \u0111\u01b0\u1eddng v\u00e0 d\u1ef1 \u00e1n tuy\u1ebfn.",
+            "url": ""
+        }
+    ],
+    "conclusion": "BIM l\u00e0 h\u01b0\u1edbng ngh\u1ec1 quan tr\u1ecdng trong qu\u00e1 tr\u00ecnh s\u1ed1 h\u00f3a ng\u00e0nh x\u00e2y d\u1ef1ng, ph\u00f9 h\u1ee3p v\u1edbi ng\u01b0\u1eddi th\u00edch c\u00f4ng ngh\u1ec7, b\u1ea3n v\u1ebd, m\u00f4 h\u00ecnh v\u00e0 ph\u1ed1i h\u1ee3p k\u1ef9 thu\u1eadt. \u0110\u00e2y l\u00e0 ngh\u1ec1 c\u00f3 ti\u1ec1m n\u0103ng thu nh\u1eadp t\u1ed1t, \u0111\u1eb7c bi\u1ec7t v\u1edbi ng\u01b0\u1eddi bi\u1ebft k\u1ebft h\u1ee3p ph\u1ea7n m\u1ec1m, k\u1ef9 thu\u1eadt c\u00f4ng tr\u00ecnh, qu\u1ea3n l\u00fd d\u1eef li\u1ec7u, ti\u00eau chu\u1ea9n BIM v\u00e0 giao ti\u1ebfp \u0111a b\u1ed9 m\u00f4n. \u0110\u1ec3 \u0111i xa, ng\u01b0\u1eddi l\u00e0m BIM c\u1ea7n v\u01b0\u1ee3t kh\u1ecfi vai tr\u00f2 d\u1ef1ng m\u00f4 h\u00ecnh, ph\u00e1t tri\u1ec3n th\u00e0nh ng\u01b0\u1eddi \u0111i\u1ec1u ph\u1ed1i, qu\u1ea3n l\u00fd quy tr\u00ecnh v\u00e0 d\u1eabn d\u1eaft chuy\u1ec3n \u0111\u1ed5i s\u1ed1 trong d\u1ef1 \u00e1n x\u00e2y d\u1ef1ng."
+}

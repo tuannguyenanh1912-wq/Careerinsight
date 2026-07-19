@@ -1,0 +1,359 @@
+import careerKnowledge0 from "./3d-design.json";
+import careerKnowledge1 from "./account-management.json";
+import careerKnowledge2 from "./ai-engineer.json";
+import careerKnowledge3 from "./am-nhac.json";
+import careerKnowledge4 from "./an-ninh.json";
+import careerKnowledge5 from "./an-ninh-mang.json";
+import careerKnowledge6 from "./bac-si.json";
+import careerKnowledge7 from "./ban-hang-doanh-nghiep-b2b.json";
+import careerKnowledge8 from "./ban-hang-tieu-dung-b2c.json";
+import careerKnowledge9 from "./bao-chi.json";
+import careerKnowledge10 from "./bao-hiem.json";
+import careerKnowledge11 from "./bao-tri-cong-nghiep.json";
+import careerKnowledge12 from "./barista.json";
+import careerKnowledge13 from "./bartender.json";
+import careerKnowledge14 from "./bien-phien-dich.json";
+import careerKnowledge15 from "./bim.json";
+import careerKnowledge16 from "./branding.json";
+import careerKnowledge17 from "./business-analyst.json";
+import careerKnowledge18 from "./business-development.json";
+import careerKnowledge19 from "./cai-tien-san-xuat.json";
+import careerKnowledge20 from "./cat-toc-nam.json";
+import careerKnowledge21 from "./cb-luong-thuong-phuc-loi.json";
+import careerKnowledge22 from "./cham-soc-khach-hang.json";
+import careerKnowledge23 from "./cham-soc-nguoi-cao-tuoi.json";
+import careerKnowledge24 from "./chan-nuoi.json";
+import careerKnowledge25 from "./chinh-sach-cong.json";
+import careerKnowledge26 from "./chung-khoan.json";
+import careerKnowledge27 from "./cloud-engineer.json";
+import careerKnowledge28 from "./compliance-kiem-soat-tuan-thu.json";
+import careerKnowledge29 from "./cong-an.json";
+import careerKnowledge30 from "./cong-nghe-nano.json";
+import careerKnowledge31 from "./cong-nghe-sinh-hoc.json";
+import careerKnowledge32 from "./cong-nghe-thuc-pham.json";
+import careerKnowledge33 from "./content-marketing.json";
+import careerKnowledge34 from "./copywriting.json";
+import careerKnowledge35 from "./customer-success.json";
+import careerKnowledge36 from "./dao-tao-doanh-nghiep.json";
+import careerKnowledge37 from "./data-analyst.json";
+import careerKnowledge38 from "./data-scientist.json";
+import careerKnowledge39 from "./dau-bep.json";
+import careerKnowledge40 from "./dau-tu-phat-trien-du-an-bat-dong-san.json";
+import careerKnowledge41 from "./dau-tu-tai-chinh.json";
+import careerKnowledge42 from "./devops.json";
+import careerKnowledge43 from "./dien-anh.json";
+import careerKnowledge44 from "./dien-dan-dung.json";
+import careerKnowledge45 from "./dien-lanh.json";
+import careerKnowledge46 from "./dieu-duong.json";
+import careerKnowledge47 from "./dieu-hanh-tour.json";
+import careerKnowledge48 from "./dieu-phoi-dich-vu-hang-khong.json";
+import careerKnowledge49 from "./digital-marketing.json";
+import careerKnowledge50 from "./dinh-duong.json";
+import careerKnowledge51 from "./dinh-phi-bao-hiem.json";
+import careerKnowledge52 from "./duoc-si.json";
+import careerKnowledge53 from "./game-art.json";
+import careerKnowledge54 from "./gia-cong-cnc.json";
+import careerKnowledge55 from "./giam-sat-cong-trinh.json";
+import careerKnowledge56 from "./giang-day-tieng-anh.json";
+import careerKnowledge57 from "./giang-vien.json";
+import careerKnowledge58 from "./giao-duc-dac-biet.json";
+import careerKnowledge59 from "./giao-vien-mam-non.json";
+import careerKnowledge60 from "./giao-vien-pho-thong.json";
+import careerKnowledge61 from "./hai-quan.json";
+import careerKnowledge62 from "./han.json";
+import careerKnowledge63 from "./hanh-chinh-nha-nuoc.json";
+import careerKnowledge64 from "./hanh-chinh-van-phong.json";
+import careerKnowledge65 from "./headhunter.json";
+import careerKnowledge66 from "./hoa-hoc-ung-dung.json";
+import careerKnowledge67 from "./hoa-si-minh-hoa.json";
+import careerKnowledge68 from "./hoach-dinh-truyen-thong.json";
+import careerKnowledge69 from "./hrbp.json";
+import careerKnowledge70 from "./hse-cong-trinh.json";
+import careerKnowledge71 from "./huong-dan-du-lich.json";
+import careerKnowledge72 from "./instructional-design.json";
+import careerKnowledge73 from "./ke-hoach-san-xuat.json";
+import careerKnowledge74 from "./ke-toan-doanh-nghiep.json";
+import careerKnowledge75 from "./kho-van.json";
+import careerKnowledge76 from "./khoa-hoc-vat-lieu.json";
+import careerKnowledge77 from "./kiem-toan.json";
+import careerKnowledge78 from "./kien-truc-su.json";
+import careerKnowledge79 from "./kinh-doanh-online.json";
+import careerKnowledge80 from "./ky-su-ai-automation.json";
+import careerKnowledge81 from "./ky-su-co-dien-cong-trinh.json";
+import careerKnowledge82 from "./ky-su-co-khi.json";
+import careerKnowledge83 from "./ky-su-dien.json";
+import careerKnowledge84 from "./ky-su-dien-tu.json";
+import careerKnowledge85 from "./ky-thuat-ban-dan.json";
+import careerKnowledge86 from "./ky-thuat-chan-doan-hinh-anh.json";
+import careerKnowledge87 from "./ky-thuat-che-tao-may.json";
+import careerKnowledge88 from "./ky-thuat-nhiet-lanh.json";
+import careerKnowledge89 from "./ky-thuat-nhung.json";
+import careerKnowledge90 from "./ky-thuat-o-to.json";
+import careerKnowledge91 from "./ky-thuat-sua-chua.json";
+import careerKnowledge92 from "./ky-thuat-xe-dien.json";
+import careerKnowledge93 from "./ky-thuat-xet-nghiem.json";
+import careerKnowledge94 from "./lam-nghiep.json";
+import careerKnowledge95 from "./lap-trinh-phan-mem.json";
+import careerKnowledge96 from "./ld-dao-tao-phat-trien.json";
+import careerKnowledge97 from "./livestream-ban-hang.json";
+import careerKnowledge98 from "./logistics.json";
+import careerKnowledge99 from "./may-mac.json";
+import careerKnowledge100 from "./mc-dan-chuong-trinh.json";
+import careerKnowledge101 from "./moi-gioi-bat-dong-san.json";
+import careerKnowledge102 from "./moi-truong.json";
+import careerKnowledge103 from "./motion-graphic.json";
+import careerKnowledge104 from "./nail-cham-soc-mong.json";
+import careerKnowledge105 from "./ngan-hang-thuong-mai.json";
+import careerKnowledge106 from "./nghe-thuat-bieu-dien.json";
+import careerKnowledge107 from "./nghien-cuu-khoa-hoc.json";
+import careerKnowledge108 from "./ngoai-thuong.json";
+import careerKnowledge109 from "./nha-khoa.json";
+import careerKnowledge110 from "./nhiep-anh.json";
+import careerKnowledge111 from "./nong-nghiep-cong-nghe-cao.json";
+import careerKnowledge112 from "./performance-marketing.json";
+import careerKnowledge113 from "./phan-tich-tai-chinh.json";
+import careerKnowledge114 from "./phap-che-doanh-nghiep.json";
+import careerKnowledge115 from "./phat-trien-game.json";
+import careerKnowledge116 from "./phat-trien-ung-dung-di-dong.json";
+import careerKnowledge117 from "./phi-cong-dan-dung.json";
+import careerKnowledge118 from "./phong-chay-chua-chay.json";
+import careerKnowledge119 from "./phun-xam-tham-my.json";
+import careerKnowledge120 from "./plc-engineer.json";
+import careerKnowledge121 from "./pr-quan-he-cong-chung.json";
+import careerKnowledge122 from "./procurement.json";
+import careerKnowledge123 from "./producer.json";
+import careerKnowledge124 from "./product-manager.json";
+import careerKnowledge125 from "./qaqc-nha-may.json";
+import careerKnowledge126 from "./qaqc-phan-mem.json";
+import careerKnowledge127 from "./qaqc-xay-dung.json";
+import careerKnowledge128 from "./qs-quan-ly-khoi-luong-chi-phi-xay-dung.json";
+import careerKnowledge129 from "./quan-doi.json";
+import careerKnowledge130 from "./quan-ly-san-xuat.json";
+import careerKnowledge131 from "./quan-ly-tai-san.json";
+import careerKnowledge132 from "./quan-ly-van-hanh-bat-dong-san.json";
+import careerKnowledge133 from "./quan-tri-fb.json";
+import careerKnowledge134 from "./quan-tri-he-thong-ha-tang-it.json";
+import careerKnowledge135 from "./quan-tri-khach-san.json";
+import careerKnowledge136 from "./quay-dung-video.json";
+import careerKnowledge137 from "./quy-hoach-do-thi.json";
+import careerKnowledge138 from "./rd-nghien-cuu-phat-trien.json";
+import careerKnowledge139 from "./robot-cong-nghiep.json";
+import careerKnowledge140 from "./san-xuat-noi-dung.json";
+import careerKnowledge141 from "./sang-tao-noi-dung-so.json";
+import careerKnowledge142 from "./seo.json";
+import careerKnowledge143 from "./social-media-marketing.json";
+import careerKnowledge144 from "./spa-cham-soc-da.json";
+import careerKnowledge145 from "./stylist.json";
+import careerKnowledge146 from "./supply-chain-quan-ly-chuoi-cung-ung.json";
+import careerKnowledge147 from "./tai-chinh-doanh-nghiep.json";
+import careerKnowledge148 from "./tham-dinh-gia.json";
+import careerKnowledge149 from "./thi-cong-hien-truong.json";
+import careerKnowledge150 from "./thiet-ke-canh-quan.json";
+import careerKnowledge151 from "./thiet-ke-co-khi.json";
+import careerKnowledge152 from "./thiet-ke-da-phuong-tien.json";
+import careerKnowledge153 from "./thiet-ke-do-hoa.json";
+import careerKnowledge154 from "./thiet-ke-ket-cau.json";
+import careerKnowledge155 from "./thiet-ke-noi-that.json";
+import careerKnowledge156 from "./thiet-ke-thoi-trang.json";
+import careerKnowledge157 from "./thiet-ke-vi-mach.json";
+import careerKnowledge158 from "./thu-y.json";
+import careerKnowledge159 from "./thue.json";
+import careerKnowledge160 from "./thuong-mai-dien-tu.json";
+import careerKnowledge161 from "./thuy-san.json";
+import careerKnowledge162 from "./tiep-vien-hang-khong.json";
+import careerKnowledge163 from "./to-chuc-su-kien.json";
+import careerKnowledge164 from "./trac-dia.json";
+import careerKnowledge165 from "./trang-diem.json";
+import careerKnowledge166 from "./trinh-duoc-vien.json";
+import careerKnowledge167 from "./truyen-hinh.json";
+import careerKnowledge168 from "./truyen-thong-doanh-nghiep.json";
+import careerKnowledge169 from "./tu-dong-hoa-cong-nghiep.json";
+import careerKnowledge170 from "./tuyen-dung-talent-acquisition.json";
+import careerKnowledge171 from "./ui-ux-design.json";
+import careerKnowledge172 from "./van-hanh-may-cong-nghiep.json";
+import careerKnowledge173 from "./vat-ly-tri-lieu.json";
+import careerKnowledge174 from "./vien-thong.json";
+import careerKnowledge175 from "./xuat-nhap-khau.json";
+import careerKnowledge176 from "./y-te-cong-cong.json";
+
+import type { CareerKnowledgeOverride } from "@/types/career-knowledge";
+
+export const CAREER_KNOWLEDGE_MAP: Record<string, CareerKnowledgeOverride> = {
+  "3d-design": careerKnowledge0 as CareerKnowledgeOverride,
+  "account-management": careerKnowledge1 as CareerKnowledgeOverride,
+  "ai-engineer": careerKnowledge2 as CareerKnowledgeOverride,
+  "am-nhac": careerKnowledge3 as CareerKnowledgeOverride,
+  "an-ninh": careerKnowledge4 as CareerKnowledgeOverride,
+  "an-ninh-mang": careerKnowledge5 as CareerKnowledgeOverride,
+  "bac-si": careerKnowledge6 as CareerKnowledgeOverride,
+  "ban-hang-doanh-nghiep-b2b": careerKnowledge7 as CareerKnowledgeOverride,
+  "ban-hang-tieu-dung-b2c": careerKnowledge8 as CareerKnowledgeOverride,
+  "bao-chi": careerKnowledge9 as CareerKnowledgeOverride,
+  "bao-hiem": careerKnowledge10 as CareerKnowledgeOverride,
+  "bao-tri-cong-nghiep": careerKnowledge11 as CareerKnowledgeOverride,
+  "barista": careerKnowledge12 as CareerKnowledgeOverride,
+  "bartender": careerKnowledge13 as CareerKnowledgeOverride,
+  "bien-phien-dich": careerKnowledge14 as CareerKnowledgeOverride,
+  "bim": careerKnowledge15 as CareerKnowledgeOverride,
+  "branding": careerKnowledge16 as CareerKnowledgeOverride,
+  "business-analyst": careerKnowledge17 as CareerKnowledgeOverride,
+  "business-development": careerKnowledge18 as CareerKnowledgeOverride,
+  "cai-tien-san-xuat": careerKnowledge19 as CareerKnowledgeOverride,
+  "cat-toc-nam": careerKnowledge20 as CareerKnowledgeOverride,
+  "cb-luong-thuong-phuc-loi": careerKnowledge21 as CareerKnowledgeOverride,
+  "cham-soc-khach-hang": careerKnowledge22 as CareerKnowledgeOverride,
+  "cham-soc-nguoi-cao-tuoi": careerKnowledge23 as CareerKnowledgeOverride,
+  "chan-nuoi": careerKnowledge24 as CareerKnowledgeOverride,
+  "chinh-sach-cong": careerKnowledge25 as CareerKnowledgeOverride,
+  "chung-khoan": careerKnowledge26 as CareerKnowledgeOverride,
+  "cloud-engineer": careerKnowledge27 as CareerKnowledgeOverride,
+  "compliance-kiem-soat-tuan-thu": careerKnowledge28 as CareerKnowledgeOverride,
+  "cong-an": careerKnowledge29 as CareerKnowledgeOverride,
+  "cong-nghe-nano": careerKnowledge30 as CareerKnowledgeOverride,
+  "cong-nghe-sinh-hoc": careerKnowledge31 as CareerKnowledgeOverride,
+  "cong-nghe-thuc-pham": careerKnowledge32 as CareerKnowledgeOverride,
+  "content-marketing": careerKnowledge33 as CareerKnowledgeOverride,
+  "copywriting": careerKnowledge34 as CareerKnowledgeOverride,
+  "customer-success": careerKnowledge35 as CareerKnowledgeOverride,
+  "dao-tao-doanh-nghiep": careerKnowledge36 as CareerKnowledgeOverride,
+  "data-analyst": careerKnowledge37 as CareerKnowledgeOverride,
+  "data-scientist": careerKnowledge38 as CareerKnowledgeOverride,
+  "dau-bep": careerKnowledge39 as CareerKnowledgeOverride,
+  "dau-tu-phat-trien-du-an-bat-dong-san": careerKnowledge40 as CareerKnowledgeOverride,
+  "dau-tu-tai-chinh": careerKnowledge41 as CareerKnowledgeOverride,
+  "devops": careerKnowledge42 as CareerKnowledgeOverride,
+  "dien-anh": careerKnowledge43 as CareerKnowledgeOverride,
+  "dien-dan-dung": careerKnowledge44 as CareerKnowledgeOverride,
+  "dien-lanh": careerKnowledge45 as CareerKnowledgeOverride,
+  "dieu-duong": careerKnowledge46 as CareerKnowledgeOverride,
+  "dieu-hanh-tour": careerKnowledge47 as CareerKnowledgeOverride,
+  "dieu-phoi-dich-vu-hang-khong": careerKnowledge48 as CareerKnowledgeOverride,
+  "digital-marketing": careerKnowledge49 as CareerKnowledgeOverride,
+  "dinh-duong": careerKnowledge50 as CareerKnowledgeOverride,
+  "dinh-phi-bao-hiem": careerKnowledge51 as CareerKnowledgeOverride,
+  "duoc-si": careerKnowledge52 as CareerKnowledgeOverride,
+  "game-art": careerKnowledge53 as CareerKnowledgeOverride,
+  "gia-cong-cnc": careerKnowledge54 as CareerKnowledgeOverride,
+  "giam-sat-cong-trinh": careerKnowledge55 as CareerKnowledgeOverride,
+  "giang-day-tieng-anh": careerKnowledge56 as CareerKnowledgeOverride,
+  "giang-vien": careerKnowledge57 as CareerKnowledgeOverride,
+  "giao-duc-dac-biet": careerKnowledge58 as CareerKnowledgeOverride,
+  "giao-vien-mam-non": careerKnowledge59 as CareerKnowledgeOverride,
+  "giao-vien-pho-thong": careerKnowledge60 as CareerKnowledgeOverride,
+  "hai-quan": careerKnowledge61 as CareerKnowledgeOverride,
+  "han": careerKnowledge62 as CareerKnowledgeOverride,
+  "hanh-chinh-nha-nuoc": careerKnowledge63 as CareerKnowledgeOverride,
+  "hanh-chinh-van-phong": careerKnowledge64 as CareerKnowledgeOverride,
+  "headhunter": careerKnowledge65 as CareerKnowledgeOverride,
+  "hoa-hoc-ung-dung": careerKnowledge66 as CareerKnowledgeOverride,
+  "hoa-si-minh-hoa": careerKnowledge67 as CareerKnowledgeOverride,
+  "hoach-dinh-truyen-thong": careerKnowledge68 as CareerKnowledgeOverride,
+  "hrbp": careerKnowledge69 as CareerKnowledgeOverride,
+  "hse-cong-trinh": careerKnowledge70 as CareerKnowledgeOverride,
+  "huong-dan-du-lich": careerKnowledge71 as CareerKnowledgeOverride,
+  "instructional-design": careerKnowledge72 as CareerKnowledgeOverride,
+  "ke-hoach-san-xuat": careerKnowledge73 as CareerKnowledgeOverride,
+  "ke-toan-doanh-nghiep": careerKnowledge74 as CareerKnowledgeOverride,
+  "kho-van": careerKnowledge75 as CareerKnowledgeOverride,
+  "khoa-hoc-vat-lieu": careerKnowledge76 as CareerKnowledgeOverride,
+  "kiem-toan": careerKnowledge77 as CareerKnowledgeOverride,
+  "kien-truc-su": careerKnowledge78 as CareerKnowledgeOverride,
+  "kinh-doanh-online": careerKnowledge79 as CareerKnowledgeOverride,
+  "ky-su-ai-automation": careerKnowledge80 as CareerKnowledgeOverride,
+  "ky-su-co-dien-cong-trinh": careerKnowledge81 as CareerKnowledgeOverride,
+  "ky-su-co-khi": careerKnowledge82 as CareerKnowledgeOverride,
+  "ky-su-dien": careerKnowledge83 as CareerKnowledgeOverride,
+  "ky-su-dien-tu": careerKnowledge84 as CareerKnowledgeOverride,
+  "ky-thuat-ban-dan": careerKnowledge85 as CareerKnowledgeOverride,
+  "ky-thuat-chan-doan-hinh-anh": careerKnowledge86 as CareerKnowledgeOverride,
+  "ky-thuat-che-tao-may": careerKnowledge87 as CareerKnowledgeOverride,
+  "ky-thuat-nhiet-lanh": careerKnowledge88 as CareerKnowledgeOverride,
+  "ky-thuat-nhung": careerKnowledge89 as CareerKnowledgeOverride,
+  "ky-thuat-o-to": careerKnowledge90 as CareerKnowledgeOverride,
+  "ky-thuat-sua-chua": careerKnowledge91 as CareerKnowledgeOverride,
+  "ky-thuat-xe-dien": careerKnowledge92 as CareerKnowledgeOverride,
+  "ky-thuat-xet-nghiem": careerKnowledge93 as CareerKnowledgeOverride,
+  "lam-nghiep": careerKnowledge94 as CareerKnowledgeOverride,
+  "lap-trinh-phan-mem": careerKnowledge95 as CareerKnowledgeOverride,
+  "ld-dao-tao-phat-trien": careerKnowledge96 as CareerKnowledgeOverride,
+  "livestream-ban-hang": careerKnowledge97 as CareerKnowledgeOverride,
+  "logistics": careerKnowledge98 as CareerKnowledgeOverride,
+  "may-mac": careerKnowledge99 as CareerKnowledgeOverride,
+  "mc-dan-chuong-trinh": careerKnowledge100 as CareerKnowledgeOverride,
+  "moi-gioi-bat-dong-san": careerKnowledge101 as CareerKnowledgeOverride,
+  "moi-truong": careerKnowledge102 as CareerKnowledgeOverride,
+  "motion-graphic": careerKnowledge103 as CareerKnowledgeOverride,
+  "nail-cham-soc-mong": careerKnowledge104 as CareerKnowledgeOverride,
+  "ngan-hang-thuong-mai": careerKnowledge105 as CareerKnowledgeOverride,
+  "nghe-thuat-bieu-dien": careerKnowledge106 as CareerKnowledgeOverride,
+  "nghien-cuu-khoa-hoc": careerKnowledge107 as CareerKnowledgeOverride,
+  "ngoai-thuong": careerKnowledge108 as CareerKnowledgeOverride,
+  "nha-khoa": careerKnowledge109 as CareerKnowledgeOverride,
+  "nhiep-anh": careerKnowledge110 as CareerKnowledgeOverride,
+  "nong-nghiep-cong-nghe-cao": careerKnowledge111 as CareerKnowledgeOverride,
+  "performance-marketing": careerKnowledge112 as CareerKnowledgeOverride,
+  "phan-tich-tai-chinh": careerKnowledge113 as CareerKnowledgeOverride,
+  "phap-che-doanh-nghiep": careerKnowledge114 as CareerKnowledgeOverride,
+  "phat-trien-game": careerKnowledge115 as CareerKnowledgeOverride,
+  "phat-trien-ung-dung-di-dong": careerKnowledge116 as CareerKnowledgeOverride,
+  "phi-cong-dan-dung": careerKnowledge117 as CareerKnowledgeOverride,
+  "phong-chay-chua-chay": careerKnowledge118 as CareerKnowledgeOverride,
+  "phun-xam-tham-my": careerKnowledge119 as CareerKnowledgeOverride,
+  "plc-engineer": careerKnowledge120 as CareerKnowledgeOverride,
+  "pr-quan-he-cong-chung": careerKnowledge121 as CareerKnowledgeOverride,
+  "procurement": careerKnowledge122 as CareerKnowledgeOverride,
+  "producer": careerKnowledge123 as CareerKnowledgeOverride,
+  "product-manager": careerKnowledge124 as CareerKnowledgeOverride,
+  "qaqc-nha-may": careerKnowledge125 as CareerKnowledgeOverride,
+  "qaqc-phan-mem": careerKnowledge126 as CareerKnowledgeOverride,
+  "qaqc-xay-dung": careerKnowledge127 as CareerKnowledgeOverride,
+  "qs-quan-ly-khoi-luong-chi-phi-xay-dung": careerKnowledge128 as CareerKnowledgeOverride,
+  "quan-doi": careerKnowledge129 as CareerKnowledgeOverride,
+  "quan-ly-san-xuat": careerKnowledge130 as CareerKnowledgeOverride,
+  "quan-ly-tai-san": careerKnowledge131 as CareerKnowledgeOverride,
+  "quan-ly-van-hanh-bat-dong-san": careerKnowledge132 as CareerKnowledgeOverride,
+  "quan-tri-fb": careerKnowledge133 as CareerKnowledgeOverride,
+  "quan-tri-he-thong-ha-tang-it": careerKnowledge134 as CareerKnowledgeOverride,
+  "quan-tri-khach-san": careerKnowledge135 as CareerKnowledgeOverride,
+  "quay-dung-video": careerKnowledge136 as CareerKnowledgeOverride,
+  "quy-hoach-do-thi": careerKnowledge137 as CareerKnowledgeOverride,
+  "rd-nghien-cuu-phat-trien": careerKnowledge138 as CareerKnowledgeOverride,
+  "robot-cong-nghiep": careerKnowledge139 as CareerKnowledgeOverride,
+  "san-xuat-noi-dung": careerKnowledge140 as CareerKnowledgeOverride,
+  "sang-tao-noi-dung-so": careerKnowledge141 as CareerKnowledgeOverride,
+  "seo": careerKnowledge142 as CareerKnowledgeOverride,
+  "social-media-marketing": careerKnowledge143 as CareerKnowledgeOverride,
+  "spa-cham-soc-da": careerKnowledge144 as CareerKnowledgeOverride,
+  "stylist": careerKnowledge145 as CareerKnowledgeOverride,
+  "supply-chain-quan-ly-chuoi-cung-ung": careerKnowledge146 as CareerKnowledgeOverride,
+  "tai-chinh-doanh-nghiep": careerKnowledge147 as CareerKnowledgeOverride,
+  "tham-dinh-gia": careerKnowledge148 as CareerKnowledgeOverride,
+  "thi-cong-hien-truong": careerKnowledge149 as CareerKnowledgeOverride,
+  "thiet-ke-canh-quan": careerKnowledge150 as CareerKnowledgeOverride,
+  "thiet-ke-co-khi": careerKnowledge151 as CareerKnowledgeOverride,
+  "thiet-ke-da-phuong-tien": careerKnowledge152 as CareerKnowledgeOverride,
+  "thiet-ke-do-hoa": careerKnowledge153 as CareerKnowledgeOverride,
+  "thiet-ke-ket-cau": careerKnowledge154 as CareerKnowledgeOverride,
+  "thiet-ke-noi-that": careerKnowledge155 as CareerKnowledgeOverride,
+  "thiet-ke-thoi-trang": careerKnowledge156 as CareerKnowledgeOverride,
+  "thiet-ke-vi-mach": careerKnowledge157 as CareerKnowledgeOverride,
+  "thu-y": careerKnowledge158 as CareerKnowledgeOverride,
+  "thue": careerKnowledge159 as CareerKnowledgeOverride,
+  "thuong-mai-dien-tu": careerKnowledge160 as CareerKnowledgeOverride,
+  "thuy-san": careerKnowledge161 as CareerKnowledgeOverride,
+  "tiep-vien-hang-khong": careerKnowledge162 as CareerKnowledgeOverride,
+  "to-chuc-su-kien": careerKnowledge163 as CareerKnowledgeOverride,
+  "trac-dia": careerKnowledge164 as CareerKnowledgeOverride,
+  "trang-diem": careerKnowledge165 as CareerKnowledgeOverride,
+  "trinh-duoc-vien": careerKnowledge166 as CareerKnowledgeOverride,
+  "truyen-hinh": careerKnowledge167 as CareerKnowledgeOverride,
+  "truyen-thong-doanh-nghiep": careerKnowledge168 as CareerKnowledgeOverride,
+  "tu-dong-hoa-cong-nghiep": careerKnowledge169 as CareerKnowledgeOverride,
+  "tuyen-dung-talent-acquisition": careerKnowledge170 as CareerKnowledgeOverride,
+  "ui-ux-design": careerKnowledge171 as CareerKnowledgeOverride,
+  "van-hanh-may-cong-nghiep": careerKnowledge172 as CareerKnowledgeOverride,
+  "vat-ly-tri-lieu": careerKnowledge173 as CareerKnowledgeOverride,
+  "vien-thong": careerKnowledge174 as CareerKnowledgeOverride,
+  "xuat-nhap-khau": careerKnowledge175 as CareerKnowledgeOverride,
+  "y-te-cong-cong": careerKnowledge176 as CareerKnowledgeOverride,
+};

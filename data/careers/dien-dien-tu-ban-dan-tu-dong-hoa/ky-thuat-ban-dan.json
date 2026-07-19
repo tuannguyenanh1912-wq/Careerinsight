@@ -1,0 +1,698 @@
+{
+  "context": {
+    "field": "Điện – Điện tử – Bán dẫn – Tự động hóa",
+    "fieldUrl": "/linh-vuc/dien-dien-tu-ban-dan-tu-dong-hoa",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Kỹ thuật bán dẫn",
+  "lead": "Kỹ thuật bán dẫn là nghề phù hợp với người có nền tảng điện – điện tử, vật lý, vật liệu, tự động hóa hoặc công nghệ cao, thích làm việc với quy trình chính xác, thiết bị phức tạp và sản phẩm có hàm lượng kỹ thuật rất cao. Đây là nhóm nghề đang được Việt Nam ưu tiên phát triển trong chiến lược công nghiệp bán dẫn, đặc biệt ở các mảng thiết kế vi mạch, đóng gói, kiểm thử, sản xuất và vận hành thiết bị. Để đi xa, kỹ sư bán dẫn cần không chỉ hiểu linh kiện và chip, mà còn phải nắm quy trình chế tạo, kiểm thử, phân tích lỗi, quản lý chất lượng, dữ liệu sản xuất và tiêu chuẩn làm việc trong môi trường sạch.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích công nghệ cao",
+        "ci-good"
+      ],
+      [
+        "Tư duy kỹ thuật tốt",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận và kỷ luật",
+        "ci-good"
+      ],
+      [
+        "Cần học liên tục",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người thiếu kiên nhẫn với quy trình",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình"
+      ],
+      [
+        "Tư duy hệ thống",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Có nền tảng tốt về điện tử, vật lý bán dẫn, linh kiện, mạch điện và đo kiểm.",
+      "Làm việc cẩn thận, tuân thủ quy trình, tiêu chuẩn an toàn và yêu cầu phòng sạch.",
+      "Biết phân tích dữ liệu, tìm nguyên nhân lỗi và cải tiến quy trình.",
+      "Có khả năng học công nghệ mới, đọc tài liệu kỹ thuật và phối hợp với nhiều nhóm chuyên môn."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Kỹ thuật bán dẫn"
+    ],
+    [
+      "Tên quốc tế",
+      "Semiconductor Engineering"
+    ],
+    [
+      "Lĩnh vực",
+      "Điện – điện tử – bán dẫn – tự động hóa"
+    ],
+    [
+      "Nhóm tính chất",
+      "Công nghệ cao, kỹ thuật chính xác, quy trình, kiểm thử"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–6 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Nhà máy công nghệ cao, phòng sạch, phòng thí nghiệm, trung tâm kiểm thử, trung tâm nghiên cứu và phát triển"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/tiêu chuẩn",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Thiết kế vi mạch, sản xuất, kiểm thử, đóng gói, đảm bảo chất lượng, bảo trì thiết bị, tự động hóa, nhà cung cấp vật tư – thiết bị, trường đại học và trung tâm nghiên cứu"
+    ]
+  ],
+  "path": [
+    {
+      "key": "semiconductor-engineer",
+      "title": "Kỹ sư bán dẫn",
+      "income": "14–25 triệu/tháng",
+      "desc": "Cấp khởi đầu trong ngành bán dẫn, thường tham gia vận hành quy trình, hỗ trợ kiểm thử, phân tích dữ liệu sản xuất, kiểm tra lỗi hoặc làm việc với thiết bị và tài liệu kỹ thuật.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên hiểu bản chất linh kiện bán dẫn, quy trình tạo chip, đo kiểm, tiêu chuẩn chất lượng và cách làm việc trong môi trường công nghệ cao thay vì chỉ học công cụ rời rạc.",
+      "tasks": [
+        "Hỗ trợ vận hành hoặc theo dõi quy trình bán dẫn",
+        "Thu thập và kiểm tra dữ liệu kỹ thuật",
+        "Thực hiện đo kiểm, ghi nhận lỗi và báo cáo bất thường",
+        "Phối hợp với kỹ sư quy trình, kỹ sư kiểm thử và nhóm chất lượng"
+      ],
+      "skills": [
+        "Điện tử cơ bản",
+        "Vật lý bán dẫn cơ bản",
+        "Đo kiểm linh kiện",
+        "Excel và phân tích dữ liệu cơ bản"
+      ],
+      "next": [
+        "Nắm chắc linh kiện bán dẫn, transistor, diode, cảm biến và mạch tích hợp cơ bản",
+        "Hiểu quy trình tổng quan từ thiết kế, chế tạo, đóng gói đến kiểm thử chip",
+        "Biết đọc tài liệu kỹ thuật, tiêu chuẩn đo kiểm và báo cáo lỗi",
+        "Rèn tính kỷ luật, cẩn thận và khả năng làm việc theo quy trình"
+      ],
+      "fdi": {
+        "salary": "20–35 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, hướng dẫn thiết bị, báo cáo lỗi và email công việc bằng tiếng Anh.",
+        "skills": "Điện tử, đo kiểm, phân tích dữ liệu, kỹ năng phòng sạch, hiểu quy trình sản xuất hoặc kiểm thử chip.",
+        "discipline": "Yêu cầu tuân thủ quy trình nghiêm ngặt, bảo mật công nghệ, an toàn thiết bị và độ chính xác cao."
+      }
+    },
+    {
+      "key": "senior-semiconductor-engineer",
+      "title": "Kỹ sư bán dẫn cấp cao",
+      "income": "25–45 triệu/tháng",
+      "desc": "Vị trí có kinh nghiệm, có thể phụ trách một công đoạn, thiết bị, dòng kiểm thử hoặc nhóm vấn đề kỹ thuật cụ thể trong sản xuất, đóng gói, kiểm thử hoặc cải tiến quy trình.",
+      "insight": "Đây là bước chuyển từ làm theo hướng dẫn sang tự phân tích vấn đề. Kỹ sư cấp cao cần biết nhận diện lỗi, phân tích nguyên nhân gốc, cải tiến năng suất và phối hợp với nhiều bộ phận kỹ thuật.",
+      "tasks": [
+        "Phân tích lỗi quy trình hoặc lỗi kiểm thử",
+        "Theo dõi chỉ số chất lượng, năng suất và tỷ lệ đạt yêu cầu",
+        "Đề xuất cải tiến quy trình hoặc phương pháp đo kiểm",
+        "Hướng dẫn kỹ sư mới và kỹ thuật viên"
+      ],
+      "skills": [
+        "Phân tích lỗi",
+        "Thống kê kỹ thuật",
+        "Quản lý dữ liệu sản xuất",
+        "Hiểu thiết bị và quy trình chuyên sâu"
+      ],
+      "next": [
+        "Làm chủ ít nhất một nhóm quy trình, thiết bị hoặc dòng kiểm thử",
+        "Biết phân tích nguyên nhân gốc của lỗi bằng dữ liệu",
+        "Có khả năng viết báo cáo kỹ thuật rõ ràng cho nhóm trong nước và quốc tế",
+        "Rèn kỹ năng hướng dẫn người khác và phối hợp liên phòng ban"
+      ],
+      "fdi": {
+        "salary": "35–65 triệu/tháng",
+        "english": "Cần tiếng Anh kỹ thuật khá để họp, giải thích lỗi, viết báo cáo và làm việc với chuyên gia nước ngoài.",
+        "skills": "Phân tích lỗi, thống kê quy trình, kiểm soát chất lượng, hiểu thiết bị, tự động hóa và dữ liệu sản xuất.",
+        "discipline": "Áp lực cao về tỷ lệ lỗi, năng suất, thời gian xử lý sự cố và tuân thủ tiêu chuẩn nhà máy."
+      }
+    },
+    {
+      "key": "semiconductor-team-leader",
+      "title": "Trưởng nhóm bán dẫn",
+      "income": "40–70 triệu/tháng",
+      "desc": "Quản lý nhóm kỹ sư hoặc kỹ thuật viên trong một mảng như quy trình, kiểm thử, thiết bị, chất lượng hoặc cải tiến sản xuất bán dẫn.",
+      "insight": "Trưởng nhóm bán dẫn cần chuyển từ chuyên gia kỹ thuật cá nhân sang người quản lý hiệu suất kỹ thuật của cả nhóm. Ngoài chuyên môn, vai trò này cần kỹ năng đào tạo, phân công, kiểm soát sự cố và giao tiếp với các bên liên quan.",
+      "tasks": [
+        "Phân công công việc cho nhóm kỹ sư và kỹ thuật viên",
+        "Theo dõi chỉ số kỹ thuật, chất lượng và tiến độ xử lý lỗi",
+        "Điều phối cải tiến quy trình hoặc kiểm thử",
+        "Báo cáo tình trạng kỹ thuật cho quản lý cấp trên"
+      ],
+      "skills": [
+        "Quản lý nhóm kỹ thuật",
+        "Phân tích dữ liệu nâng cao",
+        "Kiểm soát chất lượng",
+        "Giao tiếp kỹ thuật"
+      ],
+      "next": [
+        "Xây dựng quy trình đào tạo kỹ sư mới",
+        "Nắm vững quản lý chỉ số chất lượng, năng suất và rủi ro kỹ thuật",
+        "Biết phối hợp với sản xuất, chất lượng, bảo trì thiết bị và khách hàng nội bộ",
+        "Rèn kỹ năng lãnh đạo, báo cáo và ra quyết định dưới áp lực"
+      ],
+      "fdi": {
+        "salary": "60–100 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, báo cáo, đào tạo và trao đổi kỹ thuật với nhóm quốc tế.",
+        "skills": "Quản lý nhóm, cải tiến quy trình, phân tích dữ liệu, kiểm soát chất lượng, giải quyết sự cố.",
+        "discipline": "Chịu trách nhiệm về hiệu suất nhóm, độ ổn định quy trình, chất lượng và tiến độ xử lý vấn đề."
+      }
+    },
+    {
+      "key": "semiconductor-engineering-manager",
+      "title": "Trưởng phòng kỹ thuật bán dẫn",
+      "income": "70–130 triệu/tháng",
+      "desc": "Quản lý một phòng kỹ thuật bán dẫn, chịu trách nhiệm về quy trình, kiểm thử, thiết bị, chất lượng kỹ thuật, cải tiến năng suất và phát triển năng lực đội ngũ.",
+      "insight": "Ở cấp trưởng phòng, kỹ thuật không còn là phần việc duy nhất. Người quản lý cần hiểu sản xuất, chi phí, chất lượng, nhân sự, kế hoạch mở rộng và yêu cầu khách hàng hoặc tập đoàn.",
+      "tasks": [
+        "Quản lý đội ngũ kỹ sư bán dẫn",
+        "Xây dựng mục tiêu kỹ thuật, chất lượng và năng suất",
+        "Phối hợp với sản xuất, chất lượng, chuỗi cung ứng và khách hàng",
+        "Quản lý dự án cải tiến quy trình, thiết bị hoặc kiểm thử"
+      ],
+      "skills": [
+        "Quản lý kỹ thuật",
+        "Quản trị chất lượng",
+        "Quản lý dự án",
+        "Phát triển đội ngũ"
+      ],
+      "next": [
+        "Nắm vững chiến lược công nghệ và năng lực sản xuất của doanh nghiệp",
+        "Có khả năng quản lý nhiều nhóm kỹ thuật cùng lúc",
+        "Biết cân bằng chất lượng, chi phí, tiến độ và rủi ro",
+        "Phát triển tư duy điều hành cấp cao trong môi trường công nghệ cao"
+      ],
+      "fdi": {
+        "salary": "100–180 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, khách hàng, nhà cung cấp thiết bị và chuyên gia quốc tế.",
+        "skills": "Quản trị kỹ thuật, quản trị chất lượng, quản lý dự án, quản lý ngân sách, phát triển nhân sự kỹ thuật.",
+        "discipline": "Áp lực cao về hiệu suất nhà máy, chất lượng sản phẩm, chi phí lỗi và trách nhiệm quản lý đội ngũ."
+      }
+    },
+    {
+      "key": "semiconductor-engineering-director",
+      "title": "Giám đốc kỹ thuật bán dẫn",
+      "income": "120–300+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong lộ trình kỹ thuật bán dẫn, chịu trách nhiệm chiến lược kỹ thuật, năng lực công nghệ, chất lượng, đội ngũ, đầu tư thiết bị và định hướng phát triển kỹ thuật của doanh nghiệp.",
+      "insight": "Ở cấp giám đốc kỹ thuật bán dẫn, năng lực chuyên môn chỉ là nền tảng. Điều quan trọng hơn là khả năng ra quyết định chiến lược, xây dựng năng lực công nghệ, quản lý rủi ro, phát triển nhân tài và kết nối với hệ sinh thái bán dẫn.",
+      "tasks": [
+        "Xây dựng chiến lược kỹ thuật và lộ trình công nghệ",
+        "Quản lý các phòng kỹ thuật, quy trình, kiểm thử, thiết bị và chất lượng",
+        "Quyết định đầu tư thiết bị, tiêu chuẩn kỹ thuật và năng lực sản xuất",
+        "Làm việc với ban lãnh đạo, khách hàng, đối tác công nghệ và cơ quan đào tạo"
+      ],
+      "skills": [
+        "Chiến lược công nghệ",
+        "Lãnh đạo cấp cao",
+        "Quản trị rủi ro kỹ thuật",
+        "Xây dựng hệ sinh thái nhân lực"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc vận hành nhà máy công nghệ cao",
+        "Tham gia điều hành doanh nghiệp bán dẫn hoặc điện tử công nghệ cao",
+        "Tư vấn chiến lược công nghệ và chuyển giao kỹ thuật",
+        "Đóng góp vào hệ sinh thái đào tạo, nghiên cứu và phát triển bán dẫn"
+      ],
+      "fdi": {
+        "salary": "180–500+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành, có thể làm việc với tập đoàn, khách hàng toàn cầu, nhà cung cấp thiết bị và đối tác nghiên cứu.",
+        "skills": "Chiến lược kỹ thuật, quản trị công nghệ, quản lý danh mục dự án, quản trị chất lượng, ngân sách và nhân sự cấp cao.",
+        "discipline": "Áp lực rất cao về chất lượng, năng lực công nghệ, bảo mật, đầu tư thiết bị và trách nhiệm với kết quả kinh doanh."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-ban-dan",
+      "title": "Kỹ sư bán dẫn",
+      "short": "Tham gia vận hành, theo dõi, cải tiến hoặc hỗ trợ kỹ thuật trong các công đoạn liên quan đến chip và linh kiện bán dẫn.",
+      "subtitle": "Vị trí nền tảng cho người muốn bước vào ngành bán dẫn từ điện tử, vật lý, vật liệu hoặc tự động hóa.",
+      "role": "Hỗ trợ kỹ thuật trong quy trình sản xuất, đóng gói, kiểm thử, phân tích lỗi hoặc cải tiến sản phẩm bán dẫn.",
+      "responsibilities": [
+        "Đảm bảo công việc kỹ thuật được thực hiện đúng quy trình và tiêu chuẩn.",
+        "Theo dõi dữ liệu, phát hiện bất thường và báo cáo vấn đề kỹ thuật.",
+        "Phối hợp với kỹ sư quy trình, kiểm thử, thiết bị và chất lượng."
+      ],
+      "tasks": [
+        "Theo dõi thông số kỹ thuật trong ca làm việc hoặc dự án.",
+        "Thực hiện đo kiểm hoặc kiểm tra kết quả theo hướng dẫn.",
+        "Ghi nhận lỗi, phân loại bất thường và cập nhật báo cáo.",
+        "Hỗ trợ cải tiến quy trình, tài liệu kỹ thuật và hướng dẫn làm việc."
+      ],
+      "skills": [
+        "Điện tử cơ bản",
+        "Vật lý bán dẫn",
+        "Đo kiểm",
+        "Phân tích dữ liệu cơ bản"
+      ],
+      "degree": [
+        "Đại học điện – điện tử, điện tử viễn thông, vật lý kỹ thuật, vật liệu, tự động hóa, cơ điện tử hoặc ngành kỹ thuật liên quan.",
+        "Người trái ngành gần có thể chuyển vào nếu học bổ sung linh kiện bán dẫn, đo kiểm, quy trình sản xuất và tiếng Anh kỹ thuật."
+      ],
+      "day": [
+        "Sáng kiểm tra dữ liệu, thông số kỹ thuật và tình trạng công việc được giao.",
+        "Trong ngày phối hợp với kỹ thuật viên, kỹ sư quy trình hoặc kiểm thử để xử lý vấn đề.",
+        "Cuối ngày cập nhật báo cáo, lỗi phát sinh, dữ liệu đo kiểm và đề xuất cải tiến nếu có."
+      ],
+      "next": "Muốn phát triển cần chọn hướng chuyên sâu như quy trình, kiểm thử, thiết bị, chất lượng hoặc thiết kế vi mạch."
+    },
+    {
+      "key": "ky-su-quy-trinh-ban-dan",
+      "title": "Kỹ sư quy trình bán dẫn",
+      "short": "Theo dõi, kiểm soát và cải tiến các công đoạn kỹ thuật trong chế tạo, đóng gói hoặc xử lý vật liệu bán dẫn.",
+      "subtitle": "Phù hợp người thích quy trình, dữ liệu, phòng sạch và cải tiến kỹ thuật liên tục.",
+      "role": "Quản lý thông số quy trình, phân tích lỗi, cải tiến hiệu suất và đảm bảo công đoạn bán dẫn ổn định.",
+      "responsibilities": [
+        "Đảm bảo quy trình hoạt động ổn định và đạt tiêu chuẩn kỹ thuật.",
+        "Phân tích nguyên nhân lỗi, giảm sai hỏng và cải thiện tỷ lệ đạt yêu cầu.",
+        "Phối hợp với thiết bị, sản xuất, chất lượng và nghiên cứu phát triển."
+      ],
+      "tasks": [
+        "Theo dõi thông số quy trình và dữ liệu sản xuất.",
+        "Phân tích lỗi công đoạn, sai lệch thông số hoặc bất thường vật liệu.",
+        "Đề xuất điều chỉnh quy trình, vật tư hoặc điều kiện vận hành.",
+        "Viết báo cáo kỹ thuật và cập nhật hướng dẫn quy trình."
+      ],
+      "skills": [
+        "Vật lý bán dẫn",
+        "Phân tích quy trình",
+        "Thống kê kỹ thuật",
+        "Kiểm soát chất lượng"
+      ],
+      "degree": [
+        "Đại học hoặc sau đại học về điện tử, vật lý kỹ thuật, vật liệu, hóa học, vi điện tử, tự động hóa hoặc ngành kỹ thuật liên quan.",
+        "Ưu tiên người có kinh nghiệm phòng sạch, sản xuất công nghệ cao hoặc phân tích dữ liệu quy trình."
+      ],
+      "day": [
+        "Sáng xem lại dữ liệu quy trình, tỷ lệ đạt yêu cầu và các cảnh báo bất thường.",
+        "Trong ngày làm việc với sản xuất, thiết bị và chất lượng để xử lý lỗi hoặc thử nghiệm cải tiến.",
+        "Cuối ngày cập nhật báo cáo phân tích, kết luận nguyên nhân và hành động tiếp theo."
+      ],
+      "next": "Có thể phát triển lên kỹ sư quy trình cấp cao, trưởng nhóm quy trình hoặc quản lý kỹ thuật bán dẫn."
+    },
+    {
+      "key": "ky-su-kiem-thu-chip",
+      "title": "Kỹ sư kiểm thử chip",
+      "short": "Xây dựng, vận hành hoặc phân tích kết quả kiểm thử chip để đánh giá chất lượng, hiệu năng và lỗi sản phẩm.",
+      "subtitle": "Vai trò quan trọng trong khâu kiểm thử, đóng gói và đảm bảo chip đạt yêu cầu trước khi giao cho khách hàng.",
+      "role": "Thiết lập bài kiểm thử, phân tích dữ liệu kiểm thử, phân loại lỗi và phối hợp cải tiến thiết kế hoặc quy trình.",
+      "responsibilities": [
+        "Đảm bảo chip được kiểm thử đúng tiêu chuẩn kỹ thuật.",
+        "Phân tích lỗi, dữ liệu kiểm thử và tỷ lệ đạt yêu cầu.",
+        "Phối hợp với thiết kế vi mạch, sản xuất, đóng gói và chất lượng."
+      ],
+      "tasks": [
+        "Chuẩn bị hoặc vận hành bài kiểm thử chip.",
+        "Phân tích dữ liệu kiểm thử và kết quả đo.",
+        "Phân loại lỗi, xác định xu hướng sai hỏng và báo cáo bất thường.",
+        "Hỗ trợ cải tiến chương trình kiểm thử, thiết bị đo hoặc quy trình kiểm thử."
+      ],
+      "skills": [
+        "Đo kiểm điện tử",
+        "Mạch số và mạch tương tự",
+        "Phân tích dữ liệu kiểm thử",
+        "Lập trình cơ bản"
+      ],
+      "degree": [
+        "Đại học điện tử, vi điện tử, điện tử viễn thông, tự động hóa, máy tính hoặc ngành kỹ thuật liên quan.",
+        "Ưu tiên người biết lập trình cơ bản, đo kiểm, thiết bị đo và đọc tài liệu kỹ thuật tiếng Anh."
+      ],
+      "day": [
+        "Sáng kiểm tra kế hoạch kiểm thử, dữ liệu lỗi và trạng thái thiết bị đo.",
+        "Trong ngày chạy kiểm thử, theo dõi kết quả, phân tích bất thường và phối hợp xử lý lỗi.",
+        "Cuối ngày tổng hợp dữ liệu, cập nhật báo cáo và đề xuất hướng cải tiến kiểm thử."
+      ],
+      "next": "Có thể phát triển lên kỹ sư kiểm thử cấp cao, trưởng nhóm kiểm thử, thiết kế kiểm thử hoặc quản lý kỹ thuật."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Điện tử và mạch điện",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Vật lý bán dẫn",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Đo kiểm và phân tích lỗi",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu kỹ thuật",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Tiếng Anh kỹ thuật",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm và công cụ",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Python",
+          "url": ""
+        },
+        {
+          "text": "MATLAB",
+          "url": ""
+        },
+        {
+          "text": "LabVIEW",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm đo kiểm chip",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống quản lý dữ liệu sản xuất",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Thiết bị và môi trường làm việc",
+      "items": [
+        {
+          "text": "Máy hiện sóng",
+          "url": ""
+        },
+        {
+          "text": "Máy phân tích tín hiệu",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị kiểm thử chip",
+          "url": ""
+        },
+        {
+          "text": "Phòng sạch",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị xử lý wafer",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị đóng gói và kiểm tra linh kiện",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Chứng chỉ an toàn phòng sạch",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý chất lượng",
+          "url": ""
+        },
+        {
+          "text": "Six Sigma",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kỹ thuật bán dẫn",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức thiết kế vi mạch",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức tự động hóa nhà máy",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Phân tích dữ liệu lỗi và dữ liệu kiểm thử",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ phát hiện mẫu lỗi, phân nhóm dữ liệu bất thường và dự báo nguy cơ sai hỏng nhanh hơn con người."
+    ],
+    [
+      "Viết báo cáo kỹ thuật mẫu",
+      "Trung bình",
+      "AI có thể hỗ trợ tóm tắt dữ liệu, tạo báo cáo và chuẩn hóa nội dung, nhưng kỹ sư vẫn phải kiểm tra kết luận kỹ thuật."
+    ],
+    [
+      "Tối ưu quy trình và thông số sản xuất",
+      "Trung bình",
+      "AI có thể hỗ trợ gợi ý tối ưu dựa trên dữ liệu lớn, nhưng việc thay đổi thông số trong sản xuất bán dẫn cần con người đánh giá rủi ro."
+    ],
+    [
+      "Xử lý sự cố thiết bị, quy trình và lỗi chip phức tạp",
+      "Thấp – trung bình",
+      "AI hỗ trợ phân tích nhưng chưa thay thế được kinh nghiệm kỹ thuật, hiểu biết thiết bị, quy trình và trách nhiệm ra quyết định."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học phân tích dữ liệu kỹ thuật, Python và thống kê để làm việc tốt với dữ liệu kiểm thử và dữ liệu quy trình.",
+      "Hiểu bản chất vật lý bán dẫn, mạch điện và thiết bị thay vì chỉ dựa vào phần mềm.",
+      "Nâng cấp kỹ năng phân tích lỗi, tìm nguyên nhân gốc và cải tiến quy trình.",
+      "Phát triển tiếng Anh kỹ thuật để đọc tài liệu, làm việc với chuyên gia và doanh nghiệp FDI.",
+      "Hiểu mối liên hệ giữa thiết kế vi mạch, chế tạo, đóng gói, kiểm thử và chất lượng sản phẩm."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu nhân lực bán dẫn tại Việt Nam tăng mạnh",
+      "Việt Nam đang đặt mục tiêu đào tạo hàng chục nghìn nhân lực bán dẫn chất lượng cao đến năm 2030, trong khi nguồn nhân lực hiện tại vẫn còn thiếu so với nhu cầu."
+    ],
+    [
+      "Khâu đóng gói, kiểm thử và thiết kế là cơ hội gần hơn với Việt Nam",
+      "Trong ngắn và trung hạn, Việt Nam có nhiều cơ hội ở mảng thiết kế vi mạch, đóng gói, kiểm thử, vận hành thiết bị và kỹ thuật nhà máy công nghệ cao."
+    ],
+    [
+      "Kỹ sư biết dữ liệu và tự động hóa sẽ có lợi thế",
+      "Nhà máy bán dẫn ngày càng số hóa, vì vậy người biết phân tích dữ liệu, tự động hóa, thiết bị và quản lý chất lượng sẽ có thu nhập và cơ hội tốt hơn."
+    ],
+    [
+      "Cạnh tranh nhân lực chất lượng cao sẽ tăng",
+      "Ngành bán dẫn có sức hút lớn nhưng yêu cầu đầu vào cao. Người chỉ có kiến thức điện tử cơ bản mà không học sâu quy trình, kiểm thử, dữ liệu và tiếng Anh sẽ khó đi xa."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Thiết kế vi mạch",
+      "url": "/nghe-nghiep/thiet-ke-vi-mach",
+      "desc": "Phù hợp người muốn chuyển sâu sang thiết kế mạch tích hợp, mô phỏng, kiểm chứng và phát triển chip từ giai đoạn thiết kế."
+    },
+    {
+      "title": "Kỹ sư điện tử",
+      "url": "/nghe-nghiep/ky-su-dien-tu",
+      "desc": "Gần với kỹ thuật bán dẫn ở nền tảng mạch điện, linh kiện, đo kiểm, sản phẩm điện tử và hệ thống nhúng."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Tập trung nhiều doanh nghiệp công nghệ, điện tử, thiết kế vi mạch, kiểm thử, đào tạo kỹ thuật và hệ sinh thái đổi mới sáng tạo. Đây là thị trường quan trọng cho kỹ sư bán dẫn, kiểm thử chip và thiết kế vi mạch."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Có nhiều trường đại học kỹ thuật, viện nghiên cứu, doanh nghiệp công nghệ, trung tâm thiết kế vi mạch và hoạt động nghiên cứu – phát triển."
+    ],
+    [
+      "Thái Nguyên mới",
+      "Cao",
+      "Sau sắp xếp địa phương, Thái Nguyên là điểm đáng chú ý nhờ cụm điện tử lớn phía Bắc và các dự án công nghệ cao liên quan đến kiểm thử, sản xuất và chuỗi cung ứng bán dẫn."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Sau sáp nhập Bắc Ninh và Bắc Giang, khu vực này có nền tảng công nghiệp điện tử, sản xuất linh kiện và chuỗi cung ứng FDI mạnh, tạo nhu cầu cho kỹ sư điện tử – bán dẫn."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Trung bình – cao",
+      "Sau sáp nhập với Quảng Nam, Đà Nẵng có định hướng phát triển công nghệ cao, đào tạo kỹ thuật, công viên phần mềm, khu công nghệ cao và tiềm năng thu hút dự án bán dẫn."
+    ],
+    [
+      "Đồng Nai mới",
+      "Trung bình – cao",
+      "Gần TP.HCM mở rộng, có nền tảng công nghiệp, logistics và sản xuất công nghệ cao; phù hợp với các vai trò kỹ thuật nhà máy, điện tử, tự động hóa và chuỗi cung ứng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ độ chính xác kỹ thuật, tỷ lệ lỗi, tiến độ xử lý sự cố, tiêu chuẩn chất lượng và bảo mật công nghệ.",
+        "Một lỗi nhỏ trong quy trình, thiết bị hoặc kiểm thử có thể ảnh hưởng đến cả lô sản phẩm hoặc tiến độ giao hàng.",
+        "Các vị trí trong nhà máy có thể làm theo ca, trực sự cố hoặc chịu áp lực khi dây chuyền gặp bất thường."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Vị trí nghiên cứu, thiết kế hoặc phân tích dữ liệu thường cân bằng hơn vị trí vận hành nhà máy theo ca.",
+        "Kỹ sư quy trình và kiểm thử trong nhà máy có thể phải xử lý sự cố ngoài giờ khi sản xuất gặp vấn đề.",
+        "Khi lên quản lý, thời gian chủ động hơn nhưng áp lực trách nhiệm, họp quốc tế và mục tiêu chất lượng tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc trong phòng sạch hoặc nhà máy công nghệ cao đòi hỏi tuân thủ đồ bảo hộ, quy trình an toàn và kỷ luật nghiêm.",
+        "Công việc phân tích dữ liệu, đọc tài liệu và kiểm tra lỗi nhiều giờ có thể gây mỏi mắt, căng thẳng và áp lực tinh thần.",
+        "Một số vị trí tiếp xúc với thiết bị, hóa chất hoặc môi trường đặc thù cần tuân thủ tuyệt đối hướng dẫn an toàn."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Bán dẫn không chỉ là thiết kế chip; còn có quy trình, thiết bị, đóng gói, kiểm thử, chất lượng, dữ liệu và sản xuất.",
+        "Ngành này cần học sâu và lâu, người chỉ học theo phong trào sẽ dễ bỏ cuộc khi gặp vật lý, mạch điện, dữ liệu và tài liệu tiếng Anh.",
+        "Cơ hội lớn nhưng yêu cầu cao; bằng cấp tốt là lợi thế, nhưng năng lực thực tế, tiếng Anh và tư duy giải quyết vấn đề mới quyết định đường dài."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Nghĩ ngành bán dẫn chỉ có thiết kế vi mạch mà bỏ qua kiểm thử, quy trình, thiết bị, đóng gói và chất lượng.",
+    "Không học nền tảng vật lý bán dẫn, mạch điện và đo kiểm nên khó hiểu lỗi kỹ thuật.",
+    "Yếu tiếng Anh kỹ thuật, dẫn đến khó đọc tài liệu thiết bị, tiêu chuẩn và báo cáo.",
+    "Chỉ học lý thuyết mà không rèn phân tích dữ liệu, thực hành đo kiểm và xử lý lỗi.",
+    "Không xây dựng thói quen làm việc kỷ luật, ghi chép đầy đủ và tuân thủ quy trình."
+  ],
+  "faq": [
+    [
+      "Nghề kỹ thuật bán dẫn có dễ xin việc không?",
+      "Cơ hội đang tăng nhanh, nhưng không phải nghề dễ theo kiểu đại trà. Vị trí tốt thường yêu cầu nền tảng điện – điện tử, vật lý, vật liệu, tự động hóa hoặc máy tính, cộng thêm tiếng Anh kỹ thuật và khả năng học công nghệ mới."
+    ],
+    [
+      "Kỹ thuật bán dẫn khác thiết kế vi mạch như thế nào?",
+      "Thiết kế vi mạch tập trung vào thiết kế mạch tích hợp và kiểm chứng thiết kế. Kỹ thuật bán dẫn rộng hơn, bao gồm quy trình, thiết bị, sản xuất, đóng gói, kiểm thử, phân tích lỗi và chất lượng chip."
+    ],
+    [
+      "Người mới nên học gì để vào ngành bán dẫn?",
+      "Nên học điện tử cơ bản, mạch điện, vật lý bán dẫn, đo kiểm, Python hoặc công cụ phân tích dữ liệu, tiếng Anh kỹ thuật và kiến thức tổng quan về chuỗi giá trị chip."
+    ],
+    [
+      "Có cần bằng thạc sĩ hoặc tiến sĩ để làm kỹ thuật bán dẫn không?",
+      "Không phải vị trí nào cũng cần. Nhiều vị trí kỹ sư quy trình, kiểm thử, thiết bị hoặc chất lượng có thể bắt đầu từ đại học. Tuy nhiên, nghiên cứu chuyên sâu, vật liệu, công nghệ chế tạo hoặc phát triển quy trình nâng cao sẽ có lợi thế nếu học sau đại học."
+    ],
+    [
+      "AI có thay thế kỹ sư bán dẫn không?",
+      "AI sẽ hỗ trợ mạnh trong phân tích dữ liệu, phát hiện lỗi, tối ưu thông số và viết báo cáo. Tuy nhiên, kỹ sư vẫn cần hiểu vật lý, thiết bị, quy trình, rủi ro và chịu trách nhiệm ra quyết định kỹ thuật."
+    ],
+    [
+      "Người học điện tử có chuyển sang bán dẫn được không?",
+      "Có. Điện tử là nền tảng gần nhất để chuyển sang bán dẫn, đặc biệt ở các hướng kiểm thử chip, thiết kế vi mạch, đo kiểm, thiết bị, sản phẩm điện tử và hệ thống nhúng."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về điện – điện tử, vật lý kỹ thuật, vật liệu, tự động hóa, vi điện tử và đào tạo kỹ sư công nghệ cao.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng mạnh về điện – điện tử, máy tính, tự động hóa, vật liệu và kết nối tốt với hệ sinh thái công nghiệp phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghệ – Đại học Quốc gia Hà Nội",
+      "strength": "Phù hợp với hướng điện tử, vi điện tử, máy tính, hệ thống nhúng, trí tuệ nhân tạo và nghiên cứu công nghệ cao.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Tự nhiên – Đại học Quốc gia TP.HCM",
+      "strength": "Có nền tảng tốt về vật lý, vật liệu, điện tử, khoa học dữ liệu và các hướng nghiên cứu liên quan đến bán dẫn.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp với hướng công nghệ, phần mềm, thiết kế vi mạch, trí tuệ nhân tạo và hợp tác doanh nghiệp trong lĩnh vực bán dẫn.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Phenikaa",
+      "strength": "Có định hướng công nghệ, kỹ thuật, vật liệu và các chương trình liên quan đến vi mạch, bán dẫn, tự động hóa.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Kỹ thuật bán dẫn là một trong những hướng nghề công nghệ cao có tiềm năng lớn tại Việt Nam trong giai đoạn tới. Nghề này phù hợp với người có nền tảng kỹ thuật tốt, cẩn thận, chịu học sâu và có khả năng làm việc theo quy trình nghiêm ngặt. Để đi xa, người làm kỹ thuật bán dẫn cần kết hợp điện tử, vật lý bán dẫn, đo kiểm, phân tích dữ liệu, tiếng Anh kỹ thuật, tư duy chất lượng và khả năng phối hợp trong chuỗi giá trị chip."
+}

@@ -1,0 +1,748 @@
+{
+  "context": {
+    "field": "Công nghệ thông tin – Dữ liệu – AI",
+    "fieldUrl": "/linh-vuc/cong-nghe-thong-tin-du-lieu-ai",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Quản trị hệ thống & hạ tầng IT",
+  "lead": "Quản trị hệ thống & hạ tầng IT là nghề phù hợp với người thích hệ thống, mạng, máy chủ, bảo mật, vận hành ổn định và xử lý sự cố thực tế. Đây là nhóm nghề giữ vai trò nền tảng trong mọi doanh nghiệp có hệ thống công nghệ thông tin, từ văn phòng, nhà máy, ngân hàng, bệnh viện, trường học đến trung tâm dữ liệu và nền tảng đám mây. Để đi xa, người làm hạ tầng IT cần vượt khỏi việc sửa máy, cài phần mềm hoặc xử lý sự cố đơn lẻ, phát triển năng lực quản trị hệ thống, mạng, máy chủ, bảo mật, sao lưu, giám sát, điện toán đám mây, tự động hóa và quản trị rủi ro vận hành.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích hệ thống",
+        "ci-good"
+      ],
+      [
+        "Giỏi xử lý sự cố",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận và kỷ luật",
+        "ci-good"
+      ],
+      [
+        "Có thể trực sự cố ngoài giờ",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại trách nhiệm vận hành",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình"
+      ],
+      [
+        "Khả năng chịu áp lực",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu hệ thống từ người dùng, thiết bị, mạng, máy chủ, tài khoản, bảo mật đến sao lưu dữ liệu.",
+      "Có khả năng xử lý sự cố bình tĩnh, có quy trình và biết ưu tiên theo mức độ ảnh hưởng.",
+      "Không chỉ sửa lỗi tạm thời mà biết tìm nguyên nhân gốc và phòng ngừa tái diễn.",
+      "Có tư duy bảo mật, sao lưu, phân quyền, giám sát và quản trị rủi ro vận hành.",
+      "Biết ghi chép cấu hình, tài liệu hệ thống và lịch sử thay đổi để giảm phụ thuộc cá nhân."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Quản trị hệ thống & hạ tầng IT"
+    ],
+    [
+      "Tên quốc tế",
+      "System Administrator / IT Infrastructure Engineer"
+    ],
+    [
+      "Lĩnh vực",
+      "Công nghệ thông tin – dữ liệu – AI"
+    ],
+    [
+      "Nhóm tính chất",
+      "Hạ tầng, hệ thống, mạng, vận hành, bảo mật"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–42"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, trung tâm dữ liệu, nhà máy, ngân hàng, doanh nghiệp lớn, công ty công nghệ, đơn vị vận hành hệ thống"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Người dùng nội bộ, bộ phận bảo mật, DevOps, Cloud Engineer, nhà cung cấp thiết bị, nhà mạng, trung tâm dữ liệu, quản lý công nghệ, các phòng ban vận hành"
+    ]
+  ],
+  "path": [
+    {
+      "key": "system-administrator",
+      "title": "Quản trị hệ thống",
+      "income": "12–25 triệu/tháng",
+      "desc": "Cấp nền tảng trong nghề hạ tầng IT, thường phụ trách tài khoản người dùng, máy trạm, máy chủ cơ bản, mạng nội bộ, phần mềm văn phòng, sao lưu và xử lý sự cố hệ thống.",
+      "insight": "Đây là giai đoạn xây nền rất quan trọng. Người mới không nên chỉ dừng ở việc hỗ trợ người dùng, cài phần mềm hay sửa lỗi máy tính mà cần hiểu cách toàn bộ hệ thống doanh nghiệp vận hành, từ mạng, tài khoản, máy chủ đến dữ liệu và bảo mật.",
+      "tasks": [
+        "Quản lý tài khoản, máy tính, máy in, thiết bị mạng và phần mềm nội bộ",
+        "Theo dõi trạng thái hệ thống, máy chủ và kết nối mạng",
+        "Hỗ trợ người dùng xử lý sự cố kỹ thuật",
+        "Thực hiện sao lưu dữ liệu và kiểm tra phục hồi cơ bản",
+        "Ghi nhận sự cố, cập nhật tài liệu cấu hình và lịch sử xử lý"
+      ],
+      "skills": [
+        "Quản trị Windows hoặc Linux cơ bản",
+        "Mạng máy tính",
+        "Xử lý sự cố người dùng",
+        "Sao lưu dữ liệu",
+        "Bảo mật tài khoản cơ bản"
+      ],
+      "next": [
+        "Nắm chắc mạng nội bộ, địa chỉ IP, DNS, DHCP, VPN và tường lửa cơ bản",
+        "Hiểu quản trị tài khoản, phân quyền và chính sách bảo mật trong doanh nghiệp",
+        "Biết quản lý máy chủ, sao lưu, phục hồi và giám sát hệ thống",
+        "Viết tài liệu cấu hình, quy trình xử lý sự cố và danh mục tài sản IT",
+        "Học thêm Linux, ảo hóa, điện toán đám mây và tự động hóa cơ bản"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng",
+        "english": "Đọc hiểu tài liệu kỹ thuật, email hỗ trợ, hướng dẫn cấu hình và trao đổi sự cố cơ bản bằng tiếng Anh là lợi thế lớn.",
+        "skills": "Windows Server, Linux cơ bản, mạng, hỗ trợ người dùng, quản lý tài khoản, sao lưu, giám sát và bảo mật cơ bản.",
+        "discipline": "Yêu cầu cao về quy trình, ghi nhận sự cố, bảo mật tài khoản, đúng thời gian phản hồi và tuân thủ tiêu chuẩn vận hành."
+      }
+    },
+    {
+      "key": "senior-system-administrator",
+      "title": "Quản trị hệ thống cấp cao",
+      "income": "25–50 triệu/tháng",
+      "desc": "Vị trí có khả năng quản trị hệ thống phức tạp hơn, chịu trách nhiệm máy chủ, dịch vụ nội bộ, hạ tầng mạng, phân quyền, bảo mật cơ bản, giám sát và xử lý sự cố nghiêm trọng.",
+      "insight": "Đây là bước chuyển từ người xử lý sự cố sang người quản trị độ ổn định hệ thống. Quản trị hệ thống cấp cao cần biết thiết kế, chuẩn hóa, tự động hóa và phòng ngừa rủi ro thay vì chỉ sửa lỗi khi sự cố xảy ra.",
+      "tasks": [
+        "Quản trị máy chủ, dịch vụ hệ thống, tài khoản và phân quyền",
+        "Giám sát hiệu năng, dung lượng, cảnh báo và tính sẵn sàng của hệ thống",
+        "Xử lý sự cố nghiêm trọng liên quan đến mạng, máy chủ, dữ liệu hoặc dịch vụ nội bộ",
+        "Chuẩn hóa quy trình sao lưu, phục hồi, cập nhật và bảo trì",
+        "Đề xuất nâng cấp hệ thống, thiết bị, bảo mật và công cụ vận hành"
+      ],
+      "skills": [
+        "Windows Server / Linux",
+        "Ảo hóa máy chủ",
+        "Giám sát hệ thống",
+        "Sao lưu và phục hồi",
+        "Phân tích nguyên nhân gốc"
+      ],
+      "next": [
+        "Có khả năng thiết kế hạ tầng cho văn phòng, chi nhánh hoặc hệ thống nội bộ",
+        "Hiểu sâu hơn về bảo mật mạng, tường lửa, VPN, phân vùng mạng và kiểm soát truy cập",
+        "Biết tự động hóa tác vụ lặp lại bằng script hoặc công cụ quản trị",
+        "Có khả năng hướng dẫn nhân sự IT junior và xây dựng quy trình vận hành",
+        "Rèn kỹ năng làm việc với nhà cung cấp, trung tâm dữ liệu, nhà mạng và bộ phận bảo mật"
+      ],
+      "fdi": {
+        "salary": "40–80 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên sâu, trao đổi với nhà cung cấp quốc tế và viết báo cáo sự cố bằng tiếng Anh.",
+        "skills": "Linux/Windows Server, VMware hoặc Hyper-V, firewall, VPN, hệ thống giám sát, sao lưu, bảo mật tài khoản và vận hành theo quy trình.",
+        "discipline": "Áp lực cao hơn về thời gian khôi phục dịch vụ, kiểm soát thay đổi, bảo mật và trách nhiệm với dữ liệu doanh nghiệp."
+      }
+    },
+    {
+      "key": "it-infrastructure-team-lead",
+      "title": "Trưởng nhóm hạ tầng IT",
+      "income": "45–85 triệu/tháng",
+      "desc": "Quản lý nhóm hạ tầng IT, phân công công việc, kiểm soát chất lượng vận hành, đảm bảo hệ thống mạng, máy chủ, tài khoản, bảo mật và hỗ trợ người dùng hoạt động ổn định.",
+      "insight": "Trưởng nhóm hạ tầng IT cần chuyển từ làm kỹ thuật cá nhân sang tổ chức vận hành cho cả nhóm. Vai trò này đòi hỏi năng lực quản lý sự cố, phân công nhân sự, chuẩn hóa quy trình và phối hợp với nhiều phòng ban.",
+      "tasks": [
+        "Phân công công việc cho nhóm hạ tầng và hỗ trợ IT",
+        "Theo dõi chất lượng xử lý sự cố, thời gian phản hồi và mức độ hài lòng của người dùng",
+        "Quản lý kế hoạch bảo trì, nâng cấp, sao lưu và kiểm tra hệ thống",
+        "Phối hợp với bảo mật, DevOps, Cloud Engineer và nhà cung cấp",
+        "Xây dựng quy trình vận hành, kiểm soát thay đổi và báo cáo hạ tầng"
+      ],
+      "skills": [
+        "Quản lý nhóm kỹ thuật",
+        "Quản lý sự cố",
+        "Vận hành hạ tầng IT",
+        "Kiểm soát thay đổi",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Biết xây dựng hệ thống vận hành IT theo quy trình rõ ràng",
+        "Hiểu quản trị tài sản IT, ngân sách hạ tầng và hợp đồng dịch vụ",
+        "Có khả năng quản lý nhiều hệ thống, chi nhánh hoặc môi trường hỗn hợp on-premise và cloud",
+        "Rèn kỹ năng báo cáo với quản lý cấp cao bằng ngôn ngữ kinh doanh",
+        "Phát triển năng lực quản trị rủi ro, bảo mật, tuân thủ và khôi phục sau thảm họa"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, báo cáo, phối hợp với nhóm toàn cầu và xử lý sự cố với nhà cung cấp nước ngoài.",
+        "skills": "Quản lý nhóm, vận hành hạ tầng, ITSM, giám sát hệ thống, sao lưu, cloud cơ bản, bảo mật và quản lý nhà cung cấp.",
+        "discipline": "Yêu cầu chuẩn hóa cao, chịu trách nhiệm về độ ổn định hệ thống, bảo mật, tài sản IT và chất lượng hỗ trợ người dùng."
+      }
+    },
+    {
+      "key": "it-infrastructure-manager",
+      "title": "Quản lý hạ tầng CNTT",
+      "income": "80–160 triệu/tháng",
+      "desc": "Vai trò quản lý cấp trung, chịu trách nhiệm chiến lược hạ tầng CNTT, đội ngũ vận hành, ngân sách, nhà cung cấp, bảo mật cơ bản, tính sẵn sàng hệ thống và khả năng mở rộng của hạ tầng công nghệ.",
+      "insight": "Ở cấp quản lý hạ tầng CNTT, kỹ thuật vẫn quan trọng nhưng không còn là trọng tâm duy nhất. Người làm tốt cần biết kết nối hạ tầng với mục tiêu kinh doanh, quản lý ngân sách, rủi ro, nhân sự, bảo mật và lộ trình công nghệ.",
+      "tasks": [
+        "Xây dựng kế hoạch hạ tầng CNTT cho doanh nghiệp",
+        "Quản lý đội ngũ hệ thống, mạng, hỗ trợ IT và nhà cung cấp",
+        "Lập ngân sách thiết bị, phần mềm, bản quyền, đường truyền và dịch vụ hạ tầng",
+        "Đảm bảo tính sẵn sàng, bảo mật, sao lưu và khôi phục hệ thống",
+        "Phối hợp với lãnh đạo, bảo mật, dữ liệu, phần mềm và vận hành doanh nghiệp"
+      ],
+      "skills": [
+        "Chiến lược hạ tầng CNTT",
+        "Quản lý ngân sách IT",
+        "Quản lý nhà cung cấp",
+        "Quản trị rủi ro vận hành",
+        "Lãnh đạo đội kỹ thuật"
+      ],
+      "next": [
+        "Hiểu chiến lược công nghệ và nhu cầu mở rộng của doanh nghiệp",
+        "Biết quản lý hạ tầng lai giữa hệ thống nội bộ, trung tâm dữ liệu và điện toán đám mây",
+        "Có năng lực xây dựng kế hoạch dự phòng, khôi phục sau thảm họa và đảm bảo liên tục kinh doanh",
+        "Phát triển kỹ năng quản trị bảo mật, tuân thủ, dữ liệu và chi phí công nghệ",
+        "Rèn năng lực điều hành cấp cao, làm việc với ban lãnh đạo và ra quyết định đầu tư hạ tầng"
+      ],
+      "fdi": {
+        "salary": "130–250 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để quản lý nhóm quốc tế, báo cáo cấp vùng, làm việc với nhà cung cấp toàn cầu và xử lý tiêu chuẩn vận hành.",
+        "skills": "Quản trị hạ tầng, cloud, bảo mật, quản lý ngân sách, quản lý nhà cung cấp, ITSM, khôi phục sau thảm họa và lãnh đạo đội ngũ.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm với tính sẵn sàng hệ thống, chi phí, bảo mật, tuân thủ và rủi ro vận hành."
+      }
+    },
+    {
+      "key": "technology-infrastructure-director",
+      "title": "Giám đốc hạ tầng công nghệ",
+      "income": "150–450+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình hạ tầng IT, chịu trách nhiệm tầm nhìn hạ tầng công nghệ, nền tảng vận hành, độ sẵn sàng hệ thống, an toàn thông tin, trung tâm dữ liệu, điện toán đám mây, chi phí công nghệ và khả năng mở rộng của doanh nghiệp.",
+      "insight": "Ở cấp giám đốc hạ tầng công nghệ, năng lực kỹ thuật là nền tảng nhưng trọng tâm là chiến lược, quản trị, độ tin cậy, bảo mật, chi phí, rủi ro và khả năng hỗ trợ tăng trưởng kinh doanh. Đây là vai trò cần kết nối công nghệ với hoạt động doanh nghiệp ở cấp điều hành.",
+      "tasks": [
+        "Xây dựng chiến lược hạ tầng công nghệ dài hạn",
+        "Quản lý các nền tảng hệ thống, mạng, cloud, trung tâm dữ liệu và vận hành công nghệ",
+        "Định hướng tiêu chuẩn bảo mật, tính sẵn sàng, sao lưu và khôi phục sau thảm họa",
+        "Quản lý ngân sách hạ tầng, nhà cung cấp chiến lược và rủi ro công nghệ",
+        "Làm việc với ban lãnh đạo để đảm bảo hạ tầng hỗ trợ tăng trưởng, chuyển đổi số và vận hành liên tục"
+      ],
+      "skills": [
+        "Lãnh đạo hạ tầng công nghệ",
+        "Chiến lược cloud và trung tâm dữ liệu",
+        "Quản trị rủi ro công nghệ",
+        "Quản lý chi phí công nghệ",
+        "Điều hành cấp cao"
+      ],
+      "next": [
+        "Mở rộng phạm vi lãnh đạo sang chiến lược công nghệ và vận hành số toàn doanh nghiệp",
+        "Xây dựng năng lực quản trị hạ tầng, bảo mật, dữ liệu, cloud và AI ở cấp tổ chức",
+        "Tham gia hoạch định chiến lược tăng trưởng, chuyển đổi số và khả năng mở rộng công nghệ",
+        "Phát triển năng lực quản trị rủi ro, tuân thủ, ngân sách và nhà cung cấp ở cấp điều hành",
+        "Tạo ảnh hưởng ở ban lãnh đạo thông qua năng lực đảm bảo hệ thống ổn định, an toàn và sẵn sàng cho tăng trưởng"
+      ],
+      "fdi": {
+        "salary": "250–800+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành, có thể trình bày chiến lược hạ tầng với tập đoàn, nhà đầu tư, kiểm toán công nghệ và đối tác quốc tế.",
+        "skills": "Chiến lược hạ tầng, cloud, bảo mật, quản trị rủi ro, trung tâm dữ liệu, quản lý chi phí, quản trị nhà cung cấp và lãnh đạo tổ chức kỹ thuật.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, bảo mật, trách nhiệm với tính liên tục kinh doanh, chi phí công nghệ và rủi ro vận hành."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "quan-tri-he-thong",
+      "title": "Quản trị hệ thống",
+      "short": "Quản lý máy chủ, tài khoản, dịch vụ nội bộ, sao lưu và vận hành hệ thống CNTT trong doanh nghiệp.",
+      "subtitle": "Vị trí nền tảng nhất trong nhóm nghề hạ tầng IT.",
+      "role": "Đảm bảo hệ thống CNTT nội bộ hoạt động ổn định, tài khoản được phân quyền đúng, dữ liệu được sao lưu và người dùng có thể làm việc bình thường.",
+      "responsibilities": [
+        "Quản lý máy chủ, tài khoản, phân quyền và dịch vụ nội bộ.",
+        "Đảm bảo hệ thống hoạt động ổn định và được giám sát.",
+        "Thực hiện sao lưu, cập nhật, bảo trì và xử lý sự cố hệ thống."
+      ],
+      "tasks": [
+        "Tạo, khóa, phân quyền và kiểm tra tài khoản người dùng.",
+        "Theo dõi máy chủ, dung lượng lưu trữ, bản quyền và dịch vụ nội bộ.",
+        "Kiểm tra sao lưu dữ liệu và khả năng phục hồi.",
+        "Xử lý lỗi hệ thống, lỗi đăng nhập, lỗi phân quyền và lỗi dịch vụ."
+      ],
+      "skills": [
+        "Windows Server",
+        "Linux cơ bản",
+        "Quản lý tài khoản",
+        "Sao lưu dữ liệu",
+        "Xử lý sự cố hệ thống"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng công nghệ thông tin, mạng máy tính, hệ thống thông tin, an toàn thông tin hoặc ngành liên quan.",
+        "Có thể bắt đầu từ IT Support nếu có nền tảng mạng, hệ điều hành và tinh thần học hệ thống tốt."
+      ],
+      "day": [
+        "Sáng kiểm tra cảnh báo hệ thống, trạng thái máy chủ và yêu cầu hỗ trợ mới.",
+        "Trong ngày xử lý tài khoản, phân quyền, lỗi hệ thống, sao lưu và cập nhật dịch vụ.",
+        "Cuối ngày ghi nhận sự cố, cập nhật tài liệu cấu hình và kiểm tra các tác vụ bảo trì."
+      ],
+      "next": "Muốn phát triển cần học sâu Windows Server, Linux, ảo hóa, mạng, sao lưu, giám sát và bảo mật hệ thống."
+    },
+    {
+      "key": "quan-tri-mang",
+      "title": "Quản trị mạng",
+      "short": "Quản lý mạng nội bộ, thiết bị mạng, kết nối internet, VPN, tường lửa và bảo mật kết nối.",
+      "subtitle": "Phù hợp người thích mạng, thiết bị, kết nối và xử lý sự cố hạ tầng.",
+      "role": "Đảm bảo hệ thống mạng trong doanh nghiệp hoạt động ổn định, an toàn, có phân vùng hợp lý và đáp ứng nhu cầu kết nối của người dùng, máy chủ và chi nhánh.",
+      "responsibilities": [
+        "Quản lý thiết bị mạng, đường truyền, tường lửa và kết nối chi nhánh.",
+        "Đảm bảo mạng ổn định, an toàn và có khả năng mở rộng.",
+        "Xử lý sự cố mất mạng, chậm mạng, lỗi VPN hoặc lỗi kết nối hệ thống."
+      ],
+      "tasks": [
+        "Cấu hình switch, router, firewall và Wi-Fi doanh nghiệp.",
+        "Theo dõi đường truyền, băng thông và trạng thái thiết bị mạng.",
+        "Thiết lập VPN, phân vùng mạng và chính sách truy cập.",
+        "Phối hợp với nhà mạng và nhà cung cấp thiết bị khi có sự cố."
+      ],
+      "skills": [
+        "TCP/IP",
+        "VLAN",
+        "Firewall",
+        "VPN",
+        "Giám sát mạng"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành mạng máy tính, công nghệ thông tin, an toàn thông tin hoặc viễn thông.",
+        "Ưu tiên người có chứng chỉ mạng hoặc kinh nghiệm vận hành thiết bị thực tế."
+      ],
+      "day": [
+        "Sáng kiểm tra trạng thái đường truyền, thiết bị mạng và cảnh báo kết nối.",
+        "Trong ngày xử lý lỗi mạng, cấu hình thiết bị, kiểm tra truy cập và hỗ trợ người dùng.",
+        "Cuối ngày cập nhật sơ đồ mạng, tài liệu cấu hình và báo cáo sự cố nếu có."
+      ],
+      "next": "Có thể phát triển lên kỹ sư hạ tầng IT, kỹ sư mạng cấp cao, an ninh mạng hoặc Cloud Network Engineer."
+    },
+    {
+      "key": "ky-su-ha-tang-it",
+      "title": "Kỹ sư hạ tầng IT",
+      "short": "Thiết kế, triển khai và vận hành hạ tầng máy chủ, mạng, lưu trữ, sao lưu, giám sát và bảo mật cơ bản.",
+      "subtitle": "Vai trò tổng hợp giữa hệ thống, mạng, máy chủ và vận hành.",
+      "role": "Đảm bảo hạ tầng CNTT của doanh nghiệp đủ ổn định, bảo mật, có khả năng mở rộng và phục vụ các hệ thống vận hành quan trọng.",
+      "responsibilities": [
+        "Triển khai và vận hành hạ tầng máy chủ, mạng, lưu trữ và sao lưu.",
+        "Đảm bảo hệ thống có giám sát, cảnh báo và quy trình xử lý sự cố.",
+        "Phối hợp với phần mềm, dữ liệu, bảo mật và nhà cung cấp để duy trì hạ tầng."
+      ],
+      "tasks": [
+        "Cài đặt, cấu hình và bảo trì máy chủ.",
+        "Thiết lập giám sát hệ thống, cảnh báo và báo cáo vận hành.",
+        "Quản lý tài nguyên hạ tầng, lưu trữ, sao lưu và phục hồi.",
+        "Tham gia triển khai hệ thống mới, nâng cấp thiết bị hoặc chuyển đổi hạ tầng."
+      ],
+      "skills": [
+        "Máy chủ",
+        "Ảo hóa",
+        "Mạng",
+        "Sao lưu và phục hồi",
+        "Giám sát hạ tầng"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng công nghệ thông tin, mạng máy tính, hệ thống thông tin hoặc ngành kỹ thuật liên quan.",
+        "Phù hợp người đã có kinh nghiệm quản trị hệ thống hoặc quản trị mạng."
+      ],
+      "day": [
+        "Sáng kiểm tra cảnh báo hạ tầng, dung lượng, hiệu năng và trạng thái dịch vụ.",
+        "Trong ngày xử lý sự cố, triển khai thay đổi, làm việc với nhà cung cấp và cập nhật cấu hình.",
+        "Cuối ngày ghi nhận thay đổi, kiểm tra sao lưu và cập nhật báo cáo vận hành."
+      ],
+      "next": "Muốn đi xa cần học cloud, bảo mật, tự động hóa, giám sát nâng cao, quản lý chi phí hạ tầng và kiến trúc hệ thống."
+    }    
+  ],
+  "skills": [
+    {
+      "name": "Mạng máy tính",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Quản trị máy chủ",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Linux / Windows Server",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Sao lưu và khôi phục dữ liệu",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Bảo mật hệ thống cơ bản",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Điện toán đám mây",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Hệ thống và nền tảng",
+      "items": [
+        {
+          "text": "Windows Server",
+          "url": ""
+        },
+        {
+          "text": "Linux",
+          "url": ""
+        },
+        {
+          "text": "VMware",
+          "url": ""
+        },
+        {
+          "text": "Hyper-V",
+          "url": ""
+        },
+        {
+          "text": "Docker",
+          "url": ""
+        },
+        {
+          "text": "Kubernetes",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Mạng, bảo mật và giám sát",
+      "items": [
+        {
+          "text": "Firewall",
+          "url": ""
+        },
+        {
+          "text": "VPN",
+          "url": ""
+        },
+        {
+          "text": "Zabbix",
+          "url": ""
+        },
+        {
+          "text": "Grafana",
+          "url": ""
+        },
+        {
+          "text": "Nagios",
+          "url": ""
+        },
+        {
+          "text": "Wireshark",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "CCNA",
+          "url": ""
+        },
+        {
+          "text": "CompTIA Network+",
+          "url": ""
+        },
+        {
+          "text": "CompTIA Security+",
+          "url": ""
+        },
+        {
+          "text": "Microsoft Azure Administrator",
+          "url": ""
+        },
+        {
+          "text": "AWS Solutions Architect",
+          "url": ""
+        },
+        {
+          "text": "RHCSA",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Hỗ trợ người dùng và xử lý lỗi phổ biến",
+      "Cao",
+      "AI có thể hỗ trợ tra cứu lỗi, gợi ý cách xử lý, tạo hướng dẫn người dùng và viết tài liệu hỗ trợ nhanh hơn."
+    ],
+    [
+      "Viết script tự động hóa tác vụ đơn giản",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ viết script kiểm tra hệ thống, xử lý log, tạo tài khoản hoặc tự động hóa tác vụ lặp lại, nhưng vẫn cần người kiểm tra kỹ trước khi chạy trên hệ thống thật."
+    ],
+    [
+      "Giám sát và phân tích cảnh báo hệ thống",
+      "Trung bình",
+      "AI có thể hỗ trợ phát hiện bất thường và gợi ý nguyên nhân, nhưng quyết định xử lý vẫn cần người hiểu bối cảnh hệ thống và mức độ rủi ro."
+    ],
+    [
+      "Thiết kế hạ tầng và quản trị rủi ro",
+      "Thấp – trung bình",
+      "AI có thể gợi ý phương án, nhưng thiết kế hạ tầng cần hiểu ngân sách, bảo mật, dữ liệu, yêu cầu kinh doanh và khả năng vận hành thực tế."
+    ],
+    [
+      "Xử lý sự cố nghiêm trọng",
+      "Thấp",
+      "Sự cố lớn thường liên quan nhiều hệ thống, nhiều bên và quyết định ưu tiên khôi phục dịch vụ, nên vẫn cần kỹ sư có kinh nghiệm chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ xử lý sự cố thủ công mà phải biết tự động hóa tác vụ lặp lại bằng script và công cụ quản trị.",
+      "Học cloud, bảo mật, giám sát, sao lưu, khôi phục sau thảm họa và quản trị hạ tầng lai.",
+      "Biết dùng AI để tra cứu lỗi, tạo tài liệu, viết script và phân tích log, nhưng phải kiểm tra kỹ trước khi áp dụng.",
+      "Phát triển tư duy hệ thống, quản trị rủi ro và phòng ngừa sự cố thay vì chỉ chữa cháy.",
+      "Rèn tiếng Anh kỹ thuật để đọc tài liệu, xử lý lỗi với nhà cung cấp và làm việc trong môi trường FDI.",
+      "Nâng cấp từ hỗ trợ người dùng sang quản trị hạ tầng, bảo mật, cloud và vận hành quy mô lớn."
+    ]
+  },
+  "forecast": [
+    [
+      "Hạ tầng IT truyền thống sẽ chuyển mạnh sang cloud và mô hình lai",
+      "Doanh nghiệp vẫn cần người quản trị hệ thống nội bộ, nhưng ngày càng yêu cầu thêm kỹ năng cloud, bảo mật, tự động hóa và quản lý chi phí."
+    ],
+    [
+      "Công việc hỗ trợ IT đơn giản sẽ bị tự động hóa nhiều hơn",
+      "Các lỗi phổ biến, hướng dẫn người dùng, kiểm tra ban đầu và tài liệu hỗ trợ sẽ được chatbot, AI và hệ thống tự phục vụ xử lý nhiều hơn."
+    ],
+    [
+      "An toàn thông tin trở thành yêu cầu bắt buộc",
+      "Quản trị hệ thống và hạ tầng IT sẽ ngày càng gắn chặt với phân quyền, giám sát, sao lưu, phục hồi, mã hóa và kiểm soát truy cập."
+    ],
+    [
+      "Nhu cầu tại nhà máy, ngân hàng, bán lẻ và trung tâm dữ liệu vẫn ổn định",
+      "Dù cloud phát triển, nhiều doanh nghiệp vẫn cần đội ngũ vận hành tại chỗ cho mạng, thiết bị, chi nhánh, nhà máy, kho vận và hệ thống quan trọng."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "DevOps",
+      "url": "/nghe-nghiep/devops",
+      "desc": "Phù hợp người đã có nền tảng hệ thống, Linux, mạng, script và muốn chuyển sang tự động hóa triển khai, vận hành ứng dụng và hạ tầng như mã."
+    },
+    {
+      "title": "Cloud Engineer (Kỹ sư điện toán đám mây)",
+      "url": "/nghe-nghiep/cloud-engineer",
+      "desc": "Phù hợp người muốn phát triển từ hạ tầng IT truyền thống sang điện toán đám mây, quản lý tài nguyên cloud, mạng cloud, bảo mật và tối ưu chi phí."
+    },
+    {
+      "title": "An ninh mạng",
+      "url": "/nghe-nghiep/an-ninh-mang",
+      "desc": "Phù hợp người quan tâm đến bảo mật hệ thống, kiểm soát truy cập, giám sát sự cố, phòng chống tấn công và quản trị rủi ro công nghệ."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Trung tâm lớn về công nghệ, ngân hàng, thương mại điện tử, bán lẻ, logistics, khu công nghiệp, trung tâm dữ liệu và doanh nghiệp FDI cần đội ngũ hạ tầng IT ổn định."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều tập đoàn công nghệ, ngân hàng, viễn thông, cơ quan, doanh nghiệp lớn và trung tâm vận hành hệ thống cần quản trị hệ thống, mạng, cloud và bảo mật."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Có hệ sinh thái công nghệ, dịch vụ phần mềm, du lịch, đô thị thông minh và nhu cầu vận hành hệ thống cho doanh nghiệp miền Trung."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Mạnh về cảng biển, logistics, sản xuất, khu công nghiệp và FDI nên có nhu cầu quản trị mạng, hệ thống nhà máy, camera, máy chủ và kết nối chi nhánh."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Tập trung nhiều khu công nghiệp, điện tử, sản xuất và doanh nghiệp FDI, cần kỹ sư hạ tầng IT cho nhà máy, văn phòng, mạng nội bộ và hệ thống vận hành."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Nhu cầu lớn từ sản xuất, logistics, khu công nghiệp, kho vận và hệ thống doanh nghiệp cần hạ tầng IT ổn định."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Nhu cầu tăng trong tài chính, giáo dục, y tế, bán lẻ, logistics, hành chính số và doanh nghiệp địa phương chuyển đổi số."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh khi hệ thống ngừng hoạt động, mất mạng, lỗi máy chủ, lỗi tài khoản hoặc mất dữ liệu.",
+        "Nhiều sự cố cần xử lý ngay vì ảnh hưởng trực tiếp đến hoạt động kinh doanh, nhà máy, bán hàng hoặc dịch vụ khách hàng.",
+        "Một số vị trí phải trực ngoài giờ, trực cuối tuần hoặc xử lý sự cố khẩn cấp.",
+        "Áp lực lớn nhất là vừa khôi phục dịch vụ nhanh, vừa tránh làm mất dữ liệu hoặc tạo rủi ro bảo mật."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Công việc hằng ngày có thể ổn định nếu hệ thống được chuẩn hóa tốt.",
+        "Khi có sự cố nghiêm trọng, bảo trì ngoài giờ, nâng cấp hệ thống hoặc kiểm tra bảo mật, có thể phải làm ngoài giờ.",
+        "Các vị trí trong ngân hàng, trung tâm dữ liệu, nhà máy, thương mại điện tử hoặc hệ thống 24/7 thường có áp lực trực cao hơn.",
+        "Khi lên quản lý, thời gian xử lý kỹ thuật trực tiếp giảm nhưng áp lực trách nhiệm, ngân sách, nhà cung cấp và rủi ro tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu, trực đêm hoặc xử lý sự cố căng thẳng có thể ảnh hưởng đến giấc ngủ và tinh thần.",
+        "Làm việc với thiết bị, tủ mạng, trung tâm dữ liệu hoặc nhà máy có thể cần di chuyển, bê thiết bị và tuân thủ an toàn điện.",
+        "Áp lực sự cố kéo dài dễ gây căng thẳng nếu hệ thống thiếu tài liệu, thiếu sao lưu hoặc phụ thuộc vào một cá nhân.",
+        "Cần duy trì quy trình trực, bàn giao, tài liệu hóa và nghỉ ngơi hợp lý để tránh kiệt sức."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Người dùng thường chỉ nhớ đến IT khi có sự cố, nhưng hệ thống ổn định lại là kết quả của rất nhiều công việc thầm lặng.",
+        "Quản trị hệ thống giỏi không phải chỉ sửa lỗi nhanh mà phải làm cho lỗi ít xảy ra hơn.",
+        "Người không học cloud, bảo mật và tự động hóa dễ bị kẹt ở vai trò hỗ trợ kỹ thuật cơ bản.",
+        "Tài liệu hệ thống, lịch sử thay đổi và quy trình khôi phục quan trọng không kém kỹ năng kỹ thuật."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung sửa lỗi người dùng mà không học sâu hệ thống, mạng, máy chủ và bảo mật.",
+    "Không ghi chép cấu hình, mật khẩu, sơ đồ mạng, lịch sử thay đổi và quy trình xử lý sự cố.",
+    "Không kiểm tra sao lưu và khả năng phục hồi cho đến khi sự cố thật xảy ra.",
+    "Cấp quyền quá rộng, dùng chung tài khoản hoặc quản lý mật khẩu thiếu an toàn.",
+    "Không học Linux, cloud, script và giám sát hệ thống nên khó tăng thu nhập dài hạn.",
+    "Cập nhật hoặc thay đổi hệ thống quan trọng mà không có kế hoạch quay lại trạng thái cũ.",
+    "Phụ thuộc vào kinh nghiệm cá nhân mà không xây quy trình vận hành cho đội nhóm."
+  ],
+  "faq": [
+    [
+      "Quản trị hệ thống & hạ tầng IT có dễ xin việc không?",
+      "Có. Hầu hết doanh nghiệp có hệ thống máy tính, mạng, máy chủ, phần mềm nội bộ hoặc chi nhánh đều cần nhân sự hạ tầng IT. Tuy nhiên, vị trí tốt thường yêu cầu nền tảng mạng, hệ thống, bảo mật, cloud và khả năng xử lý sự cố thực tế."
+    ],
+    [
+      "Nghề này khác IT Support như thế nào?",
+      "IT Support tập trung hỗ trợ người dùng và thiết bị đầu cuối. Quản trị hệ thống & hạ tầng IT đi sâu hơn vào máy chủ, mạng, tài khoản, bảo mật, sao lưu, giám sát, dịch vụ nội bộ và tính ổn định toàn hệ thống."
+    ],
+    [
+      "Người mới nên học gì để vào nghề?",
+      "Nên học mạng máy tính, Windows Server hoặc Linux, tài khoản và phân quyền, DNS, DHCP, VPN, firewall cơ bản, sao lưu dữ liệu, giám sát hệ thống và kỹ năng xử lý sự cố."
+    ],
+    [
+      "Nghề này có cần biết lập trình không?",
+      "Không cần lập trình như lập trình viên phần mềm, nhưng nên biết script cơ bản như PowerShell, Bash hoặc Python để tự động hóa tác vụ, kiểm tra hệ thống và xử lý log."
+    ],
+    [
+      "AI có làm nghề quản trị hệ thống mất việc không?",
+      "AI sẽ hỗ trợ mạnh các phần việc tra cứu lỗi, viết tài liệu, tạo script và phân tích log. Nhưng việc thiết kế hạ tầng, xử lý sự cố nghiêm trọng, bảo mật, khôi phục hệ thống và chịu trách nhiệm vận hành vẫn cần con người."
+    ],
+    [
+      "Muốn chuyển sang DevOps cần học gì?",
+      "Cần học Linux sâu hơn, Git, CI/CD, Docker, Kubernetes, cloud, script, giám sát hệ thống và tư duy hạ tầng như mã."
+    ],
+    [
+      "Muốn chuyển sang Cloud Engineer cần học gì?",
+      "Cần học một nền tảng cloud chính như AWS, Azure hoặc Google Cloud, mạng cloud, phân quyền, máy chủ, lưu trữ, bảo mật, giám sát và tối ưu chi phí."
+    ],
+    [
+      "Nghề này có phù hợp làm việc từ xa không?",
+      "Một phần có thể làm từ xa, đặc biệt với cloud, máy chủ và hệ thống có công cụ quản trị từ xa. Tuy nhiên các việc liên quan thiết bị vật lý, văn phòng, nhà máy, trung tâm dữ liệu hoặc sự cố mạng tại chỗ vẫn cần có mặt trực tiếp."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Công nghệ Bưu chính Viễn thông",
+      "strength": "Mạnh về mạng máy tính, viễn thông, an toàn thông tin, công nghệ thông tin và hạ tầng hệ thống.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Có nền tảng kỹ thuật mạnh về công nghệ thông tin, hệ thống, mạng, an toàn thông tin và kỹ thuật máy tính.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghệ – Đại học Quốc gia Hà Nội",
+      "strength": "Phù hợp người muốn học công nghệ thông tin, hệ thống, mạng, bảo mật và nền tảng kỹ thuật chuyên sâu.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Mạnh về công nghệ thông tin, kỹ thuật máy tính, hệ thống, mạng và tư duy kỹ thuật ứng dụng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn học thực hành công nghệ, tiếng Anh, hệ thống doanh nghiệp, cloud và quy trình làm việc hiện đại.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Quản trị hệ thống & hạ tầng IT là nghề có độ ổn định cao vì mọi doanh nghiệp hiện đại đều cần hệ thống công nghệ vận hành an toàn, liên tục và có khả năng mở rộng. Tuy nhiên, nghề này đang thay đổi nhanh do cloud, AI, tự động hóa và yêu cầu bảo mật ngày càng cao. Người muốn đi xa cần vượt khỏi vai trò hỗ trợ kỹ thuật cơ bản, nâng cấp lên quản trị hệ thống, mạng, máy chủ, bảo mật, cloud, giám sát, sao lưu, khôi phục sau thảm họa, tự động hóa và quản trị rủi ro hạ tầng ở cấp doanh nghiệp."
+}

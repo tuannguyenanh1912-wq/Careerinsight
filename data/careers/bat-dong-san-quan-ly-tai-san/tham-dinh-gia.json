@@ -1,0 +1,665 @@
+{
+  "context": {
+    "field": "Bất động sản – Quản lý tài sản",
+    "fieldUrl": "/linh-vuc/bat-dong-san-quan-ly-tai-san",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Thẩm định giá",
+  "lead": "Nghề thẩm định giá phù hợp với người cẩn thận, khách quan, thích phân tích số liệu, tài sản, thị trường và giá trị. Đây là nghề có vai trò quan trọng trong bất động sản, ngân hàng, đầu tư, tài chính, mua bán sáp nhập, bảo hiểm và xử lý tài sản. Để đi xa, người làm thẩm định giá cần vượt khỏi việc lập báo cáo theo mẫu, phát triển năng lực khảo sát thị trường, phân tích pháp lý tài sản, định giá bất động sản, đọc hiểu tài chính, quản trị rủi ro và giữ vững đạo đức nghề nghiệp.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích phân tích giá trị",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Khách quan",
+        "ci-good"
+      ],
+      [
+        "Áp lực pháp lý và trách nhiệm",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người dễ bị chi phối lợi ích",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic số liệu",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Tính độc lập",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Có tư duy khách quan, không định giá theo cảm tính hoặc áp lực từ khách hàng.",
+      "Giỏi thu thập, kiểm chứng và so sánh dữ liệu thị trường.",
+      "Hiểu pháp lý tài sản, quy hoạch, vị trí, dòng tiền và rủi ro giao dịch.",
+      "Cẩn thận trong báo cáo, chứng cứ, giả định định giá và trách nhiệm nghề nghiệp."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Thẩm định giá"
+    ],
+    [
+      "Tên quốc tế",
+      "Valuation / Appraisal"
+    ],
+    [
+      "Lĩnh vực",
+      "Bất động sản – quản lý tài sản"
+    ],
+    [
+      "Nhóm tính chất",
+      "Phân tích giá trị, tài sản, thị trường, pháp lý"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "26–45"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, khảo sát thực địa, ngân hàng, công ty thẩm định, doanh nghiệp bất động sản"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Ngân hàng, môi giới bất động sản, chủ đầu tư, phòng pháp lý, phòng tín dụng, cơ quan quản lý đất đai, nhà đầu tư, đơn vị tư vấn"
+    ]
+  ],
+  "path": [
+    {
+      "key": "valuation-assistant",
+      "title": "Trợ lý thẩm định giá",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề thẩm định giá, thường hỗ trợ thu thập dữ liệu, khảo sát tài sản, kiểm tra hồ sơ pháp lý và chuẩn bị báo cáo theo hướng dẫn.",
+      "insight": "Đây là giai đoạn học nền tảng. Người mới cần hiểu cách thu thập dữ liệu thị trường, kiểm tra pháp lý tài sản và cách một báo cáo thẩm định giá được hình thành thay vì chỉ nhập thông tin theo mẫu.",
+      "tasks": [
+        "Thu thập thông tin tài sản và dữ liệu so sánh",
+        "Hỗ trợ khảo sát hiện trạng tài sản",
+        "Kiểm tra hồ sơ pháp lý cơ bản",
+        "Nhập dữ liệu và hỗ trợ lập báo cáo thẩm định giá"
+      ],
+      "skills": [
+        "Excel cơ bản",
+        "Tìm kiếm dữ liệu thị trường",
+        "Đọc hồ sơ pháp lý tài sản",
+        "Cẩn thận trong ghi chép"
+      ],
+      "next": [
+        "Hiểu các phương pháp thẩm định giá cơ bản",
+        "Biết khảo sát và mô tả tài sản chính xác",
+        "Biết kiểm tra giấy tờ pháp lý, vị trí, quy hoạch và hiện trạng",
+        "Rèn kỹ năng viết báo cáo rõ ràng, có chứng cứ"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Đọc hiểu thuật ngữ bất động sản, tài sản, báo cáo và email cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Excel tốt, tìm kiếm dữ liệu, đọc bản đồ, đọc hồ sơ tài sản và trình bày báo cáo rõ ràng.",
+        "discipline": "Yêu cầu tính chính xác, lưu nguồn dữ liệu, bảo mật thông tin và tuân thủ quy trình cao."
+      }
+    },
+    {
+      "key": "valuer",
+      "title": "Thẩm định viên",
+      "income": "15–30 triệu/tháng",
+      "desc": "Người trực tiếp thực hiện phân tích, lựa chọn phương pháp định giá, lập báo cáo và giải trình kết quả thẩm định giá cho khách hàng hoặc tổ chức sử dụng báo cáo.",
+      "insight": "Đây là bước chuyển từ hỗ trợ sang chịu trách nhiệm chuyên môn. Thẩm định viên cần hiểu bản chất tài sản, thị trường, pháp lý, phương pháp định giá và rủi ro của từng kết luận giá trị.",
+      "tasks": [
+        "Khảo sát và phân tích tài sản",
+        "Lựa chọn phương pháp thẩm định giá phù hợp",
+        "Lập báo cáo thẩm định giá",
+        "Giải trình cơ sở dữ liệu, giả định và kết quả định giá"
+      ],
+      "skills": [
+        "Phân tích thị trường",
+        "Pháp lý bất động sản",
+        "Phương pháp thẩm định giá",
+        "Viết báo cáo chuyên môn"
+      ],
+      "next": [
+        "Có khả năng xử lý nhiều loại tài sản khác nhau",
+        "Nắm chắc phương pháp so sánh, chi phí và thu nhập",
+        "Rèn kỹ năng bảo vệ kết quả định giá trước khách hàng hoặc ngân hàng",
+        "Cập nhật quy định pháp luật và chuẩn mực nghề nghiệp"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng",
+        "english": "Cần đọc hiểu báo cáo, tài liệu tài sản và trao đổi chuyên môn cơ bản bằng tiếng Anh.",
+        "skills": "Phân tích dữ liệu, định giá bất động sản, mô hình dòng tiền, kiểm tra pháp lý và báo cáo chuyên nghiệp.",
+        "discipline": "Đòi hỏi tính độc lập, nguồn dữ liệu rõ ràng, quy trình kiểm tra chặt chẽ và trách nhiệm nghề nghiệp cao."
+      }
+    },
+    {
+      "key": "senior-valuer",
+      "title": "Thẩm định viên cấp cao",
+      "income": "30–50 triệu/tháng",
+      "desc": "Phụ trách hồ sơ phức tạp hơn, tài sản giá trị lớn, bất động sản thương mại, tài sản bảo đảm, dự án hoặc các báo cáo có yêu cầu giải trình cao.",
+      "insight": "Ở cấp này, năng lực định giá không chỉ nằm ở công thức mà ở khả năng đánh giá rủi ro, kiểm chứng dữ liệu và đưa ra kết luận có thể bảo vệ được trước ngân hàng, nhà đầu tư hoặc cơ quan liên quan.",
+      "tasks": [
+        "Thẩm định tài sản có giá trị lớn hoặc cấu trúc phức tạp",
+        "Rà soát dữ liệu thị trường và giả định định giá",
+        "Hướng dẫn trợ lý và thẩm định viên mới",
+        "Giải trình hồ sơ với khách hàng, ngân hàng hoặc bộ phận kiểm soát"
+      ],
+      "skills": [
+        "Định giá bất động sản nâng cao",
+        "Phân tích rủi ro pháp lý",
+        "Mô hình dòng tiền",
+        "Kiểm soát chất lượng báo cáo"
+      ],
+      "next": [
+        "Có năng lực kiểm tra và phê duyệt hồ sơ chuyên môn",
+        "Hiểu tài sản thương mại, dự án, tài sản bảo đảm và tài sản đặc thù",
+        "Rèn kỹ năng quản lý nhóm chuyên môn",
+        "Phát triển năng lực làm việc với ngân hàng, nhà đầu tư và khách hàng doanh nghiệp"
+      ],
+      "fdi": {
+        "salary": "45–75 triệu/tháng",
+        "english": "Cần tiếng Anh khá để đọc báo cáo, hợp đồng, hồ sơ tài sản và làm việc với khách hàng hoặc tổ chức nước ngoài.",
+        "skills": "Định giá theo dòng tiền, phân tích dự án, kiểm soát chất lượng báo cáo, quản trị rủi ro và trình bày chuyên môn.",
+        "discipline": "Áp lực cao về độ chính xác, tính độc lập, trách nhiệm chữ ký và khả năng giải trình kết quả."
+      }
+    },
+    {
+      "key": "valuation-manager",
+      "title": "Trưởng phòng thẩm định giá",
+      "income": "45–80 triệu/tháng",
+      "desc": "Vị trí quản lý phòng chuyên môn, chịu trách nhiệm phân công hồ sơ, kiểm soát chất lượng báo cáo, đào tạo đội ngũ và quản lý rủi ro nghề nghiệp.",
+      "insight": "Trưởng phòng thẩm định giá không chỉ giỏi chuyên môn mà còn phải xây dựng quy trình, kiểm soát chất lượng, bảo vệ tính độc lập và quản lý áp lực từ khách hàng, ngân hàng hoặc hoạt động kinh doanh.",
+      "tasks": [
+        "Quản lý đội ngũ thẩm định viên",
+        "Rà soát và kiểm soát chất lượng báo cáo",
+        "Phân công hồ sơ, theo dõi tiến độ và xử lý hồ sơ khó",
+        "Làm việc với khách hàng lớn, ngân hàng và ban lãnh đạo"
+      ],
+      "skills": [
+        "Quản lý chuyên môn",
+        "Kiểm soát chất lượng",
+        "Quản trị rủi ro nghề nghiệp",
+        "Lãnh đạo đội nhóm"
+      ],
+      "next": [
+        "Xây dựng hệ thống kiểm soát chất lượng báo cáo",
+        "Quản lý danh mục khách hàng và hồ sơ lớn",
+        "Phát triển năng lực chiến lược, vận hành và doanh thu phòng thẩm định",
+        "Rèn kỹ năng xử lý tranh chấp, khiếu nại và kiểm tra sau định giá"
+      ],
+      "fdi": {
+        "salary": "70–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để quản lý báo cáo, trao đổi với đối tác quốc tế và trình bày kết quả định giá.",
+        "skills": "Quản trị phòng chuyên môn, kiểm soát rủi ro, đào tạo đội ngũ, quản lý khách hàng và tiêu chuẩn báo cáo.",
+        "discipline": "Yêu cầu minh bạch, độc lập, chuẩn hóa quy trình và chịu trách nhiệm cao về chất lượng đầu ra."
+      }
+    },
+    {
+      "key": "valuation-director",
+      "title": "Giám đốc thẩm định",
+      "income": "80–200+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong lĩnh vực thẩm định giá, chịu trách nhiệm chiến lược chuyên môn, chất lượng báo cáo, quản trị rủi ro, khách hàng lớn và uy tín của đơn vị thẩm định.",
+      "insight": "Ở cấp giám đốc thẩm định, năng lực chuyên môn là nền tảng. Điều quan trọng hơn là quản trị rủi ro, uy tín nghề nghiệp, hệ thống kiểm soát, quan hệ khách hàng và trách nhiệm pháp lý của tổ chức.",
+      "tasks": [
+        "Xây dựng chiến lược dịch vụ thẩm định giá",
+        "Quản lý chất lượng và rủi ro chuyên môn toàn bộ phòng hoặc công ty",
+        "Làm việc với khách hàng lớn, ngân hàng, nhà đầu tư và cơ quan liên quan",
+        "Phát triển đội ngũ, tiêu chuẩn báo cáo và hệ thống kiểm soát nội bộ"
+      ],
+      "skills": [
+        "Chiến lược chuyên môn",
+        "Quản trị rủi ro",
+        "Lãnh đạo cấp cao",
+        "Quan hệ khách hàng và uy tín nghề nghiệp"
+      ],
+      "next": [
+        "Điều hành công ty thẩm định giá",
+        "Tư vấn đầu tư và tài sản cấp cao",
+        "Tham gia hội đồng định giá, quản trị rủi ro hoặc đầu tư",
+        "Mở rộng sang quản lý tài sản, đầu tư bất động sản hoặc tài chính doanh nghiệp"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô tổ chức",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, quỹ đầu tư, ngân hàng quốc tế và đối tác nước ngoài.",
+        "skills": "Chiến lược thẩm định, quản trị chất lượng, quản trị rủi ro, phát triển khách hàng, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao về uy tín, tính độc lập, trách nhiệm pháp lý, chất lượng báo cáo và rủi ro tổ chức."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "tro-ly-tham-dinh-gia",
+      "title": "Trợ lý thẩm định giá",
+      "short": "Hỗ trợ thu thập dữ liệu, khảo sát tài sản, kiểm tra hồ sơ và chuẩn bị báo cáo thẩm định.",
+      "subtitle": "Phù hợp người mới bắt đầu, cần học nền tảng thị trường, pháp lý và phương pháp định giá.",
+      "role": "Hỗ trợ thẩm định viên trong quá trình khảo sát, thu thập dữ liệu, xử lý hồ sơ và lập báo cáo.",
+      "responsibilities": [
+        "Đảm bảo dữ liệu tài sản được thu thập đầy đủ.",
+        "Hỗ trợ kiểm tra giấy tờ, hiện trạng và thông tin thị trường.",
+        "Chuẩn bị tài liệu, hình ảnh, bảng dữ liệu và bản nháp báo cáo."
+      ],
+      "tasks": [
+        "Tìm kiếm tài sản so sánh trên thị trường.",
+        "Hỗ trợ đi khảo sát thực địa.",
+        "Nhập dữ liệu vào bảng phân tích.",
+        "Sắp xếp hồ sơ pháp lý, hình ảnh và chứng cứ định giá."
+      ],
+      "skills": [
+        "Excel cơ bản",
+        "Tìm kiếm thông tin",
+        "Ghi chép cẩn thận",
+        "Đọc hồ sơ tài sản"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành thẩm định giá, bất động sản, tài chính, ngân hàng, kinh tế, quản lý đất đai hoặc ngành liên quan.",
+        "Người trái ngành có thể bắt đầu nếu chịu học pháp lý tài sản, thị trường và phương pháp định giá."
+      ],
+      "day": [
+        "Sáng kiểm tra danh sách hồ sơ, tài sản cần khảo sát và dữ liệu cần bổ sung.",
+        "Trong ngày tìm thông tin thị trường, hỗ trợ khảo sát hoặc xử lý hồ sơ.",
+        "Cuối ngày cập nhật bảng dữ liệu, hình ảnh, chứng cứ và tiến độ báo cáo."
+      ],
+      "next": "Muốn lên thẩm định viên cần hiểu phương pháp định giá, pháp lý tài sản, khảo sát thực địa và cách lập báo cáo có cơ sở."
+    },
+    {
+      "key": "tham-dinh-vien",
+      "title": "Thẩm định viên",
+      "short": "Khảo sát, phân tích tài sản, lựa chọn phương pháp định giá và lập báo cáo thẩm định giá.",
+      "subtitle": "Vai trò chuyên môn chính trong nghề thẩm định giá.",
+      "role": "Chịu trách nhiệm phân tích dữ liệu, đánh giá giá trị tài sản và lập báo cáo thẩm định giá theo quy định, tiêu chuẩn và mục đích sử dụng.",
+      "responsibilities": [
+        "Đưa ra kết luận giá trị có cơ sở và có thể giải trình.",
+        "Đảm bảo báo cáo tuân thủ quy định, phương pháp và chứng cứ thị trường.",
+        "Cảnh báo rủi ro về pháp lý, dữ liệu, giả định và điều kiện hạn chế."
+      ],
+      "tasks": [
+        "Khảo sát hiện trạng tài sản.",
+        "Thu thập và kiểm chứng dữ liệu so sánh.",
+        "Áp dụng phương pháp thẩm định giá phù hợp.",
+        "Lập, rà soát và giải trình báo cáo."
+      ],
+      "skills": [
+        "Phân tích thị trường",
+        "Phương pháp thẩm định giá",
+        "Pháp lý bất động sản",
+        "Viết báo cáo"
+      ],
+      "degree": [
+        "Đại học ngành thẩm định giá, tài chính, ngân hàng, bất động sản, kinh tế, quản lý đất đai hoặc ngành liên quan.",
+        "Cần đáp ứng điều kiện hành nghề và chứng chỉ theo quy định nếu ký báo cáo thẩm định giá."
+      ],
+      "day": [
+        "Sáng rà soát hồ sơ, mục đích định giá và dữ liệu cần kiểm chứng.",
+        "Trong ngày khảo sát, phân tích tài sản, làm việc với khách hàng hoặc xử lý báo cáo.",
+        "Cuối ngày kiểm tra giả định, nguồn dữ liệu và hoàn thiện kết luận giá trị."
+      ],
+      "next": "Muốn lên cấp cao cần xử lý được hồ sơ phức tạp, tài sản giá trị lớn, mô hình dòng tiền và báo cáo có yêu cầu giải trình cao."
+    },
+    {
+      "key": "chuyen-vien-dinh-gia-bat-dong-san",
+      "title": "Chuyên viên định giá bất động sản",
+      "short": "Tập trung phân tích giá trị đất, nhà ở, dự án, tài sản thương mại và tài sản bảo đảm.",
+      "subtitle": "Quan trọng trong ngân hàng, đầu tư, bất động sản và quản lý tài sản.",
+      "role": "Định giá bất động sản phục vụ vay vốn, mua bán, đầu tư, góp vốn, xử lý tài sản, báo cáo tài chính hoặc quản trị danh mục tài sản.",
+      "responsibilities": [
+        "Đánh giá đúng đặc điểm vị trí, pháp lý, quy hoạch, hiện trạng và khả năng khai thác.",
+        "Phân tích dữ liệu giao dịch, chào bán, cho thuê và dòng tiền.",
+        "Hỗ trợ ngân hàng, nhà đầu tư hoặc doanh nghiệp ra quyết định dựa trên giá trị tài sản."
+      ],
+      "tasks": [
+        "Khảo sát vị trí và hiện trạng bất động sản.",
+        "Kiểm tra pháp lý, quy hoạch và hạn chế sử dụng tài sản.",
+        "So sánh dữ liệu thị trường và phân tích giá trị.",
+        "Lập báo cáo định giá bất động sản."
+      ],
+      "skills": [
+        "Pháp lý bất động sản",
+        "Phân tích vị trí",
+        "Dữ liệu thị trường",
+        "Định giá theo dòng tiền"
+      ],
+      "degree": [
+        "Đại học bất động sản, thẩm định giá, tài chính, ngân hàng, quản lý đất đai, kinh tế hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm thị trường bất động sản, tín dụng, đầu tư hoặc môi giới chuyên nghiệp."
+      ],
+      "day": [
+        "Sáng kiểm tra hồ sơ pháp lý, vị trí và dữ liệu bất động sản cần định giá.",
+        "Trong ngày khảo sát thực địa, gọi kiểm chứng dữ liệu thị trường và phân tích phương án giá.",
+        "Cuối ngày hoàn thiện bảng so sánh, giả định định giá và báo cáo."
+      ],
+      "next": "Có thể phát triển thành thẩm định viên cấp cao, chuyên gia định giá tài sản bảo đảm, quản lý tài sản hoặc đầu tư bất động sản."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Phân tích dữ liệu thị trường",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Pháp lý bất động sản",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Phương pháp thẩm định giá",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Excel",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Viết báo cáo và giải trình",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Google Maps",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý hồ sơ thẩm định",
+          "url": ""
+        },
+        {
+          "text": "Công cụ tra cứu quy hoạch",
+          "url": ""
+        },
+        {
+          "text": "Cơ sở dữ liệu giao dịch bất động sản",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Thẻ thẩm định viên về giá",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ đào tạo nghiệp vụ thẩm định giá",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ môi giới bất động sản",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ phân tích tài chính",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành bất động sản",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dòng tiền",
+          "url": ""
+        },
+        {
+          "text": "Hiểu tín dụng ngân hàng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Thu thập dữ liệu thị trường ban đầu",
+      "Cao",
+      "AI có thể hỗ trợ tìm kiếm, tổng hợp, phân loại dữ liệu chào bán, giao dịch và thông tin khu vực, nhưng vẫn cần người kiểm chứng nguồn."
+    ],
+    [
+      "Lập bảng so sánh và báo cáo mẫu",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ tạo bảng, tóm tắt dữ liệu, kiểm tra lỗi và viết bản nháp báo cáo, nhưng không thay thế trách nhiệm chuyên môn."
+    ],
+    [
+      "Phân tích giá trị tài sản",
+      "Trung bình",
+      "AI có thể hỗ trợ mô hình hóa dữ liệu, nhưng giá trị tài sản phụ thuộc vào pháp lý, vị trí, quy hoạch, thanh khoản và bối cảnh thị trường."
+    ],
+    [
+      "Kết luận giá trị và chịu trách nhiệm báo cáo",
+      "Thấp",
+      "Kết luận thẩm định giá cần người có chuyên môn, đạo đức nghề nghiệp, khả năng giải trình và chịu trách nhiệm pháp lý."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách sử dụng dữ liệu thị trường, bản đồ số, công cụ tra cứu quy hoạch và bảng phân tích thay vì chỉ làm báo cáo theo mẫu.",
+      "Hiểu sâu pháp lý tài sản, quy hoạch, dòng tiền, thanh khoản và rủi ro giao dịch.",
+      "Biết kiểm chứng nguồn dữ liệu, phát hiện dữ liệu ảo, giá chào không thực và giao dịch bất thường.",
+      "Nâng cấp kỹ năng phân tích tài chính, mô hình dòng tiền và định giá bất động sản thương mại.",
+      "Giữ vững tính độc lập, đạo đức nghề nghiệp và khả năng giải trình kết quả trước khách hàng, ngân hàng hoặc cơ quan liên quan."
+    ]
+  },
+  "forecast": [
+    [
+      "Dữ liệu thị trường ngày càng quan trọng",
+      "Người làm thẩm định giá sẽ cần biết khai thác, làm sạch, kiểm chứng và phân tích dữ liệu thay vì chỉ dựa vào kinh nghiệm cá nhân."
+    ],
+    [
+      "Báo cáo mẫu sẽ được tự động hóa nhiều hơn",
+      "Các phần việc lặp lại như nhập dữ liệu, trình bày bảng so sánh và soạn thảo bản nháp có thể được phần mềm và AI hỗ trợ mạnh."
+    ],
+    [
+      "Chuyên môn pháp lý và trách nhiệm nghề nghiệp vẫn là lợi thế lớn",
+      "Những hồ sơ có rủi ro pháp lý, tài sản phức tạp, dự án, tài sản bảo đảm hoặc tranh chấp vẫn cần thẩm định viên có kinh nghiệm."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Đầu tư tài chính",
+      "url": "/nghe-nghiep/dau-tu-tai-chinh",
+      "desc": "Phù hợp người muốn mở rộng từ định giá tài sản sang phân tích lợi suất, rủi ro, dòng tiền và danh mục đầu tư."
+    },
+    {
+      "title": "Chứng khoán",
+      "url": "/nghe-nghiep/chung-khoan",
+      "desc": "Phù hợp người mạnh về phân tích giá trị, báo cáo tài chính, dữ liệu thị trường và định giá doanh nghiệp."
+    },
+    {
+      "title": "Ngân hàng thương mại",
+      "url": "/nghe-nghiep/ngan-hang-thuong-mai",
+      "desc": "Gần với thẩm định giá ở mảng tài sản bảo đảm, tín dụng, rủi ro và quản lý hồ sơ khách hàng."
+    },
+    {
+      "title": "Đầu tư & phát triển dự án bất động sản",
+      "url": "/nghe-nghiep/dau-tu-phat-trien-du-an-bat-dong-san",
+      "desc": "Hướng tốt cho người muốn chuyển từ định giá tài sản sang phân tích hiệu quả dự án, quỹ đất, pháp lý và chiến lược phát triển."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhu cầu lớn từ ngân hàng, công ty thẩm định giá, bất động sản, tài sản bảo đảm, mua bán sáp nhập và xử lý nợ."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều ngân hàng, tổ chức tài chính, công ty thẩm định, cơ quan quản lý, chủ đầu tư và doanh nghiệp bất động sản."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có nhu cầu trong bất động sản du lịch, nhà ở, khách sạn, tài sản bảo đảm và phát triển đô thị."
+    ],
+    [
+      "Bình Dương mới",
+      "Cao",
+      "Nhiều tài sản công nghiệp, nhà xưởng, đất khu công nghiệp, logistics và bất động sản vùng ven."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Nhu cầu tăng từ hạ tầng, sân bay, khu công nghiệp, đô thị mới, đất đai và tài sản bảo đảm."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ deadline báo cáo, yêu cầu của ngân hàng, khách hàng và trách nhiệm pháp lý của kết luận giá trị.",
+        "Dữ liệu thị trường không đầy đủ hoặc thiếu minh bạch có thể làm việc định giá khó hơn.",
+        "Một sai sót về pháp lý, diện tích, quy hoạch, giả định hoặc dữ liệu so sánh có thể ảnh hưởng lớn đến kết quả."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Công việc thường ổn định hơn môi giới hoặc thi công, nhưng vẫn có giai đoạn bận khi hồ sơ nhiều.",
+        "Thẩm định viên bất động sản có thể phải đi khảo sát ngoài giờ hoặc di chuyển nhiều theo địa bàn.",
+        "Khi lên quản lý, thời gian linh hoạt hơn nhưng trách nhiệm về chất lượng báo cáo và khách hàng tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính nhiều dễ gây mỏi mắt, đau lưng và căng thẳng tinh thần.",
+        "Khảo sát thực địa có thể gặp nắng nóng, di chuyển xa hoặc điều kiện hiện trường không thuận lợi.",
+        "Áp lực trách nhiệm và tính độc lập nghề nghiệp có thể gây stress nếu quy trình kiểm soát không tốt."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Thẩm định giá không phải là đoán giá mà là kết luận có cơ sở, có chứng cứ và có trách nhiệm.",
+        "Người dễ bị ảnh hưởng bởi áp lực khách hàng rất khó đi xa trong nghề này.",
+        "Dữ liệu chào bán trên thị trường không phải lúc nào cũng phản ánh giá trị thực, nên kỹ năng kiểm chứng cực kỳ quan trọng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Dùng dữ liệu thị trường không kiểm chứng hoặc chỉ dựa vào tin rao.",
+    "Không kiểm tra kỹ pháp lý tài sản, quy hoạch, diện tích, mục đích sử dụng và hạn chế giao dịch.",
+    "Lập báo cáo theo mẫu nhưng không hiểu bản chất phương pháp định giá.",
+    "Đưa ra kết luận giá trị theo áp lực khách hàng thay vì cơ sở khách quan.",
+    "Không lưu nguồn dữ liệu, giả định, hình ảnh khảo sát và căn cứ giải trình."
+  ],
+  "faq": [
+    [
+      "Nghề thẩm định giá có dễ xin việc không?",
+      "Có. Nhu cầu đến từ ngân hàng, công ty thẩm định giá, bất động sản, tài chính, bảo hiểm, xử lý tài sản và đầu tư. Tuy nhiên, vị trí tốt thường yêu cầu hiểu pháp lý, thị trường, phương pháp định giá và khả năng viết báo cáo."
+    ],
+    [
+      "Thẩm định giá có giống môi giới bất động sản không?",
+      "Không. Môi giới tập trung kết nối giao dịch và bán hàng. Thẩm định giá tập trung xác định giá trị tài sản một cách có cơ sở, khách quan và phục vụ mục đích như vay vốn, mua bán, đầu tư, báo cáo tài chính hoặc xử lý tài sản."
+    ],
+    [
+      "Người mới nên học gì để làm thẩm định giá?",
+      "Nên học phương pháp thẩm định giá, pháp lý bất động sản, phân tích thị trường, Excel, đọc bản đồ, kiểm tra quy hoạch, viết báo cáo và kỹ năng khảo sát thực địa."
+    ],
+    [
+      "AI có thay thế thẩm định viên không?",
+      "AI có thể hỗ trợ thu thập dữ liệu, lập bảng so sánh và soạn báo cáo mẫu. Nhưng kết luận giá trị, kiểm tra pháp lý, đánh giá rủi ro, tính độc lập và trách nhiệm nghề nghiệp vẫn cần con người."
+    ],
+    [
+      "Mất bao lâu để lên trưởng phòng thẩm định giá?",
+      "Thông thường cần khoảng 6–10 năm, tùy năng lực chuyên môn, chứng chỉ, số lượng hồ sơ đã xử lý, khả năng quản lý đội nhóm và uy tín nghề nghiệp."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Tài chính – Marketing",
+      "strength": "Có nền tảng phù hợp về thẩm định giá, tài chính, bất động sản và kinh tế.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Tài chính",
+      "strength": "Phù hợp người muốn theo thẩm định giá, tài chính, ngân hàng, kế toán và quản lý tài sản.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về tài chính, bất động sản, kinh tế, phân tích dữ liệu và quản trị kinh doanh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về kinh tế, tài chính, bất động sản, ngân hàng và quản lý tài sản.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Thẩm định giá là nghề ổn định, có vai trò quan trọng trong bất động sản, tài chính, ngân hàng và quản lý tài sản. Đây là nghề phù hợp với người cẩn thận, khách quan, thích phân tích giá trị và chịu được trách nhiệm chuyên môn. Để đi xa, người làm thẩm định giá cần phát triển năng lực pháp lý, dữ liệu thị trường, phương pháp định giá, phân tích tài chính, đạo đức nghề nghiệp và khả năng giải trình báo cáo."
+}

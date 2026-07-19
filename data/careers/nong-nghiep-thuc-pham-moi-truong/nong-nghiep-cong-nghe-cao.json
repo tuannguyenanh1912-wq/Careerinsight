@@ -1,0 +1,678 @@
+{
+  "context": {
+    "field": "Nông nghiệp – Thực phẩm – Môi trường",
+    "fieldUrl": "/linh-vuc/nong-nghiep-thuc-pham-moi-truong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Nông nghiệp công nghệ cao",
+  "lead": "Nông nghiệp công nghệ cao phù hợp với người yêu nông nghiệp nhưng muốn làm việc theo hướng hiện đại, có dữ liệu, quy trình, thiết bị và tiêu chuẩn chất lượng rõ ràng. Đây là nghề kết hợp kiến thức cây trồng, vật nuôi, nhà kính, thủy canh, tưới tự động, cảm biến, dữ liệu sản xuất, kiểm soát môi trường và quản lý vận hành nông trại. Để đi xa, người làm nghề cần vượt khỏi kinh nghiệm canh tác truyền thống, phát triển năng lực vận hành hệ thống, quản lý năng suất, kiểm soát chất lượng, an toàn thực phẩm, chi phí và chuỗi cung ứng nông sản.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Yêu nông nghiệp",
+        "ci-good"
+      ],
+      [
+        "Thích công nghệ ứng dụng",
+        "ci-good"
+      ],
+      [
+        "Chịu được môi trường trang trại",
+        "ci-good"
+      ],
+      [
+        "Cần kiên nhẫn với chu kỳ cây trồng",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người chỉ thích văn phòng",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình"
+      ],
+      [
+        "Tư duy kỹ thuật",
+        "Cao"
+      ],
+      [
+        "Logic dữ liệu",
+        "Cao"
+      ],
+      [
+        "Sáng tạo ứng dụng",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu sinh lý cây trồng, điều kiện đất, nước, dinh dưỡng, ánh sáng và vi khí hậu.",
+      "Biết vận hành nhà kính, hệ thống tưới, cảm biến, phần mềm quản lý nông trại và quy trình sản xuất.",
+      "Có tư duy ghi chép dữ liệu, so sánh năng suất, phát hiện bất thường và cải tiến quy trình.",
+      "Chịu được môi trường làm việc thực địa, thời tiết, dịch bệnh, mùa vụ và áp lực sản lượng."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Nông nghiệp công nghệ cao"
+    ],
+    [
+      "Tên quốc tế",
+      "High-tech Agriculture / Smart Farming"
+    ],
+    [
+      "Lĩnh vực",
+      "Nông nghiệp – thực phẩm – môi trường"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật nông nghiệp, vận hành trang trại, dữ liệu sản xuất"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–42"
+    ],
+    [
+      "Môi trường",
+      "Trang trại, nhà kính, khu nông nghiệp công nghệ cao, phòng kỹ thuật, vùng sản xuất"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Nông trại, hợp tác xã, doanh nghiệp giống, vật tư nông nghiệp, nhà cung cấp thiết bị, cơ quan kiểm định, đơn vị chứng nhận, nhà máy chế biến, chuỗi bán lẻ"
+    ]
+  ],
+  "path": [
+    {
+      "key": "agriculture-engineer",
+      "title": "Kỹ sư nông nghiệp",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nông nghiệp công nghệ cao, thường tham gia theo dõi cây trồng, vật nuôi, môi trường canh tác, tưới tiêu, dinh dưỡng và ghi nhận dữ liệu sản xuất.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên hiểu quy trình sản xuất thực tế, sinh lý cây trồng, tiêu chuẩn an toàn và cách ghi chép dữ liệu thay vì chỉ biết lý thuyết nông học.",
+      "tasks": [
+        "Theo dõi sinh trưởng cây trồng hoặc vật nuôi theo từng giai đoạn",
+        "Ghi nhận dữ liệu về nhiệt độ, độ ẩm, ánh sáng, nước, dinh dưỡng và sâu bệnh",
+        "Hỗ trợ vận hành tưới nhỏ giọt, thủy canh, nhà kính hoặc khu sản xuất",
+        "Báo cáo tình trạng sản xuất, rủi ro và đề xuất xử lý cơ bản"
+      ],
+      "skills": [
+        "Kiến thức cây trồng",
+        "Ghi chép dữ liệu sản xuất",
+        "Vận hành thiết bị nông nghiệp cơ bản",
+        "Kỷ luật quy trình"
+      ],
+      "next": [
+        "Nắm chắc quy trình sản xuất của ít nhất một nhóm cây trồng hoặc vật nuôi",
+        "Hiểu tiêu chuẩn VietGAP, GlobalG.A.P hoặc tiêu chuẩn nội bộ của doanh nghiệp",
+        "Biết nhận diện sâu bệnh, thiếu dinh dưỡng và bất thường môi trường",
+        "Rèn kỹ năng báo cáo bằng số liệu thay vì chỉ mô tả cảm tính"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Đọc hiểu tài liệu kỹ thuật, nhãn vật tư, hướng dẫn thiết bị và thuật ngữ nông nghiệp cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Ghi chép chuẩn, tuân thủ quy trình, biết dùng bảng tính, phần mềm quản lý nông trại và thiết bị đo cơ bản.",
+        "discipline": "Yêu cầu cao về vệ sinh, an toàn thực phẩm, truy xuất nguồn gốc, ghi chép dữ liệu và kỷ luật vận hành."
+      }
+    },
+    {
+      "key": "senior-agriculture-engineer",
+      "title": "Kỹ sư cấp cao",
+      "income": "15–28 triệu/tháng",
+      "desc": "Phụ trách sâu hơn về kỹ thuật canh tác, dinh dưỡng, phòng trừ dịch hại, năng suất, chất lượng và cải tiến quy trình tại khu sản xuất.",
+      "insight": "Đây là bước chuyển từ thực hiện quy trình sang tối ưu quy trình. Người làm tốt cần biết phân tích nguyên nhân giảm năng suất, đề xuất thử nghiệm và kiểm soát rủi ro theo mùa vụ.",
+      "tasks": [
+        "Lập kế hoạch chăm sóc, dinh dưỡng và phòng trừ sâu bệnh",
+        "Theo dõi năng suất, tỷ lệ hao hụt, chất lượng và chi phí sản xuất",
+        "Đào tạo công nhân hoặc kỹ thuật viên thực hiện đúng quy trình",
+        "Đề xuất cải tiến quy trình tưới, dinh dưỡng, giống, môi trường hoặc thu hoạch"
+      ],
+      "skills": [
+        "Quản lý mùa vụ",
+        "Phân tích dữ liệu sản xuất",
+        "Kiểm soát sâu bệnh",
+        "Đào tạo đội vận hành"
+      ],
+      "next": [
+        "Biết thiết kế thử nghiệm nhỏ để cải tiến năng suất hoặc chất lượng",
+        "Nắm được chi phí vật tư, nhân công, hao hụt và hiệu quả sản xuất",
+        "Có khả năng hướng dẫn nhóm kỹ thuật viên hoặc công nhân",
+        "Hiểu sâu liên kết giữa sản xuất, sơ chế, bảo quản và tiêu thụ"
+      ],
+      "fdi": {
+        "salary": "22–40 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, tiêu chuẩn chất lượng và có thể trao đổi công việc cơ bản bằng tiếng Anh.",
+        "skills": "Quản lý dữ liệu sản xuất, tiêu chuẩn chất lượng, cảm biến kết nối, tưới tự động, thủy canh hoặc nhà kính.",
+        "discipline": "Yêu cầu báo cáo định kỳ, kiểm soát sai lệch, tuân thủ tiêu chuẩn và phản ứng nhanh khi có rủi ro dịch bệnh."
+      }
+    },
+    {
+      "key": "agriculture-operation-team-leader",
+      "title": "Trưởng nhóm vận hành nông nghiệp",
+      "income": "25–45 triệu/tháng",
+      "desc": "Quản lý nhóm kỹ thuật và công nhân vận hành, chịu trách nhiệm triển khai kế hoạch sản xuất, tiến độ chăm sóc, thu hoạch, chất lượng và an toàn tại khu vực phụ trách.",
+      "insight": "Đây là giai đoạn chuyển từ kỹ thuật cá nhân sang quản lý vận hành. Người làm tốt cần biết phân công nhân sự, kiểm soát quy trình, xử lý xung đột và báo cáo kết quả bằng dữ liệu.",
+      "tasks": [
+        "Lập kế hoạch công việc ngày, tuần và mùa vụ cho nhóm vận hành",
+        "Giám sát công nhân, kỹ thuật viên và quy trình sản xuất",
+        "Kiểm soát vật tư, thiết bị, năng suất, hao hụt và chất lượng đầu ra",
+        "Phối hợp với kho, sơ chế, kiểm soát chất lượng và kinh doanh"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Vận hành trang trại",
+        "Kiểm soát chất lượng",
+        "Lập kế hoạch sản xuất"
+      ],
+      "next": [
+        "Quản lý được nhiều khu sản xuất hoặc nhiều nhóm cùng lúc",
+        "Biết kiểm soát năng suất, chi phí, nhân công và rủi ro mùa vụ",
+        "Có khả năng xây dựng quy trình chuẩn và đào tạo đội ngũ",
+        "Phát triển tư duy quản lý trang trại theo mục tiêu sản lượng và lợi nhuận"
+      ],
+      "fdi": {
+        "salary": "35–60 triệu/tháng",
+        "english": "Cần giao tiếp công việc, đọc báo cáo và trao đổi với chuyên gia nước ngoài ở mức khá nếu làm trong trang trại FDI.",
+        "skills": "Quản lý vận hành, tiêu chuẩn chất lượng, truy xuất nguồn gốc, phần mềm quản lý nông trại, kiểm soát chi phí.",
+        "discipline": "Áp lực cao về sản lượng, chất lượng, an toàn thực phẩm, ghi chép và tuân thủ lịch sản xuất."
+      }
+    },
+    {
+      "key": "farm-manager",
+      "title": "Quản lý trang trại",
+      "income": "35–80 triệu/tháng",
+      "desc": "Chịu trách nhiệm quản lý toàn bộ hoạt động sản xuất của trang trại hoặc khu nông nghiệp công nghệ cao, bao gồm kỹ thuật, nhân sự, vật tư, thiết bị, chất lượng, chi phí và kế hoạch sản lượng.",
+      "insight": "Quản lý trang trại không chỉ giỏi kỹ thuật mà phải hiểu vận hành, tài chính, nhân sự, thị trường đầu ra và rủi ro sinh học. Đây là vị trí quyết định hiệu quả thực tế của mô hình nông nghiệp công nghệ cao.",
+      "tasks": [
+        "Xây dựng kế hoạch sản xuất, lịch mùa vụ, sản lượng và ngân sách",
+        "Quản lý nhân sự, vật tư, thiết bị, nhà kính, tưới tiêu và khu sơ chế",
+        "Kiểm soát năng suất, chất lượng, hao hụt, chi phí và an toàn thực phẩm",
+        "Làm việc với ban lãnh đạo, khách hàng, đơn vị chứng nhận và nhà cung cấp"
+      ],
+      "skills": [
+        "Quản trị trang trại",
+        "Quản lý chi phí sản xuất",
+        "Quản lý nhân sự vận hành",
+        "Ra quyết định dựa trên dữ liệu"
+      ],
+      "next": [
+        "Nắm vững mô hình kinh tế của trang trại",
+        "Có khả năng quản lý nhiều mùa vụ, nhiều khu sản xuất hoặc nhiều sản phẩm",
+        "Biết làm việc với chuỗi tiêu thụ, nhà máy chế biến và khách hàng lớn",
+        "Phát triển năng lực điều hành cấp vùng hoặc cấp doanh nghiệp"
+      ],
+      "fdi": {
+        "salary": "60–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, đọc tài liệu, báo cáo sản xuất và trao đổi với chuyên gia, khách hàng hoặc tập đoàn mẹ.",
+        "skills": "Quản trị vận hành, kiểm soát chi phí, tiêu chuẩn quốc tế, quản lý dữ liệu, quản lý rủi ro và cải tiến liên tục.",
+        "discipline": "Chuẩn mực làm việc cao, áp lực lớn về sản lượng, chất lượng, chi phí, an toàn thực phẩm và hiệu quả đầu tư."
+      }
+    },
+    {
+      "key": "agriculture-operations-director",
+      "title": "Giám đốc vận hành nông nghiệp",
+      "income": "70–200+ triệu/tháng",
+      "desc": "Cấp quản lý cao, phụ trách chiến lược vận hành nông nghiệp, hệ thống trang trại, tiêu chuẩn sản xuất, năng suất, chi phí, nhân sự, công nghệ và hiệu quả toàn chuỗi.",
+      "insight": "Ở cấp giám đốc vận hành, kỹ thuật nông nghiệp chỉ là nền tảng. Điều quan trọng hơn là năng lực xây dựng hệ thống, quản trị nhiều trang trại, tối ưu chi phí, chuẩn hóa chất lượng và kết nối sản xuất với thị trường.",
+      "tasks": [
+        "Xây dựng chiến lược vận hành và mở rộng hệ thống nông trại",
+        "Quản lý sản lượng, chất lượng, chi phí, nhân sự và công nghệ trên nhiều khu sản xuất",
+        "Làm việc với ban lãnh đạo, đối tác, khách hàng lớn, nhà cung cấp và cơ quan quản lý",
+        "Ra quyết định về đầu tư thiết bị, giống, vùng trồng, tiêu chuẩn và mô hình sản xuất"
+      ],
+      "skills": [
+        "Chiến lược vận hành nông nghiệp",
+        "Quản trị đa trang trại",
+        "Tài chính sản xuất",
+        "Lãnh đạo cấp cao"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc khối nông nghiệp",
+        "Điều hành doanh nghiệp nông nghiệp hoặc thực phẩm",
+        "Tư vấn chuyển đổi nông nghiệp công nghệ cao",
+        "Tham gia đầu tư vùng trồng, chuỗi cung ứng hoặc chế biến nông sản"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành, làm việc với tập đoàn, chuyên gia, khách hàng quốc tế và đơn vị chứng nhận.",
+        "skills": "Chiến lược vận hành, quản trị chuỗi giá trị, chuẩn hóa hệ thống, phân tích dữ liệu sản xuất, quản lý rủi ro và lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch dữ liệu, chuẩn hóa quy trình, tốc độ ra quyết định và trách nhiệm toàn diện về hiệu quả vận hành."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-nong-nghiep",
+      "title": "Kỹ sư nông nghiệp",
+      "short": "Theo dõi cây trồng, vật nuôi, môi trường canh tác, dinh dưỡng, sâu bệnh và dữ liệu sản xuất.",
+      "subtitle": "Vị trí nền tảng để bước vào nông nghiệp công nghệ cao.",
+      "role": "Hỗ trợ triển khai quy trình sản xuất, theo dõi sinh trưởng, ghi chép dữ liệu và đề xuất xử lý kỹ thuật tại trang trại.",
+      "responsibilities": [
+        "Đảm bảo cây trồng hoặc vật nuôi được chăm sóc đúng quy trình.",
+        "Ghi nhận dữ liệu sản xuất đầy đủ và chính xác.",
+        "Phát hiện sớm dấu hiệu sâu bệnh, thiếu dinh dưỡng hoặc bất thường môi trường."
+      ],
+      "tasks": [
+        "Kiểm tra tình trạng cây trồng, giá thể, nước tưới và dinh dưỡng.",
+        "Ghi nhận nhiệt độ, độ ẩm, ánh sáng, độ dẫn điện, độ pH và các chỉ số cần theo dõi.",
+        "Hỗ trợ pha dinh dưỡng, tưới tiêu, phòng trừ sâu bệnh và thu hoạch.",
+        "Lập báo cáo kỹ thuật định kỳ cho trưởng nhóm hoặc quản lý trang trại."
+      ],
+      "skills": [
+        "Nông học cơ bản",
+        "Ghi chép dữ liệu",
+        "Nhận diện sâu bệnh",
+        "Tuân thủ quy trình"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành nông học, khoa học cây trồng, bảo vệ thực vật, chăn nuôi, công nghệ sinh học nông nghiệp hoặc ngành liên quan.",
+        "Có thể bắt đầu từ kỹ thuật viên trang trại nếu có kinh nghiệm thực tế và chịu học quy trình."
+      ],
+      "day": [
+        "Sáng kiểm tra tình trạng khu sản xuất, môi trường, tưới tiêu và cây trồng.",
+        "Trong ngày theo dõi sinh trưởng, xử lý kỹ thuật, ghi dữ liệu và phối hợp công nhân.",
+        "Cuối ngày tổng hợp chỉ số, việc phát sinh và báo cáo cho cấp quản lý."
+      ],
+      "next": "Muốn lên kỹ sư cấp cao cần hiểu sâu quy trình sản xuất, tiêu chuẩn chất lượng, dữ liệu năng suất và xử lý rủi ro mùa vụ."
+    },
+    {
+      "key": "ky-su-nha-kinh",
+      "title": "Kỹ sư nhà kính",
+      "short": "Vận hành nhà kính, hệ thống tưới, dinh dưỡng, kiểm soát môi trường và quy trình sản xuất trong điều kiện bán tự động hoặc tự động.",
+      "subtitle": "Phù hợp với mô hình rau, hoa, quả, giống cây và sản xuất nông nghiệp có kiểm soát.",
+      "role": "Quản lý điều kiện vi khí hậu, tưới tiêu, dinh dưỡng, thiết bị và quy trình sản xuất trong nhà kính.",
+      "responsibilities": [
+        "Đảm bảo môi trường nhà kính phù hợp với từng giai đoạn sinh trưởng.",
+        "Kiểm soát hệ thống tưới, dinh dưỡng, thông gió, làm mát và che sáng.",
+        "Giảm rủi ro sâu bệnh, sốc nhiệt, thiếu nước, mất cân bằng dinh dưỡng và hao hụt sản lượng."
+      ],
+      "tasks": [
+        "Theo dõi nhiệt độ, độ ẩm, ánh sáng, độ pH, độ dẫn điện và tình trạng cây.",
+        "Vận hành hệ thống tưới nhỏ giọt, thủy canh, quạt, màng che, làm mát hoặc cảm biến.",
+        "Điều chỉnh lịch tưới, công thức dinh dưỡng và quy trình chăm sóc.",
+        "Phối hợp bảo trì thiết bị, xử lý sự cố và cập nhật dữ liệu sản xuất."
+      ],
+      "skills": [
+        "Vận hành nhà kính",
+        "Tưới tự động",
+        "Dinh dưỡng cây trồng",
+        "Kiểm soát vi khí hậu"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng nông học, khoa học cây trồng, công nghệ nhà kính, kỹ thuật nông nghiệp hoặc ngành liên quan.",
+        "Ưu tiên người biết thủy canh, tưới nhỏ giọt, cảm biến, thiết bị điều khiển và sản xuất rau hoa quả chất lượng cao."
+      ],
+      "day": [
+        "Sáng kiểm tra hệ thống nhà kính, thông số môi trường và lịch tưới.",
+        "Trong ngày theo dõi cây trồng, điều chỉnh thiết bị, kiểm tra dinh dưỡng và xử lý bất thường.",
+        "Cuối ngày lưu dữ liệu, đánh giá rủi ro và chuẩn bị kế hoạch vận hành ngày tiếp theo."
+      ],
+      "next": "Có thể phát triển thành kỹ sư cấp cao, trưởng nhóm vận hành nông nghiệp hoặc chuyên gia nhà kính."
+    },
+    {
+      "key": "ky-su-van-hanh-nong-trai-cong-nghe-cao",
+      "title": "Kỹ sư vận hành nông trại công nghệ cao",
+      "short": "Quản lý hoạt động sản xuất hằng ngày của nông trại có thiết bị, dữ liệu, quy trình và tiêu chuẩn chất lượng rõ ràng.",
+      "subtitle": "Vai trò kết nối giữa kỹ thuật nông nghiệp, công nhân, thiết bị, chất lượng và kế hoạch sản xuất.",
+      "role": "Điều phối vận hành nông trại, đảm bảo kế hoạch sản xuất, nhân sự, vật tư, thiết bị và chất lượng đầu ra được kiểm soát.",
+      "responsibilities": [
+        "Đảm bảo công việc sản xuất diễn ra đúng kế hoạch ngày, tuần và mùa vụ.",
+        "Kiểm soát nhân lực, vật tư, thiết bị, dữ liệu và quy trình thao tác.",
+        "Phối hợp với sơ chế, kho, kiểm soát chất lượng, kinh doanh và ban quản lý."
+      ],
+      "tasks": [
+        "Lập kế hoạch công việc cho từng khu sản xuất.",
+        "Theo dõi tiến độ chăm sóc, thu hoạch, sơ chế và xuất hàng.",
+        "Kiểm tra vật tư, thiết bị, hệ thống tưới, nhà kính và hồ sơ truy xuất.",
+        "Báo cáo sản lượng, hao hụt, chất lượng và sự cố vận hành."
+      ],
+      "skills": [
+        "Quản lý vận hành",
+        "Lập kế hoạch sản xuất",
+        "Kiểm soát chất lượng",
+        "Phối hợp đội nhóm"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành nông nghiệp, quản lý nông trại, công nghệ sinh học, thực phẩm hoặc kỹ thuật liên quan.",
+        "Ưu tiên người có kinh nghiệm trang trại, hiểu quy trình tiêu chuẩn và có khả năng quản lý công nhân."
+      ],
+      "day": [
+        "Sáng họp nhanh kế hoạch sản xuất, nhân lực, vật tư và sản lượng mục tiêu.",
+        "Trong ngày kiểm tra các khu vận hành, xử lý điểm nghẽn và cập nhật dữ liệu.",
+        "Cuối ngày tổng hợp kết quả, hao hụt, vấn đề phát sinh và kế hoạch điều chỉnh."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm vận hành, quản lý trang trại hoặc quản lý chuỗi sản xuất nông nghiệp."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Kiến thức cây trồng và quy trình canh tác",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Vận hành nhà kính, tưới và dinh dưỡng",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Ghi chép và phân tích dữ liệu sản xuất",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm soát chất lượng và an toàn thực phẩm",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý đội vận hành trang trại",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ và thiết bị",
+      "items": [
+        {
+          "text": "Hệ thống tưới nhỏ giọt",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống thủy canh",
+          "url": ""
+        },
+        {
+          "text": "Cảm biến nhiệt độ, độ ẩm, ánh sáng, pH và độ dẫn điện",
+          "url": ""
+        },
+        {
+          "text": "Nhà kính, nhà màng",
+          "url": ""
+        },
+        {
+          "text": "Máy đo đất, nước và dinh dưỡng",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý nông trại",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Tiêu chuẩn và chứng nhận",
+      "items": [
+        {
+          "text": "VietGAP",
+          "url": ""
+        },
+        {
+          "text": "GlobalG.A.P",
+          "url": ""
+        },
+        {
+          "text": "HACCP",
+          "url": ""
+        },
+        {
+          "text": "ISO 22000",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Cảm biến kết nối IoT",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu nông nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kỹ thuật nông nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Truy xuất nguồn gốc",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Theo dõi môi trường và cảnh báo bất thường",
+      "Cao",
+      "Cảm biến, phần mềm và AI có thể theo dõi nhiệt độ, độ ẩm, ánh sáng, nước, dinh dưỡng và cảnh báo sớm khi thông số vượt ngưỡng."
+    ],
+    [
+      "Ghi chép và tổng hợp báo cáo sản xuất",
+      "Cao",
+      "Các phần mềm quản lý nông trại có thể tự động hóa nhiều phần ghi chép, tổng hợp sản lượng, hao hụt, vật tư và lịch công việc."
+    ],
+    [
+      "Nhận diện sâu bệnh qua hình ảnh",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ nhận diện dấu hiệu sâu bệnh, thiếu dinh dưỡng hoặc bất thường qua ảnh, nhưng vẫn cần kỹ sư kiểm tra thực địa."
+    ],
+    [
+      "Ra quyết định mùa vụ, giống, dinh dưỡng và xử lý rủi ro",
+      "Thấp – trung bình",
+      "AI hỗ trợ phân tích dữ liệu và gợi ý, nhưng quyết định cuối cùng vẫn cần người hiểu cây trồng, điều kiện địa phương, thị trường và rủi ro vận hành."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách đọc dữ liệu từ cảm biến, phần mềm quản lý nông trại và báo cáo sản xuất thay vì chỉ dựa vào kinh nghiệm quan sát.",
+      "Nắm chắc kiến thức cây trồng, sâu bệnh, dinh dưỡng và tiêu chuẩn chất lượng để kiểm tra được gợi ý từ công nghệ.",
+      "Biết vận hành nhà kính, tưới tự động, thủy canh, truy xuất nguồn gốc và quy trình an toàn thực phẩm.",
+      "Phát triển kỹ năng quản lý nhân sự, chi phí, sản lượng, hao hụt và chuỗi cung ứng nông sản.",
+      "Học tiếng Anh kỹ thuật ở mức đọc hiểu tài liệu thiết bị, giống, vật tư, tiêu chuẩn và trao đổi với chuyên gia khi cần."
+    ]
+  },
+  "forecast": [
+    [
+      "Nông nghiệp chuyển từ kinh nghiệm sang dữ liệu",
+      "Trang trại hiện đại sẽ ngày càng dùng cảm biến, phần mềm, truy xuất nguồn gốc, tự động hóa tưới tiêu và phân tích dữ liệu để tăng năng suất, giảm hao hụt và kiểm soát chất lượng."
+    ],
+    [
+      "Nhu cầu nhân lực vận hành công nghệ cao tăng",
+      "Các mô hình nhà kính, nhà màng, thủy canh, vùng trồng đạt chuẩn, chăn nuôi thông minh và nông nghiệp gắn chế biến cần kỹ sư vừa hiểu nông nghiệp vừa hiểu vận hành."
+    ],
+    [
+      "Người chỉ biết kỹ thuật truyền thống sẽ giảm lợi thế",
+      "Kỹ sư không biết dữ liệu, tiêu chuẩn chất lượng, thiết bị, chi phí và thị trường đầu ra sẽ khó cạnh tranh ở các doanh nghiệp nông nghiệp hiện đại."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Công nghệ thực phẩm",
+      "url": "/nghe-nghiep/cong-nghe-thuc-pham",
+      "desc": "Phù hợp người muốn chuyển từ sản xuất nông nghiệp sang chế biến, bảo quản, kiểm soát chất lượng và phát triển sản phẩm thực phẩm."
+    },
+    {
+      "title": "Môi trường",
+      "url": "/nghe-nghiep/moi-truong",
+      "desc": "Phù hợp người quan tâm đến đất, nước, chất thải nông nghiệp, sản xuất bền vững, kinh tế tuần hoàn và kiểm soát tác động môi trường."
+    }
+  ],
+  "market": [
+    [
+      "Lâm Đồng mới",
+      "Rất cao",
+      "Là trung tâm mạnh về rau, hoa, quả, nhà kính, nhà màng, giống cây, thủy canh và mô hình nông nghiệp công nghệ cao gắn với du lịch, chế biến và xuất khẩu."
+    ],
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Sau sắp xếp, không gian kinh tế mở rộng, có lợi thế về thị trường tiêu thụ, logistics, chế biến, vốn đầu tư, vùng ven đô và kết nối với doanh nghiệp nông nghiệp công nghệ cao."
+    ],
+    [
+      "Đồng Tháp mới",
+      "Cao",
+      "Có thế mạnh về cây ăn trái, hoa kiểng, lúa gạo, thủy sản, hợp tác xã và mô hình nông nghiệp gắn chế biến, tiêu thụ."
+    ],
+    [
+      "Cần Thơ mới",
+      "Cao",
+      "Là đầu mối vùng Đồng bằng sông Cửu Long về nông nghiệp, thủy sản, chế biến, nghiên cứu, logistics và liên kết vùng sản xuất."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Có lợi thế về chăn nuôi, cây công nghiệp, nông nghiệp quy mô lớn, khu công nghiệp, logistics và kết nối thị trường TP.HCM mới."
+    ],
+    [
+      "Hà Nội",
+      "Trung bình – cao",
+      "Có nhu cầu với nông nghiệp đô thị, vùng ven, rau an toàn, hoa cây cảnh, truy xuất nguồn gốc, giáo dục nông nghiệp và mô hình nông nghiệp sinh thái."
+    ],
+    [
+      "Nghệ An",
+      "Trung bình – cao",
+      "Có dư địa phát triển vùng nguyên liệu, nông nghiệp gắn chế biến, lâm nghiệp công nghệ cao, chăn nuôi và mô hình trang trại quy mô lớn."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ sâu bệnh, thời tiết, biến động nhiệt độ, chất lượng nước, hỏng thiết bị, hao hụt sản lượng và lịch giao hàng.",
+        "Cây trồng và vật nuôi có chu kỳ sinh học nên sai sót trong một giai đoạn có thể ảnh hưởng đến cả mùa vụ.",
+        "Người làm quản lý phải cân bằng giữa năng suất, chi phí, chất lượng, nhân công và yêu cầu thị trường."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Công việc trang trại thường bắt đầu sớm, có thể phải xử lý sự cố ngoài giờ nếu hệ thống tưới, nhà kính hoặc đàn vật nuôi gặp vấn đề.",
+        "Các giai đoạn gieo trồng, chăm sóc cao điểm, thu hoạch, giao hàng hoặc kiểm tra chứng nhận có thể bận hơn bình thường.",
+        "Khi lên quản lý, thời gian linh hoạt hơn nhưng trách nhiệm về sản lượng, chất lượng và nhân sự tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc trong nhà kính, ngoài đồng hoặc khu chăn nuôi có thể chịu nóng, ẩm, bụi, mùi, hóa chất nông nghiệp và cường độ di chuyển cao.",
+        "Cần tuân thủ bảo hộ lao động, an toàn sinh học, an toàn hóa chất và quy trình vệ sinh.",
+        "Áp lực mùa vụ kéo dài có thể gây căng thẳng nếu thiếu hệ thống ghi chép, phân công và dự phòng rủi ro."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Nông nghiệp công nghệ cao không phải chỉ là lắp thiết bị hiện đại; hiệu quả phụ thuộc rất nhiều vào quy trình, con người và thị trường đầu ra.",
+        "Người giỏi nhất thường là người kết hợp được kinh nghiệm thực địa với dữ liệu và khả năng quản lý vận hành.",
+        "Không phải mô hình nhà kính hay thủy canh nào cũng sinh lời nếu không kiểm soát chi phí, giống, năng suất, tiêu chuẩn và kênh bán hàng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học công nghệ mà không hiểu sinh lý cây trồng, đất, nước, dinh dưỡng và sâu bệnh.",
+    "Không ghi chép dữ liệu đầy đủ nên không biết nguyên nhân thật sự của tăng giảm năng suất.",
+    "Lạm dụng phân bón, thuốc bảo vệ thực vật hoặc thiết bị mà không dựa trên quy trình và chỉ số đo lường.",
+    "Không quan tâm đến tiêu chuẩn an toàn thực phẩm, truy xuất nguồn gốc và yêu cầu của khách hàng.",
+    "Chỉ tập trung sản xuất mà bỏ qua chi phí, hao hụt, bảo quản, sơ chế, logistics và thị trường đầu ra."
+  ],
+  "faq": [
+    [
+      "Nông nghiệp công nghệ cao có dễ xin việc không?",
+      "Có cơ hội tốt hơn trước ở các doanh nghiệp trang trại, nhà kính, vùng trồng đạt chuẩn, công ty giống, vật tư, thiết bị, chế biến và chuỗi bán lẻ. Tuy nhiên, vị trí tốt thường yêu cầu vừa có kiến thức nông nghiệp vừa biết vận hành thiết bị, ghi dữ liệu và tuân thủ tiêu chuẩn."
+    ],
+    [
+      "Người học nông nghiệp truyền thống có chuyển sang nông nghiệp công nghệ cao được không?",
+      "Có. Cần bổ sung kỹ năng về nhà kính, tưới tự động, thủy canh, cảm biến, phần mềm quản lý nông trại, truy xuất nguồn gốc, tiêu chuẩn chất lượng và phân tích dữ liệu sản xuất."
+    ],
+    [
+      "Nông nghiệp công nghệ cao có phải làm ngoài trời nhiều không?",
+      "Tùy vị trí. Kỹ sư nhà kính và kỹ sư vận hành vẫn phải đi khu sản xuất thường xuyên, nhưng có nhiều phần việc liên quan đến dữ liệu, thiết bị, báo cáo và quản lý quy trình. Vị trí càng cao càng nhiều việc quản lý, kế hoạch và phối hợp."
+    ],
+    [
+      "Mất bao lâu để lên quản lý trang trại?",
+      "Thông thường cần khoảng 5–8 năm nếu có kinh nghiệm thực tế, hiểu kỹ thuật sản xuất, quản lý nhóm, kiểm soát chi phí, chất lượng và có khả năng vận hành nhiều khu sản xuất."
+    ],
+    [
+      "AI có làm nghề nông nghiệp công nghệ cao mất việc không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các việc ghi chép, cảnh báo, nhận diện hình ảnh và báo cáo. Nhưng người hiểu cây trồng, điều kiện địa phương, vận hành trang trại, con người, chi phí và thị trường vẫn rất khó bị thay thế."
+    ],
+    [
+      "Có cần tiếng Anh không?",
+      "Không phải vị trí nào cũng bắt buộc, nhưng tiếng Anh là lợi thế lớn khi đọc tài liệu thiết bị, giống, dinh dưỡng, tiêu chuẩn quốc tế hoặc làm trong doanh nghiệp FDI, xuất khẩu và dự án có chuyên gia nước ngoài."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Nông nghiệp Việt Nam",
+      "strength": "Mạnh về nông học, khoa học cây trồng, chăn nuôi, công nghệ sinh học, quản lý nông nghiệp và nông nghiệp công nghệ cao.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Nông Lâm TP.HCM",
+      "strength": "Phù hợp người muốn theo nông nghiệp, công nghệ sinh học, thực phẩm, môi trường, chăn nuôi, thủy sản và quản lý tài nguyên.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Cần Thơ",
+      "strength": "Có nền tảng mạnh về nông nghiệp, thủy sản, công nghệ thực phẩm, môi trường và nghiên cứu vùng Đồng bằng sông Cửu Long.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Đà Lạt",
+      "strength": "Gần vùng sản xuất rau, hoa, quả và nhà kính, phù hợp người muốn theo nông nghiệp công nghệ cao tại Lâm Đồng mới.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Nông Lâm – Đại học Huế",
+      "strength": "Phù hợp người muốn học nông nghiệp, lâm nghiệp, chăn nuôi, thủy sản, môi trường và phát triển nông thôn.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Nông nghiệp công nghệ cao là nghề có tiềm năng dài hạn trong bối cảnh nông nghiệp Việt Nam chuyển sang sản xuất hiện đại, bền vững, có dữ liệu, tiêu chuẩn và chuỗi giá trị rõ ràng. Đây không phải nghề chỉ dành cho người thích trồng trọt, mà phù hợp với người muốn kết hợp nông học, vận hành, công nghệ, chất lượng, chi phí và thị trường. Để đi xa, người làm nghề cần nâng cấp từ kỹ thuật viên sản xuất lên người quản lý hệ thống nông trại, biết dùng dữ liệu, kiểm soát rủi ro, dẫn dắt đội ngũ và kết nối sản xuất với chế biến, tiêu thụ."
+}

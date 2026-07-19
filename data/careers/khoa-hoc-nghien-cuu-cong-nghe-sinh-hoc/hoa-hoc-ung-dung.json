@@ -1,0 +1,670 @@
+{
+  "context": {
+    "field": "Khoa học – Nghiên cứu – Công nghệ sinh học",
+    "fieldUrl": "/linh-vuc/khoa-hoc-nghien-cuu-cong-nghe-sinh-hoc",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Hóa học ứng dụng",
+  "lead": "Hóa học ứng dụng là nghề phù hợp với người thích thí nghiệm, phân tích mẫu, nghiên cứu vật liệu, cải tiến công thức và giải quyết vấn đề bằng nền tảng hóa học. Nghề này có mặt trong nhiều ngành như dược phẩm, mỹ phẩm, thực phẩm, vật liệu, sơn, nhựa, hóa chất công nghiệp, môi trường, pin, điện tử và kiểm nghiệm chất lượng. Để đi xa, người làm hóa học ứng dụng cần vượt khỏi thao tác phòng thí nghiệm đơn thuần, phát triển năng lực phân tích dữ liệu, thiết kế thí nghiệm, kiểm soát chất lượng, an toàn hóa chất, chuyển giao công nghệ và quản lý nghiên cứu.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích thí nghiệm",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận với quy trình",
+        "ci-good"
+      ],
+      [
+        "Tư duy phân tích",
+        "ci-good"
+      ],
+      [
+        "Cần kiên nhẫn nghiên cứu",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người cẩu thả với an toàn",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic khoa học",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình"
+      ],
+      [
+        "Sáng tạo ứng dụng",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Tuân thủ quy trình phòng thí nghiệm, an toàn hóa chất và ghi chép dữ liệu nghiêm túc.",
+      "Hiểu bản chất phản ứng, cấu trúc vật liệu, phương pháp phân tích và giới hạn của thiết bị.",
+      "Biết thiết kế thí nghiệm, kiểm soát biến số và diễn giải kết quả thay vì chỉ làm theo hướng dẫn.",
+      "Có khả năng phối hợp với sản xuất, kiểm soát chất lượng, pháp chế sản phẩm, môi trường và kinh doanh kỹ thuật."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Hóa học ứng dụng"
+    ],
+    [
+      "Tên quốc tế",
+      "Applied Chemistry"
+    ],
+    [
+      "Lĩnh vực",
+      "Khoa học – nghiên cứu – công nghệ sinh học"
+    ],
+    [
+      "Nhóm tính chất",
+      "Phòng thí nghiệm, phân tích, nghiên cứu, sản phẩm"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–42"
+    ],
+    [
+      "Môi trường",
+      "Phòng thí nghiệm, nhà máy, trung tâm kiểm nghiệm, viện nghiên cứu, doanh nghiệp sản xuất"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Sản xuất, kiểm soát chất lượng, đảm bảo chất lượng, an toàn hóa chất, môi trường, pháp chế sản phẩm, nhà cung cấp thiết bị, viện nghiên cứu, trường đại học"
+    ]
+  ],
+  "path": [
+    {
+      "key": "chemical-engineer",
+      "title": "Kỹ sư hóa học",
+      "income": "9–16 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề hóa học ứng dụng, thường tham gia vận hành thí nghiệm, phân tích mẫu, hỗ trợ cải tiến công thức, theo dõi quy trình hoặc kiểm tra chất lượng hóa lý.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần nắm chắc an toàn hóa chất, thao tác phòng thí nghiệm, nguyên lý phân tích và cách ghi chép dữ liệu chuẩn thay vì chỉ làm theo quy trình có sẵn.",
+      "tasks": [
+        "Chuẩn bị hóa chất, mẫu thử và dụng cụ thí nghiệm",
+        "Thực hiện phép thử, phân tích mẫu hoặc thử nghiệm công thức",
+        "Ghi chép kết quả, xử lý dữ liệu và lập báo cáo cơ bản",
+        "Hỗ trợ kiểm tra quy trình, thiết bị và điều kiện an toàn"
+      ],
+      "skills": [
+        "An toàn hóa chất",
+        "Thao tác phòng thí nghiệm",
+        "Hóa phân tích cơ bản",
+        "Excel và xử lý số liệu"
+      ],
+      "next": [
+        "Nắm chắc quy trình an toàn và quản lý hóa chất",
+        "Sử dụng thành thạo thiết bị phân tích cơ bản",
+        "Hiểu tiêu chuẩn thử nghiệm và giới hạn sai số",
+        "Rèn kỹ năng viết báo cáo kỹ thuật rõ ràng"
+      ],
+      "fdi": {
+        "salary": "13–25 triệu/tháng",
+        "english": "Đọc hiểu quy trình thí nghiệm, tài liệu an toàn hóa chất, hướng dẫn thiết bị và email kỹ thuật bằng tiếng Anh là lợi thế.",
+        "skills": "Thao tác phòng thí nghiệm chuẩn, kiểm soát dữ liệu, hiểu tiêu chuẩn chất lượng, biết phần mềm xử lý số liệu.",
+        "discipline": "Yêu cầu tuân thủ quy trình, ghi chép đầy đủ, bảo mật dữ liệu và kỷ luật an toàn cao."
+      }
+    },
+    {
+      "key": "senior-chemical-engineer",
+      "title": "Kỹ sư hóa học cấp cao",
+      "income": "16–30 triệu/tháng",
+      "desc": "Vị trí có kinh nghiệm, phụ trách thí nghiệm phức tạp hơn, phân tích nguyên nhân lỗi, cải tiến công thức, tối ưu quy trình hoặc hỗ trợ chuyển giao từ phòng thí nghiệm sang sản xuất.",
+      "insight": "Đây là bước chuyển từ thực hiện phép thử sang giải quyết vấn đề. Người làm tốt cần biết phân tích dữ liệu, đặt giả thuyết, thiết kế thí nghiệm và đánh giá tính khả thi trong sản xuất.",
+      "tasks": [
+        "Thiết kế và thực hiện thí nghiệm cải tiến sản phẩm",
+        "Phân tích lỗi chất lượng, sai lệch mẫu hoặc bất thường quy trình",
+        "Tối ưu công thức, điều kiện phản ứng hoặc thông số thử nghiệm",
+        "Hướng dẫn nhân sự mới và phối hợp với sản xuất, kiểm soát chất lượng"
+      ],
+      "skills": [
+        "Thiết kế thí nghiệm",
+        "Phân tích nguyên nhân",
+        "Tối ưu quy trình",
+        "Báo cáo kỹ thuật"
+      ],
+      "next": [
+        "Làm chủ một nhóm phương pháp phân tích hoặc nhóm sản phẩm",
+        "Biết đánh giá rủi ro kỹ thuật và an toàn",
+        "Có khả năng hướng dẫn kỹ thuật cho nhân sự trẻ",
+        "Hiểu mối liên hệ giữa nghiên cứu, sản xuất, chất lượng và chi phí"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, tiêu chuẩn quốc tế và có thể trao đổi công việc bằng tiếng Anh.",
+        "skills": "Thiết kế thí nghiệm, phân tích dữ liệu, kiểm soát thay đổi, hiểu hệ thống chất lượng và truy xuất dữ liệu.",
+        "discipline": "Yêu cầu cao về tính lặp lại của kết quả, hồ sơ thí nghiệm, đánh giá rủi ro và cải tiến liên tục."
+      }
+    },
+    {
+      "key": "chemistry-team-leader",
+      "title": "Trưởng nhóm hóa học",
+      "income": "28–50 triệu/tháng",
+      "desc": "Quản lý nhóm kỹ sư hoặc chuyên viên hóa học, phân công thí nghiệm, kiểm soát chất lượng dữ liệu, theo dõi tiến độ nghiên cứu và phối hợp với các bộ phận liên quan.",
+      "insight": "Trưởng nhóm hóa học cần chuyển từ giỏi chuyên môn cá nhân sang kiểm soát năng lực của cả nhóm. Vai trò này đòi hỏi quản lý tiến độ, chuẩn hóa quy trình, đào tạo nhân sự và bảo vệ kết quả nghiên cứu.",
+      "tasks": [
+        "Lập kế hoạch thí nghiệm và phân công công việc cho nhóm",
+        "Rà soát dữ liệu, báo cáo, sai lệch và kết luận kỹ thuật",
+        "Phối hợp với sản xuất, chất lượng, mua hàng, môi trường và pháp chế sản phẩm",
+        "Đào tạo nhân sự, kiểm soát an toàn và cải tiến quy trình phòng thí nghiệm"
+      ],
+      "skills": [
+        "Quản lý nhóm kỹ thuật",
+        "Kiểm soát dữ liệu thí nghiệm",
+        "Chuẩn hóa quy trình",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Xây dựng quy trình nghiên cứu và kiểm soát dữ liệu cho nhóm",
+        "Biết lập ngân sách thiết bị, hóa chất và vật tư tiêu hao",
+        "Rèn kỹ năng quản lý tiến độ nhiều đề tài cùng lúc",
+        "Phát triển năng lực trình bày kết quả với quản lý và khách hàng nội bộ"
+      ],
+      "fdi": {
+        "salary": "40–70 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp kỹ thuật, đọc tiêu chuẩn, viết báo cáo và làm việc với chuyên gia nước ngoài.",
+        "skills": "Quản lý phòng thí nghiệm, kiểm soát chất lượng dữ liệu, đánh giá rủi ro, quản lý nhân sự kỹ thuật.",
+        "discipline": "Áp lực cao về tiến độ nghiên cứu, độ tin cậy dữ liệu, tuân thủ an toàn và tiêu chuẩn nội bộ."
+      }
+    },
+    {
+      "key": "chemistry-department-manager",
+      "title": "Trưởng phòng hóa học",
+      "income": "45–90 triệu/tháng",
+      "desc": "Quản lý phòng hóa học hoặc bộ phận nghiên cứu – phân tích, chịu trách nhiệm về nhân sự, ngân sách, hệ thống thiết bị, kết quả chuyên môn, an toàn và phối hợp với sản xuất, chất lượng, kinh doanh kỹ thuật.",
+      "insight": "Ở cấp trưởng phòng, chuyên môn vẫn quan trọng nhưng chưa đủ. Người làm tốt cần biết quản lý nguồn lực, định hướng nghiên cứu, đánh giá hiệu quả dự án, chuẩn hóa hệ thống và kết nối nghiên cứu với mục tiêu kinh doanh.",
+      "tasks": [
+        "Quản lý nhân sự, ngân sách, thiết bị và kế hoạch nghiên cứu",
+        "Phê duyệt báo cáo kỹ thuật, phương pháp thử và đề xuất cải tiến",
+        "Làm việc với sản xuất, chất lượng, khách hàng, nhà cung cấp và ban lãnh đạo",
+        "Kiểm soát an toàn hóa chất, tuân thủ tiêu chuẩn và hiệu quả vận hành phòng thí nghiệm"
+      ],
+      "skills": [
+        "Quản lý phòng thí nghiệm",
+        "Chiến lược nghiên cứu ứng dụng",
+        "Quản trị ngân sách kỹ thuật",
+        "Lãnh đạo phòng ban"
+      ],
+      "next": [
+        "Nắm vững chiến lược sản phẩm và công nghệ của doanh nghiệp",
+        "Có khả năng quản lý danh mục đề tài nghiên cứu",
+        "Biết đánh giá hiệu quả đầu tư thiết bị, nhân sự và thử nghiệm",
+        "Phát triển tư duy quản trị nghiên cứu cấp cao"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để trình bày kế hoạch, báo cáo kết quả và làm việc với tập đoàn, khách hàng hoặc đối tác quốc tế.",
+        "skills": "Quản lý nghiên cứu, quản lý hệ thống chất lượng, an toàn hóa chất, quản trị ngân sách, lãnh đạo đội ngũ chuyên môn.",
+        "discipline": "Chuẩn mực cao về dữ liệu, bảo mật công thức, an toàn, tuân thủ và hiệu quả cải tiến."
+      }
+    },
+    {
+      "key": "chemical-research-director",
+      "title": "Giám đốc nghiên cứu hóa học",
+      "income": "80–200+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong lộ trình hóa học ứng dụng, định hướng chiến lược nghiên cứu, phát triển sản phẩm, công nghệ, năng lực phòng thí nghiệm và danh mục dự án nghiên cứu của doanh nghiệp hoặc viện nghiên cứu.",
+      "insight": "Ở cấp giám đốc nghiên cứu, năng lực hóa học là nền tảng. Điều quan trọng hơn là tư duy chiến lược, quản trị danh mục nghiên cứu, đổi mới sản phẩm, sở hữu trí tuệ, ngân sách và năng lực kết nối khoa học với thị trường.",
+      "tasks": [
+        "Xây dựng chiến lược nghiên cứu hóa học và phát triển sản phẩm",
+        "Quản lý danh mục đề tài, ngân sách, thiết bị và nhân sự nghiên cứu",
+        "Làm việc với ban lãnh đạo, đối tác, khách hàng, trường viện và cơ quan quản lý",
+        "Định hướng công nghệ, bảo mật công thức, sở hữu trí tuệ và chuyển giao sản xuất"
+      ],
+      "skills": [
+        "Chiến lược nghiên cứu",
+        "Quản trị đổi mới sản phẩm",
+        "Quản lý danh mục dự án",
+        "Lãnh đạo cấp cao"
+      ],
+      "next": [
+        "Mở rộng sang giám đốc đổi mới sáng tạo",
+        "Tham gia ban điều hành doanh nghiệp công nghệ hoặc sản xuất",
+        "Tư vấn nghiên cứu, chuyển giao công nghệ hoặc thương mại hóa sản phẩm",
+        "Xây dựng trung tâm nghiên cứu hoặc phòng thí nghiệm chuyên sâu"
+      ],
+      "fdi": {
+        "salary": "130–300+ triệu/tháng tùy quy mô doanh nghiệp và ngành sản phẩm",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, chuyên gia, khách hàng, nhà cung cấp thiết bị và đối tác nghiên cứu quốc tế.",
+        "skills": "Chiến lược nghiên cứu, quản trị công nghệ, đổi mới sản phẩm, quản lý sở hữu trí tuệ, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao về kết quả nghiên cứu, bảo mật công nghệ, tuân thủ, ngân sách và tốc độ đưa sản phẩm ra thị trường."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-hoa-hoc",
+      "title": "Kỹ sư hóa học",
+      "short": "Ứng dụng kiến thức hóa học để vận hành thí nghiệm, cải tiến quy trình, hỗ trợ sản xuất và xử lý vấn đề kỹ thuật.",
+      "subtitle": "Phù hợp người có nền tảng hóa học tốt và muốn làm việc giữa phòng thí nghiệm với sản xuất.",
+      "role": "Thực hiện, theo dõi và cải tiến các quy trình hóa học trong phòng thí nghiệm hoặc môi trường sản xuất.",
+      "responsibilities": [
+        "Đảm bảo thí nghiệm, phép thử hoặc quy trình được thực hiện đúng yêu cầu kỹ thuật.",
+        "Phát hiện bất thường trong mẫu, công thức, nguyên liệu hoặc quy trình.",
+        "Hỗ trợ sản xuất, kiểm soát chất lượng và nghiên cứu phát triển sản phẩm."
+      ],
+      "tasks": [
+        "Chuẩn bị mẫu, hóa chất, dung dịch và thiết bị.",
+        "Thực hiện thí nghiệm, phép đo hoặc thử nghiệm quy trình.",
+        "Theo dõi thông số, ghi chép dữ liệu và lập báo cáo.",
+        "Đề xuất cải tiến công thức, điều kiện phản ứng hoặc quy trình thao tác."
+      ],
+      "skills": [
+        "Hóa vô cơ, hóa hữu cơ, hóa lý và hóa phân tích",
+        "An toàn phòng thí nghiệm",
+        "Xử lý số liệu",
+        "Làm việc với sản xuất"
+      ],
+      "degree": [
+        "Đại học ngành hóa học, hóa học ứng dụng, công nghệ kỹ thuật hóa học, kỹ thuật hóa học hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm thực tập phòng thí nghiệm, nhà máy hoặc dự án nghiên cứu ứng dụng."
+      ],
+      "day": [
+        "Sáng kiểm tra kế hoạch thí nghiệm, mẫu, hóa chất, thiết bị và điều kiện an toàn.",
+        "Trong ngày thực hiện phép thử, theo dõi thông số, ghi nhận bất thường và trao đổi với các bộ phận liên quan.",
+        "Cuối ngày xử lý dữ liệu, cập nhật sổ thí nghiệm, báo cáo kết quả và chuẩn bị mẫu cho ngày tiếp theo."
+      ],
+      "next": "Muốn lên kỹ sư hóa học cấp cao cần làm chủ phương pháp phân tích, hiểu quy trình sản xuất, biết phân tích nguyên nhân và viết báo cáo kỹ thuật thuyết phục."
+    },
+    {
+      "key": "chuyen-vien-phan-tich-hoa-hoc",
+      "title": "Chuyên viên phân tích hóa học",
+      "short": "Phân tích thành phần, tính chất, độ tinh khiết, tạp chất hoặc chỉ tiêu hóa lý của mẫu bằng phương pháp và thiết bị chuyên dụng.",
+      "subtitle": "Vai trò quan trọng trong kiểm nghiệm, kiểm soát chất lượng, môi trường, dược phẩm, thực phẩm, vật liệu và hóa chất.",
+      "role": "Thực hiện phân tích mẫu, vận hành thiết bị, kiểm soát độ tin cậy dữ liệu và lập báo cáo kết quả phân tích.",
+      "responsibilities": [
+        "Đảm bảo kết quả phân tích chính xác, có thể truy xuất và phù hợp tiêu chuẩn.",
+        "Kiểm soát mẫu, hóa chất chuẩn, thiết bị và điều kiện thử nghiệm.",
+        "Phát hiện sai lệch, nhiễu mẫu, lỗi thiết bị hoặc bất thường dữ liệu."
+      ],
+      "tasks": [
+        "Tiếp nhận, mã hóa, chuẩn bị và bảo quản mẫu.",
+        "Thực hiện phép phân tích định tính, định lượng hoặc hóa lý.",
+        "Vận hành thiết bị như sắc ký, quang phổ, chuẩn độ, đo pH, độ nhớt hoặc độ ẩm.",
+        "Tính toán kết quả, kiểm tra sai số và lập báo cáo phân tích."
+      ],
+      "skills": [
+        "Hóa phân tích",
+        "Vận hành thiết bị phân tích",
+        "Kiểm soát chất lượng dữ liệu",
+        "Ghi chép và truy xuất hồ sơ"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành hóa học, hóa phân tích, công nghệ kỹ thuật hóa học, công nghệ thực phẩm, môi trường hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm phòng kiểm nghiệm, trung tâm phân tích hoặc phòng kiểm soát chất lượng."
+      ],
+      "day": [
+        "Sáng kiểm tra mẫu, hóa chất chuẩn, thiết bị và lịch phân tích.",
+        "Trong ngày chuẩn bị mẫu, chạy thiết bị, theo dõi tín hiệu và xử lý dữ liệu.",
+        "Cuối ngày kiểm tra kết quả, lưu hồ sơ, vệ sinh thiết bị và báo cáo sai lệch nếu có."
+      ],
+      "next": "Có thể phát triển lên chuyên viên phân tích cấp cao, trưởng nhóm phòng kiểm nghiệm, quản lý chất lượng hoặc chuyên gia thiết bị phân tích."
+    },
+    {
+      "key": "chuyen-vien-nghien-cuu-hoa-hoc",
+      "title": "Chuyên viên nghiên cứu hóa học",
+      "short": "Nghiên cứu công thức, vật liệu, phản ứng, quy trình hoặc sản phẩm mới dựa trên nền tảng hóa học ứng dụng.",
+      "subtitle": "Phù hợp người thích tìm tòi, kiên nhẫn thử nghiệm và muốn tạo ra sản phẩm hoặc giải pháp kỹ thuật mới.",
+      "role": "Thiết kế thí nghiệm, phát triển công thức, đánh giá kết quả và hỗ trợ chuyển giao nghiên cứu vào sản xuất hoặc ứng dụng thực tế.",
+      "responsibilities": [
+        "Tạo ra dữ liệu nghiên cứu đáng tin cậy và có giá trị ứng dụng.",
+        "Đề xuất hướng cải tiến sản phẩm, vật liệu, quy trình hoặc phương pháp thử.",
+        "Phối hợp với sản xuất, chất lượng, kinh doanh kỹ thuật và pháp chế sản phẩm khi chuyển giao."
+      ],
+      "tasks": [
+        "Tìm hiểu tài liệu khoa học, tiêu chuẩn và công nghệ liên quan.",
+        "Thiết kế thí nghiệm, lựa chọn biến số và điều kiện thử nghiệm.",
+        "Pha chế mẫu, thử nghiệm công thức hoặc phản ứng.",
+        "Phân tích kết quả, tối ưu công thức và viết báo cáo nghiên cứu."
+      ],
+      "skills": [
+        "Thiết kế thí nghiệm",
+        "Tư duy nghiên cứu",
+        "Phân tích dữ liệu",
+        "Viết báo cáo khoa học – kỹ thuật"
+      ],
+      "degree": [
+        "Đại học ngành hóa học, hóa học ứng dụng, kỹ thuật hóa học, vật liệu, dược, mỹ phẩm hoặc ngành liên quan.",
+        "Thạc sĩ là lợi thế nếu làm nghiên cứu chuyên sâu, vật liệu mới, dược phẩm, pin, polymer hoặc xúc tác."
+      ],
+      "day": [
+        "Sáng đọc tài liệu, rà soát kế hoạch thử nghiệm và chuẩn bị mẫu.",
+        "Trong ngày thực hiện thí nghiệm, ghi nhận quan sát, điều chỉnh biến số và phối hợp kiểm tra mẫu.",
+        "Cuối ngày xử lý dữ liệu, rút kết luận tạm thời và lên kế hoạch thử nghiệm tiếp theo."
+      ],
+      "next": "Có thể phát triển lên kỹ sư hóa học cấp cao, trưởng nhóm nghiên cứu, trưởng phòng hóa học hoặc chuyên gia phát triển sản phẩm."
+    }
+  ],
+  "skills": [
+    {
+      "name": "An toàn hóa chất",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Hóa phân tích",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế thí nghiệm",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Xử lý dữ liệu thí nghiệm",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Viết báo cáo kỹ thuật",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Thiết bị và phần mềm",
+      "items": [
+        {
+          "text": "Sắc ký lỏng hiệu năng cao",
+          "url": ""
+        },
+        {
+          "text": "Sắc ký khí",
+          "url": ""
+        },
+        {
+          "text": "Quang phổ hấp thụ tử ngoại – khả kiến",
+          "url": ""
+        },
+        {
+          "text": "Quang phổ hồng ngoại",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm xử lý số liệu thí nghiệm",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và tiêu chuẩn",
+      "items": [
+        {
+          "text": "An toàn hóa chất",
+          "url": ""
+        },
+        {
+          "text": "Thực hành tốt phòng thí nghiệm",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống quản lý chất lượng phòng thử nghiệm",
+          "url": ""
+        },
+        {
+          "text": "Quản lý chất lượng theo ISO 9001",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành hóa học",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu thí nghiệm",
+          "url": ""
+        },
+        {
+          "text": "Quản lý sở hữu trí tuệ và bảo mật công thức",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tra cứu tài liệu và tổng hợp kiến thức",
+      "Cao",
+      "AI có thể hỗ trợ tìm tài liệu, tóm tắt bài báo, so sánh phương pháp và gợi ý hướng thử nghiệm ban đầu."
+    ],
+    [
+      "Xử lý dữ liệu thí nghiệm",
+      "Trung bình – cao",
+      "AI và phần mềm thống kê có thể hỗ trợ phát hiện xu hướng, bất thường, sai số và mối liên hệ giữa các biến số."
+    ],
+    [
+      "Thiết kế thí nghiệm",
+      "Trung bình",
+      "AI có thể gợi ý ma trận thí nghiệm và tối ưu biến số, nhưng vẫn cần chuyên gia đánh giá tính khả thi, an toàn và ý nghĩa hóa học."
+    ],
+    [
+      "Thao tác phòng thí nghiệm và chịu trách nhiệm kết quả",
+      "Thấp",
+      "Các thao tác thực nghiệm, kiểm soát an toàn, đánh giá mẫu thực tế và trách nhiệm chuyên môn vẫn cần con người hoặc hệ thống tự động được giám sát chặt chẽ."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để tra cứu tài liệu, so sánh phương pháp và hỗ trợ thiết kế thí nghiệm nhưng không phụ thuộc mù quáng.",
+      "Nâng cấp kỹ năng phân tích dữ liệu, thống kê thí nghiệm và trực quan hóa kết quả.",
+      "Hiểu sâu nguyên lý hóa học, thiết bị và giới hạn phương pháp để kiểm tra kết quả do phần mềm gợi ý.",
+      "Phát triển năng lực quản lý an toàn, tiêu chuẩn, chất lượng và truy xuất dữ liệu.",
+      "Rèn kỹ năng kết nối nghiên cứu với sản xuất, sản phẩm, chi phí và nhu cầu thị trường."
+    ]
+  },
+  "forecast": [
+    [
+      "Nghiên cứu ứng dụng gắn với sản xuất xanh tăng nhu cầu",
+      "Các doanh nghiệp vật liệu, hóa chất, mỹ phẩm, thực phẩm, môi trường, pin và điện tử ngày càng cần nhân sự biết cải tiến công thức, giảm phát thải, thay thế nguyên liệu và kiểm soát chất lượng."
+    ],
+    [
+      "Phòng thí nghiệm sẽ số hóa mạnh hơn",
+      "Dữ liệu thí nghiệm, thiết bị phân tích, phần mềm quản lý mẫu và báo cáo điện tử sẽ trở thành tiêu chuẩn trong nhiều doanh nghiệp và trung tâm kiểm nghiệm."
+    ],
+    [
+      "Người chỉ làm thao tác lặp lại sẽ bị cạnh tranh",
+      "Các công việc chuẩn bị mẫu, nhập liệu, báo cáo mẫu và phân tích đơn giản sẽ được tự động hóa dần; giá trị cao hơn nằm ở thiết kế thí nghiệm, diễn giải kết quả và giải quyết vấn đề."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Công nghệ sinh học",
+      "url": "/nghe-nghiep/cong-nghe-sinh-hoc",
+      "desc": "Phù hợp người muốn mở rộng từ hóa học sang enzyme, vi sinh, sinh học phân tử, dược sinh học, kiểm nghiệm sinh học hoặc sản phẩm sinh học."
+    },
+    {
+      "title": "Công nghệ thực phẩm",
+      "url": "/nghe-nghiep/cong-nghe-thuc-pham",
+      "desc": "Phù hợp người mạnh về hóa phân tích, phụ gia, kiểm nghiệm, phát triển công thức, an toàn thực phẩm và cải tiến quy trình sản xuất."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Tập trung mạnh doanh nghiệp dược phẩm, mỹ phẩm, thực phẩm, hóa chất, vật liệu, trung tâm kiểm nghiệm, khu công nghiệp và chuỗi cung ứng sản xuất sau sắp xếp địa giới."
+    ],
+    [
+      "Hà Nội",
+      "Cao",
+      "Có nhiều trường đại học, viện nghiên cứu, cơ quan kiểm nghiệm, doanh nghiệp dược, vật liệu, môi trường và trung tâm nghiên cứu ứng dụng."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Mạnh về điện tử, vật liệu, sản xuất công nghiệp, linh kiện và khu công nghiệp; nhu cầu liên quan đến hóa phân tích, vật liệu, xử lý bề mặt và kiểm soát chất lượng."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Có lợi thế cảng biển, logistics, công nghiệp, hóa chất, vật liệu, sản xuất và chuỗi cung ứng; phù hợp các vị trí phân tích, kiểm nghiệm và kỹ thuật nhà máy."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Nhiều khu công nghiệp, sản xuất hóa chất, sơn, nhựa, cao su, thực phẩm, môi trường và vật liệu cần nhân sự hóa học ứng dụng."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Có nhu cầu trong thực phẩm, thủy sản, nông nghiệp, kiểm nghiệm, môi trường và nghiên cứu ứng dụng phục vụ vùng Đồng bằng sông Cửu Long."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ độ chính xác của kết quả, thời hạn báo cáo, an toàn hóa chất và yêu cầu truy xuất dữ liệu.",
+        "Trong nghiên cứu, nhiều thí nghiệm có thể thất bại nhiều lần trước khi tìm được công thức hoặc điều kiện phù hợp.",
+        "Trong sản xuất và kiểm nghiệm, sai số hoặc chậm kết quả có thể ảnh hưởng đến chất lượng lô hàng, tiến độ giao hàng hoặc hồ sơ pháp lý."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Phòng thí nghiệm và trung tâm kiểm nghiệm thường có lịch làm việc ổn định hơn công trường hoặc kinh doanh.",
+        "Nhà máy sản xuất, dự án cải tiến hoặc giai đoạn xử lý lỗi chất lượng có thể phải tăng ca hoặc trực theo ca.",
+        "Khi lên quản lý nghiên cứu, thời gian linh hoạt hơn nhưng áp lực chiến lược, ngân sách và kết quả tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Cần tuân thủ nghiêm bảo hộ vì có nguy cơ tiếp xúc hóa chất, dung môi, bụi, khí, nhiệt hoặc thiết bị áp lực.",
+        "Ngồi phân tích dữ liệu và đứng thao tác lâu trong phòng thí nghiệm có thể gây mỏi mắt, đau lưng, mỏi cổ và căng thẳng.",
+        "Người làm nghề cần rèn thói quen đọc tài liệu an toàn, kiểm tra nhãn hóa chất, thông gió, xử lý chất thải và báo cáo sự cố."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Hóa học ứng dụng không chỉ là làm thí nghiệm; phần khó là giải thích vì sao kết quả xảy ra và biến nó thành giải pháp dùng được.",
+        "Người giỏi thiết bị nhưng không hiểu sản xuất, chi phí và tiêu chuẩn sản phẩm sẽ khó lên vai trò quản lý.",
+        "Tiếng Anh chuyên ngành và khả năng đọc tài liệu khoa học ảnh hưởng rất lớn đến tốc độ phát triển nghề."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học lý thuyết hóa học nhưng yếu thao tác phòng thí nghiệm và an toàn hóa chất.",
+    "Ghi chép dữ liệu không đầy đủ, không truy xuất được mẫu, điều kiện thử nghiệm hoặc sai số.",
+    "Không hiểu giới hạn của phương pháp phân tích và thiết bị đang sử dụng.",
+    "Ngại đọc tài liệu tiếng Anh, tiêu chuẩn kỹ thuật và tài liệu an toàn hóa chất.",
+    "Không học phân tích dữ liệu, thống kê thí nghiệm và kỹ năng viết báo cáo kỹ thuật.",
+    "Chỉ làm theo quy trình mà không phát triển tư duy thiết kế thí nghiệm và giải quyết vấn đề."
+  ],
+  "faq": [
+    [
+      "Hóa học ứng dụng có dễ xin việc không?",
+      "Có, nếu người học có nền tảng thực hành tốt và chấp nhận bắt đầu từ phòng thí nghiệm, kiểm nghiệm, kiểm soát chất lượng, sản xuất hoặc nghiên cứu phát triển. Cơ hội tốt hơn nằm ở các ngành dược, mỹ phẩm, thực phẩm, vật liệu, hóa chất, môi trường, pin, điện tử và sản xuất công nghiệp."
+    ],
+    [
+      "Hóa học ứng dụng khác kỹ thuật hóa học như thế nào?",
+      "Hóa học ứng dụng thiên về ứng dụng kiến thức hóa học vào phân tích, kiểm nghiệm, công thức, vật liệu, sản phẩm và nghiên cứu thực nghiệm. Kỹ thuật hóa học thường nhấn mạnh hơn vào thiết kế, vận hành và tối ưu quy trình sản xuất ở quy mô công nghiệp. Trên thực tế hai hướng có nhiều điểm giao nhau."
+    ],
+    [
+      "Mới ra trường nên bắt đầu từ vị trí nào?",
+      "Có thể bắt đầu từ kỹ sư hóa học, nhân viên phòng thí nghiệm, chuyên viên phân tích hóa học, nhân viên kiểm soát chất lượng, trợ lý nghiên cứu hoặc kỹ thuật viên phát triển sản phẩm. Nên ưu tiên môi trường có quy trình rõ, thiết bị tốt và người hướng dẫn chuyên môn."
+    ],
+    [
+      "Có cần học thạc sĩ hoặc tiến sĩ không?",
+      "Không bắt buộc cho nhiều vị trí doanh nghiệp. Tuy nhiên, thạc sĩ hoặc tiến sĩ là lợi thế nếu muốn đi sâu vào nghiên cứu vật liệu, dược, xúc tác, polymer, pin, công nghệ xanh hoặc làm ở viện nghiên cứu, trường đại học và trung tâm nghiên cứu chuyên sâu."
+    ],
+    [
+      "AI có thay thế nghề hóa học ứng dụng không?",
+      "AI sẽ hỗ trợ mạnh việc tra cứu tài liệu, xử lý dữ liệu, gợi ý công thức và thiết kế thí nghiệm. Tuy nhiên, thao tác thực nghiệm, đánh giá an toàn, hiểu bối cảnh sản xuất, diễn giải kết quả và chịu trách nhiệm chuyên môn vẫn cần con người."
+    ],
+    [
+      "Người học hóa học ứng dụng có thể chuyển sang công nghệ thực phẩm không?",
+      "Có. Nền tảng hóa phân tích, phụ gia, kiểm nghiệm, phản ứng, chất lượng và an toàn rất gần với công nghệ thực phẩm. Cần bổ sung kiến thức về vi sinh thực phẩm, quy trình chế biến, tiêu chuẩn an toàn thực phẩm và phát triển sản phẩm."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Khoa học Tự nhiên – Đại học Quốc gia Hà Nội",
+      "strength": "Mạnh về hóa học, hóa phân tích, vật liệu, nghiên cứu cơ bản và nghiên cứu ứng dụng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Tự nhiên – Đại học Quốc gia TP.HCM",
+      "strength": "Có nền tảng mạnh về hóa học, vật liệu, phân tích, môi trường và nghiên cứu phòng thí nghiệm.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về kỹ thuật hóa học, vật liệu, công nghệ hóa học, quy trình và ứng dụng trong công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa – Đại học Quốc gia TP.HCM",
+      "strength": "Phù hợp người muốn theo kỹ thuật hóa học, vật liệu, môi trường, sản xuất và nghiên cứu ứng dụng trong doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp TP.HCM",
+      "strength": "Có định hướng ứng dụng tốt trong công nghệ hóa học, phân tích, kiểm nghiệm và sản xuất công nghiệp.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Hóa học ứng dụng là nghề có nền tảng khoa học vững, phạm vi ứng dụng rộng và nhu cầu ổn định trong nhiều ngành sản xuất, kiểm nghiệm và nghiên cứu. Nghề này phù hợp với người cẩn thận, thích thí nghiệm, có tư duy phân tích và sẵn sàng học liên tục. Để phát triển dài hạn, người làm hóa học ứng dụng cần nâng cấp từ thao tác phòng thí nghiệm sang thiết kế thí nghiệm, phân tích dữ liệu, an toàn hóa chất, tiêu chuẩn chất lượng, cải tiến sản phẩm, chuyển giao công nghệ và quản lý nghiên cứu."
+}

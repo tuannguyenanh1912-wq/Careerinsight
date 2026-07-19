@@ -1,0 +1,710 @@
+{
+  "context": {
+    "field": "Công nghệ thông tin – Dữ liệu – AI",
+    "fieldUrl": "/linh-vuc/cong-nghe-thong-tin-du-lieu-ai",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "UI UX Design",
+  "lead": "UI UX Design là nghề phù hợp với người có tư duy thẩm mỹ, thích quan sát hành vi người dùng, biết phân tích vấn đề và muốn tạo ra sản phẩm số dễ dùng, đẹp và hiệu quả. Đây là nghề nằm giữa thiết kế, công nghệ, sản phẩm và kinh doanh. Để đi xa, người làm UI UX không chỉ cần dùng tốt công cụ thiết kế mà còn phải hiểu người dùng, luồng trải nghiệm, nghiên cứu, kiểm thử, dữ liệu sản phẩm, hệ thống thiết kế và khả năng phối hợp với lập trình viên, Product Manager và các bên liên quan.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "7/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích thiết kế sản phẩm số",
+        "ci-good"
+      ],
+      [
+        "Có gu thẩm mỹ",
+        "ci-good"
+      ],
+      [
+        "Biết quan sát người dùng",
+        "ci-good"
+      ],
+      [
+        "Cần nhận phản hồi liên tục",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người chỉ thích làm theo cảm tính",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Tư duy hình ảnh",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Tư duy sản phẩm",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Biết thiết kế dựa trên vấn đề người dùng, không chỉ dựa trên cảm giác đẹp.",
+      "Có khả năng giải thích quyết định thiết kế bằng dữ liệu, hành vi và mục tiêu sản phẩm.",
+      "Làm việc tốt với Product Manager, lập trình viên, kiểm thử, marketing và kinh doanh.",
+      "Liên tục cập nhật xu hướng giao diện, công cụ thiết kế, AI và hành vi sử dụng sản phẩm số."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "UI UX Design"
+    ],
+    [
+      "Tên quốc tế",
+      "UI/UX Designer"
+    ],
+    [
+      "Lĩnh vực",
+      "Công nghệ thông tin – dữ liệu – AI"
+    ],
+    [
+      "Nhóm tính chất",
+      "Thiết kế sản phẩm số, trải nghiệm người dùng, giao diện, nghiên cứu"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–38"
+    ],
+    [
+      "Môi trường",
+      "Công ty công nghệ, sản phẩm số, thương mại điện tử, tài chính số, giáo dục số, agency, làm việc từ xa"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/xu hướng",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Product Manager, lập trình viên Frontend, lập trình viên Mobile, nghiên cứu người dùng, marketing, dữ liệu sản phẩm, khách hàng, thiết kế thương hiệu"
+    ]
+  ],
+  "path": [
+    {
+      "key": "ui-ux-designer",
+      "title": "Nhà thiết kế UI UX",
+      "income": "10–20 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, thường phụ trách thiết kế màn hình, chỉnh sửa giao diện, xây luồng đơn giản, hỗ trợ tạo nguyên mẫu và làm việc theo hướng dẫn của người có kinh nghiệm hơn.",
+      "insight": "Đây là giai đoạn xây nền. Người mới không nên chỉ tập trung làm giao diện đẹp mà cần hiểu bố cục, hành vi người dùng, luồng thao tác, khả năng triển khai kỹ thuật và mục tiêu sản phẩm.",
+      "tasks": [
+        "Thiết kế màn hình website hoặc ứng dụng",
+        "Tạo nguyên mẫu tương tác cơ bản",
+        "Chỉnh sửa giao diện theo phản hồi",
+        "Phối hợp với lập trình viên để bàn giao thiết kế"
+      ],
+      "skills": [
+        "Figma",
+        "Bố cục giao diện",
+        "Tư duy trải nghiệm người dùng cơ bản",
+        "Bàn giao thiết kế cho lập trình viên"
+      ],
+      "next": [
+        "Nắm chắc nguyên tắc thiết kế giao diện",
+        "Hiểu luồng người dùng và hành trình sử dụng sản phẩm",
+        "Biết tạo nguyên mẫu, kiểm tra lỗi giao diện và ghi chú bàn giao rõ ràng",
+        "Xây dựng hồ sơ năng lực bằng dự án thực tế thay vì chỉ làm bài tập đẹp"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng",
+        "english": "Đọc hiểu tài liệu thiết kế, yêu cầu sản phẩm, phản hồi người dùng và trao đổi công việc cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Figma, hệ thống thiết kế cơ bản, tạo nguyên mẫu, hiểu quy trình sản phẩm và phối hợp với nhóm kỹ thuật.",
+        "discipline": "Yêu cầu đúng quy trình, đặt tên file rõ ràng, quản lý phiên bản thiết kế và bàn giao chi tiết."
+      }
+    },
+    {
+      "key": "senior-designer",
+      "title": "Nhà thiết kế cấp cao",
+      "income": "25–50 triệu/tháng",
+      "desc": "Vị trí có khả năng phụ trách luồng sản phẩm phức tạp, tự phân tích vấn đề, thiết kế giải pháp, kiểm chứng giả định và hướng dẫn nhà thiết kế mới.",
+      "insight": "Đây là bước chuyển từ người làm giao diện sang người giải quyết vấn đề sản phẩm. Nhà thiết kế cấp cao cần biết cân bằng giữa người dùng, mục tiêu kinh doanh, khả năng kỹ thuật và tính nhất quán của hệ thống.",
+      "tasks": [
+        "Phân tích vấn đề trải nghiệm người dùng",
+        "Thiết kế luồng sản phẩm phức tạp",
+        "Xây dựng và mở rộng hệ thống thiết kế",
+        "Hướng dẫn, góp ý và rà soát thiết kế của thành viên khác"
+      ],
+      "skills": [
+        "Nghiên cứu người dùng",
+        "Thiết kế luồng trải nghiệm",
+        "Hệ thống thiết kế",
+        "Trình bày và bảo vệ phương án thiết kế"
+      ],
+      "next": [
+        "Biết dùng dữ liệu và phản hồi người dùng để cải thiện thiết kế",
+        "Có khả năng làm việc độc lập với Product Manager và kỹ thuật",
+        "Hiểu chỉ số sản phẩm như chuyển đổi, giữ chân người dùng và mức độ hoàn thành tác vụ",
+        "Rèn kỹ năng hướng dẫn người mới và quản lý chất lượng thiết kế"
+      ],
+      "fdi": {
+        "salary": "40–80 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu sản phẩm, viết ghi chú thiết kế và trình bày phương án bằng tiếng Anh ở mức khá.",
+        "skills": "Nghiên cứu người dùng, hệ thống thiết kế, kiểm thử khả dụng, phân tích dữ liệu sản phẩm và phối hợp đa quốc gia.",
+        "discipline": "Yêu cầu cao về tính nhất quán, tài liệu hóa thiết kế, phản hồi đúng hạn và giải thích quyết định rõ ràng."
+      }
+    },
+    {
+      "key": "design-team-lead",
+      "title": "Trưởng nhóm thiết kế",
+      "income": "45–80 triệu/tháng",
+      "desc": "Quản lý một nhóm thiết kế, phân chia công việc, kiểm soát chất lượng giao diện, định hướng trải nghiệm và phối hợp với các nhóm sản phẩm, kỹ thuật, marketing.",
+      "insight": "Trưởng nhóm thiết kế cần chuyển từ làm tốt cá nhân sang nâng chất lượng thiết kế của cả đội. Thành công phụ thuộc vào khả năng định hướng, phản hồi, ưu tiên và xây quy trình thiết kế hiệu quả.",
+      "tasks": [
+        "Phân công và kiểm tra công việc thiết kế",
+        "Định hướng trải nghiệm người dùng cho sản phẩm hoặc nhóm sản phẩm",
+        "Quản lý hệ thống thiết kế và tiêu chuẩn giao diện",
+        "Phối hợp với Product Manager, kỹ thuật và lãnh đạo sản phẩm"
+      ],
+      "skills": [
+        "Lãnh đạo nhóm thiết kế",
+        "Quản lý chất lượng thiết kế",
+        "Tư duy sản phẩm",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Biết quản lý năng lực và hiệu suất của nhà thiết kế",
+        "Có khả năng xây quy trình nghiên cứu, thiết kế, bàn giao và kiểm thử",
+        "Hiểu chiến lược sản phẩm và ưu tiên kinh doanh",
+        "Rèn kỹ năng ra quyết định khi có xung đột giữa người dùng, kỹ thuật và kinh doanh"
+      ],
+      "fdi": {
+        "salary": "70–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày định hướng, phản hồi thiết kế và phối hợp với nhóm quốc tế.",
+        "skills": "Lãnh đạo thiết kế, chiến lược trải nghiệm người dùng, quản lý hệ thống thiết kế, nghiên cứu người dùng và phân tích dữ liệu sản phẩm.",
+        "discipline": "Áp lực cao về chất lượng, tốc độ, sự nhất quán và khả năng phối hợp nhiều bên."
+      }
+    },
+    {
+      "key": "product-design-manager",
+      "title": "Quản lý thiết kế sản phẩm",
+      "income": "70–140 triệu/tháng",
+      "desc": "Vai trò quản lý cấp trung, chịu trách nhiệm chiến lược thiết kế sản phẩm, tổ chức đội ngũ thiết kế, quy trình nghiên cứu, hệ thống thiết kế và chất lượng trải nghiệm trên nhiều sản phẩm hoặc nhóm tính năng.",
+      "insight": "Ở cấp này, thiết kế không còn chỉ là màn hình mà là năng lực tổ chức. Người quản lý thiết kế cần xây đội, chuẩn hóa quy trình, kết nối thiết kế với dữ liệu, sản phẩm và mục tiêu kinh doanh.",
+      "tasks": [
+        "Quản lý đội ngũ thiết kế sản phẩm",
+        "Xây dựng chiến lược trải nghiệm người dùng",
+        "Chuẩn hóa quy trình nghiên cứu, thiết kế và bàn giao",
+        "Phối hợp với lãnh đạo sản phẩm, kỹ thuật, dữ liệu và kinh doanh"
+      ],
+      "skills": [
+        "Quản lý con người",
+        "Chiến lược thiết kế sản phẩm",
+        "Nghiên cứu và dữ liệu người dùng",
+        "Quản trị hệ thống thiết kế"
+      ],
+      "next": [
+        "Có khả năng xây dựng cơ cấu đội thiết kế",
+        "Hiểu tài chính sản phẩm, tăng trưởng và chỉ số kinh doanh",
+        "Biết quản lý ngân sách, nguồn lực và ưu tiên thiết kế",
+        "Phát triển năng lực lãnh đạo cấp cao và tầm nhìn thiết kế"
+      ],
+      "fdi": {
+        "salary": "120–220 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để quản lý nhóm quốc tế, báo cáo cấp vùng và làm việc với lãnh đạo nước ngoài.",
+        "skills": "Chiến lược trải nghiệm người dùng, quản lý đội thiết kế, nghiên cứu người dùng, dữ liệu sản phẩm, hệ thống thiết kế và quản trị thay đổi.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm về chất lượng trải nghiệm, hiệu quả đội ngũ và tác động của thiết kế đến sản phẩm."
+      }
+    },
+    {
+      "key": "design-director",
+      "title": "Giám đốc thiết kế",
+      "income": "120–350+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình thiết kế, chịu trách nhiệm tầm nhìn thiết kế, văn hóa thiết kế, tiêu chuẩn trải nghiệm, hệ thống thiết kế, đội ngũ thiết kế và tác động của thiết kế đến chiến lược doanh nghiệp.",
+      "insight": "Ở cấp giám đốc thiết kế, kỹ năng thiết kế trực tiếp chỉ là nền tảng. Điều quan trọng hơn là tầm nhìn, lãnh đạo tổ chức, năng lực kết nối thương hiệu, sản phẩm, công nghệ, dữ liệu và kinh doanh.",
+      "tasks": [
+        "Xây dựng tầm nhìn thiết kế cho doanh nghiệp",
+        "Quản lý các nhóm thiết kế sản phẩm, thương hiệu hoặc nghiên cứu",
+        "Định hình tiêu chuẩn trải nghiệm người dùng trên toàn hệ sinh thái sản phẩm",
+        "Làm việc với ban lãnh đạo, công nghệ, sản phẩm, marketing và khách hàng chiến lược"
+      ],
+      "skills": [
+        "Lãnh đạo thiết kế cấp cao",
+        "Chiến lược trải nghiệm",
+        "Quản trị tổ chức thiết kế",
+        "Tư duy kinh doanh và thương hiệu"
+      ],
+      "next": [
+        "Giám đốc trải nghiệm khách hàng",
+        "Giám đốc sản phẩm",
+        "Cố vấn thiết kế sản phẩm",
+        "Nhà sáng lập sản phẩm số hoặc studio thiết kế"
+      ],
+      "fdi": {
+        "salary": "200–500+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành, có thể trình bày chiến lược thiết kế với tập đoàn, nhà đầu tư, đối tác và khách hàng quốc tế.",
+        "skills": "Chiến lược thiết kế, lãnh đạo tổ chức, trải nghiệm khách hàng, hệ thống thiết kế, thương hiệu, dữ liệu và đổi mới sản phẩm.",
+        "discipline": "Áp lực rất cao, yêu cầu tầm nhìn dài hạn, khả năng ra quyết định, quản trị đội ngũ và trách nhiệm với trải nghiệm toàn doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nha-thiet-ke-ui",
+      "title": "Nhà thiết kế UI",
+      "short": "Thiết kế giao diện trực quan cho website, ứng dụng và sản phẩm số.",
+      "subtitle": "Phù hợp người mạnh về thẩm mỹ, bố cục, màu sắc, kiểu chữ và tính nhất quán giao diện.",
+      "role": "Tạo giao diện người dùng rõ ràng, đẹp, dễ nhìn, nhất quán và phù hợp với thương hiệu, hệ thống thiết kế và yêu cầu sản phẩm.",
+      "responsibilities": [
+        "Đảm bảo giao diện đúng nhận diện thương hiệu và dễ sử dụng.",
+        "Xây dựng bố cục, màu sắc, kiểu chữ, biểu tượng và thành phần giao diện.",
+        "Phối hợp với lập trình viên để bàn giao thiết kế chính xác."
+      ],
+      "tasks": [
+        "Thiết kế màn hình website hoặc ứng dụng.",
+        "Xây dựng thư viện thành phần giao diện.",
+        "Chuẩn bị trạng thái giao diện như mặc định, lỗi, trống dữ liệu, đang tải.",
+        "Kiểm tra giao diện sau khi lập trình viên triển khai."
+      ],
+      "skills": [
+        "Figma",
+        "Bố cục giao diện",
+        "Màu sắc và kiểu chữ",
+        "Hệ thống thiết kế"
+      ],
+      "degree": [
+        "Có thể học từ thiết kế đồ họa, mỹ thuật ứng dụng, truyền thông đa phương tiện, công nghệ thông tin hoặc tự học qua dự án thực tế.",
+        "Bằng cấp là lợi thế, nhưng hồ sơ năng lực và tư duy thiết kế thực tế quan trọng hơn."
+      ],
+      "day": [
+        "Sáng rà soát yêu cầu, phản hồi và màn hình cần thiết kế.",
+        "Trong ngày thiết kế giao diện, chỉnh sửa thành phần, trao đổi với UX, sản phẩm và kỹ thuật.",
+        "Cuối ngày kiểm tra tính nhất quán, chuẩn bị bàn giao và cập nhật tiến độ."
+      ],
+      "next": "Muốn phát triển cần học sâu trải nghiệm người dùng, nghiên cứu người dùng, hệ thống thiết kế và tư duy sản phẩm."
+    },
+    {
+      "key": "nha-thiet-ke-ux",
+      "title": "Nhà thiết kế UX",
+      "short": "Nghiên cứu hành vi người dùng, thiết kế luồng trải nghiệm, cấu trúc thông tin và cách người dùng hoàn thành mục tiêu trong sản phẩm.",
+      "subtitle": "Phù hợp người thích phân tích, quan sát, đặt câu hỏi và giải quyết vấn đề người dùng.",
+      "role": "Hiểu nhu cầu người dùng, phân tích vấn đề, thiết kế luồng sử dụng và kiểm chứng giải pháp để sản phẩm dễ dùng và hiệu quả hơn.",
+      "responsibilities": [
+        "Xác định vấn đề thật của người dùng và sản phẩm.",
+        "Thiết kế luồng thao tác, sơ đồ hành trình và cấu trúc thông tin.",
+        "Kiểm thử khả dụng và đề xuất cải tiến trải nghiệm."
+      ],
+      "tasks": [
+        "Phỏng vấn hoặc khảo sát người dùng.",
+        "Vẽ luồng người dùng và cấu trúc thông tin.",
+        "Tạo nguyên mẫu để kiểm thử.",
+        "Phân tích phản hồi và đề xuất cải tiến sản phẩm."
+      ],
+      "skills": [
+        "Nghiên cứu người dùng",
+        "Thiết kế luồng trải nghiệm",
+        "Kiểm thử khả dụng",
+        "Phân tích hành vi"
+      ],
+      "degree": [
+        "Phù hợp với nền tảng thiết kế, tâm lý học, truyền thông, công nghệ thông tin, quản trị sản phẩm hoặc nghiên cứu người dùng.",
+        "Người trái ngành có thể chuyển sang nếu có tư duy phân tích, biết nghiên cứu và có dự án thực tế."
+      ],
+      "day": [
+        "Sáng xem dữ liệu, phản hồi người dùng hoặc yêu cầu sản phẩm.",
+        "Trong ngày phân tích hành trình, thiết kế luồng, tạo nguyên mẫu hoặc tổ chức kiểm thử.",
+        "Cuối ngày tổng hợp phát hiện, đề xuất giải pháp và trao đổi với nhóm sản phẩm."
+      ],
+      "next": "Có thể phát triển thành nhà thiết kế sản phẩm, nhà nghiên cứu người dùng, trưởng nhóm thiết kế hoặc Product Manager."
+    },
+    {
+      "key": "product-designer",
+      "title": "Product Designer",
+      "short": "Thiết kế sản phẩm số từ vấn đề, luồng trải nghiệm, giao diện đến tác động lên chỉ số sản phẩm.",
+      "subtitle": "Vai trò kết hợp UI, UX, tư duy sản phẩm, dữ liệu và phối hợp đa bộ phận.",
+      "role": "Phụ trách giải pháp thiết kế cho một tính năng hoặc sản phẩm, từ hiểu vấn đề, thiết kế trải nghiệm, tạo giao diện, kiểm chứng đến cải tiến sau khi phát hành.",
+      "responsibilities": [
+        "Đảm bảo thiết kế giải quyết đúng vấn đề người dùng và mục tiêu sản phẩm.",
+        "Kết nối giữa người dùng, kinh doanh, kỹ thuật và dữ liệu.",
+        "Theo dõi hiệu quả thiết kế sau khi sản phẩm được triển khai."
+      ],
+      "tasks": [
+        "Phân tích yêu cầu sản phẩm và hành vi người dùng.",
+        "Thiết kế luồng, giao diện và nguyên mẫu.",
+        "Làm việc với Product Manager, lập trình viên và dữ liệu.",
+        "Đánh giá tác động thiết kế qua phản hồi và chỉ số sản phẩm."
+      ],
+      "skills": [
+        "Tư duy sản phẩm",
+        "UI/UX",
+        "Dữ liệu sản phẩm",
+        "Trình bày giải pháp thiết kế"
+      ],
+      "degree": [
+        "Phù hợp với người học thiết kế, công nghệ thông tin, truyền thông đa phương tiện, kinh doanh số hoặc tự học có dự án sản phẩm thật.",
+        "Cần hồ sơ năng lực thể hiện quy trình tư duy, không chỉ hình ảnh giao diện đẹp."
+      ],
+      "day": [
+        "Sáng trao đổi với Product Manager về mục tiêu, dữ liệu và ưu tiên sản phẩm.",
+        "Trong ngày nghiên cứu vấn đề, thiết kế luồng, tạo giao diện và phối hợp với kỹ thuật.",
+        "Cuối ngày rà soát phản hồi, cập nhật phương án và chuẩn bị bàn giao hoặc kiểm thử."
+      ],
+      "next": "Có thể phát triển lên nhà thiết kế cấp cao, trưởng nhóm thiết kế, quản lý thiết kế sản phẩm hoặc chuyển ngang sang Product Manager."
+    },
+{
+  "key": "nha-nghien-cuu-trai-nghiem-nguoi-dung",
+  "title": "Nhà nghiên cứu trải nghiệm người dùng",
+  "short": "Nghiên cứu hành vi và nhu cầu người dùng để cải thiện sản phẩm số.",
+  "subtitle": "Vị trí chuyên sâu trong lĩnh vực UX.",
+  "role": "Thu thập dữ liệu định tính và định lượng nhằm hỗ trợ quyết định thiết kế sản phẩm.",
+  "responsibilities": [
+    "Nghiên cứu người dùng.",
+    "Phân tích hành vi sử dụng sản phẩm.",
+    "Đề xuất cải tiến trải nghiệm."
+  ],
+  "tasks": [
+    "Phỏng vấn người dùng.",
+    "Khảo sát và thu thập dữ liệu.",
+    "Xây dựng chân dung người dùng.",
+    "Phân tích kết quả nghiên cứu."
+  ],
+  "skills": [
+    "UX Research",
+    "Phân tích dữ liệu",
+    "Phỏng vấn",
+    "Tư duy sản phẩm"
+  ],
+  "degree": [
+    "Thiết kế, tâm lý học, marketing, công nghệ thông tin hoặc ngành liên quan."
+  ],
+  "day": [
+    "Thực hiện nghiên cứu.",
+    "Phân tích dữ liệu người dùng.",
+    "Làm việc với đội thiết kế và sản phẩm."
+  ],
+  "next": "Có thể phát triển thành UX Lead hoặc Product Designer."
+}
+  ],
+  "skills": [
+    {
+      "name": "Figma",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế giao diện",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế trải nghiệm người dùng",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Tư duy sản phẩm",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Nghiên cứu người dùng",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ thiết kế",
+      "items": [
+        {
+          "text": "Figma",
+          "url": ""
+        },
+        {
+          "text": "FigJam",
+          "url": ""
+        },
+        {
+          "text": "Adobe Illustrator",
+          "url": ""
+        },
+        {
+          "text": "Adobe Photoshop",
+          "url": ""
+        },
+        {
+          "text": "Sketch",
+          "url": ""
+        },
+        {
+          "text": "Framer",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Công cụ nghiên cứu và quản lý",
+      "items": [
+        {
+          "text": "Maze",
+          "url": ""
+        },
+        {
+          "text": "Hotjar",
+          "url": ""
+        },
+        {
+          "text": "Google Analytics",
+          "url": ""
+        },
+        {
+          "text": "Notion",
+          "url": ""
+        },
+        {
+          "text": "Jira",
+          "url": ""
+        },
+        {
+          "text": "Miro",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh thiết kế sản phẩm",
+          "url": ""
+        },
+        {
+          "text": "Hiểu HTML/CSS cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Dữ liệu sản phẩm",
+          "url": ""
+        },
+        {
+          "text": "Tư duy kinh doanh số",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo ý tưởng giao diện nhanh",
+      "Cao",
+      "AI có thể tạo gợi ý bố cục, hình ảnh minh họa, biến thể giao diện và nội dung mẫu rất nhanh."
+    ],
+    [
+      "Tạo nguyên mẫu hoặc màn hình mẫu",
+      "Trung bình – cao",
+      "Công cụ AI trong thiết kế có thể hỗ trợ dựng nhanh bản nháp, nhưng vẫn cần người kiểm tra logic trải nghiệm, tính nhất quán và khả năng triển khai."
+    ],
+    [
+      "Viết nội dung giao diện cơ bản",
+      "Trung bình – cao",
+      "AI hỗ trợ đặt nhãn nút, thông báo lỗi, hướng dẫn ngắn và nội dung trạng thái, nhưng cần người kiểm tra giọng điệu và bối cảnh người dùng."
+    ],
+    [
+      "Nghiên cứu người dùng và ra quyết định sản phẩm",
+      "Thấp – trung bình",
+      "AI có thể hỗ trợ tổng hợp dữ liệu và gợi ý giả thuyết, nhưng việc hiểu hành vi thật, bối cảnh kinh doanh và ra quyết định vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ học công cụ thiết kế mà phải hiểu người dùng, sản phẩm, dữ liệu và mục tiêu kinh doanh.",
+      "Biết dùng AI để tăng tốc tạo ý tưởng, nguyên mẫu, nội dung giao diện và phân tích phản hồi.",
+      "Xây dựng năng lực nghiên cứu người dùng, kiểm thử khả dụng và phân tích hành vi thay vì chỉ làm giao diện đẹp.",
+      "Học hệ thống thiết kế, thiết kế có khả năng mở rộng và bàn giao rõ ràng cho lập trình viên.",
+      "Phát triển kỹ năng trình bày, bảo vệ quyết định thiết kế và làm việc với nhiều bên liên quan."
+    ]
+  },
+  "forecast": [
+    [
+      "Thiết kế giao diện đơn giản sẽ bị tự động hóa mạnh",
+      "AI và thư viện giao diện có thể tạo nhanh nhiều màn hình cơ bản, làm giảm lợi thế của người chỉ biết dùng công cụ."
+    ],
+    [
+      "Thiết kế trải nghiệm và sản phẩm vẫn rất quan trọng",
+      "Doanh nghiệp vẫn cần người hiểu người dùng, dữ liệu, hành trình, mục tiêu kinh doanh và khả năng triển khai."
+    ],
+    [
+      "Product Designer có lợi thế hơn UI đơn thuần",
+      "Người kết hợp được UI, UX, sản phẩm, dữ liệu, nghiên cứu và giao tiếp với kỹ thuật sẽ có cơ hội thu nhập cao hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Product Manager (Quản lý sản phẩm)",
+      "url": "/nghe-nghiep/product-manager",
+      "desc": "Phù hợp người muốn mở rộng từ thiết kế trải nghiệm sang chiến lược sản phẩm, người dùng, dữ liệu và kết quả kinh doanh."
+    },
+    {
+      "title": "Thiết kế đồ họa",
+      "url": "/nghe-nghiep/thiet-ke-do-hoa",
+      "desc": "Phù hợp người mạnh về thẩm mỹ, hình ảnh, nhận diện thương hiệu và truyền thông thị giác."
+    },
+    {
+      "title": "Phát triển ứng dụng di động",
+      "url": "/nghe-nghiep/phat-trien-ung-dung-di-dong",
+      "desc": "Phù hợp người muốn chuyển từ thiết kế sản phẩm số sang xây dựng ứng dụng, đặc biệt nếu có nền tảng HTML/CSS hoặc lập trình cơ bản."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Tập trung nhiều công ty công nghệ, thương mại điện tử, tài chính số, giáo dục số, agency, startup và doanh nghiệp chuyển đổi số."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều ngân hàng, công ty công nghệ, tập đoàn lớn, sản phẩm nội bộ, nền tảng số và doanh nghiệp dịch vụ."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có nhiều công ty phần mềm, dịch vụ thuê ngoài, sản phẩm số và cơ hội làm việc từ xa."
+    ],
+    [
+      "Làm việc từ xa",
+      "Cao",
+      "UI UX có khả năng làm việc từ xa tốt nếu có hồ sơ năng lực rõ ràng, tiếng Anh và kỹ năng phối hợp trực tuyến."
+    ],
+    [
+      "Thị trường quốc tế",
+      "Trung bình – cao",
+      "Có cơ hội làm dự án quốc tế, nhưng cạnh tranh cao và yêu cầu hồ sơ năng lực, tiếng Anh, quy trình thiết kế rất rõ."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ deadline, phản hồi nhiều vòng, thay đổi yêu cầu và xung đột giữa người dùng, kinh doanh, kỹ thuật.",
+        "Thiết kế có thể bị đánh giá chủ quan nếu người làm không biết giải thích bằng dữ liệu và mục tiêu sản phẩm.",
+        "Giai đoạn ra mắt sản phẩm, đổi giao diện lớn hoặc tăng trưởng nhanh thường có áp lực cao."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nhiều vị trí UI UX có môi trường làm việc linh hoạt hơn các nghề phải trực ca hoặc đi công trường.",
+        "Làm trong startup, agency hoặc dự án gấp có thể phải chỉnh sửa ngoài giờ nhiều.",
+        "Khi lên quản lý thiết kế, thời gian làm trực tiếp giảm nhưng số cuộc họp, phản hồi và trách nhiệm tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau cổ, đau lưng và căng thẳng tinh thần.",
+        "Nhận phản hồi liên tục về sản phẩm thiết kế có thể gây áp lực tâm lý nếu thiếu kỹ năng tách cảm xúc khỏi công việc.",
+        "Cần quản lý thời gian, nghỉ mắt, vận động và xây thói quen lưu trữ file, phiên bản để giảm căng thẳng."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Giao diện đẹp chưa đủ để trở thành nhà thiết kế sản phẩm giỏi.",
+        "Người không biết giải thích quyết định thiết kế thường khó thuyết phục Product Manager, kỹ thuật hoặc lãnh đạo.",
+        "Hồ sơ năng lực tốt phải thể hiện quá trình tư duy, vấn đề, giải pháp và kết quả, không chỉ ảnh chụp màn hình đẹp."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học Figma mà không hiểu nguyên tắc thiết kế, hành vi người dùng và tư duy sản phẩm.",
+    "Làm giao diện đẹp nhưng không kiểm tra khả năng sử dụng và khả năng triển khai kỹ thuật.",
+    "Không biết trình bày lý do thiết kế nên dễ bị sửa theo cảm tính.",
+    "Hồ sơ năng lực chỉ có hình ảnh cuối cùng, thiếu bối cảnh vấn đề, quy trình và kết quả.",
+    "Không cập nhật AI, hệ thống thiết kế, dữ liệu sản phẩm và xu hướng trải nghiệm người dùng."
+  ],
+  "faq": [
+    [
+      "UI UX Design có dễ xin việc không?",
+      "Có nhu cầu, nhưng cạnh tranh cao. Vị trí tốt thường yêu cầu hồ sơ năng lực thực tế, tư duy sản phẩm, kỹ năng Figma, hiểu người dùng và khả năng phối hợp với kỹ thuật."
+    ],
+    [
+      "UI khác UX như thế nào?",
+      "UI tập trung vào giao diện nhìn thấy như bố cục, màu sắc, kiểu chữ và thành phần màn hình. UX tập trung vào trải nghiệm, luồng thao tác, hành vi người dùng và cách người dùng hoàn thành mục tiêu trong sản phẩm."
+    ],
+    [
+      "Người trái ngành có học UI UX được không?",
+      "Có thể. Người trái ngành nên bắt đầu từ nguyên tắc thiết kế giao diện, Figma, nghiên cứu người dùng, tư duy sản phẩm và xây hồ sơ năng lực bằng các dự án mô phỏng hoặc dự án thật."
+    ],
+    [
+      "AI có thay thế UI UX Designer không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các phần việc tạo giao diện mẫu, biến thể thiết kế và nội dung giao diện cơ bản. Nhưng người hiểu người dùng, sản phẩm, dữ liệu, chiến lược trải nghiệm và phối hợp triển khai vẫn rất cần thiết."
+    ],
+    [
+      "Muốn lên Product Designer cần học gì?",
+      "Cần học thêm tư duy sản phẩm, chỉ số sản phẩm, nghiên cứu người dùng, kiểm thử khả dụng, thiết kế luồng phức tạp, hệ thống thiết kế và kỹ năng làm việc với Product Manager, kỹ thuật, dữ liệu."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn học thiết kế số, công nghệ, sản phẩm, tiếng Anh và làm dự án thực tế sớm.",
+      "url": ""
+    },
+    {
+      "name": "Đại học RMIT Việt Nam",
+      "strength": "Mạnh về thiết kế, truyền thông, trải nghiệm số, tư duy quốc tế và hồ sơ năng lực.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kiến trúc TP.HCM",
+      "strength": "Có nền tảng tốt về mỹ thuật, thiết kế, bố cục, thị giác và tư duy sáng tạo.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Mỹ thuật Công nghiệp",
+      "strength": "Phù hợp người muốn xây nền tảng mỹ thuật ứng dụng, thiết kế thị giác và bố cục.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghệ Thông tin – Đại học Quốc gia TP.HCM",
+      "strength": "Phù hợp người muốn kết hợp thiết kế sản phẩm số với nền tảng công nghệ và phát triển phần mềm.",
+      "url": ""
+    }
+  ],
+  "conclusion": "UI UX Design là nghề có cơ hội tốt trong nền kinh tế số, đặc biệt với người biết kết hợp thẩm mỹ, trải nghiệm người dùng, tư duy sản phẩm, dữ liệu và khả năng phối hợp kỹ thuật. Tuy nhiên, AI và thư viện thiết kế đang làm giảm giá trị của các công việc giao diện đơn giản. Người muốn đi xa cần vượt khỏi việc chỉ dùng công cụ, phát triển năng lực nghiên cứu người dùng, thiết kế hệ thống, phân tích sản phẩm, trình bày quyết định thiết kế và tạo tác động thực sự đến sản phẩm."
+}

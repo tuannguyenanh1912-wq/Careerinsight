@@ -1,0 +1,681 @@
+{
+  "context": {
+    "field": "Công nghệ thông tin – Dữ liệu – AI",
+    "fieldUrl": "/linh-vuc/cong-nghe-thong-tin-du-lieu-ai",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "DevOps",
+  "lead": "DevOps là nghề phù hợp với người thích hệ thống, tự động hóa, triển khai phần mềm, hạ tầng công nghệ và độ ổn định vận hành. Đây là vai trò kết nối giữa lập trình, kiểm thử, vận hành, bảo mật và hạ tầng điện toán đám mây. DevOps không chỉ là người bấm nút triển khai, mà là người thiết kế quy trình phát hành, tự động hóa hạ tầng, giám sát hệ thống, xử lý sự cố và giúp sản phẩm chạy ổn định ở quy mô lớn.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích hệ thống",
+        "ci-good"
+      ],
+      [
+        "Giỏi xử lý sự cố",
+        "ci-good"
+      ],
+      [
+        "Thích tự động hóa",
+        "ci-good"
+      ],
+      [
+        "Có thể trực sự cố ngoài giờ",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại áp lực vận hành",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic hệ thống",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Chịu áp lực",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu cách phần mềm được xây dựng, kiểm thử, triển khai và vận hành trong môi trường thật.",
+      "Có tư duy tự động hóa, giảm thao tác thủ công và giảm lỗi con người.",
+      "Bình tĩnh khi hệ thống gặp sự cố, biết phân tích nguyên nhân và khôi phục dịch vụ nhanh.",
+      "Làm việc tốt với lập trình viên, kiểm thử, bảo mật, dữ liệu và đội vận hành."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "DevOps"
+    ],
+    [
+      "Tên quốc tế",
+      "DevOps Engineer"
+    ],
+    [
+      "Lĩnh vực",
+      "Công nghệ thông tin – dữ liệu – AI"
+    ],
+    [
+      "Nhóm tính chất",
+      "Hạ tầng, triển khai, tự động hóa, vận hành hệ thống"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–42"
+    ],
+    [
+      "Môi trường",
+      "Công ty công nghệ, ngân hàng, thương mại điện tử, sản phẩm số, hạ tầng đám mây"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật công nghệ",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Lập trình viên, kiểm thử phần mềm, an ninh mạng, quản trị hệ thống, kỹ sư dữ liệu, quản lý sản phẩm, nhà cung cấp hạ tầng đám mây"
+    ]
+  ],
+  "path": [
+    {
+      "key": "devops",
+      "title": "DevOps",
+      "income": "20–40 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề DevOps, thường phụ trách hỗ trợ triển khai phần mềm, quản lý môi trường chạy ứng dụng, viết kịch bản tự động hóa cơ bản và theo dõi hệ thống.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần hiểu hệ điều hành, mạng, máy chủ, mã nguồn, quy trình triển khai và cách ứng dụng vận hành thay vì chỉ học công cụ rời rạc.",
+      "tasks": [
+        "Hỗ trợ triển khai ứng dụng lên môi trường kiểm thử hoặc sản xuất",
+        "Viết kịch bản tự động hóa cơ bản",
+        "Theo dõi nhật ký hệ thống và cảnh báo",
+        "Phối hợp với lập trình viên để xử lý lỗi triển khai"
+      ],
+      "skills": [
+        "Linux",
+        "Git",
+        "Docker",
+        "Mạng máy tính cơ bản"
+      ],
+      "next": [
+        "Nắm chắc Linux, mạng, máy chủ và quy trình triển khai phần mềm",
+        "Biết viết kịch bản tự động hóa bằng Bash hoặc Python",
+        "Hiểu container, biến môi trường, nhật ký hệ thống và cơ chế giám sát",
+        "Làm quen với quy trình tích hợp và triển khai liên tục"
+      ],
+      "fdi": {
+        "salary": "35–60 triệu/tháng",
+        "english": "Đọc hiểu tài liệu kỹ thuật, lỗi hệ thống, hướng dẫn triển khai và trao đổi công việc bằng tiếng Anh là lợi thế lớn.",
+        "skills": "Linux, Docker, Git, điện toán đám mây cơ bản, giám sát hệ thống và quy trình triển khai.",
+        "discipline": "Yêu cầu cao về tuân thủ quy trình, ghi chép thay đổi, kiểm soát rủi ro và phản ứng nhanh khi có sự cố."
+      }
+    },
+    {
+      "key": "senior-devops",
+      "title": "DevOps cấp cao",
+      "income": "45–80 triệu/tháng",
+      "desc": "Vị trí có khả năng thiết kế quy trình triển khai, quản lý hạ tầng tự động, tối ưu hệ thống, xử lý sự cố phức tạp và nâng cao độ ổn định vận hành.",
+      "insight": "DevOps cấp cao cần chuyển từ người vận hành công cụ sang người thiết kế hệ thống triển khai và vận hành. Giá trị nằm ở khả năng làm hệ thống ổn định, dễ mở rộng và ít phụ thuộc thao tác thủ công.",
+      "tasks": [
+        "Thiết kế quy trình tích hợp và triển khai liên tục",
+        "Tự động hóa hạ tầng bằng mã",
+        "Quản lý cụm container và môi trường đám mây",
+        "Xử lý sự cố hiệu năng, triển khai và hạ tầng"
+      ],
+      "skills": [
+        "Kubernetes",
+        "Hạ tầng bằng mã",
+        "Giám sát hệ thống",
+        "Điện toán đám mây"
+      ],
+      "next": [
+        "Thiết kế được quy trình triển khai an toàn và có khả năng quay lui",
+        "Hiểu sâu bảo mật hạ tầng, phân quyền và quản lý bí mật hệ thống",
+        "Biết tối ưu chi phí hạ tầng và hiệu năng vận hành",
+        "Rèn kỹ năng hướng dẫn DevOps junior và phối hợp với nhiều nhóm kỹ thuật"
+      ],
+      "fdi": {
+        "salary": "70–120 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên sâu, viết tài liệu vận hành và trao đổi trực tiếp với nhóm kỹ thuật quốc tế.",
+        "skills": "Kubernetes, Terraform, giám sát, điện toán đám mây, bảo mật hạ tầng, tự động hóa và xử lý sự cố.",
+        "discipline": "Áp lực cao về độ ổn định hệ thống, kiểm soát thay đổi, thời gian khôi phục và chất lượng vận hành."
+      }
+    },
+    {
+      "key": "devops-team-lead",
+      "title": "Trưởng nhóm DevOps",
+      "income": "70–120 triệu/tháng",
+      "desc": "Quản lý nhóm DevOps, chịu trách nhiệm tiêu chuẩn triển khai, hạ tầng, giám sát, xử lý sự cố, bảo mật vận hành và phối hợp với các nhóm phát triển sản phẩm.",
+      "insight": "Đây là bước chuyển từ chuyên gia kỹ thuật sang người dẫn dắt vận hành. Trưởng nhóm DevOps phải đảm bảo cả đội làm việc theo quy trình rõ ràng, hệ thống có khả năng chịu lỗi và sự cố được xử lý có phương pháp.",
+      "tasks": [
+        "Quản lý nhóm DevOps và phân công công việc",
+        "Xây dựng tiêu chuẩn triển khai, giám sát và xử lý sự cố",
+        "Thiết kế kiến trúc hạ tầng cho nhiều sản phẩm",
+        "Phối hợp với lập trình, bảo mật, dữ liệu và sản phẩm"
+      ],
+      "skills": [
+        "Lãnh đạo kỹ thuật",
+        "Kiến trúc hạ tầng",
+        "Quản lý sự cố",
+        "Quản lý chi phí hạ tầng"
+      ],
+      "next": [
+        "Biết xây dựng quy trình vận hành chuẩn cho nhiều nhóm",
+        "Có khả năng quản lý rủi ro hạ tầng, bảo mật và chi phí",
+        "Hiểu mục tiêu kinh doanh và yêu cầu độ ổn định của từng hệ thống",
+        "Rèn kỹ năng quản lý con người, ngân sách và kế hoạch hạ tầng dài hạn"
+      ],
+      "fdi": {
+        "salary": "110–180 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, viết tài liệu, báo cáo sự cố và phối hợp với nhóm quốc tế.",
+        "skills": "Quản lý đội DevOps, kiến trúc đám mây, quản lý sự cố, tiêu chuẩn vận hành, bảo mật và tối ưu chi phí.",
+        "discipline": "Chịu trách nhiệm cao về độ ổn định, tốc độ phát hành, an toàn hệ thống và hiệu quả vận hành."
+      }
+    },
+    {
+      "key": "technology-infrastructure-manager",
+      "title": "Quản lý hạ tầng công nghệ",
+      "income": "100–180 triệu/tháng",
+      "desc": "Vai trò quản lý cấp trung, chịu trách nhiệm hạ tầng công nghệ, nền tảng triển khai, vận hành hệ thống, độ ổn định, bảo mật, chi phí và năng lực mở rộng của doanh nghiệp.",
+      "insight": "Ở cấp này, công việc không chỉ là vận hành máy chủ hoặc đám mây. Người quản lý hạ tầng cần biết xây hệ thống, xây đội, kiểm soát ngân sách, quản trị rủi ro và đảm bảo hạ tầng phục vụ tăng trưởng sản phẩm.",
+      "tasks": [
+        "Quản lý hạ tầng công nghệ của doanh nghiệp",
+        "Xây dựng chiến lược vận hành và mở rộng hệ thống",
+        "Kiểm soát chi phí đám mây, bảo mật và độ ổn định",
+        "Làm việc với lãnh đạo, sản phẩm, dữ liệu và an ninh mạng"
+      ],
+      "skills": [
+        "Quản lý hạ tầng",
+        "Chiến lược vận hành",
+        "Quản trị rủi ro công nghệ",
+        "Quản lý ngân sách"
+      ],
+      "next": [
+        "Có năng lực xây dựng kiến trúc hạ tầng cấp doanh nghiệp",
+        "Biết cân bằng chi phí, hiệu năng, bảo mật và tốc độ phát triển",
+        "Quản lý tốt nhà cung cấp hạ tầng, đội kỹ thuật và quy trình vận hành",
+        "Phát triển năng lực lãnh đạo cấp cao"
+      ],
+      "fdi": {
+        "salary": "160–280 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, nhà cung cấp quốc tế, kiểm toán công nghệ và lãnh đạo khu vực.",
+        "skills": "Quản lý hạ tầng đa đám mây, quản trị vận hành, bảo mật, chi phí, nhân sự kỹ thuật và kế hoạch khôi phục thảm họa.",
+        "discipline": "Chuẩn mực cao về an toàn, tuân thủ, kiểm soát thay đổi, ngân sách và tính liên tục của hệ thống."
+      }
+    },
+    {
+      "key": "technology-infrastructure-director",
+      "title": "Giám đốc hạ tầng công nghệ",
+      "income": "180–500+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình hạ tầng và DevOps, chịu trách nhiệm chiến lược hạ tầng, nền tảng công nghệ, độ tin cậy hệ thống, an toàn vận hành, ngân sách hạ tầng và khả năng mở rộng toàn doanh nghiệp.",
+      "insight": "Ở cấp giám đốc hạ tầng công nghệ, năng lực kỹ thuật là nền tảng nhưng trọng tâm là chiến lược, quản trị tổ chức, rủi ro, chi phí, độ tin cậy và khả năng hỗ trợ tăng trưởng kinh doanh.",
+      "tasks": [
+        "Xây dựng chiến lược hạ tầng công nghệ dài hạn",
+        "Quản lý ngân sách hạ tầng, đội ngũ vận hành và nhà cung cấp",
+        "Đảm bảo độ tin cậy, bảo mật, khả năng mở rộng và khôi phục hệ thống",
+        "Làm việc với ban lãnh đạo, giám đốc công nghệ, an ninh mạng, tài chính và đối tác"
+      ],
+      "skills": [
+        "Chiến lược hạ tầng công nghệ",
+        "Lãnh đạo cấp cao",
+        "Quản trị độ tin cậy hệ thống",
+        "Quản trị chi phí và rủi ro"
+      ],
+      "next": [
+        "Giám đốc công nghệ",
+        "Giám đốc vận hành công nghệ",
+        "Cố vấn hạ tầng và điện toán đám mây",
+        "Lãnh đạo nền tảng công nghệ cấp tập đoàn"
+      ],
+      "fdi": {
+        "salary": "300–800+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành, có thể trình bày chiến lược hạ tầng với tập đoàn, nhà đầu tư, kiểm toán và đối tác quốc tế.",
+        "skills": "Chiến lược hạ tầng, vận hành quy mô lớn, quản trị rủi ro, bảo mật, ngân sách, quản lý nhà cung cấp và lãnh đạo tổ chức kỹ thuật.",
+        "discipline": "Áp lực rất cao, chịu trách nhiệm với tính liên tục của hệ thống, an toàn dữ liệu, chi phí lớn và uy tín công nghệ của doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "devops-engineer",
+      "title": "DevOps Engineer",
+      "short": "Tự động hóa triển khai, quản lý hạ tầng, giám sát hệ thống và hỗ trợ quy trình phát hành phần mềm.",
+      "subtitle": "Vai trò phổ biến nhất trong nghề DevOps, kết nối giữa phát triển phần mềm và vận hành hệ thống.",
+      "role": "Thiết kế và vận hành quy trình triển khai phần mềm, tự động hóa hạ tầng, theo dõi hệ thống và hỗ trợ nhóm phát triển đưa sản phẩm lên môi trường thật.",
+      "responsibilities": [
+        "Đảm bảo phần mềm được triển khai ổn định, có kiểm soát và có thể quay lui khi cần.",
+        "Tự động hóa các bước triển khai, cấu hình và kiểm tra hệ thống.",
+        "Phối hợp với lập trình viên, kiểm thử, bảo mật và vận hành để giảm lỗi phát hành."
+      ],
+      "tasks": [
+        "Xây dựng quy trình tích hợp và triển khai liên tục.",
+        "Quản lý container, môi trường chạy ứng dụng và biến cấu hình.",
+        "Theo dõi nhật ký, cảnh báo và hiệu năng hệ thống.",
+        "Hỗ trợ xử lý lỗi khi triển khai hoặc khi hệ thống gặp sự cố."
+      ],
+      "skills": [
+        "Linux",
+        "Docker",
+        "Kubernetes",
+        "Tự động hóa triển khai"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành công nghệ thông tin, khoa học máy tính, mạng máy tính, kỹ thuật phần mềm hoặc ngành liên quan.",
+        "Có thể đi lên từ lập trình viên, quản trị hệ thống hoặc kỹ sư hạ tầng nếu có nền tảng hệ thống tốt."
+      ],
+      "day": [
+        "Sáng kiểm tra trạng thái hệ thống, cảnh báo, lỗi triển khai và kế hoạch phát hành.",
+        "Trong ngày viết kịch bản tự động hóa, cấu hình hạ tầng, hỗ trợ nhóm phát triển và xử lý sự cố.",
+        "Cuối ngày cập nhật thay đổi, kiểm tra giám sát và chuẩn bị cho các lần triển khai tiếp theo."
+      ],
+      "next": "Muốn phát triển cần học sâu điện toán đám mây, Kubernetes, hạ tầng bằng mã, bảo mật vận hành và thiết kế hệ thống ổn định."
+    },
+    {
+      "key": "site-reliability-engineer",
+      "title": "Site Reliability Engineer",
+      "short": "Tập trung vào độ tin cậy hệ thống, giám sát, tự động hóa xử lý sự cố, khả năng chịu tải và thời gian khôi phục.",
+      "subtitle": "Phù hợp người thích hệ thống quy mô lớn, độ ổn định, dữ liệu vận hành và xử lý sự cố phức tạp.",
+      "role": "Đảm bảo hệ thống hoạt động ổn định, có khả năng mở rộng, có cơ chế cảnh báo tốt và phục hồi nhanh khi xảy ra sự cố.",
+      "responsibilities": [
+        "Đo lường và cải thiện độ tin cậy của hệ thống.",
+        "Xây dựng cảnh báo, giám sát và quy trình xử lý sự cố.",
+        "Giảm thao tác thủ công bằng tự động hóa và công cụ vận hành."
+      ],
+      "tasks": [
+        "Thiết lập chỉ số độ tin cậy, cảnh báo và bảng theo dõi hệ thống.",
+        "Phân tích nguyên nhân gốc sau sự cố.",
+        "Tự động hóa tác vụ vận hành lặp lại.",
+        "Phối hợp với lập trình viên để cải thiện kiến trúc và khả năng chịu lỗi."
+      ],
+      "skills": [
+        "Giám sát hệ thống",
+        "Phân tích sự cố",
+        "Tự động hóa vận hành",
+        "Thiết kế hệ thống chịu lỗi"
+      ],
+      "degree": [
+        "Đại học công nghệ thông tin, khoa học máy tính, kỹ thuật phần mềm, mạng máy tính hoặc ngành liên quan.",
+        "Thường phù hợp với người đã có kinh nghiệm DevOps, Backend hoặc quản trị hệ thống."
+      ],
+      "day": [
+        "Sáng kiểm tra chỉ số độ ổn định, cảnh báo và các sự cố đang mở.",
+        "Trong ngày phân tích hiệu năng, cải thiện giám sát, tự động hóa vận hành và làm việc với nhóm phát triển.",
+        "Sau sự cố, viết báo cáo nguyên nhân, đề xuất hành động phòng ngừa và cập nhật quy trình."
+      ],
+      "next": "Có thể phát triển lên DevOps cấp cao, trưởng nhóm DevOps, kiến trúc sư hạ tầng hoặc quản lý hạ tầng công nghệ."
+    },
+    {
+      "key": "ky-su-ha-tang-trien-khai",
+      "title": "Kỹ sư hạ tầng triển khai",
+      "short": "Quản lý môi trường máy chủ, mạng, cấu hình, triển khai ứng dụng và hạ tầng phục vụ vận hành sản phẩm.",
+      "subtitle": "Phù hợp người có nền tảng quản trị hệ thống, mạng và triển khai ứng dụng.",
+      "role": "Chuẩn bị, cấu hình và vận hành hạ tầng để phần mềm có thể chạy ổn định trong môi trường kiểm thử, sản xuất hoặc điện toán đám mây.",
+      "responsibilities": [
+        "Đảm bảo môi trường hạ tầng sẵn sàng cho triển khai ứng dụng.",
+        "Quản lý máy chủ, cấu hình, mạng, chứng chỉ, lưu trữ và tài nguyên.",
+        "Phối hợp với DevOps, lập trình viên và an ninh mạng để duy trì vận hành."
+      ],
+      "tasks": [
+        "Cấu hình máy chủ, mạng, miền, chứng chỉ và tài nguyên hệ thống.",
+        "Triển khai ứng dụng lên môi trường kiểm thử hoặc sản xuất.",
+        "Theo dõi tài nguyên máy chủ, dung lượng, hiệu năng và lỗi hệ thống.",
+        "Hỗ trợ sao lưu, khôi phục và nâng cấp hạ tầng."
+      ],
+      "skills": [
+        "Quản trị Linux hoặc Windows Server",
+        "Mạng máy tính",
+        "Cấu hình máy chủ",
+        "Sao lưu và khôi phục"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành công nghệ thông tin, mạng máy tính, hệ thống thông tin hoặc ngành kỹ thuật liên quan.",
+        "Có thể bắt đầu từ hỗ trợ kỹ thuật, quản trị hệ thống hoặc vận hành hạ tầng."
+      ],
+      "day": [
+        "Sáng kiểm tra tài nguyên máy chủ, trạng thái dịch vụ và các yêu cầu triển khai.",
+        "Trong ngày cấu hình môi trường, hỗ trợ triển khai, xử lý lỗi hạ tầng và cập nhật tài liệu.",
+        "Cuối ngày rà soát thay đổi, kiểm tra sao lưu và ghi nhận việc cần theo dõi."
+      ],
+      "next": "Muốn phát triển cần học Docker, Kubernetes, điện toán đám mây, hạ tầng bằng mã và giám sát hệ thống hiện đại."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Linux và hệ điều hành máy chủ",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Docker và Kubernetes",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Điện toán đám mây",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Tự động hóa triển khai",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Giám sát và xử lý sự cố",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ triển khai và hạ tầng",
+      "items": [
+        {
+          "text": "Docker",
+          "url": ""
+        },
+        {
+          "text": "Kubernetes",
+          "url": ""
+        },
+        {
+          "text": "Terraform",
+          "url": ""
+        },
+        {
+          "text": "Ansible",
+          "url": ""
+        },
+        {
+          "text": "Jenkins",
+          "url": ""
+        },
+        {
+          "text": "GitLab CI/CD",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Nền tảng và giám sát",
+      "items": [
+        {
+          "text": "AWS",
+          "url": ""
+        },
+        {
+          "text": "Microsoft Azure",
+          "url": ""
+        },
+        {
+          "text": "Google Cloud",
+          "url": ""
+        },
+        {
+          "text": "Prometheus",
+          "url": ""
+        },
+        {
+          "text": "Grafana",
+          "url": ""
+        },
+        {
+          "text": "ELK Stack",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "AWS Certified DevOps Engineer",
+          "url": ""
+        },
+        {
+          "text": "Certified Kubernetes Administrator",
+          "url": ""
+        },
+        {
+          "text": "Microsoft Azure Administrator",
+          "url": ""
+        },
+        {
+          "text": "Google Cloud Professional DevOps Engineer",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kỹ thuật hạ tầng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết kịch bản tự động hóa đơn giản",
+      "Cao",
+      "AI có thể hỗ trợ tạo nhanh kịch bản Bash, Python, cấu hình mẫu và lệnh quản trị hệ thống."
+    ],
+    [
+      "Phân tích lỗi triển khai phổ biến",
+      "Trung bình – cao",
+      "AI có thể đọc thông báo lỗi, gợi ý nguyên nhân và đề xuất cách xử lý, đặc biệt với lỗi phổ biến trong Docker, Kubernetes hoặc đám mây."
+    ],
+    [
+      "Tạo cấu hình hạ tầng mẫu",
+      "Trung bình",
+      "AI có thể hỗ trợ viết cấu hình Terraform, Kubernetes hoặc pipeline mẫu, nhưng vẫn cần người kiểm tra bảo mật, quyền truy cập và rủi ro vận hành."
+    ],
+    [
+      "Xử lý sự cố hệ thống nghiêm trọng",
+      "Thấp – trung bình",
+      "AI hỗ trợ phân tích dữ liệu và gợi ý hướng xử lý, nhưng quyết định khôi phục hệ thống vẫn cần người có kinh nghiệm và hiểu bối cảnh."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ học công cụ mà phải hiểu nền tảng hệ điều hành, mạng, bảo mật, lưu trữ và cách ứng dụng vận hành.",
+      "Biết dùng AI để tăng tốc viết cấu hình, phân tích lỗi và tạo tài liệu, nhưng luôn kiểm tra rủi ro trước khi áp dụng.",
+      "Nâng cấp từ triển khai thủ công sang thiết kế quy trình tự động hóa, hạ tầng bằng mã và vận hành có đo lường.",
+      "Hiểu bảo mật hạ tầng, quản lý quyền truy cập, quản lý bí mật hệ thống và kiểm soát thay đổi.",
+      "Phát triển tiếng Anh kỹ thuật để đọc tài liệu, xử lý sự cố với nhà cung cấp quốc tế và làm việc trong môi trường toàn cầu."
+    ]
+  },
+  "forecast": [
+    [
+      "DevOps thủ công sẽ giảm lợi thế",
+      "Các thao tác triển khai, cấu hình và kiểm tra lặp lại sẽ ngày càng được tự động hóa bằng công cụ, AI và hạ tầng bằng mã."
+    ],
+    [
+      "Nhu cầu về độ tin cậy hệ thống tăng mạnh",
+      "Doanh nghiệp phụ thuộc nhiều hơn vào sản phẩm số nên cần người đảm bảo hệ thống ổn định, có thể mở rộng và phục hồi nhanh khi có sự cố."
+    ],
+    [
+      "Điện toán đám mây và bảo mật trở thành năng lực bắt buộc",
+      "DevOps tương lai cần hiểu chi phí đám mây, bảo mật, giám sát, dữ liệu vận hành và khả năng đáp ứng quy mô lớn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Cloud Engineer (Kỹ sư điện toán đám mây)",
+      "url": "/nghe-nghiep/cloud-engineer",
+      "desc": "Phù hợp người muốn chuyên sâu vào điện toán đám mây, kiến trúc hạ tầng, dịch vụ đám mây và tối ưu chi phí."
+    },
+    {
+      "title": "An ninh mạng",
+      "url": "/nghe-nghiep/an-ninh-mang",
+      "desc": "Phù hợp người muốn chuyển sang bảo mật hệ thống, kiểm soát truy cập, phòng thủ hạ tầng và quản trị rủi ro an toàn thông tin."
+    },
+    {
+      "title": "Quản trị hệ thống & hạ tầng IT",
+      "url": "/nghe-nghiep/quan-tri-he-thong-ha-tang-it",
+      "desc": "Gần với DevOps ở nền tảng máy chủ, mạng, lưu trữ, tài khoản, thiết bị và vận hành hạ tầng doanh nghiệp."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Nhu cầu lớn từ công ty công nghệ, thương mại điện tử, tài chính, ngân hàng, logistics, giáo dục, sản phẩm số và doanh nghiệp chuyển đổi số."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều tập đoàn công nghệ, ngân hàng, viễn thông, cơ quan chuyển đổi số, trung tâm dữ liệu và doanh nghiệp lớn."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có nhiều công ty phần mềm, dịch vụ thuê ngoài, trung tâm công nghệ và cơ hội làm việc từ xa."
+    ],
+    [
+      "Bình Dương mới",
+      "Trung bình – cao",
+      "Nhu cầu tăng ở doanh nghiệp sản xuất, khu công nghiệp, hệ thống quản trị nội bộ và hạ tầng công nghệ cho nhà máy thông minh."
+    ],
+    [
+      "Làm việc từ xa",
+      "Cao",
+      "DevOps có thể làm từ xa tốt nếu hệ thống, quy trình, bảo mật và quyền truy cập được thiết kế phù hợp."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao khi hệ thống lỗi, triển khai thất bại, người dùng không truy cập được hoặc dịch vụ bị gián đoạn.",
+        "Có thể phải trực sự cố ngoài giờ, cuối tuần hoặc theo ca nếu làm ở hệ thống quan trọng.",
+        "Sai sót nhỏ trong cấu hình, quyền truy cập hoặc triển khai có thể gây ảnh hưởng lớn đến toàn bộ sản phẩm."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nhiều vị trí DevOps có giờ làm linh hoạt, nhưng sự cố hệ thống có thể phát sinh ngoài giờ hành chính.",
+        "Ở công ty có quy trình vận hành tốt, lịch trực và cảnh báo rõ ràng thì cân bằng cuộc sống tốt hơn.",
+        "Khi lên quản lý hạ tầng, số giờ viết cấu hình giảm nhưng áp lực trách nhiệm và họp phối hợp tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Trực sự cố ban đêm hoặc áp lực khôi phục hệ thống có thể gây căng thẳng và mất ngủ.",
+        "Ngồi lâu trước màn hình, theo dõi cảnh báo và xử lý lỗi kéo dài dễ gây mỏi mắt, đau lưng và căng thẳng tinh thần.",
+        "Cần quản lý lịch trực, ghi chép quy trình, phân quyền rõ và tránh phụ thuộc vào một cá nhân duy nhất."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "DevOps giỏi không phải người biết nhiều công cụ nhất, mà là người làm hệ thống ổn định, dễ triển khai và dễ khôi phục.",
+        "Nếu thiếu nền tảng mạng, Linux, bảo mật và lập trình cơ bản, rất dễ dùng công cụ sai cách.",
+        "Vai trò này thường được nhớ đến khi có sự cố, nên khả năng giao tiếp bình tĩnh và giải thích rõ ràng rất quan trọng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Học quá nhiều công cụ nhưng không hiểu nền tảng Linux, mạng, bảo mật và cách ứng dụng vận hành.",
+    "Triển khai thủ công nhiều bước mà không tự động hóa hoặc không có khả năng quay lui.",
+    "Không ghi chép thay đổi, không có tài liệu vận hành và không kiểm soát quyền truy cập.",
+    "Chỉ tập trung chạy được hệ thống mà bỏ qua giám sát, cảnh báo, sao lưu và khôi phục.",
+    "Không học quản lý chi phí đám mây, dẫn đến hệ thống chạy tốn kém và khó kiểm soát."
+  ],
+  "faq": [
+    [
+      "DevOps có dễ xin việc không?",
+      "Có, nhưng không phải vị trí dễ cho người hoàn toàn mới. DevOps thường cần nền tảng lập trình, hệ điều hành, mạng, máy chủ, triển khai và vận hành hệ thống. Người có kinh nghiệm lập trình, quản trị hệ thống hoặc hạ tầng sẽ có lợi thế."
+    ],
+    [
+      "DevOps có cần biết lập trình không?",
+      "Có, nhưng không nhất thiết phải lập trình như Backend hoặc Frontend. DevOps cần biết viết kịch bản, đọc mã, hiểu cách ứng dụng chạy, xử lý lỗi và tự động hóa quy trình."
+    ],
+    [
+      "DevOps khác quản trị hệ thống như thế nào?",
+      "Quản trị hệ thống truyền thống tập trung vào máy chủ, tài khoản, mạng và vận hành hạ tầng. DevOps mở rộng thêm tự động hóa, triển khai phần mềm, tích hợp liên tục, hạ tầng bằng mã, container và phối hợp chặt với nhóm phát triển."
+    ],
+    [
+      "AI có thay thế DevOps không?",
+      "AI sẽ hỗ trợ mạnh việc viết cấu hình, phân tích lỗi và tạo kịch bản tự động hóa. Tuy nhiên, thiết kế hạ tầng, bảo mật, xử lý sự cố nghiêm trọng, quản lý rủi ro và quyết định vận hành vẫn cần con người có kinh nghiệm."
+    ],
+    [
+      "Người mới nên học gì để theo DevOps?",
+      "Nên học Linux, mạng máy tính, Git, Docker, một ngôn ngữ viết kịch bản, quy trình triển khai phần mềm, giám sát hệ thống và nền tảng điện toán đám mây trước khi học sâu Kubernetes hoặc Terraform."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về công nghệ thông tin, khoa học máy tính, hệ thống, mạng và nền tảng kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghệ – Đại học Quốc gia Hà Nội",
+      "strength": "Có nền tảng tốt về công nghệ thông tin, khoa học máy tính, hệ thống phần mềm và an toàn thông tin.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Mạnh về kỹ thuật phần mềm, hệ thống thông tin, mạng, hạ tầng và công nghệ ứng dụng.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Công nghệ Bưu chính Viễn thông",
+      "strength": "Phù hợp người muốn theo mạng máy tính, hệ thống, an toàn thông tin, viễn thông và hạ tầng công nghệ.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Có thế mạnh về phần mềm, tiếng Anh, quy trình doanh nghiệp, dự án thực tế và môi trường công nghệ.",
+      "url": ""
+    }
+  ],
+  "conclusion": "DevOps là nghề có thu nhập dài hạn tốt, nhu cầu cao và vai trò ngày càng quan trọng khi doanh nghiệp phụ thuộc nhiều vào sản phẩm số, điện toán đám mây và hệ thống vận hành liên tục. Tuy nhiên, đây cũng là nghề áp lực cao, đòi hỏi nền tảng kỹ thuật vững, khả năng tự động hóa, xử lý sự cố, bảo mật và phối hợp đa nhóm. Người muốn đi xa cần vượt khỏi việc triển khai thủ công, nâng cấp lên thiết kế hạ tầng, quản trị độ tin cậy, tối ưu chi phí, bảo mật vận hành và lãnh đạo hạ tầng công nghệ."
+}

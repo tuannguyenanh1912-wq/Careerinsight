@@ -1,0 +1,681 @@
+{
+  "context": {
+    "field": "Công nghệ thông tin – Dữ liệu – AI",
+    "fieldUrl": "/linh-vuc/cong-nghe-thong-tin-du-lieu-ai",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Product Manager (Quản lý sản phẩm)",
+  "lead": "Product Manager là nghề phù hợp với người thích sản phẩm số, hiểu người dùng, có tư duy kinh doanh, dữ liệu và khả năng phối hợp nhiều bộ phận. Đây là vai trò kết nối giữa khách hàng, kinh doanh, thiết kế, kỹ thuật, dữ liệu và ban lãnh đạo để xác định sản phẩm nên làm gì, ưu tiên gì và tạo ra giá trị ra sao. Để đi xa, Product Manager cần vượt khỏi việc quản lý yêu cầu, phát triển năng lực chiến lược sản phẩm, phân tích dữ liệu, hiểu công nghệ, nghiên cứu thị trường, ra quyết định và dẫn dắt đội ngũ liên phòng ban.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích sản phẩm số",
+        "ci-good"
+      ],
+      [
+        "Tư duy kinh doanh",
+        "ci-good"
+      ],
+      [
+        "Giao tiếp tốt",
+        "ci-good"
+      ],
+      [
+        "Áp lực ưu tiên cao",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại mơ hồ",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic dữ liệu",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Tư duy chiến lược",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu người dùng, vấn đề thị trường và mục tiêu kinh doanh trước khi đề xuất tính năng.",
+      "Biết dùng dữ liệu, phản hồi khách hàng và nghiên cứu thị trường để ra quyết định.",
+      "Giao tiếp tốt với kỹ thuật, thiết kế, kinh doanh, marketing, chăm sóc khách hàng và ban lãnh đạo.",
+      "Chịu được sự mơ hồ, xung đột ưu tiên và áp lực kết quả sản phẩm."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Product Manager"
+    ],
+    [
+      "Tên quốc tế",
+      "Product Manager"
+    ],
+    [
+      "Lĩnh vực",
+      "Công nghệ thông tin – dữ liệu – AI"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sản phẩm số, kinh doanh, dữ liệu, phối hợp liên phòng ban"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–42"
+    ],
+    [
+      "Môi trường",
+      "Công ty công nghệ, sản phẩm số, thương mại điện tử, tài chính số, giáo dục số, doanh nghiệp chuyển đổi số"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật công nghệ/thị trường",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kỹ thuật, thiết kế sản phẩm, phân tích dữ liệu, marketing, kinh doanh, chăm sóc khách hàng, vận hành, ban lãnh đạo, khách hàng trọng điểm"
+    ]
+  ],
+  "path": [
+    {
+      "key": "product-manager",
+      "title": "Product Manager",
+      "income": "25–50 triệu/tháng",
+      "desc": "Vị trí chịu trách nhiệm quản lý một sản phẩm, nhóm tính năng hoặc một phần hành trình người dùng, từ xác định vấn đề, ưu tiên yêu cầu đến phối hợp triển khai và đo lường kết quả.",
+      "insight": "Đây là giai đoạn cần chứng minh khả năng biến vấn đề người dùng và mục tiêu kinh doanh thành kế hoạch sản phẩm rõ ràng. Người làm tốt không chỉ ghi nhận yêu cầu mà biết đặt câu hỏi đúng và ưu tiên đúng.",
+      "tasks": [
+        "Nghiên cứu người dùng và vấn đề sản phẩm",
+        "Viết yêu cầu sản phẩm và tiêu chí nghiệm thu",
+        "Phối hợp với thiết kế, kỹ thuật, dữ liệu và kinh doanh",
+        "Theo dõi chỉ số sản phẩm sau khi phát hành"
+      ],
+      "skills": [
+        "Tư duy sản phẩm",
+        "Phân tích dữ liệu cơ bản",
+        "Viết yêu cầu sản phẩm",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Hiểu sâu người dùng và hành trình sử dụng sản phẩm",
+        "Biết xác định ưu tiên dựa trên tác động kinh doanh và nguồn lực",
+        "Theo dõi được các chỉ số sản phẩm quan trọng",
+        "Rèn kỹ năng làm việc với kỹ thuật và thiết kế ở mức đủ sâu"
+      ],
+      "fdi": {
+        "salary": "40–80 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu sản phẩm, viết yêu cầu, trình bày ý tưởng và trao đổi công việc bằng tiếng Anh.",
+        "skills": "Phân tích dữ liệu, nghiên cứu người dùng, quản lý lộ trình sản phẩm, viết tài liệu yêu cầu, phối hợp nhóm quốc tế.",
+        "discipline": "Yêu cầu rõ ràng về mục tiêu, số liệu, tiến độ, trách nhiệm và cách ra quyết định."
+      }
+    },
+    {
+      "key": "senior-product-manager",
+      "title": "Product Manager cấp cao",
+      "income": "45–90 triệu/tháng",
+      "desc": "Vị trí quản lý sản phẩm ở mức phức tạp hơn, có khả năng định hướng chiến lược cho nhóm tính năng lớn, phân tích tác động kinh doanh và dẫn dắt quyết định sản phẩm quan trọng.",
+      "insight": "Đây là bước chuyển từ quản lý tính năng sang quản lý kết quả. Product Manager cấp cao cần biết nói không, xử lý mâu thuẫn ưu tiên và đưa ra quyết định dựa trên dữ liệu, thị trường và chiến lược.",
+      "tasks": [
+        "Xây dựng lộ trình sản phẩm trung hạn",
+        "Phân tích dữ liệu hành vi người dùng và hiệu quả kinh doanh",
+        "Ưu tiên danh mục tính năng theo tác động",
+        "Dẫn dắt các sáng kiến sản phẩm quan trọng"
+      ],
+      "skills": [
+        "Chiến lược sản phẩm",
+        "Phân tích dữ liệu sản phẩm",
+        "Quản lý ưu tiên",
+        "Thuyết phục và ra quyết định"
+      ],
+      "next": [
+        "Có khả năng quản lý nhiều nhóm tính năng liên quan",
+        "Biết kết nối sản phẩm với doanh thu, tăng trưởng hoặc hiệu quả vận hành",
+        "Hiểu sâu mô hình kinh doanh của doanh nghiệp",
+        "Rèn năng lực huấn luyện Product Manager mới"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày chiến lược, viết tài liệu và phối hợp với đội sản phẩm quốc tế.",
+        "skills": "Chiến lược sản phẩm, phân tích dữ liệu nâng cao, nghiên cứu thị trường, quản lý lộ trình, thử nghiệm sản phẩm.",
+        "discipline": "Áp lực cao về mục tiêu tăng trưởng, chất lượng quyết định và khả năng phối hợp nhiều bên."
+      }
+    },
+    {
+      "key": "product-lead",
+      "title": "Trưởng nhóm sản phẩm",
+      "income": "70–130 triệu/tháng",
+      "desc": "Vai trò dẫn dắt một nhóm Product Manager hoặc một mảng sản phẩm lớn, chịu trách nhiệm về định hướng, ưu tiên, năng lực đội nhóm và kết quả sản phẩm.",
+      "insight": "Trưởng nhóm sản phẩm không chỉ làm sản phẩm giỏi mà phải giúp người khác làm sản phẩm tốt hơn. Đây là giai đoạn chuyển từ cá nhân tạo kết quả sang xây đội ngũ tạo kết quả.",
+      "tasks": [
+        "Quản lý nhóm Product Manager",
+        "Thiết lập mục tiêu và lộ trình cho một mảng sản phẩm",
+        "Phối hợp với kỹ thuật, thiết kế, dữ liệu, marketing và kinh doanh",
+        "Đánh giá kết quả sản phẩm và năng lực đội nhóm"
+      ],
+      "skills": [
+        "Lãnh đạo sản phẩm",
+        "Quản lý đội nhóm",
+        "Quản trị danh mục sản phẩm",
+        "Giao tiếp với lãnh đạo"
+      ],
+      "next": [
+        "Biết xây dựng tiêu chuẩn làm sản phẩm trong đội",
+        "Có khả năng quản lý nhiều mục tiêu sản phẩm cùng lúc",
+        "Rèn kỹ năng phát triển nhân sự và phân quyền",
+        "Hiểu chiến lược công ty và cách sản phẩm đóng góp vào tăng trưởng"
+      ],
+      "fdi": {
+        "salary": "120–220 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để quản lý nhóm, báo cáo cấp vùng và làm việc với lãnh đạo nước ngoài.",
+        "skills": "Lãnh đạo sản phẩm, quản lý danh mục, huấn luyện đội nhóm, phân tích kinh doanh, chiến lược tăng trưởng.",
+        "discipline": "Yêu cầu cao về tính minh bạch, quản lý ưu tiên, chất lượng đội nhóm và trách nhiệm với kết quả."
+      }
+    },
+    {
+      "key": "product-director",
+      "title": "Giám đốc sản phẩm",
+      "income": "120–250 triệu/tháng",
+      "desc": "Vai trò quản lý cấp cao, chịu trách nhiệm chiến lược sản phẩm, danh mục sản phẩm, đội ngũ sản phẩm và kết quả kinh doanh của một hoặc nhiều dòng sản phẩm.",
+      "insight": "Ở cấp giám đốc sản phẩm, trọng tâm không còn là từng tính năng mà là chiến lược thị trường, tăng trưởng, định vị, mô hình kinh doanh và năng lực tổ chức sản phẩm.",
+      "tasks": [
+        "Xây dựng chiến lược sản phẩm cấp công ty hoặc cấp mảng",
+        "Quản lý danh mục sản phẩm và ngân sách liên quan",
+        "Làm việc với ban lãnh đạo, kỹ thuật, marketing, kinh doanh và tài chính",
+        "Định hướng đội ngũ sản phẩm và hệ thống đo lường kết quả"
+      ],
+      "skills": [
+        "Chiến lược sản phẩm cấp cao",
+        "Quản trị danh mục sản phẩm",
+        "Tư duy kinh doanh",
+        "Lãnh đạo liên phòng ban"
+      ],
+      "next": [
+        "Có năng lực xây dựng tổ chức sản phẩm quy mô lớn",
+        "Biết quản trị ngân sách, nguồn lực và hiệu quả đầu tư sản phẩm",
+        "Hiểu cạnh tranh thị trường, định vị và chiến lược tăng trưởng",
+        "Phát triển năng lực điều hành cấp cao"
+      ],
+      "fdi": {
+        "salary": "200–400 triệu/tháng",
+        "english": "Cần tiếng Anh cấp điều hành để trình bày chiến lược, quản lý lãnh đạo cấp trung và làm việc với tập đoàn hoặc nhà đầu tư.",
+        "skills": "Chiến lược sản phẩm, quản trị danh mục, tăng trưởng, định vị thị trường, tài chính sản phẩm, lãnh đạo tổ chức.",
+        "discipline": "Chuẩn mực làm việc rất cao, chịu trách nhiệm với doanh thu, tăng trưởng, hiệu quả đầu tư và năng lực đội ngũ."
+      }
+    },
+    {
+      "key": "chief-product-strategy-officer",
+      "title": "Giám đốc chiến lược sản phẩm",
+      "income": "200–600+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình sản phẩm, chịu trách nhiệm tầm nhìn dài hạn, chiến lược danh mục, đổi mới sản phẩm, định vị thị trường và năng lực cạnh tranh sản phẩm của doanh nghiệp.",
+      "insight": "Ở cấp này, Product Manager đã vượt khỏi quản lý sản phẩm hằng ngày để tham gia định hình hướng đi của doanh nghiệp. Thành công phụ thuộc vào tầm nhìn, dữ liệu, thị trường, công nghệ, tài chính và khả năng ra quyết định chiến lược.",
+      "tasks": [
+        "Xây dựng tầm nhìn và chiến lược sản phẩm dài hạn",
+        "Định hướng danh mục sản phẩm và cơ hội tăng trưởng mới",
+        "Làm việc với ban điều hành, nhà đầu tư, đối tác và khách hàng chiến lược",
+        "Dẫn dắt đổi mới sản phẩm, AI, dữ liệu và mô hình kinh doanh mới"
+      ],
+      "skills": [
+        "Tầm nhìn chiến lược",
+        "Đổi mới sản phẩm",
+        "Phân tích thị trường",
+        "Lãnh đạo cấp điều hành"
+      ],
+      "next": [
+        "Tổng giám đốc công ty công nghệ",
+        "Nhà sáng lập sản phẩm số",
+        "Cố vấn chiến lược sản phẩm",
+        "Thành viên ban điều hành hoặc hội đồng quản trị"
+      ],
+      "fdi": {
+        "salary": "350–900+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp chiến lược, có thể làm việc với tập đoàn, nhà đầu tư, đối tác quốc tế và đội ngũ đa quốc gia.",
+        "skills": "Chiến lược sản phẩm, chiến lược tăng trưởng, dữ liệu, AI, đổi mới mô hình kinh doanh, quản trị danh mục và lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu ra quyết định dựa trên dữ liệu, chịu trách nhiệm với tăng trưởng dài hạn và năng lực cạnh tranh của doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "associate-product-manager",
+      "title": "Associate Product Manager",
+      "short": "Hỗ trợ Product Manager nghiên cứu người dùng, viết yêu cầu, theo dõi tính năng và phân tích dữ liệu cơ bản.",
+      "subtitle": "Vị trí phù hợp cho người mới vào nghề sản phẩm.",
+      "role": "Hỗ trợ quản lý sản phẩm trong việc thu thập yêu cầu, làm rõ vấn đề người dùng, chuẩn bị tài liệu và theo dõi tiến độ triển khai tính năng.",
+      "responsibilities": [
+        "Hỗ trợ làm rõ yêu cầu sản phẩm.",
+        "Theo dõi tiến độ tính năng được giao.",
+        "Thu thập phản hồi người dùng và dữ liệu sử dụng cơ bản."
+      ],
+      "tasks": [
+        "Ghi nhận và phân loại yêu cầu từ người dùng hoặc bộ phận kinh doanh.",
+        "Viết tài liệu yêu cầu đơn giản.",
+        "Kiểm tra tính năng sau khi phát triển.",
+        "Theo dõi chỉ số cơ bản sau khi phát hành."
+      ],
+      "skills": [
+        "Tư duy sản phẩm cơ bản",
+        "Viết tài liệu rõ ràng",
+        "Phân tích dữ liệu cơ bản",
+        "Giao tiếp"
+      ],
+      "degree": [
+        "Đại học công nghệ thông tin, quản trị kinh doanh, marketing, hệ thống thông tin, kinh tế, dữ liệu hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có tư duy sản phẩm, khả năng học nhanh, kỹ năng phân tích và sản phẩm cá nhân hoặc dự án thực tế."
+      ],
+      "day": [
+        "Sáng rà soát yêu cầu, phản hồi người dùng và nhiệm vụ sản phẩm.",
+        "Trong ngày viết tài liệu, trao đổi với thiết kế, kỹ thuật, kiểm thử hoặc kinh doanh.",
+        "Cuối ngày cập nhật tiến độ, ghi chú vấn đề và theo dõi chỉ số sau phát hành."
+      ],
+      "next": "Muốn lên Product Manager cần hiểu người dùng sâu hơn, biết ưu tiên yêu cầu, đọc dữ liệu sản phẩm và làm việc tốt với kỹ thuật."
+    },
+    {
+      "key": "product-owner",
+      "title": "Product Owner",
+      "short": "Quản lý danh sách yêu cầu, làm rõ tính năng, ưu tiên công việc và đảm bảo đội phát triển hiểu đúng mục tiêu sản phẩm.",
+      "subtitle": "Phổ biến trong các nhóm phát triển phần mềm theo quy trình linh hoạt.",
+      "role": "Đại diện yêu cầu sản phẩm trong nhóm phát triển, chịu trách nhiệm làm rõ phạm vi, ưu tiên công việc và nghiệm thu tính năng.",
+      "responsibilities": [
+        "Đảm bảo đội kỹ thuật hiểu đúng yêu cầu và ưu tiên.",
+        "Quản lý danh sách tính năng, lỗi và cải tiến.",
+        "Nghiệm thu kết quả phát triển theo tiêu chí đã thống nhất."
+      ],
+      "tasks": [
+        "Viết và cập nhật yêu cầu sản phẩm.",
+        "Sắp xếp thứ tự ưu tiên trong danh sách công việc.",
+        "Tham gia họp với kỹ thuật, kiểm thử và thiết kế.",
+        "Kiểm tra tính năng trước khi phát hành."
+      ],
+      "skills": [
+        "Quản lý yêu cầu",
+        "Viết tiêu chí nghiệm thu",
+        "Hiểu quy trình phát triển phần mềm",
+        "Giao tiếp với kỹ thuật"
+      ],
+      "degree": [
+        "Đại học công nghệ thông tin, hệ thống thông tin, quản trị kinh doanh, kinh tế, marketing hoặc ngành liên quan.",
+        "Ưu tiên người từng làm Business Analyst, kiểm thử phần mềm, vận hành sản phẩm hoặc hỗ trợ khách hàng."
+      ],
+      "day": [
+        "Sáng cập nhật danh sách công việc, lỗi và ưu tiên trong nhóm.",
+        "Trong ngày làm rõ yêu cầu, trả lời câu hỏi từ kỹ thuật, kiểm thử và thiết kế.",
+        "Cuối ngày kiểm tra tiến độ, nghiệm thu tính năng và chuẩn bị yêu cầu tiếp theo."
+      ],
+      "next": "Có thể phát triển lên Product Manager nếu mở rộng từ quản lý yêu cầu sang nghiên cứu người dùng, chiến lược sản phẩm và chỉ số kinh doanh."
+    },
+    {
+      "key": "product-manager",
+      "title": "Product Manager",
+      "short": "Xác định vấn đề người dùng, ưu tiên sản phẩm, phối hợp triển khai và chịu trách nhiệm kết quả sản phẩm.",
+      "subtitle": "Vai trò trung tâm giữa người dùng, kinh doanh, thiết kế, kỹ thuật và dữ liệu.",
+      "role": "Quản lý định hướng và kết quả của sản phẩm hoặc nhóm tính năng, đảm bảo sản phẩm giải quyết đúng vấn đề và tạo giá trị cho doanh nghiệp.",
+      "responsibilities": [
+        "Xác định vấn đề sản phẩm đáng giải quyết.",
+        "Ưu tiên tính năng theo tác động và nguồn lực.",
+        "Đo lường kết quả sau phát hành và điều chỉnh kế hoạch."
+      ],
+      "tasks": [
+        "Nghiên cứu người dùng và thị trường.",
+        "Xây dựng lộ trình sản phẩm.",
+        "Viết yêu cầu sản phẩm và phối hợp triển khai.",
+        "Theo dõi chỉ số, phản hồi và hiệu quả kinh doanh."
+      ],
+      "skills": [
+        "Tư duy sản phẩm",
+        "Phân tích dữ liệu",
+        "Chiến lược ưu tiên",
+        "Làm việc liên phòng ban"
+      ],
+      "degree": [
+        "Đại học công nghệ thông tin, kinh tế, quản trị kinh doanh, marketing, dữ liệu, thiết kế sản phẩm hoặc ngành liên quan.",
+        "Không bắt buộc đúng ngành nếu có kinh nghiệm sản phẩm, phân tích nghiệp vụ, marketing tăng trưởng, kỹ thuật hoặc kinh doanh số."
+      ],
+      "day": [
+        "Sáng kiểm tra chỉ số, phản hồi người dùng và tiến độ các tính năng.",
+        "Trong ngày làm việc với thiết kế, kỹ thuật, dữ liệu, marketing, kinh doanh và chăm sóc khách hàng.",
+        "Cuối ngày cập nhật quyết định sản phẩm, tài liệu, ưu tiên và kế hoạch tiếp theo."
+      ],
+      "next": "Muốn lên Product Manager cấp cao cần chứng minh khả năng tạo kết quả rõ ràng, ra quyết định dựa trên dữ liệu và quản lý sản phẩm có tác động lớn hơn."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tư duy sản phẩm",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu sản phẩm",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Nghiên cứu người dùng",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp liên phòng ban",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Chiến lược sản phẩm",
+      "level": "86%",
+      "percent": "86%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ quản lý sản phẩm",
+      "items": [
+        {
+          "text": "Jira",
+          "url": ""
+        },
+        {
+          "text": "Trello",
+          "url": ""
+        },
+        {
+          "text": "Notion",
+          "url": ""
+        },
+        {
+          "text": "Confluence",
+          "url": ""
+        },
+        {
+          "text": "Miro",
+          "url": ""
+        },
+        {
+          "text": "Figma",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Công cụ dữ liệu và đo lường",
+      "items": [
+        {
+          "text": "Google Analytics",
+          "url": ""
+        },
+        {
+          "text": "Firebase",
+          "url": ""
+        },
+        {
+          "text": "Amplitude",
+          "url": ""
+        },
+        {
+          "text": "Mixpanel",
+          "url": ""
+        },
+        {
+          "text": "SQL",
+          "url": ""
+        },
+        {
+          "text": "Excel / Google Sheets",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Scrum Product Owner",
+          "url": ""
+        },
+        {
+          "text": "Scrum Master",
+          "url": ""
+        },
+        {
+          "text": "Product Management Certificate",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh sản phẩm và công nghệ",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức AI ứng dụng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tổng hợp phản hồi người dùng",
+      "Cao",
+      "AI có thể hỗ trợ phân loại phản hồi, tóm tắt vấn đề lặp lại và phát hiện chủ đề nổi bật từ dữ liệu văn bản."
+    ],
+    [
+      "Viết tài liệu yêu cầu sản phẩm",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ tạo bản nháp tài liệu, tiêu chí nghiệm thu, câu chuyện người dùng và danh sách câu hỏi cần làm rõ."
+    ],
+    [
+      "Phân tích dữ liệu cơ bản",
+      "Trung bình",
+      "AI có thể hỗ trợ tạo truy vấn, đọc bảng dữ liệu, gợi ý chỉ số và giải thích xu hướng, nhưng vẫn cần người hiểu bối cảnh sản phẩm."
+    ],
+    [
+      "Chiến lược sản phẩm và ra quyết định ưu tiên",
+      "Thấp – trung bình",
+      "AI hỗ trợ thông tin và gợi ý phương án, nhưng quyết định cuối cùng cần con người cân nhắc thị trường, nguồn lực, rủi ro và mục tiêu kinh doanh."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Biết dùng AI để tăng tốc nghiên cứu người dùng, tổng hợp phản hồi, viết tài liệu và phân tích dữ liệu.",
+      "Không dừng ở quản lý yêu cầu; cần phát triển năng lực chiến lược, dữ liệu, kinh doanh và hiểu công nghệ.",
+      "Học cách đặt câu hỏi đúng cho AI, kiểm chứng kết quả và biến thông tin thành quyết định sản phẩm.",
+      "Hiểu AI ứng dụng để biết sản phẩm có thể thay đổi ra sao, không chỉ dùng AI như công cụ viết tài liệu.",
+      "Rèn năng lực giao tiếp, thuyết phục và ra quyết định trong môi trường mơ hồ vì đây là phần AI khó thay thế."
+    ]
+  },
+  "forecast": [
+    [
+      "Product Manager làm việc hành chính sẽ giảm lợi thế",
+      "Các việc như viết tài liệu mẫu, tổng hợp phản hồi, tạo báo cáo và phân loại yêu cầu sẽ được AI hỗ trợ mạnh."
+    ],
+    [
+      "Product Manager hiểu dữ liệu và AI sẽ có lợi thế",
+      "Doanh nghiệp cần người biết dùng dữ liệu, thử nghiệm, tự động hóa và AI để tạo sản phẩm tốt hơn, nhanh hơn."
+    ],
+    [
+      "Vai trò chiến lược sản phẩm vẫn quan trọng",
+      "AI có thể hỗ trợ phân tích, nhưng vẫn cần con người hiểu thị trường, người dùng, cạnh tranh, nguồn lực và mục tiêu kinh doanh."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Business Analyst (Phân tích nghiệp vụ)",
+      "url": "/nghe-nghiep/business-analyst",
+      "desc": "Phù hợp người muốn tập trung vào phân tích nghiệp vụ, làm rõ yêu cầu, quy trình và kết nối giữa khách hàng với đội kỹ thuật."
+    },
+    {
+      "title": "Digital Marketing (Tiếp thị số)",
+      "url": "/nghe-nghiep/digital-marketing",
+      "desc": "Phù hợp người muốn chuyển sang tăng trưởng người dùng, truyền thông số, kênh bán hàng và tối ưu chuyển đổi."
+    },
+    {
+      "title": "Business Development (Phát triển kinh doanh)",
+      "url": "/nghe-nghiep/business-development",
+      "desc": "Phù hợp người mạnh về thị trường, đối tác, doanh thu, cơ hội kinh doanh và mở rộng sản phẩm."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Tập trung nhiều công ty công nghệ, thương mại điện tử, tài chính số, giáo dục số, bán lẻ, logistics và doanh nghiệp chuyển đổi số."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều tập đoàn công nghệ, ngân hàng, viễn thông, công ty phần mềm, nền tảng số và doanh nghiệp lớn cần đội sản phẩm."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có hệ sinh thái công nghệ phát triển, nhiều công ty phần mềm, sản phẩm số và cơ hội làm việc với thị trường quốc tế."
+    ],
+    [
+      "Làm việc từ xa",
+      "Cao",
+      "Product Manager có thể làm từ xa trong nhiều công ty công nghệ, nhưng vẫn cần giao tiếp, phối hợp và quản lý kỳ vọng rất tốt."
+    ],
+    [
+      "Thị trường quốc tế",
+      "Cao",
+      "Người có tiếng Anh tốt, hiểu sản phẩm số, dữ liệu và thị trường có thể làm với công ty khu vực hoặc toàn cầu."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ việc phải cân bằng giữa người dùng, kinh doanh, kỹ thuật, thiết kế, dữ liệu và ban lãnh đạo.",
+        "Product Manager thường phải ra quyết định khi thông tin chưa đầy đủ và nhiều bên có ưu tiên khác nhau.",
+        "Kết quả sản phẩm có thể bị đo rất rõ qua doanh thu, tăng trưởng, giữ chân người dùng, chuyển đổi hoặc hiệu quả vận hành."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nhiều công ty công nghệ có môi trường linh hoạt, nhưng Product Manager thường có lịch họp dày.",
+        "Giai đoạn ra mắt sản phẩm, xử lý sự cố, thay đổi chiến lược hoặc chạy mục tiêu tăng trưởng có thể phải làm ngoài giờ.",
+        "Ở cấp quản lý sản phẩm cao hơn, áp lực họp, ra quyết định và trách nhiệm kết quả tăng đáng kể."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Áp lực tinh thần cao do phải xử lý mâu thuẫn ưu tiên và kỳ vọng từ nhiều bên.",
+        "Lịch họp dày, làm việc với dữ liệu, tài liệu và phản hồi người dùng có thể gây mệt mỏi kéo dài.",
+        "Cần quản lý năng lượng, ưu tiên công việc và ranh giới thời gian để tránh kiệt sức."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Product Manager không phải là sếp của đội kỹ thuật, nhưng vẫn phải thuyết phục mọi người cùng đi theo hướng đúng.",
+        "Làm sản phẩm không phải lúc nào cũng hào nhoáng; rất nhiều thời gian dành cho dữ liệu, tài liệu, họp, làm rõ yêu cầu và xử lý xung đột.",
+        "Người chỉ biết nói ý tưởng nhưng không biết đo lường, ưu tiên và chịu trách nhiệm kết quả sẽ khó đi xa."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Nhầm Product Manager với người chỉ ghi nhận yêu cầu hoặc chuyển lời giữa các bộ phận.",
+    "Ưu tiên tính năng theo cảm tính thay vì dựa trên người dùng, dữ liệu và mục tiêu kinh doanh.",
+    "Không hiểu đủ về kỹ thuật nên đưa ra yêu cầu thiếu thực tế hoặc khó triển khai.",
+    "Không đo lường kết quả sau khi phát hành sản phẩm.",
+    "Giao tiếp mơ hồ, tài liệu thiếu rõ ràng và không quản lý kỳ vọng của các bên liên quan."
+  ],
+  "faq": [
+    [
+      "Product Manager có cần biết lập trình không?",
+      "Không bắt buộc phải lập trình giỏi, nhưng cần hiểu đủ về công nghệ, dữ liệu, quy trình phát triển phần mềm và giới hạn kỹ thuật để làm việc hiệu quả với đội kỹ thuật."
+    ],
+    [
+      "Product Manager khác Product Owner như thế nào?",
+      "Product Owner thường tập trung vào quản lý yêu cầu, danh sách công việc và phối hợp với đội phát triển. Product Manager thường rộng hơn, bao gồm người dùng, thị trường, chiến lược, chỉ số, tăng trưởng và kết quả kinh doanh."
+    ],
+    [
+      "Người trái ngành có làm Product Manager được không?",
+      "Có thể. Người từ Business Analyst, marketing, kinh doanh, thiết kế, kiểm thử, vận hành hoặc kỹ thuật đều có thể chuyển sang nếu hiểu sản phẩm số, người dùng, dữ liệu và có khả năng phối hợp tốt."
+    ],
+    [
+      "AI có thay thế Product Manager không?",
+      "AI sẽ hỗ trợ mạnh việc viết tài liệu, tổng hợp phản hồi, phân tích dữ liệu cơ bản và nghiên cứu nhanh. Tuy nhiên, ra quyết định sản phẩm, xử lý mâu thuẫn, hiểu bối cảnh thị trường và chịu trách nhiệm kết quả vẫn cần con người."
+    ],
+    [
+      "Mất bao lâu để lên Product Manager cấp cao?",
+      "Thông thường cần khoảng 4–7 năm kinh nghiệm sản phẩm hoặc kinh nghiệm liên quan, tùy quy mô công ty, mức độ phức tạp sản phẩm và khả năng tạo kết quả đo lường được."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng tốt về kinh doanh, marketing, quản trị, phân tích thị trường và tư duy chiến lược.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Ngoại thương",
+      "strength": "Mạnh về kinh doanh, thương mại, tư duy thị trường, ngoại ngữ và môi trường cạnh tranh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Phù hợp người muốn xây nền tảng công nghệ, kỹ thuật phần mềm, dữ liệu và tư duy hệ thống.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng mạnh về công nghệ, kỹ thuật, hệ thống và tư duy giải quyết vấn đề.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn học công nghệ, sản phẩm số, tiếng Anh, quy trình phần mềm và làm dự án thực tế.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Product Manager là nghề có thu nhập dài hạn tốt, ảnh hưởng lớn đến sản phẩm và nhiều cơ hội phát triển trong công nghệ, dữ liệu và AI. Tuy nhiên, đây cũng là nghề áp lực cao vì phải cân bằng người dùng, kinh doanh, kỹ thuật, dữ liệu và chiến lược. Người muốn đi xa cần vượt khỏi việc quản lý yêu cầu, nâng cấp lên tư duy sản phẩm, dữ liệu, công nghệ, thị trường, giao tiếp, lãnh đạo và ra quyết định trong môi trường nhiều bất định."
+}

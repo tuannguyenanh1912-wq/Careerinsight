@@ -1,0 +1,730 @@
+{
+  "context": {
+    "field": "Bán hàng – Phát triển kinh doanh – Dịch vụ khách hàng",
+    "fieldUrl": "/linh-vuc/ban-hang-phat-trien-kinh-doanh-dich-vu-khach-hang",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Bán hàng doanh nghiệp (B2B Sales)",
+  "lead": "Bán hàng doanh nghiệp (B2B Sales) là nghề bán hàng cho khách hàng doanh nghiệp, phù hợp với người có khả năng giao tiếp, kiên trì, hiểu nhu cầu kinh doanh của khách hàng và chịu được áp lực doanh số. Khác với bán lẻ hoặc bán hàng tiêu dùng, B2B Sales thường có chu kỳ bán hàng dài hơn, nhiều người tham gia quyết định hơn và yêu cầu người bán hiểu sản phẩm, ngành hàng, quy trình mua sắm, ngân sách, hợp đồng và quan hệ khách hàng. Để đi xa, người làm B2B Sales cần vượt khỏi việc gọi điện chào hàng, phát triển năng lực tư vấn giải pháp, quản lý khách hàng lớn, đàm phán, dự báo doanh thu, sử dụng CRM và phối hợp với marketing, vận hành, tài chính, pháp lý, chăm sóc khách hàng.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích giao tiếp",
+        "ci-good"
+      ],
+      [
+        "Chịu áp lực doanh số",
+        "ci-good"
+      ],
+      [
+        "Kiên trì theo đuổi khách hàng",
+        "ci-good"
+      ],
+      [
+        "Thu nhập biến động theo kết quả",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại bị từ chối",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Tư duy kinh doanh",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Phân tích dữ liệu bán hàng",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Biết lắng nghe nhu cầu thật của khách hàng doanh nghiệp thay vì chỉ giới thiệu sản phẩm.",
+      "Có khả năng xây dựng quan hệ dài hạn với người ra quyết định, người ảnh hưởng và bộ phận mua hàng.",
+      "Theo dõi cơ hội bán hàng kỷ luật bằng CRM, lịch chăm sóc, báo giá, hợp đồng và dự báo doanh thu.",
+      "Chịu được áp lực chỉ tiêu, bị từ chối nhiều lần và chu kỳ bán hàng kéo dài.",
+      "Hiểu ngành của khách hàng, mô hình doanh thu, điểm đau vận hành và giá trị giải pháp đem lại."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Bán hàng doanh nghiệp (B2B Sales)"
+    ],
+    [
+      "Tên quốc tế",
+      "Business-to-Business Sales"
+    ],
+    [
+      "Lĩnh vực",
+      "Bán hàng – phát triển kinh doanh – dịch vụ khách hàng"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kinh doanh, quan hệ khách hàng, tư vấn giải pháp, doanh số"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–40"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, gặp khách hàng, đi thị trường, họp trực tuyến, sự kiện ngành"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật thị trường/sản phẩm",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Chủ doanh nghiệp, giám đốc mua hàng, giám đốc tài chính, giám đốc vận hành, trưởng bộ phận chuyên môn, đối tác kênh, marketing, chăm sóc khách hàng, pháp lý hợp đồng"
+    ]
+  ],
+  "path": [
+    {
+      "key": "b2b-sales-executive",
+      "title": "Nhân viên kinh doanh B2B",
+      "income": "10–20 triệu/tháng gồm lương cứng và hoa hồng",
+      "desc": "Cấp khởi đầu trong nghề Bán hàng doanh nghiệp B2B, thường phụ trách tìm kiếm khách hàng doanh nghiệp, gọi điện, gửi email, đặt lịch hẹn, giới thiệu sản phẩm, theo dõi báo giá và hỗ trợ chốt đơn.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên học cách tìm khách hàng đúng tệp, đặt câu hỏi, hiểu nhu cầu, quản lý danh sách khách hàng và theo dõi cơ hội bán hàng thay vì chỉ gọi càng nhiều càng tốt.",
+      "tasks": [
+        "Tìm kiếm khách hàng doanh nghiệp tiềm năng",
+        "Gọi điện, gửi email, nhắn tin và đặt lịch hẹn",
+        "Tư vấn sản phẩm hoặc giải pháp cơ bản",
+        "Cập nhật thông tin khách hàng và cơ hội bán hàng trên CRM",
+        "Theo dõi báo giá, hợp đồng và lịch chăm sóc khách hàng"
+      ],
+      "skills": [
+        "Tìm kiếm khách hàng",
+        "Giao tiếp bán hàng",
+        "Xử lý từ chối",
+        "CRM cơ bản",
+        "Hiểu sản phẩm"
+      ],
+      "next": [
+        "Hiểu rõ chân dung khách hàng mục tiêu",
+        "Biết đặt câu hỏi để phát hiện nhu cầu thật",
+        "Nắm quy trình bán hàng từ tìm kiếm đến chốt đơn",
+        "Quản lý lịch chăm sóc khách hàng kỷ luật",
+        "Đạt chỉ tiêu doanh số ổn định trong nhiều kỳ"
+      ],
+      "fdi": {
+        "salary": "15–30 triệu/tháng gồm lương cứng và hoa hồng",
+        "english": "Tiếng Anh giao tiếp và viết email thương mại là lợi thế, đặc biệt khi bán cho doanh nghiệp FDI hoặc khách hàng khu vực.",
+        "skills": "CRM, viết email bán hàng, thuyết trình cơ bản, quản lý dữ liệu khách hàng, hiểu quy trình mua hàng doanh nghiệp.",
+        "discipline": "Yêu cầu cao về báo cáo, theo dõi cơ hội bán hàng, tuân thủ quy trình và tính minh bạch trong dự báo doanh thu."
+      }
+    },
+    {
+      "key": "senior-b2b-sales",
+      "title": "Chuyên viên kinh doanh cấp cao",
+      "income": "20–40 triệu/tháng gồm lương cứng và hoa hồng",
+      "desc": "Phụ trách khách hàng có giá trị cao hơn, chu kỳ bán hàng phức tạp hơn và có khả năng tự quản lý cơ hội từ tiếp cận, tư vấn, báo giá, đàm phán đến chốt hợp đồng.",
+      "insight": "Đây là bước chuyển từ người bán hàng theo kịch bản sang người tư vấn giải pháp. Người làm tốt cần hiểu vấn đề kinh doanh của khách hàng và biết chứng minh giá trị bằng số liệu, hiệu quả hoặc lợi ích vận hành.",
+      "tasks": [
+        "Quản lý danh mục khách hàng và cơ hội bán hàng",
+        "Tư vấn giải pháp theo nhu cầu doanh nghiệp",
+        "Thuyết trình, báo giá và đàm phán điều kiện thương mại",
+        "Phối hợp với kỹ thuật, vận hành hoặc chăm sóc khách hàng",
+        "Dự báo doanh thu cá nhân theo tháng, quý"
+      ],
+      "skills": [
+        "Tư vấn giải pháp",
+        "Đàm phán",
+        "Thuyết trình",
+        "Quản lý cơ hội bán hàng",
+        "Phân tích nhu cầu khách hàng"
+      ],
+      "next": [
+        "Chốt được các hợp đồng có giá trị cao hơn",
+        "Biết làm việc với nhiều người ảnh hưởng trong cùng một khách hàng",
+        "Có khả năng dự báo doanh thu tương đối chính xác",
+        "Hướng dẫn nhân viên mới về quy trình bán hàng",
+        "Xây dựng được tệp khách hàng và mạng lưới quan hệ riêng"
+      ],
+      "fdi": {
+        "salary": "30–60 triệu/tháng gồm lương cứng, hoa hồng và thưởng",
+        "english": "Cần tiếng Anh làm việc tốt nếu bán cho doanh nghiệp nước ngoài, nhà máy FDI, công ty công nghệ hoặc khách hàng khu vực.",
+        "skills": "Quản lý khách hàng doanh nghiệp, trình bày giải pháp, CRM nâng cao, phân tích dữ liệu bán hàng, xử lý hợp đồng.",
+        "discipline": "Áp lực cao về chỉ tiêu, dự báo doanh thu, quy trình phê duyệt giá và quản lý thông tin khách hàng."
+      }
+    },
+    {
+      "key": "sales-team-leader",
+      "title": "Trưởng nhóm kinh doanh",
+      "income": "35–70 triệu/tháng gồm lương cứng, hoa hồng và thưởng nhóm",
+      "desc": "Quản lý một nhóm nhân viên kinh doanh, chịu trách nhiệm doanh số nhóm, phân bổ khách hàng, huấn luyện kỹ năng bán hàng và kiểm soát tiến độ các cơ hội bán hàng.",
+      "insight": "Trưởng nhóm kinh doanh không chỉ bán giỏi mà phải giúp người khác bán tốt. Đây là giai đoạn chuyển từ thành tích cá nhân sang năng lực huấn luyện, quản lý chỉ tiêu và điều phối nguồn lực.",
+      "tasks": [
+        "Quản lý chỉ tiêu doanh số của nhóm",
+        "Phân bổ khách hàng, khu vực hoặc ngành phụ trách",
+        "Theo dõi phễu bán hàng và chất lượng cơ hội",
+        "Huấn luyện nhân viên về gọi điện, gặp khách, báo giá và chốt hợp đồng",
+        "Báo cáo kết quả, rủi ro và dự báo doanh thu cho cấp trên"
+      ],
+      "skills": [
+        "Quản lý đội nhóm",
+        "Huấn luyện bán hàng",
+        "Quản lý phễu bán hàng",
+        "Dự báo doanh thu",
+        "Xử lý xung đột"
+      ],
+      "next": [
+        "Biết xây dựng quy trình bán hàng cho nhóm",
+        "Đọc được dữ liệu chuyển đổi, tỷ lệ chốt và chất lượng khách hàng",
+        "Huấn luyện được nhân viên yếu lên mức đạt chỉ tiêu",
+        "Phối hợp tốt với marketing, vận hành và chăm sóc khách hàng",
+        "Có năng lực tuyển dụng, kèm cặp và giữ chân nhân sự bán hàng"
+      ],
+      "fdi": {
+        "salary": "50–90 triệu/tháng tùy ngành và chính sách thưởng",
+        "english": "Cần tiếng Anh để báo cáo, họp, làm việc với quản lý nước ngoài hoặc khách hàng doanh nghiệp quốc tế.",
+        "skills": "Quản lý đội bán hàng, phân tích dữ liệu bán hàng, huấn luyện, CRM, lập kế hoạch doanh số.",
+        "discipline": "Yêu cầu quản trị minh bạch, báo cáo định kỳ, dự báo sát thực tế và tuân thủ quy trình bán hàng."
+      }
+    },
+    {
+      "key": "sales-manager",
+      "title": "Trưởng phòng kinh doanh",
+      "income": "60–120 triệu/tháng gồm lương cứng, thưởng doanh số và thưởng hiệu quả",
+      "desc": "Quản lý phòng kinh doanh, chịu trách nhiệm chiến lược bán hàng, chỉ tiêu doanh thu, cơ cấu đội ngũ, chính sách giá, khách hàng trọng điểm và phối hợp liên phòng ban.",
+      "insight": "Ở cấp trưởng phòng, bán hàng không còn là nỗ lực cá nhân mà là hệ thống. Người làm tốt cần xây kênh bán hàng, quy trình, chính sách, dữ liệu, đội ngũ và quan hệ khách hàng lớn.",
+      "tasks": [
+        "Xây dựng kế hoạch doanh số theo tháng, quý, năm",
+        "Quản lý đội ngũ kinh doanh và trưởng nhóm",
+        "Theo dõi khách hàng lớn và các thương vụ quan trọng",
+        "Làm việc với marketing, tài chính, pháp lý, vận hành và chăm sóc khách hàng",
+        "Đề xuất chính sách giá, chiết khấu, kênh bán và chiến lược tăng trưởng"
+      ],
+      "skills": [
+        "Chiến lược bán hàng",
+        "Quản lý doanh thu",
+        "Lãnh đạo phòng ban",
+        "Quản lý khách hàng lớn",
+        "Phân tích thị trường"
+      ],
+      "next": [
+        "Xây dựng được hệ thống bán hàng có thể mở rộng",
+        "Kiểm soát tốt doanh thu, biên lợi nhuận và chi phí bán hàng",
+        "Quản lý quan hệ với khách hàng chiến lược",
+        "Biết thiết kế chính sách thưởng và chỉ tiêu hợp lý",
+        "Phát triển tư duy điều hành kinh doanh cấp cao"
+      ],
+      "fdi": {
+        "salary": "90–180 triệu/tháng tùy ngành, quy mô và thưởng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày chiến lược, báo cáo doanh thu và làm việc với khách hàng hoặc tập đoàn.",
+        "skills": "Lập kế hoạch doanh thu, quản lý đội ngũ, quản trị khách hàng lớn, phân tích dữ liệu, xây dựng quy trình bán hàng.",
+        "discipline": "Chuẩn mực cao về dự báo, quản trị dữ liệu, chính sách giá, tuân thủ hợp đồng và trách nhiệm doanh thu."
+      }
+    },
+    {
+      "key": "sales-director",
+      "title": "Giám đốc kinh doanh",
+      "income": "100–300+ triệu/tháng tùy ngành, quy mô và thưởng hiệu quả",
+      "desc": "Cấp cao nhất trong lộ trình Bán hàng doanh nghiệp B2B, chịu trách nhiệm chiến lược doanh thu, thị trường, kênh bán, khách hàng chiến lược, tăng trưởng, lợi nhuận và năng lực cạnh tranh thương mại của doanh nghiệp.",
+      "insight": "Ở cấp giám đốc kinh doanh, năng lực bán hàng cá nhân chỉ là nền tảng. Điều quan trọng hơn là tư duy tăng trưởng, quản trị doanh thu, chiến lược thị trường, xây dựng đội ngũ, quan hệ cấp cao và phối hợp với ban lãnh đạo.",
+      "tasks": [
+        "Xây dựng chiến lược doanh thu và tăng trưởng",
+        "Quản lý hệ thống bán hàng, khu vực, ngành hoặc kênh bán",
+        "Làm việc với khách hàng chiến lược, đối tác và ban lãnh đạo",
+        "Quyết định chính sách giá, mô hình doanh thu và ưu tiên thị trường",
+        "Theo dõi hiệu quả bán hàng, biên lợi nhuận và dự báo tăng trưởng"
+      ],
+      "skills": [
+        "Chiến lược kinh doanh",
+        "Lãnh đạo cấp cao",
+        "Quản trị doanh thu",
+        "Đàm phán cấp cao",
+        "Phát triển thị trường"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc thương mại",
+        "Tham gia điều hành doanh nghiệp",
+        "Phát triển sang tổng giám đốc hoặc giám đốc vùng",
+        "Tư vấn chiến lược bán hàng và phát triển doanh thu",
+        "Xây dựng hệ sinh thái đối tác, kênh phân phối và khách hàng chiến lược"
+      ],
+      "fdi": {
+        "salary": "180–500+ triệu/tháng tùy ngành, quy mô thị trường và cơ chế thưởng",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, đối tác quốc tế, khách hàng lớn và đội ngũ đa quốc gia.",
+        "skills": "Chiến lược doanh thu, quản trị thị trường, quản lý khách hàng lớn, lãnh đạo cấp cao, phân tích dữ liệu kinh doanh.",
+        "discipline": "Áp lực rất cao về tăng trưởng, lợi nhuận, dự báo doanh thu, quản trị rủi ro thương mại và trách nhiệm với kết quả toàn công ty."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nhan-vien-kinh-doanh-doanh-nghiep",
+      "title": "Nhân viên kinh doanh doanh nghiệp",
+      "short": "Tìm kiếm, tiếp cận, tư vấn và theo dõi khách hàng doanh nghiệp để tạo doanh thu.",
+      "subtitle": "Vị trí phổ biến nhất để bắt đầu với bán hàng doanh nghiệp B2B.",
+      "role": "Phụ trách tìm kiếm khách hàng doanh nghiệp, giới thiệu sản phẩm hoặc giải pháp, đặt lịch gặp, gửi báo giá và theo dõi cơ hội bán hàng.",
+      "responsibilities": [
+        "Tạo nguồn khách hàng tiềm năng mới.",
+        "Duy trì liên hệ với khách hàng trong quá trình tư vấn.",
+        "Cập nhật thông tin cơ hội bán hàng và báo cáo tiến độ.",
+        "Đảm bảo đạt chỉ tiêu cuộc gọi, cuộc hẹn, báo giá hoặc doanh số."
+      ],
+      "tasks": [
+        "Tìm danh sách khách hàng theo ngành, khu vực hoặc quy mô.",
+        "Gọi điện, gửi email, nhắn tin và đặt lịch gặp.",
+        "Tư vấn sản phẩm, gửi tài liệu, báo giá và theo dõi phản hồi.",
+        "Cập nhật CRM và báo cáo kết quả hằng ngày hoặc hằng tuần.",
+        "Phối hợp với bộ phận liên quan để xử lý yêu cầu của khách hàng."
+      ],
+      "skills": [
+        "Tìm kiếm khách hàng",
+        "Gọi điện bán hàng",
+        "Viết email thương mại",
+        "Xử lý từ chối",
+        "Quản lý lịch chăm sóc"
+      ],
+      "degree": [
+        "Không bắt buộc một ngành duy nhất; các ngành quản trị kinh doanh, marketing, thương mại, kinh tế, ngoại ngữ hoặc kỹ thuật liên quan đến sản phẩm đều phù hợp.",
+        "Với sản phẩm kỹ thuật, công nghệ, tài chính hoặc công nghiệp, nền tảng chuyên môn ngành là lợi thế."
+      ],
+      "day": [
+        "Sáng rà soát danh sách khách hàng, lịch hẹn, cơ hội đang theo dõi và mục tiêu trong ngày.",
+        "Trong ngày gọi điện, gửi email, gặp khách, tư vấn, gửi báo giá và cập nhật CRM.",
+        "Cuối ngày tổng hợp kết quả, việc cần theo dõi tiếp và kế hoạch chăm sóc khách hàng."
+      ],
+      "next": "Muốn lên chuyên viên kinh doanh cấp cao cần đạt doanh số ổn định, hiểu sâu sản phẩm, quản lý cơ hội tốt và có khả năng tự chốt các thương vụ phức tạp hơn."
+    },
+    {
+      "key": "chuyen-vien-khach-hang-doanh-nghiep",
+      "title": "Chuyên viên khách hàng doanh nghiệp",
+      "short": "Quản lý quan hệ với khách hàng doanh nghiệp, chăm sóc tài khoản hiện hữu và mở rộng doanh thu.",
+      "subtitle": "Phù hợp người giỏi xây dựng quan hệ, tư vấn và giữ chân khách hàng.",
+      "role": "Quản lý danh mục khách hàng doanh nghiệp, duy trì quan hệ, phát hiện nhu cầu mới, gia hạn hợp đồng và mở rộng giá trị sử dụng sản phẩm hoặc dịch vụ.",
+      "responsibilities": [
+        "Duy trì quan hệ với khách hàng hiện hữu.",
+        "Tăng doanh thu từ khách hàng đang có.",
+        "Phối hợp xử lý vấn đề để giữ chân khách hàng.",
+        "Theo dõi mức độ hài lòng, khả năng gia hạn và cơ hội bán thêm."
+      ],
+      "tasks": [
+        "Gặp gỡ hoặc liên hệ định kỳ với khách hàng.",
+        "Theo dõi tình trạng sử dụng sản phẩm hoặc dịch vụ.",
+        "Đề xuất gói nâng cấp, gia hạn hoặc sản phẩm bổ sung.",
+        "Phối hợp với chăm sóc khách hàng, vận hành, kỹ thuật hoặc kế toán.",
+        "Báo cáo tình trạng tài khoản, rủi ro mất khách và cơ hội tăng doanh thu."
+      ],
+      "skills": [
+        "Quản lý quan hệ khách hàng",
+        "Tư vấn giải pháp",
+        "Giữ chân khách hàng",
+        "Đàm phán gia hạn",
+        "Phối hợp liên phòng ban"
+      ],
+      "degree": [
+        "Phù hợp với nền tảng quản trị kinh doanh, kinh tế, marketing, dịch vụ khách hàng, ngoại ngữ hoặc chuyên môn ngành của sản phẩm.",
+        "Kinh nghiệm chăm sóc khách hàng doanh nghiệp hoặc bán hàng B2B là lợi thế."
+      ],
+      "day": [
+        "Sáng kiểm tra danh sách khách hàng cần chăm sóc, hợp đồng sắp đến hạn và vấn đề đang mở.",
+        "Trong ngày trao đổi với khách hàng, xử lý yêu cầu, đề xuất giải pháp và phối hợp nội bộ.",
+        "Cuối ngày cập nhật tình trạng tài khoản, cơ hội bán thêm và rủi ro cần xử lý."
+      ],
+      "next": "Có thể phát triển lên quản lý khách hàng lớn, trưởng nhóm kinh doanh hoặc Customer Success."
+    },
+    {
+      "key": "quan-ly-khach-hang-lon",
+      "title": "Quản lý khách hàng lớn",
+      "short": "Phụ trách các khách hàng doanh nghiệp có giá trị cao, nhiều người ra quyết định và chu kỳ hợp đồng phức tạp.",
+      "subtitle": "Vai trò quan trọng trong ngành công nghệ, công nghiệp, tài chính, logistics, truyền thông, tư vấn và dịch vụ doanh nghiệp.",
+      "role": "Quản lý quan hệ với khách hàng chiến lược, phát triển doanh thu dài hạn, điều phối nhiều bộ phận và xử lý các thương vụ có giá trị lớn.",
+      "responsibilities": [
+        "Giữ và phát triển doanh thu từ khách hàng lớn.",
+        "Xây dựng quan hệ với nhiều cấp ra quyết định trong cùng tổ chức.",
+        "Dự báo cơ hội, rủi ro, gia hạn và khả năng mở rộng hợp đồng.",
+        "Phối hợp với ban lãnh đạo và các bộ phận để đảm bảo cam kết với khách hàng."
+      ],
+      "tasks": [
+        "Lập kế hoạch phát triển từng khách hàng lớn.",
+        "Gặp gỡ lãnh đạo hoặc trưởng bộ phận của khách hàng.",
+        "Đàm phán hợp đồng, giá, phạm vi dịch vụ và điều kiện thanh toán.",
+        "Theo dõi chất lượng triển khai, mức độ hài lòng và cơ hội mở rộng.",
+        "Báo cáo doanh thu, rủi ro và kế hoạch hành động cho cấp quản lý."
+      ],
+      "skills": [
+        "Quản lý khách hàng chiến lược",
+        "Đàm phán cấp cao",
+        "Tư duy kinh doanh",
+        "Dự báo doanh thu",
+        "Quản lý xung đột"
+      ],
+      "degree": [
+        "Không bắt buộc một ngành duy nhất, nhưng cần hiểu sâu ngành của khách hàng hoặc sản phẩm đang bán.",
+        "Tiếng Anh, tài chính cơ bản, phân tích dữ liệu và kỹ năng thuyết trình là lợi thế lớn."
+      ],
+      "day": [
+        "Sáng kiểm tra tình trạng khách hàng lớn, hợp đồng, cơ hội mở rộng và rủi ro cần xử lý.",
+        "Trong ngày họp với khách hàng, phối hợp nội bộ, chuẩn bị đề xuất và theo dõi cam kết triển khai.",
+        "Cuối ngày cập nhật kế hoạch tài khoản, dự báo doanh thu và bước tiếp theo."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm kinh doanh, trưởng phòng kinh doanh hoặc giám đốc kinh doanh nếu có năng lực quản lý đội ngũ và doanh thu."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tìm kiếm khách hàng doanh nghiệp",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Tư vấn giải pháp",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Đàm phán",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý CRM",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Dự báo doanh thu",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "CRM",
+          "url": ""
+        },
+        {
+          "text": "HubSpot",
+          "url": ""
+        },
+        {
+          "text": "Salesforce",
+          "url": ""
+        },
+        {
+          "text": "Zoho CRM",
+          "url": ""
+        },
+        {
+          "text": "Excel / Google Sheets",
+          "url": ""
+        },
+        {
+          "text": "LinkedIn Sales Navigator",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ bán hàng B2B",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý bán hàng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ CRM",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ đàm phán thương mại",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh thương mại",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu bán hàng",
+          "url": ""
+        },
+        {
+          "text": "Hiểu tài chính doanh nghiệp cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức ngành của khách hàng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tìm kiếm và lọc khách hàng tiềm năng",
+      "Cao",
+      "AI có thể hỗ trợ tìm danh sách doanh nghiệp, phân loại khách hàng, gợi ý người liên hệ và ưu tiên cơ hội theo dữ liệu."
+    ],
+    [
+      "Soạn email, kịch bản gọi điện và tài liệu bán hàng",
+      "Cao",
+      "AI có thể tạo bản nháp email, tin nhắn, kịch bản tư vấn và tài liệu giới thiệu, nhưng vẫn cần người bán cá nhân hóa theo khách hàng."
+    ],
+    [
+      "Cập nhật CRM và tóm tắt cuộc họp",
+      "Trung bình – cao",
+      "Công cụ AI có thể ghi chú, tóm tắt cuộc gọi, nhắc lịch theo dõi và đề xuất bước tiếp theo trong quy trình bán hàng."
+    ],
+    [
+      "Đàm phán, xây dựng niềm tin và chốt hợp đồng lớn",
+      "Thấp – trung bình",
+      "Các thương vụ B2B phụ thuộc nhiều vào quan hệ, uy tín, bối cảnh tổ chức, ngân sách, chính trị nội bộ và khả năng xử lý tình huống."
+    ],
+    [
+      "Quản lý khách hàng lớn",
+      "Thấp – trung bình",
+      "AI hỗ trợ phân tích dữ liệu và cảnh báo rủi ro, nhưng việc xây dựng quan hệ cấp cao và giữ khách hàng chiến lược vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Biết dùng AI để nghiên cứu khách hàng, chuẩn bị cuộc gặp, cá nhân hóa email và phân tích cơ hội bán hàng.",
+      "Nâng cấp từ bán hàng theo kịch bản sang tư vấn giải pháp dựa trên vấn đề kinh doanh của khách hàng.",
+      "Thành thạo CRM, dữ liệu bán hàng, dự báo doanh thu và quản lý phễu bán hàng.",
+      "Phát triển khả năng đàm phán, xây dựng niềm tin và làm việc với nhiều người ra quyết định.",
+      "Hiểu tài chính doanh nghiệp cơ bản để nói được ngôn ngữ của chủ doanh nghiệp, giám đốc tài chính và bộ phận mua hàng.",
+      "Tập trung vào ngành có sản phẩm phức tạp, giá trị hợp đồng cao hoặc quan hệ khách hàng dài hạn để giảm rủi ro bị tự động hóa."
+    ]
+  },
+  "forecast": [
+    [
+      "Bán hàng B2B ngày càng dựa trên dữ liệu",
+      "Doanh nghiệp sẽ ưu tiên đội bán hàng biết dùng CRM, dữ liệu khách hàng, tự động hóa và AI để tăng năng suất thay vì chỉ dựa vào quan hệ cá nhân."
+    ],
+    [
+      "Vai trò gọi điện chào hàng đơn giản sẽ bị giảm giá trị",
+      "Các công việc lặp lại như tìm danh sách, gửi email mẫu và nhắc lịch chăm sóc sẽ được tự động hóa mạnh hơn."
+    ],
+    [
+      "Người bán hàng tư vấn giải pháp vẫn có giá trị cao",
+      "Các thương vụ doanh nghiệp cần hiểu nhu cầu, ngân sách, quy trình phê duyệt, rủi ro và quan hệ nhiều bên nên vẫn cần nhân sự bán hàng giỏi."
+    ],
+    [
+      "Thu nhập phân hóa mạnh theo ngành",
+      "Bán hàng doanh nghiệp B2B trong công nghệ, phần mềm doanh nghiệp, thiết bị công nghiệp, tài chính, logistics, bất động sản thương mại và dịch vụ doanh nghiệp thường có trần thu nhập cao hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Business Development (Phát triển kinh doanh)",
+      "url": "/nghe-nghiep/business-development",
+      "desc": "Phù hợp người muốn mở rộng từ bán hàng sang phát triển thị trường, đối tác, kênh bán và cơ hội kinh doanh mới."
+    },
+    {
+      "title": "Môi giới bất động sản",
+      "url": "/nghe-nghiep/moi-gioi-bat-dong-san",
+      "desc": "Phù hợp người mạnh về thuyết phục, quan hệ khách hàng, đàm phán và chịu được thu nhập biến động theo giao dịch."
+    },
+    {
+      "title": "Customer Success (Thành công khách hàng)",
+      "url": "/nghe-nghiep/customer-success",
+      "desc": "Phù hợp người muốn chuyển từ chốt hợp đồng sang giữ chân khách hàng, gia hạn, mở rộng giá trị sử dụng và tăng doanh thu từ khách hàng hiện hữu."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Sau sáp nhập với Bình Dương và Bà Rịa – Vũng Tàu, TP.HCM mới có quy mô thị trường lớn, tập trung doanh nghiệp dịch vụ, công nghệ, sản xuất, logistics, cảng biển, khu công nghiệp và bất động sản. Nhu cầu B2B Sales rất mạnh ở phần mềm doanh nghiệp, thiết bị, tài chính, logistics, dịch vụ nhân sự, marketing và giải pháp vận hành."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều tập đoàn, doanh nghiệp B2B, công ty công nghệ, tài chính, giáo dục, dịch vụ chuyên nghiệp, cơ quan và khách hàng doanh nghiệp lớn."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Sau sáp nhập với Bình Phước, khu vực này có nhiều khu công nghiệp, sản xuất, logistics và chuỗi cung ứng, phù hợp bán hàng doanh nghiệp B2B trong thiết bị, vật tư, dịch vụ công nghiệp, logistics và nhân sự."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Sau sáp nhập với Hải Dương, thị trường mạnh về cảng biển, logistics, sản xuất, công nghiệp phụ trợ và doanh nghiệp xuất nhập khẩu."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Sau sáp nhập với Bắc Giang, khu vực này mạnh về điện tử, sản xuất, FDI, khu công nghiệp và chuỗi cung ứng, phù hợp bán hàng B2B cho nhà máy và doanh nghiệp công nghiệp."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có nhu cầu ở dịch vụ doanh nghiệp, công nghệ, du lịch, giáo dục, bất động sản, phần mềm và giải pháp vận hành cho doanh nghiệp miền Trung."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Sau sáp nhập với Sóc Trăng và Hậu Giang, thị trường có dư địa ở nông nghiệp, logistics, thực phẩm, tài chính, phân phối và dịch vụ doanh nghiệp vùng Đồng bằng sông Cửu Long."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực lớn nhất đến từ chỉ tiêu doanh số, tỷ lệ chốt, doanh thu theo tháng/quý và sự biến động của thị trường.",
+        "Bán hàng doanh nghiệp B2B thường phải theo đuổi khách hàng lâu, bị từ chối nhiều và xử lý nhiều vòng phê duyệt trước khi ký hợp đồng.",
+        "Giai đoạn cuối tháng, cuối quý hoặc khi cần đạt chỉ tiêu thường căng thẳng hơn bình thường.",
+        "Các ngành có giá trị hợp đồng cao thường áp lực hơn nhưng cũng có cơ hội thu nhập tốt hơn."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Lịch làm việc có thể linh hoạt nhưng phụ thuộc nhiều vào lịch khách hàng, sự kiện, gặp mặt và thời điểm chốt hợp đồng.",
+        "Một số ngành cần đi thị trường, công tác tỉnh hoặc gặp khách ngoài giờ hành chính.",
+        "Khi lên quản lý, thời gian ít bị cuốn vào từng cuộc gọi hơn nhưng áp lực về kết quả đội nhóm và chiến lược tăng lên."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Áp lực doanh số kéo dài có thể gây căng thẳng, mất ngủ hoặc cảm giác bị đánh giá liên tục.",
+        "Di chuyển nhiều, gặp khách nhiều và lịch làm việc không đều có thể ảnh hưởng đến sức khỏe nếu không quản lý thời gian tốt.",
+        "Người làm nghề cần rèn khả năng phục hồi tinh thần sau khi bị từ chối hoặc mất hợp đồng."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Bán hàng B2B không chỉ là nói hay; người giỏi thường nghe tốt, hỏi đúng và theo dõi rất kỷ luật.",
+        "Quan hệ giúp mở cửa, nhưng hợp đồng lớn vẫn cần giá trị thật, quy trình mua hàng rõ và khả năng giải quyết rủi ro.",
+        "Thu nhập có thể cao nhưng không đều; người không chịu được biến động sẽ dễ bỏ nghề.",
+        "Người chỉ biết săn khách mới mà không biết giữ khách, mở rộng tài khoản và phối hợp nội bộ sẽ khó lên cấp quản lý."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung giới thiệu sản phẩm mà không hỏi nhu cầu thật của khách hàng.",
+    "Không cập nhật CRM, không ghi chú lịch sử trao đổi và làm mất cơ hội theo dõi.",
+    "Đánh giá sai người ra quyết định, người ảnh hưởng và quy trình mua hàng trong doanh nghiệp.",
+    "Báo giá quá sớm khi chưa hiểu ngân sách, vấn đề và mức độ ưu tiên của khách hàng.",
+    "Không theo dõi sau cuộc gặp, để khách hàng nguội hoặc rơi vào tay đối thủ.",
+    "Hứa quá mức với khách hàng nhưng không kiểm tra khả năng triển khai của công ty.",
+    "Chỉ chạy theo doanh số ngắn hạn mà bỏ qua uy tín, giữ chân khách hàng và lợi nhuận."
+  ],
+  "faq": [
+    [
+      "B2B Sales là gì?",
+      "B2B Sales là bán hàng cho khách hàng doanh nghiệp. Người bán không chỉ thuyết phục một cá nhân mà thường phải làm việc với nhiều bộ phận như mua hàng, tài chính, kỹ thuật, vận hành, pháp lý và lãnh đạo."
+    ],
+    [
+      "B2B Sales khác B2C Sales như thế nào?",
+      "B2C Sales bán cho người tiêu dùng cá nhân, quyết định thường nhanh hơn. B2B Sales bán cho tổ chức, chu kỳ dài hơn, hợp đồng lớn hơn, nhiều người tham gia quyết định hơn và yêu cầu hiểu quy trình mua hàng doanh nghiệp."
+    ],
+    [
+      "Nghề B2B Sales có dễ xin việc không?",
+      "Có. Nhiều doanh nghiệp cần người bán hàng B2B, đặc biệt trong công nghệ, phần mềm, logistics, tài chính, thiết bị, bất động sản thương mại, dịch vụ nhân sự, marketing và giải pháp doanh nghiệp. Tuy nhiên, vị trí tốt thường yêu cầu kỹ năng tư vấn, kỷ luật theo dõi khách hàng và khả năng đạt doanh số."
+    ],
+    [
+      "Người hướng nội có làm B2B Sales được không?",
+      "Có thể. B2B Sales không chỉ cần nói nhiều mà cần lắng nghe, phân tích nhu cầu, chuẩn bị kỹ và theo dõi kỷ luật. Người hướng nội nhưng có tư duy tư vấn và kiên trì vẫn có thể làm tốt."
+    ],
+    [
+      "Thu nhập B2B Sales có ổn định không?",
+      "Thu nhập thường gồm lương cứng, hoa hồng và thưởng nên có thể biến động theo kết quả. Người có tệp khách hàng tốt, ngành có giá trị hợp đồng cao và kỹ năng chốt hợp đồng tốt thường có thu nhập cao hơn."
+    ],
+    [
+      "AI có thay thế B2B Sales không?",
+      "AI sẽ thay thế hoặc hỗ trợ nhiều phần việc lặp lại như tìm khách hàng, soạn email, tóm tắt cuộc họp và nhắc lịch theo dõi. Tuy nhiên, đàm phán, xây dựng niềm tin, xử lý rủi ro và quản lý khách hàng lớn vẫn cần con người."
+    ],
+    [
+      "Mất bao lâu để lên trưởng phòng kinh doanh?",
+      "Thông thường mất khoảng 5–8 năm nếu đạt doanh số tốt, biết quản lý nhóm, hiểu thị trường, sử dụng dữ liệu bán hàng và có năng lực xây dựng quy trình bán hàng."
+    ],
+    [
+      "B2B Sales nên học công cụ gì?",
+      "Nên học CRM, Excel hoặc Google Sheets, công cụ tìm kiếm khách hàng, công cụ họp trực tuyến, phần mềm quản lý công việc và AI hỗ trợ nghiên cứu khách hàng, viết email, chuẩn bị cuộc gặp."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về kinh doanh, marketing, quản trị, tài chính và môi trường doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng tốt về quản trị kinh doanh, thương mại, marketing, tài chính và phân tích thị trường.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Ngoại thương",
+      "strength": "Phù hợp người muốn theo bán hàng B2B trong môi trường quốc tế, xuất nhập khẩu, thương mại và doanh nghiệp FDI.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Thương mại",
+      "strength": "Mạnh về thương mại, quản trị kinh doanh, marketing, bán hàng và dịch vụ khách hàng.",
+      "url": ""
+    },
+    {
+      "name": "RMIT Việt Nam",
+      "strength": "Phù hợp người muốn theo kinh doanh, truyền thông, marketing, quản trị và môi trường làm việc quốc tế.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Bán hàng doanh nghiệp B2B là nghề có áp lực cao nhưng cơ hội thu nhập và thăng tiến rất tốt nếu người làm có tư duy kinh doanh, kỷ luật theo dõi khách hàng, khả năng tư vấn giải pháp và năng lực xây dựng quan hệ dài hạn. Trong giai đoạn AI và CRM ngày càng phổ biến, người chỉ gọi điện chào hàng đơn giản sẽ giảm lợi thế, còn người biết dùng dữ liệu, hiểu khách hàng doanh nghiệp, đàm phán tốt và quản lý khách hàng lớn sẽ tiếp tục có giá trị cao."
+}

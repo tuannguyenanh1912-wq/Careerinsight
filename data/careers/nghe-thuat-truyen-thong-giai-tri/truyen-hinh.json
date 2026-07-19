@@ -1,0 +1,682 @@
+{
+  "context": {
+    "field": "Nghệ thuật – Truyền thông – Giải trí",
+    "fieldUrl": "/linh-vuc/nghe-thuat-truyen-thong-giai-tri",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Truyền hình",
+  "lead": "Nghề truyền hình phù hợp với người yêu nội dung, có khả năng kể chuyện bằng hình ảnh, chịu được áp lực thời sự, lịch phát sóng, trường quay, hiện trường và quy trình sản xuất nhiều bộ phận. Đây là nghề đang thay đổi mạnh khi truyền hình truyền thống phải kết hợp với nền tảng số, video ngắn, phát trực tuyến, mạng xã hội và nội dung theo yêu cầu. Để đi xa, người làm truyền hình không chỉ cần biết làm chương trình mà còn phải hiểu khán giả, bản quyền, sản xuất đa nền tảng, quản lý ê-kíp, dữ liệu người xem và chiến lược nội dung.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "7/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích nội dung và hình ảnh",
+        "ci-good"
+      ],
+      [
+        "Chịu deadline tốt",
+        "ci-good"
+      ],
+      [
+        "Làm việc nhóm tốt",
+        "ci-good"
+      ],
+      [
+        "Áp lực lịch phát sóng",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại thay đổi",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy nội dung",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Sáng tạo",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Có khả năng biến ý tưởng, sự kiện hoặc thông tin khô thành câu chuyện có hình ảnh, nhịp dựng và cảm xúc.",
+      "Chịu được áp lực phát sóng, thay đổi kịch bản, xử lý sự cố trường quay và deadline gấp.",
+      "Biết phối hợp với biên tập, đạo diễn hình, quay phim, âm thanh, ánh sáng, dựng phim, kỹ thuật phát sóng, khách mời và truyền thông số.",
+      "Luôn cập nhật xu hướng khán giả, nền tảng số, định dạng video mới và công cụ AI hỗ trợ sản xuất."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Truyền hình"
+    ],
+    [
+      "Tên quốc tế",
+      "Television Production"
+    ],
+    [
+      "Lĩnh vực",
+      "Nghệ thuật – giai trí – biểu diễn"
+    ],
+    [
+      "Nhóm tính chất",
+      "Nội dung, hình ảnh, sản xuất, truyền thông đại chúng"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–45"
+    ],
+    [
+      "Môi trường",
+      "Đài truyền hình, công ty sản xuất, trường quay, hiện trường, phòng dựng, nền tảng số"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Biên tập viên, đạo diễn, quay phim, dựng phim, kỹ thuật trường quay, âm thanh, ánh sáng, khách mời, nghệ sĩ, nhà báo, nền tảng số, nhãn hàng, đơn vị bản quyền, truyền thông và quảng cáo"
+    ]
+  ],
+  "path": [
+    {
+      "key": "television-staff",
+      "title": "Nhân viên truyền hình",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề truyền hình, thường hỗ trợ biên tập, chuẩn bị tư liệu, liên hệ khách mời, hậu cần sản xuất, hiện trường hoặc phòng dựng.",
+      "insight": "Đây là giai đoạn học nghề thực tế. Người mới nên ưu tiên hiểu quy trình sản xuất chương trình từ ý tưởng, kịch bản, tiền kỳ, ghi hình, hậu kỳ đến phát sóng và phân phối trên nền tảng số.",
+      "tasks": [
+        "Tìm kiếm tư liệu, hình ảnh, nhân vật và bối cảnh",
+        "Hỗ trợ viết đề cương, kịch bản hoặc lời dẫn cơ bản",
+        "Liên hệ khách mời, địa điểm và ê-kíp sản xuất",
+        "Hỗ trợ ghi hình, dựng thô, kiểm tra nội dung và bàn giao hậu kỳ"
+      ],
+      "skills": [
+        "Tư duy nội dung cơ bản",
+        "Giao tiếp và tổ chức công việc",
+        "Viết kịch bản ngắn",
+        "Hiểu quy trình sản xuất truyền hình"
+      ],
+      "next": [
+        "Hiểu rõ vai trò của từng bộ phận trong một chương trình truyền hình",
+        "Biết chuẩn bị tư liệu và hồ sơ sản xuất đầy đủ",
+        "Rèn kỹ năng viết, chọn góc khai thác và kiểm tra thông tin",
+        "Làm quen với trường quay, hiện trường, phòng dựng và lịch phát sóng"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Tiếng Anh là lợi thế khi làm với định dạng quốc tế, tài liệu bản quyền, khách mời nước ngoài hoặc nền tảng phân phối số.",
+        "skills": "Tổ chức sản xuất, viết nội dung, tìm tư liệu, hỗ trợ hậu kỳ và làm việc đúng quy trình.",
+        "discipline": "Yêu cầu cao về đúng giờ, bảo mật nội dung, bản quyền, hình ảnh và quy trình phê duyệt."
+      }
+    },
+    {
+      "key": "television-production-specialist",
+      "title": "Chuyên viên sản xuất truyền hình",
+      "income": "15–30 triệu/tháng",
+      "desc": "Vị trí trực tiếp tham gia xây dựng nội dung, điều phối sản xuất, làm việc với ê-kíp và chịu trách nhiệm một phần quan trọng của chương trình.",
+      "insight": "Đây là bước chuyển từ hỗ trợ sang tự chịu trách nhiệm. Người làm tốt cần biết biến ý tưởng thành kế hoạch sản xuất khả thi, kiểm soát chất lượng nội dung và phối hợp nhiều bộ phận.",
+      "tasks": [
+        "Phát triển đề tài, format và kịch bản chương trình",
+        "Lập kế hoạch sản xuất, ghi hình và hậu kỳ",
+        "Điều phối khách mời, hiện trường, trường quay và ê-kíp",
+        "Theo dõi chất lượng nội dung trước khi bàn giao hoặc phát sóng"
+      ],
+      "skills": [
+        "Biên tập nội dung",
+        "Điều phối sản xuất",
+        "Làm việc với ê-kíp sáng tạo",
+        "Kiểm soát tiến độ hậu kỳ"
+      ],
+      "next": [
+        "Có khả năng phụ trách độc lập một chuyên mục hoặc hạng mục sản xuất",
+        "Hiểu nhịp dựng, hình ảnh, âm thanh, lời bình và cấu trúc chương trình",
+        "Biết quản lý ngân sách sản xuất cơ bản",
+        "Rèn kỹ năng phân tích khán giả và tối ưu nội dung cho nền tảng số"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu sản xuất, bản quyền, yêu cầu thương hiệu và có thể trao đổi với đối tác quốc tế khi cần.",
+        "skills": "Sản xuất đa nền tảng, quản lý tiến độ, viết kịch bản, điều phối hậu kỳ và kiểm soát chất lượng nội dung.",
+        "discipline": "Áp lực cao về deadline, tiêu chuẩn hình ảnh, tính chính xác thông tin, bản quyền và lịch phát hành."
+      }
+    },
+    {
+      "key": "production-team-leader",
+      "title": "Trưởng nhóm sản xuất",
+      "income": "25–45 triệu/tháng",
+      "desc": "Quản lý nhóm sản xuất hoặc một cụm chương trình, phân công nhân sự, kiểm soát tiến độ, ngân sách, chất lượng nội dung và phối hợp các bộ phận.",
+      "insight": "Ở cấp này, người làm truyền hình cần chuyển từ làm tốt nội dung cá nhân sang tổ chức một ê-kíp cùng đạt mục tiêu. Khả năng quản trị con người, lịch sản xuất và chất lượng đầu ra trở nên rất quan trọng.",
+      "tasks": [
+        "Phân công biên tập, điều phối, quay, dựng và hậu kỳ",
+        "Kiểm soát kế hoạch sản xuất, lịch ghi hình và lịch phát sóng",
+        "Duyệt đề cương, kịch bản, bản dựng và nội dung bàn giao",
+        "Xử lý sự cố sản xuất, phát sinh khách mời, bối cảnh, kỹ thuật hoặc bản quyền"
+      ],
+      "skills": [
+        "Quản lý nhóm sản xuất",
+        "Duyệt nội dung",
+        "Quản lý lịch ghi hình",
+        "Giải quyết vấn đề sản xuất"
+      ],
+      "next": [
+        "Biết xây dựng quy trình sản xuất ổn định cho nhiều chương trình",
+        "Có năng lực quản lý ngân sách, rủi ro và nhân sự cộng tác",
+        "Hiểu chỉ số người xem, phản hồi khán giả và hiệu quả phát hành số",
+        "Rèn kỹ năng làm việc với nhãn hàng, đối tác, nhà tài trợ và đơn vị bản quyền"
+      ],
+      "fdi": {
+        "salary": "40–70 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá nếu quản lý chương trình có định dạng, bản quyền, khách mời hoặc đối tác quốc tế.",
+        "skills": "Quản lý sản xuất, duyệt nội dung, điều phối đa bộ phận, quản lý ngân sách và phân phối đa nền tảng.",
+        "discipline": "Yêu cầu cao về kiểm soát chất lượng, tiến độ, chi phí, an toàn sản xuất và quy trình duyệt nội dung."
+      }
+    },
+    {
+      "key": "production-director",
+      "title": "Giám đốc sản xuất",
+      "income": "40–90 triệu/tháng",
+      "desc": "Vị trí quản lý cấp cao phụ trách toàn bộ hoạt động sản xuất chương trình, từ kế hoạch, ngân sách, nhân sự, ê-kíp, thiết bị, hậu kỳ đến bàn giao phát sóng hoặc phát hành số.",
+      "insight": "Giám đốc sản xuất cần cân bằng giữa sáng tạo và vận hành. Thành công không chỉ nằm ở chương trình hay mà còn ở khả năng hoàn thành đúng hạn, đúng ngân sách, đúng tiêu chuẩn và có thể mở rộng quy mô sản xuất.",
+      "tasks": [
+        "Xây dựng kế hoạch sản xuất tổng thể",
+        "Quản lý ngân sách, nhân sự, thiết bị, lịch trường quay và hậu kỳ",
+        "Làm việc với lãnh đạo nội dung, đối tác, nhãn hàng, nhà tài trợ và đơn vị phát hành",
+        "Kiểm soát rủi ro sản xuất, bản quyền, an toàn hiện trường và chất lượng chương trình"
+      ],
+      "skills": [
+        "Quản trị sản xuất",
+        "Quản lý ngân sách",
+        "Lãnh đạo ê-kíp",
+        "Quản lý rủi ro nội dung và vận hành"
+      ],
+      "next": [
+        "Nắm vững chiến lược nội dung và mô hình kinh doanh truyền hình",
+        "Biết quản lý danh mục chương trình, format, chi phí và hiệu quả phát hành",
+        "Có khả năng xây dựng đội ngũ sản xuất chuyên nghiệp",
+        "Phát triển tư duy giám đốc nội dung, nền tảng số và thương mại hóa nội dung"
+      ],
+      "fdi": {
+        "salary": "70–150 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt nếu sản xuất chương trình bản quyền, hợp tác quốc tế, mua format hoặc làm với nền tảng nước ngoài.",
+        "skills": "Quản trị sản xuất, quản lý ngân sách, bản quyền, hợp đồng sản xuất, chất lượng nội dung và điều hành ê-kíp lớn.",
+        "discipline": "Áp lực cao về chi phí, tiến độ, hình ảnh thương hiệu, tuân thủ pháp lý và hiệu quả thương mại."
+      }
+    },
+    {
+      "key": "television-content-director",
+      "title": "Giám đốc nội dung truyền hình",
+      "income": "70–200+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình truyền hình, chịu trách nhiệm chiến lược nội dung, danh mục chương trình, định vị kênh, khán giả mục tiêu, hiệu quả phát hành và định hướng phát triển đa nền tảng.",
+      "insight": "Ở cấp giám đốc nội dung, năng lực sản xuất chỉ là nền tảng. Điều quan trọng hơn là hiểu thị trường, khán giả, thương hiệu kênh, bản quyền, doanh thu, nền tảng số và khả năng dẫn dắt đội ngũ sáng tạo.",
+      "tasks": [
+        "Xây dựng chiến lược nội dung truyền hình và nền tảng số",
+        "Quản lý danh mục chương trình, lịch phát sóng và kế hoạch phát hành đa nền tảng",
+        "Làm việc với lãnh đạo, đối tác, nhãn hàng, đơn vị bản quyền và đội ngũ sản xuất",
+        "Định hướng đổi mới format, phát triển nhân sự sáng tạo và đo lường hiệu quả nội dung"
+      ],
+      "skills": [
+        "Chiến lược nội dung",
+        "Lãnh đạo sáng tạo",
+        "Hiểu khán giả và dữ liệu người xem",
+        "Thương mại hóa nội dung"
+      ],
+      "next": [
+        "Mở rộng sang giám đốc nội dung đa nền tảng",
+        "Điều hành kênh truyền hình, nền tảng video hoặc công ty sản xuất",
+        "Tư vấn chiến lược nội dung cho thương hiệu, đài truyền hình hoặc nền tảng số",
+        "Phát triển hệ sinh thái nội dung, bản quyền, sự kiện và cộng đồng khán giả"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô tổ chức và nền tảng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với đơn vị bản quyền, nền tảng quốc tế, nhà sản xuất nước ngoài và đối tác thương mại.",
+        "skills": "Chiến lược nội dung, quản trị danh mục chương trình, dữ liệu người xem, bản quyền, thương mại hóa và lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao về hiệu quả nội dung, uy tín thương hiệu, rủi ro truyền thông, pháp lý và doanh thu."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "bien-tap-vien-truyen-hinh",
+      "title": "Biên tập viên truyền hình",
+      "short": "Phát triển đề tài, viết kịch bản, xử lý nội dung, lời dẫn, lời bình và kiểm soát thông tin trước khi phát sóng.",
+      "subtitle": "Phù hợp người mạnh về ngôn ngữ, tư duy nội dung và khả năng kể chuyện bằng hình ảnh.",
+      "role": "Chịu trách nhiệm xây dựng nội dung chương trình, đảm bảo thông tin chính xác, câu chuyện rõ ràng, hình ảnh phù hợp và nội dung đáp ứng định hướng biên tập.",
+      "responsibilities": [
+        "Đảm bảo nội dung đúng định hướng, đúng sự thật và phù hợp khán giả mục tiêu.",
+        "Phối hợp với đạo diễn hình, quay phim, dựng phim, MC, khách mời và điều phối sản xuất.",
+        "Kiểm tra lời dẫn, lời bình, phụ đề, tư liệu, nguồn hình ảnh và các yếu tố pháp lý liên quan đến nội dung."
+      ],
+      "tasks": [
+        "Tìm đề tài, nhân vật, bối cảnh và tư liệu.",
+        "Viết đề cương, kịch bản, câu hỏi phỏng vấn hoặc lời bình.",
+        "Theo sát quá trình ghi hình để đảm bảo nội dung không lệch hướng.",
+        "Duyệt bản dựng, chỉnh sửa lời, kiểm tra thông tin và chuẩn bị phát sóng."
+      ],
+      "skills": [
+        "Viết kịch bản",
+        "Kiểm chứng thông tin",
+        "Tư duy kể chuyện",
+        "Làm việc với hình ảnh và âm thanh"
+      ],
+      "degree": [
+        "Đại học báo chí, truyền thông, truyền hình, ngữ văn, xã hội học, quan hệ công chúng hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có năng lực viết, tư duy nội dung, kiến thức xã hội và kinh nghiệm sản xuất thực tế."
+      ],
+      "day": [
+        "Sáng họp đề tài, cập nhật lịch sản xuất và rà soát tư liệu.",
+        "Trong ngày viết kịch bản, liên hệ nhân vật, đi ghi hình hoặc làm việc với phòng dựng.",
+        "Cuối ngày kiểm tra bản dựng, chỉnh lời bình, xác minh thông tin và bàn giao nội dung."
+      ],
+      "next": "Muốn phát triển cần học thêm đạo diễn nội dung, sản xuất đa nền tảng, dữ liệu khán giả, bản quyền và quản lý chương trình."
+    },
+    {
+      "key": "dao-dien-hinh",
+      "title": "Đạo diễn hình",
+      "short": "Điều khiển hình ảnh, góc máy, nhịp chuyển cảnh và bố cục hình trong trường quay hoặc chương trình ghi hình.",
+      "subtitle": "Quan trọng trong chương trình trực tiếp, gameshow, talkshow, bản tin và sự kiện truyền hình.",
+      "role": "Chịu trách nhiệm ngôn ngữ hình ảnh trong quá trình ghi hình hoặc phát sóng, đảm bảo hình ảnh đúng kịch bản, đúng nhịp và truyền tải tốt nội dung.",
+      "responsibilities": [
+        "Đảm bảo hình ảnh lên sóng rõ ràng, đúng trọng tâm và đúng cảm xúc chương trình.",
+        "Phối hợp với quay phim, kỹ thuật hình, ánh sáng, âm thanh, đạo diễn sân khấu và biên tập.",
+        "Xử lý nhanh các thay đổi trong chương trình trực tiếp hoặc ghi hình nhiều máy."
+      ],
+      "tasks": [
+        "Nghiên cứu kịch bản và phân chia góc máy.",
+        "Chỉ đạo máy quay, chuyển cảnh, cận cảnh, toàn cảnh và hình minh họa.",
+        "Phối hợp với bàn kỹ thuật để chọn hình trong chương trình trực tiếp.",
+        "Rút kinh nghiệm hình ảnh sau ghi hình hoặc sau phát sóng."
+      ],
+      "skills": [
+        "Ngôn ngữ hình ảnh",
+        "Điều phối máy quay",
+        "Cảm nhận nhịp chương trình",
+        "Bình tĩnh trong phát sóng trực tiếp"
+      ],
+      "degree": [
+        "Đại học sân khấu điện ảnh, truyền hình, đạo diễn, quay phim, truyền thông đa phương tiện hoặc ngành liên quan.",
+        "Kinh nghiệm trường quay, quay dựng hoặc trợ lý đạo diễn là lợi thế lớn."
+      ],
+      "day": [
+        "Trước ghi hình nghiên cứu kịch bản, sơ đồ sân khấu, vị trí máy và nhịp chương trình.",
+        "Trong ghi hình điều khiển hình ảnh, phối hợp kỹ thuật và xử lý tình huống trực tiếp.",
+        "Sau ghi hình rà soát lỗi hình, ghi chú cho hậu kỳ và cải thiện nhịp dựng."
+      ],
+      "next": "Có thể phát triển thành đạo diễn chương trình, trưởng nhóm sản xuất hoặc giám đốc sản xuất nếu hiểu thêm nội dung, ngân sách và quản lý ê-kíp."
+    },
+    {
+      "key": "dieu-phoi-san-xuat",
+      "title": "Điều phối sản xuất",
+      "short": "Sắp xếp lịch ghi hình, nhân sự, thiết bị, bối cảnh, khách mời, hậu cần và tiến độ sản xuất chương trình.",
+      "subtitle": "Vai trò kết nối vận hành giúp ê-kíp sản xuất chạy đúng kế hoạch.",
+      "role": "Đảm bảo các nguồn lực sản xuất được chuẩn bị đúng thời điểm, đúng người, đúng địa điểm và đúng yêu cầu của chương trình.",
+      "responsibilities": [
+        "Đảm bảo lịch sản xuất, nhân sự, thiết bị, bối cảnh và khách mời không bị đứt gãy.",
+        "Phối hợp giữa biên tập, đạo diễn, quay phim, kỹ thuật, hậu kỳ, tài chính và đối tác.",
+        "Theo dõi chi phí, giấy tờ, hợp đồng, giấy phép, bàn giao tư liệu và tiến độ hậu kỳ."
+      ],
+      "tasks": [
+        "Lập lịch ghi hình, lịch họp, lịch dựng và lịch bàn giao.",
+        "Liên hệ khách mời, địa điểm, thiết bị, xe, ăn ở và hậu cần.",
+        "Theo dõi ngân sách sản xuất, chi phí phát sinh và chứng từ.",
+        "Cập nhật tiến độ, nhắc việc và xử lý phát sinh trong quá trình sản xuất."
+      ],
+      "skills": [
+        "Tổ chức sản xuất",
+        "Quản lý lịch trình",
+        "Giao tiếp liên bộ phận",
+        "Kiểm soát chi phí cơ bản"
+      ],
+      "degree": [
+        "Đại học truyền thông, truyền hình, quản trị sự kiện, quản trị kinh doanh, du lịch, sân khấu điện ảnh hoặc ngành liên quan.",
+        "Phù hợp với người có khả năng tổ chức, chi tiết, chịu áp lực và giao tiếp tốt."
+      ],
+      "day": [
+        "Sáng cập nhật lịch sản xuất, nhân sự, thiết bị, địa điểm và các việc cần xác nhận.",
+        "Trong ngày liên hệ các bên, xử lý phát sinh, theo dõi hiện trường hoặc hậu kỳ.",
+        "Cuối ngày cập nhật tiến độ, chi phí, giấy tờ và việc cần bàn giao."
+      ],
+      "next": "Có thể phát triển lên chuyên viên sản xuất, trưởng nhóm sản xuất hoặc giám đốc sản xuất nếu hiểu sâu nội dung, ngân sách và quy trình hậu kỳ."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tư duy nội dung",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Kể chuyện bằng hình ảnh",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Điều phối sản xuất",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Làm việc nhóm trong ê-kíp",
+      "level": "86%",
+      "percent": "86%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu nền tảng số",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm và công cụ sản xuất",
+      "items": [
+        {
+          "text": "Adobe Premiere Pro",
+          "url": ""
+        },
+        {
+          "text": "DaVinci Resolve",
+          "url": ""
+        },
+        {
+          "text": "Adobe After Effects",
+          "url": ""
+        },
+        {
+          "text": "Final Cut Pro",
+          "url": ""
+        },
+        {
+          "text": "Google Drive / Google Docs",
+          "url": ""
+        },
+        {
+          "text": "Excel hoặc Google Sheets",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Hệ thống và kỹ năng nghiệp vụ",
+      "items": [
+        {
+          "text": "Hệ thống quản lý tư liệu truyền hình",
+          "url": ""
+        },
+        {
+          "text": "Bảng lịch sản xuất",
+          "url": ""
+        },
+        {
+          "text": "Kịch bản phân cảnh",
+          "url": ""
+        },
+        {
+          "text": "Quy trình kiểm duyệt nội dung",
+          "url": ""
+        },
+        {
+          "text": "Quản lý bản quyền hình ảnh và âm nhạc",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Kỹ năng sản xuất nội dung số",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu người xem",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh truyền thông",
+          "url": ""
+        },
+        {
+          "text": "Hiểu nền tảng OTT",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tìm tư liệu và gợi ý đề tài",
+      "Cao",
+      "AI có thể hỗ trợ tổng hợp thông tin, gợi ý góc khai thác, tìm xu hướng và tạo dàn ý ban đầu, nhưng vẫn cần biên tập viên kiểm chứng và chịu trách nhiệm nội dung."
+    ],
+    [
+      "Viết nháp kịch bản, lời dẫn và mô tả chương trình",
+      "Cao",
+      "AI có thể tạo bản nháp nhanh, rút gọn nội dung, đề xuất tiêu đề và mô tả cho nền tảng số, nhưng cần con người chỉnh giọng điệu, tính chính xác và phù hợp khán giả."
+    ],
+    [
+      "Dựng thô, cắt cảnh và tạo phụ đề",
+      "Trung bình – cao",
+      "Các công cụ AI có thể nhận diện lời nói, tạo phụ đề, chọn đoạn nổi bật và hỗ trợ dựng thô, làm giảm thời gian hậu kỳ lặp lại."
+    ],
+    [
+      "Đạo diễn hình, kiểm soát trường quay và xử lý phát sóng trực tiếp",
+      "Thấp – trung bình",
+      "AI có thể hỗ trợ kỹ thuật và gợi ý hình ảnh, nhưng quyết định trực tiếp, nhịp chương trình, cảm xúc và xử lý sự cố vẫn cần con người."
+    ],
+    [
+      "Chiến lược nội dung và ra quyết định biên tập",
+      "Thấp – trung bình",
+      "AI hỗ trợ phân tích dữ liệu và xu hướng, nhưng định hướng nội dung, trách nhiệm xã hội, rủi ro truyền thông và bản sắc kênh vẫn cần lãnh đạo nội dung."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để hỗ trợ nghiên cứu, viết nháp, phụ đề, tóm tắt, dựng thô và tái biên tập nội dung cho nền tảng số.",
+      "Không phụ thuộc vào AI ở khâu kiểm chứng thông tin, đạo đức nội dung, bản quyền, giọng điệu và quyết định biên tập.",
+      "Nâng cấp từ làm chương trình đơn lẻ sang sản xuất đa nền tảng: truyền hình, OTT, YouTube, mạng xã hội và video ngắn.",
+      "Phát triển năng lực phân tích dữ liệu người xem, thời lượng giữ chân, phản hồi khán giả và hiệu quả phát hành.",
+      "Rèn kỹ năng quản lý ê-kíp, ngân sách, bản quyền và rủi ro truyền thông để không bị thay thế bởi công cụ tự động."
+    ]
+  },
+  "forecast": [
+    [
+      "Truyền hình truyền thống không biến mất nhưng phải kết hợp nền tảng số",
+      "Các đài và công ty sản xuất cần làm nội dung vừa phù hợp phát sóng, vừa có thể cắt dựng, phân phối và tối ưu trên nền tảng số, OTT và mạng xã hội."
+    ],
+    [
+      "Công việc hậu kỳ lặp lại sẽ tự động hóa mạnh hơn",
+      "Phụ đề, cắt đoạn, tóm tắt, dựng thô, phiên bản ngắn và đề xuất tiêu đề sẽ được AI hỗ trợ nhiều, khiến người làm truyền hình phải nâng cấp lên tư duy biên tập và chiến lược."
+    ],
+    [
+      "Nội dung địa phương và nội dung chuyên biệt có thêm cơ hội",
+      "Sau sắp xếp đơn vị hành chính, nhiều thị trường địa phương mở rộng quy mô truyền thông, tạo nhu cầu kể chuyện vùng miền, du lịch, kinh tế địa phương và bản sắc văn hóa mới."
+    ],
+    [
+      "Khán giả trẻ buộc truyền hình phải thay đổi nhịp kể chuyện",
+      "Nội dung cần ngắn hơn, trực diện hơn, dễ chia sẻ hơn nhưng vẫn phải giữ độ tin cậy, chất lượng hình ảnh và chiều sâu biên tập."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Báo chí",
+      "url": "/nghe-nghiep/bao-chi",
+      "desc": "Phù hợp người mạnh về khai thác đề tài, kiểm chứng thông tin, phỏng vấn, viết và sản xuất nội dung thời sự."
+    },
+    {
+      "title": "Producer",
+      "url": "/nghe-nghiep/producer",
+      "desc": "Phù hợp người muốn mở rộng từ truyền hình sang sản xuất nội dung, quảng cáo, video số, chương trình giải trí, sự kiện hoặc nội dung thương hiệu."
+    }
+  ],
+  "market": [
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều đài truyền hình, cơ quan báo chí, đơn vị sản xuất nội dung, cơ quan nhà nước, chương trình chính luận, thời sự, giáo dục và truyền thông chính sách."
+    ],
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Thị trường lớn về giải trí, truyền thông, quảng cáo, gameshow, nội dung số, nhãn hàng, nền tảng video và công ty sản xuất tư nhân."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Sau sáp nhập với Quảng Nam, khu vực Đà Nẵng mới có tiềm năng mạnh về du lịch, văn hóa, sự kiện, nội dung địa phương và truyền thông vùng miền."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Trung bình – cao",
+      "Khu vực Nha Trang – Cam Ranh có nhu cầu truyền thông du lịch, sự kiện, văn hóa biển, giải trí và nội dung địa phương."
+    ],
+    [
+      "Cần Thơ",
+      "Trung bình – cao",
+      "Trung tâm truyền thông của vùng Tây Nam Bộ, phù hợp các chương trình địa phương, văn hóa, nông nghiệp, du lịch và nội dung vùng miền."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Khu vực có lợi thế công nghiệp, cảng biển, đô thị, du lịch Hạ Long – Cát Bà sau sắp xếp, tạo nhu cầu nội dung địa phương và truyền thông kinh tế."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao vào giai đoạn ghi hình, phát sóng trực tiếp, duyệt nội dung, sự kiện nóng hoặc lịch bàn giao hậu kỳ.",
+        "Một chương trình cần phối hợp nhiều bộ phận nên chỉ một khâu chậm có thể kéo theo cả ê-kíp.",
+        "Sai sót về thông tin, hình ảnh, bản quyền hoặc phát ngôn có thể gây rủi ro truyền thông nghiêm trọng."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Lịch làm việc có thể không cố định, phụ thuộc lịch ghi hình, khách mời, trường quay, hiện trường và phát sóng.",
+        "Chương trình trực tiếp, sự kiện, tin nóng hoặc sản xuất xa nhà có thể làm việc cuối tuần, buổi tối hoặc ngày lễ.",
+        "Khi lên quản lý, ít phải trực tiếp chạy hiện trường hơn nhưng áp lực quyết định, duyệt nội dung và ngân sách tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Thức khuya dựng bài, ghi hình dài ngày và chạy deadline dễ gây mệt mỏi, căng thẳng và rối loạn nhịp sinh hoạt.",
+        "Làm trường quay hoặc hiện trường có thể phải đứng lâu, di chuyển nhiều, chịu ánh sáng, tiếng ồn và áp lực đám đông.",
+        "Cần quản lý giấc ngủ, giọng nói, mắt, lưng cổ và sức bền tinh thần khi làm dự án dài."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Truyền hình không chỉ là sáng tạo mà là sản xuất có kỷ luật, quy trình và trách nhiệm xã hội.",
+        "Người viết hay nhưng không hiểu hình ảnh, hậu kỳ và khán giả số sẽ khó đi xa.",
+        "Người điều phối giỏi đôi khi quyết định thành bại của chương trình vì họ giữ cho cả ê-kíp chạy đúng kế hoạch."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung ý tưởng mà không tính đến ngân sách, lịch sản xuất, nhân sự và khả năng hậu kỳ.",
+    "Không kiểm chứng thông tin, nguồn hình ảnh, bản quyền âm nhạc hoặc phát ngôn của nhân vật.",
+    "Không hiểu nền tảng số, khiến nội dung lên sóng tốt nhưng khó lan tỏa hoặc tái sử dụng.",
+    "Làm việc cảm tính, thiếu bảng kế hoạch, thiếu kịch bản, thiếu phương án dự phòng.",
+    "Lạm dụng AI để viết hoặc dựng mà không kiểm tra tính chính xác, đạo đức nội dung và giọng điệu thương hiệu."
+  ],
+  "faq": [
+    [
+      "Nghề truyền hình hiện nay còn có cơ hội không?",
+      "Có, nhưng cơ hội không chỉ nằm ở đài truyền hình truyền thống. Người làm truyền hình cần mở rộng sang công ty sản xuất, nền tảng video, OTT, YouTube, nội dung thương hiệu, sự kiện trực tiếp và nội dung số."
+    ],
+    [
+      "Học báo chí có làm truyền hình được không?",
+      "Có. Nền tảng báo chí giúp mạnh về đề tài, phỏng vấn, kiểm chứng và viết. Tuy nhiên cần học thêm ngôn ngữ hình ảnh, sản xuất trường quay, dựng phim, âm thanh, ánh sáng và quy trình hậu kỳ."
+    ],
+    [
+      "Biên tập viên truyền hình khác producer như thế nào?",
+      "Biên tập viên truyền hình tập trung nhiều vào nội dung, kịch bản, lời bình, nhân vật và kiểm chứng thông tin. Producer thường bao quát hơn về tổ chức sản xuất, ngân sách, ê-kíp, đối tác, tiến độ và hiệu quả chương trình."
+    ],
+    [
+      "AI có làm nghề truyền hình mất việc không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các việc lặp lại như viết nháp, phụ đề, tóm tắt, dựng thô và cắt video ngắn. Nhưng ý tưởng, kiểm chứng, đạo đức nội dung, đạo diễn hình, xử lý hiện trường, lãnh đạo ê-kíp và chiến lược nội dung vẫn cần con người."
+    ],
+    [
+      "Người mới nên học gì để vào nghề truyền hình?",
+      "Nên học viết kịch bản, phỏng vấn, kể chuyện bằng hình ảnh, quay dựng cơ bản, quy trình sản xuất, bản quyền, kỹ năng làm việc nhóm và hiểu nền tảng số."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Báo chí và Tuyên truyền",
+      "strength": "Mạnh về báo chí, truyền hình, truyền thông, biên tập, chính luận và kỹ năng sản xuất nội dung.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sân khấu – Điện ảnh Hà Nội",
+      "strength": "Phù hợp người muốn theo đạo diễn, quay phim, dựng phim, sản xuất chương trình và ngôn ngữ hình ảnh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Xã hội và Nhân văn TP.HCM",
+      "strength": "Có nền tảng tốt về báo chí, truyền thông, văn hóa, xã hội và kỹ năng nội dung.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sân khấu – Điện ảnh TP.HCM",
+      "strength": "Phù hợp người muốn theo đạo diễn hình, sản xuất, quay dựng, chương trình giải trí và nội dung hình ảnh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Văn Lang",
+      "strength": "Có các hướng đào tạo liên quan đến truyền thông đa phương tiện, quan hệ công chúng, sản xuất nội dung và thiết kế truyền thông.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Truyền hình là nghề có sức hấp dẫn lớn với người yêu nội dung, hình ảnh và sản xuất chương trình, nhưng cũng là nghề áp lực cao và thay đổi nhanh. Trong giai đoạn truyền hình dịch chuyển sang nền tảng số, người đi xa không chỉ làm tốt một chương trình mà phải hiểu khán giả, dữ liệu, bản quyền, AI, sản xuất đa nền tảng và quản lý ê-kíp. Đây là con đường phù hợp với người có sức bền sáng tạo, kỷ luật sản xuất và khả năng cân bằng giữa nội dung chất lượng, tốc độ và hiệu quả thương mại."
+}

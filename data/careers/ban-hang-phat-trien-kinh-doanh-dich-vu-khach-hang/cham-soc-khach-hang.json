@@ -1,0 +1,675 @@
+{
+  "context": {
+    "field": "Bán hàng – Phát triển kinh doanh – Dịch vụ khách hàng",
+    "fieldUrl": "/linh-vuc/ban-hang-phat-trien-kinh-doanh-dich-vu-khach-hang",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Chăm sóc khách hàng",
+  "lead": "Nghề chăm sóc khách hàng phù hợp với người kiên nhẫn, giao tiếp tốt, biết lắng nghe, thích hỗ trợ người khác và có khả năng giữ bình tĩnh khi xử lý phàn nàn. Đây là nghề có nhu cầu ổn định trong bán lẻ, thương mại điện tử, tài chính, bảo hiểm, viễn thông, giáo dục, y tế, du lịch, khách sạn và dịch vụ số. Tuy nhiên, để đi xa, người làm chăm sóc khách hàng cần vượt khỏi việc trả lời câu hỏi lặp lại, phát triển năng lực xử lý vấn đề, giữ chân khách hàng, phân tích trải nghiệm khách hàng, phối hợp vận hành và quản lý chất lượng dịch vụ.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "7/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích giao tiếp",
+        "ci-good"
+      ],
+      [
+        "Kiên nhẫn",
+        "ci-good"
+      ],
+      [
+        "Biết lắng nghe",
+        "ci-good"
+      ],
+      [
+        "Áp lực cảm xúc cao",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người dễ cáu",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Đồng cảm",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Logic xử lý vấn đề",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Biết lắng nghe khách hàng mà không phản ứng phòng thủ.",
+      "Giữ bình tĩnh khi gặp khách khó, khiếu nại hoặc tình huống căng thẳng.",
+      "Hiểu sản phẩm, quy trình và chính sách để trả lời đúng, không hứa sai.",
+      "Có khả năng ghi nhận vấn đề, phối hợp nội bộ và theo dõi đến khi xử lý xong.",
+      "Biết biến phản hồi của khách hàng thành dữ liệu cải thiện dịch vụ."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Chăm sóc khách hàng"
+    ],
+    [
+      "Tên quốc tế",
+      "Customer Service / Customer Support"
+    ],
+    [
+      "Lĩnh vực",
+      "Bán hàng – phát triển kinh doanh – dịch vụ khách hàng"
+    ],
+    [
+      "Nhóm tính chất",
+      "Giao tiếp, hỗ trợ, xử lý vấn đề, dịch vụ"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–38"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, tổng đài, cửa hàng, trung tâm dịch vụ, làm việc từ xa hoặc kết hợp"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật chính sách/quy trình",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Bán hàng, vận hành, kho vận, kỹ thuật, sản phẩm, marketing, tài chính, pháp chế, quản lý chất lượng dịch vụ"
+    ]
+  ],
+  "path": [
+    {
+      "key": "customer-service-staff",
+      "title": "Nhân viên chăm sóc khách hàng",
+      "income": "7–12 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề chăm sóc khách hàng, thường phụ trách tiếp nhận câu hỏi, xử lý yêu cầu cơ bản, hướng dẫn sử dụng sản phẩm hoặc ghi nhận khiếu nại.",
+      "insight": "Đây là giai đoạn xây nền về giao tiếp, quy trình, sản phẩm và cách xử lý cảm xúc khách hàng. Người mới nên học cách trả lời rõ ràng, ghi nhận đúng vấn đề và không hứa vượt thẩm quyền.",
+      "tasks": [
+        "Tiếp nhận cuộc gọi, tin nhắn, email hoặc yêu cầu trực tiếp từ khách hàng",
+        "Tư vấn thông tin sản phẩm, dịch vụ, chính sách và quy trình",
+        "Ghi nhận khiếu nại, yêu cầu hỗ trợ hoặc phản hồi của khách hàng",
+        "Chuyển vấn đề đến bộ phận liên quan khi vượt phạm vi xử lý"
+      ],
+      "skills": [
+        "Giao tiếp rõ ràng",
+        "Lắng nghe",
+        "Kiên nhẫn",
+        "Nhập liệu và ghi chú chính xác"
+      ],
+      "next": [
+        "Nắm chắc sản phẩm, dịch vụ và chính sách khách hàng",
+        "Biết phân loại yêu cầu, mức độ ưu tiên và mức độ nghiêm trọng",
+        "Xử lý được các tình huống thường gặp mà không cần hỏi lại liên tục",
+        "Rèn giọng nói, cách viết tin nhắn, email và thái độ chuyên nghiệp"
+      ],
+      "fdi": {
+        "salary": "10–18 triệu/tháng",
+        "english": "Đọc hiểu quy trình, trả lời email hoặc trò chuyện cơ bản bằng tiếng Anh là lợi thế. Nếu phục vụ khách quốc tế, tiếng Anh giao tiếp là yêu cầu quan trọng.",
+        "skills": "Sử dụng hệ thống quản lý khách hàng, tổng đài, trò chuyện trực tuyến, email và công cụ quản lý yêu cầu hỗ trợ.",
+        "discipline": "Yêu cầu đúng kịch bản, đúng quy trình, đúng thời gian phản hồi và ghi nhận dữ liệu đầy đủ."
+      }
+    },
+    {
+      "key": "senior-customer-service-specialist",
+      "title": "Chuyên viên chăm sóc khách hàng cấp cao",
+      "income": "12–22 triệu/tháng",
+      "desc": "Vị trí xử lý các yêu cầu phức tạp hơn, khiếu nại khó, khách hàng quan trọng hoặc các vấn đề cần phối hợp nhiều bộ phận.",
+      "insight": "Đây là bước chuyển từ trả lời yêu cầu sang xử lý vấn đề. Người làm tốt cần hiểu nguyên nhân gốc rễ, biết thương lượng, biết bảo vệ trải nghiệm khách hàng nhưng vẫn tuân thủ chính sách công ty.",
+      "tasks": [
+        "Xử lý khiếu nại phức tạp hoặc trường hợp khách hàng không hài lòng",
+        "Theo dõi các yêu cầu chưa hoàn tất đến khi có kết quả",
+        "Hỗ trợ đào tạo nhân viên mới hoặc chia sẻ kinh nghiệm xử lý tình huống",
+        "Đề xuất cải thiện quy trình dựa trên phản hồi khách hàng"
+      ],
+      "skills": [
+        "Xử lý khiếu nại",
+        "Thương lượng",
+        "Phân tích nguyên nhân vấn đề",
+        "Phối hợp nội bộ"
+      ],
+      "next": [
+        "Biết xử lý khách hàng khó mà không làm leo thang xung đột",
+        "Hiểu chỉ số dịch vụ như thời gian phản hồi, tỷ lệ giải quyết, mức độ hài lòng",
+        "Có khả năng hướng dẫn nhân viên mới",
+        "Biết viết báo cáo vấn đề lặp lại và đề xuất cải tiến"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng",
+        "english": "Tiếng Anh làm việc tốt là lợi thế lớn, đặc biệt trong thương mại điện tử, công nghệ, tài chính, du lịch và dịch vụ quốc tế.",
+        "skills": "Quản lý yêu cầu hỗ trợ, phân tích phản hồi khách hàng, viết email chuyên nghiệp, phối hợp vận hành.",
+        "discipline": "Yêu cầu phản hồi đúng hạn, xử lý theo cấp độ ưu tiên, lưu vết trao đổi và tuân thủ cam kết dịch vụ."
+      }
+    },
+    {
+      "key": "customer-service-team-leader",
+      "title": "Trưởng nhóm chăm sóc khách hàng",
+      "income": "18–35 triệu/tháng",
+      "desc": "Quản lý một nhóm nhân viên chăm sóc khách hàng, phân công ca làm, theo dõi chất lượng xử lý, hỗ trợ tình huống khó và đào tạo đội nhóm.",
+      "insight": "Trưởng nhóm không chỉ giỏi chăm sóc khách hàng cá nhân mà phải biết quản lý hiệu suất, tinh thần đội nhóm và chất lượng dịch vụ. Đây là bước quan trọng trước khi lên quản lý bộ phận.",
+      "tasks": [
+        "Phân công công việc, ca trực và phạm vi xử lý cho nhân viên",
+        "Theo dõi chỉ số dịch vụ và chất lượng phản hồi",
+        "Hỗ trợ xử lý khiếu nại khó hoặc tình huống leo thang",
+        "Đào tạo, kèm cặp và đánh giá nhân viên trong nhóm"
+      ],
+      "skills": [
+        "Quản lý đội nhóm",
+        "Đào tạo nhân viên",
+        "Giám sát chất lượng dịch vụ",
+        "Xử lý tình huống leo thang"
+      ],
+      "next": [
+        "Hiểu cách xây dựng quy trình chăm sóc khách hàng",
+        "Biết phân tích dữ liệu cuộc gọi, tin nhắn, khiếu nại và mức độ hài lòng",
+        "Có năng lực huấn luyện nhân viên yếu và giữ tinh thần đội nhóm",
+        "Rèn kỹ năng báo cáo cho quản lý và phối hợp với các phòng ban"
+      ],
+      "fdi": {
+        "salary": "30–50 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc nếu quản lý nhóm phục vụ khách quốc tế hoặc báo cáo cho quản lý nước ngoài.",
+        "skills": "Quản lý ca trực, kiểm soát chất lượng, phân tích chỉ số dịch vụ, đào tạo đội nhóm và xử lý khủng hoảng khách hàng.",
+        "discipline": "Áp lực cao về chỉ số phản hồi, chất lượng dịch vụ, tuân thủ quy trình và ổn định nhân sự."
+      }
+    },
+    {
+      "key": "customer-service-manager",
+      "title": "Quản lý chăm sóc khách hàng",
+      "income": "30–70 triệu/tháng",
+      "desc": "Quản lý hoạt động chăm sóc khách hàng ở cấp bộ phận, chịu trách nhiệm về quy trình, đội ngũ, chất lượng dịch vụ, công cụ, chỉ số và trải nghiệm khách hàng.",
+      "insight": "Ở cấp quản lý, trọng tâm không còn là xử lý từng khách hàng mà là thiết kế hệ thống dịch vụ vận hành ổn định. Người làm tốt cần hiểu dữ liệu, quy trình, công nghệ, đào tạo, ngân sách và phối hợp đa phòng ban.",
+      "tasks": [
+        "Xây dựng quy trình chăm sóc khách hàng và xử lý khiếu nại",
+        "Quản lý đội ngũ, ca trực, năng suất và chất lượng dịch vụ",
+        "Theo dõi chỉ số hài lòng, thời gian phản hồi và tỷ lệ giải quyết vấn đề",
+        "Phối hợp với bán hàng, vận hành, sản phẩm và marketing để cải thiện trải nghiệm khách hàng"
+      ],
+      "skills": [
+        "Quản trị dịch vụ khách hàng",
+        "Phân tích dữ liệu khách hàng",
+        "Thiết kế quy trình",
+        "Quản lý ngân sách và nhân sự"
+      ],
+      "next": [
+        "Nắm vững chiến lược trải nghiệm khách hàng",
+        "Biết triển khai hệ thống quản lý khách hàng, tổng đài, trò chuyện tự động và báo cáo dịch vụ",
+        "Có khả năng cải thiện quy trình dựa trên dữ liệu phản hồi",
+        "Phát triển tư duy quản trị cấp cao và ảnh hưởng đến doanh thu, giữ chân khách hàng"
+      ],
+      "fdi": {
+        "salary": "50–100 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, viết báo cáo, xử lý quy trình khu vực hoặc làm việc với khách hàng quốc tế.",
+        "skills": "Quản trị trải nghiệm khách hàng, quản lý trung tâm liên hệ, phân tích dữ liệu, tự động hóa dịch vụ, quản lý chất lượng.",
+        "discipline": "Chuẩn mực cao về chỉ số dịch vụ, bảo mật dữ liệu khách hàng, tuân thủ quy trình và cải tiến liên tục."
+      }
+    },
+    {
+      "key": "customer-service-director",
+      "title": "Giám đốc dịch vụ khách hàng",
+      "income": "70–180+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình chăm sóc khách hàng, chịu trách nhiệm chiến lược dịch vụ, trải nghiệm khách hàng, giữ chân khách hàng, chất lượng vận hành và hình ảnh thương hiệu qua mọi điểm chạm.",
+      "insight": "Ở cấp giám đốc dịch vụ khách hàng, năng lực giao tiếp chỉ là nền tảng. Điều quan trọng hơn là tư duy chiến lược, quản trị hệ thống dịch vụ, dữ liệu khách hàng, công nghệ, ngân sách và khả năng kết nối dịch vụ với tăng trưởng doanh nghiệp.",
+      "tasks": [
+        "Xây dựng chiến lược dịch vụ khách hàng toàn doanh nghiệp",
+        "Quản lý các kênh chăm sóc khách hàng, trung tâm liên hệ và tiêu chuẩn dịch vụ",
+        "Định hướng cải thiện trải nghiệm khách hàng, giữ chân khách hàng và uy tín thương hiệu",
+        "Làm việc với ban lãnh đạo, sản phẩm, bán hàng, vận hành, công nghệ và marketing"
+      ],
+      "skills": [
+        "Chiến lược dịch vụ khách hàng",
+        "Quản trị trải nghiệm khách hàng",
+        "Lãnh đạo cấp cao",
+        "Quản trị dữ liệu và công nghệ dịch vụ"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc trải nghiệm khách hàng",
+        "Tham gia điều hành vận hành hoặc phát triển kinh doanh",
+        "Tư vấn chiến lược dịch vụ và trải nghiệm khách hàng",
+        "Phát triển năng lực quản trị tổng thể doanh nghiệp dịch vụ"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, khách hàng lớn, đối tác công nghệ và lãnh đạo khu vực.",
+        "skills": "Chiến lược trải nghiệm khách hàng, quản trị trung tâm liên hệ, dữ liệu khách hàng, tự động hóa, quản trị rủi ro dịch vụ.",
+        "discipline": "Áp lực rất cao về chất lượng dịch vụ, uy tín thương hiệu, bảo mật dữ liệu, hiệu quả chi phí và trải nghiệm khách hàng."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nhan-vien-cham-soc-khach-hang",
+      "title": "Nhân viên chăm sóc khách hàng",
+      "short": "Tiếp nhận yêu cầu, tư vấn thông tin, hướng dẫn sử dụng dịch vụ và ghi nhận phản hồi của khách hàng.",
+      "subtitle": "Phù hợp người mới bắt đầu, giao tiếp tốt và có thái độ phục vụ.",
+      "role": "Hỗ trợ khách hàng qua điện thoại, tin nhắn, email, mạng xã hội hoặc trực tiếp tại điểm dịch vụ.",
+      "responsibilities": [
+        "Đảm bảo khách hàng được phản hồi đúng, đủ và lịch sự.",
+        "Ghi nhận vấn đề của khách hàng rõ ràng trên hệ thống.",
+        "Chuyển tiếp đúng bộ phận khi vấn đề vượt phạm vi xử lý."
+      ],
+      "tasks": [
+        "Trả lời câu hỏi về sản phẩm, dịch vụ và chính sách.",
+        "Hướng dẫn khách hàng thao tác, đặt hàng, thanh toán hoặc sử dụng dịch vụ.",
+        "Ghi nhận phản hồi, khiếu nại và yêu cầu hỗ trợ.",
+        "Theo dõi các yêu cầu đang chờ xử lý."
+      ],
+      "skills": [
+        "Giao tiếp",
+        "Lắng nghe",
+        "Kiên nhẫn",
+        "Sử dụng máy tính và hệ thống quản lý khách hàng"
+      ],
+      "degree": [
+        "Tốt nghiệp trung cấp, cao đẳng hoặc đại học tùy ngành và quy mô doanh nghiệp.",
+        "Có thể trái ngành nếu giao tiếp tốt, thái độ phù hợp và học nhanh sản phẩm, quy trình."
+      ],
+      "day": [
+        "Đầu ca kiểm tra thông báo nội bộ, chính sách mới và danh sách yêu cầu tồn.",
+        "Trong ca tiếp nhận cuộc gọi, tin nhắn, email hoặc yêu cầu trực tiếp từ khách hàng.",
+        "Cuối ca cập nhật trạng thái xử lý, bàn giao vấn đề chưa hoàn tất và ghi nhận phản hồi đáng chú ý."
+      ],
+      "next": "Muốn lên chuyên viên cấp cao cần xử lý được tình huống khó, hiểu sâu sản phẩm, chính sách và biết phối hợp nội bộ."
+    },
+    {
+      "key": "tong-dai-vien",
+      "title": "Tổng đài viên",
+      "short": "Tiếp nhận và xử lý cuộc gọi khách hàng theo kịch bản, quy trình và tiêu chuẩn dịch vụ.",
+      "subtitle": "Phổ biến trong ngân hàng, bảo hiểm, viễn thông, thương mại điện tử, y tế, giáo dục và dịch vụ công.",
+      "role": "Là điểm tiếp xúc đầu tiên qua điện thoại, giúp khách hàng được giải đáp, hướng dẫn hoặc chuyển đúng bộ phận xử lý.",
+      "responsibilities": [
+        "Đảm bảo cuộc gọi được tiếp nhận đúng chuẩn giọng nói, thái độ và quy trình.",
+        "Xác minh thông tin khách hàng khi cần thiết.",
+        "Ghi nhận nội dung cuộc gọi chính xác và bảo mật dữ liệu khách hàng."
+      ],
+      "tasks": [
+        "Nhận cuộc gọi đến hoặc gọi ra theo danh sách.",
+        "Tư vấn, hướng dẫn, xác nhận thông tin hoặc nhắc lịch.",
+        "Xử lý phàn nàn cơ bản theo kịch bản.",
+        "Ghi chú kết quả cuộc gọi trên hệ thống."
+      ],
+      "skills": [
+        "Giọng nói rõ ràng",
+        "Phản xạ nhanh",
+        "Tuân thủ kịch bản",
+        "Chịu áp lực cuộc gọi"
+      ],
+      "degree": [
+        "Tốt nghiệp trung cấp, cao đẳng hoặc đại học tùy vị trí.",
+        "Một số tổng đài chuyên ngành như ngân hàng, bảo hiểm, y tế, kỹ thuật có thể yêu cầu kiến thức sản phẩm hoặc chứng chỉ nội bộ."
+      ],
+      "day": [
+        "Đầu ca đăng nhập hệ thống, kiểm tra kịch bản và cập nhật chính sách.",
+        "Trong ca tiếp nhận hoặc thực hiện cuộc gọi liên tục theo phân bổ.",
+        "Cuối ca kiểm tra cuộc gọi tồn, ghi chú thiếu và báo cáo các vấn đề lặp lại."
+      ],
+      "next": "Có thể phát triển lên chuyên viên hỗ trợ khách hàng, kiểm soát chất lượng cuộc gọi hoặc trưởng nhóm tổng đài."
+    },
+    {
+      "key": "chuyen-vien-ho-tro-khach-hang",
+      "title": "Chuyên viên hỗ trợ khách hàng",
+      "short": "Xử lý yêu cầu hỗ trợ chuyên sâu, theo dõi vấn đề đến khi hoàn tất và phối hợp với các bộ phận nội bộ.",
+      "subtitle": "Phù hợp người có khả năng phân tích vấn đề, viết rõ ràng và phối hợp tốt.",
+      "role": "Hỗ trợ khách hàng qua nhiều kênh, xử lý các vấn đề cần tra cứu dữ liệu, kiểm tra trạng thái, phối hợp vận hành hoặc kỹ thuật.",
+      "responsibilities": [
+        "Đảm bảo vấn đề của khách hàng được theo dõi đến khi có kết quả.",
+        "Phân loại đúng mức độ ưu tiên và mức độ ảnh hưởng.",
+        "Phối hợp với bộ phận liên quan để giải quyết nguyên nhân gốc rễ."
+      ],
+      "tasks": [
+        "Tiếp nhận yêu cầu qua email, trò chuyện trực tuyến, ứng dụng hoặc hệ thống hỗ trợ.",
+        "Kiểm tra lịch sử giao dịch, đơn hàng, tài khoản hoặc hồ sơ khách hàng.",
+        "Phối hợp với vận hành, kỹ thuật, kho vận, tài chính hoặc sản phẩm.",
+        "Cập nhật kết quả xử lý và phản hồi lại khách hàng."
+      ],
+      "skills": [
+        "Phân tích vấn đề",
+        "Viết email chuyên nghiệp",
+        "Quản lý yêu cầu hỗ trợ",
+        "Phối hợp nội bộ"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học các ngành kinh doanh, marketing, dịch vụ, ngôn ngữ, công nghệ, tài chính hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm dịch vụ khách hàng, thương mại điện tử, phần mềm, tài chính hoặc vận hành."
+      ],
+      "day": [
+        "Sáng kiểm tra danh sách yêu cầu mới, yêu cầu quá hạn và vấn đề cần ưu tiên.",
+        "Trong ngày phân tích thông tin, phối hợp bộ phận liên quan và phản hồi khách hàng.",
+        "Cuối ngày cập nhật trạng thái xử lý, ghi nhận lỗi lặp lại và đề xuất cải thiện quy trình."
+      ],
+      "next": "Có thể phát triển lên chuyên viên cấp cao, trưởng nhóm chăm sóc khách hàng, chuyên viên trải nghiệm khách hàng hoặc Customer Success."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Giao tiếp khách hàng",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Lắng nghe và đồng cảm",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Xử lý khiếu nại",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu sản phẩm và quy trình",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Sử dụng hệ thống quản lý khách hàng",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Hệ thống quản lý khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm tổng đài",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống quản lý yêu cầu hỗ trợ",
+          "url": ""
+        },
+        {
+          "text": "Trò chuyện trực tuyến",
+          "url": ""
+        },
+        {
+          "text": "Email doanh nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Excel hoặc Google Sheets",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ dịch vụ khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ giao tiếp chuyên nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý trung tâm liên hệ",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản trị trải nghiệm khách hàng",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh giao tiếp dịch vụ",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng xử lý khủng hoảng khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu phản hồi khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Tư duy cải tiến quy trình",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Trả lời câu hỏi lặp lại",
+      "Cao",
+      "Trợ lý tự động, chatbot và kho tri thức có thể xử lý nhiều câu hỏi phổ biến như trạng thái đơn hàng, chính sách đổi trả, hướng dẫn sử dụng hoặc câu hỏi cơ bản."
+    ],
+    [
+      "Phân loại yêu cầu khách hàng",
+      "Cao",
+      "AI có thể đọc nội dung, nhận diện chủ đề, mức độ ưu tiên và chuyển yêu cầu đến nhóm phù hợp nhanh hơn nếu dữ liệu được chuẩn hóa."
+    ],
+    [
+      "Soạn phản hồi mẫu",
+      "Trung bình – cao",
+      "AI có thể gợi ý câu trả lời, email và tin nhắn theo ngữ cảnh, nhưng vẫn cần người kiểm tra giọng điệu, chính sách và tình huống nhạy cảm."
+    ],
+    [
+      "Xử lý khiếu nại phức tạp",
+      "Thấp – trung bình",
+      "Các tình huống liên quan đến cảm xúc, ngoại lệ chính sách, khách hàng lớn hoặc rủi ro thương hiệu vẫn cần con người xử lý."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách làm việc cùng chatbot, trợ lý tự động và hệ thống quản lý khách hàng thay vì chỉ trả lời thủ công.",
+      "Nâng cấp từ trả lời câu hỏi sang xử lý vấn đề, giữ chân khách hàng và cải thiện trải nghiệm khách hàng.",
+      "Hiểu dữ liệu dịch vụ như lý do liên hệ, thời gian phản hồi, tỷ lệ giải quyết và mức độ hài lòng.",
+      "Rèn kỹ năng xử lý cảm xúc, thương lượng và tình huống ngoài kịch bản.",
+      "Phát triển tiếng Anh giao tiếp nếu muốn làm trong công ty quốc tế, du lịch, khách sạn, công nghệ hoặc thương mại điện tử xuyên biên giới."
+    ]
+  },
+  "forecast": [
+    [
+      "Câu hỏi đơn giản sẽ tự động hóa mạnh",
+      "Các yêu cầu lặp lại như kiểm tra đơn hàng, đổi mật khẩu, chính sách cơ bản và hướng dẫn thao tác sẽ ngày càng được xử lý bởi chatbot, ứng dụng và hệ thống tự phục vụ."
+    ],
+    [
+      "Vai trò con người chuyển sang xử lý tình huống khó",
+      "Nhân sự chăm sóc khách hàng sẽ có giá trị hơn khi biết xử lý khiếu nại, khách hàng tức giận, vấn đề liên phòng ban và tình huống ảnh hưởng đến uy tín thương hiệu."
+    ],
+    [
+      "Dữ liệu khách hàng trở thành lợi thế nghề nghiệp",
+      "Người biết đọc dữ liệu phản hồi, phát hiện vấn đề lặp lại và đề xuất cải tiến quy trình sẽ có cơ hội lên trưởng nhóm, quản lý hoặc chuyển sang trải nghiệm khách hàng."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Customer Success (Thành công khách hàng)",
+      "url": "/nghe-nghiep/customer-success",
+      "desc": "Phù hợp người muốn chuyển từ hỗ trợ phản ứng sang chủ động giúp khách hàng dùng sản phẩm hiệu quả, gia hạn và tăng giá trị sử dụng."
+    },
+    {
+      "title": "Bán hàng tiêu dùng (B2C Sales)",
+      "url": "/nghe-nghiep/ban-hang-tieu-dung-b2c",
+      "desc": "Phù hợp người giao tiếp tốt, hiểu nhu cầu khách hàng và muốn tăng thu nhập qua bán hàng trực tiếp cho người tiêu dùng."
+    },
+    {
+      "title": "Quản trị khách sạn",
+      "url": "/nghe-nghiep/quan-tri-khach-san",
+      "desc": "Phù hợp người thích dịch vụ, trải nghiệm khách hàng, giao tiếp trực tiếp và môi trường du lịch – lưu trú."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Trung tâm lớn về thương mại điện tử, bán lẻ, tài chính, công nghệ, giáo dục, y tế, du lịch, logistics và dịch vụ khách hàng đa kênh."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều ngân hàng, bảo hiểm, viễn thông, giáo dục, dịch vụ công nghệ, thương mại và trung tâm chăm sóc khách hàng quy mô lớn."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Mạnh về du lịch, khách sạn, dịch vụ, công nghệ, trung tâm hỗ trợ khách hàng và các doanh nghiệp phục vụ khách trong nước lẫn quốc tế."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Đóng vai trò trung tâm dịch vụ, bán lẻ, tài chính, giáo dục, y tế và chăm sóc khách hàng cho khu vực Tây Nam Bộ."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Trung bình – cao",
+      "Nhu cầu tăng từ khu công nghiệp, doanh nghiệp FDI, bán lẻ, dịch vụ hậu mãi, logistics và hỗ trợ khách hàng doanh nghiệp."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ số lượng cuộc gọi, tin nhắn, yêu cầu tồn và chỉ số phản hồi.",
+        "Gặp khách hàng tức giận, phàn nàn hoặc thiếu kiên nhẫn là tình huống thường xuyên.",
+        "Sai sót trong lời hứa, chính sách hoặc ghi nhận thông tin có thể làm vấn đề nghiêm trọng hơn."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Một số doanh nghiệp làm giờ hành chính, nhưng tổng đài, thương mại điện tử, du lịch, khách sạn, tài chính và dịch vụ số có thể làm theo ca.",
+        "Mùa cao điểm bán hàng, khuyến mãi, lễ tết hoặc sự cố hệ thống có thể phải tăng ca.",
+        "Khi lên trưởng nhóm hoặc quản lý, thời gian linh hoạt hơn nhưng trách nhiệm xử lý khủng hoảng và chỉ số cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Nghe gọi nhiều dễ mệt giọng, đau tai, căng thẳng và giảm tập trung.",
+        "Ngồi lâu trước màn hình có thể gây mỏi mắt, đau cổ, đau lưng.",
+        "Áp lực cảm xúc kéo dài có thể gây kiệt sức nếu không biết tách cảm xúc cá nhân khỏi công việc."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Chăm sóc khách hàng không chỉ là nói chuyện dễ nghe mà là xử lý vấn đề trong giới hạn chính sách.",
+        "Người chỉ trả lời theo mẫu sẽ dễ bị thay thế bởi tự động hóa.",
+        "Người hiểu sản phẩm, dữ liệu, quy trình và biết phối hợp nội bộ sẽ có cơ hội lên quản lý nhanh hơn."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Trả lời theo cảm tính hoặc hứa với khách hàng vượt quá chính sách.",
+    "Không ghi chú đầy đủ lịch sử trao đổi và trạng thái xử lý.",
+    "Phản ứng phòng thủ khi khách hàng phàn nàn.",
+    "Không học kỹ sản phẩm, quy trình và các trường hợp ngoại lệ.",
+    "Chỉ tập trung trả lời nhanh mà bỏ qua chất lượng, cảm xúc và kết quả cuối cùng của khách hàng.",
+    "Không cập nhật công cụ tự động hóa, chatbot và hệ thống quản lý khách hàng."
+  ],
+  "faq": [
+    [
+      "Nghề chăm sóc khách hàng có dễ xin việc không?",
+      "Có. Đây là nghề có nhu cầu ổn định vì hầu hết doanh nghiệp bán hàng hoặc cung cấp dịch vụ đều cần hỗ trợ khách hàng. Tuy nhiên, vị trí tốt thường yêu cầu giao tiếp tốt, kiên nhẫn, biết dùng hệ thống và xử lý tình huống chuyên nghiệp."
+    ],
+    [
+      "Chăm sóc khách hàng có phải chỉ nghe điện thoại không?",
+      "Không. Ngoài tổng đài, nghề này còn xử lý tin nhắn, email, mạng xã hội, ứng dụng, yêu cầu hỗ trợ, khiếu nại, khảo sát hài lòng, giữ chân khách hàng và cải tiến trải nghiệm dịch vụ."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm chăm sóc khách hàng?",
+      "Thông thường mất khoảng 2–5 năm nếu xử lý tốt tình huống khó, hiểu quy trình, có chỉ số ổn định, biết hỗ trợ đồng đội và có năng lực đào tạo nhân viên mới."
+    ],
+    [
+      "AI có làm nghề chăm sóc khách hàng mất việc không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các câu hỏi lặp lại, phân loại yêu cầu và soạn phản hồi mẫu. Nhưng xử lý khiếu nại phức tạp, khách hàng tức giận, tình huống nhạy cảm và cải thiện trải nghiệm vẫn cần con người."
+    ],
+    [
+      "Người hướng nội có làm chăm sóc khách hàng được không?",
+      "Có thể, nếu người đó lắng nghe tốt, viết rõ ràng, kiên nhẫn và xử lý vấn đề tốt. Một số vị trí hỗ trợ qua email, trò chuyện trực tuyến hoặc xử lý yêu cầu nội bộ có thể phù hợp hơn tổng đài liên tục."
+    ],
+    [
+      "Muốn tăng thu nhập trong nghề này cần học gì?",
+      "Nên học xử lý khiếu nại, quản lý chất lượng dịch vụ, dữ liệu khách hàng, hệ thống quản lý khách hàng, tiếng Anh giao tiếp và kỹ năng quản lý đội nhóm."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp với nền tảng kinh doanh, marketing, quản trị dịch vụ và phát triển kỹ năng làm việc trong doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về quản trị kinh doanh, marketing, thương mại và dịch vụ khách hàng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Thương mại",
+      "strength": "Phù hợp với bán hàng, thương mại, dịch vụ, bán lẻ và quản trị quan hệ khách hàng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Văn Lang",
+      "strength": "Có các ngành liên quan đến quản trị kinh doanh, marketing, truyền thông, du lịch và dịch vụ.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Hoa Sen",
+      "strength": "Phù hợp với định hướng dịch vụ, khách sạn, du lịch, kinh doanh và môi trường làm việc thực hành.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Chăm sóc khách hàng là nghề có nhu cầu ổn định, dễ bắt đầu và có nhiều hướng phát triển trong nền kinh tế dịch vụ. Tuy nhiên, AI và tự động hóa sẽ làm giảm giá trị của các công việc trả lời lặp lại. Người muốn đi xa cần nâng cấp từ giao tiếp cơ bản sang xử lý vấn đề, quản lý trải nghiệm khách hàng, phân tích dữ liệu phản hồi, sử dụng công nghệ dịch vụ và phát triển năng lực quản lý đội nhóm."
+}

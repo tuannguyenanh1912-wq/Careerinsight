@@ -1,0 +1,692 @@
+{
+  "context": {
+    "field": "Y tế – Chăm sóc sức khỏe",
+    "fieldUrl": "/linh-vuc/y-te-cham-soc-suc-khoe",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Bác sĩ",
+  "lead": "Nghề bác sĩ phù hợp với người có năng lực học tập bền bỉ, tinh thần trách nhiệm cao, chịu được áp lực sinh tử và muốn tạo tác động trực tiếp đến sức khỏe con người. Đây là nghề có nhu cầu xã hội rất lớn, đặc biệt tại các bệnh viện tuyến tỉnh sau sắp xếp đơn vị hành chính, bệnh viện chuyên khoa, hệ thống y tế tư nhân và các trung tâm y tế vùng. Tuy nhiên, để đi xa, bác sĩ cần vượt khỏi tư duy chỉ khám chữa bệnh đơn lẻ, phát triển năng lực chuyên khoa sâu, giao tiếp với người bệnh, quản lý rủi ro y khoa, nghiên cứu, đào tạo, phối hợp liên chuyên khoa và quản trị chuyên môn bệnh viện.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "10/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "10/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Muốn giúp người",
+        "ci-good"
+      ],
+      [
+        "Học bền bỉ",
+        "ci-good"
+      ],
+      [
+        "Chịu áp lực cao",
+        "ci-good"
+      ],
+      [
+        "Thời gian đào tạo dài",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người sợ trách nhiệm y khoa",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Tư duy khoa học",
+        "Rất cao"
+      ],
+      [
+        "Trách nhiệm cá nhân",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Sức bền tinh thần",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Có nền tảng y học vững, học liên tục và cập nhật hướng dẫn điều trị mới.",
+      "Biết khai thác bệnh sử, thăm khám, chẩn đoán, chỉ định xét nghiệm và theo dõi người bệnh có hệ thống.",
+      "Giao tiếp rõ ràng, tôn trọng người bệnh và biết giải thích nguy cơ, lựa chọn điều trị, tiên lượng.",
+      "Chịu được áp lực trực cấp cứu, ca bệnh nặng, sai sót y khoa và trách nhiệm pháp lý."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Bác sĩ"
+    ],
+    [
+      "Tên quốc tế",
+      "Medical Doctor / Physician"
+    ],
+    [
+      "Lĩnh vực",
+      "Y tế – chăm sóc sức khỏe"
+    ],
+    [
+      "Nhóm tính chất",
+      "Chuyên môn cao, lâm sàng, trách nhiệm xã hội, áp lực cao"
+    ],
+    [
+      "Thời gian ổn định",
+      "6–10 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "28–50"
+    ],
+    [
+      "Môi trường",
+      "Bệnh viện, phòng khám, cơ sở y tế, trung tâm chuyên khoa, tuyến cấp cứu, cơ sở đào tạo và nghiên cứu"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Rất cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Bác sĩ liên chuyên khoa, điều dưỡng, kỹ thuật viên, dược sĩ, y tế công cộng, quản lý bệnh viện, bảo hiểm y tế, cơ sở đào tạo, hội chuyên ngành"
+    ]
+  ],
+  "path": [
+    {
+      "key": "doctor",
+      "title": "Bác sĩ",
+      "income": "12–40 triệu/tháng",
+      "desc": "Giai đoạn khởi đầu sau khi có bằng bác sĩ và đủ điều kiện hành nghề, thường làm tại khoa lâm sàng, phòng khám, cấp cứu, nội trú hoặc các đơn vị chuyên môn dưới sự hướng dẫn của bác sĩ nhiều kinh nghiệm hơn.",
+      "insight": "Đây là giai đoạn xây nền chuyên môn và đạo đức nghề. Người mới cần ưu tiên khám bệnh có hệ thống, hiểu phác đồ, ghi chép hồ sơ đầy đủ, biết giới hạn năng lực và học cách phối hợp với điều dưỡng, kỹ thuật viên, bác sĩ chuyên khoa.",
+      "tasks": [
+        "Khám bệnh, khai thác bệnh sử và thăm khám lâm sàng",
+        "Đề xuất chẩn đoán, chỉ định xét nghiệm, chẩn đoán hình ảnh hoặc thăm dò chức năng phù hợp",
+        "Theo dõi diễn biến người bệnh, ghi hồ sơ bệnh án và báo cáo bác sĩ phụ trách",
+        "Tham gia trực, cấp cứu ban đầu và phối hợp chăm sóc người bệnh"
+      ],
+      "skills": [
+        "Khám lâm sàng",
+        "Tư duy chẩn đoán",
+        "Ghi hồ sơ bệnh án",
+        "Giao tiếp với người bệnh và gia đình"
+      ],
+      "next": [
+        "Nắm chắc bệnh học cơ bản và các tình huống cấp cứu thường gặp",
+        "Rèn khả năng ra quyết định theo bằng chứng và biết hỏi ý kiến đúng lúc",
+        "Hoàn thiện chứng chỉ hành nghề hoặc giấy phép hành nghề theo quy định",
+        "Chọn định hướng chuyên khoa phù hợp với năng lực, sức bền và mục tiêu dài hạn"
+      ],
+      "fdi": {
+        "salary": "25–60 triệu/tháng",
+        "english": "Tiếng Anh y khoa là lợi thế lớn để đọc hướng dẫn điều trị, nghiên cứu, hồ sơ quốc tế và giao tiếp với người bệnh nước ngoài.",
+        "skills": "Khám lâm sàng chuẩn hóa, giao tiếp chuyên nghiệp, hồ sơ bệnh án điện tử, tuân thủ quy trình an toàn người bệnh.",
+        "discipline": "Yêu cầu cao về chuẩn mực giao tiếp, bảo mật thông tin, kiểm soát nhiễm khuẩn, quản lý rủi ro và tuân thủ phác đồ."
+      }
+    },
+    {
+      "key": "specialist-doctor",
+      "title": "Bác sĩ chuyên khoa",
+      "income": "25–50 triệu/tháng",
+      "desc": "Bác sĩ đã có định hướng chuyên khoa rõ, có năng lực xử lý nhóm bệnh thuộc chuyên ngành như nội, ngoại, sản, nhi, hồi sức, cấp cứu, tim mạch, da liễu, ung bướu, chẩn đoán hình ảnh, xét nghiệm hoặc chuyên khoa khác.",
+      "insight": "Đây là giai đoạn chuyển từ bác sĩ tổng quát sang người có năng lực chuyên môn sâu hơn. Thu nhập và uy tín bắt đầu phụ thuộc mạnh vào chất lượng điều trị, kỹ năng thủ thuật, kinh nghiệm ca bệnh và mức độ tin cậy của người bệnh.",
+      "tasks": [
+        "Khám và điều trị bệnh thuộc chuyên khoa",
+        "Thực hiện hoặc chỉ định thủ thuật, kỹ thuật chuyên môn phù hợp",
+        "Hội chẩn với các chuyên khoa liên quan",
+        "Theo dõi kết quả điều trị, biến chứng và tái khám"
+      ],
+      "skills": [
+        "Kiến thức chuyên khoa",
+        "Ra quyết định lâm sàng",
+        "Hội chẩn liên chuyên khoa",
+        "Tư vấn điều trị và theo dõi dài hạn"
+      ],
+      "next": [
+        "Hoàn thành đào tạo chuyên khoa, nội trú hoặc các khóa chuyên sâu phù hợp",
+        "Tích lũy ca bệnh đa dạng và học từ các tình huống khó",
+        "Cập nhật hướng dẫn điều trị, thuốc mới, kỹ thuật mới và nghiên cứu chuyên ngành",
+        "Rèn năng lực hướng dẫn bác sĩ trẻ, điều dưỡng và phối hợp đội nhóm"
+      ],
+      "fdi": {
+        "salary": "50–120 triệu/tháng",
+        "english": "Cần đọc tài liệu chuyên ngành, nghiên cứu y khoa và trao đổi chuyên môn bằng tiếng Anh ở mức khá.",
+        "skills": "Chuyên khoa sâu, hồ sơ bệnh án điện tử, an toàn người bệnh, giao tiếp dịch vụ y tế, làm việc theo quy trình chuẩn.",
+        "discipline": "Áp lực về chất lượng điều trị, trải nghiệm người bệnh, chỉ số an toàn, tỷ lệ biến chứng và trách nhiệm giải trình cao."
+      }
+    },
+    {
+      "key": "senior-specialist-doctor",
+      "title": "Bác sĩ chuyên khoa cấp cao",
+      "income": "45–90 triệu/tháng",
+      "desc": "Bác sĩ có chuyên môn vững, xử lý được ca khó, tham gia hội chẩn, đào tạo, xây dựng phác đồ và có uy tín trong khoa hoặc trong chuyên ngành.",
+      "insight": "Ở cấp này, bác sĩ không chỉ điều trị tốt mà còn phải nâng chuẩn chuyên môn cho đội ngũ. Người phát triển mạnh thường có năng lực nghiên cứu, đào tạo, cải tiến quy trình, quản lý rủi ro và xây dựng niềm tin với người bệnh.",
+      "tasks": [
+        "Xử lý ca bệnh phức tạp và tham gia hội chẩn chuyên sâu",
+        "Xây dựng hoặc cập nhật quy trình, phác đồ chuyên môn",
+        "Hướng dẫn bác sĩ trẻ, bác sĩ nội trú và đội ngũ điều dưỡng",
+        "Tham gia nghiên cứu, báo cáo chuyên đề, đào tạo liên tục"
+      ],
+      "skills": [
+        "Chuyên môn sâu",
+        "Hội chẩn ca khó",
+        "Đào tạo và hướng dẫn chuyên môn",
+        "Quản lý rủi ro y khoa"
+      ],
+      "next": [
+        "Phát triển uy tín chuyên môn trong bệnh viện hoặc hội chuyên ngành",
+        "Biết quản lý chất lượng điều trị và chỉ số an toàn người bệnh",
+        "Rèn năng lực quản lý nhân sự, phân công chuyên môn và xử lý khủng hoảng",
+        "Chuẩn bị năng lực lãnh đạo khoa hoặc đơn vị chuyên môn"
+      ],
+      "fdi": {
+        "salary": "90–180+ triệu/tháng",
+        "english": "Cần tiếng Anh chuyên ngành tốt để đọc khuyến cáo quốc tế, tham gia hội nghị, nghiên cứu và hợp tác chuyên môn.",
+        "skills": "Lãnh đạo chuyên môn, đào tạo, quản lý chất lượng, nghiên cứu lâm sàng, giao tiếp với người bệnh khó tính.",
+        "discipline": "Yêu cầu rất cao về chuẩn điều trị, minh bạch chỉ định, kiểm soát biến chứng và bảo vệ uy tín chuyên môn."
+      }
+    },
+    {
+      "key": "department-head",
+      "title": "Trưởng khoa",
+      "income": "60–130+ triệu/tháng",
+      "desc": "Người chịu trách nhiệm quản lý chuyên môn, nhân sự, chất lượng điều trị, quy trình vận hành và hiệu quả hoạt động của một khoa lâm sàng hoặc cận lâm sàng.",
+      "insight": "Trưởng khoa là bước chuyển lớn từ bác sĩ giỏi sang nhà quản lý chuyên môn. Thành công phụ thuộc vào năng lực lãnh đạo đội ngũ, phân luồng người bệnh, kiểm soát chất lượng, xử lý sự cố và phối hợp với ban giám đốc.",
+      "tasks": [
+        "Quản lý hoạt động chuyên môn của khoa",
+        "Phân công nhân sự, lịch trực, đào tạo và giám sát chất lượng",
+        "Kiểm soát an toàn người bệnh, hồ sơ, chỉ số điều trị và sự cố y khoa",
+        "Phối hợp với các khoa, phòng chức năng và ban giám đốc bệnh viện"
+      ],
+      "skills": [
+        "Lãnh đạo khoa",
+        "Quản lý chất lượng bệnh viện",
+        "Quản lý nhân sự y tế",
+        "Xử lý sự cố và truyền thông nội bộ"
+      ],
+      "next": [
+        "Mở rộng năng lực quản trị bệnh viện và tài chính y tế",
+        "Hiểu vận hành đa khoa, bảo hiểm y tế, chất lượng dịch vụ và pháp lý y khoa",
+        "Xây dựng đội ngũ kế thừa và văn hóa an toàn người bệnh",
+        "Phát triển năng lực điều hành chuyên môn cấp bệnh viện"
+      ],
+      "fdi": {
+        "salary": "120–250+ triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt nếu quản lý khoa trong bệnh viện quốc tế hoặc hợp tác chuyên môn với nước ngoài.",
+        "skills": "Quản trị chất lượng, quản trị nhân sự, kiểm soát rủi ro, giao tiếp dịch vụ, quản lý chỉ số chuyên môn.",
+        "discipline": "Áp lực cao về chỉ số điều trị, trải nghiệm người bệnh, tuân thủ pháp lý, an toàn và hiệu quả vận hành."
+      }
+    },
+    {
+      "key": "hospital-medical-director",
+      "title": "Giám đốc chuyên môn bệnh viện",
+      "income": "100–300+ triệu/tháng",
+      "desc": "Vị trí lãnh đạo chuyên môn cấp cao, chịu trách nhiệm về chiến lược y khoa, chất lượng điều trị, an toàn người bệnh, phát triển chuyên khoa, kiểm soát rủi ro và năng lực chuyên môn toàn bệnh viện.",
+      "insight": "Ở cấp giám đốc chuyên môn, năng lực bác sĩ là nền tảng nhưng chưa đủ. Điều quan trọng hơn là quản trị hệ thống, chuẩn hóa chuyên môn, xây dựng đội ngũ, kiểm soát rủi ro, hợp tác chuyên khoa và ra quyết định ở tầm bệnh viện.",
+      "tasks": [
+        "Xây dựng chiến lược chuyên môn và định hướng phát triển chuyên khoa",
+        "Quản lý chất lượng điều trị, an toàn người bệnh và kiểm soát nhiễm khuẩn",
+        "Giám sát hội chẩn, sự cố y khoa, khiếu nại chuyên môn và cải tiến quy trình",
+        "Làm việc với ban điều hành, trưởng khoa, hội đồng chuyên môn, cơ quan quản lý và đối tác y tế"
+      ],
+      "skills": [
+        "Quản trị chuyên môn bệnh viện",
+        "Chiến lược y khoa",
+        "Quản lý chất lượng và an toàn người bệnh",
+        "Lãnh đạo cấp cao"
+      ],
+      "next": [
+        "Tham gia ban điều hành bệnh viện hoặc hệ thống y tế",
+        "Tư vấn chiến lược chuyên môn cho bệnh viện, chuỗi phòng khám hoặc dự án y tế",
+        "Phát triển trung tâm chuyên khoa, viện nghiên cứu hoặc chương trình đào tạo chuyên môn",
+        "Đóng góp vào chính sách y tế, chuẩn chất lượng và hội nghề nghiệp"
+      ],
+      "fdi": {
+        "salary": "180–500+ triệu/tháng tùy quy mô hệ thống và trách nhiệm quản trị",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với chuyên gia, đối tác quốc tế, hội đồng chuyên môn và tài liệu quản trị y tế.",
+        "skills": "Quản trị bệnh viện, quản lý chất lượng, quản lý rủi ro, lãnh đạo đa chuyên khoa, chiến lược phát triển dịch vụ y tế.",
+        "discipline": "Áp lực rất cao về uy tín bệnh viện, an toàn người bệnh, trách nhiệm pháp lý, chất lượng điều trị và niềm tin xã hội."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "bac-si-noi-tru",
+      "title": "Bác sĩ nội trú",
+      "short": "Đào tạo chuyên khoa sâu trong bệnh viện, vừa học vừa tham gia khám, điều trị, trực và nghiên cứu dưới sự hướng dẫn.",
+      "subtitle": "Con đường cạnh tranh cao, phù hợp người muốn phát triển chuyên môn sâu và đi xa trong hệ thống bệnh viện.",
+      "role": "Tham gia điều trị, trực, học chuyên khoa, nghiên cứu và rèn năng lực lâm sàng trong môi trường bệnh viện chuyên sâu.",
+      "responsibilities": [
+        "Theo dõi người bệnh, ghi hồ sơ và báo cáo bác sĩ hướng dẫn.",
+        "Tham gia trực, hội chẩn, thủ thuật và các hoạt động chuyên môn theo phân công.",
+        "Học lý thuyết, thực hành, nghiên cứu và hoàn thành yêu cầu đào tạo nội trú."
+      ],
+      "tasks": [
+        "Khám và theo dõi người bệnh trong khoa.",
+        "Chuẩn bị hồ sơ, kết quả xét nghiệm và tóm tắt bệnh án cho buổi giao ban.",
+        "Tham gia trực cấp cứu, trực khoa hoặc trực chuyên ngành.",
+        "Đọc tài liệu, làm nghiên cứu, báo cáo ca bệnh và học chuyên đề."
+      ],
+      "skills": [
+        "Học nhanh và bền bỉ",
+        "Khám lâm sàng",
+        "Ghi bệnh án",
+        "Chịu áp lực trực và ca bệnh nặng"
+      ],
+      "degree": [
+        "Tốt nghiệp bác sĩ đa khoa hoặc ngành y phù hợp theo yêu cầu tuyển sinh.",
+        "Cần vượt qua kỳ tuyển chọn nội trú hoặc chương trình đào tạo chuyên khoa tương ứng.",
+        "Ưu tiên nền tảng học thuật tốt, kỷ luật cao và khả năng nghiên cứu."
+      ],
+      "day": [
+        "Sáng giao ban, thăm khám, cập nhật diễn biến và y lệnh.",
+        "Trong ngày theo dõi người bệnh, tham gia thủ thuật, hội chẩn, học chuyên đề hoặc nghiên cứu.",
+        "Ca trực xử lý cấp cứu, ghi nhận diễn biến và báo cáo bác sĩ phụ trách."
+      ],
+      "next": "Muốn phát triển cần hoàn thành đào tạo chuyên khoa, tích lũy ca bệnh, rèn kỹ năng ra quyết định và xây dựng định hướng chuyên sâu rõ ràng."
+    },
+    {
+      "key": "bac-si-dieu-tri",
+      "title": "Bác sĩ điều trị",
+      "short": "Khám, chẩn đoán, điều trị, theo dõi và tư vấn cho người bệnh tại khoa, phòng khám hoặc đơn vị điều trị.",
+      "subtitle": "Vai trò trung tâm trong hoạt động khám chữa bệnh hằng ngày.",
+      "role": "Chịu trách nhiệm chuyên môn trực tiếp với người bệnh trong phạm vi được phân công.",
+      "responsibilities": [
+        "Đưa ra chẩn đoán, kế hoạch điều trị và theo dõi diễn biến người bệnh.",
+        "Ghi chép hồ sơ bệnh án đầy đủ, chính xác và đúng quy định.",
+        "Phối hợp với điều dưỡng, kỹ thuật viên và bác sĩ chuyên khoa khác."
+      ],
+      "tasks": [
+        "Khai thác bệnh sử và thăm khám.",
+        "Chỉ định xét nghiệm, thuốc, thủ thuật hoặc chuyển chuyên khoa khi cần.",
+        "Theo dõi đáp ứng điều trị và xử lý biến chứng.",
+        "Tư vấn cho người bệnh và gia đình về bệnh, điều trị, theo dõi và tái khám."
+      ],
+      "skills": [
+        "Chẩn đoán lâm sàng",
+        "Điều trị theo phác đồ",
+        "Giao tiếp y khoa",
+        "Quản lý hồ sơ bệnh án"
+      ],
+      "degree": [
+        "Tốt nghiệp bác sĩ và đáp ứng điều kiện hành nghề theo quy định.",
+        "Đào tạo chuyên khoa, định hướng chuyên khoa hoặc kinh nghiệm bệnh viện là lợi thế.",
+        "Cần tham gia đào tạo liên tục để duy trì và nâng cao năng lực chuyên môn."
+      ],
+      "day": [
+        "Sáng khám bệnh, đi buồng hoặc tiếp nhận người bệnh mới.",
+        "Trong ngày theo dõi xét nghiệm, điều chỉnh điều trị, hội chẩn và làm hồ sơ.",
+        "Cuối ngày bàn giao ca, cập nhật diễn biến và chuẩn bị kế hoạch điều trị tiếp theo."
+      ],
+      "next": "Có thể phát triển thành bác sĩ chuyên khoa, bác sĩ chuyên khoa cấp cao hoặc chuyển sang quản lý chất lượng, y tế công cộng, đào tạo."
+    },
+    {
+      "key": "bac-si-chuyen-khoa",
+      "title": "Bác sĩ chuyên khoa",
+      "short": "Khám và điều trị chuyên sâu trong một lĩnh vực y học như nội, ngoại, sản, nhi, cấp cứu, hồi sức, tim mạch, ung bướu hoặc chuyên khoa khác.",
+      "subtitle": "Phù hợp người muốn xây dựng chuyên môn sâu và uy tín cá nhân lâu dài.",
+      "role": "Cung cấp dịch vụ khám chữa bệnh chuyên sâu, xử lý ca bệnh thuộc phạm vi chuyên khoa và phối hợp liên chuyên khoa khi cần.",
+      "responsibilities": [
+        "Đảm bảo chẩn đoán và điều trị phù hợp với chuyên khoa.",
+        "Theo dõi kết quả điều trị, biến chứng và tiên lượng.",
+        "Cập nhật hướng dẫn điều trị, kỹ thuật mới và bằng chứng y học."
+      ],
+      "tasks": [
+        "Khám chuyên khoa và lập kế hoạch điều trị.",
+        "Thực hiện hoặc chỉ định kỹ thuật, thủ thuật chuyên môn.",
+        "Tham gia hội chẩn ca khó.",
+        "Tư vấn theo dõi dài hạn, phòng bệnh và tái khám."
+      ],
+      "skills": [
+        "Chuyên môn sâu",
+        "Hội chẩn",
+        "Thủ thuật hoặc kỹ thuật chuyên khoa",
+        "Tư vấn người bệnh"
+      ],
+      "degree": [
+        "Cần đào tạo chuyên khoa, nội trú, thạc sĩ, chuyên khoa I, chuyên khoa II hoặc chương trình tương đương tùy định hướng.",
+        "Một số chuyên khoa kỹ thuật cao đòi hỏi thời gian thực hành và chứng nhận kỹ thuật dài hơn.",
+        "Cần cập nhật đào tạo liên tục và tuân thủ quy định hành nghề."
+      ],
+      "day": [
+        "Sáng khám chuyên khoa, đi buồng hoặc xử lý danh sách người bệnh ưu tiên.",
+        "Trong ngày hội chẩn, thực hiện kỹ thuật, theo dõi ca nặng và trao đổi với gia đình người bệnh.",
+        "Ngoài giờ có thể trực, đọc tài liệu, nghiên cứu hoặc tham gia đào tạo chuyên môn."
+      ],
+      "next": "Muốn lên cấp cao cần tích lũy ca khó, có uy tín chuyên môn, biết đào tạo người khác và tham gia cải tiến chất lượng điều trị."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Khám lâm sàng",
+      "level": "98%",
+      "percent": "98%",
+      "url": ""
+    },
+    {
+      "name": "Tư duy chẩn đoán và điều trị",
+      "level": "97%",
+      "percent": "97%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp với người bệnh",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý rủi ro y khoa",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Học tập và cập nhật chuyên môn liên tục",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ chuyên môn",
+      "items": [
+        {
+          "text": "Hồ sơ bệnh án điện tử",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống lưu trữ và truyền hình ảnh y khoa",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống xét nghiệm bệnh viện",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống kê đơn và quản lý thuốc",
+          "url": ""
+        },
+        {
+          "text": "Công cụ tra cứu tương tác thuốc",
+          "url": ""
+        },
+        {
+          "text": "Cơ sở dữ liệu hướng dẫn điều trị",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và đào tạo",
+      "items": [
+        {
+          "text": "Giấy phép hành nghề khám bệnh, chữa bệnh",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo chuyên khoa",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo liên tục y khoa",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ hồi sức cấp cứu phù hợp chuyên khoa",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh y khoa",
+          "url": ""
+        },
+        {
+          "text": "Nghiên cứu lâm sàng",
+          "url": ""
+        },
+        {
+          "text": "Quản lý chất lượng bệnh viện",
+          "url": ""
+        },
+        {
+          "text": "Tin học y tế và dữ liệu y tế",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Hỗ trợ đọc tài liệu và tóm tắt hướng dẫn điều trị",
+      "Trung bình – cao",
+      "AI có thể giúp bác sĩ tìm kiếm, tóm tắt nghiên cứu, gợi ý câu hỏi lâm sàng và cập nhật kiến thức, nhưng không thay thế trách nhiệm ra quyết định."
+    ],
+    [
+      "Hỗ trợ chẩn đoán hình ảnh và xét nghiệm",
+      "Trung bình",
+      "AI có thể hỗ trợ phát hiện bất thường trên hình ảnh hoặc dữ liệu xét nghiệm, nhưng kết luận lâm sàng vẫn cần bác sĩ và bối cảnh người bệnh."
+    ],
+    [
+      "Ghi chép hồ sơ và soạn tư vấn",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ ghi chú, tóm tắt bệnh án, tạo hướng dẫn tái khám hoặc giải thích dễ hiểu, nhưng phải kiểm tra bảo mật và độ chính xác."
+    ],
+    [
+      "Ra quyết định điều trị và chịu trách nhiệm y khoa",
+      "Thấp",
+      "Quyết định điều trị liên quan đến đạo đức, pháp lý, bối cảnh cá nhân và rủi ro nên vẫn cần bác sĩ chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI như công cụ hỗ trợ tra cứu, tóm tắt và kiểm tra thông tin, không dùng thay cho tư duy lâm sàng.",
+      "Nâng cao năng lực giao tiếp, đồng cảm và giải thích điều trị vì đây là phần khó tự động hóa.",
+      "Thành thạo hồ sơ bệnh án điện tử, dữ liệu y tế và quy trình bảo mật thông tin người bệnh.",
+      "Phát triển chuyên khoa sâu, kỹ thuật khó, quản lý rủi ro và phối hợp liên chuyên khoa.",
+      "Cập nhật hướng dẫn điều trị, thuốc mới, công nghệ y tế và quy định hành nghề."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu bác sĩ vẫn rất cao",
+      "Dân số già hóa, bệnh mạn tính tăng, nhu cầu chăm sóc sức khỏe chất lượng cao và hệ thống y tế tư nhân phát triển tiếp tục tạo nhu cầu lớn cho bác sĩ."
+    ],
+    [
+      "Bệnh viện tuyến tỉnh sau sắp xếp cần nhân lực chất lượng",
+      "Sau sắp xếp đơn vị hành chính cấp tỉnh và vận hành mô hình chính quyền địa phương 2 cấp, nhiều trung tâm tỉnh, thành mới cần củng cố mạng lưới bệnh viện, chuyên khoa và y tế cơ sở."
+    ],
+    [
+      "Công nghệ y tế thay đổi cách làm nghề",
+      "Hồ sơ bệnh án điện tử, khám từ xa, AI hỗ trợ chẩn đoán, dữ liệu y tế và thiết bị thông minh sẽ làm bác sĩ phải giỏi cả chuyên môn và công nghệ."
+    ],
+    [
+      "Chuyên khoa sâu và quản lý chất lượng tăng giá trị",
+      "Bác sĩ có chuyên khoa sâu, kỹ thuật cao, năng lực quản lý chất lượng, an toàn người bệnh và giao tiếp tốt sẽ có lợi thế thu nhập và thăng tiến rõ rệt."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Y tế công cộng",
+      "url": "/nghe-nghiep/y-te-cong-cong",
+      "desc": "Phù hợp bác sĩ muốn chuyển từ điều trị cá nhân sang phòng bệnh, quản lý sức khỏe cộng đồng, dịch tễ, chính sách và chương trình y tế."
+    },
+    {
+      "title": "Dinh dưỡng",
+      "url": "/nghe-nghiep/dinh-duong",
+      "desc": "Phù hợp bác sĩ quan tâm đến tư vấn dinh dưỡng, điều trị bệnh mạn tính, phục hồi sức khỏe, sức khỏe dự phòng và chăm sóc cá nhân hóa."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Sau sáp nhập với Bình Dương và Bà Rịa – Vũng Tàu, nhu cầu bác sĩ rất lớn ở bệnh viện tuyến cuối, bệnh viện tư nhân, khu công nghiệp, đô thị mới, y tế biển và dịch vụ sức khỏe cao cấp."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều bệnh viện trung ương, đại học y, viện nghiên cứu, bệnh viện chuyên khoa, phòng khám và hệ thống y tế tư nhân."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Sau sắp xếp với Quảng Nam, nhu cầu tăng ở y tế vùng, du lịch y tế, bệnh viện đa khoa, chuyên khoa và chăm sóc sức khỏe cho đô thị – du lịch."
+    ],
+    [
+      "Cần Thơ mới",
+      "Cao",
+      "Trung tâm y tế vùng Đồng bằng sông Cửu Long sau sắp xếp với Sóc Trăng và Hậu Giang, cần bác sĩ ở đa khoa, sản nhi, cấp cứu, y tế cơ sở và chuyên khoa sâu."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Sau sáp nhập với Hải Dương, nhu cầu bác sĩ tăng ở công nghiệp, cảng biển, khu đô thị, bệnh viện đa khoa, y học lao động và y tế doanh nghiệp."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Trung bình – cao",
+      "Sau sáp nhập với Ninh Thuận, có nhu cầu ở bệnh viện tỉnh, y tế du lịch, y tế biển đảo, cấp cứu và chăm sóc sức khỏe cộng đồng."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Sau sáp nhập với Bắc Giang, khu công nghiệp và dân số lao động lớn tạo nhu cầu về bác sĩ đa khoa, cấp cứu, y học lao động và chuyên khoa."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Sau sáp nhập với Bình Phước, nhu cầu lớn ở y tế công nghiệp, bệnh viện đa khoa, cấp cứu, sản nhi và chăm sóc sức khỏe người lao động."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực rất cao vì quyết định chuyên môn có thể ảnh hưởng trực tiếp đến sức khỏe, tính mạng và niềm tin của người bệnh.",
+        "Bác sĩ thường phải trực đêm, xử lý ca cấp cứu, ca nặng, người nhà lo lắng và tình huống khó dự đoán.",
+        "Áp lực tăng mạnh ở chuyên khoa cấp cứu, hồi sức, ngoại khoa, sản khoa, nhi khoa, ung bướu và các đơn vị quá tải."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Giai đoạn học nội trú, chuyên khoa và trực bệnh viện thường rất ít thời gian cá nhân.",
+        "Bác sĩ có phòng khám, làm ngoài giờ hoặc chuyên khoa đông bệnh nhân có thể thu nhập tốt nhưng dễ mất cân bằng.",
+        "Khi lên quản lý khoa hoặc giám đốc chuyên môn, lịch làm việc linh hoạt hơn nhưng trách nhiệm và áp lực rộng hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Trực đêm, thiếu ngủ, căng thẳng kéo dài và tiếp xúc với bệnh truyền nhiễm có thể ảnh hưởng sức khỏe thể chất và tinh thần.",
+        "Một số chuyên khoa phải đứng lâu, phẫu thuật dài, tiếp xúc hóa chất, tia xạ hoặc môi trường nguy cơ.",
+        "Cần chủ động bảo hộ, quản lý giấc ngủ, vận động, hỗ trợ tâm lý và duy trì ranh giới nghề nghiệp."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Bằng bác sĩ chỉ là điểm bắt đầu; để có thu nhập và uy tín tốt thường cần nhiều năm đào tạo chuyên khoa.",
+        "Bác sĩ giỏi không chỉ biết bệnh mà còn phải biết giao tiếp, giải thích, trấn an và xử lý kỳ vọng của người bệnh.",
+        "Sai sót nhỏ trong hồ sơ, chỉ định, giao tiếp hoặc bàn giao ca có thể dẫn đến hậu quả chuyên môn và pháp lý nghiêm trọng.",
+        "Người muốn lên lãnh đạo bệnh viện phải học thêm quản trị, chất lượng, tài chính y tế và nhân sự, không chỉ chuyên môn lâm sàng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học lý thuyết mà thiếu kỹ năng khai thác bệnh sử, thăm khám và tư duy theo vấn đề của người bệnh.",
+    "Giao tiếp khó hiểu, không giải thích đủ nguy cơ, lựa chọn điều trị và kế hoạch theo dõi.",
+    "Không ghi hồ sơ bệnh án đầy đủ, rõ ràng và đúng thời điểm.",
+    "Không cập nhật hướng dẫn điều trị, thuốc mới, cảnh báo an toàn và quy định hành nghề.",
+    "Quá tự tin, không hội chẩn hoặc không chuyển tuyến khi ca bệnh vượt quá năng lực.",
+    "Bỏ qua sức khỏe tinh thần của chính mình trong môi trường áp lực cao."
+  ],
+  "faq": [
+    [
+      "Nghề bác sĩ có ổn định không?",
+      "Rất ổn định. Nhu cầu khám chữa bệnh, phòng bệnh, chăm sóc sức khỏe người cao tuổi, bệnh mạn tính và dịch vụ y tế chất lượng cao vẫn tăng. Tuy nhiên, đây là nghề đào tạo dài, áp lực cao và yêu cầu học liên tục."
+    ],
+    [
+      "Mất bao lâu để trở thành bác sĩ chuyên khoa?",
+      "Thông thường cần tốt nghiệp bác sĩ, hoàn thành yêu cầu hành nghề, sau đó tiếp tục đào tạo chuyên khoa, nội trú hoặc chương trình tương đương. Tổng thời gian để có chuyên môn vững thường kéo dài nhiều năm sau đại học."
+    ],
+    [
+      "Bác sĩ nội trú có phải con đường tốt nhất không?",
+      "Bác sĩ nội trú là con đường rất mạnh để phát triển chuyên khoa sâu, nhưng cạnh tranh cao và áp lực lớn. Ngoài nội trú, bác sĩ vẫn có thể phát triển qua chuyên khoa I, chuyên khoa II, thạc sĩ, tiến sĩ, đào tạo kỹ thuật và kinh nghiệm bệnh viện."
+    ],
+    [
+      "AI có thay thế bác sĩ không?",
+      "AI sẽ hỗ trợ mạnh trong tra cứu, tóm tắt, đọc hình ảnh, kiểm tra dữ liệu và ghi chép hồ sơ. Tuy nhiên, quyết định điều trị, giao tiếp với người bệnh, xử lý tình huống phức tạp và chịu trách nhiệm y khoa vẫn cần bác sĩ."
+    ],
+    [
+      "Bác sĩ nên chọn chuyên khoa theo tiêu chí nào?",
+      "Nên cân nhắc năng lực học tập, tính cách, sức bền, mức độ chịu áp lực, sở thích lâm sàng, nhu cầu thị trường, cơ hội đào tạo, phong cách sống và thời gian phát triển dài hạn."
+    ],
+    [
+      "Người học bác sĩ có thể chuyển sang y tế công cộng hoặc dinh dưỡng không?",
+      "Có. Đây là hai hướng chuyển ngang phù hợp, nhất là với người quan tâm đến phòng bệnh, sức khỏe cộng đồng, bệnh mạn tính, tư vấn lối sống, nghiên cứu hoặc chương trình y tế."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Y Hà Nội",
+      "strength": "Một trong những cơ sở đào tạo y khoa hàng đầu, mạnh về y đa khoa, chuyên khoa sâu, nghiên cứu và bệnh viện thực hành.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược TP.HCM",
+      "strength": "Mạnh về đào tạo bác sĩ, chuyên khoa lâm sàng, dược, răng hàm mặt, y tế công cộng và kết nối bệnh viện lớn tại phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Y Dược, Đại học Huế",
+      "strength": "Có nền tảng đào tạo y khoa lâu đời, phù hợp người muốn học y đa khoa, chuyên khoa và làm việc tại miền Trung – Tây Nguyên.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Y Dược Cần Thơ",
+      "strength": "Đóng vai trò quan trọng trong đào tạo nhân lực y tế cho Đồng bằng sông Cửu Long, phù hợp định hướng y tế vùng.",
+      "url": ""
+    },
+    {
+      "name": "Khoa Y, Đại học Quốc gia TP.HCM",
+      "strength": "Có định hướng đào tạo y khoa gắn với nghiên cứu, công nghệ, liên ngành và hệ sinh thái đại học lớn.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Bác sĩ là nghề có tính ổn định rất cao, giá trị xã hội lớn và lộ trình phát triển dài hạn rõ ràng, nhưng cũng là một trong những nghề đòi hỏi nhiều năm đào tạo, trách nhiệm nặng và áp lực tinh thần lớn nhất. Người muốn đi xa cần không chỉ giỏi chuyên môn mà còn phải giao tiếp tốt, cập nhật liên tục, biết dùng công nghệ, quản lý rủi ro, phối hợp liên chuyên khoa và phát triển năng lực lãnh đạo chuyên môn. Trong bối cảnh hệ thống tỉnh thành đã sắp xếp lại từ năm 2025 và nhu cầu chăm sóc sức khỏe tăng, bác sĩ có chuyên khoa sâu, đạo đức nghề vững và năng lực quản trị y tế sẽ có nhiều cơ hội phát triển."
+}

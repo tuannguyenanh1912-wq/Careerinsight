@@ -1,0 +1,715 @@
+{
+  "context": {
+    "field": "Nghệ thuật – Truyền thông – Giải trí",
+    "fieldUrl": "/linh-vuc/nghe-thuat-truyen-thong-giai-tri",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Quay dựng video",
+  "lead": "Quay dựng video là nghề phù hợp với người có mắt thẩm mỹ, thích kể chuyện bằng hình ảnh, chịu được deadline và muốn làm việc trong môi trường sáng tạo như truyền thông, quảng cáo, giải trí, thương mại điện tử, giáo dục trực tuyến, sự kiện, du lịch và nội dung mạng xã hội. Đây là nghề có nhu cầu lớn nhờ sự phát triển của video ngắn, livestream, quảng cáo số, nội dung thương hiệu và nền kinh tế nhà sáng tạo. Tuy nhiên, để đi xa, người làm quay dựng không thể chỉ biết bấm máy hoặc cắt ghép cơ bản mà cần nâng cấp tư duy kịch bản, ánh sáng, âm thanh, nhịp dựng, màu sắc, quản lý hậu kỳ, công nghệ AI và năng lực sản xuất video trọn gói.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "7/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực cạnh tranh"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích hình ảnh và câu chuyện",
+        "ci-good"
+      ],
+      [
+        "Có gu thẩm mỹ",
+        "ci-good"
+      ],
+      [
+        "Chịu deadline tốt",
+        "ci-good"
+      ],
+      [
+        "Dễ phải làm ngoài giờ",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ghét sửa đi sửa lại",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Sáng tạo",
+        "Rất cao"
+      ],
+      [
+        "Tư duy hình ảnh",
+        "Rất cao"
+      ],
+      [
+        "Kỹ thuật phần mềm",
+        "Cao"
+      ],
+      [
+        "Giao tiếp với khách hàng/đội sản xuất",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Biết kể chuyện bằng hình ảnh, nhịp dựng, âm thanh, màu sắc và cảm xúc.",
+      "Chịu được việc chỉnh sửa nhiều vòng theo góp ý của khách hàng, đạo diễn, biên tập hoặc trưởng nhóm.",
+      "Không chỉ biết phần mềm mà hiểu mục tiêu video: bán hàng, xây thương hiệu, giải trí, đào tạo hay truyền thông nội bộ.",
+      "Luôn cập nhật xu hướng video ngắn, nội dung đa nền tảng, máy quay, ánh sáng, âm thanh và công cụ AI hỗ trợ hậu kỳ."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Quay dựng video"
+    ],
+    [
+      "Tên quốc tế",
+      "Videographer / Video Editor"
+    ],
+    [
+      "Lĩnh vực",
+      "Nghệ thuật – Giải trí – Biểu diễn"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sáng tạo, kỹ thuật hình ảnh, hậu kỳ, sản xuất nội dung"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–38"
+    ],
+    [
+      "Môi trường",
+      "Studio, agency, doanh nghiệp, đoàn quay, sự kiện, làm tự do hoặc làm từ xa một phần"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/xu hướng",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Đạo diễn, producer, biên kịch, content creator, marketing, thiết kế, âm thanh, ánh sáng, diễn viên, khách hàng, agency, thương hiệu, nền tảng phân phối nội dung"
+    ]
+  ],
+  "path": [
+    {
+      "key": "video-shooter-editor",
+      "title": "Quay dựng video",
+      "income": "8–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, thường vừa quay vừa dựng các video ngắn, video mạng xã hội, video sản phẩm, sự kiện, phỏng vấn, nội dung nội bộ hoặc video marketing cơ bản.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học chắc bố cục hình ảnh, ánh sáng, âm thanh, nhịp dựng, quản lý file và quy trình nhận yêu cầu thay vì chỉ tập trung hiệu ứng đẹp.",
+      "tasks": [
+        "Quay video theo kịch bản hoặc yêu cầu nội dung",
+        "Dựng thô, cắt ghép, chèn chữ, nhạc và hiệu ứng cơ bản",
+        "Xử lý âm thanh, màu sắc và xuất file theo định dạng phù hợp",
+        "Phối hợp với content, marketing hoặc khách hàng để chỉnh sửa video"
+      ],
+      "skills": [
+        "Bố cục hình ảnh",
+        "Dựng video cơ bản",
+        "Quay bằng máy ảnh hoặc điện thoại chuyên nghiệp",
+        "Quản lý file và deadline"
+      ],
+      "next": [
+        "Nắm chắc nguyên tắc khung hình, ánh sáng, âm thanh và chuyển động máy",
+        "Dựng được nhiều định dạng: video ngắn, phỏng vấn, sự kiện, sản phẩm, nội dung mạng xã hội",
+        "Biết đọc kịch bản, brief và chuyển yêu cầu thành hình ảnh",
+        "Rèn thói quen đặt tên file, sao lưu, lưu dự án và bàn giao đúng chuẩn"
+      ],
+      "fdi": {
+        "salary": "12–25 triệu/tháng",
+        "english": "Đọc hiểu yêu cầu quay dựng, thuật ngữ phần mềm và trao đổi cơ bản với khách hàng hoặc quản lý nước ngoài là lợi thế.",
+        "skills": "Biết dựng trên Premiere Pro, DaVinci Resolve hoặc Final Cut Pro; hiểu quy trình nội dung đa nền tảng.",
+        "discipline": "Yêu cầu đúng deadline, quản lý file rõ ràng, tuân thủ nhận diện thương hiệu và quy trình duyệt nội dung."
+      }
+    },
+    {
+      "key": "senior-video-shooter-editor",
+      "title": "Quay dựng video cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Vị trí có khả năng tự xử lý video từ tiền kỳ đến hậu kỳ, kiểm soát chất lượng hình ảnh, âm thanh, màu sắc, nhịp dựng và đề xuất cách thể hiện phù hợp với mục tiêu nội dung.",
+      "insight": "Đây là bước chuyển từ người thao tác phần mềm sang người tạo ra sản phẩm có ý tưởng, nhịp kể và giá trị truyền thông. Người làm tốt thường có phong cách hình ảnh rõ ràng và biết tối ưu video cho từng nền tảng.",
+      "tasks": [
+        "Lên phương án quay dựng theo mục tiêu truyền thông",
+        "Quay các cảnh phức tạp hơn về ánh sáng, chuyển động và bố cục",
+        "Dựng video có nhịp kể, xử lý màu, âm thanh và đồ họa cơ bản",
+        "Hướng dẫn nhân sự mới hoặc phối hợp với nhiều bộ phận sản xuất"
+      ],
+      "skills": [
+        "Tư duy kể chuyện bằng hình ảnh",
+        "Dựng nâng cao",
+        "Chỉnh màu cơ bản",
+        "Làm việc với khách hàng và đội sáng tạo"
+      ],
+      "next": [
+        "Xây dựng được phong cách dựng và tiêu chuẩn chất lượng cá nhân",
+        "Biết đánh giá video theo mục tiêu: giữ chân người xem, chuyển đổi, cảm xúc hoặc nhận diện thương hiệu",
+        "Có khả năng hướng dẫn quay dựng viên mới",
+        "Bắt đầu hiểu quản lý hậu kỳ, quy trình duyệt và phân bổ nguồn lực"
+      ],
+      "fdi": {
+        "salary": "25–50 triệu/tháng",
+        "english": "Cần đọc hiểu brief, tài liệu thương hiệu và trao đổi công việc bằng tiếng Anh ở mức khá.",
+        "skills": "Dựng nâng cao, chỉnh màu, âm thanh, phụ đề, phiên bản hóa nội dung cho nhiều nền tảng; biết dùng AI hỗ trợ là lợi thế.",
+        "discipline": "Đòi hỏi tính nhất quán thương hiệu, tốc độ xử lý cao, khả năng nhận phản hồi và chỉnh sửa nhiều vòng."
+      }
+    },
+    {
+      "key": "post-production-team-leader",
+      "title": "Trưởng nhóm hậu kỳ",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm dựng, phân bổ dự án, kiểm soát chất lượng hậu kỳ, quy trình file, thời hạn bàn giao và phong cách hình ảnh của nhiều video cùng lúc.",
+      "insight": "Trưởng nhóm hậu kỳ không chỉ dựng giỏi mà phải biết tổ chức người, kiểm soát quy trình, chuẩn hóa chất lượng và đảm bảo cả nhóm làm ra sản phẩm đồng nhất.",
+      "tasks": [
+        "Phân công video cho các thành viên hậu kỳ",
+        "Rà soát chất lượng dựng, âm thanh, màu sắc, phụ đề và định dạng xuất file",
+        "Xây dựng quy trình lưu trữ, đặt tên file, duyệt bản dựng và bàn giao",
+        "Phối hợp với producer, marketing, đạo diễn hoặc khách hàng để xử lý phản hồi"
+      ],
+      "skills": [
+        "Quản lý nhóm sáng tạo",
+        "Kiểm soát chất lượng hậu kỳ",
+        "Quy trình hậu kỳ",
+        "Giao tiếp và phản hồi chỉnh sửa"
+      ],
+      "next": [
+        "Biết lập lịch hậu kỳ cho nhiều dự án song song",
+        "Xây dựng thư viện mẫu, quy chuẩn dựng, màu, âm thanh và phụ đề",
+        "Rèn kỹ năng phản hồi cho nhân sự sáng tạo mà không làm giảm động lực",
+        "Hiểu ngân sách, nhân sự, thiết bị và thời gian sản xuất"
+      ],
+      "fdi": {
+        "salary": "45–80 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt khi phối hợp với đội sáng tạo, thương hiệu hoặc đối tác quốc tế.",
+        "skills": "Quản lý hậu kỳ, kiểm soát quy trình, công cụ cộng tác, lưu trữ đám mây, tiêu chuẩn xuất file và bảo mật dữ liệu.",
+        "discipline": "Áp lực cao về deadline, thống nhất chất lượng, kiểm soát phiên bản và quy trình phê duyệt."
+      }
+    },
+    {
+      "key": "post-production-director",
+      "title": "Giám đốc hậu kỳ",
+      "income": "50–100 triệu/tháng",
+      "desc": "Vai trò quản lý cấp cao chịu trách nhiệm toàn bộ chiến lược hậu kỳ, chất lượng hình ảnh, hệ thống nhân sự, quy trình sản xuất, công nghệ và năng lực bàn giao của bộ phận hậu kỳ.",
+      "insight": "Ở cấp này, năng lực dựng chỉ là nền tảng. Điều quan trọng hơn là xây dựng hệ thống hậu kỳ có thể vận hành ổn định, mở rộng quy mô và đáp ứng nhiều loại dự án.",
+      "tasks": [
+        "Xây dựng tiêu chuẩn hậu kỳ cho studio, agency hoặc doanh nghiệp",
+        "Quản lý đội dựng, chỉnh màu, âm thanh, đồ họa và lưu trữ dữ liệu",
+        "Lựa chọn phần mềm, thiết bị, quy trình và công cụ AI hỗ trợ",
+        "Đảm bảo chất lượng, tiến độ, chi phí và bảo mật tài sản nội dung"
+      ],
+      "skills": [
+        "Chiến lược hậu kỳ",
+        "Quản trị quy trình sáng tạo",
+        "Lãnh đạo đội ngũ",
+        "Ứng dụng công nghệ và AI"
+      ],
+      "next": [
+        "Phát triển năng lực quản lý sản xuất toàn bộ video, không chỉ hậu kỳ",
+        "Hiểu ngân sách, lịch quay, nhân sự, thiết bị, bản quyền và phân phối nội dung",
+        "Xây dựng hệ thống đào tạo nội bộ và tiêu chuẩn chất lượng dài hạn",
+        "Mở rộng quan hệ với đạo diễn, producer, agency, thương hiệu và nền tảng"
+      ],
+      "fdi": {
+        "salary": "80–160 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với khách hàng quốc tế, hệ thống thương hiệu toàn cầu hoặc đội sản xuất đa quốc gia.",
+        "skills": "Quản trị hậu kỳ, bảo mật dữ liệu, quản lý tài sản số, tiêu chuẩn hình ảnh, quản lý nhân sự sáng tạo và tối ưu chi phí.",
+        "discipline": "Áp lực cao về chất lượng, bảo mật, tiến độ, ngân sách và trách nhiệm với nhiều dự án cùng lúc."
+      }
+    },
+    {
+      "key": "video-production-director",
+      "title": "Giám đốc sản xuất video",
+      "income": "70–200+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong lộ trình quay dựng, chịu trách nhiệm chiến lược sản xuất video từ ý tưởng, tiền kỳ, quay, hậu kỳ, ngân sách, nhân sự đến hiệu quả truyền thông hoặc kinh doanh.",
+      "insight": "Giám đốc sản xuất video cần nhìn toàn bộ chuỗi giá trị nội dung. Thành công không chỉ nằm ở video đẹp mà ở khả năng tạo ra hệ thống sản xuất hiệu quả, đúng mục tiêu thương hiệu, đúng ngân sách và đúng kênh phân phối.",
+      "tasks": [
+        "Xây dựng chiến lược sản xuất video cho thương hiệu, studio hoặc nền tảng nội dung",
+        "Quản lý ngân sách, lịch sản xuất, nhân sự, thiết bị, đối tác và rủi ro",
+        "Làm việc với lãnh đạo, khách hàng, agency, đạo diễn, producer và đội sáng tạo",
+        "Đánh giá hiệu quả video theo mục tiêu truyền thông, doanh thu, nhận diện hoặc cộng đồng"
+      ],
+      "skills": [
+        "Chiến lược nội dung video",
+        "Quản lý sản xuất",
+        "Lãnh đạo cấp cao",
+        "Tư duy thương hiệu và kinh doanh"
+      ],
+      "next": [
+        "Mở studio hoặc công ty sản xuất nội dung",
+        "Trở thành giám đốc sáng tạo mảng video",
+        "Phát triển sang quản lý truyền thông, sản xuất phim, giải trí hoặc nền tảng nội dung",
+        "Tham gia đầu tư, phân phối hoặc phát triển tài sản nội dung dài hạn"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô tổ chức",
+        "english": "Cần tiếng Anh chuyên nghiệp khi làm việc với thương hiệu quốc tế, nền tảng toàn cầu, đối tác sản xuất hoặc khách hàng nước ngoài.",
+        "skills": "Chiến lược video, quản lý sản xuất, quản trị ngân sách, bản quyền, phân phối nội dung, lãnh đạo đội ngũ sáng tạo.",
+        "discipline": "Áp lực rất cao về hiệu quả nội dung, ngân sách, tiến độ, chất lượng, quản trị rủi ro và trách nhiệm với thương hiệu."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "quay-phim",
+      "title": "Quay phim",
+      "short": "Ghi hình cho video quảng cáo, sự kiện, phỏng vấn, sản phẩm, nội dung mạng xã hội, phim ngắn hoặc chương trình.",
+      "subtitle": "Phù hợp người có mắt hình ảnh, hiểu ánh sáng, thiết bị và thích làm việc tại hiện trường.",
+      "role": "Phụ trách ghi hình theo kịch bản, yêu cầu sáng tạo hoặc kế hoạch sản xuất, đảm bảo hình ảnh đủ chất lượng để hậu kỳ.",
+      "responsibilities": [
+        "Đảm bảo hình ảnh đúng bố cục, đúng ánh sáng và đúng mục tiêu nội dung.",
+        "Chuẩn bị máy quay, ống kính, gimbal, chân máy, đèn, micro và thẻ nhớ.",
+        "Phối hợp với đạo diễn, producer, biên tập, khách hàng và nhân vật quay."
+      ],
+      "tasks": [
+        "Khảo sát bối cảnh hoặc kiểm tra địa điểm quay.",
+        "Thiết lập máy, ánh sáng, âm thanh và khung hình.",
+        "Quay theo kịch bản, shot list hoặc chỉ đạo tại hiện trường.",
+        "Sao lưu dữ liệu và bàn giao file cho hậu kỳ."
+      ],
+      "skills": [
+        "Bố cục hình ảnh",
+        "Ánh sáng cơ bản",
+        "Vận hành máy quay",
+        "Giao tiếp hiện trường"
+      ],
+      "degree": [
+        "Có thể học từ truyền thông đa phương tiện, điện ảnh, báo chí, thiết kế, mỹ thuật ứng dụng hoặc tự học qua dự án thực tế.",
+        "Bằng cấp không phải yếu tố duy nhất; portfolio và kinh nghiệm quay thực tế rất quan trọng."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch quay, thiết bị, pin, thẻ nhớ, kịch bản và địa điểm.",
+        "Trong ngày quay theo kế hoạch, xử lý ánh sáng, âm thanh, bố cục và các phát sinh.",
+        "Cuối ngày sao lưu dữ liệu, kiểm tra file lỗi và bàn giao cho dựng phim."
+      ],
+      "next": "Muốn phát triển cần học sâu ánh sáng, chuyển động máy, kể chuyện hình ảnh, âm thanh hiện trường và làm việc với đội sản xuất chuyên nghiệp."
+    },
+    {
+      "key": "dung-phim",
+      "title": "Dựng phim",
+      "short": "Cắt ghép, sắp xếp nhịp kể, xử lý âm thanh, màu sắc, chữ, hiệu ứng và xuất bản video hoàn chỉnh.",
+      "subtitle": "Phù hợp người kiên nhẫn, có gu nhịp điệu, thích kể chuyện và làm việc sâu với phần mềm.",
+      "role": "Biến tư liệu quay thô thành video có cấu trúc, cảm xúc, thông điệp và định dạng phù hợp với kênh phát hành.",
+      "responsibilities": [
+        "Đảm bảo video rõ thông điệp, đúng nhịp, đúng thời lượng và đúng định dạng.",
+        "Quản lý file dự án, phiên bản chỉnh sửa và tài nguyên âm thanh/hình ảnh.",
+        "Phối hợp với biên tập, đạo diễn, marketing hoặc khách hàng qua nhiều vòng góp ý."
+      ],
+      "tasks": [
+        "Xem và chọn tư liệu quay tốt.",
+        "Dựng thô, dựng tinh, chèn chữ, nhạc, hiệu ứng và phụ đề.",
+        "Xử lý âm thanh, màu sắc và lỗi hình ảnh cơ bản.",
+        "Xuất nhiều phiên bản cho YouTube, TikTok, Facebook, màn hình sự kiện hoặc quảng cáo."
+      ],
+      "skills": [
+        "Premiere Pro hoặc DaVinci Resolve",
+        "Nhịp dựng",
+        "Âm thanh cơ bản",
+        "Chỉnh màu cơ bản"
+      ],
+      "degree": [
+        "Có thể học truyền thông đa phương tiện, điện ảnh, thiết kế, báo chí hoặc tự học qua khóa thực hành.",
+        "Nhà tuyển dụng thường đánh giá sản phẩm đã làm nhiều hơn tên bằng cấp."
+      ],
+      "day": [
+        "Sáng nhận brief, kiểm tra footage và sắp xếp file.",
+        "Trong ngày dựng thô, dựng tinh, chỉnh âm thanh, màu và gửi bản xem thử.",
+        "Cuối ngày ghi nhận góp ý, sửa phiên bản và xuất file đúng chuẩn."
+      ],
+      "next": "Muốn phát triển cần nâng cấp tư duy kể chuyện, chỉnh màu, âm thanh, đồ họa chuyển động, quản lý phiên bản và phản hồi khách hàng."
+    },
+    {
+      "key": "bien-tap-video",
+      "title": "Biên tập video",
+      "short": "Xây dựng cấu trúc nội dung, chọn thông tin, sắp xếp mạch kể và phối hợp dựng để video rõ ý, hấp dẫn và đúng mục tiêu.",
+      "subtitle": "Phù hợp người mạnh về nội dung, ngôn ngữ, nhịp kể và hiểu người xem.",
+      "role": "Định hình nội dung video từ ý tưởng, kịch bản, lời dẫn, cấu trúc câu chuyện đến bản dựng cuối cùng.",
+      "responsibilities": [
+        "Đảm bảo video có thông điệp rõ, mạch nội dung hợp lý và phù hợp đối tượng xem.",
+        "Phối hợp với quay phim, dựng phim, người dẫn, khách mời và marketing.",
+        "Kiểm tra tính chính xác, tính hấp dẫn và tính phù hợp thương hiệu của nội dung."
+      ],
+      "tasks": [
+        "Viết hoặc chỉnh kịch bản video.",
+        "Chọn ý chính, câu nói, hình ảnh và tư liệu cần đưa vào bản dựng.",
+        "Góp ý nhịp dựng, chữ trên màn hình, phụ đề và lời dẫn.",
+        "Kiểm tra bản dựng cuối trước khi xuất bản."
+      ],
+      "skills": [
+        "Tư duy nội dung",
+        "Kịch bản video",
+        "Biên tập lời thoại",
+        "Hiểu hành vi người xem"
+      ],
+      "degree": [
+        "Phù hợp với nền tảng báo chí, truyền thông, marketing, điện ảnh, ngôn ngữ hoặc kinh nghiệm làm nội dung số.",
+        "Cần có khả năng viết, chọn ý và phản biện nội dung."
+      ],
+      "day": [
+        "Sáng đọc brief, xác định mục tiêu và cấu trúc video.",
+        "Trong ngày viết kịch bản, chọn tư liệu, làm việc với dựng phim và chỉnh mạch kể.",
+        "Cuối ngày xem bản dựng, góp ý nội dung và kiểm tra lỗi trước khi phát hành."
+      ],
+      "next": "Có thể phát triển thành biên tập nội dung video cấp cao, producer, trưởng nhóm nội dung hoặc giám đốc sản xuất video."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tư duy hình ảnh",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Dựng video",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Kể chuyện bằng hình ảnh",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Quay phim và ánh sáng",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Âm thanh, màu sắc và xuất bản đa nền tảng",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Adobe Premiere Pro",
+          "url": ""
+        },
+        {
+          "text": "DaVinci Resolve",
+          "url": ""
+        },
+        {
+          "text": "Final Cut Pro",
+          "url": ""
+        },
+        {
+          "text": "After Effects",
+          "url": ""
+        },
+        {
+          "text": "CapCut",
+          "url": ""
+        },
+        {
+          "text": "Audition",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Thiết bị",
+      "items": [
+        {
+          "text": "Máy ảnh hoặc máy quay",
+          "url": ""
+        },
+        {
+          "text": "Ống kính",
+          "url": ""
+        },
+        {
+          "text": "Gimbal",
+          "url": ""
+        },
+        {
+          "text": "Đèn quay",
+          "url": ""
+        },
+        {
+          "text": "Micro không dây hoặc micro thu âm",
+          "url": ""
+        },
+        {
+          "text": "Ổ cứng và hệ thống sao lưu dữ liệu",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Chỉnh màu bằng DaVinci Resolve",
+          "url": ""
+        },
+        {
+          "text": "Đồ họa chuyển động",
+          "url": ""
+        },
+        {
+          "text": "Kịch bản video",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh ngành sản xuất video",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo phụ đề và dịch phụ đề",
+      "Cao",
+      "AI có thể nhận diện giọng nói, tạo phụ đề, dịch và căn thời gian nhanh hơn nhiều so với làm thủ công, nhưng vẫn cần người kiểm tra nghĩa, tên riêng và sắc thái."
+    ],
+    [
+      "Cắt video ngắn từ video dài",
+      "Cao",
+      "AI có thể gợi ý đoạn nổi bật, tự cắt tỉ lệ dọc và tạo phiên bản ngắn, đặc biệt với podcast, phỏng vấn, livestream và nội dung giáo dục."
+    ],
+    [
+      "Lọc âm, khử nhiễu, tạo bản nháp dựng",
+      "Trung bình – cao",
+      "Công cụ AI hỗ trợ làm sạch âm thanh, chọn cảnh, tạo nháp dựng và tìm tư liệu, nhưng bản dựng cuối vẫn cần gu thẩm mỹ và mục tiêu nội dung."
+    ],
+    [
+      "Kể chuyện, cảm xúc, phong cách hình ảnh",
+      "Thấp – trung bình",
+      "AI hỗ trợ kỹ thuật rất mạnh, nhưng lựa chọn nhịp kể, cảm xúc, góc nhìn thương hiệu và quyết định sáng tạo vẫn cần con người."
+    ],
+    [
+      "Quản lý sản xuất và làm việc với khách hàng",
+      "Thấp",
+      "Việc hiểu yêu cầu mơ hồ, xử lý phản hồi, điều phối người, ngân sách, bối cảnh và rủi ro sản xuất vẫn phụ thuộc nhiều vào kinh nghiệm con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để tạo phụ đề, lọc âm, tìm cảnh, dựng nháp, chuyển tỉ lệ khung hình và phiên bản hóa nội dung.",
+      "Nâng cấp từ thao tác phần mềm sang tư duy kể chuyện, chiến lược nội dung, hình ảnh thương hiệu và hiểu hành vi người xem.",
+      "Tập trung vào các năng lực AI khó thay thế: đạo diễn hình ảnh, cảm xúc, làm việc với con người, xử lý bối cảnh quay và kiểm soát chất lượng cuối.",
+      "Biết sản xuất video đa nền tảng: ngang, dọc, ngắn, dài, livestream cắt lại, quảng cáo, video bán hàng và video đào tạo.",
+      "Xây dựng portfolio rõ phân khúc: thương hiệu, sự kiện, sản phẩm, giáo dục, giải trí, bất động sản, du lịch hoặc nội dung cá nhân."
+    ]
+  },
+  "forecast": [
+    [
+      "Video ngắn và nội dung đa nền tảng tiếp tục kéo nhu cầu",
+      "Doanh nghiệp, nhà sáng tạo, sàn thương mại điện tử, giáo dục trực tuyến và thương hiệu cá nhân đều cần video ngắn, video bán hàng, video giải thích và nội dung duy trì cộng đồng."
+    ],
+    [
+      "AI làm giảm giá trị thao tác dựng cơ bản",
+      "Các việc như phụ đề, cắt clip ngắn, lọc âm, tạo bản nháp, tìm cảnh và tạo hiệu ứng mẫu sẽ ngày càng tự động hóa, khiến người chỉ biết thao tác cơ bản khó giữ lợi thế."
+    ],
+    [
+      "Người biết sản xuất trọn gói sẽ có thu nhập tốt hơn",
+      "Quay dựng viên biết kịch bản, ánh sáng, âm thanh, dựng, chỉnh màu, quản lý khách hàng và tối ưu nền tảng sẽ có cơ hội làm tự do, mở studio hoặc lên quản lý sản xuất."
+    ],
+    [
+      "Nội dung thương hiệu cần chất lượng ổn định hơn",
+      "Khi cạnh tranh nội dung tăng, doanh nghiệp không chỉ cần video nhiều mà cần video đúng thông điệp, đúng tệp người xem, đúng nhịp nền tảng và nhất quán hình ảnh thương hiệu."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Nhiếp ảnh",
+      "url": "/nghe-nghiep/nhiep-anh",
+      "desc": "Phù hợp người mạnh về bố cục, ánh sáng, màu sắc và muốn chuyển sang ảnh thương mại, sự kiện, chân dung, sản phẩm hoặc thời trang."
+    },
+    {
+      "title": "Điện ảnh",
+      "url": "/nghe-nghiep/dien-anh",
+      "desc": "Phù hợp người muốn đi sâu vào ngôn ngữ hình ảnh, quay phim, dựng phim, đạo diễn, ánh sáng, âm thanh hoặc sản xuất phim chuyên nghiệp."
+    },
+    {
+      "title": "Producer",
+      "url": "/nghe-nghiep/producer",
+      "desc": "Phù hợp người muốn mở rộng từ quay dựng sang tổ chức sản xuất, quản lý ngân sách, nhân sự, lịch quay, khách hàng và kết quả nội dung."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Trung tâm lớn về quảng cáo, truyền thông, giải trí, thương mại điện tử, sự kiện, bất động sản, giáo dục, doanh nghiệp FDI và sản xuất nội dung. Sau sáp nhập từ 2025, không gian kinh tế mở rộng thêm các khu vực công nghiệp, dịch vụ và du lịch ven biển."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhu cầu lớn từ cơ quan, doanh nghiệp, giáo dục, truyền thông, sự kiện, báo chí, thương hiệu, agency và nội dung số."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có nhu cầu từ du lịch, bất động sản, khách sạn, sự kiện, giáo dục, doanh nghiệp địa phương và sản xuất nội dung cho thương hiệu vùng miền."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Trung bình – cao",
+      "Phù hợp với video du lịch, khách sạn, dịch vụ, bất động sản nghỉ dưỡng, sự kiện và nội dung thương hiệu địa phương."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Nhu cầu tăng từ thương mại, giáo dục, nông nghiệp công nghệ, du lịch miền Tây, sự kiện và truyền thông doanh nghiệp khu vực."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Trung bình – cao",
+      "Có cơ hội từ doanh nghiệp công nghiệp, FDI, tuyển dụng, truyền thông nội bộ, video nhà máy, đào tạo và thương hiệu tuyển dụng."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Nhu cầu từ logistics, cảng biển, công nghiệp, du lịch, sự kiện, doanh nghiệp địa phương và truyền thông thương hiệu."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực lớn nhất đến từ deadline gấp, sửa nhiều vòng, yêu cầu mơ hồ và khối lượng file lớn.",
+        "Giai đoạn quay sự kiện, chiến dịch quảng cáo, ra mắt sản phẩm hoặc mùa cao điểm có thể phải làm tối, cuối tuần hoặc di chuyển nhiều.",
+        "Sản phẩm sáng tạo dễ bị đánh giá chủ quan, nên người làm nghề cần chịu được phản hồi trái chiều và biết bảo vệ quan điểm bằng lý do chuyên môn."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Làm trong doanh nghiệp ổn định thường cân bằng hơn làm agency, sự kiện hoặc làm tự do nhận nhiều dự án.",
+        "Quay sự kiện, giải trí, du lịch, bất động sản hoặc sản xuất ngoài trời có thể làm lịch sinh hoạt thay đổi liên tục.",
+        "Khi lên quản lý hậu kỳ hoặc giám đốc sản xuất, thời gian bớt phụ thuộc thao tác dựng nhưng trách nhiệm dự án và áp lực quyết định tăng lên."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Dựng lâu dễ gây đau cổ, đau lưng, mỏi mắt và căng thẳng do nhìn màn hình nhiều giờ.",
+        "Quay hiện trường có thể phải mang thiết bị nặng, đứng lâu, di chuyển nhiều và làm việc trong điều kiện nóng, ồn hoặc thiếu sáng.",
+        "Cần quản lý giấc ngủ, tư thế ngồi, sao lưu dữ liệu, lịch nghỉ mắt và giới hạn số dự án nhận cùng lúc."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Biết dùng phần mềm không đủ; người có tư duy nội dung và kể chuyện thường đi xa hơn người chỉ biết hiệu ứng.",
+        "Khách hàng thường không nói rõ họ muốn gì, nên kỹ năng hỏi brief, hiểu mục tiêu và dẫn dắt góp ý rất quan trọng.",
+        "Thu nhập cao thường đến từ năng lực sản xuất trọn gói, portfolio rõ phân khúc, quan hệ khách hàng và khả năng quản lý đội nhóm."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học hiệu ứng mà bỏ qua bố cục, ánh sáng, âm thanh và nhịp kể.",
+    "Không quản lý file, không sao lưu dữ liệu và không đặt tên phiên bản rõ ràng.",
+    "Dựng theo gu cá nhân nhưng không bám mục tiêu video, thương hiệu và người xem.",
+    "Nhận quá nhiều dự án giá thấp khiến chất lượng giảm và dễ kiệt sức.",
+    "Không cập nhật AI, video ngắn, định dạng dọc, phụ đề, tối ưu nền tảng và quy trình làm việc mới.",
+    "Không xây portfolio theo nhóm sản phẩm cụ thể nên khó thuyết phục khách hàng hoặc nhà tuyển dụng.",
+    "Không học cách trao đổi brief, báo giá, giới hạn số vòng sửa và điều khoản bàn giao."
+  ],
+  "faq": [
+    [
+      "Nghề quay dựng video có dễ xin việc không?",
+      "Có, nếu có sản phẩm thực tế. Nhu cầu đến từ doanh nghiệp, agency, thương mại điện tử, giáo dục, sự kiện, du lịch, bất động sản, truyền thông nội bộ và nhà sáng tạo nội dung. Tuy nhiên cạnh tranh cao ở nhóm mới vào nghề vì nhiều người có thể tự học phần mềm."
+    ],
+    [
+      "Có cần bằng đại học để làm quay dựng video không?",
+      "Không bắt buộc trong nhiều môi trường, nhưng học truyền thông, điện ảnh, mỹ thuật, báo chí hoặc thiết kế giúp có nền tảng tốt. Portfolio, kỹ năng thực tế, thái độ làm việc và khả năng đúng deadline thường quan trọng hơn bằng cấp."
+    ],
+    [
+      "Nên học quay trước hay dựng trước?",
+      "Nên hiểu cả hai, nhưng có thể bắt đầu từ dựng để hiểu nhịp kể và lỗi footage, sau đó học quay để chủ động tạo tư liệu tốt hơn. Người biết cả quay lẫn dựng thường linh hoạt hơn ở giai đoạn đầu."
+    ],
+    [
+      "AI có làm nghề quay dựng video mất việc không?",
+      "AI sẽ thay thế nhiều phần việc lặp lại như tạo phụ đề, cắt clip ngắn, lọc âm, tạo bản nháp và hiệu ứng mẫu. Nhưng người biết kể chuyện, quay thực tế, hiểu thương hiệu, quản lý khách hàng và kiểm soát chất lượng cuối vẫn có lợi thế."
+    ],
+    [
+      "Mất bao lâu để lên quay dựng video cấp cao?",
+      "Thường cần khoảng 2–4 năm nếu làm nhiều dự án thật, biết tự đánh giá sản phẩm, có gu hình ảnh, dựng chắc, hiểu ánh sáng – âm thanh và làm việc tốt với khách hàng hoặc đội sản xuất."
+    ],
+    [
+      "Làm tự do có tốt hơn làm công ty không?",
+      "Làm tự do có thể thu nhập cao hơn nếu có khách hàng ổn định, portfolio tốt và biết báo giá. Nhưng rủi ro là thu nhập không đều, phải tự lo thiết bị, hợp đồng, chăm sóc khách hàng và quản lý thời gian. Người mới thường nên tích lũy quy trình trong công ty trước."
+    ],
+    [
+      "Người mới nên mua thiết bị gì trước?",
+      "Không nên mua quá nhiều ngay từ đầu. Nên ưu tiên máy đủ quay, micro tốt, đèn cơ bản, chân máy hoặc gimbal nếu cần, ổ cứng sao lưu và máy tính đủ dựng. Âm thanh tốt thường cải thiện chất lượng video rõ hơn nhiều hiệu ứng đắt tiền."
+    ],
+    [
+      "Quay dựng video khác biên tập video như thế nào?",
+      "Quay dựng video thiên về ghi hình và hậu kỳ. Biên tập video thiên về cấu trúc nội dung, chọn ý, mạch kể, lời dẫn và kiểm tra thông điệp. Trong đội nhỏ, một người có thể kiêm cả hai vai trò."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Sân khấu – Điện ảnh TP.HCM",
+      "strength": "Phù hợp người muốn học nền tảng điện ảnh, quay phim, dựng phim, đạo diễn và sản xuất hình ảnh chuyên nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sân khấu – Điện ảnh Hà Nội",
+      "strength": "Có thế mạnh về điện ảnh, truyền hình, quay phim, dựng phim, đạo diễn và các ngành nghệ thuật biểu diễn liên quan.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Báo chí và Tuyên truyền",
+      "strength": "Phù hợp người muốn kết hợp báo chí, truyền thông, biên tập nội dung, sản xuất video và truyền thông số.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Văn Lang",
+      "strength": "Có các hướng đào tạo liên quan đến truyền thông đa phương tiện, mỹ thuật ứng dụng, thiết kế và sản xuất nội dung sáng tạo.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn học truyền thông đa phương tiện, thiết kế số, sản xuất nội dung và công nghệ ứng dụng trong media.",
+      "url": ""
+    },
+    {
+      "name": "Đại học RMIT Việt Nam",
+      "strength": "Có môi trường quốc tế, phù hợp với truyền thông, thiết kế, sản xuất nội dung số và tư duy sáng tạo đa nền tảng.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Quay dựng video là nghề có nhiều cơ hội trong thời đại nội dung số, video ngắn, thương mại điện tử, giáo dục trực tuyến, truyền thông thương hiệu và nền kinh tế nhà sáng tạo. Tuy nhiên, đây cũng là nghề cạnh tranh cao và chịu ảnh hưởng mạnh từ AI ở các thao tác cơ bản. Người muốn đi xa cần phát triển từ kỹ năng quay dựng sang tư duy kể chuyện, ánh sáng, âm thanh, màu sắc, kịch bản, quản lý hậu kỳ, sản xuất trọn gói, hiểu nền tảng phân phối và biết dùng AI như công cụ tăng năng suất thay vì đối thủ."
+}

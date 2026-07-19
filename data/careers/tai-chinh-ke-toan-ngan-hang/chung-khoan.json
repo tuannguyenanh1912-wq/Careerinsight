@@ -1,0 +1,368 @@
+{
+  "context": {
+    "field": "Tài chính – Kế toán – Ngân hàng",
+    "fieldUrl": "/linh-vuc/tai-chinh-ke-toan-ngan-hang",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Chứng khoán",
+  "lead": "Nghề chứng khoán phù hợp với người thích thị trường tài chính, có khả năng phân tích số liệu, theo dõi tin tức kinh tế và chịu được biến động mạnh về kết quả công việc. Đây là nhóm nghề có cơ hội thu nhập tốt khi thị trường phát triển, đặc biệt trong bối cảnh Việt Nam tiếp tục hoàn thiện hạ tầng giao dịch, chuẩn hóa quy định và mở rộng sự tham gia của nhà đầu tư tổ chức. Tuy nhiên, để đi xa người làm chứng khoán cần vượt khỏi việc tư vấn mua bán ngắn hạn, phát triển năng lực phân tích doanh nghiệp, quản trị rủi ro, đạo đức nghề nghiệp, chăm sóc khách hàng, xây dựng danh mục và hiểu sâu quy định thị trường.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    { "icon": "ci-icon-stability", "value": "6/10", "label": "Độ ổn định" },
+    { "icon": "ci-icon-income", "value": "9/10", "label": "Thu nhập dài hạn" },
+    { "icon": "ci-icon-ai", "value": "7/10", "label": "AI ảnh hưởng" },
+    { "icon": "ci-icon-competition", "value": "9/10", "label": "Áp lực công việc" }
+  ],
+  "fit": {
+    "chips": [
+      ["Thích thị trường tài chính", "ci-good"],
+      ["Nhanh nhạy với thông tin", "ci-good"],
+      ["Chịu áp lực doanh số và biến động", "ci-good"],
+      ["Thu nhập biến động theo thị trường", "ci-warn"],
+      ["Không hợp người sợ rủi ro cao", "ci-risk"]
+    ],
+    "scores": [
+      ["Hướng ngoại", "Trung bình – cao"],
+      ["Logic số liệu", "Rất cao"],
+      ["Giao tiếp", "Cao"],
+      ["Kỷ luật cảm xúc", "Rất cao"]
+    ],
+    "success_traits": [
+      "Theo dõi thị trường đều đặn, biết phân biệt tin tức ngắn hạn với yếu tố nền tảng dài hạn.",
+      "Có đạo đức nghề nghiệp, không tư vấn quá mức chịu rủi ro của khách hàng.",
+      "Biết phân tích doanh nghiệp, báo cáo tài chính, ngành nghề và định giá cổ phiếu.",
+      "Chịu được áp lực doanh số, biến động tài khoản, phản ứng của khách hàng và chu kỳ thị trường."
+    ]
+  },
+  "profile": [
+    ["Tên nghề", "Chứng khoán"],
+    ["Tên quốc tế", "Securities / Investment Advisory"],
+    ["Lĩnh vực", "Tài chính – kế toán – ngân hàng"],
+    ["Nhóm tính chất", "Tài chính, đầu tư, phân tích, tư vấn khách hàng"],
+    ["Thời gian ổn định", "3–5 năm"],
+    ["Độ tuổi phát triển mạnh", "24–42"],
+    ["Môi trường", "Công ty chứng khoán, công ty quản lý quỹ, ngân hàng đầu tư, bộ phận đầu tư doanh nghiệp, công ty tư vấn tài chính"],
+    ["Mức độ căng thẳng", "Cao"],
+    ["Cập nhật pháp luật/chính sách", "Cao"],
+    ["Mạng lưới quan hệ cần xây dựng", "Nhà đầu tư cá nhân, khách hàng tổ chức, doanh nghiệp niêm yết, ngân hàng, quỹ đầu tư, kiểm toán, truyền thông tài chính, chuyên gia ngành"]
+  ],
+  "path": [
+    {
+      "key": "securities-broker",
+      "title": "Môi giới chứng khoán",
+      "income": "8–25 triệu/tháng, chưa tính hoa hồng",
+      "desc": "Cấp khởi đầu phổ biến trong nghề chứng khoán, tập trung phát triển khách hàng, tư vấn giao dịch, chăm sóc tài khoản và hỗ trợ nhà đầu tư sử dụng sản phẩm của công ty chứng khoán.",
+      "insight": "Đây là giai đoạn xây nền về thị trường, sản phẩm, quy định và kỹ năng khách hàng. Người mới không nên chỉ chạy theo phí giao dịch mà cần xây dựng uy tín tư vấn, quản trị rủi ro và kiến thức đầu tư bền vững.",
+      "tasks": [
+        "Tìm kiếm và chăm sóc khách hàng đầu tư",
+        "Tư vấn thông tin thị trường và sản phẩm chứng khoán",
+        "Hỗ trợ khách hàng mở tài khoản, đặt lệnh và quản lý danh mục",
+        "Theo dõi giao dịch, cảnh báo rủi ro và cập nhật tin tức liên quan"
+      ],
+      "skills": ["Kiến thức thị trường chứng khoán", "Giao tiếp và xây dựng quan hệ", "Kỷ luật tuân thủ", "Phân tích cơ bản"],
+      "next": [
+        "Hiểu rõ cổ phiếu, trái phiếu, chứng chỉ quỹ, chứng quyền và giao dịch ký quỹ",
+        "Nắm quy định về tư vấn, môi giới, công bố thông tin và quản lý rủi ro",
+        "Xây dựng tệp khách hàng có chất lượng thay vì chỉ tăng số lượng tài khoản",
+        "Học đọc báo cáo tài chính và phân tích doanh nghiệp cơ bản"
+      ],
+      "fdi": {
+        "salary": "15–35 triệu/tháng, chưa tính thưởng",
+        "english": "Tiếng Anh tài chính là lợi thế khi đọc báo cáo, tin quốc tế, tài liệu sản phẩm và làm việc với khách hàng nước ngoài.",
+        "skills": "Phân tích thị trường, chăm sóc khách hàng, quản trị rủi ro, sử dụng hệ thống giao dịch và dữ liệu tài chính.",
+        "discipline": "Yêu cầu tuân thủ nghiêm ngặt về khuyến nghị đầu tư, bảo mật thông tin khách hàng và quy trình nội bộ."
+      }
+    },
+    {
+      "key": "securities-analyst",
+      "title": "Chuyên viên phân tích chứng khoán",
+      "income": "18–40 triệu/tháng",
+      "desc": "Vị trí chuyên sâu về phân tích doanh nghiệp, ngành nghề, thị trường, báo cáo tài chính và đưa ra khuyến nghị đầu tư dựa trên dữ liệu.",
+      "insight": "Đây là bước chuyển từ bán hàng tài chính sang năng lực chuyên môn. Người làm phân tích cần có tư duy độc lập, biết kiểm chứng giả định và không bị cuốn theo tin đồn thị trường.",
+      "tasks": [
+        "Phân tích báo cáo tài chính và mô hình kinh doanh doanh nghiệp",
+        "Theo dõi ngành, cổ phiếu và biến động vĩ mô",
+        "Viết báo cáo phân tích, bản tin thị trường và khuyến nghị đầu tư",
+        "Làm việc với bộ phận môi giới, đầu tư, khách hàng tổ chức hoặc ban lãnh đạo"
+      ],
+      "skills": ["Phân tích báo cáo tài chính", "Định giá cổ phiếu", "Phân tích ngành", "Viết báo cáo đầu tư"],
+      "next": [
+        "Thành thạo các phương pháp định giá phổ biến",
+        "Biết xây dựng mô hình tài chính và kiểm tra giả định",
+        "Có khả năng trình bày quan điểm đầu tư rõ ràng",
+        "Rèn đạo đức phân tích, tránh xung đột lợi ích và khuyến nghị thiếu căn cứ"
+      ],
+      "fdi": {
+        "salary": "30–70 triệu/tháng",
+        "english": "Cần đọc hiểu báo cáo thường niên, tài liệu nhà đầu tư, tin quốc tế và có thể viết tóm tắt hoặc báo cáo bằng tiếng Anh.",
+        "skills": "Phân tích tài chính, mô hình tài chính, định giá, dữ liệu thị trường, trình bày đầu tư.",
+        "discipline": "Yêu cầu cao về nguồn dữ liệu, kiểm soát xung đột lợi ích, lưu vết giả định và chất lượng báo cáo."
+      }
+    },
+    {
+      "key": "senior-specialist",
+      "title": "Chuyên viên cấp cao",
+      "income": "35–70 triệu/tháng",
+      "desc": "Cấp chuyên môn cao hơn, có thể phụ trách nhóm ngành, khách hàng lớn, danh mục khuyến nghị hoặc hỗ trợ xây dựng chiến lược đầu tư cho bộ phận.",
+      "insight": "Ở cấp này, năng lực chuyên môn cần đi cùng khả năng ảnh hưởng. Người giỏi không chỉ phân tích đúng mà còn biết truyền đạt quan điểm, bảo vệ luận điểm và quản lý rủi ro khuyến nghị.",
+      "tasks": [
+        "Phụ trách nhóm ngành hoặc nhóm khách hàng quan trọng",
+        "Xây dựng danh mục khuyến nghị và chiến lược đầu tư",
+        "Hướng dẫn nhân sự mới hoặc phối hợp với nhóm môi giới",
+        "Thuyết trình quan điểm thị trường trước khách hàng hoặc nội bộ"
+      ],
+      "skills": ["Chiến lược đầu tư", "Quản trị rủi ro danh mục", "Thuyết trình tài chính", "Hướng dẫn chuyên môn"],
+      "next": [
+        "Có thành tích đầu tư hoặc khuyến nghị được kiểm chứng qua thời gian",
+        "Hiểu sâu nhiều nhóm ngành và mối liên hệ vĩ mô – doanh nghiệp",
+        "Biết quản lý rủi ro danh mục và tâm lý nhà đầu tư",
+        "Phát triển năng lực quản lý nhóm và khách hàng tổ chức"
+      ],
+      "fdi": {
+        "salary": "60–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt, có thể trao đổi với quỹ, nhà đầu tư tổ chức hoặc đối tác quốc tế.",
+        "skills": "Chiến lược đầu tư, phân tích vĩ mô, quản trị danh mục, giao tiếp với khách hàng tổ chức.",
+        "discipline": "Áp lực cao về hiệu quả khuyến nghị, tính nhất quán phương pháp và chuẩn mực tuân thủ."
+      }
+    },
+    {
+      "key": "investment-manager",
+      "title": "Trưởng phòng đầu tư",
+      "income": "60–150 triệu/tháng",
+      "desc": "Vai trò quản lý cấp phòng, chịu trách nhiệm về chiến lược đầu tư, phân bổ danh mục, kiểm soát rủi ro, hiệu quả đầu tư và quản lý đội ngũ chuyên viên.",
+      "insight": "Đây là giai đoạn người làm chứng khoán cần chuyển mạnh từ phân tích từng mã cổ phiếu sang quản lý danh mục, rủi ro, con người và mục tiêu lợi nhuận theo chu kỳ thị trường.",
+      "tasks": [
+        "Xây dựng chiến lược đầu tư và phân bổ tài sản",
+        "Quản lý đội ngũ phân tích hoặc tư vấn đầu tư",
+        "Kiểm soát rủi ro danh mục và giới hạn đầu tư",
+        "Báo cáo hiệu quả đầu tư cho ban lãnh đạo hoặc khách hàng lớn"
+      ],
+      "skills": ["Quản lý danh mục", "Quản trị rủi ro đầu tư", "Lãnh đạo nhóm", "Ra quyết định trong biến động"],
+      "next": [
+        "Nắm vững quản trị danh mục và phân bổ tài sản",
+        "Hiểu sâu quy định pháp lý, tuân thủ và kiểm soát nội bộ",
+        "Có khả năng làm việc với khách hàng tổ chức, quỹ và ban lãnh đạo",
+        "Phát triển tư duy điều hành đầu tư cấp cao"
+      ],
+      "fdi": {
+        "salary": "100–220 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để trình bày chiến lược, báo cáo danh mục và trao đổi với nhà đầu tư nước ngoài.",
+        "skills": "Quản lý danh mục, kiểm soát rủi ro, phân bổ tài sản, phân tích vĩ mô, lãnh đạo đội ngũ.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm rõ ràng về hiệu quả đầu tư, rủi ro và tuân thủ."
+      }
+    },
+    {
+      "key": "chief-investment-officer",
+      "title": "Giám đốc đầu tư",
+      "income": "120–350+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình chứng khoán – đầu tư, chịu trách nhiệm tổng thể về triết lý đầu tư, chiến lược danh mục, quản trị rủi ro, đội ngũ đầu tư và kết quả dài hạn.",
+      "insight": "Ở cấp giám đốc đầu tư, năng lực phân tích chỉ là nền tảng. Điều quan trọng hơn là triết lý đầu tư nhất quán, quản trị rủi ro, năng lực ra quyết định, uy tín với nhà đầu tư và trách nhiệm với vốn được giao.",
+      "tasks": [
+        "Xây dựng triết lý và chiến lược đầu tư dài hạn",
+        "Quản lý danh mục lớn hoặc nhiều chiến lược đầu tư",
+        "Làm việc với ban lãnh đạo, khách hàng tổ chức, quỹ và đối tác",
+        "Quản trị rủi ro, hiệu quả đầu tư, nhân sự và quy trình đầu tư"
+      ],
+      "skills": ["Chiến lược đầu tư cấp cao", "Quản trị vốn", "Lãnh đạo cấp cao", "Quản trị rủi ro hệ thống"],
+      "next": [
+        "Mở rộng sang điều hành công ty quản lý quỹ hoặc công ty chứng khoán",
+        "Tham gia hội đồng đầu tư hoặc hội đồng quản trị",
+        "Tư vấn đầu tư cấp cao cho tổ chức và doanh nghiệp",
+        "Xây dựng sản phẩm đầu tư hoặc quỹ đầu tư riêng theo quy định pháp luật"
+      ],
+      "fdi": {
+        "salary": "200–500+ triệu/tháng tùy quy mô tổ chức và hiệu quả đầu tư",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp làm việc với nhà đầu tư tổ chức, đối tác quốc tế, quỹ ngoại và báo cáo quản trị.",
+        "skills": "Chiến lược đầu tư, quản trị danh mục lớn, quản trị rủi ro, lãnh đạo cấp cao, quan hệ nhà đầu tư.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, kiểm soát xung đột lợi ích, trách nhiệm vốn và năng lực chịu trách nhiệm dài hạn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "moi-gioi-chung-khoan",
+      "title": "Môi giới chứng khoán",
+      "short": "Tư vấn giao dịch, chăm sóc tài khoản và hỗ trợ nhà đầu tư sử dụng sản phẩm chứng khoán.",
+      "subtitle": "Phù hợp người giao tiếp tốt, chịu áp lực doanh số và theo sát thị trường hằng ngày.",
+      "role": "Kết nối nhà đầu tư với công ty chứng khoán, hỗ trợ khách hàng giao dịch, quản lý tài khoản và tiếp cận thông tin thị trường.",
+      "responsibilities": [
+        "Đảm bảo khách hàng hiểu sản phẩm, rủi ro và quy trình giao dịch.",
+        "Chăm sóc khách hàng hiện hữu và phát triển khách hàng mới.",
+        "Tuân thủ quy định về tư vấn đầu tư, bảo mật thông tin và xung đột lợi ích."
+      ],
+      "tasks": [
+        "Mở tài khoản và hướng dẫn khách hàng sử dụng nền tảng giao dịch.",
+        "Cập nhật tin tức thị trường và cổ phiếu khách hàng quan tâm.",
+        "Tư vấn danh mục phù hợp với khẩu vị rủi ro của từng khách hàng.",
+        "Theo dõi tỷ lệ ký quỹ, cảnh báo rủi ro và hỗ trợ xử lý giao dịch."
+      ],
+      "skills": ["Giao tiếp", "Kiến thức sản phẩm chứng khoán", "Quản lý khách hàng", "Kỷ luật tuân thủ"],
+      "degree": [
+        "Đại học tài chính, ngân hàng, kế toán, kiểm toán, kinh tế, quản trị kinh doanh hoặc ngành liên quan là lợi thế.",
+        "Cần học chứng chỉ chuyên môn và thi chứng chỉ hành nghề phù hợp nếu muốn hành nghề chính thức theo quy định."
+      ],
+      "day": [
+        "Trước giờ giao dịch cập nhật tin tức, thị trường quốc tế và danh mục khách hàng.",
+        "Trong phiên giao dịch theo dõi biến động, hỗ trợ khách hàng và cảnh báo rủi ro.",
+        "Sau phiên tổng kết giao dịch, cập nhật cơ hội, chăm sóc khách hàng và chuẩn bị nội dung tư vấn."
+      ],
+      "next": "Muốn phát triển cần xây dựng tệp khách hàng bền vững, học phân tích doanh nghiệp, quản trị rủi ro và nâng cấp lên tư vấn đầu tư có chiều sâu."
+    },
+    {
+      "key": "chuyen-vien-phan-tich-chung-khoan",
+      "title": "Chuyên viên phân tích chứng khoán",
+      "short": "Phân tích doanh nghiệp, ngành nghề, định giá cổ phiếu và viết báo cáo đầu tư.",
+      "subtitle": "Phù hợp người giỏi số liệu, thích nghiên cứu và có tư duy độc lập.",
+      "role": "Cung cấp quan điểm đầu tư dựa trên dữ liệu, báo cáo tài chính, triển vọng ngành và định giá doanh nghiệp.",
+      "responsibilities": [
+        "Đảm bảo báo cáo phân tích có căn cứ dữ liệu và giả định rõ ràng.",
+        "Theo dõi doanh nghiệp, ngành và các yếu tố vĩ mô ảnh hưởng đến giá chứng khoán.",
+        "Hỗ trợ môi giới, tư vấn đầu tư, khách hàng tổ chức hoặc bộ phận đầu tư nội bộ."
+      ],
+      "tasks": [
+        "Đọc báo cáo tài chính, báo cáo thường niên và tài liệu nhà đầu tư.",
+        "Xây dựng mô hình tài chính và định giá cổ phiếu.",
+        "Viết báo cáo phân tích, cập nhật kết quả kinh doanh và khuyến nghị.",
+        "Tham dự họp nhà đầu tư, gặp doanh nghiệp hoặc trao đổi với chuyên gia ngành."
+      ],
+      "skills": ["Phân tích tài chính", "Định giá doanh nghiệp", "Viết báo cáo", "Tư duy phản biện"],
+      "degree": [
+        "Đại học tài chính, kế toán, kiểm toán, kinh tế, ngân hàng, toán kinh tế hoặc ngành liên quan.",
+        "Chứng chỉ phân tích tài chính, quản lý quỹ, CFA hoặc các chứng chỉ tài chính quốc tế là lợi thế."
+      ],
+      "day": [
+        "Sáng cập nhật tin doanh nghiệp, thị trường, vĩ mô và biến động giá.",
+        "Trong ngày phân tích dữ liệu, cập nhật mô hình tài chính và trao đổi với nhóm liên quan.",
+        "Cuối ngày hoàn thiện nhận định, báo cáo hoặc nội dung hỗ trợ khách hàng."
+      ],
+      "next": "Có thể phát triển lên chuyên viên cấp cao, trưởng nhóm phân tích, quản lý danh mục hoặc trưởng phòng đầu tư."
+    },
+    {
+      "key": "chuyen-vien-tu-van-dau-tu",
+      "title": "Chuyên viên tư vấn đầu tư",
+      "short": "Tư vấn chiến lược đầu tư, phân bổ danh mục và quản trị rủi ro cho khách hàng.",
+      "subtitle": "Vai trò kết hợp giữa kiến thức phân tích, giao tiếp khách hàng và quản trị danh mục.",
+      "role": "Tư vấn giải pháp đầu tư phù hợp với mục tiêu, khẩu vị rủi ro, thời gian nắm giữ và năng lực tài chính của khách hàng.",
+      "responsibilities": [
+        "Đánh giá nhu cầu, mục tiêu và mức chịu rủi ro của khách hàng.",
+        "Đề xuất danh mục, chiến lược giao dịch hoặc sản phẩm đầu tư phù hợp.",
+        "Theo dõi hiệu quả danh mục và trao đổi định kỳ với khách hàng."
+      ],
+      "tasks": [
+        "Phân tích hồ sơ khách hàng và mục tiêu đầu tư.",
+        "Xây dựng gợi ý danh mục cổ phiếu, trái phiếu, chứng chỉ quỹ hoặc tiền mặt.",
+        "Cập nhật rủi ro thị trường và điều chỉnh khuyến nghị khi cần.",
+        "Trình bày báo cáo danh mục và giải thích biến động cho khách hàng."
+      ],
+      "skills": ["Tư vấn tài chính", "Phân bổ danh mục", "Quản trị rủi ro", "Giao tiếp thuyết phục"],
+      "degree": [
+        "Đại học tài chính, ngân hàng, kinh tế, kế toán, quản trị kinh doanh hoặc ngành liên quan.",
+        "Cần hiểu quy định hành nghề chứng khoán và có chứng chỉ phù hợp nếu cung cấp tư vấn theo phạm vi pháp luật yêu cầu."
+      ],
+      "day": [
+        "Sáng theo dõi thị trường, tin tức và danh mục khách hàng.",
+        "Trong ngày tư vấn, giải thích khuyến nghị và cập nhật biến động danh mục.",
+        "Cuối ngày tổng hợp hiệu quả, chuẩn bị nội dung trao đổi và chăm sóc khách hàng."
+      ],
+      "next": "Có thể phát triển lên chuyên viên cấp cao, quản lý khách hàng lớn, trưởng nhóm tư vấn hoặc trưởng phòng đầu tư."
+    }
+  ],
+  "skills": [
+    { "name": "Phân tích báo cáo tài chính", "level": "92%", "percent": "92%", "url": "" },
+    { "name": "Kiến thức thị trường chứng khoán", "level": "95%", "percent": "95%", "url": "" },
+    { "name": "Quản trị rủi ro đầu tư", "level": "88%", "percent": "88%", "url": "" },
+    { "name": "Tư vấn và chăm sóc khách hàng", "level": "85%", "percent": "85%", "url": "" },
+    { "name": "Định giá doanh nghiệp", "level": "82%", "percent": "82%", "url": "" }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ và nền tảng",
+      "items": [
+        { "text": "Excel", "url": "" },
+        { "text": "Power BI", "url": "" },
+        { "text": "Nền tảng giao dịch của công ty chứng khoán", "url": "" },
+        { "text": "Bảng giá chứng khoán thời gian thực", "url": "" },
+        { "text": "Hệ thống dữ liệu tài chính doanh nghiệp", "url": "" },
+        { "text": "Phần mềm phân tích kỹ thuật", "url": "" }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        { "text": "Chứng chỉ hành nghề môi giới chứng khoán", "url": "" },
+        { "text": "Chứng chỉ hành nghề phân tích tài chính", "url": "" },
+        { "text": "Chứng chỉ hành nghề quản lý quỹ", "url": "" },
+        { "text": "CFA", "url": "" }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        { "text": "Tiếng Anh tài chính", "url": "" },
+        { "text": "Kế toán và kiểm toán", "url": "" },
+        { "text": "Phân tích dữ liệu", "url": "" },
+        { "text": "Hiểu biết pháp luật chứng khoán", "url": "" }
+      ]
+    }
+  ],
+  "ai": [
+    ["Tổng hợp tin tức và dữ liệu thị trường", "Cao", "AI có thể hỗ trợ lọc tin, tóm tắt báo cáo, phát hiện biến động bất thường và tạo bản tin nhanh hơn con người."],
+    ["Phân tích kỹ thuật cơ bản", "Cao", "Nhiều mô hình có thể nhận diện xu hướng, tín hiệu kỹ thuật và mẫu giao dịch, nhưng vẫn cần người kiểm tra bối cảnh và rủi ro."],
+    ["Viết báo cáo phân tích mẫu", "Trung bình – cao", "AI hỗ trợ tạo dàn ý, kiểm tra số liệu, so sánh doanh nghiệp và viết bản nháp, nhưng quan điểm đầu tư cần chuyên gia chịu trách nhiệm."],
+    ["Tư vấn khách hàng và quản trị rủi ro cá nhân", "Trung bình", "AI hỗ trợ cá nhân hóa thông tin, nhưng tư vấn đầu tư vẫn cần hiểu khách hàng, đạo đức nghề nghiệp và tuân thủ pháp luật."]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để tổng hợp tin, kiểm tra báo cáo, rà soát dữ liệu và tăng tốc nghiên cứu thay vì chỉ đọc thủ công.",
+      "Nâng cấp từ tư vấn mua bán ngắn hạn sang tư vấn danh mục, quản trị rủi ro và chiến lược đầu tư dài hạn.",
+      "Hiểu báo cáo tài chính, mô hình kinh doanh, định giá và dòng tiền thay vì chỉ dựa vào tin đồn hoặc tín hiệu kỹ thuật.",
+      "Xây dựng uy tín cá nhân, đạo đức nghề nghiệp và quy trình tư vấn minh bạch.",
+      "Phát triển tiếng Anh tài chính và năng lực đọc tài liệu quốc tế để theo kịp dòng vốn ngoại, quỹ chỉ số và tiêu chuẩn thị trường."
+    ]
+  },
+  "forecast": [
+    ["Thị trường chứng khoán ngày càng chuyên nghiệp hơn", "Việc nâng chuẩn hạ tầng giao dịch, công bố thông tin, quản trị rủi ro và thu hút nhà đầu tư tổ chức sẽ làm nhu cầu nhân sự chất lượng cao tăng lên."],
+    ["Môi giới chỉ dựa vào khuyến nghị ngắn hạn sẽ gặp áp lực lớn", "Cạnh tranh phí giao dịch, nền tảng số và AI sẽ làm giảm lợi thế của môi giới chỉ cung cấp thông tin cơ bản."],
+    ["Phân tích và quản lý danh mục có triển vọng dài hạn", "Người có năng lực phân tích doanh nghiệp, quản trị rủi ro, tư vấn tài sản và làm việc với khách hàng tổ chức sẽ có cơ hội thu nhập tốt hơn."]
+  ],
+  "transitions": [
+    { "title": "Đầu tư tài chính", "url": "/nghe-nghiep/dau-tu-tai-chinh", "desc": "Phù hợp người muốn chuyển từ tư vấn hoặc phân tích chứng khoán sang quản lý vốn, danh mục đầu tư và chiến lược tài sản." },
+    { "title": "Phân tích tài chính", "url": "/nghe-nghiep/phan-tich-tai-chinh", "desc": "Gần với phân tích chứng khoán ở kỹ năng đọc báo cáo tài chính, mô hình tài chính, định giá và phân tích doanh nghiệp." },
+    { "title": "Ngân hàng thương mại", "url": "/nghe-nghiep/ngan-hang-thuong-mai", "desc": "Phù hợp người muốn chuyển sang tư vấn tài chính, tín dụng, khách hàng ưu tiên, quản lý tài sản hoặc sản phẩm đầu tư trong ngân hàng." }
+  ],
+  "market": [
+    ["Thành phố Hồ Chí Minh", "Rất cao", "Trung tâm tài chính lớn, tập trung nhiều công ty chứng khoán, ngân hàng, quỹ đầu tư, doanh nghiệp niêm yết, khách hàng cá nhân và khách hàng tổ chức."],
+    ["Hà Nội", "Rất cao", "Tập trung cơ quan quản lý, sở giao dịch, công ty chứng khoán, ngân hàng, tập đoàn lớn và nhiều nhà đầu tư tổ chức."],
+    ["Đà Nẵng", "Trung bình – cao", "Nhu cầu tăng ở nhóm khách hàng cá nhân, doanh nghiệp dịch vụ, bất động sản, du lịch và tài chính khu vực miền Trung."],
+    ["Cần Thơ", "Trung bình", "Là đầu mối kinh tế vùng Đồng bằng sông Cửu Long sau sắp xếp hành chính, phù hợp phát triển dịch vụ tài chính cá nhân và tư vấn đầu tư."],
+    ["Hải Phòng", "Trung bình – cao", "Kinh tế cảng biển, công nghiệp, logistics và doanh nghiệp lớn tạo nhu cầu về dịch vụ chứng khoán, đầu tư và tài chính doanh nghiệp."]
+  ],
+  "career_life": [
+    { "title": "Áp lực công việc", "items": ["Áp lực tăng mạnh khi thị trường giảm sâu, khách hàng thua lỗ hoặc doanh số môi giới không đạt.", "Người làm phân tích chịu áp lực về độ chính xác, thời hạn báo cáo và trách nhiệm với khuyến nghị đầu tư.", "Vai trò quản lý đầu tư chịu áp lực lớn về hiệu quả danh mục, rủi ro và giải trình với ban lãnh đạo hoặc khách hàng."] },
+    { "title": "Thời gian cho gia đình", "items": ["Giờ giao dịch cố định nhưng người làm nghề thường phải cập nhật tin tức trước và sau phiên.", "Môi giới và tư vấn đầu tư có thể phải chăm sóc khách hàng ngoài giờ, đặc biệt khi thị trường biến động mạnh.", "Vị trí phân tích và quản lý đầu tư có thể phải làm thêm trong mùa báo cáo tài chính, mùa họp cổ đông hoặc giai đoạn thị trường nhạy cảm."] },
+    { "title": "Ảnh hưởng sức khỏe", "items": ["Theo dõi bảng giá liên tục dễ gây căng thẳng, mỏi mắt và phản ứng cảm xúc mạnh.", "Biến động thu nhập và áp lực khách hàng có thể ảnh hưởng đến giấc ngủ và sức khỏe tinh thần.", "Cần xây dựng kỷ luật giao dịch, giới hạn thời gian theo dõi thị trường và thói quen vận động."] },
+    { "title": "Sự thật ít người nói", "items": ["Thu nhập cao thường đi kèm biến động lớn, không ổn định như nhiều nghề văn phòng khác.", "Môi giới giỏi không chỉ gọi lệnh, mà phải biết bảo vệ khách hàng khỏi rủi ro quá mức.", "Người phân tích giỏi cần dám giữ quan điểm độc lập, kể cả khi thị trường đang hưng phấn hoặc bi quan quá mức."] }
+  ],
+  "mistakes": [
+    "Chỉ tập trung khuyến nghị mua bán ngắn hạn mà không xây dựng nền tảng phân tích và quản trị rủi ro.",
+    "Đánh đồng tăng trưởng thị trường với năng lực cá nhân, dễ chủ quan trong giai đoạn thị trường thuận lợi.",
+    "Không tuân thủ quy định hành nghề, bảo mật thông tin và kiểm soát xung đột lợi ích.",
+    "Không học báo cáo tài chính, định giá, pháp luật chứng khoán và quản lý danh mục.",
+    "Để cảm xúc cá nhân, tin đồn hoặc áp lực khách hàng chi phối khuyến nghị đầu tư."
+  ],
+  "faq": [
+    ["Nghề chứng khoán có dễ xin việc không?", "Có cơ hội, đặc biệt ở công ty chứng khoán, tư vấn đầu tư, phân tích và chăm sóc khách hàng. Tuy nhiên, đây là nghề sàng lọc mạnh vì phụ thuộc vào năng lực chuyên môn, khách hàng, kỷ luật và chu kỳ thị trường."],
+    ["Làm môi giới chứng khoán có cần chứng chỉ hành nghề không?", "Nếu hành nghề chính thức theo phạm vi pháp luật quy định, người làm cần đáp ứng điều kiện và có chứng chỉ hành nghề phù hợp do cơ quan quản lý cấp. Người mới thường bắt đầu bằng học chứng chỉ chuyên môn, làm hỗ trợ hoặc tập sự trước khi đủ điều kiện."],
+    ["Nghề chứng khoán thu nhập có cao không?", "Có thể cao, nhất là với môi giới có tệp khách hàng tốt, chuyên viên phân tích giỏi hoặc người quản lý danh mục hiệu quả. Tuy nhiên thu nhập biến động mạnh theo thị trường, năng lực và chính sách thưởng của từng tổ chức."],
+    ["AI có thay thế môi giới và chuyên viên phân tích không?", "AI sẽ thay thế nhiều việc tổng hợp tin, lọc dữ liệu, tạo báo cáo mẫu và phân tích kỹ thuật cơ bản. Nhưng tư vấn có trách nhiệm, hiểu khách hàng, quản trị rủi ro, định giá sâu và ra quyết định đầu tư vẫn cần con người có chuyên môn."],
+    ["Người mới nên học gì để vào nghề chứng khoán?", "Nên học kiến thức thị trường, sản phẩm chứng khoán, báo cáo tài chính, phân tích doanh nghiệp, định giá, quản trị rủi ro, pháp luật chứng khoán, Excel và tiếng Anh tài chính."]
+  ],
+  "schools": [
+    { "name": "Đại học Kinh tế TP.HCM", "strength": "Mạnh về tài chính, ngân hàng, chứng khoán, kế toán, kiểm toán và phân tích đầu tư.", "url": "" },
+    { "name": "Đại học Kinh tế Quốc dân", "strength": "Có nền tảng mạnh về tài chính, ngân hàng, kinh tế, thị trường vốn và quản trị kinh doanh.", "url": "" },
+    { "name": "Học viện Tài chính", "strength": "Phù hợp người muốn theo tài chính, chứng khoán, kế toán, kiểm toán và quản lý quỹ.", "url": "" },
+    { "name": "Học viện Ngân hàng", "strength": "Mạnh về ngân hàng, tài chính, đầu tư, thị trường tiền tệ và thị trường vốn.", "url": "" }
+  ],
+  "conclusion": "Chứng khoán là nghề có cơ hội thu nhập cao, tốc độ học nhanh và khả năng phát triển mạnh khi thị trường vốn Việt Nam ngày càng chuyên nghiệp. Tuy nhiên, đây không phải nghề dễ ổn định nếu chỉ dựa vào may mắn, tin đồn hoặc thị trường thuận lợi. Người muốn đi xa cần xây dựng nền tảng phân tích tài chính, đạo đức nghề nghiệp, tuân thủ pháp luật, quản trị rủi ro, chăm sóc khách hàng và năng lực đầu tư dài hạn."
+}

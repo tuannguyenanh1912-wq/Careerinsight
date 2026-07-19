@@ -1,0 +1,641 @@
+{
+  "context": {
+    "field": "Giáo dục – Đào tạo",
+    "fieldUrl": "/linh-vuc/giao-duc-dao-tao",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Giáo viên mầm non",
+  "lead": "Nghề giáo viên mầm non phù hợp với người yêu trẻ, kiên nhẫn, giàu trách nhiệm, có khả năng chăm sóc, quan sát và tổ chức hoạt động học qua chơi cho trẻ nhỏ. Đây là nghề có ý nghĩa xã hội lớn và nhu cầu ổn định tại các đô thị, khu công nghiệp, khu dân cư mới và hệ thống trường tư thục. Tuy nhiên, để đi xa, giáo viên mầm non cần vượt khỏi việc trông trẻ đơn thuần, phát triển năng lực giáo dục sớm, quan sát phát triển trẻ, phối hợp với phụ huynh, quản lý lớp học, bảo đảm an toàn và từng bước nâng cấp lên chuyên môn, quản lý tổ, quản lý trường.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "6/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "2/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Yêu trẻ",
+        "ci-good"
+      ],
+      [
+        "Kiên nhẫn",
+        "ci-good"
+      ],
+      [
+        "Trách nhiệm cao",
+        "ci-good"
+      ],
+      [
+        "Áp lực cảm xúc lớn",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người thiếu kiên trì với trẻ nhỏ",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Cảm xúc và thấu hiểu",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp với phụ huynh",
+        "Cao"
+      ],
+      [
+        "Sáng tạo hoạt động",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Yêu trẻ nhưng vẫn giữ được nguyên tắc, giới hạn an toàn và kỷ luật tích cực.",
+      "Quan sát tốt biểu hiện thể chất, cảm xúc, ngôn ngữ, vận động và hành vi của trẻ.",
+      "Biết tổ chức hoạt động học qua chơi, kể chuyện, âm nhạc, vận động, tạo hình và trải nghiệm.",
+      "Giao tiếp rõ ràng với phụ huynh, đồng nghiệp và ban giám hiệu khi có vấn đề phát sinh.",
+      "Chịu được áp lực chăm sóc nhiều trẻ cùng lúc, tiếng ồn, lịch sinh hoạt dày và trách nhiệm an toàn."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Giáo viên mầm non"
+    ],
+    [
+      "Tên quốc tế",
+      "Preschool Teacher / Kindergarten Teacher"
+    ],
+    [
+      "Lĩnh vực",
+      "Giáo dục – đào tạo"
+    ],
+    [
+      "Nhóm tính chất",
+      "Chăm sóc, giáo dục sớm, tương tác trẻ nhỏ, quản lý lớp học"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–40"
+    ],
+    [
+      "Môi trường",
+      "Trường mầm non công lập, tư thục, song ngữ, quốc tế, nhóm trẻ, cơ sở giáo dục sớm"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Phụ huynh, đồng nghiệp, tổ chuyên môn, ban giám hiệu, y tế học đường, chuyên viên tâm lý – giáo dục, chuyên viên giáo dục đặc biệt"
+    ]
+  ],
+  "path": [
+    {
+      "key": "giao-vien-mam-non",
+      "title": "Giáo viên mầm non",
+      "income": "5–10 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, trực tiếp chăm sóc, giáo dục và quản lý sinh hoạt hằng ngày của trẻ trong lớp.",
+      "insight": "Đây là giai đoạn xây nền về chăm sóc trẻ, tổ chức lớp, bảo đảm an toàn và phối hợp với phụ huynh. Người mới không nên chỉ làm theo giáo án mẫu mà cần học cách quan sát từng trẻ và hiểu đặc điểm phát triển theo độ tuổi.",
+      "tasks": [
+        "Đón trẻ, chăm sóc bữa ăn, giấc ngủ, vệ sinh và sinh hoạt hằng ngày",
+        "Tổ chức hoạt động học qua chơi, vận động, âm nhạc, kể chuyện, tạo hình",
+        "Quan sát sự phát triển, cảm xúc, hành vi và nhu cầu của trẻ",
+        "Trao đổi với phụ huynh và cập nhật tình hình của trẻ"
+      ],
+      "skills": [
+        "Chăm sóc trẻ nhỏ",
+        "Quản lý lớp học",
+        "Giao tiếp với phụ huynh",
+        "Tổ chức hoạt động giáo dục"
+      ],
+      "next": [
+        "Nắm chắc chương trình giáo dục mầm non và đặc điểm phát triển trẻ theo độ tuổi",
+        "Biết xử lý tình huống an toàn, sức khỏe, cảm xúc và hành vi cơ bản",
+        "Rèn kỹ năng quan sát, ghi chép và đánh giá sự tiến bộ của trẻ",
+        "Biết xây dựng môi trường lớp học an toàn, thân thiện và kích thích trẻ khám phá"
+      ],
+      "fdi": {
+        "salary": "8–18 triệu/tháng",
+        "english": "Tiếng Anh giao tiếp cơ bản là lợi thế tại trường song ngữ, quốc tế hoặc cơ sở giáo dục sớm có chương trình nước ngoài.",
+        "skills": "Tổ chức hoạt động theo chủ đề, quản lý lớp, giao tiếp phụ huynh, hiểu giáo dục lấy trẻ làm trung tâm.",
+        "discipline": "Yêu cầu cao về an toàn, quy trình chăm sóc, báo cáo trẻ hằng ngày và chuẩn giao tiếp với phụ huynh."
+      }
+    },
+    {
+      "key": "giao-vien-mam-non-cap-cao",
+      "title": "Giáo viên mầm non cấp cao",
+      "income": "8–15 triệu/tháng",
+      "desc": "Giáo viên có kinh nghiệm, có thể phụ trách lớp độc lập, hướng dẫn giáo viên mới, xử lý tình huống khó và tham gia xây dựng hoạt động chuyên môn.",
+      "insight": "Ở giai đoạn này, giáo viên cần chuyển từ làm tốt lớp của mình sang biết chia sẻ phương pháp, hỗ trợ đồng nghiệp và phối hợp chặt với phụ huynh trong các vấn đề phát triển của trẻ.",
+      "tasks": [
+        "Phụ trách lớp độc lập và kiểm soát chất lượng chăm sóc – giáo dục",
+        "Thiết kế hoạt động phù hợp độ tuổi và nhu cầu từng trẻ",
+        "Hướng dẫn giáo viên mới hoặc trợ giảng trong lớp",
+        "Phối hợp với phụ huynh khi trẻ có khó khăn về hành vi, ngôn ngữ hoặc cảm xúc"
+      ],
+      "skills": [
+        "Giáo dục sớm",
+        "Quan sát phát triển trẻ",
+        "Hướng dẫn đồng nghiệp",
+        "Xử lý tình huống lớp học"
+      ],
+      "next": [
+        "Có năng lực xây dựng kế hoạch giáo dục theo chủ đề",
+        "Biết đánh giá trẻ bằng quan sát và hồ sơ phát triển",
+        "Rèn kỹ năng phản hồi phụ huynh chuyên nghiệp, bình tĩnh và có cơ sở",
+        "Bắt đầu tham gia sinh hoạt chuyên môn, dự giờ, góp ý bài dạy và cải tiến hoạt động"
+      ],
+      "fdi": {
+        "salary": "12–25 triệu/tháng",
+        "english": "Cần giao tiếp tiếng Anh tốt hơn nếu làm trong lớp song ngữ hoặc phối hợp với giáo viên nước ngoài.",
+        "skills": "Quản lý lớp, xây dựng hoạt động, báo cáo phát triển trẻ, giao tiếp phụ huynh, ứng dụng công nghệ giáo dục.",
+        "discipline": "Chuẩn mực cao về hình ảnh giáo viên, hồ sơ trẻ, bảo mật thông tin và quy trình bảo vệ trẻ em."
+      }
+    },
+    {
+      "key": "to-truong-chuyen-mon",
+      "title": "Tổ trưởng chuyên môn",
+      "income": "10–18 triệu/tháng",
+      "desc": "Quản lý chuyên môn trong một tổ hoặc khối lớp, hỗ trợ giáo viên, kiểm tra kế hoạch giáo dục, dự giờ, góp ý và nâng chất lượng chăm sóc – giáo dục.",
+      "insight": "Đây là bước chuyển từ giáo viên giỏi sang người dẫn dắt chuyên môn. Tổ trưởng cần biết quan sát lớp, phản hồi giáo viên, xây dựng kế hoạch và kết nối giữa giáo viên với ban giám hiệu.",
+      "tasks": [
+        "Lập kế hoạch chuyên môn của tổ hoặc khối lớp",
+        "Dự giờ, góp ý và hỗ trợ giáo viên cải thiện hoạt động",
+        "Theo dõi hồ sơ giáo dục, kế hoạch chủ đề và đánh giá trẻ",
+        "Tổ chức sinh hoạt chuyên môn, chia sẻ phương pháp và xử lý vấn đề lớp học"
+      ],
+      "skills": [
+        "Quản lý chuyên môn",
+        "Huấn luyện giáo viên",
+        "Dự giờ và phản hồi",
+        "Tổ chức sinh hoạt chuyên môn"
+      ],
+      "next": [
+        "Hiểu quản trị chất lượng giáo dục mầm non",
+        "Biết xây dựng tiêu chuẩn lớp học, quy trình chăm sóc và kiểm tra nội bộ",
+        "Rèn kỹ năng giải quyết xung đột giữa giáo viên, phụ huynh và lớp học",
+        "Phát triển năng lực quản lý nhân sự, lịch làm việc và kế hoạch năm học"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng",
+        "english": "Tiếng Anh chuyên môn là lợi thế khi làm với chương trình song ngữ, quốc tế hoặc tài liệu đào tạo nước ngoài.",
+        "skills": "Quản lý chương trình, đào tạo giáo viên, quan sát lớp, kiểm soát chất lượng, giao tiếp phụ huynh cấp cao.",
+        "discipline": "Yêu cầu báo cáo chuyên môn rõ ràng, quản lý hồ sơ chặt chẽ và phản hồi giáo viên theo chuẩn hệ thống."
+      }
+    },
+    {
+      "key": "pho-hieu-truong",
+      "title": "Phó hiệu trưởng",
+      "income": "15–30 triệu/tháng",
+      "desc": "Cán bộ quản lý cấp trường, thường phụ trách chuyên môn, chăm sóc nuôi dưỡng, nhân sự giáo viên, an toàn trẻ em, vận hành hoặc phối hợp phụ huynh tùy mô hình trường.",
+      "insight": "Phó hiệu trưởng cần chuyển từ chuyên môn lớp học sang quản trị trường. Năng lực quan trọng là tổ chức hệ thống, kiểm soát rủi ro, quản lý con người và bảo đảm chất lượng đồng đều giữa các lớp.",
+      "tasks": [
+        "Quản lý chuyên môn, kế hoạch giáo dục và chất lượng lớp học",
+        "Phối hợp tuyển dụng, đào tạo và đánh giá giáo viên",
+        "Giám sát an toàn, sức khỏe, dinh dưỡng và quy trình chăm sóc trẻ",
+        "Làm việc với phụ huynh, cơ quan quản lý và các bộ phận vận hành"
+      ],
+      "skills": [
+        "Quản lý trường mầm non",
+        "Quản lý nhân sự giáo dục",
+        "Kiểm soát an toàn và chất lượng",
+        "Giao tiếp phụ huynh và xử lý khủng hoảng"
+      ],
+      "next": [
+        "Nắm vững điều lệ trường mầm non, quy định chuyên môn và yêu cầu quản lý nhà trường",
+        "Có năng lực xây dựng quy trình vận hành, kiểm tra nội bộ và đào tạo đội ngũ",
+        "Biết quản lý ngân sách cơ bản, tuyển sinh, truyền thông phụ huynh và chất lượng dịch vụ",
+        "Phát triển tư duy lãnh đạo trường học và trách nhiệm pháp lý của cơ sở giáo dục"
+      ],
+      "fdi": {
+        "salary": "25–50 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt nếu quản lý trường song ngữ, quốc tế hoặc báo cáo cho hệ thống giáo dục có yếu tố nước ngoài.",
+        "skills": "Quản trị vận hành trường, đào tạo giáo viên, bảo vệ trẻ em, quản lý phụ huynh, kiểm soát chất lượng dịch vụ.",
+        "discipline": "Áp lực cao về an toàn trẻ, sự hài lòng của phụ huynh, tuân thủ pháp lý, thương hiệu trường và ổn định đội ngũ."
+      }
+    },
+    {
+      "key": "hieu-truong",
+      "title": "Hiệu trưởng",
+      "income": "20–50+ triệu/tháng",
+      "desc": "Người đứng đầu cơ sở mầm non, chịu trách nhiệm toàn diện về chất lượng chăm sóc – giáo dục, nhân sự, an toàn, pháp lý, tài chính, tuyển sinh, phụ huynh và phát triển nhà trường.",
+      "insight": "Ở cấp hiệu trưởng, năng lực sư phạm chỉ là nền tảng. Điều quan trọng hơn là lãnh đạo đội ngũ, xây dựng văn hóa trường, quản trị rủi ro, bảo vệ trẻ em, làm việc với phụ huynh và duy trì chất lượng bền vững.",
+      "tasks": [
+        "Xây dựng chiến lược phát triển nhà trường",
+        "Quản lý đội ngũ giáo viên, nhân viên và tổ chuyên môn",
+        "Bảo đảm chất lượng chăm sóc – giáo dục, an toàn, dinh dưỡng và pháp lý",
+        "Quản lý tuyển sinh, tài chính, truyền thông phụ huynh và quan hệ với cơ quan quản lý"
+      ],
+      "skills": [
+        "Lãnh đạo nhà trường",
+        "Quản trị chất lượng giáo dục",
+        "Quản lý tài chính và vận hành",
+        "Xử lý khủng hoảng và truyền thông phụ huynh"
+      ],
+      "next": [
+        "Mở rộng sang quản lý chuỗi cơ sở mầm non",
+        "Tư vấn vận hành trường mầm non",
+        "Đào tạo giáo viên và cán bộ quản lý giáo dục mầm non",
+        "Phát triển mô hình giáo dục sớm hoặc cơ sở giáo dục chuyên biệt"
+      ],
+      "fdi": {
+        "salary": "40–80+ triệu/tháng tùy quy mô trường",
+        "english": "Cần tiếng Anh chuyên nghiệp nếu điều hành trường song ngữ, quốc tế hoặc làm việc với chương trình và đối tác nước ngoài.",
+        "skills": "Quản trị trường học, lãnh đạo đội ngũ, kiểm soát rủi ro, tài chính cơ sở giáo dục, phát triển phụ huynh và thương hiệu.",
+        "discipline": "Trách nhiệm rất cao về an toàn trẻ, tuân thủ pháp luật, chất lượng giáo dục, uy tín trường và hiệu quả vận hành."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "giao-vien-lop-mam-non",
+      "title": "Giáo viên lớp mầm non",
+      "short": "Chăm sóc, giáo dục và quản lý sinh hoạt hằng ngày của trẻ trong lớp mầm non.",
+      "subtitle": "Vị trí cốt lõi trong trường mầm non công lập, tư thục, song ngữ và quốc tế.",
+      "role": "Tổ chức môi trường an toàn, chăm sóc sinh hoạt, triển khai hoạt động giáo dục và theo dõi sự phát triển của trẻ theo độ tuổi.",
+      "responsibilities": [
+        "Đảm bảo trẻ được chăm sóc an toàn, tôn trọng và phù hợp lứa tuổi.",
+        "Tổ chức hoạt động giáo dục theo chương trình và kế hoạch của lớp.",
+        "Theo dõi sự phát triển của trẻ và trao đổi với phụ huynh khi cần.",
+        "Phối hợp với đồng nghiệp, y tế học đường và ban giám hiệu trong các tình huống phát sinh."
+      ],
+      "tasks": [
+        "Đón trẻ, điểm danh, quan sát sức khỏe và tâm trạng đầu ngày.",
+        "Tổ chức hoạt động học qua chơi, vận động, âm nhạc, kể chuyện, tạo hình.",
+        "Chăm sóc bữa ăn, giấc ngủ, vệ sinh cá nhân và nề nếp sinh hoạt.",
+        "Ghi nhận biểu hiện của trẻ, chuẩn bị học liệu và trao đổi với phụ huynh."
+      ],
+      "skills": [
+        "Chăm sóc trẻ nhỏ",
+        "Tổ chức hoạt động lớp",
+        "Quan sát và đánh giá trẻ",
+        "Giao tiếp với phụ huynh"
+      ],
+      "degree": [
+        "Tốt nghiệp ngành giáo dục mầm non là lợi thế quan trọng và thường là yêu cầu với trường công lập hoặc vị trí chính thức.",
+        "Với một số cơ sở tư thục, người mới có thể bắt đầu từ trợ giảng hoặc bảo mẫu nhưng cần học nghiệp vụ mầm non để phát triển bền vững."
+      ],
+      "day": [
+        "Sáng đón trẻ, quan sát tình trạng sức khỏe, tổ chức hoạt động đầu ngày.",
+        "Giữa ngày chăm sóc bữa ăn, giấc ngủ, vệ sinh và hoạt động vui chơi.",
+        "Chiều trả trẻ, trao đổi nhanh với phụ huynh, dọn lớp và cập nhật ghi chú trong ngày."
+      ],
+      "next": "Muốn lên giáo viên mầm non cấp cao cần giỏi quản lý lớp, thiết kế hoạt động, quan sát phát triển trẻ và phối hợp phụ huynh chuyên nghiệp."
+    },
+    {
+      "key": "giao-vien-cham-soc-tre-nho",
+      "title": "Giáo viên chăm sóc trẻ nhỏ",
+      "short": "Tập trung chăm sóc, nuôi dưỡng, hỗ trợ nề nếp sinh hoạt và phát triển ban đầu cho trẻ nhỏ.",
+      "subtitle": "Phù hợp với nhóm trẻ, nhà trẻ, lớp nhỏ tuổi hoặc cơ sở giáo dục sớm.",
+      "role": "Chăm sóc trẻ nhỏ trong các hoạt động ăn, ngủ, vệ sinh, vận động, giao tiếp và hình thành nề nếp sinh hoạt an toàn.",
+      "responsibilities": [
+        "Đảm bảo an toàn thân thể và cảm xúc cho trẻ trong suốt thời gian ở lớp.",
+        "Theo dõi ăn ngủ, vệ sinh, sức khỏe, biểu hiện cảm xúc và thói quen của trẻ.",
+        "Hỗ trợ trẻ hình thành kỹ năng tự phục vụ phù hợp độ tuổi.",
+        "Trao đổi với phụ huynh về nề nếp, sức khỏe và tiến bộ của trẻ."
+      ],
+      "tasks": [
+        "Hỗ trợ trẻ ăn, ngủ, thay đồ, vệ sinh và rửa tay.",
+        "Tổ chức hoạt động vận động, giao tiếp, cảm giác và chơi tự do có định hướng.",
+        "Dỗ dành, trấn an và hỗ trợ trẻ khi khóc, lo lắng hoặc chưa quen lớp.",
+        "Ghi chú lịch ăn ngủ, biểu hiện sức khỏe và các tình huống cần lưu ý."
+      ],
+      "skills": [
+        "Kiên nhẫn",
+        "Chăm sóc an toàn",
+        "Hiểu phát triển trẻ nhỏ",
+        "Phối hợp với phụ huynh"
+      ],
+      "degree": [
+        "Nên có bằng hoặc chứng chỉ nghiệp vụ giáo dục mầm non, chăm sóc trẻ nhỏ, bảo mẫu hoặc ngành liên quan.",
+        "Các vị trí phát triển lên giáo viên chính thức thường cần chuẩn hóa bằng cấp theo yêu cầu của cơ sở và quy định quản lý."
+      ],
+      "day": [
+        "Sáng đón trẻ, hỗ trợ trẻ làm quen lớp và kiểm tra tình trạng sức khỏe.",
+        "Trong ngày chăm sóc ăn ngủ, vệ sinh, vận động, chơi và giao tiếp.",
+        "Cuối ngày chuẩn bị đồ cá nhân, trả trẻ và cập nhật tình hình cho phụ huynh."
+      ],
+      "next": "Muốn phát triển cần học thêm giáo dục mầm non, kỹ năng tổ chức hoạt động, quan sát phát triển trẻ và xử lý hành vi tích cực."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Chăm sóc và bảo đảm an toàn cho trẻ",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Tổ chức hoạt động giáo dục mầm non",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Quan sát phát triển trẻ",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp với phụ huynh",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý cảm xúc và kiên nhẫn",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ và học liệu",
+      "items": [
+        {
+          "text": "Giáo án và kế hoạch giáo dục theo chủ đề",
+          "url": ""
+        },
+        {
+          "text": "Học liệu trực quan, tranh ảnh, thẻ hình, đồ chơi giáo dục",
+          "url": ""
+        },
+        {
+          "text": "Sổ theo dõi trẻ và hồ sơ phát triển trẻ",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng liên lạc phụ huynh",
+          "url": ""
+        },
+        {
+          "text": "Công cụ trình chiếu, video, nhạc thiếu nhi",
+          "url": ""
+        },
+        {
+          "text": "Bảng quan sát hành vi và phát triển trẻ",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và nghiệp vụ",
+      "items": [
+        {
+          "text": "Bằng ngành giáo dục mầm non",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ nghiệp vụ sư phạm mầm non nếu phù hợp quy định từng vị trí",
+          "url": ""
+        },
+        {
+          "text": "Tập huấn an toàn, sơ cấp cứu và phòng chống tai nạn thương tích",
+          "url": ""
+        },
+        {
+          "text": "Bồi dưỡng cán bộ quản lý giáo dục mầm non",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh giao tiếp cho môi trường song ngữ",
+          "url": ""
+        },
+        {
+          "text": "Âm nhạc, múa, kể chuyện, tạo hình",
+          "url": ""
+        },
+        {
+          "text": "Giáo dục cảm xúc – xã hội cho trẻ",
+          "url": ""
+        },
+        {
+          "text": "Hiểu biết cơ bản về giáo dục đặc biệt và can thiệp sớm",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Soạn giáo án mẫu và ý tưởng hoạt động",
+      "Trung bình",
+      "AI có thể gợi ý chủ đề, trò chơi, câu chuyện, bài hát hoặc cấu trúc giáo án, nhưng giáo viên vẫn phải điều chỉnh theo độ tuổi, điều kiện lớp và đặc điểm từng trẻ."
+    ],
+    [
+      "Viết nhận xét, thông báo và trao đổi phụ huynh",
+      "Trung bình",
+      "AI có thể hỗ trợ diễn đạt rõ ràng, lịch sự và nhất quán, nhưng nội dung phải dựa trên quan sát thật và trách nhiệm nghề nghiệp của giáo viên."
+    ],
+    [
+      "Chăm sóc, quan sát và bảo đảm an toàn cho trẻ",
+      "Thấp",
+      "Công việc yêu cầu sự hiện diện, cảm xúc, phản ứng tức thời và trách nhiệm bảo vệ trẻ nên khó bị thay thế bởi AI."
+    ],
+    [
+      "Xử lý hành vi, cảm xúc và tương tác lớp học",
+      "Thấp",
+      "AI có thể gợi ý phương án, nhưng giáo viên phải trực tiếp quan sát, can thiệp, trấn an và phối hợp với phụ huynh."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Biết dùng AI để gợi ý giáo án, hoạt động, thông báo phụ huynh và tài liệu lớp học nhưng không sao chép máy móc.",
+      "Tập trung vào năng lực khó thay thế: yêu thương trẻ, quan sát tinh tế, phản ứng an toàn, giao tiếp cảm xúc và xử lý tình huống thật.",
+      "Nâng cao năng lực đánh giá phát triển trẻ, giáo dục cảm xúc – xã hội và phối hợp với gia đình.",
+      "Học công nghệ giáo dục, ứng dụng quản lý lớp và hồ sơ phát triển trẻ để giảm việc hành chính.",
+      "Phát triển chuyên môn về giáo dục đặc biệt, can thiệp sớm hoặc giáo dục song ngữ nếu muốn tăng lợi thế nghề nghiệp."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu giáo viên mầm non vẫn ổn định",
+      "Gia đình trẻ tại đô thị, khu công nghiệp, khu dân cư mới và hệ thống trường tư thục tiếp tục tạo nhu cầu chăm sóc – giáo dục trẻ nhỏ."
+    ],
+    [
+      "Yêu cầu về an toàn và chất lượng sẽ cao hơn",
+      "Phụ huynh ngày càng quan tâm đến an toàn, dinh dưỡng, cảm xúc, phương pháp giáo dục và minh bạch thông tin trong trường mầm non."
+    ],
+    [
+      "Giáo viên biết giáo dục đặc biệt có lợi thế",
+      "Nhu cầu phát hiện sớm, hỗ trợ trẻ chậm nói, khó khăn hành vi, tự kỷ hoặc rối loạn phát triển khiến giáo viên có hiểu biết can thiệp sớm được đánh giá cao hơn."
+    ],
+    [
+      "Công nghệ hỗ trợ việc hành chính",
+      "Ứng dụng liên lạc phụ huynh, hồ sơ số và AI sẽ giảm một phần việc giấy tờ, nhưng không thay thế vai trò chăm sóc và tương tác trực tiếp với trẻ."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Giáo dục đặc biệt",
+      "url": "/nghe-nghiep/giao-duc-dac-biet",
+      "desc": "Phù hợp giáo viên mầm non muốn chuyên sâu vào hỗ trợ trẻ có nhu cầu đặc biệt, chậm nói, khó khăn hành vi, tự kỷ hoặc rối loạn phát triển."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Sau sắp xếp đơn vị hành chính năm 2025, TP.HCM có quy mô dân cư và khu công nghiệp lớn hơn, nhu cầu trường mầm non, nhóm trẻ, trường tư thục, song ngữ và quốc tế rất lớn."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Mật độ dân cư cao, nhiều khu đô thị, trường tư thục, trường song ngữ và nhu cầu chăm sóc trẻ của gia đình trẻ."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Khu công nghiệp, lao động trẻ, chuyên gia và gia đình nhập cư tạo nhu cầu lớn cho giáo dục mầm non, đặc biệt quanh các khu đô thị và khu công nghiệp."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Nhu cầu đến từ đô thị cảng, công nghiệp, logistics và các khu dân cư mới sau sáp nhập."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Thị trường giáo dục mầm non phát triển nhờ đô thị, du lịch, dịch vụ, khu dân cư mới và nhu cầu trường tư thục chất lượng."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Sau sáp nhập, vai trò trung tâm vùng Tây Nam Bộ mở rộng, tạo nhu cầu giáo dục mầm non ở đô thị, khu dân cư và vùng ven."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực lớn đến từ việc chăm sóc nhiều trẻ cùng lúc, tiếng ồn, lịch sinh hoạt dày và trách nhiệm an toàn.",
+        "Giáo viên phải liên tục quan sát trẻ, xử lý cảm xúc, hành vi, ăn ngủ, vệ sinh và tương tác phụ huynh.",
+        "Sai sót trong an toàn, giao tiếp hoặc chăm sóc có thể tạo hậu quả nghiêm trọng và ảnh hưởng uy tín nghề nghiệp."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Trường công lập và một số trường tư có lịch khá ổn định, nhưng giáo viên vẫn có việc chuẩn bị giáo án, học liệu, hồ sơ và sự kiện ngoài giờ.",
+        "Mùa tổng kết, lễ hội, dự giờ, kiểm tra chuyên môn hoặc tuyển sinh có thể bận hơn bình thường.",
+        "Khi lên quản lý, thời gian chủ động hơn nhưng áp lực phụ huynh, nhân sự và vận hành trường tăng mạnh."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Công việc phải đứng, cúi, bế trẻ, nói nhiều và di chuyển liên tục trong lớp.",
+        "Giáo viên dễ bị mệt giọng, đau lưng, căng thẳng cảm xúc hoặc lây bệnh vặt từ trẻ.",
+        "Cần giữ sức khỏe, giọng nói, vệ sinh cá nhân, ngủ đủ và học cách phục hồi cảm xúc sau giờ làm."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Yêu trẻ là điều kiện cần nhưng chưa đủ; nghề này đòi hỏi kỹ năng chuyên môn, sức bền và trách nhiệm rất cao.",
+        "Giáo viên mầm non giỏi phải vừa là người chăm sóc, người dạy, người quan sát, người giao tiếp phụ huynh và người bảo vệ trẻ.",
+        "Muốn tăng thu nhập cần nâng cấp chuyên môn, tiếng Anh, giáo dục đặc biệt, quản lý lớp hoặc phát triển lên vai trò tổ trưởng, quản lý trường."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Nghĩ giáo viên mầm non chỉ là trông trẻ nên xem nhẹ chuyên môn giáo dục sớm.",
+    "Thiếu kỹ năng kiểm soát cảm xúc khi trẻ khóc, ăn chậm, tranh giành đồ chơi hoặc có hành vi khó.",
+    "Giao tiếp với phụ huynh thiếu rõ ràng, thiếu ghi nhận thực tế hoặc phản hồi cảm tính.",
+    "Không cập nhật quy định an toàn, chăm sóc, hồ sơ trẻ và chuẩn nghề nghiệp giáo viên.",
+    "Không đầu tư học thêm kỹ năng kể chuyện, âm nhạc, tạo hình, vận động, giáo dục cảm xúc hoặc giáo dục đặc biệt."
+  ],
+  "faq": [
+    [
+      "Nghề giáo viên mầm non có dễ xin việc không?",
+      "Tương đối dễ nếu có bằng cấp phù hợp, yêu trẻ, chịu được áp lực và có kỹ năng chăm sóc trẻ. Nhu cầu cao hơn tại đô thị, khu công nghiệp, trường tư thục, trường song ngữ và nhóm trẻ."
+    ],
+    [
+      "Giáo viên mầm non có thu nhập cao không?",
+      "Thu nhập khởi điểm thường không quá cao, nhất là ở khu vực công lập hoặc cơ sở nhỏ. Tuy nhiên, giáo viên có kinh nghiệm, tiếng Anh, chuyên môn giáo dục sớm, giáo dục đặc biệt hoặc lên quản lý có thể cải thiện thu nhập rõ rệt."
+    ],
+    [
+      "Muốn làm giáo viên mầm non cần học ngành gì?",
+      "Lộ trình phù hợp nhất là học giáo dục mầm non. Một số cơ sở có thể tuyển trợ giảng, bảo mẫu hoặc giáo viên chăm sóc trẻ nhỏ trước, nhưng muốn phát triển chính thức và bền vững nên chuẩn hóa bằng cấp, nghiệp vụ và kỹ năng theo yêu cầu của cơ sở giáo dục."
+    ],
+    [
+      "AI có thay thế giáo viên mầm non không?",
+      "Khó thay thế. AI có thể hỗ trợ soạn giáo án, ý tưởng hoạt động, thông báo phụ huynh và hồ sơ, nhưng không thể thay thế sự chăm sóc, quan sát, trấn an, bảo vệ và tương tác trực tiếp với trẻ nhỏ."
+    ],
+    [
+      "Mất bao lâu để lên tổ trưởng chuyên môn?",
+      "Thường cần khoảng 4–7 năm tùy năng lực, môi trường trường học và cơ hội nội bộ. Người có chuyên môn tốt, biết hướng dẫn đồng nghiệp, giao tiếp phụ huynh tốt và quản lý hồ sơ lớp chặt chẽ sẽ có lợi thế."
+    ],
+    [
+      "Giáo viên mầm non có thể chuyển sang giáo dục đặc biệt không?",
+      "Có. Đây là hướng chuyển ngang phù hợp vì giáo viên mầm non đã có nền tảng làm việc với trẻ nhỏ. Tuy nhiên cần học thêm về phát hiện sớm, can thiệp sớm, hành vi, ngôn ngữ, tự kỷ, chậm phát triển và phối hợp trị liệu."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Đại học Sư phạm Hà Nội",
+      "strength": "Có nền tảng mạnh về đào tạo giáo viên, giáo dục mầm non, khoa học giáo dục và nghiên cứu giáo dục.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Sư phạm TP.HCM",
+      "strength": "Phù hợp người muốn học giáo dục mầm non, tâm lý – giáo dục và phát triển nghề giáo tại khu vực phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Sài Gòn",
+      "strength": "Có đào tạo khối ngành sư phạm, phù hợp người muốn làm giáo viên mầm non tại TP.HCM và khu vực lân cận.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Thủ đô Hà Nội",
+      "strength": "Phù hợp người muốn theo giáo dục mầm non, giáo dục tiểu học và các ngành sư phạm ứng dụng tại Hà Nội.",
+      "url": ""
+    },
+    {
+      "name": "Các trường cao đẳng sư phạm và khoa giáo dục mầm non địa phương",
+      "strength": "Phù hợp người muốn học gần nơi sinh sống, đi thực tập sớm và làm việc tại hệ thống trường mầm non địa phương.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Giáo viên mầm non là nghề ổn định, giàu ý nghĩa nhưng áp lực cao và đòi hỏi trách nhiệm lớn. Người phù hợp cần yêu trẻ, kiên nhẫn, có kỹ năng chăm sóc, quan sát phát triển trẻ, tổ chức hoạt động và giao tiếp phụ huynh. Để đi xa, giáo viên cần nâng cấp từ chăm sóc lớp học lên chuyên môn giáo dục sớm, giáo dục đặc biệt, quản lý tổ chuyên môn, quản lý trường và lãnh đạo chất lượng giáo dục."
+}

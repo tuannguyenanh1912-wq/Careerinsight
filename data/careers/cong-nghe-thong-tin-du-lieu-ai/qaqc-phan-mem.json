@@ -1,0 +1,681 @@
+{
+  "context": {
+    "field": "Công nghệ thông tin – Dữ liệu – AI",
+    "fieldUrl": "/linh-vuc/cong-nghe-thong-tin-du-lieu-ai",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "QAQC phần mềm",
+  "lead": "QAQC phần mềm là nghề phù hợp với người cẩn thận, thích kiểm tra chất lượng, có tư duy logic và muốn đảm bảo sản phẩm công nghệ hoạt động ổn định trước khi đến tay người dùng. Đây là nghề quan trọng trong mọi đội phát triển phần mềm, đặc biệt khi sản phẩm ngày càng phức tạp, yêu cầu trải nghiệm tốt, ít lỗi và phát hành nhanh. Để đi xa, người làm QAQC cần vượt khỏi việc kiểm thử thủ công, phát triển năng lực kiểm thử tự động, phân tích yêu cầu, hiểu kỹ thuật, quy trình phát triển phần mềm, dữ liệu lỗi và quản trị chất lượng toàn hệ thống.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "7/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Thích tìm lỗi",
+        "ci-good"
+      ],
+      [
+        "Tư duy logic",
+        "ci-good"
+      ],
+      [
+        "Áp lực sát ngày phát hành",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người làm qua loa",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic hệ thống",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Tỉ mỉ",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Không chỉ tìm lỗi mà hiểu nguyên nhân, mức độ ảnh hưởng và rủi ro với người dùng.",
+      "Đọc hiểu yêu cầu sản phẩm, luồng nghiệp vụ và tiêu chí nghiệm thu rõ ràng.",
+      "Biết viết kịch bản kiểm thử, báo cáo lỗi dễ hiểu và phối hợp tốt với lập trình viên.",
+      "Có tư duy cải tiến quy trình chất lượng, kiểm thử tự động và phòng ngừa lỗi từ sớm."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "QAQC phần mềm"
+    ],
+    [
+      "Tên quốc tế",
+      "Software Quality Assurance / Quality Control"
+    ],
+    [
+      "Lĩnh vực",
+      "Công nghệ thông tin – dữ liệu – AI"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kiểm thử, chất lượng, logic, quy trình phần mềm"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "23–40"
+    ],
+    [
+      "Môi trường",
+      "Công ty phần mềm, công ty công nghệ, ngân hàng, thương mại điện tử, sản phẩm số, làm việc từ xa"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Lập trình viên, Business Analyst, Product Manager, DevOps, thiết kế sản phẩm, quản lý dự án, khách hàng nội bộ"
+    ]
+  ],
+  "path": [
+    {
+      "key": "software-tester",
+      "title": "Kiểm thử viên",
+      "income": "10–20 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề QAQC phần mềm, thường phụ trách đọc yêu cầu, viết kịch bản kiểm thử, kiểm thử thủ công, ghi nhận lỗi và xác nhận lỗi đã được sửa.",
+      "insight": "Đây là giai đoạn xây nền. Người mới không nên chỉ bấm thử giao diện mà cần hiểu yêu cầu, luồng nghiệp vụ, cách tái hiện lỗi và cách mô tả lỗi để lập trình viên xử lý nhanh.",
+      "tasks": [
+        "Đọc tài liệu yêu cầu và tiêu chí nghiệm thu",
+        "Viết kịch bản kiểm thử cơ bản",
+        "Thực hiện kiểm thử thủ công",
+        "Ghi nhận, theo dõi và xác nhận lỗi phần mềm"
+      ],
+      "skills": [
+        "Tư duy kiểm thử",
+        "Viết kịch bản kiểm thử",
+        "Báo cáo lỗi",
+        "Giao tiếp với nhóm phát triển"
+      ],
+      "next": [
+        "Hiểu quy trình phát triển phần mềm",
+        "Biết phân loại mức độ nghiêm trọng và mức độ ưu tiên của lỗi",
+        "Rèn khả năng tái hiện lỗi rõ ràng",
+        "Học cơ sở dữ liệu, giao diện lập trình ứng dụng và kiểm thử cơ bản trên nhiều nền tảng"
+      ],
+      "fdi": {
+        "salary": "15–30 triệu/tháng",
+        "english": "Đọc hiểu tài liệu yêu cầu, báo lỗi, kịch bản kiểm thử và trao đổi công việc cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Tư duy kiểm thử, viết ca kiểm thử, công cụ quản lý lỗi, kiểm thử giao diện lập trình ứng dụng và cơ sở dữ liệu cơ bản.",
+        "discipline": "Yêu cầu ghi nhận lỗi rõ ràng, theo đúng quy trình, đúng hạn và phối hợp chặt chẽ với nhóm quốc tế."
+      }
+    },
+    {
+      "key": "senior-software-tester",
+      "title": "Kiểm thử viên cấp cao",
+      "income": "20–40 triệu/tháng",
+      "desc": "Vị trí có khả năng kiểm thử các tính năng phức tạp, thiết kế chiến lược kiểm thử, phân tích rủi ro chất lượng và hỗ trợ hướng dẫn kiểm thử viên mới.",
+      "insight": "Đây là bước chuyển từ làm theo kịch bản sang kiểm soát chất lượng theo rủi ro. Kiểm thử viên cấp cao cần biết ưu tiên kiểm thử, phát hiện lỗ hổng yêu cầu và đề xuất cải tiến quy trình.",
+      "tasks": [
+        "Thiết kế kế hoạch kiểm thử cho tính năng phức tạp",
+        "Rà soát yêu cầu và phát hiện điểm chưa rõ",
+        "Kiểm thử hồi quy, kiểm thử tích hợp và kiểm thử giao diện lập trình ứng dụng",
+        "Hướng dẫn kiểm thử viên mới"
+      ],
+      "skills": [
+        "Phân tích yêu cầu",
+        "Kiểm thử giao diện lập trình ứng dụng",
+        "Kiểm thử hồi quy",
+        "Quản lý rủi ro chất lượng"
+      ],
+      "next": [
+        "Biết lập chiến lược kiểm thử theo rủi ro",
+        "Nắm cơ bản kiểm thử tự động",
+        "Có khả năng phân tích dữ liệu lỗi và xu hướng chất lượng",
+        "Rèn kỹ năng làm việc với sản phẩm, lập trình và vận hành"
+      ],
+      "fdi": {
+        "salary": "35–65 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, viết báo cáo lỗi rõ ràng và trao đổi trực tiếp với nhóm quốc tế.",
+        "skills": "Kiểm thử giao diện lập trình ứng dụng, cơ sở dữ liệu, kiểm thử tự động cơ bản, phân tích yêu cầu và quản lý lỗi.",
+        "discipline": "Yêu cầu chủ động phát hiện rủi ro, báo cáo minh bạch, tuân thủ quy trình phát hành và trách nhiệm cao với chất lượng sản phẩm."
+      }
+    },
+    {
+      "key": "qaqc-team-lead",
+      "title": "Trưởng nhóm QAQC",
+      "income": "35–70 triệu/tháng",
+      "desc": "Quản lý nhóm kiểm thử, phân công công việc, xây dựng kế hoạch kiểm thử, kiểm soát chất lượng phát hành và phối hợp với các nhóm kỹ thuật, sản phẩm, vận hành.",
+      "insight": "Trưởng nhóm QAQC không chỉ kiểm thử giỏi mà phải biết tổ chức chất lượng cho cả nhóm. Thành công phụ thuộc vào khả năng ưu tiên rủi ro, quản lý tiến độ kiểm thử và phòng ngừa lỗi từ đầu quy trình.",
+      "tasks": [
+        "Lập kế hoạch kiểm thử theo từng đợt phát hành",
+        "Phân công và theo dõi công việc của nhóm QAQC",
+        "Rà soát kịch bản kiểm thử và chất lượng báo lỗi",
+        "Báo cáo rủi ro chất lượng cho quản lý dự án hoặc sản phẩm"
+      ],
+      "skills": [
+        "Lãnh đạo nhóm kiểm thử",
+        "Lập kế hoạch kiểm thử",
+        "Quản lý phát hành",
+        "Phân tích rủi ro chất lượng"
+      ],
+      "next": [
+        "Biết xây dựng quy trình kiểm thử chuẩn",
+        "Có khả năng triển khai kiểm thử tự động ở cấp nhóm",
+        "Hiểu chỉ số chất lượng sản phẩm và chỉ số lỗi",
+        "Rèn kỹ năng quản lý con người và phối hợp liên phòng ban"
+      ],
+      "fdi": {
+        "salary": "60–110 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, viết báo cáo, giải trình rủi ro và phối hợp với nhóm quốc tế.",
+        "skills": "Quản lý nhóm, chiến lược kiểm thử, kiểm thử tự động, quản lý phát hành, chỉ số chất lượng và cải tiến quy trình.",
+        "discipline": "Áp lực cao về tiến độ, chất lượng phát hành, khả năng kiểm soát lỗi và phối hợp đa quốc gia."
+      }
+    },
+    {
+      "key": "qaqc-manager",
+      "title": "Quản lý QAQC",
+      "income": "60–120 triệu/tháng",
+      "desc": "Vai trò quản lý cấp trung, chịu trách nhiệm hệ thống chất lượng phần mềm, quy trình kiểm thử, nhân sự QAQC, chỉ số chất lượng và chiến lược kiểm thử tự động.",
+      "insight": "Ở cấp quản lý QAQC, trọng tâm không còn là tự kiểm thử từng lỗi mà là xây hệ thống đảm bảo chất lượng. Người làm tốt cần kết nối chất lượng với tiến độ, trải nghiệm người dùng, chi phí lỗi và mục tiêu sản phẩm.",
+      "tasks": [
+        "Xây dựng quy trình đảm bảo chất lượng phần mềm",
+        "Quản lý nhiều nhóm hoặc nhiều dự án QAQC",
+        "Theo dõi chỉ số lỗi, chất lượng phát hành và rủi ro sản phẩm",
+        "Phối hợp với kỹ thuật, sản phẩm, vận hành và ban lãnh đạo"
+      ],
+      "skills": [
+        "Quản lý chất lượng phần mềm",
+        "Quản lý con người",
+        "Chiến lược kiểm thử tự động",
+        "Ra quyết định dựa trên dữ liệu lỗi"
+      ],
+      "next": [
+        "Xây dựng khung chất lượng cho toàn tổ chức",
+        "Biết cân bằng tốc độ phát hành và mức độ rủi ro",
+        "Có khả năng quản lý ngân sách, công cụ và nhân sự QAQC",
+        "Phát triển năng lực lãnh đạo cấp cao trong công nghệ"
+      ],
+      "fdi": {
+        "salary": "100–200 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để quản lý nhóm quốc tế, báo cáo chất lượng cấp vùng và làm việc với lãnh đạo nước ngoài.",
+        "skills": "Quản trị chất lượng, kiểm thử tự động quy mô lớn, quản lý chỉ số, cải tiến quy trình, quản lý nhân sự và rủi ro sản phẩm.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm về chất lượng phát hành, năng lực đội ngũ, quy trình và niềm tin của khách hàng."
+      }
+    },
+    {
+      "key": "software-quality-director",
+      "title": "Giám đốc chất lượng phần mềm",
+      "income": "120–350+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình QAQC, chịu trách nhiệm chiến lược chất lượng phần mềm, tiêu chuẩn phát hành, hệ thống kiểm thử, quy trình đảm bảo chất lượng và văn hóa chất lượng trong tổ chức.",
+      "insight": "Ở cấp giám đốc chất lượng phần mềm, QAQC không còn là bộ phận tìm lỗi cuối quy trình mà là năng lực chiến lược giúp doanh nghiệp phát hành nhanh, ổn định, an toàn và giữ niềm tin người dùng.",
+      "tasks": [
+        "Xây dựng chiến lược chất lượng phần mềm toàn công ty",
+        "Thiết lập tiêu chuẩn phát hành và quản trị rủi ro chất lượng",
+        "Quản lý đội ngũ QAQC, kiểm thử tự động và quy trình chất lượng",
+        "Làm việc với ban lãnh đạo, khách hàng lớn, kỹ thuật, sản phẩm và vận hành"
+      ],
+      "skills": [
+        "Chiến lược chất lượng phần mềm",
+        "Lãnh đạo cấp cao",
+        "Quản trị rủi ro sản phẩm",
+        "Văn hóa chất lượng"
+      ],
+      "next": [
+        "Giám đốc vận hành công nghệ",
+        "Giám đốc sản phẩm kỹ thuật",
+        "Cố vấn chất lượng phần mềm",
+        "Thành viên ban điều hành trong công ty công nghệ"
+      ],
+      "fdi": {
+        "salary": "200–500+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành để trình bày chiến lược chất lượng với tập đoàn, khách hàng lớn và đối tác quốc tế.",
+        "skills": "Chiến lược chất lượng, quản trị tổ chức QAQC, kiểm thử tự động, bảo mật chất lượng, chỉ số sản phẩm và quản trị rủi ro cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, trách nhiệm với chất lượng sản phẩm, uy tín thương hiệu và trải nghiệm người dùng."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "kiem-thu-vien-thu-cong",
+      "title": "Kiểm thử viên thủ công",
+      "short": "Kiểm tra phần mềm bằng thao tác trực tiếp, viết kịch bản kiểm thử, phát hiện lỗi và xác nhận lỗi đã được sửa.",
+      "subtitle": "Phù hợp người mới vào nghề, cẩn thận, kiên nhẫn và muốn hiểu quy trình phát triển phần mềm.",
+      "role": "Thực hiện kiểm thử thủ công trên website, ứng dụng di động hoặc hệ thống nội bộ để đảm bảo sản phẩm hoạt động đúng yêu cầu.",
+      "responsibilities": [
+        "Đảm bảo tính năng được kiểm tra theo yêu cầu đã thống nhất.",
+        "Ghi nhận lỗi rõ ràng để lập trình viên có thể tái hiện và sửa.",
+        "Hỗ trợ xác nhận chất lượng trước khi phát hành sản phẩm."
+      ],
+      "tasks": [
+        "Đọc tài liệu yêu cầu và tiêu chí nghiệm thu.",
+        "Viết kịch bản kiểm thử và dữ liệu kiểm thử.",
+        "Thực hiện kiểm thử trên nhiều trình duyệt, thiết bị hoặc môi trường.",
+        "Ghi nhận lỗi, theo dõi trạng thái lỗi và kiểm tra lại sau khi sửa."
+      ],
+      "skills": [
+        "Tư duy kiểm thử",
+        "Viết ca kiểm thử",
+        "Báo cáo lỗi",
+        "Kiên nhẫn và tỉ mỉ"
+      ],
+      "degree": [
+        "Đại học, cao đẳng ngành công nghệ thông tin, hệ thống thông tin, kỹ thuật phần mềm hoặc ngành liên quan.",
+        "Có thể trái ngành nếu học nghiệp vụ kiểm thử, hiểu quy trình phần mềm và có khả năng phân tích logic tốt."
+      ],
+      "day": [
+        "Sáng đọc yêu cầu, cập nhật danh sách lỗi và xác định phạm vi kiểm thử trong ngày.",
+        "Trong ngày thực hiện kiểm thử, ghi nhận lỗi và trao đổi với lập trình viên hoặc Business Analyst.",
+        "Cuối ngày cập nhật trạng thái kiểm thử, lỗi còn mở và rủi ro trước khi phát hành."
+      ],
+      "next": "Muốn phát triển cần học kiểm thử giao diện lập trình ứng dụng, cơ sở dữ liệu, kiểm thử tự động cơ bản và phân tích yêu cầu."
+    },
+    {
+      "key": "kiem-thu-tu-dong",
+      "title": "Kiểm thử tự động",
+      "short": "Viết mã hoặc kịch bản tự động để kiểm tra phần mềm nhanh, lặp lại ổn định và giảm công việc kiểm thử thủ công.",
+      "subtitle": "Phù hợp người làm QAQC muốn tăng thu nhập, có tư duy kỹ thuật và thích tự động hóa.",
+      "role": "Xây dựng kịch bản kiểm thử tự động cho giao diện, giao diện lập trình ứng dụng hoặc quy trình kiểm thử hồi quy.",
+      "responsibilities": [
+        "Giảm thời gian kiểm thử lặp lại bằng tự động hóa.",
+        "Đảm bảo các tính năng quan trọng được kiểm tra thường xuyên.",
+        "Phối hợp với lập trình viên và DevOps để tích hợp kiểm thử vào quy trình phát hành."
+      ],
+      "tasks": [
+        "Viết kịch bản kiểm thử tự động.",
+        "Bảo trì bộ kiểm thử khi sản phẩm thay đổi.",
+        "Phân tích kết quả chạy kiểm thử và lỗi phát sinh.",
+        "Tích hợp kiểm thử tự động vào quy trình phát hành phần mềm."
+      ],
+      "skills": [
+        "Lập trình cơ bản",
+        "Công cụ kiểm thử tự động",
+        "Kiểm thử giao diện lập trình ứng dụng",
+        "Tư duy tự động hóa"
+      ],
+      "degree": [
+        "Đại học, cao đẳng ngành công nghệ thông tin, kỹ thuật phần mềm hoặc ngành liên quan.",
+        "Người từ kiểm thử thủ công có thể chuyển sang nếu học lập trình cơ bản và công cụ kiểm thử tự động."
+      ],
+      "day": [
+        "Sáng kiểm tra kết quả chạy kiểm thử tự động và lỗi thất bại.",
+        "Trong ngày viết mới hoặc bảo trì kịch bản kiểm thử, phối hợp với lập trình viên để xử lý lỗi.",
+        "Cuối ngày cập nhật độ bao phủ kiểm thử và các rủi ro còn lại."
+      ],
+      "next": "Có thể phát triển lên kỹ sư QAQC phần mềm, trưởng nhóm QAQC hoặc chuyển ngang sang lập trình phần mềm, DevOps."
+    },
+    {
+      "key": "ky-su-qaqc-phan-mem",
+      "title": "Kỹ sư QAQC phần mềm",
+      "short": "Kết hợp kiểm thử thủ công, kiểm thử tự động, phân tích yêu cầu và cải tiến quy trình chất lượng phần mềm.",
+      "subtitle": "Vai trò toàn diện hơn kiểm thử viên, phù hợp người muốn đi sâu vào chất lượng sản phẩm.",
+      "role": "Thiết kế chiến lược kiểm thử, kiểm soát chất lượng tính năng, phân tích rủi ro và phối hợp với nhiều bộ phận để nâng chất lượng phần mềm.",
+      "responsibilities": [
+        "Đảm bảo sản phẩm được kiểm thử đầy đủ theo mức độ rủi ro.",
+        "Phát hiện lỗi yêu cầu, lỗi thiết kế, lỗi kỹ thuật và rủi ro trải nghiệm người dùng.",
+        "Đề xuất cải tiến quy trình phát triển và kiểm thử phần mềm."
+      ],
+      "tasks": [
+        "Rà soát yêu cầu và tiêu chí nghiệm thu.",
+        "Thiết kế kế hoạch kiểm thử cho tính năng hoặc dự án.",
+        "Thực hiện kiểm thử thủ công, kiểm thử tự động và kiểm thử giao diện lập trình ứng dụng.",
+        "Phân tích dữ liệu lỗi và đề xuất cải tiến chất lượng."
+      ],
+      "skills": [
+        "Phân tích yêu cầu",
+        "Chiến lược kiểm thử",
+        "Kiểm thử tự động",
+        "Quản lý chất lượng phần mềm"
+      ],
+      "degree": [
+        "Đại học, cao đẳng ngành công nghệ thông tin, hệ thống thông tin, kỹ thuật phần mềm hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm dự án thực tế và hiểu cả nghiệp vụ lẫn kỹ thuật."
+      ],
+      "day": [
+        "Sáng rà soát yêu cầu, lỗi, kế hoạch kiểm thử và rủi ro của phiên bản.",
+        "Trong ngày kiểm thử tính năng, phân tích lỗi, trao đổi với lập trình viên, Business Analyst và Product Manager.",
+        "Cuối ngày cập nhật báo cáo chất lượng, trạng thái lỗi và đề xuất ưu tiên xử lý."
+      ],
+      "next": "Có thể phát triển lên kiểm thử viên cấp cao, trưởng nhóm QAQC, quản lý QAQC hoặc chuyển ngang sang Business Analyst."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tư duy kiểm thử",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích yêu cầu",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Báo cáo và quản lý lỗi",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm thử giao diện lập trình ứng dụng",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm thử tự động",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ kiểm thử và quản lý lỗi",
+      "items": [
+        {
+          "text": "Jira",
+          "url": ""
+        },
+        {
+          "text": "TestRail",
+          "url": ""
+        },
+        {
+          "text": "Postman",
+          "url": ""
+        },
+        {
+          "text": "Swagger",
+          "url": ""
+        },
+        {
+          "text": "Chrome DevTools",
+          "url": ""
+        },
+        {
+          "text": "Git",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Công cụ kiểm thử tự động",
+      "items": [
+        {
+          "text": "Selenium",
+          "url": ""
+        },
+        {
+          "text": "Cypress",
+          "url": ""
+        },
+        {
+          "text": "Playwright",
+          "url": ""
+        },
+        {
+          "text": "Appium",
+          "url": ""
+        },
+        {
+          "text": "JMeter",
+          "url": ""
+        },
+        {
+          "text": "Jenkins",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "ISTQB",
+          "url": ""
+        },
+        {
+          "text": "Scrum",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kiểm thử phần mềm",
+          "url": ""
+        },
+        {
+          "text": "SQL",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức lập trình cơ bản",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo kịch bản kiểm thử mẫu",
+      "Cao",
+      "AI có thể hỗ trợ tạo ca kiểm thử từ yêu cầu, gợi ý dữ liệu kiểm thử và mở rộng tình huống kiểm thử nhanh hơn."
+    ],
+    [
+      "Viết báo cáo lỗi và tài liệu kiểm thử",
+      "Cao",
+      "AI có thể hỗ trợ diễn đạt lỗi rõ ràng, chuẩn hóa tài liệu và tổng hợp trạng thái kiểm thử."
+    ],
+    [
+      "Kiểm thử hồi quy lặp lại",
+      "Trung bình – cao",
+      "Kiểm thử tự động kết hợp AI có thể giảm nhiều thao tác lặp lại, đặc biệt với các luồng ổn định."
+    ],
+    [
+      "Phân tích rủi ro chất lượng và quyết định phát hành",
+      "Thấp – trung bình",
+      "AI có thể hỗ trợ phân tích dữ liệu lỗi, nhưng vẫn cần con người hiểu bối cảnh sản phẩm, người dùng, kinh doanh và mức rủi ro chấp nhận được."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ làm kiểm thử thủ công lặp lại mà cần học kiểm thử tự động, kiểm thử giao diện lập trình ứng dụng và cơ sở dữ liệu.",
+      "Biết dùng AI để tạo ca kiểm thử, kiểm tra tài liệu, phân tích lỗi và tăng tốc công việc.",
+      "Phát triển năng lực phân tích yêu cầu, phát hiện rủi ro và phòng ngừa lỗi từ sớm.",
+      "Hiểu quy trình phát triển phần mềm, phát hành, DevOps và cách chất lượng gắn với sản phẩm.",
+      "Rèn tiếng Anh kỹ thuật để đọc tài liệu, làm việc với nhóm quốc tế và tiếp cận công cụ mới."
+    ]
+  },
+  "forecast": [
+    [
+      "Kiểm thử thủ công lặp lại sẽ giảm lợi thế",
+      "AI và kiểm thử tự động sẽ thay thế hoặc hỗ trợ mạnh các công việc lặp lại, tạo ca kiểm thử mẫu và kiểm tra hồi quy cơ bản."
+    ],
+    [
+      "QAQC hiểu kỹ thuật sẽ có giá trị cao hơn",
+      "Người biết giao diện lập trình ứng dụng, cơ sở dữ liệu, kiểm thử tự động, phân tích lỗi và quy trình phát hành sẽ có nhiều cơ hội hơn."
+    ],
+    [
+      "Chất lượng phần mềm trở thành năng lực cạnh tranh",
+      "Doanh nghiệp cần sản phẩm ổn định, an toàn, ít lỗi và phát hành nhanh nên vai trò QAQC cấp cao vẫn rất quan trọng."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Lập trình phần mềm",
+      "url": "/nghe-nghiep/lap-trinh-phan-mem",
+      "desc": "Phù hợp người làm QAQC có nền tảng kỹ thuật tốt, muốn chuyển sang viết mã, xây tính năng và thiết kế hệ thống."
+    },
+    {
+      "title": "Business Analyst (Phân tích nghiệp vụ)",
+      "url": "/nghe-nghiep/business-analyst",
+      "desc": "Phù hợp người mạnh về phân tích yêu cầu, hiểu nghiệp vụ, giao tiếp với khách hàng và làm rõ tiêu chí nghiệm thu."
+    },
+    {
+      "title": "DevOps",
+      "url": "/nghe-nghiep/devops",
+      "desc": "Phù hợp người thích tự động hóa, quy trình phát hành, hạ tầng, giám sát hệ thống và kiểm soát chất lượng vận hành."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Nhiều công ty phần mềm, ngân hàng, thương mại điện tử, tài chính, giáo dục, logistics và sản phẩm số cần QAQC."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều công ty công nghệ, ngân hàng, viễn thông, cơ quan chuyển đổi số và doanh nghiệp lớn."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có nhiều công ty phần mềm, dịch vụ thuê ngoài, trung tâm công nghệ và cơ hội làm việc từ xa."
+    ],
+    [
+      "Cần Thơ",
+      "Trung bình – cao",
+      "Nhu cầu tăng trong chuyển đổi số, doanh nghiệp dịch vụ, giáo dục, thương mại và các nhóm làm việc từ xa."
+    ],
+    [
+      "Làm việc từ xa",
+      "Cao",
+      "QAQC phần mềm có thể làm việc từ xa tốt nếu quy trình, công cụ quản lý lỗi, môi trường kiểm thử và giao tiếp nhóm rõ ràng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh trước ngày phát hành, khi lỗi nghiêm trọng xuất hiện hoặc khi yêu cầu thay đổi sát hạn.",
+        "QAQC thường phải cân bằng giữa kiểm thử đủ sâu và thời gian phát hành hạn chế.",
+        "Ở cấp cao, áp lực không chỉ là tìm lỗi mà còn là đánh giá rủi ro và chịu trách nhiệm với chất lượng sản phẩm."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Công việc thường ổn định hơn một số vị trí vận hành hệ thống, nhưng giai đoạn phát hành có thể phải làm thêm giờ.",
+        "QAQC trong công ty sản phẩm thường có nhịp làm việc theo phiên bản; QAQC trong dự án thuê ngoài có thể phụ thuộc deadline khách hàng.",
+        "Khi lên quản lý, thời gian kiểm thử trực tiếp giảm nhưng thời gian họp, xử lý người và báo cáo rủi ro tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau cổ, đau lưng và căng thẳng tinh thần.",
+        "Việc kiểm tra lặp lại nhiều lần có thể gây mệt mỏi nếu không biết tổ chức công việc và tự động hóa.",
+        "Cần nghỉ mắt, vận động, quản lý thời gian và tránh để áp lực lỗi sát hạn kéo dài."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "QAQC giỏi không phải người tìm được nhiều lỗi nhất mà là người giúp nhóm giảm lỗi quan trọng trước khi phát hành.",
+        "Nếu chỉ kiểm thử thủ công theo checklist nhiều năm, thu nhập và cơ hội thăng tiến sẽ bị giới hạn.",
+        "Người làm QAQC hiểu sản phẩm, kỹ thuật, tự động hóa và giao tiếp tốt thường đi xa hơn rất nhiều."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ kiểm thử theo checklist mà không hiểu mục tiêu sản phẩm và rủi ro người dùng.",
+    "Báo lỗi không rõ bước tái hiện, môi trường, dữ liệu và mức độ ảnh hưởng.",
+    "Không học kiểm thử giao diện lập trình ứng dụng, cơ sở dữ liệu và kiểm thử tự động.",
+    "Đổ lỗi cho lập trình viên thay vì phối hợp để cải thiện chất lượng chung.",
+    "Không rèn kỹ năng phân tích yêu cầu, giao tiếp và tiếng Anh kỹ thuật."
+  ],
+  "faq": [
+    [
+      "Nghề QAQC phần mềm có dễ xin việc không?",
+      "Có nhu cầu ổn định vì hầu hết đội phát triển phần mềm đều cần kiểm soát chất lượng. Tuy nhiên, vị trí tốt thường yêu cầu tư duy kiểm thử tốt, hiểu quy trình phần mềm, biết công cụ quản lý lỗi, kiểm thử giao diện lập trình ứng dụng và có khả năng giao tiếp rõ ràng."
+    ],
+    [
+      "QAQC phần mềm có cần biết lập trình không?",
+      "Kiểm thử thủ công không bắt buộc phải lập trình sâu, nhưng biết lập trình cơ bản là lợi thế lớn. Muốn lên kiểm thử tự động, kỹ sư QAQC cấp cao hoặc chuyển sang DevOps, lập trình là kỹ năng rất quan trọng."
+    ],
+    [
+      "AI có làm QAQC phần mềm mất việc không?",
+      "AI sẽ hỗ trợ mạnh việc tạo ca kiểm thử, viết tài liệu, kiểm tra hồi quy và phân tích lỗi cơ bản. Nhưng người biết phân tích yêu cầu, đánh giá rủi ro, hiểu sản phẩm, kiểm thử tự động và quản trị chất lượng vẫn rất cần thiết."
+    ],
+    [
+      "Nên bắt đầu từ kiểm thử thủ công hay kiểm thử tự động?",
+      "Người mới nên hiểu tư duy kiểm thử, quy trình phần mềm và kiểm thử thủ công trước. Sau đó nên học kiểm thử giao diện lập trình ứng dụng, cơ sở dữ liệu và kiểm thử tự động để tăng thu nhập và cơ hội thăng tiến."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm QAQC?",
+      "Thông thường cần khoảng 4–7 năm nếu có kinh nghiệm dự án thực tế, biết lập kế hoạch kiểm thử, kiểm thử tự động, phân tích rủi ro, quản lý lỗi và hỗ trợ thành viên khác."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về công nghệ thông tin, khoa học máy tính, kỹ thuật phần mềm và nền tảng kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghệ – Đại học Quốc gia Hà Nội",
+      "strength": "Có thế mạnh về công nghệ thông tin, hệ thống phần mềm, trí tuệ nhân tạo và nghiên cứu kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Mạnh về kỹ thuật phần mềm, hệ thống thông tin, khoa học máy tính và công nghệ ứng dụng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn học thực hành phần mềm, tiếng Anh, quy trình doanh nghiệp và làm dự án sớm.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Công nghệ Bưu chính Viễn thông",
+      "strength": "Có nền tảng tốt về phần mềm, mạng, an toàn thông tin, hệ thống và công nghệ ứng dụng.",
+      "url": ""
+    }
+  ],
+  "conclusion": "QAQC phần mềm là nghề ổn định, phù hợp với người cẩn thận, logic, thích kiểm soát chất lượng và muốn tham gia sâu vào quá trình phát triển sản phẩm số. Tuy nhiên, nghề này đang thay đổi mạnh do AI và kiểm thử tự động. Người muốn đi xa cần vượt khỏi kiểm thử thủ công, nâng cấp lên phân tích yêu cầu, kiểm thử giao diện lập trình ứng dụng, cơ sở dữ liệu, kiểm thử tự động, dữ liệu lỗi, quy trình phát hành và quản trị chất lượng phần mềm."
+}

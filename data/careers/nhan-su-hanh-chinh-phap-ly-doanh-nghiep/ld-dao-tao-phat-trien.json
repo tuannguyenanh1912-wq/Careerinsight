@@ -1,0 +1,677 @@
+{
+  "context": {
+    "field": "Nhân sự – Hành chính – Pháp lý doanh nghiệp",
+    "fieldUrl": "/linh-vuc/nhan-su-hanh-chinh-phap-ly-doanh-nghiep",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "L&D – Đào tạo & phát triển",
+  "lead": "L&D – Đào tạo & phát triển là nghề phù hợp với người thích phát triển con người, có khả năng thiết kế chương trình học, giao tiếp tốt và hiểu nhu cầu năng lực của doanh nghiệp. Đây là một nhánh quan trọng trong nhân sự, giúp nhân viên nâng cao kỹ năng, thích nghi với thay đổi, cải thiện hiệu suất và chuẩn bị đội ngũ kế thừa. Trong bối cảnh doanh nghiệp chuyển đổi số, ứng dụng AI và cạnh tranh nhân tài, người làm L&D cần vượt khỏi vai trò tổ chức lớp học, phát triển năng lực phân tích nhu cầu đào tạo, thiết kế lộ trình học tập, đo lường hiệu quả, xây dựng khung năng lực và kết nối đào tạo với mục tiêu kinh doanh.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích phát triển con người",
+        "ci-good"
+      ],
+      [
+        "Giao tiếp tốt",
+        "ci-good"
+      ],
+      [
+        "Có tư duy hệ thống",
+        "ci-good"
+      ],
+      [
+        "Cần kiên nhẫn với thay đổi hành vi",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người chỉ thích làm việc một mình",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy hệ thống",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Sáng tạo",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Biết phân tích nhu cầu đào tạo thay vì chỉ tổ chức lớp theo yêu cầu.",
+      "Có khả năng thiết kế nội dung dễ hiểu, thực tế và phù hợp với từng nhóm nhân viên.",
+      "Giao tiếp tốt với quản lý, nhân viên, giảng viên nội bộ và đối tác đào tạo.",
+      "Biết đo lường hiệu quả đào tạo bằng dữ liệu, hiệu suất và thay đổi hành vi sau học.",
+      "Có tư duy phát triển năng lực dài hạn, không chỉ xử lý các khóa học ngắn hạn."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "L&D – Đào tạo & phát triển"
+    ],
+    [
+      "Tên quốc tế",
+      "Learning & Development"
+    ],
+    [
+      "Lĩnh vực",
+      "Nhân sự – hành chính – pháp lý doanh nghiệp"
+    ],
+    [
+      "Nhóm tính chất",
+      "Nhân sự, đào tạo, phát triển năng lực, văn hóa học tập"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–42"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, lớp đào tạo, hệ thống học trực tuyến, làm việc với nhiều phòng ban"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Ban lãnh đạo, trưởng phòng ban, HRBP, tuyển dụng, truyền thông nội bộ, giảng viên nội bộ, nhà cung cấp đào tạo, chuyên gia ngành"
+    ]
+  ],
+  "path": [
+    {
+      "key": "training-specialist",
+      "title": "Chuyên viên đào tạo",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề L&D, thường phụ trách tổ chức lớp học, quản lý lịch đào tạo, điểm danh, tài liệu, khảo sát sau đào tạo và hỗ trợ truyền thông chương trình học.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên học cách tổ chức đào tạo chuyên nghiệp, hiểu nhu cầu của học viên, biết vận hành lớp học và làm quen với cách đo lường hiệu quả sau đào tạo.",
+      "tasks": [
+        "Tổ chức lớp đào tạo nội bộ hoặc thuê ngoài",
+        "Chuẩn bị tài liệu, phòng học, thông báo và danh sách học viên",
+        "Theo dõi điểm danh, phản hồi và kết quả sau đào tạo",
+        "Hỗ trợ báo cáo chi phí, số giờ học và mức độ hài lòng của học viên"
+      ],
+      "skills": [
+        "Tổ chức đào tạo",
+        "Giao tiếp",
+        "Excel cơ bản",
+        "Soạn tài liệu và khảo sát"
+      ],
+      "next": [
+        "Hiểu quy trình đào tạo từ khảo sát nhu cầu đến đánh giá sau học",
+        "Biết làm việc với quản lý phòng ban để thu thập nhu cầu đào tạo",
+        "Rèn kỹ năng điều phối lớp học, truyền thông và chăm sóc học viên",
+        "Học cách xây dựng tài liệu đào tạo đơn giản và bảng đánh giá hiệu quả"
+      ],
+      "fdi": {
+        "salary": "15–25 triệu/tháng",
+        "english": "Đọc hiểu tài liệu đào tạo, email và thuật ngữ nhân sự cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Tổ chức lớp học, quản lý dữ liệu đào tạo, sử dụng Excel, PowerPoint, hệ thống quản lý học tập và công cụ họp trực tuyến.",
+        "discipline": "Yêu cầu cao về đúng hạn, quy trình, báo cáo, trải nghiệm học viên và tính chuyên nghiệp khi làm việc với nhiều phòng ban."
+      }
+    },
+    {
+      "key": "senior-training-specialist",
+      "title": "Chuyên viên đào tạo cấp cao",
+      "income": "18–30 triệu/tháng",
+      "desc": "Vị trí có khả năng phân tích nhu cầu đào tạo, thiết kế chương trình học, phối hợp giảng viên nội bộ, quản lý ngân sách nhỏ và đo lường kết quả đào tạo theo mục tiêu cụ thể.",
+      "insight": "Đây là bước chuyển từ điều phối lớp học sang thiết kế giải pháp học tập. Người làm tốt cần hiểu vấn đề hiệu suất, năng lực thiếu hụt và cách đào tạo có thể hỗ trợ thay đổi hành vi trong công việc.",
+      "tasks": [
+        "Phân tích nhu cầu đào tạo của phòng ban",
+        "Thiết kế chương trình đào tạo theo nhóm năng lực",
+        "Phối hợp giảng viên nội bộ và nhà cung cấp đào tạo",
+        "Đánh giá hiệu quả đào tạo sau khóa học"
+      ],
+      "skills": [
+        "Phân tích nhu cầu đào tạo",
+        "Thiết kế chương trình học",
+        "Kỹ năng trình bày",
+        "Đo lường hiệu quả đào tạo"
+      ],
+      "next": [
+        "Xây dựng được lộ trình đào tạo theo vị trí hoặc nhóm năng lực",
+        "Biết dùng dữ liệu để xác định khoảng trống năng lực",
+        "Có khả năng huấn luyện giảng viên nội bộ",
+        "Bắt đầu quản lý ngân sách, lịch đào tạo và chất lượng nhà cung cấp"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu đào tạo, có thể trao đổi với quản lý hoặc chuyên gia nước ngoài ở mức khá.",
+        "skills": "Thiết kế chương trình học, phân tích dữ liệu đào tạo, quản lý hệ thống học tập, xây dựng khảo sát và báo cáo hiệu quả.",
+        "discipline": "Yêu cầu rõ ràng về mục tiêu học tập, trải nghiệm học viên, chuẩn hóa tài liệu và báo cáo theo chỉ số."
+      }
+    },
+    {
+      "key": "training-team-leader",
+      "title": "Trưởng nhóm đào tạo",
+      "income": "28–45 triệu/tháng",
+      "desc": "Quản lý nhóm đào tạo nhỏ, phụ trách kế hoạch đào tạo theo quý hoặc năm, phân công nhân sự, kiểm soát chất lượng chương trình và làm việc với các phòng ban để gắn đào tạo với mục tiêu vận hành.",
+      "insight": "Trưởng nhóm đào tạo cần chuyển từ làm tốt từng chương trình sang quản lý danh mục đào tạo. Vai trò này đòi hỏi năng lực ưu tiên, phân bổ nguồn lực và quản lý chất lượng đầu ra của đội nhóm.",
+      "tasks": [
+        "Lập kế hoạch đào tạo theo quý hoặc năm",
+        "Phân công công việc cho chuyên viên đào tạo",
+        "Kiểm soát chất lượng tài liệu, lớp học và nhà cung cấp",
+        "Báo cáo kết quả đào tạo cho phòng nhân sự và quản lý phòng ban"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Lập kế hoạch đào tạo",
+        "Quản lý ngân sách",
+        "Làm việc liên phòng ban"
+      ],
+      "next": [
+        "Xây dựng được khung chương trình đào tạo cho nhiều nhóm nhân viên",
+        "Biết quản lý ngân sách và lựa chọn nhà cung cấp hiệu quả",
+        "Có khả năng báo cáo kết quả đào tạo bằng dữ liệu",
+        "Rèn kỹ năng tư vấn cho quản lý về phát triển năng lực đội ngũ"
+      ],
+      "fdi": {
+        "salary": "40–70 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để trao đổi với quản lý nước ngoài, sử dụng tài liệu chuẩn tập đoàn và trình bày báo cáo.",
+        "skills": "Quản lý chương trình đào tạo, hệ thống học tập, khung năng lực, dữ liệu nhân sự, truyền thông nội bộ và quản lý nhà cung cấp.",
+        "discipline": "Áp lực cao về kế hoạch năm, ngân sách, chỉ số học tập, mức độ tham gia và tác động đến hiệu suất."
+      }
+    },
+    {
+      "key": "training-manager",
+      "title": "Trưởng phòng đào tạo",
+      "income": "40–80 triệu/tháng",
+      "desc": "Quản lý toàn bộ hoạt động đào tạo và phát triển trong doanh nghiệp, bao gồm chiến lược học tập, khung năng lực, chương trình hội nhập, đào tạo quản lý, phát triển nhân tài và văn hóa học tập.",
+      "insight": "Ở cấp trưởng phòng, L&D phải trở thành đối tác chiến lược của kinh doanh. Thành công không nằm ở số lớp tổ chức được, mà ở việc năng lực nhân viên có cải thiện và hỗ trợ mục tiêu doanh nghiệp hay không.",
+      "tasks": [
+        "Xây dựng chiến lược đào tạo và phát triển năng lực",
+        "Quản lý ngân sách đào tạo, đội ngũ và nhà cung cấp",
+        "Thiết kế chương trình phát triển quản lý, nhân tài và kế thừa",
+        "Đo lường tác động của đào tạo đến hiệu suất, giữ chân nhân tài và văn hóa doanh nghiệp"
+      ],
+      "skills": [
+        "Chiến lược đào tạo",
+        "Khung năng lực",
+        "Phát triển lãnh đạo",
+        "Quản trị thay đổi"
+      ],
+      "next": [
+        "Kết nối chiến lược học tập với chiến lược nhân sự và kinh doanh",
+        "Xây dựng hệ thống học tập nội bộ có khả năng mở rộng",
+        "Biết phát triển đội ngũ giảng viên nội bộ và nhóm nhân tài kế thừa",
+        "Rèn năng lực tư vấn cho ban lãnh đạo về năng lực tổ chức"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt, có thể họp, trình bày và triển khai chương trình đào tạo theo chuẩn tập đoàn.",
+        "skills": "Chiến lược học tập, phát triển lãnh đạo, quản trị năng lực, quản lý thay đổi, dữ liệu nhân sự và nền tảng học tập số.",
+        "discipline": "Yêu cầu cao về tác động kinh doanh, quản lý ngân sách, chuẩn hóa quy trình và triển khai chương trình trên nhiều nhóm nhân viên."
+      }
+    },
+    {
+      "key": "internal-learning-director",
+      "title": "Giám đốc đào tạo nội bộ",
+      "income": "70–180+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong mảng L&D, chịu trách nhiệm xây dựng chiến lược học tập toàn doanh nghiệp, phát triển năng lực tổ chức, đội ngũ lãnh đạo kế thừa, văn hóa học tập và năng lực thích ứng trước thay đổi.",
+      "insight": "Ở cấp giám đốc đào tạo nội bộ, vai trò không còn là quản lý các khóa học mà là phát triển năng lực chiến lược của tổ chức. Người làm tốt cần hiểu kinh doanh, nhân sự, văn hóa, công nghệ, quản trị thay đổi và phát triển lãnh đạo.",
+      "tasks": [
+        "Xây dựng chiến lược học tập và phát triển năng lực toàn doanh nghiệp",
+        "Thiết kế hệ thống phát triển lãnh đạo, nhân tài và kế thừa",
+        "Làm việc với ban lãnh đạo để xác định năng lực chiến lược cần xây dựng",
+        "Quản trị ngân sách, công nghệ học tập, nhà cung cấp và đội ngũ L&D"
+      ],
+      "skills": [
+        "Chiến lược phát triển năng lực",
+        "Lãnh đạo cấp cao",
+        "Tư vấn tổ chức",
+        "Quản trị văn hóa học tập"
+      ],
+      "next": [
+        "Mở rộng sang vai trò Giám đốc nhân sự",
+        "Dẫn dắt chiến lược phát triển tổ chức",
+        "Tư vấn đào tạo và chuyển đổi năng lực cho doanh nghiệp",
+        "Xây dựng học viện nội bộ hoặc trung tâm phát triển lãnh đạo",
+        "Tham gia hoạch định chiến lược nhân tài, văn hóa và chuyển đổi số"
+      ],
+      "fdi": {
+        "salary": "120–250+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, ban lãnh đạo nước ngoài, chuyên gia quốc tế và hệ thống đào tạo toàn cầu.",
+        "skills": "Chiến lược học tập, phát triển tổ chức, quản trị nhân tài, phát triển lãnh đạo, dữ liệu nhân sự, quản trị thay đổi và công nghệ học tập.",
+        "discipline": "Áp lực rất cao về hiệu quả đầu tư đào tạo, năng lực tổ chức, chuyển đổi nhân sự và kết quả dài hạn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-dao-tao",
+      "title": "Chuyên viên đào tạo",
+      "short": "Tổ chức lớp học, quản lý lịch đào tạo, tài liệu, học viên và báo cáo sau đào tạo.",
+      "subtitle": "Phù hợp người mới bắt đầu trong mảng L&D hoặc nhân sự.",
+      "role": "Điều phối và vận hành các chương trình đào tạo nội bộ hoặc thuê ngoài theo kế hoạch của phòng nhân sự.",
+      "responsibilities": [
+        "Đảm bảo lớp đào tạo diễn ra đúng kế hoạch.",
+        "Quản lý tài liệu, danh sách học viên, điểm danh và phản hồi.",
+        "Hỗ trợ báo cáo chi phí, số giờ học và mức độ hài lòng sau đào tạo."
+      ],
+      "tasks": [
+        "Gửi thông báo đào tạo và quản lý đăng ký.",
+        "Chuẩn bị tài liệu, phòng học, thiết bị hoặc phòng học trực tuyến.",
+        "Theo dõi điểm danh, bài kiểm tra và khảo sát sau học.",
+        "Tổng hợp báo cáo đào tạo định kỳ."
+      ],
+      "skills": [
+        "Tổ chức công việc",
+        "Giao tiếp",
+        "Excel",
+        "PowerPoint"
+      ],
+      "degree": [
+        "Đại học nhân sự, quản trị kinh doanh, tâm lý học, giáo dục, truyền thông hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có kỹ năng tổ chức, giao tiếp và kinh nghiệm làm việc với con người."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch đào tạo, danh sách học viên và các lớp sắp diễn ra.",
+        "Trong ngày điều phối lớp học, xử lý thắc mắc và cập nhật dữ liệu học viên.",
+        "Cuối ngày tổng hợp phản hồi, điểm danh và báo cáo tiến độ đào tạo."
+      ],
+      "next": "Muốn lên chuyên viên đào tạo cấp cao cần học phân tích nhu cầu đào tạo, thiết kế chương trình học và đo lường hiệu quả."
+    },
+    {
+      "key": "chuyen-vien-phat-trien-nang-luc",
+      "title": "Chuyên viên phát triển năng lực",
+      "short": "Xây dựng khung năng lực, lộ trình học tập và chương trình phát triển kỹ năng cho từng nhóm nhân viên.",
+      "subtitle": "Phù hợp người có tư duy hệ thống, thích phân tích năng lực và phát triển con người dài hạn.",
+      "role": "Thiết kế và triển khai các hoạt động giúp nhân viên nâng cao năng lực theo yêu cầu vị trí và định hướng phát triển của doanh nghiệp.",
+      "responsibilities": [
+        "Xác định khoảng trống năng lực của nhân viên hoặc phòng ban.",
+        "Xây dựng lộ trình học tập theo vị trí, cấp bậc hoặc nhóm kỹ năng.",
+        "Theo dõi sự tiến bộ và hiệu quả phát triển năng lực sau đào tạo."
+      ],
+      "tasks": [
+        "Phân tích mô tả công việc và yêu cầu năng lực.",
+        "Thiết kế khung năng lực hoặc ma trận kỹ năng.",
+        "Đề xuất chương trình đào tạo phù hợp với từng nhóm nhân viên.",
+        "Theo dõi kết quả học tập, đánh giá sau đào tạo và cải tiến chương trình."
+      ],
+      "skills": [
+        "Khung năng lực",
+        "Phân tích dữ liệu nhân sự",
+        "Thiết kế lộ trình học tập",
+        "Tư duy hệ thống"
+      ],
+      "degree": [
+        "Đại học nhân sự, quản trị kinh doanh, tâm lý học tổ chức, giáo dục hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm nhân sự tổng hợp, đào tạo hoặc phát triển tổ chức."
+      ],
+      "day": [
+        "Sáng làm việc với quản lý phòng ban để hiểu nhu cầu năng lực.",
+        "Trong ngày phân tích dữ liệu, thiết kế lộ trình học tập hoặc cập nhật khung năng lực.",
+        "Chiều theo dõi hiệu quả chương trình và chuẩn bị báo cáo cho quản lý nhân sự."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm đào tạo, chuyên gia phát triển năng lực hoặc HRBP."
+    },
+    {
+      "key": "chuyen-vien-dao-tao-noi-bo",
+      "title": "Chuyên viên đào tạo nội bộ",
+      "short": "Thiết kế và triển khai chương trình đào tạo do doanh nghiệp tự xây dựng cho nhân viên.",
+      "subtitle": "Quan trọng trong doanh nghiệp bán lẻ, dịch vụ, sản xuất, công nghệ, tài chính và chuỗi vận hành lớn.",
+      "role": "Xây dựng nội dung, tổ chức lớp học, hỗ trợ giảng viên nội bộ và đảm bảo chương trình đào tạo phù hợp với thực tế công việc.",
+      "responsibilities": [
+        "Đảm bảo nhân viên mới và nhân viên hiện hữu được đào tạo đúng quy trình.",
+        "Chuẩn hóa tài liệu đào tạo nội bộ.",
+        "Phối hợp với quản lý để cập nhật nội dung theo thay đổi trong công việc."
+      ],
+      "tasks": [
+        "Thiết kế tài liệu hội nhập, quy trình, kỹ năng hoặc sản phẩm.",
+        "Tổ chức lớp đào tạo trực tiếp hoặc trực tuyến.",
+        "Hỗ trợ giảng viên nội bộ chuẩn bị nội dung và phương pháp giảng dạy.",
+        "Đánh giá mức độ hiểu bài và khả năng áp dụng sau đào tạo."
+      ],
+      "skills": [
+        "Thiết kế nội dung đào tạo",
+        "Thuyết trình",
+        "Điều phối lớp học",
+        "Đánh giá sau đào tạo"
+      ],
+      "degree": [
+        "Đại học nhân sự, quản trị kinh doanh, giáo dục, truyền thông hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm vận hành, dịch vụ khách hàng, bán hàng hoặc đào tạo nhân viên mới."
+      ],
+      "day": [
+        "Sáng rà soát nội dung đào tạo và lịch lớp.",
+        "Trong ngày triển khai lớp, hỗ trợ học viên và giảng viên nội bộ.",
+        "Cuối ngày cập nhật phản hồi, kết quả kiểm tra và đề xuất cải tiến tài liệu."
+      ],
+      "next": "Có thể phát triển lên chuyên viên đào tạo cấp cao, trưởng nhóm đào tạo hoặc chuyên viên phát triển năng lực."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Phân tích nhu cầu đào tạo",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế chương trình học",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp và thuyết trình",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Đo lường hiệu quả đào tạo",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý hệ thống học tập",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "PowerPoint",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Google Forms / Microsoft Forms",
+          "url": ""
+        },
+        {
+          "text": "Canva",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống quản lý học tập LMS",
+          "url": ""
+        },
+        {
+          "text": "Công cụ họp trực tuyến",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ nghiệp vụ nhân sự",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ đào tạo nội bộ",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ thiết kế chương trình học",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ huấn luyện hoặc khai vấn",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh nhân sự",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu nhân sự",
+          "url": ""
+        },
+        {
+          "text": "Thiết kế học liệu số",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng AI trong đào tạo",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Soạn tài liệu đào tạo cơ bản",
+      "Cao",
+      "AI có thể hỗ trợ tạo dàn ý, slide, câu hỏi kiểm tra, tình huống thảo luận và tài liệu học tập ban đầu."
+    ],
+    [
+      "Tổng hợp phản hồi sau đào tạo",
+      "Cao",
+      "AI có thể phân loại phản hồi, tóm tắt ý kiến học viên và phát hiện chủ đề lặp lại trong khảo sát."
+    ],
+    [
+      "Cá nhân hóa lộ trình học tập",
+      "Trung bình – cao",
+      "Hệ thống học tập và AI có thể gợi ý nội dung theo vị trí, năng lực thiếu hụt và lịch sử học tập của nhân viên."
+    ],
+    [
+      "Huấn luyện, tạo động lực và thay đổi hành vi",
+      "Thấp – trung bình",
+      "AI hỗ trợ phản hồi và luyện tập, nhưng việc thay đổi hành vi, tạo niềm tin và dẫn dắt văn hóa học tập vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Biết dùng AI để tăng tốc soạn tài liệu, câu hỏi, tình huống, kịch bản lớp học và nội dung học tập số.",
+      "Chuyển từ tổ chức lớp học sang thiết kế trải nghiệm học tập và đo lường tác động thực tế.",
+      "Hiểu dữ liệu nhân sự để xác định khoảng trống năng lực và ưu tiên chương trình đào tạo.",
+      "Phát triển năng lực đào tạo về AI, kỹ năng số, tư duy phản biện và học tập suốt đời cho nhân viên.",
+      "Nâng cấp kỹ năng tư vấn cho quản lý phòng ban thay vì chỉ nhận yêu cầu đào tạo thụ động.",
+      "Biết quản trị hệ thống học tập, học liệu số và mô hình học kết hợp giữa trực tiếp, trực tuyến và học trong công việc."
+    ]
+  },
+  "forecast": [
+    [
+      "Đào tạo AI và kỹ năng số tăng mạnh",
+      "Nhiều doanh nghiệp sẽ cần L&D xây dựng chương trình giúp nhân viên sử dụng AI an toàn, hiệu quả và phù hợp với quy trình làm việc."
+    ],
+    [
+      "L&D chuyển từ tổ chức lớp học sang phát triển năng lực",
+      "Giá trị của nghề sẽ nằm ở khả năng xác định khoảng trống năng lực, thiết kế lộ trình học và đo lường tác động đến hiệu suất."
+    ],
+    [
+      "Học tập cá nhân hóa trở thành xu hướng",
+      "Hệ thống học tập, dữ liệu nhân sự và AI sẽ giúp nhân viên học theo vai trò, mục tiêu nghề nghiệp và nhu cầu năng lực riêng."
+    ],
+    [
+      "Kỹ năng mềm vẫn quan trọng",
+      "Giao tiếp, lãnh đạo, phục vụ khách hàng, tư duy phản biện, thích nghi và hợp tác vẫn là nhóm kỹ năng khó tự động hóa hoàn toàn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Tuyển dụng – Talent Acquisition",
+      "url": "/nghe-nghiep/tuyen-dung-talent-acquisition",
+      "desc": "Phù hợp người muốn chuyển sang thu hút nhân tài, phỏng vấn, đánh giá ứng viên và xây dựng nguồn ứng viên."
+    },
+    {
+      "title": "HRBP - Đối tác nhân sự chiến lược",
+      "url": "/nghe-nghiep/hrbp",
+      "desc": "Phù hợp người hiểu nhân sự, có khả năng tư vấn cho phòng ban và muốn gắn nhân sự với mục tiêu kinh doanh."
+    },
+    {
+      "title": "Đào tạo doanh nghiệp",
+      "url": "/nghe-nghiep/dao-tao-doanh-nghiep",
+      "desc": "Phù hợp người muốn phát triển thành giảng viên doanh nghiệp, tư vấn đào tạo hoặc thiết kế chương trình cho nhiều tổ chức."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Tập trung nhiều doanh nghiệp dịch vụ, bán lẻ, tài chính, công nghệ, sản xuất, logistics và tập đoàn có nhu cầu đào tạo nhân viên quy mô lớn."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều tập đoàn, ngân hàng, công ty công nghệ, cơ quan, tổ chức giáo dục và doanh nghiệp dịch vụ cần L&D, đào tạo nội bộ và phát triển năng lực."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Mạnh về sản xuất, điện tử, khu công nghiệp và FDI; nhu cầu đào tạo hội nhập, kỹ năng quản lý tuyến đầu, an toàn và năng suất khá lớn."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Nhu cầu đến từ logistics, cảng biển, công nghiệp, sản xuất, thương mại và các doanh nghiệp có lực lượng lao động vận hành lớn."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về sản xuất, logistics, khu công nghiệp và chuỗi cung ứng; phù hợp L&D trong nhà máy, đào tạo vận hành và phát triển quản lý cấp trung."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng khi phải triển khai nhiều lớp cùng lúc, làm việc với nhiều phòng ban và bảo đảm tỷ lệ tham gia học.",
+        "Khó khăn lớn là chứng minh hiệu quả đào tạo, vì kết quả không phải lúc nào cũng thấy ngay sau lớp học.",
+        "Giai đoạn xây dựng chương trình mới, hội nhập nhân viên mới, chuyển đổi hệ thống hoặc đào tạo toàn công ty có thể rất bận."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nhìn chung cân bằng hơn các nghề phải đi công tác hoặc làm ca, nhưng vẫn có thể phải hỗ trợ lớp ngoài giờ hành chính.",
+        "Doanh nghiệp bán lẻ, sản xuất, dịch vụ khách hàng hoặc hệ thống nhiều chi nhánh có thể cần đào tạo cuối tuần hoặc theo ca.",
+        "Khi lên quản lý, áp lực chiến lược, ngân sách và làm việc với lãnh đạo tăng nhưng quyền chủ động cũng cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc nhiều với máy tính, slide, dữ liệu và họp có thể gây mỏi mắt, căng cổ vai gáy.",
+        "Người thường xuyên đứng lớp cần giữ giọng, năng lượng và khả năng tập trung.",
+        "Áp lực từ kỳ vọng thay đổi hành vi nhân viên có thể gây căng thẳng nếu thiếu dữ liệu và sự ủng hộ từ quản lý."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "L&D không chỉ là đặt lịch lớp học hay mời giảng viên.",
+        "Chương trình đào tạo hay nhưng không gắn với vấn đề kinh doanh thì rất khó được lãnh đạo đánh giá cao.",
+        "Người làm L&D giỏi phải biết nói chuyện với cả nhân viên tuyến đầu, quản lý cấp trung và ban lãnh đạo.",
+        "Muốn đi xa cần hiểu hiệu suất, năng lực, văn hóa và chiến lược nhân sự chứ không chỉ kỹ năng thuyết trình."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tổ chức lớp học theo yêu cầu mà không phân tích nguyên nhân vấn đề hiệu suất.",
+    "Đánh giá đào tạo chỉ bằng mức độ hài lòng của học viên, không đo sự thay đổi trong công việc.",
+    "Thiết kế nội dung quá lý thuyết, không gắn với tình huống thực tế của doanh nghiệp.",
+    "Không làm việc đủ sâu với quản lý phòng ban trước và sau đào tạo.",
+    "Không cập nhật công nghệ học tập, học liệu số, dữ liệu nhân sự và AI.",
+    "Không xây dựng thư viện tài liệu, quy trình và dữ liệu đào tạo có thể tái sử dụng."
+  ],
+  "faq": [
+    [
+      "L&D là gì?",
+      "L&D là viết tắt của Learning & Development, thường được hiểu là đào tạo và phát triển trong doanh nghiệp. Đây là mảng phụ trách nâng cao kiến thức, kỹ năng, năng lực và khả năng thích nghi của nhân viên để hỗ trợ hiệu suất và mục tiêu tổ chức."
+    ],
+    [
+      "Nghề L&D có dễ xin việc không?",
+      "Có cơ hội tốt ở doanh nghiệp vừa và lớn, đặc biệt trong bán lẻ, tài chính, công nghệ, sản xuất, dịch vụ, logistics và các công ty có lực lượng nhân sự đông. Tuy nhiên, vị trí tốt thường yêu cầu kinh nghiệm tổ chức đào tạo, thiết kế chương trình, giao tiếp tốt và hiểu hoạt động kinh doanh."
+    ],
+    [
+      "Người trái ngành có làm L&D được không?",
+      "Có thể. Người từng làm giáo dục, truyền thông, vận hành, bán hàng, dịch vụ khách hàng, nhân sự hoặc quản lý đội nhóm đều có thể chuyển sang L&D nếu học thêm nghiệp vụ nhân sự, thiết kế chương trình học và đo lường đào tạo."
+    ],
+    [
+      "L&D có cần giỏi thuyết trình không?",
+      "Có lợi thế, nhưng không phải tất cả công việc L&D đều là đứng lớp. Người làm L&D còn cần phân tích nhu cầu, thiết kế nội dung, quản lý chương trình, làm việc với phòng ban, đo lường hiệu quả và xây dựng hệ thống học tập."
+    ],
+    [
+      "AI có thay thế nghề L&D không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các phần việc như soạn tài liệu, tạo câu hỏi, tóm tắt phản hồi và cá nhân hóa nội dung học. Nhưng L&D vẫn cần con người để hiểu bối cảnh tổ chức, tạo động lực học, huấn luyện, xử lý kháng cự và gắn đào tạo với mục tiêu kinh doanh."
+    ],
+    [
+      "Mất bao lâu để lên trưởng phòng đào tạo?",
+      "Thông thường cần khoảng 6–10 năm nếu có kinh nghiệm thiết kế chương trình, quản lý nhóm, quản lý ngân sách, triển khai đào tạo quy mô lớn và chứng minh được tác động đến năng lực hoặc hiệu suất."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng tốt về quản trị nhân lực, quản trị kinh doanh và phát triển tổ chức.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp người muốn theo nhân sự, quản trị, đào tạo doanh nghiệp và phát triển năng lực trong môi trường kinh doanh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Lao động – Xã hội",
+      "strength": "Có thế mạnh về quản trị nhân lực, lao động, chính sách nhân sự và quan hệ lao động.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Xã hội và Nhân văn",
+      "strength": "Phù hợp người muốn phát triển nền tảng tâm lý học, giáo dục, truyền thông, con người và tổ chức.",
+      "url": ""
+    }
+  ],
+  "conclusion": "L&D – Đào tạo & phát triển là nghề có vai trò ngày càng quan trọng khi doanh nghiệp phải liên tục nâng cấp năng lực nhân viên, thích nghi với AI, chuyển đổi số và cạnh tranh nhân tài. Đây là nghề phù hợp với người thích phát triển con người, có khả năng giao tiếp, thiết kế chương trình và tư duy hệ thống. Để đi xa, người làm L&D cần vượt khỏi vai trò tổ chức lớp học, phát triển năng lực phân tích nhu cầu, thiết kế trải nghiệm học tập, đo lường hiệu quả, quản trị khung năng lực, dữ liệu nhân sự và tư vấn cho lãnh đạo về phát triển năng lực tổ chức."
+}

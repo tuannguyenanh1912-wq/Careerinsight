@@ -1,0 +1,664 @@
+{
+  "context": {
+    "field": "Nhân sự – Hành chính – Pháp lý doanh nghiệp",
+    "fieldUrl": "/linh-vuc/nhan-su-hanh-chinh-phap-ly-doanh-nghiep",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Compliance – Kiểm soát tuân thủ",
+  "lead": "Compliance – Kiểm soát tuân thủ là nghề phù hợp với người cẩn thận, có tư duy pháp lý, thích hệ thống quy trình, kiểm soát rủi ro và muốn làm việc ở vị trí bảo vệ doanh nghiệp khỏi sai phạm, tổn thất và rủi ro pháp lý. Đây là nghề ngày càng quan trọng trong ngân hàng, bảo hiểm, chứng khoán, tài chính, sản xuất, bán lẻ, công nghệ, y tế, giáo dục và các doanh nghiệp có vốn đầu tư nước ngoài. Để đi xa, người làm kiểm soát tuân thủ cần vượt khỏi việc rà soát giấy tờ, phát triển năng lực quản trị rủi ro, kiểm soát nội bộ, pháp luật chuyên ngành, đạo đức kinh doanh, bảo vệ dữ liệu và tư vấn cho lãnh đạo.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Tư duy pháp lý",
+        "ci-good"
+      ],
+      [
+        "Thích quy trình",
+        "ci-good"
+      ],
+      [
+        "Áp lực trách nhiệm cao",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người dễ bỏ qua chi tiết",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic quy định",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Độc lập quan điểm",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Đọc hiểu quy định pháp luật, quy chế nội bộ và chính sách doanh nghiệp một cách hệ thống.",
+      "Biết phát hiện điểm sai lệch, lỗ hổng quy trình và rủi ro trước khi sự cố xảy ra.",
+      "Có khả năng trao đổi thẳng thắn nhưng khéo léo với các phòng ban kinh doanh, vận hành, tài chính, nhân sự và pháp chế.",
+      "Giữ được tính độc lập, bảo mật và chính trực khi xử lý các vấn đề nhạy cảm."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Compliance – Kiểm soát tuân thủ"
+    ],
+    [
+      "Tên quốc tế",
+      "Compliance Officer / Compliance Specialist"
+    ],
+    [
+      "Lĩnh vực",
+      "Nhân sự – hành chính – pháp lý doanh nghiệp"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kiểm soát, pháp lý, quy trình, rủi ro"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "26–45"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, hội sở, chi nhánh, nhà máy, tập đoàn, ngân hàng, doanh nghiệp có vốn đầu tư nước ngoài"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Pháp chế, kiểm toán nội bộ, quản trị rủi ro, nhân sự, tài chính kế toán, công nghệ thông tin, vận hành, kinh doanh, ban lãnh đạo, cơ quan quản lý"
+    ]
+  ],
+  "path": [
+    {
+      "key": "compliance-specialist",
+      "title": "Chuyên viên compliance",
+      "income": "12–22 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề kiểm soát tuân thủ, thường phụ trách rà soát hồ sơ, theo dõi quy định, kiểm tra quy trình, hỗ trợ báo cáo và nhắc nhở các phòng ban thực hiện đúng chính sách.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần hiểu luật, quy định nội bộ, hoạt động doanh nghiệp và cách kiểm tra tuân thủ thực tế thay vì chỉ đối chiếu văn bản một cách máy móc.",
+      "tasks": [
+        "Rà soát hồ sơ, quy trình và biểu mẫu theo quy định nội bộ",
+        "Theo dõi thay đổi pháp luật, chính sách và quy định chuyên ngành",
+        "Hỗ trợ kiểm tra tuân thủ tại phòng ban, chi nhánh hoặc đơn vị kinh doanh",
+        "Lập báo cáo tuân thủ định kỳ và theo dõi việc khắc phục sai phạm"
+      ],
+      "skills": [
+        "Đọc hiểu văn bản pháp luật",
+        "Cẩn thận",
+        "Excel cơ bản",
+        "Giao tiếp nội bộ"
+      ],
+      "next": [
+        "Nắm chắc quy chế nội bộ và quy trình vận hành của doanh nghiệp",
+        "Hiểu các nhóm rủi ro tuân thủ phổ biến trong ngành đang làm",
+        "Biết lập bảng kiểm tra, ghi nhận phát hiện và theo dõi khắc phục",
+        "Rèn kỹ năng trao đổi với phòng ban mà không tạo cảm giác đối đầu"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng",
+        "english": "Cần đọc hiểu chính sách, quy trình, email và tài liệu kiểm soát bằng tiếng Anh; giao tiếp cơ bản là lợi thế.",
+        "skills": "Excel, quản lý hồ sơ, kiểm tra quy trình, bảo mật thông tin, tuân thủ quy định nội bộ tập đoàn.",
+        "discipline": "Yêu cầu cao về tính chính xác, bảo mật, lưu vết hồ sơ và báo cáo đúng hạn."
+      }
+    },
+    {
+      "key": "senior-compliance-specialist",
+      "title": "Chuyên viên compliance cấp cao",
+      "income": "22–40 triệu/tháng",
+      "desc": "Vị trí có kinh nghiệm, phụ trách các mảng tuân thủ phức tạp hơn như phòng chống rửa tiền, bảo vệ dữ liệu, xung đột lợi ích, đạo đức kinh doanh, kiểm soát giao dịch hoặc tuân thủ chuyên ngành.",
+      "insight": "Đây là bước chuyển từ làm theo bảng kiểm sang đánh giá rủi ro. Người làm tốt cần hiểu hoạt động kinh doanh, biết phát hiện lỗ hổng hệ thống và đề xuất biện pháp kiểm soát thực tế.",
+      "tasks": [
+        "Thực hiện kiểm tra tuân thủ theo kế hoạch",
+        "Đánh giá rủi ro tuân thủ trong quy trình, sản phẩm hoặc hoạt động mới",
+        "Soạn thảo, cập nhật chính sách và hướng dẫn tuân thủ",
+        "Đào tạo, nhắc nhở và tư vấn cho các phòng ban về yêu cầu tuân thủ"
+      ],
+      "skills": [
+        "Đánh giá rủi ro",
+        "Soạn chính sách nội bộ",
+        "Phân tích quy trình",
+        "Kỹ năng tư vấn nội bộ"
+      ],
+      "next": [
+        "Hiểu sâu pháp luật chuyên ngành và mô hình kinh doanh của doanh nghiệp",
+        "Có khả năng thiết kế biện pháp kiểm soát phù hợp với thực tế vận hành",
+        "Biết xử lý tình huống vi phạm, khiếu nại hoặc yêu cầu từ cơ quan quản lý",
+        "Bắt đầu rèn kỹ năng hướng dẫn nhân sự mới và quản lý nhóm nhỏ"
+      ],
+      "fdi": {
+        "salary": "35–60 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để đọc chính sách tập đoàn, viết báo cáo và trao đổi với bộ phận khu vực.",
+        "skills": "Quản trị rủi ro tuân thủ, kiểm soát nội bộ, đào tạo tuân thủ, xử lý sự cố, bảo vệ dữ liệu.",
+        "discipline": "Tuân thủ chuẩn mực tập đoàn, báo cáo minh bạch, lưu bằng chứng đầy đủ và xử lý thông tin nhạy cảm cẩn trọng."
+      }
+    },
+    {
+      "key": "compliance-team-leader",
+      "title": "Trưởng nhóm compliance",
+      "income": "35–60 triệu/tháng",
+      "desc": "Quản lý nhóm kiểm soát tuân thủ, phân công kiểm tra, rà soát báo cáo, theo dõi khắc phục sai phạm và phối hợp với các bộ phận liên quan để giảm rủi ro.",
+      "insight": "Trưởng nhóm compliance cần chuyển từ chuyên viên giỏi sang người xây hệ thống kiểm soát. Năng lực quan trọng là ưu tiên rủi ro, phân bổ nguồn lực, hướng dẫn đội nhóm và làm việc với quản lý các phòng ban.",
+      "tasks": [
+        "Lập kế hoạch kiểm tra tuân thủ theo tháng, quý hoặc năm",
+        "Phân công và rà soát kết quả kiểm tra của nhóm",
+        "Theo dõi hành động khắc phục sau kiểm tra",
+        "Báo cáo rủi ro tuân thủ cho trưởng phòng hoặc ban quản lý"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Lập kế hoạch kiểm tra",
+        "Báo cáo rủi ro",
+        "Điều phối liên phòng ban"
+      ],
+      "next": [
+        "Biết xây dựng chương trình kiểm soát tuân thủ theo mức độ rủi ro",
+        "Có khả năng đánh giá hiệu quả kiểm soát và đề xuất cải tiến quy trình",
+        "Rèn kỹ năng xử lý xung đột với phòng kinh doanh hoặc vận hành",
+        "Phát triển tư duy quản trị, báo cáo cho lãnh đạo và bảo vệ quan điểm chuyên môn"
+      ],
+      "fdi": {
+        "salary": "55–90 triệu/tháng",
+        "english": "Cần tiếng Anh tốt để họp, trình bày phát hiện, viết báo cáo và phối hợp với bộ phận kiểm soát khu vực.",
+        "skills": "Quản lý chương trình tuân thủ, kiểm soát nội bộ, điều tra nội bộ cơ bản, quản trị dữ liệu, đào tạo nhân viên.",
+        "discipline": "Áp lực cao về tính độc lập, chất lượng phát hiện, deadline báo cáo và theo dõi khắc phục."
+      }
+    },
+    {
+      "key": "compliance-manager",
+      "title": "Trưởng phòng compliance",
+      "income": "50–100 triệu/tháng",
+      "desc": "Người chịu trách nhiệm chính về hệ thống kiểm soát tuân thủ của doanh nghiệp hoặc một khối nghiệp vụ, bao gồm chính sách, kiểm tra, đào tạo, báo cáo, xử lý vi phạm và làm việc với cơ quan quản lý khi cần.",
+      "insight": "Ở cấp trưởng phòng, compliance không chỉ là kiểm tra đúng sai. Vai trò này phải cân bằng giữa bảo vệ doanh nghiệp, hỗ trợ kinh doanh hợp pháp và xây dựng văn hóa tuân thủ bền vững.",
+      "tasks": [
+        "Xây dựng chương trình kiểm soát tuân thủ toàn doanh nghiệp",
+        "Ban hành và cập nhật chính sách, quy trình, quy định nội bộ",
+        "Quản lý kiểm tra, đào tạo, cảnh báo và xử lý vi phạm",
+        "Báo cáo rủi ro tuân thủ cho ban lãnh đạo hoặc hội đồng quản trị"
+      ],
+      "skills": [
+        "Quản trị tuân thủ",
+        "Lãnh đạo phòng ban",
+        "Tư duy pháp lý và rủi ro",
+        "Làm việc với lãnh đạo cấp cao"
+      ],
+      "next": [
+        "Nắm vững chiến lược quản trị rủi ro và kiểm soát nội bộ",
+        "Có năng lực thiết kế khung tuân thủ phù hợp với mô hình doanh nghiệp",
+        "Biết phối hợp với pháp chế, kiểm toán, quản trị rủi ro và công nghệ thông tin",
+        "Phát triển năng lực quản trị cấp cao, đạo đức kinh doanh và văn hóa doanh nghiệp"
+      ],
+      "fdi": {
+        "salary": "90–180 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, kiểm toán, tư vấn, bộ phận khu vực và lãnh đạo nước ngoài.",
+        "skills": "Quản trị tuân thủ, quản trị rủi ro, kiểm soát nội bộ, bảo vệ dữ liệu, điều tra nội bộ, đào tạo văn hóa tuân thủ.",
+        "discipline": "Chuẩn mực làm việc rất cao, yêu cầu độc lập, bảo mật, báo cáo minh bạch và chịu trách nhiệm trước lãnh đạo."
+      }
+    },
+    {
+      "key": "chief-compliance-officer",
+      "title": "Giám đốc kiểm soát tuân thủ",
+      "income": "100–250+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình kiểm soát tuân thủ, chịu trách nhiệm chiến lược tuân thủ, quản trị rủi ro pháp lý, đạo đức kinh doanh, phòng chống gian lận, báo cáo cấp hội đồng và bảo vệ uy tín doanh nghiệp.",
+      "insight": "Ở cấp giám đốc kiểm soát tuân thủ, năng lực pháp lý chỉ là nền tảng. Điều quan trọng hơn là tư duy quản trị, bản lĩnh độc lập, khả năng cân bằng rủi ro với tăng trưởng và năng lực ảnh hưởng đến văn hóa doanh nghiệp.",
+      "tasks": [
+        "Xây dựng chiến lược tuân thủ và văn hóa đạo đức kinh doanh",
+        "Giám sát các rủi ro tuân thủ trọng yếu của doanh nghiệp",
+        "Làm việc với hội đồng quản trị, ban điều hành, kiểm toán, cơ quan quản lý và đối tác chiến lược",
+        "Chỉ đạo xử lý khủng hoảng tuân thủ, điều tra nội bộ và sự cố nghiêm trọng"
+      ],
+      "skills": [
+        "Chiến lược tuân thủ",
+        "Quản trị rủi ro cấp cao",
+        "Lãnh đạo cấp điều hành",
+        "Bản lĩnh độc lập và đạo đức nghề nghiệp"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc quản trị rủi ro",
+        "Tham gia ban điều hành hoặc hội đồng quản trị",
+        "Tư vấn tuân thủ, quản trị rủi ro hoặc kiểm soát nội bộ cấp cao",
+        "Phát triển năng lực quản trị doanh nghiệp, ESG và quản trị dữ liệu"
+      ],
+      "fdi": {
+        "salary": "180–400+ triệu/tháng tùy quy mô doanh nghiệp và ngành",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành, có thể làm việc với tập đoàn mẹ, hội đồng quản trị, kiểm toán quốc tế và cơ quan quản lý.",
+        "skills": "Chiến lược tuân thủ, quản trị rủi ro doanh nghiệp, kiểm soát nội bộ, phòng chống gian lận, bảo vệ dữ liệu, quản trị đạo đức kinh doanh.",
+        "discipline": "Áp lực rất cao, yêu cầu chính trực, độc lập, bảo mật, khả năng ra quyết định trong tình huống nhạy cảm và trách nhiệm lớn với uy tín doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-kiem-soat-tuan-thu",
+      "title": "Chuyên viên kiểm soát tuân thủ",
+      "short": "Rà soát quy trình, hồ sơ, hoạt động và báo cáo để đảm bảo doanh nghiệp tuân thủ quy định.",
+      "subtitle": "Vị trí phổ biến trong ngân hàng, bảo hiểm, tài chính, sản xuất, bán lẻ và doanh nghiệp có vốn đầu tư nước ngoài.",
+      "role": "Theo dõi việc thực hiện quy định pháp luật, quy chế nội bộ và chính sách doanh nghiệp trong hoạt động hằng ngày.",
+      "responsibilities": [
+        "Đảm bảo hoạt động được thực hiện theo chính sách và quy định liên quan.",
+        "Phát hiện sai lệch, vi phạm hoặc điểm yếu trong quy trình.",
+        "Hỗ trợ các phòng ban hiểu và thực hiện đúng yêu cầu tuân thủ."
+      ],
+      "tasks": [
+        "Kiểm tra hồ sơ, chứng từ và quy trình nghiệp vụ.",
+        "Lập bảng kiểm tra tuân thủ theo từng mảng công việc.",
+        "Ghi nhận phát hiện, đề xuất khắc phục và theo dõi tiến độ xử lý.",
+        "Cập nhật quy định mới và hỗ trợ truyền thông nội bộ."
+      ],
+      "skills": [
+        "Đọc hiểu quy định",
+        "Cẩn thận",
+        "Lập báo cáo",
+        "Giao tiếp nội bộ"
+      ],
+      "degree": [
+        "Đại học luật, kinh tế, tài chính, ngân hàng, kế toán, kiểm toán, quản trị kinh doanh hoặc ngành liên quan.",
+        "Người trái ngành có thể bắt đầu nếu có tư duy quy trình, khả năng đọc hiểu văn bản và kinh nghiệm vận hành doanh nghiệp."
+      ],
+      "day": [
+        "Sáng kiểm tra danh sách hồ sơ, quy trình hoặc báo cáo cần rà soát.",
+        "Trong ngày làm việc với các phòng ban để xác minh thông tin và ghi nhận phát hiện.",
+        "Cuối ngày cập nhật bảng theo dõi, bằng chứng và tình trạng khắc phục."
+      ],
+      "next": "Muốn phát triển cần học sâu pháp luật chuyên ngành, kiểm soát nội bộ, quản trị rủi ro và kỹ năng tư vấn nội bộ."
+    },
+    {
+      "key": "chuyen-vien-quan-tri-tuan-thu",
+      "title": "Chuyên viên quản trị tuân thủ",
+      "short": "Xây dựng chính sách, theo dõi chương trình tuân thủ, đào tạo và hỗ trợ quản trị rủi ro tuân thủ.",
+      "subtitle": "Phù hợp người có tư duy hệ thống, thích xây quy trình và làm việc với nhiều phòng ban.",
+      "role": "Thiết kế, cập nhật và vận hành hệ thống chính sách, quy trình, đào tạo và báo cáo tuân thủ trong doanh nghiệp.",
+      "responsibilities": [
+        "Đảm bảo chính sách tuân thủ được ban hành, cập nhật và truyền thông rõ ràng.",
+        "Theo dõi việc thực hiện chương trình tuân thủ theo kế hoạch.",
+        "Hỗ trợ lãnh đạo đánh giá rủi ro và cải thiện hệ thống kiểm soát."
+      ],
+      "tasks": [
+        "Soạn thảo hoặc cập nhật quy định, quy trình và hướng dẫn tuân thủ.",
+        "Tổ chức đào tạo tuân thủ cho nhân viên.",
+        "Theo dõi cam kết, báo cáo, chứng nhận hoặc xác nhận tuân thủ nội bộ.",
+        "Tổng hợp rủi ro, vi phạm và đề xuất cải tiến quy trình."
+      ],
+      "skills": [
+        "Soạn chính sách",
+        "Quản lý quy trình",
+        "Đào tạo nội bộ",
+        "Phân tích rủi ro"
+      ],
+      "degree": [
+        "Đại học luật, quản trị kinh doanh, nhân sự, tài chính, kiểm toán, quản trị rủi ro hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm xây dựng quy trình, hệ thống quản lý chất lượng hoặc kiểm soát nội bộ."
+      ],
+      "day": [
+        "Sáng rà soát chính sách, quy trình hoặc yêu cầu cập nhật mới.",
+        "Trong ngày trao đổi với các phòng ban, chuẩn bị tài liệu đào tạo hoặc theo dõi chương trình tuân thủ.",
+        "Cuối ngày tổng hợp dữ liệu, báo cáo rủi ro và danh sách việc cần cải tiến."
+      ],
+      "next": "Có thể phát triển lên chuyên viên compliance cấp cao, trưởng nhóm compliance hoặc chuyển sang quản trị rủi ro."
+    },
+    {
+      "key": "chuyen-vien-kiem-soat-noi-bo",
+      "title": "Chuyên viên kiểm soát nội bộ",
+      "short": "Kiểm tra quy trình, quyền hạn, phân tách nhiệm vụ và điểm kiểm soát để giảm sai sót, gian lận và thất thoát.",
+      "subtitle": "Gần với compliance nhưng thiên về hiệu quả kiểm soát trong vận hành và tài chính.",
+      "role": "Đánh giá hệ thống kiểm soát nội bộ, phát hiện lỗ hổng quy trình và đề xuất biện pháp giảm rủi ro trong hoạt động doanh nghiệp.",
+      "responsibilities": [
+        "Đảm bảo quy trình có điểm kiểm soát phù hợp.",
+        "Phát hiện lỗ hổng có thể dẫn đến sai sót, thất thoát hoặc gian lận.",
+        "Theo dõi việc khắc phục sau kiểm tra."
+      ],
+      "tasks": [
+        "Rà soát quy trình mua hàng, bán hàng, tài chính, kho, nhân sự hoặc vận hành.",
+        "Kiểm tra phân quyền, phê duyệt, chứng từ và lưu vết dữ liệu.",
+        "Phỏng vấn phòng ban để hiểu quy trình thực tế.",
+        "Lập báo cáo phát hiện và kiến nghị cải tiến kiểm soát."
+      ],
+      "skills": [
+        "Kiểm soát nội bộ",
+        "Phân tích quy trình",
+        "Excel",
+        "Tư duy rủi ro"
+      ],
+      "degree": [
+        "Đại học kế toán, kiểm toán, tài chính, quản trị kinh doanh, luật hoặc hệ thống thông tin quản lý.",
+        "Ưu tiên người từng làm kiểm toán, kế toán, vận hành, quản lý chất lượng hoặc quản trị rủi ro."
+      ],
+      "day": [
+        "Sáng chuẩn bị bảng kiểm tra, dữ liệu và hồ sơ cần đối chiếu.",
+        "Trong ngày phỏng vấn phòng ban, kiểm tra chứng từ, đối chiếu số liệu và ghi nhận phát hiện.",
+        "Cuối ngày tổng hợp bằng chứng, đánh giá mức độ rủi ro và cập nhật báo cáo."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm compliance, kiểm toán nội bộ, quản trị rủi ro hoặc trưởng phòng kiểm soát nội bộ."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Đọc hiểu pháp luật và quy định nội bộ",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Đánh giá rủi ro tuân thủ",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm soát nội bộ",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Viết báo cáo và lưu bằng chứng",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp và tư vấn nội bộ",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Google Sheets",
+          "url": ""
+        },
+        {
+          "text": "Microsoft SharePoint",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý quy trình",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản trị rủi ro và tuân thủ",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ kiểm toán nội bộ",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản trị rủi ro",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ phòng chống rửa tiền",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ bảo vệ dữ liệu cá nhân",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh pháp lý và kinh doanh",
+          "url": ""
+        },
+        {
+          "text": "Hiểu pháp luật lao động, doanh nghiệp, thuế, ngân hàng hoặc bảo vệ dữ liệu",
+          "url": ""
+        },
+        {
+          "text": "Tư duy điều tra nội bộ và xử lý vi phạm",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Theo dõi văn bản và tóm tắt quy định",
+      "Cao",
+      "AI có thể hỗ trợ đọc, tóm tắt, so sánh và cảnh báo thay đổi văn bản nhanh hơn, nhưng vẫn cần người kiểm tra tính áp dụng trong bối cảnh doanh nghiệp."
+    ],
+    [
+      "Kiểm tra hồ sơ theo bảng kiểm",
+      "Trung bình – cao",
+      "Các phần việc lặp lại như rà soát biểu mẫu, thiếu chứng từ, sai định dạng hoặc dữ liệu bất thường có thể được tự động hóa một phần."
+    ],
+    [
+      "Soạn chính sách và tài liệu đào tạo",
+      "Trung bình",
+      "AI hỗ trợ tạo bản nháp, câu hỏi đào tạo và tài liệu truyền thông, nhưng nội dung cuối cùng cần người có chuyên môn phê duyệt."
+    ],
+    [
+      "Đánh giá rủi ro, xử lý vi phạm và tư vấn lãnh đạo",
+      "Thấp – trung bình",
+      "AI hỗ trợ dữ liệu và gợi ý, nhưng đánh giá rủi ro, xử lý tình huống nhạy cảm và quyết định tuân thủ vẫn cần con người chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để theo dõi văn bản, tóm tắt quy định, kiểm tra hồ sơ và tạo báo cáo nhưng không phụ thuộc hoàn toàn vào AI.",
+      "Nâng cấp từ rà soát giấy tờ sang đánh giá rủi ro, thiết kế kiểm soát và tư vấn cho phòng ban.",
+      "Hiểu sâu ngành đang làm như ngân hàng, bảo hiểm, chứng khoán, thương mại điện tử, sản xuất, dược phẩm hoặc giáo dục.",
+      "Phát triển kỹ năng phân tích dữ liệu, kiểm tra bất thường và báo cáo bằng số liệu.",
+      "Rèn bản lĩnh nghề nghiệp, khả năng bảo mật, đạo đức và giao tiếp với lãnh đạo trong tình huống nhạy cảm."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu tuân thủ tăng cùng mức độ quản lý pháp luật",
+      "Doanh nghiệp ngày càng phải chú ý đến dữ liệu cá nhân, phòng chống rửa tiền, lao động, thuế, môi trường, an toàn, cạnh tranh, bảo vệ người tiêu dùng và quản trị nội bộ."
+    ],
+    [
+      "Compliance mở rộng ngoài ngân hàng",
+      "Trước đây compliance thường mạnh trong ngân hàng, bảo hiểm và chứng khoán; hiện nay vai trò này mở rộng sang công nghệ, thương mại điện tử, bán lẻ, sản xuất, y tế, giáo dục và doanh nghiệp có vốn đầu tư nước ngoài."
+    ],
+    [
+      "Kiểm soát bằng dữ liệu trở thành lợi thế",
+      "Người biết dùng dữ liệu, hệ thống quy trình, phần mềm quản trị rủi ro và báo cáo trực quan sẽ có lợi thế hơn người chỉ kiểm tra hồ sơ thủ công."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Pháp chế doanh nghiệp",
+      "url": "/nghe-nghiep/phap-che-doanh-nghiep",
+      "desc": "Phù hợp người muốn đi sâu hơn vào hợp đồng, tư vấn pháp lý, tranh chấp, pháp luật doanh nghiệp và hỗ trợ quyết định kinh doanh."
+    },
+    {
+      "title": "Kiểm toán",
+      "url": "/nghe-nghiep/kiem-toan",
+      "desc": "Gần với kiểm soát tuân thủ ở kỹ năng kiểm tra, thu thập bằng chứng, đánh giá rủi ro và lập báo cáo phát hiện."
+    },
+    {
+      "title": "Ngân hàng thương mại",
+      "url": "/nghe-nghiep/ngan-hang-thuong-mai",
+      "desc": "Hướng phù hợp nếu muốn làm trong môi trường có yêu cầu tuân thủ cao như tín dụng, phòng chống rửa tiền, vận hành, rủi ro và kiểm soát nội bộ."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Sau sắp xếp đơn vị hành chính, TP.HCM mở rộng tiếp tục là trung tâm doanh nghiệp, tài chính, ngân hàng, công nghệ, bán lẻ, logistics và doanh nghiệp có vốn đầu tư nước ngoài; nhu cầu compliance, pháp chế và kiểm soát nội bộ rất lớn."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung hội sở ngân hàng, bảo hiểm, chứng khoán, tập đoàn, doanh nghiệp nhà nước, cơ quan quản lý và công ty tư vấn; nhu cầu kiểm soát tuân thủ ổn định."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Sau sáp nhập, Đà Nẵng mới có vai trò trung tâm vùng miền Trung, phát triển dịch vụ, công nghệ, du lịch, logistics và doanh nghiệp quy mô lớn hơn; nhu cầu pháp lý, tuân thủ và kiểm soát nội bộ tăng."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Sau sáp nhập, Cần Thơ mới là trung tâm vùng Tây Nam Bộ, có nhu cầu compliance trong ngân hàng, thương mại, nông nghiệp, logistics, giáo dục, y tế và doanh nghiệp dịch vụ."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Đồng Nai mới có nhiều khu công nghiệp, sản xuất, logistics và doanh nghiệp có vốn đầu tư nước ngoài; nhu cầu kiểm soát tuân thủ về lao động, an toàn, môi trường, dữ liệu và quy trình nội bộ khá lớn."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ trách nhiệm phát hiện sai phạm, cảnh báo rủi ro và bảo vệ doanh nghiệp trước hậu quả pháp lý hoặc tài chính.",
+        "Công việc có thể căng thẳng khi phải nhắc nhở, kiểm tra hoặc yêu cầu phòng ban khác sửa sai.",
+        "Các giai đoạn thanh tra, kiểm toán, kiểm tra nội bộ, sự cố vi phạm hoặc thay đổi quy định thường áp lực cao."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Phần lớn công việc diễn ra trong môi trường văn phòng nên ổn định hơn các nghề phải di chuyển nhiều.",
+        "Tuy nhiên, khi có sự cố tuân thủ, kiểm tra của cơ quan quản lý hoặc dự án cập nhật chính sách lớn, người làm compliance có thể phải làm thêm giờ.",
+        "Cấp quản lý có quyền chủ động cao hơn nhưng chịu trách nhiệm nặng hơn về rủi ro và uy tín doanh nghiệp."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi nhiều, đọc tài liệu dài và xử lý hồ sơ chi tiết dễ gây mỏi mắt, đau cổ, căng thẳng tinh thần.",
+        "Áp lực từ các vấn đề nhạy cảm như vi phạm, gian lận, khiếu nại hoặc xung đột lợi ích có thể gây stress.",
+        "Cần giữ ranh giới công việc, bảo mật thông tin và có phương pháp quản lý áp lực khi phải xử lý tình huống khó."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Compliance không phải nghề chỉ nói “không”; người giỏi phải biết giúp doanh nghiệp làm đúng mà vẫn vận hành hiệu quả.",
+        "Người quá cứng nhắc sẽ khó được các phòng ban hợp tác, nhưng người quá dễ dãi lại làm mất giá trị kiểm soát.",
+        "Muốn lên cao phải có bản lĩnh độc lập, vì nhiều quyết định tuân thủ có thể không được lòng bộ phận kinh doanh hoặc vận hành."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ đọc quy định mà không hiểu hoạt động kinh doanh thực tế.",
+    "Quá cứng nhắc khi làm việc với phòng ban khác, khiến tuân thủ bị xem là rào cản.",
+    "Không lưu bằng chứng, hồ sơ kiểm tra và lịch sử xử lý rõ ràng.",
+    "Không cập nhật pháp luật, quy định chuyên ngành và chính sách nội bộ mới.",
+    "Chỉ kiểm tra lỗi nhỏ mà không đánh giá rủi ro hệ thống, nguyên nhân gốc và biện pháp phòng ngừa."
+  ],
+  "faq": [
+    [
+      "Compliance là gì?",
+      "Compliance là kiểm soát tuân thủ, tức là đảm bảo doanh nghiệp và nhân viên thực hiện đúng pháp luật, quy định chuyên ngành, quy chế nội bộ, chuẩn mực đạo đức và cam kết với đối tác hoặc cơ quan quản lý."
+    ],
+    [
+      "Nghề compliance có dễ xin việc không?",
+      "Có, đặc biệt trong ngân hàng, bảo hiểm, chứng khoán, tài chính, sản xuất, bán lẻ, công nghệ, y tế, giáo dục và doanh nghiệp có vốn đầu tư nước ngoài. Tuy nhiên, vị trí tốt thường yêu cầu hiểu luật, quy trình, kiểm soát nội bộ và có khả năng giao tiếp với nhiều phòng ban."
+    ],
+    [
+      "Học luật có làm compliance được không?",
+      "Có. Người học luật có lợi thế về đọc hiểu quy định và tư duy pháp lý. Tuy nhiên, cần học thêm về vận hành doanh nghiệp, kiểm soát nội bộ, quản trị rủi ro, tài chính cơ bản và kỹ năng làm việc với phòng ban kinh doanh."
+    ],
+    [
+      "Compliance khác pháp chế doanh nghiệp như thế nào?",
+      "Pháp chế doanh nghiệp thường tập trung vào tư vấn pháp lý, hợp đồng, tranh chấp và pháp luật doanh nghiệp. Compliance tập trung hơn vào hệ thống quy trình, kiểm soát rủi ro, tuân thủ nội bộ, phát hiện sai phạm và phòng ngừa vi phạm trong vận hành."
+    ],
+    [
+      "AI có thay thế nghề compliance không?",
+      "AI sẽ hỗ trợ mạnh việc theo dõi văn bản, tóm tắt quy định, rà soát hồ sơ và lập báo cáo mẫu. Nhưng đánh giá rủi ro, xử lý vi phạm, tư vấn lãnh đạo và ra quyết định trong tình huống nhạy cảm vẫn cần con người."
+    ],
+    [
+      "Người mới nên học gì để theo nghề compliance?",
+      "Nên học pháp luật doanh nghiệp, lao động, bảo vệ dữ liệu cá nhân, kiểm soát nội bộ, quản trị rủi ro, Excel, kỹ năng viết báo cáo, giao tiếp nội bộ và hiểu ngành mình muốn làm như ngân hàng, bảo hiểm, sản xuất hoặc công nghệ."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Luật TP.HCM",
+      "strength": "Mạnh về luật kinh tế, pháp luật doanh nghiệp, pháp chế và nền tảng tư duy pháp lý.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Luật Hà Nội",
+      "strength": "Có nền tảng đào tạo luật vững, phù hợp người muốn đi theo pháp chế, tuân thủ và quản trị pháp lý doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp người muốn kết hợp kinh tế, tài chính, quản trị, luật kinh doanh, kiểm soát nội bộ và quản trị rủi ro.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về kinh tế, quản trị kinh doanh, tài chính, ngân hàng, kiểm toán và quản trị rủi ro.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Compliance – Kiểm soát tuân thủ là nghề có triển vọng tốt trong bối cảnh doanh nghiệp Việt Nam ngày càng chịu nhiều yêu cầu về pháp luật, dữ liệu, kiểm soát nội bộ, đạo đức kinh doanh và quản trị rủi ro. Đây là nghề phù hợp với người cẩn thận, có tư duy pháp lý, thích quy trình và có bản lĩnh độc lập. Để đi xa, người làm compliance cần vượt khỏi việc rà soát hồ sơ, nâng cấp lên năng lực đánh giá rủi ro, thiết kế kiểm soát, đào tạo nội bộ, xử lý vi phạm, tư vấn lãnh đạo và xây dựng văn hóa tuân thủ."
+}

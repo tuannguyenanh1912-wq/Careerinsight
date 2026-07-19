@@ -1,0 +1,754 @@
+{
+  "context": {
+    "field": "Marketing – Kinh tế số",
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Performance Marketing (Tiếp thị hiệu suất)",
+  "lead": "Performance Marketing là nghề phù hợp với người thích số liệu, tốc độ, thử nghiệm liên tục và chịu trách nhiệm trực tiếp với kết quả quảng cáo như khách hàng tiềm năng, đơn hàng, doanh thu, chi phí chuyển đổi và lợi nhuận. Đây là nghề có nhu cầu cao trong thương mại điện tử, bán lẻ, giáo dục, tài chính, bất động sản, ứng dụng số, du lịch, dịch vụ và doanh nghiệp tăng trưởng nhanh. Tuy nhiên, để đi xa, người làm Performance Marketing cần vượt khỏi việc chỉ bấm chạy quảng cáo, phát triển năng lực phân tích dữ liệu, đo lường chuyển đổi, tối ưu phễu, hiểu sản phẩm, phối hợp nội dung – thiết kế – bán hàng và sử dụng AI một cách có kiểm soát.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "8/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích số liệu",
+        "ci-good"
+      ],
+      [
+        "Thích thử nghiệm",
+        "ci-good"
+      ],
+      [
+        "Chịu áp lực KPI",
+        "ci-good"
+      ],
+      [
+        "Ngân sách biến động nhanh",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại thay đổi",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình"
+      ],
+      [
+        "Logic số liệu",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Không chỉ biết chạy quảng cáo mà hiểu toàn bộ phễu từ tiếp cận, nhấp chuột, chuyển đổi đến doanh thu.",
+      "Biết đọc số liệu quảng cáo, dữ liệu website, dữ liệu bán hàng và dữ liệu khách hàng để ra quyết định.",
+      "Có khả năng thử nghiệm mẫu quảng cáo, nội dung, đối tượng, landing page và ưu đãi một cách có hệ thống.",
+      "Chịu được áp lực ngân sách, KPI, biến động thuật toán và yêu cầu tăng trưởng liên tục.",
+      "Biết phối hợp với nội dung, thiết kế, bán hàng, sản phẩm, dữ liệu và tài chính để tối ưu hiệu quả thực tế."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Performance Marketing"
+    ],
+    [
+      "Tên quốc tế",
+      "Performance Marketing Specialist"
+    ],
+    [
+      "Lĩnh vực",
+      "Marketing – truyền thông – kinh tế số"
+    ],
+    [
+      "Nhóm tính chất",
+      "Quảng cáo số, dữ liệu, tăng trưởng, tối ưu chuyển đổi"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "23–40"
+    ],
+    [
+      "Môi trường",
+      "Công ty thương mại điện tử, bán lẻ, agency, startup, doanh nghiệp dịch vụ, tài chính, giáo dục, ứng dụng số"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật nền tảng/công nghệ",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Nội dung, thiết kế, dữ liệu, bán hàng, thương mại điện tử, sản phẩm, tài chính, chăm sóc khách hàng, đại diện nền tảng quảng cáo và đối tác đo lường"
+    ]
+  ],
+  "path": [
+    {
+      "key": "performance-specialist",
+      "title": "Chuyên viên Performance",
+      "income": "12–25 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề Performance Marketing, thường phụ trách thiết lập chiến dịch, theo dõi ngân sách, tối ưu chỉ số quảng cáo và báo cáo hiệu quả theo kênh.",
+      "insight": "Đây là giai đoạn xây nền. Người mới không nên chỉ học cách tạo chiến dịch mà cần hiểu mục tiêu kinh doanh, phễu chuyển đổi, đo lường dữ liệu và mối liên hệ giữa quảng cáo, nội dung, landing page và bán hàng.",
+      "tasks": [
+        "Thiết lập chiến dịch quảng cáo trên các nền tảng chính",
+        "Theo dõi ngân sách, chi phí, lượt nhấp, chuyển đổi và doanh thu",
+        "Kiểm tra mẫu quảng cáo, nhóm đối tượng và trang đích",
+        "Lập báo cáo hiệu quả chiến dịch hằng ngày hoặc hằng tuần",
+        "Phối hợp với nội dung và thiết kế để chuẩn bị tài sản quảng cáo"
+      ],
+      "skills": [
+        "Meta Ads",
+        "Google Ads",
+        "Đọc chỉ số quảng cáo",
+        "Excel hoặc Google Sheets",
+        "Tư duy phễu chuyển đổi"
+      ],
+      "next": [
+        "Nắm chắc cách đo lường chuyển đổi và gắn thẻ dữ liệu cơ bản",
+        "Hiểu các chỉ số như chi phí mỗi kết quả, tỷ lệ chuyển đổi, giá trị đơn hàng, doanh thu trên chi phí quảng cáo và lợi nhuận",
+        "Biết thử nghiệm mẫu quảng cáo, thông điệp, đối tượng và ngân sách có kiểm soát",
+        "Đọc được dữ liệu website, dữ liệu bán hàng và phản hồi từ đội kinh doanh",
+        "Rèn thói quen báo cáo rõ giả định, kết quả, nguyên nhân và hành động tiếp theo"
+      ],
+      "fdi": {
+        "salary": "20–40 triệu/tháng",
+        "english": "Đọc hiểu tài liệu nền tảng quảng cáo, báo cáo chiến dịch, email và thuật ngữ marketing bằng tiếng Anh là lợi thế lớn.",
+        "skills": "Meta Ads, Google Ads, Google Analytics 4, Google Tag Manager, Excel/Sheets, tư duy đo lường và báo cáo.",
+        "discipline": "Yêu cầu cao về kiểm soát ngân sách, bảo mật tài khoản quảng cáo, đúng quy trình phê duyệt nội dung và báo cáo minh bạch."
+      }
+    },
+    {
+      "key": "senior-performance-specialist",
+      "title": "Chuyên viên cấp cao",
+      "income": "25–50 triệu/tháng",
+      "desc": "Vị trí có khả năng quản lý ngân sách lớn hơn, tối ưu đa kênh, phân tích sâu nguyên nhân tăng giảm hiệu quả và đề xuất chiến lược tăng trưởng theo từng giai đoạn.",
+      "insight": "Đây là bước chuyển từ người vận hành quảng cáo sang người tối ưu tăng trưởng. Chuyên viên cấp cao cần hiểu dữ liệu, hành vi khách hàng, biên lợi nhuận, chất lượng khách hàng tiềm năng và hiệu quả sau chuyển đổi.",
+      "tasks": [
+        "Quản lý ngân sách quảng cáo theo kênh và theo mục tiêu",
+        "Phân tích hiệu quả chiến dịch theo phễu chuyển đổi",
+        "Tối ưu mẫu quảng cáo, trang đích, tệp khách hàng và chiến lược đặt giá thầu",
+        "Phối hợp với bán hàng hoặc thương mại điện tử để đánh giá chất lượng chuyển đổi",
+        "Đề xuất kế hoạch thử nghiệm và mở rộng ngân sách"
+      ],
+      "skills": [
+        "Tối ưu đa kênh",
+        "Phân tích dữ liệu marketing",
+        "Đo lường chuyển đổi",
+        "Thử nghiệm quảng cáo",
+        "Quản lý ngân sách"
+      ],
+      "next": [
+        "Biết thiết kế kế hoạch thử nghiệm theo giả thuyết rõ ràng",
+        "Hiểu sâu mối liên hệ giữa quảng cáo, sản phẩm, giá, ưu đãi, nội dung và bán hàng",
+        "Có khả năng hướng dẫn chuyên viên mới và kiểm tra lỗi vận hành quảng cáo",
+        "Biết đánh giá hiệu quả theo lợi nhuận thay vì chỉ theo lượt nhấp hoặc đơn hàng",
+        "Rèn kỹ năng trình bày số liệu với quản lý và đề xuất quyết định ngân sách"
+      ],
+      "fdi": {
+        "salary": "45–90 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên sâu, trao đổi với nhóm khu vực hoặc đối tác nền tảng bằng tiếng Anh.",
+        "skills": "Phân tích đa kênh, Google Analytics 4, đo lường sự kiện, quản lý nguồn dữ liệu khách hàng, thử nghiệm A/B và báo cáo hiệu quả.",
+        "discipline": "Áp lực cao về hiệu quả ngân sách, tính chính xác dữ liệu, tuân thủ chính sách quảng cáo và khả năng giải trình kết quả."
+      }
+    },
+    {
+      "key": "ads-team-leader",
+      "title": "Trưởng nhóm quảng cáo",
+      "income": "45–80 triệu/tháng",
+      "desc": "Quản lý nhóm chạy quảng cáo, phân bổ ngân sách, kiểm soát chiến dịch, chuẩn hóa báo cáo và phối hợp với các bộ phận để đạt mục tiêu tăng trưởng.",
+      "insight": "Trưởng nhóm quảng cáo cần chuyển từ tối ưu tài khoản cá nhân sang xây năng lực vận hành cho cả nhóm. Vai trò này đòi hỏi kỹ năng quản lý người, quản lý ngân sách, kiểm soát rủi ro và ưu tiên mục tiêu kinh doanh.",
+      "tasks": [
+        "Phân bổ ngân sách quảng cáo theo kênh, sản phẩm hoặc chiến dịch",
+        "Kiểm soát chất lượng vận hành quảng cáo của nhóm",
+        "Xây dựng chuẩn báo cáo và quy trình tối ưu",
+        "Làm việc với nội dung, thiết kế, bán hàng, sản phẩm và dữ liệu",
+        "Đào tạo thành viên về tư duy đo lường, thử nghiệm và tối ưu"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Chiến lược quảng cáo đa kênh",
+        "Kiểm soát ngân sách",
+        "Phân tích phễu chuyển đổi",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Biết xây dựng quy trình vận hành quảng cáo có kiểm soát",
+        "Có khả năng quản lý ngân sách lớn và nhiều mục tiêu cùng lúc",
+        "Hiểu chất lượng khách hàng sau quảng cáo, tỷ lệ chốt, tỷ lệ hoàn hàng, giá trị vòng đời khách hàng",
+        "Rèn kỹ năng quản lý hiệu suất và phát triển năng lực đội nhóm",
+        "Biết kết nối chiến dịch quảng cáo với mục tiêu doanh thu và lợi nhuận"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, đọc báo cáo nền tảng và trao đổi với nhóm marketing khu vực.",
+        "skills": "Quản lý đội performance, phân bổ ngân sách đa kênh, phân tích hiệu quả kinh doanh, kiểm soát dữ liệu và quản lý tài khoản quảng cáo.",
+        "discipline": "Yêu cầu chuẩn hóa cao, chịu trách nhiệm với ngân sách, chính sách quảng cáo, chất lượng báo cáo và tiến độ của nhóm."
+      }
+    },
+    {
+      "key": "performance-manager",
+      "title": "Trưởng phòng Performance",
+      "income": "70–150 triệu/tháng",
+      "desc": "Vai trò quản lý cấp phòng, chịu trách nhiệm chiến lược performance marketing, ngân sách quảng cáo, hệ thống đo lường, đội ngũ vận hành và hiệu quả tăng trưởng theo mục tiêu kinh doanh.",
+      "insight": "Ở cấp trưởng phòng, người làm Performance không chỉ tối ưu quảng cáo mà phải quản trị toàn bộ hệ thống tăng trưởng trả phí. Vai trò này cần hiểu tài chính marketing, dữ liệu khách hàng, thương hiệu, sản phẩm, bán hàng và lợi nhuận.",
+      "tasks": [
+        "Xây dựng chiến lược performance marketing theo quý hoặc năm",
+        "Quản lý ngân sách quảng cáo lớn trên nhiều kênh",
+        "Thiết kế hệ thống đo lường, báo cáo và phân bổ ngân sách",
+        "Phối hợp với lãnh đạo, bán hàng, sản phẩm, dữ liệu và tài chính",
+        "Tối ưu hiệu quả tăng trưởng theo doanh thu, lợi nhuận và chất lượng khách hàng"
+      ],
+      "skills": [
+        "Chiến lược tăng trưởng trả phí",
+        "Quản lý ngân sách marketing",
+        "Phân tích dữ liệu kinh doanh",
+        "Quản lý con người",
+        "Quản trị rủi ro quảng cáo"
+      ],
+      "next": [
+        "Hiểu mô hình doanh thu, biên lợi nhuận, giá trị vòng đời khách hàng và chi phí thu hút khách hàng",
+        "Biết thiết kế chiến lược tăng trưởng theo từng giai đoạn kinh doanh",
+        "Có khả năng làm việc trực tiếp với lãnh đạo cấp cao và bảo vệ quyết định ngân sách",
+        "Phát triển năng lực quản trị nhiều nhóm như quảng cáo, dữ liệu, nội dung, chuyển đổi và tăng trưởng",
+        "Xây dựng hệ thống đo lường giúp doanh nghiệp ra quyết định dựa trên dữ liệu"
+      ],
+      "fdi": {
+        "salary": "120–250 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để trình bày kế hoạch tăng trưởng, báo cáo ngân sách và làm việc với lãnh đạo hoặc nhóm khu vực.",
+        "skills": "Chiến lược performance, quản lý ngân sách, dữ liệu khách hàng, phân tích lợi nhuận, quản lý đội nhóm và đo lường đa kênh.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm với ngân sách lớn, hiệu quả kinh doanh, tuân thủ chính sách nền tảng và bảo mật dữ liệu."
+      }
+    },
+    {
+      "key": "growth-director",
+      "title": "Giám đốc tăng trưởng",
+      "income": "150–500+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình performance, chịu trách nhiệm chiến lược tăng trưởng tổng thể, bao gồm thu hút khách hàng, chuyển đổi, giữ chân, doanh thu, dữ liệu, sản phẩm, marketing và hiệu quả đầu tư tăng trưởng.",
+      "insight": "Ở cấp giám đốc tăng trưởng, quảng cáo chỉ là một phần của hệ thống tăng trưởng. Điều quan trọng hơn là năng lực nhìn toàn bộ mô hình kinh doanh, phối hợp sản phẩm – dữ liệu – marketing – bán hàng, tối ưu lợi nhuận và xây năng lực tăng trưởng bền vững.",
+      "tasks": [
+        "Xây dựng chiến lược tăng trưởng toàn doanh nghiệp",
+        "Quản lý ngân sách tăng trưởng và hiệu quả đầu tư marketing",
+        "Kết nối quảng cáo, sản phẩm, dữ liệu, bán hàng, giữ chân khách hàng và thương hiệu",
+        "Làm việc với ban lãnh đạo để xác định ưu tiên tăng trưởng",
+        "Định hướng ứng dụng AI, tự động hóa và dữ liệu khách hàng trong tăng trưởng"
+      ],
+      "skills": [
+        "Chiến lược tăng trưởng",
+        "Lãnh đạo cấp cao",
+        "Tài chính marketing",
+        "Dữ liệu khách hàng",
+        "Quản trị thay đổi"
+      ],
+      "next": [
+        "Mở rộng phạm vi lãnh đạo từ performance sang chiến lược tăng trưởng toàn doanh nghiệp",
+        "Xây dựng hệ thống tăng trưởng kết hợp quảng cáo, sản phẩm, dữ liệu, thương hiệu, bán hàng và chăm sóc khách hàng",
+        "Phát triển năng lực quản trị ngân sách lớn, rủi ro nền tảng, dữ liệu khách hàng và hiệu quả đầu tư tăng trưởng",
+        "Tham gia hoạch định chiến lược doanh thu, thị trường, sản phẩm và trải nghiệm khách hàng",
+        "Phát triển năng lực điều hành cấp cao để tạo ảnh hưởng ở ban lãnh đạo hoặc hội đồng tư vấn chiến lược"
+      ],
+      "fdi": {
+        "salary": "250–800+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành, có thể trình bày chiến lược tăng trưởng với tập đoàn, nhà đầu tư và lãnh đạo quốc tế.",
+        "skills": "Chiến lược tăng trưởng, quản trị ngân sách, dữ liệu khách hàng, AI ứng dụng, lãnh đạo tổ chức, tài chính marketing và quản trị rủi ro.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, tốc độ ra quyết định, trách nhiệm với doanh thu, lợi nhuận, dữ liệu và tăng trưởng bền vững."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-quang-cao-facebook",
+      "title": "Chuyên viên quảng cáo Facebook",
+      "short": "Vận hành quảng cáo trên Facebook, Instagram và hệ sinh thái Meta để tạo khách hàng tiềm năng, đơn hàng hoặc doanh thu.",
+      "subtitle": "Vị trí phổ biến trong thương mại điện tử, bán lẻ, giáo dục, bất động sản, dịch vụ và bán hàng trực tuyến.",
+      "role": "Thiết lập, theo dõi và tối ưu chiến dịch quảng cáo trên Meta, phối hợp với nội dung, thiết kế và bán hàng để cải thiện hiệu quả chuyển đổi.",
+      "responsibilities": [
+        "Đảm bảo chiến dịch chạy đúng mục tiêu, đúng ngân sách và đúng chính sách quảng cáo.",
+        "Theo dõi chi phí, chuyển đổi, chất lượng khách hàng tiềm năng và doanh thu.",
+        "Thử nghiệm mẫu quảng cáo, nội dung, hình ảnh, video, đối tượng và trang đích."
+      ],
+      "tasks": [
+        "Thiết lập chiến dịch trong Meta Ads Manager.",
+        "Theo dõi ngân sách, chi phí mỗi kết quả, tỷ lệ nhấp và tỷ lệ chuyển đổi.",
+        "Phối hợp sản xuất nội dung, hình ảnh và video quảng cáo.",
+        "Kiểm tra Pixel, sự kiện chuyển đổi và dữ liệu khách hàng.",
+        "Báo cáo hiệu quả theo ngày, tuần hoặc chiến dịch."
+      ],
+      "skills": [
+        "Meta Ads",
+        "Đọc chỉ số quảng cáo",
+        "Tư duy nội dung quảng cáo",
+        "Đo lường chuyển đổi"
+      ],
+      "degree": [
+        "Marketing, truyền thông, thương mại điện tử, quản trị kinh doanh, kinh tế hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có kinh nghiệm chạy quảng cáo thực tế, hiểu sản phẩm và biết đọc dữ liệu."
+      ],
+      "day": [
+        "Sáng kiểm tra chi phí, chuyển đổi, trạng thái chiến dịch và các cảnh báo tài khoản.",
+        "Trong ngày điều chỉnh ngân sách, kiểm tra mẫu quảng cáo, trao đổi với nội dung và bán hàng.",
+        "Cuối ngày tổng hợp kết quả, ghi nhận giả thuyết tối ưu và chuẩn bị thử nghiệm mới."
+      ],
+      "next": "Muốn đi xa cần học thêm đo lường dữ liệu, Google Ads, phễu chuyển đổi, phân tích lợi nhuận và quản lý ngân sách đa kênh."
+    },
+    {
+      "key": "chuyen-vien-google-ads",
+      "title": "Chuyên viên Google Ads",
+      "short": "Vận hành quảng cáo tìm kiếm, hiển thị, video, mua sắm và các chiến dịch tự động hóa trong hệ sinh thái Google.",
+      "subtitle": "Phù hợp người thích dữ liệu tìm kiếm, ý định mua hàng và tối ưu theo từ khóa hoặc tín hiệu chuyển đổi.",
+      "role": "Xây dựng và tối ưu chiến dịch Google Ads nhằm tiếp cận người dùng có nhu cầu, tăng lượt chuyển đổi, đơn hàng hoặc doanh thu.",
+      "responsibilities": [
+        "Quản lý chiến dịch tìm kiếm, hiển thị, YouTube, mua sắm hoặc Performance Max.",
+        "Tối ưu từ khóa, mẫu quảng cáo, trang đích, giá thầu và tín hiệu chuyển đổi.",
+        "Đảm bảo dữ liệu đo lường chính xác giữa Google Ads, Google Analytics 4 và hệ thống bán hàng."
+      ],
+      "tasks": [
+        "Nghiên cứu từ khóa và cấu trúc tài khoản quảng cáo.",
+        "Viết mẫu quảng cáo tìm kiếm và thiết lập chiến dịch.",
+        "Theo dõi chi phí, tỷ lệ chuyển đổi, doanh thu và hiệu quả theo nhóm quảng cáo.",
+        "Kiểm tra truy vấn tìm kiếm, từ khóa phủ định và chất lượng trang đích.",
+        "Lập báo cáo hiệu quả theo mục tiêu kinh doanh."
+      ],
+      "skills": [
+        "Google Ads",
+        "Nghiên cứu từ khóa",
+        "Google Analytics 4",
+        "Tối ưu trang đích"
+      ],
+      "degree": [
+        "Marketing, thương mại điện tử, kinh tế, truyền thông, quản trị kinh doanh hoặc ngành liên quan.",
+        "Ưu tiên người có tư duy logic, thích phân tích từ khóa, dữ liệu tìm kiếm và hành vi chuyển đổi."
+      ],
+      "day": [
+        "Sáng kiểm tra chi phí, chuyển đổi, truy vấn tìm kiếm và trạng thái chiến dịch.",
+        "Trong ngày tối ưu từ khóa, mẫu quảng cáo, ngân sách, giá thầu và trang đích.",
+        "Cuối ngày cập nhật báo cáo, ghi nhận biến động và đề xuất hành động tối ưu."
+      ],
+      "next": "Có thể phát triển lên chuyên viên performance cấp cao, trưởng nhóm quảng cáo hoặc chuyên gia quảng cáo tìm kiếm và đo lường."
+    },
+    {
+      "key": "media-buyer",
+      "title": "Media Buyer",
+      "short": "Mua và tối ưu ngân sách truyền thông trên nhiều nền tảng quảng cáo để đạt mục tiêu chuyển đổi hoặc doanh thu.",
+      "subtitle": "Phù hợp người chịu được áp lực ngân sách lớn, tốc độ nhanh và tối ưu liên tục.",
+      "role": "Lập kế hoạch mua quảng cáo, phân bổ ngân sách, theo dõi hiệu quả và tối ưu chi phí trên nhiều kênh trả phí.",
+      "responsibilities": [
+        "Đảm bảo ngân sách được phân bổ hợp lý theo mục tiêu và hiệu quả thực tế.",
+        "Theo dõi hiệu quả quảng cáo theo kênh, tệp khách hàng, nội dung và sản phẩm.",
+        "Phối hợp với đội sáng tạo, dữ liệu và kinh doanh để mở rộng quy mô chiến dịch."
+      ],
+      "tasks": [
+        "Lập kế hoạch ngân sách theo kênh và chiến dịch.",
+        "Theo dõi hiệu quả mua truyền thông hằng ngày.",
+        "Tối ưu chi phí chuyển đổi và doanh thu trên chi phí quảng cáo.",
+        "Thử nghiệm tệp khách hàng, nội dung và kênh mới.",
+        "Báo cáo hiệu quả ngân sách cho quản lý."
+      ],
+      "skills": [
+        "Quản lý ngân sách quảng cáo",
+        "Tối ưu đa kênh",
+        "Đọc dữ liệu chuyển đổi",
+        "Thử nghiệm quảng cáo"
+      ],
+      "degree": [
+        "Marketing, truyền thông, kinh tế, thương mại điện tử hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm thực chiến với ngân sách quảng cáo và khả năng phân tích nhanh."
+      ],
+      "day": [
+        "Sáng rà soát hiệu quả ngân sách và quyết định tăng, giảm hoặc giữ chiến dịch.",
+        "Trong ngày làm việc với đội sáng tạo, kiểm tra dữ liệu và triển khai thử nghiệm mới.",
+        "Cuối ngày tổng hợp kết quả theo kênh, ngân sách, chuyển đổi và doanh thu."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm quảng cáo, trưởng phòng Performance hoặc quản lý tăng trưởng."
+    }
+   ],
+  "skills": [
+    {
+      "name": "Đọc chỉ số quảng cáo",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Meta Ads / Google Ads",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu marketing",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Tối ưu phễu chuyển đổi",
+      "level": "86%",
+      "percent": "86%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý ngân sách",
+      "level": "84%",
+      "percent": "84%",
+      "url": ""
+    },
+    {
+      "name": "Đo lường chuyển đổi",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Nền tảng quảng cáo",
+      "items": [
+        {
+          "text": "Meta Ads Manager",
+          "url": ""
+        },
+        {
+          "text": "Google Ads",
+          "url": ""
+        },
+        {
+          "text": "TikTok Ads Manager",
+          "url": ""
+        },
+        {
+          "text": "YouTube Ads",
+          "url": ""
+        },
+        {
+          "text": "Quảng cáo sàn thương mại điện tử",
+          "url": ""
+        },
+        {
+          "text": "LinkedIn Ads",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Đo lường và dữ liệu",
+      "items": [
+        {
+          "text": "Google Analytics 4",
+          "url": ""
+        },
+        {
+          "text": "Google Tag Manager",
+          "url": ""
+        },
+        {
+          "text": "Looker Studio",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Google Sheets",
+          "url": ""
+        },
+        {
+          "text": "CRM",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Google Ads Certification",
+          "url": ""
+        },
+        {
+          "text": "Google Analytics Certification",
+          "url": ""
+        },
+        {
+          "text": "Meta Blueprint",
+          "url": ""
+        },
+        {
+          "text": "TikTok Academy",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh marketing số",
+          "url": ""
+        },
+        {
+          "text": "Tư duy dữ liệu và AI ứng dụng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo biến thể nội dung quảng cáo",
+      "Cao",
+      "AI có thể tạo nhanh nhiều phiên bản tiêu đề, mô tả, ý tưởng hình ảnh, kịch bản video ngắn và nội dung thử nghiệm cho quảng cáo."
+    ],
+    [
+      "Tối ưu chiến dịch tự động",
+      "Cao",
+      "Các nền tảng quảng cáo ngày càng tự động hóa phân phối, đặt giá thầu, mở rộng đối tượng và tối ưu theo tín hiệu chuyển đổi."
+    ],
+    [
+      "Phân tích báo cáo cơ bản",
+      "Trung bình – cao",
+      "AI có thể tóm tắt biến động chỉ số, gợi ý nguyên nhân và tạo bản nháp báo cáo, nhưng người làm vẫn phải kiểm tra dữ liệu và bối cảnh kinh doanh."
+    ],
+    [
+      "Quyết định ngân sách và chiến lược tăng trưởng",
+      "Trung bình",
+      "AI hỗ trợ dự báo và gợi ý phân bổ ngân sách, nhưng quyết định cuối cùng cần người hiểu sản phẩm, lợi nhuận, thị trường và rủi ro."
+    ],
+    [
+      "Hiểu khách hàng và phối hợp đa bộ phận",
+      "Thấp – trung bình",
+      "AI có thể hỗ trợ phân tích hành vi, nhưng việc hiểu tâm lý khách hàng, chất lượng lead, năng lực bán hàng và chiến lược thương hiệu vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ học cách bấm chạy quảng cáo mà phải hiểu dữ liệu, đo lường, phễu chuyển đổi và lợi nhuận.",
+      "Biết dùng AI để tăng tốc tạo ý tưởng, viết nội dung, phân tích báo cáo và thiết kế thử nghiệm.",
+      "Học cách kiểm tra kết quả do AI và nền tảng tự động đề xuất, đặc biệt là ngân sách, đối tượng và nhận định hiệu quả.",
+      "Phát triển năng lực phân tích dữ liệu khách hàng, doanh thu, tỷ lệ chốt, hoàn hàng, giữ chân và giá trị vòng đời khách hàng.",
+      "Tăng năng lực phối hợp với nội dung, thiết kế, bán hàng, sản phẩm và dữ liệu để tạo hiệu quả thực tế ngoài tài khoản quảng cáo.",
+      "Theo dõi thay đổi về quyền riêng tư, dữ liệu bên thứ nhất, chính sách nền tảng và đo lường chuyển đổi."
+    ]
+  },
+  "forecast": [
+    [
+      "Quảng cáo ngày càng tự động hóa",
+      "Meta, Google, TikTok và các nền tảng lớn đang đẩy mạnh AI trong tạo nội dung, nhắm chọn đối tượng, đặt giá thầu và tối ưu chiến dịch."
+    ],
+    [
+      "Người chỉ biết thao tác tài khoản sẽ giảm lợi thế",
+      "Các thao tác kỹ thuật đơn giản như tạo chiến dịch, nhân bản mẫu quảng cáo, chỉnh ngân sách nhỏ và viết báo cáo cơ bản sẽ ngày càng được AI hỗ trợ."
+    ],
+    [
+      "Dữ liệu bên thứ nhất quan trọng hơn",
+      "Do giới hạn theo dõi và quyền riêng tư, doanh nghiệp cần dữ liệu khách hàng, CRM, dữ liệu đơn hàng và hệ thống đo lường riêng để tối ưu quảng cáo tốt hơn."
+    ],
+    [
+      "Performance gắn chặt hơn với tăng trưởng và lợi nhuận",
+      "Doanh nghiệp sẽ đánh giá người làm performance không chỉ qua chi phí chuyển đổi, mà còn qua doanh thu, biên lợi nhuận, chất lượng khách hàng và khả năng mở rộng."
+    ],
+    [
+      "Nội dung quảng cáo trở thành năng lực lõi",
+      "Khi nền tảng tự động hóa nhiều phần kỹ thuật, lợi thế cạnh tranh chuyển mạnh sang hiểu khách hàng, ý tưởng nội dung, tốc độ thử nghiệm và chất lượng sáng tạo."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Digital Marketing (Tiếp thị số)",
+      "url": "/nghe-nghiep/digital-marketing",
+      "desc": "Phù hợp người muốn mở rộng từ quảng cáo trả phí sang toàn bộ hệ sinh thái marketing số như nội dung, email, mạng xã hội, thương mại điện tử và đo lường."
+    },
+    {
+      "title": "SEO",
+      "url": "/nghe-nghiep/seo",
+      "desc": "Phù hợp người muốn chuyển sang kênh tăng trưởng bền vững hơn, tập trung vào tìm kiếm tự nhiên, nội dung, kỹ thuật website và hành vi người dùng."
+    },
+    {
+      "title": "Data Analyst (Phân tích dữ liệu)",
+      "url": "/nghe-nghiep/data-analyst",
+      "desc": "Phù hợp người mạnh về số liệu, muốn đi sâu vào phân tích dữ liệu, báo cáo, hành vi khách hàng và ra quyết định dựa trên dữ liệu."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Trung tâm lớn nhất về thương mại điện tử, bán lẻ, công nghệ, tài chính, giáo dục, agency, startup và doanh nghiệp tăng trưởng nhanh sau khi mở rộng không gian kinh tế."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều tập đoàn, ngân hàng, công ty công nghệ, giáo dục, thương mại điện tử, agency và doanh nghiệp có ngân sách marketing lớn."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Có nhu cầu tăng trong du lịch, dịch vụ, công nghệ, thương mại điện tử, giáo dục, bất động sản nghỉ dưỡng và doanh nghiệp làm việc từ xa."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Mạnh về logistics, cảng biển, công nghiệp, thương mại, bất động sản, bán lẻ và doanh nghiệp mở rộng kênh bán hàng số."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Trung tâm vùng Tây Nam Bộ sau sáp nhập, có nhu cầu từ bán lẻ, giáo dục, y tế, thương mại điện tử, nông sản, du lịch và dịch vụ địa phương."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Nhiều khu công nghiệp, logistics, bất động sản, bán lẻ và doanh nghiệp sản xuất cần marketing số để tuyển khách hàng, đại lý hoặc lao động."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Mạnh về công nghiệp, FDI, bán lẻ, giáo dục, dịch vụ, bất động sản và nhu cầu marketing số cho doanh nghiệp vệ tinh."
+    ],
+    [
+      "Làm việc từ xa",
+      "Cao",
+      "Performance Marketing có thể làm từ xa tốt nếu hệ thống đo lường, tài khoản quảng cáo, báo cáo và phối hợp nội dung – thiết kế – bán hàng được chuẩn hóa."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao vì hiệu quả được đo bằng số rất rõ: chi phí, chuyển đổi, doanh thu, lợi nhuận và chất lượng khách hàng.",
+        "Chiến dịch có thể biến động nhanh do thuật toán, chính sách nền tảng, cạnh tranh giá thầu, mùa vụ và hành vi khách hàng.",
+        "Người làm performance thường phải xử lý tình huống gấp như quảng cáo bị từ chối, tài khoản lỗi, chi phí tăng, đơn hàng giảm hoặc dữ liệu sai.",
+        "Áp lực lớn nhất không chỉ là chạy quảng cáo tốt, mà là chứng minh quảng cáo tạo hiệu quả kinh doanh thật."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "So với nhiều nghề marketing khác, Performance Marketing có thể linh hoạt về địa điểm làm việc nhưng khó tách khỏi số liệu hằng ngày.",
+        "Mùa cao điểm bán hàng, ngày sale lớn, ra mắt sản phẩm hoặc chiến dịch ngân sách lớn có thể phải theo dõi ngoài giờ.",
+        "Làm agency thường áp lực nhiều khách hàng và deadline báo cáo; làm in-house thường áp lực doanh thu và ngân sách nội bộ.",
+        "Khi lên quản lý, thời gian thao tác tài khoản giảm nhưng áp lực về ngân sách, đội nhóm và kết quả kinh doanh tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Theo dõi số liệu liên tục dễ gây căng thẳng, mất ngủ hoặc cảm giác luôn phải kiểm tra tài khoản.",
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau cổ, đau lưng và giảm vận động.",
+        "Áp lực khi ngân sách lớn nhưng hiệu quả giảm có thể gây stress mạnh nếu không có quy trình kiểm tra và báo cáo rõ ràng.",
+        "Cần chủ động giới hạn thời gian kiểm tra số liệu, ghi chú giả thuyết tối ưu và tránh phản ứng cảm tính với biến động ngắn hạn."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Không phải chiến dịch kém luôn do người chạy quảng cáo; sản phẩm, giá, nội dung, landing page, bán hàng và thị trường cũng ảnh hưởng rất lớn.",
+        "Người chỉ biết thao tác nền tảng dễ bị AI và tự động hóa làm giảm lợi thế.",
+        "Performance giỏi phải hiểu cả dữ liệu, khách hàng, nội dung, sản phẩm, tài chính và quy trình bán hàng.",
+        "Chạy quảng cáo ngân sách lớn không đồng nghĩa với giỏi nếu không kiểm soát được lợi nhuận, chất lượng khách hàng và khả năng mở rộng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học cách bấm chạy quảng cáo mà không hiểu phễu chuyển đổi và dữ liệu kinh doanh.",
+    "Đánh giá hiệu quả chỉ bằng lượt nhấp, tương tác hoặc chi phí mỗi lead mà không kiểm tra chất lượng khách hàng và doanh thu thật.",
+    "Không thiết lập đo lường chuyển đổi đúng trước khi tối ưu ngân sách.",
+    "Tăng ngân sách quá nhanh khi chưa hiểu nguyên nhân chiến dịch đang tốt.",
+    "Phụ thuộc quá nhiều vào AI hoặc chiến dịch tự động mà không kiểm tra dữ liệu đầu vào.",
+    "Không phối hợp với nội dung, thiết kế, bán hàng và sản phẩm nên quảng cáo không giải quyết được vấn đề thực tế.",
+    "Không lưu lại giả thuyết thử nghiệm, kết quả và bài học khiến tối ưu bị cảm tính.",
+    "Không cập nhật chính sách quảng cáo, quyền riêng tư dữ liệu và thay đổi thuật toán nền tảng."
+  ],
+  "faq": [
+    [
+      "Performance Marketing có dễ xin việc không?",
+      "Có nhu cầu cao, đặc biệt ở thương mại điện tử, bán lẻ, giáo dục, tài chính, bất động sản, dịch vụ, ứng dụng số và agency. Tuy nhiên, vị trí tốt thường yêu cầu kinh nghiệm thực chiến, biết đọc số liệu, hiểu đo lường và có khả năng tối ưu theo kết quả kinh doanh."
+    ],
+    [
+      "Người mới nên bắt đầu từ Facebook Ads hay Google Ads?",
+      "Nếu muốn bắt đầu nhanh với sản phẩm bán lẻ, giáo dục, dịch vụ hoặc nội dung social, có thể học Meta Ads trước. Nếu muốn hiểu nhu cầu tìm kiếm, từ khóa và ý định mua hàng, nên học Google Ads. Về lâu dài nên biết cả hai để quản lý đa kênh."
+    ],
+    [
+      "Performance Marketing có cần giỏi dữ liệu không?",
+      "Cần ở mức khá trở lên. Người làm nghề này phải đọc được chỉ số quảng cáo, dữ liệu website, dữ liệu bán hàng, tỷ lệ chuyển đổi, doanh thu và lợi nhuận. Không nhất thiết phải giỏi như Data Analyst nhưng phải có tư duy phân tích tốt."
+    ],
+    [
+      "AI có làm Performance Marketer mất việc không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các phần việc như tạo nội dung quảng cáo, gợi ý ngân sách, tối ưu đặt giá thầu, viết báo cáo và phân tích cơ bản. Nhưng người hiểu khách hàng, sản phẩm, lợi nhuận, đo lường và chiến lược tăng trưởng vẫn rất cần thiết."
+    ],
+    [
+      "Làm Performance Marketing ở agency và in-house khác nhau thế nào?",
+      "Agency thường tiếp xúc nhiều ngành, nhiều tài khoản và áp lực phục vụ khách hàng. In-house thường hiểu sâu một sản phẩm hoặc doanh nghiệp, chịu áp lực trực tiếp về doanh thu, chất lượng khách hàng và lợi nhuận."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm quảng cáo?",
+      "Thông thường cần khoảng 3–6 năm nếu có kinh nghiệm nhiều kênh, quản lý ngân sách tốt, biết đo lường, hướng dẫn người khác và hiểu hiệu quả kinh doanh sau quảng cáo."
+    ],
+    [
+      "Nghề này có phù hợp với người trái ngành không?",
+      "Có thể. Người trái ngành nên bắt đầu từ nền tảng marketing số, Meta Ads, Google Ads, Excel, Google Analytics 4, tư duy phễu chuyển đổi và thực hành với ngân sách nhỏ hoặc dự án thật."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Phù hợp người muốn học nền tảng kinh tế, marketing, quản trị kinh doanh, thương mại điện tử và phân tích thị trường.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về marketing, kinh doanh, thương mại, dữ liệu kinh doanh và môi trường doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Thương mại",
+      "strength": "Phù hợp với thương mại điện tử, marketing, bán lẻ, kinh doanh số và quản trị kênh bán hàng.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Công nghệ Bưu chính Viễn thông",
+      "strength": "Có lợi thế ở truyền thông, marketing số, công nghệ, dữ liệu và môi trường kinh tế số.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn học thực hành marketing số, công nghệ, tiếng Anh, thương mại điện tử và làm dự án sớm.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Performance Marketing là nghề có cơ hội thu nhập tốt, nhu cầu cao và lộ trình thăng tiến rõ trong nền kinh tế số. Tuy nhiên, đây cũng là nghề áp lực lớn, thay đổi nhanh và chịu ảnh hưởng mạnh từ AI, tự động hóa, chính sách nền tảng và dữ liệu riêng tư. Người muốn đi xa cần vượt khỏi vai trò chạy quảng cáo đơn thuần, nâng cấp lên tư duy tăng trưởng, dữ liệu, đo lường, nội dung, sản phẩm, bán hàng, tài chính marketing và năng lực điều hành tăng trưởng."
+}

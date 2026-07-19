@@ -1,0 +1,696 @@
+{
+  "context": {
+    "field": "Tài chính – Kế toán – Ngân hàng",
+    "fieldUrl": "/linh-vuc/tai-chinh-ke-toan-ngan-hang",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Đầu tư tài chính",
+  "lead": "Nghề đầu tư tài chính phù hợp với người có tư duy phân tích, thích thị trường, hiểu số liệu và chịu được áp lực biến động. Người làm đầu tư tài chính không chỉ tìm cơ hội sinh lời mà còn phải đánh giá rủi ro, quản lý danh mục, đọc báo cáo tài chính, theo dõi kinh tế vĩ mô, hiểu doanh nghiệp và đưa ra quyết định trong điều kiện thông tin không hoàn hảo. Đây là nghề có tiềm năng thu nhập cao nhưng cũng có yêu cầu đạo đức nghề nghiệp, kỷ luật đầu tư và khả năng chịu trách nhiệm rất lớn.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "10/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích phân tích",
+        "ci-good"
+      ],
+      [
+        "Chịu được biến động",
+        "ci-good"
+      ],
+      [
+        "Kỷ luật cao",
+        "ci-good"
+      ],
+      [
+        "Áp lực hiệu suất đầu tư",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ra quyết định cảm tính",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Logic số liệu",
+        "Rất cao"
+      ],
+      [
+        "Tư duy rủi ro",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Khả năng chịu áp lực",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Có khả năng đọc báo cáo tài chính, hiểu mô hình kinh doanh và đánh giá chất lượng doanh nghiệp.",
+      "Biết phân biệt giữa biến động ngắn hạn và giá trị dài hạn của tài sản.",
+      "Có kỷ luật đầu tư, kiểm soát cảm xúc và tuân thủ nguyên tắc quản trị rủi ro.",
+      "Liên tục cập nhật kinh tế vĩ mô, chính sách tiền tệ, lãi suất, tỷ giá, dòng tiền và xu hướng thị trường.",
+      "Trình bày luận điểm đầu tư rõ ràng, có dữ liệu, có kịch bản và có mức rủi ro chấp nhận được."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Đầu tư tài chính"
+    ],
+    [
+      "Tên quốc tế",
+      "Investment Professional"
+    ],
+    [
+      "Lĩnh vực",
+      "Tài chính – kế toán – ngân hàng"
+    ],
+    [
+      "Nhóm tính chất",
+      "Phân tích, thị trường, quản lý vốn, quản trị rủi ro"
+    ],
+    [
+      "Thời gian ổn định",
+      "4–7 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "27–45"
+    ],
+    [
+      "Môi trường",
+      "Công ty quản lý quỹ, công ty chứng khoán, ngân hàng, bảo hiểm, văn phòng gia đình, doanh nghiệp đầu tư"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Doanh nghiệp niêm yết, công ty chứng khoán, ngân hàng, quản lý quỹ, kiểm toán, chuyên gia ngành, nhà đầu tư tổ chức, cơ quan quản lý thị trường vốn"
+    ]
+  ],
+  "path": [
+    {
+      "key": "investment-specialist",
+      "title": "Chuyên viên đầu tư",
+      "income": "12–25 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề đầu tư tài chính, thường hỗ trợ nghiên cứu doanh nghiệp, thị trường, sản phẩm đầu tư, dữ liệu tài chính và chuẩn bị báo cáo đề xuất đầu tư.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học cách đọc báo cáo tài chính, hiểu ngành, định giá cơ bản, theo dõi tin tức và biết trình bày luận điểm đầu tư có cấu trúc thay vì chỉ dựa vào cảm giác thị trường.",
+      "tasks": [
+        "Thu thập và làm sạch dữ liệu tài chính",
+        "Đọc báo cáo tài chính, báo cáo thường niên và tài liệu doanh nghiệp",
+        "Theo dõi thị trường cổ phiếu, trái phiếu, lãi suất, tỷ giá và tin vĩ mô",
+        "Hỗ trợ viết báo cáo phân tích và đề xuất đầu tư",
+        "Theo dõi danh mục mẫu hoặc các mã tài sản được phân công"
+      ],
+      "skills": [
+        "Phân tích báo cáo tài chính",
+        "Excel",
+        "Định giá cơ bản",
+        "Viết báo cáo đầu tư"
+      ],
+      "next": [
+        "Nắm chắc kế toán tài chính và các chỉ số doanh nghiệp quan trọng",
+        "Biết xây dựng mô hình tài chính đơn giản",
+        "Hiểu các phương pháp định giá phổ biến như so sánh, chiết khấu dòng tiền và giá trị tài sản",
+        "Rèn kỹ năng theo dõi tin tức, lọc thông tin nhiễu và kiểm chứng nguồn dữ liệu",
+        "Hình thành kỷ luật ghi chép luận điểm, giả định và kết quả đầu tư"
+      ],
+      "fdi": {
+        "salary": "20–40 triệu/tháng",
+        "english": "Cần đọc hiểu báo cáo tài chính, bản tin kinh tế, tài liệu doanh nghiệp và báo cáo phân tích bằng tiếng Anh.",
+        "skills": "Excel tốt, mô hình tài chính, đọc dữ liệu thị trường, hiểu chuẩn mực báo cáo quốc tế là lợi thế.",
+        "discipline": "Yêu cầu cao về bảo mật thông tin, đạo đức nghề nghiệp, kiểm soát xung đột lợi ích và quy trình phê duyệt đầu tư."
+      }
+    },
+    {
+      "key": "senior-investment-specialist",
+      "title": "Chuyên viên đầu tư cấp cao",
+      "income": "25–45 triệu/tháng",
+      "desc": "Phụ trách nghiên cứu sâu hơn về ngành, doanh nghiệp, tài sản đầu tư hoặc nhóm sản phẩm; có thể tự xây dựng luận điểm đầu tư, định giá và đề xuất phân bổ vốn.",
+      "insight": "Ở cấp này, năng lực quan trọng không chỉ là biết phân tích mà là biết phản biện giả định, đánh giá rủi ro và bảo vệ quan điểm đầu tư trước nhóm hoặc hội đồng đầu tư.",
+      "tasks": [
+        "Phân tích ngành, doanh nghiệp và triển vọng lợi nhuận",
+        "Xây dựng mô hình tài chính và kịch bản định giá",
+        "Đánh giá rủi ro thị trường, rủi ro thanh khoản và rủi ro doanh nghiệp",
+        "Đề xuất mua, bán, nắm giữ hoặc thay đổi tỷ trọng tài sản",
+        "Theo dõi hiệu quả đầu tư và cập nhật luận điểm định kỳ"
+      ],
+      "skills": [
+        "Mô hình tài chính",
+        "Định giá doanh nghiệp",
+        "Phân tích ngành",
+        "Quản trị rủi ro đầu tư"
+      ],
+      "next": [
+        "Có khả năng dẫn dắt một mảng nghiên cứu hoặc nhóm tài sản",
+        "Biết xây dựng danh mục theo mục tiêu lợi nhuận và mức chịu rủi ro",
+        "Hiểu sâu hơn về chu kỳ kinh tế, lãi suất, dòng tiền và tâm lý thị trường",
+        "Rèn kỹ năng thuyết trình trước ban đầu tư hoặc khách hàng tổ chức",
+        "Bắt đầu đào tạo và kiểm tra công việc của chuyên viên mới"
+      ],
+      "fdi": {
+        "salary": "40–75 triệu/tháng",
+        "english": "Cần đọc, viết và trình bày luận điểm đầu tư bằng tiếng Anh ở mức làm việc.",
+        "skills": "Mô hình tài chính nâng cao, phân tích kịch bản, quản trị rủi ro, hiểu quy trình đầu tư của tổ chức.",
+        "discipline": "Yêu cầu lưu vết giả định, nguồn dữ liệu, lý do ra quyết định và tuân thủ quy định nội bộ rất chặt."
+      }
+    },
+    {
+      "key": "investment-team-leader",
+      "title": "Trưởng nhóm đầu tư",
+      "income": "40–80 triệu/tháng",
+      "desc": "Quản lý nhóm phân tích hoặc nhóm đầu tư, phân công nghiên cứu, kiểm soát chất lượng luận điểm, đề xuất danh mục và phối hợp với bộ phận quản lý rủi ro, giao dịch, pháp chế hoặc quan hệ khách hàng.",
+      "insight": "Đây là bước chuyển từ chuyên gia phân tích cá nhân sang người quản lý quy trình đầu tư. Trưởng nhóm cần biết cân bằng giữa ý tưởng sinh lời, rủi ro danh mục và trách nhiệm với vốn được giao.",
+      "tasks": [
+        "Phân công nghiên cứu ngành, doanh nghiệp hoặc tài sản đầu tư",
+        "Rà soát mô hình tài chính, định giá và giả định đầu tư",
+        "Đề xuất chiến lược danh mục theo từng giai đoạn thị trường",
+        "Theo dõi hiệu quả nhóm và chất lượng khuyến nghị",
+        "Báo cáo với giám đốc đầu tư hoặc hội đồng đầu tư"
+      ],
+      "skills": [
+        "Quản lý nhóm phân tích",
+        "Xây dựng chiến lược đầu tư",
+        "Quản lý danh mục",
+        "Phản biện và ra quyết định"
+      ],
+      "next": [
+        "Nắm vững phân bổ tài sản, quản trị danh mục và kiểm soát rủi ro tổng thể",
+        "Có khả năng chịu trách nhiệm với kết quả đầu tư của nhóm",
+        "Biết làm việc với khách hàng tổ chức, ban điều hành hoặc hội đồng đầu tư",
+        "Rèn kỹ năng lãnh đạo, huấn luyện nhân sự và xây dựng quy trình nghiên cứu",
+        "Hiểu sâu quy định pháp lý, đạo đức nghề nghiệp và kiểm soát tuân thủ"
+      ],
+      "fdi": {
+        "salary": "70–120 triệu/tháng",
+        "english": "Cần tiếng Anh tốt để trình bày danh mục, báo cáo hiệu suất và trao đổi với nhà đầu tư hoặc quản lý nước ngoài.",
+        "skills": "Quản lý danh mục, phân bổ tài sản, kiểm soát rủi ro, quy trình đầu tư, kỹ năng lãnh đạo.",
+        "discipline": "Áp lực cao về hiệu suất, minh bạch dữ liệu, quản trị rủi ro và trách nhiệm giải trình."
+      }
+    },
+    {
+      "key": "investment-director",
+      "title": "Giám đốc đầu tư",
+      "income": "80–180 triệu/tháng",
+      "desc": "Vai trò lãnh đạo đầu tư, chịu trách nhiệm chiến lược đầu tư, phân bổ vốn, hiệu quả danh mục, quản trị rủi ro và quyết định đầu tư quan trọng của tổ chức.",
+      "insight": "Ở cấp giám đốc đầu tư, kỹ năng phân tích vẫn quan trọng nhưng chưa đủ. Người làm tốt cần có tầm nhìn thị trường, năng lực ra quyết định dưới áp lực, quản lý con người, quản trị rủi ro và bảo vệ lợi ích của nhà đầu tư.",
+      "tasks": [
+        "Xây dựng chiến lược đầu tư tổng thể",
+        "Phê duyệt hoặc trình duyệt các quyết định đầu tư quan trọng",
+        "Quản lý hiệu quả danh mục, rủi ro và thanh khoản",
+        "Làm việc với ban điều hành, hội đồng đầu tư, khách hàng tổ chức và đối tác",
+        "Thiết lập quy trình nghiên cứu, đầu tư, kiểm soát và báo cáo"
+      ],
+      "skills": [
+        "Chiến lược đầu tư",
+        "Phân bổ tài sản",
+        "Quản trị rủi ro",
+        "Lãnh đạo cấp cao"
+      ],
+      "next": [
+        "Mở rộng năng lực quản trị quỹ hoặc nhiều danh mục cùng lúc",
+        "Xây dựng triết lý đầu tư và hệ thống ra quyết định nhất quán",
+        "Phát triển năng lực gọi vốn, quan hệ nhà đầu tư và quản trị thương hiệu đầu tư",
+        "Nâng cao năng lực quản trị tuân thủ, pháp lý và đạo đức nghề nghiệp",
+        "Chuẩn bị cho vai trò giám đốc quỹ hoặc lãnh đạo doanh nghiệp đầu tư"
+      ],
+      "fdi": {
+        "salary": "150–300+ triệu/tháng tùy quy mô vốn quản lý",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với nhà đầu tư tổ chức, quỹ nước ngoài, ngân hàng đầu tư và đối tác quốc tế.",
+        "skills": "Chiến lược danh mục, quản trị vốn, kiểm soát rủi ro, quan hệ nhà đầu tư, lãnh đạo đầu tư.",
+        "discipline": "Yêu cầu rất cao về trách nhiệm ủy thác, bảo mật, tuân thủ, minh bạch và quản trị xung đột lợi ích."
+      }
+    },
+    {
+      "key": "fund-director",
+      "title": "Giám đốc quỹ",
+      "income": "120–400+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình đầu tư tài chính, chịu trách nhiệm định hướng quỹ, chiến lược đầu tư, huy động vốn, hiệu quả dài hạn, quản trị rủi ro, tuân thủ và niềm tin của nhà đầu tư.",
+      "insight": "Ở cấp giám đốc quỹ, năng lực đầu tư chỉ là một phần. Điều quan trọng hơn là xây dựng triết lý đầu tư, hệ thống vận hành quỹ, niềm tin thị trường, quản trị đội ngũ và bảo vệ lợi ích nhà đầu tư qua nhiều chu kỳ.",
+      "tasks": [
+        "Định hướng chiến lược và triết lý đầu tư của quỹ",
+        "Quản lý danh mục lớn hoặc nhiều chiến lược đầu tư",
+        "Làm việc với nhà đầu tư tổ chức, ngân hàng lưu ký, cơ quan quản lý và đối tác chiến lược",
+        "Quản trị rủi ro, tuân thủ và hiệu quả dài hạn của quỹ",
+        "Xây dựng đội ngũ đầu tư, nghiên cứu, vận hành và quan hệ nhà đầu tư"
+      ],
+      "skills": [
+        "Quản trị quỹ",
+        "Chiến lược đầu tư dài hạn",
+        "Quan hệ nhà đầu tư",
+        "Quản trị tổ chức đầu tư"
+      ],
+      "next": [
+        "Mở rộng sang quản lý công ty quản lý quỹ",
+        "Tham gia hội đồng đầu tư hoặc hội đồng quản trị",
+        "Phát triển quỹ chuyên biệt theo ngành, tài sản hoặc khu vực",
+        "Tư vấn chiến lược đầu tư cho tổ chức lớn hoặc văn phòng gia đình",
+        "Xây dựng hệ sinh thái đầu tư, nghiên cứu và quản trị vốn dài hạn"
+      ],
+      "fdi": {
+        "salary": "250–600+ triệu/tháng hoặc cao hơn tùy quy mô tài sản quản lý và cơ chế thưởng",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với nhà đầu tư quốc tế, đối tác khu vực và tài liệu pháp lý – đầu tư phức tạp.",
+        "skills": "Quản trị quỹ, huy động vốn, phân bổ tài sản, kiểm soát rủi ro, quản trị tuân thủ, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao về hiệu quả dài hạn, uy tín thị trường, trách nhiệm ủy thác và tuân thủ pháp luật."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-dau-tu",
+      "title": "Chuyên viên đầu tư",
+      "short": "Tìm kiếm, phân tích và đề xuất cơ hội đầu tư dựa trên dữ liệu tài chính, thị trường và triển vọng tài sản.",
+      "subtitle": "Phù hợp người mới vào nghề đầu tư, có nền tảng tài chính, kế toán, kinh tế hoặc chứng khoán.",
+      "role": "Hỗ trợ nghiên cứu cơ hội đầu tư, phân tích tài sản, chuẩn bị báo cáo và theo dõi diễn biến thị trường.",
+      "responsibilities": [
+        "Đảm bảo thông tin đầu vào cho quyết định đầu tư đầy đủ và có kiểm chứng.",
+        "Hỗ trợ xây dựng luận điểm đầu tư rõ ràng, có dữ liệu và có kịch bản rủi ro.",
+        "Theo dõi biến động thị trường và cập nhật thay đổi có thể ảnh hưởng đến danh mục."
+      ],
+      "tasks": [
+        "Thu thập báo cáo tài chính, báo cáo ngành, dữ liệu thị trường và tin doanh nghiệp.",
+        "Phân tích chỉ số tài chính, tăng trưởng, biên lợi nhuận, dòng tiền và nợ vay.",
+        "Chuẩn bị bản tóm tắt cơ hội đầu tư.",
+        "Theo dõi giá, thanh khoản, tin tức và sự kiện liên quan đến tài sản đang nghiên cứu."
+      ],
+      "skills": [
+        "Phân tích tài chính",
+        "Excel",
+        "Đọc báo cáo doanh nghiệp",
+        "Viết báo cáo ngắn gọn"
+      ],
+      "degree": [
+        "Đại học tài chính, ngân hàng, kế toán, kiểm toán, kinh tế, chứng khoán hoặc toán kinh tế là lợi thế.",
+        "Có thể trái ngành nếu có nền tảng phân tích số liệu, tự học tài chính và hiểu thị trường vốn."
+      ],
+      "day": [
+        "Sáng cập nhật thị trường, tin vĩ mô, tin doanh nghiệp và biến động danh mục.",
+        "Giữa ngày phân tích dữ liệu, đọc báo cáo, cập nhật mô hình tài chính hoặc ghi chú đầu tư.",
+        "Chiều trao đổi với nhóm, hoàn thiện báo cáo và theo dõi các sự kiện ảnh hưởng đến luận điểm đầu tư."
+      ],
+      "next": "Muốn lên chuyên viên đầu tư cấp cao cần giỏi báo cáo tài chính, mô hình tài chính, định giá, quản trị rủi ro và trình bày luận điểm đầu tư."
+    },
+    {
+      "key": "chuyen-vien-quan-ly-danh-muc-dau-tu",
+      "title": "Chuyên viên quản lý danh mục đầu tư",
+      "short": "Theo dõi cơ cấu danh mục, hiệu quả đầu tư, mức rủi ro, tỷ trọng tài sản và đề xuất điều chỉnh danh mục.",
+      "subtitle": "Phù hợp người thích chiến lược phân bổ vốn, quản trị rủi ro và theo dõi hiệu suất đầu tư.",
+      "role": "Hỗ trợ xây dựng, theo dõi và điều chỉnh danh mục đầu tư theo mục tiêu lợi nhuận, khẩu vị rủi ro và giới hạn đầu tư.",
+      "responsibilities": [
+        "Theo dõi danh mục có đang đi đúng mục tiêu lợi nhuận và mức rủi ro hay không.",
+        "Cảnh báo khi tỷ trọng tài sản, thanh khoản hoặc rủi ro vượt ngưỡng cho phép.",
+        "Hỗ trợ báo cáo hiệu quả đầu tư cho quản lý, hội đồng đầu tư hoặc khách hàng."
+      ],
+      "tasks": [
+        "Theo dõi tỷ trọng cổ phiếu, trái phiếu, tiền mặt hoặc tài sản khác trong danh mục.",
+        "Tính hiệu quả đầu tư, mức biến động, mức lỗ tối đa và mức đóng góp của từng tài sản.",
+        "Đề xuất cơ cấu lại danh mục khi thị trường hoặc luận điểm đầu tư thay đổi.",
+        "Chuẩn bị báo cáo danh mục định kỳ."
+      ],
+      "skills": [
+        "Quản lý danh mục",
+        "Phân bổ tài sản",
+        "Quản trị rủi ro",
+        "Excel và dữ liệu tài chính"
+      ],
+      "degree": [
+        "Đại học tài chính, ngân hàng, chứng khoán, kinh tế, toán tài chính hoặc ngành định lượng là lợi thế.",
+        "Ưu tiên người có kinh nghiệm phân tích đầu tư hoặc hiểu sản phẩm tài chính."
+      ],
+      "day": [
+        "Sáng kiểm tra biến động danh mục, tỷ trọng tài sản và các cảnh báo rủi ro.",
+        "Trong ngày cập nhật hiệu suất, phân tích nguyên nhân tăng giảm và đề xuất điều chỉnh nếu cần.",
+        "Cuối ngày chuẩn bị báo cáo danh mục, ghi chú quyết định và việc cần theo dõi."
+      ],
+      "next": "Có thể phát triển thành trưởng nhóm đầu tư, quản lý danh mục hoặc giám đốc đầu tư nếu có năng lực ra quyết định và quản trị rủi ro tốt."
+    },
+    {
+      "key": "chuyen-vien-phan-tich-dau-tu",
+      "title": "Chuyên viên phân tích đầu tư",
+      "short": "Phân tích doanh nghiệp, ngành, tài sản và định giá để hỗ trợ quyết định đầu tư.",
+      "subtitle": "Vai trò nặng về nghiên cứu, mô hình tài chính, định giá và viết báo cáo.",
+      "role": "Đưa ra quan điểm đầu tư dựa trên phân tích tài chính, triển vọng ngành, lợi thế cạnh tranh, định giá và rủi ro.",
+      "responsibilities": [
+        "Đảm bảo báo cáo phân tích có dữ liệu chính xác, giả định rõ và kết luận có thể kiểm chứng.",
+        "Phát hiện cơ hội đầu tư hoặc rủi ro bị thị trường đánh giá chưa đúng.",
+        "Cập nhật luận điểm khi có kết quả kinh doanh, chính sách hoặc sự kiện mới."
+      ],
+      "tasks": [
+        "Phân tích báo cáo tài chính và mô hình kinh doanh.",
+        "Xây dựng mô hình dự báo doanh thu, lợi nhuận, dòng tiền và định giá.",
+        "So sánh doanh nghiệp với các công ty cùng ngành.",
+        "Viết báo cáo phân tích và trình bày khuyến nghị đầu tư."
+      ],
+      "skills": [
+        "Phân tích báo cáo tài chính",
+        "Mô hình tài chính",
+        "Định giá doanh nghiệp",
+        "Viết báo cáo phân tích"
+      ],
+      "degree": [
+        "Đại học tài chính, kế toán, kiểm toán, ngân hàng, kinh tế, chứng khoán hoặc ngành phân tích dữ liệu.",
+        "CFA là lợi thế lớn nếu muốn theo hướng phân tích và quản lý đầu tư chuyên nghiệp."
+      ],
+      "day": [
+        "Sáng đọc tin thị trường, kết quả kinh doanh, công bố thông tin và báo cáo ngành.",
+        "Trong ngày cập nhật mô hình, kiểm tra giả định, so sánh định giá và viết báo cáo.",
+        "Chiều trình bày quan điểm với nhóm đầu tư hoặc cập nhật danh sách theo dõi."
+      ],
+      "next": "Có thể phát triển thành chuyên viên đầu tư cấp cao, trưởng nhóm phân tích, quản lý danh mục hoặc chuyển sang chứng khoán, tài chính doanh nghiệp."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Phân tích báo cáo tài chính",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Định giá tài sản và doanh nghiệp",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Quản trị rủi ro đầu tư",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Mô hình tài chính",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Kỷ luật và đạo đức nghề nghiệp",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm và nguồn dữ liệu",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        },
+        {
+          "text": "Python",
+          "url": ""
+        },
+        {
+          "text": "VietstockFinance",
+          "url": ""
+        },
+        {
+          "text": "FiinPro",
+          "url": ""
+        },
+        {
+          "text": "Bloomberg Terminal",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và giấy phép",
+      "items": [
+        {
+          "text": "CFA",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ hành nghề phân tích tài chính",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ hành nghề quản lý quỹ",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ hành nghề môi giới chứng khoán",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh tài chính",
+          "url": ""
+        },
+        {
+          "text": "Kế toán tài chính",
+          "url": ""
+        },
+        {
+          "text": "Kinh tế vĩ mô",
+          "url": ""
+        },
+        {
+          "text": "Luật chứng khoán và quản lý quỹ",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tổng hợp tin tức và dữ liệu thị trường",
+      "Cao",
+      "AI có thể hỗ trợ đọc nhanh tin tức, tóm tắt báo cáo, lọc sự kiện và phát hiện thay đổi trong dữ liệu thị trường."
+    ],
+    [
+      "Tạo mô hình tài chính mẫu",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ cấu trúc mô hình, kiểm tra công thức và xây dựng kịch bản, nhưng giả định đầu tư vẫn cần người chịu trách nhiệm."
+    ],
+    [
+      "Viết bản nháp báo cáo đầu tư",
+      "Trung bình",
+      "AI giúp tăng tốc việc viết, tóm tắt và trình bày, nhưng chất lượng kết luận phụ thuộc vào dữ liệu, kinh nghiệm và năng lực phản biện của chuyên viên."
+    ],
+    [
+      "Ra quyết định đầu tư và chịu trách nhiệm danh mục",
+      "Thấp – trung bình",
+      "AI có thể hỗ trợ phân tích xác suất và dữ liệu, nhưng quyết định phân bổ vốn, quản trị rủi ro và trách nhiệm ủy thác vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để đọc báo cáo, tóm tắt thông tin, kiểm tra mô hình và theo dõi dữ liệu nhanh hơn.",
+      "Nâng cấp từ thu thập dữ liệu sang đặt giả định, phản biện luận điểm và quản trị rủi ro.",
+      "Biết phân tích dữ liệu bằng Excel nâng cao, Power BI hoặc Python để xử lý khối lượng thông tin lớn.",
+      "Hiểu sâu kế toán, định giá, kinh tế vĩ mô và hành vi thị trường để không phụ thuộc máy móc.",
+      "Giữ kỷ luật đạo đức nghề nghiệp, bảo mật thông tin và tránh ra quyết định theo tin đồn hoặc cảm xúc."
+    ]
+  },
+  "forecast": [
+    [
+      "Nghề đầu tư sẽ ngày càng dựa vào dữ liệu",
+      "Dữ liệu giao dịch, báo cáo tài chính, tin tức, công bố thông tin và dữ liệu thay thế sẽ được khai thác nhiều hơn trong quá trình phân tích."
+    ],
+    [
+      "Người chỉ đọc tin và lập bảng đơn giản sẽ giảm lợi thế",
+      "AI và phần mềm sẽ xử lý nhanh các việc tóm tắt, lọc tin, cập nhật bảng và tạo bản nháp báo cáo."
+    ],
+    [
+      "Năng lực quản trị rủi ro và đạo đức nghề nghiệp sẽ quan trọng hơn",
+      "Khi sản phẩm tài chính đa dạng hơn, người làm đầu tư cần hiểu rõ trách nhiệm với vốn, xung đột lợi ích, tuân thủ và rủi ro hệ thống."
+    ],
+    [
+      "Thị trường vốn Việt Nam tiếp tục cần nhân sự chuyên nghiệp",
+      "Nhu cầu về phân tích đầu tư, quản lý danh mục, quản lý quỹ, trái phiếu, cổ phiếu, tài sản thay thế và tư vấn vốn sẽ tiếp tục mở rộng cùng quá trình phát triển thị trường tài chính."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Phân tích tài chính",
+      "url": "/nghe-nghiep/phan-tich-tai-chinh",
+      "desc": "Gần với đầu tư tài chính ở kỹ năng đọc báo cáo, mô hình tài chính, phân tích hiệu quả kinh doanh và dự báo dòng tiền."
+    },
+    {
+      "title": "Chứng khoán",
+      "url": "/nghe-nghiep/chung-khoan",
+      "desc": "Phù hợp người muốn làm sâu hơn về môi giới, phân tích chứng khoán, tư vấn đầu tư, giao dịch hoặc sản phẩm thị trường vốn."
+    },
+    {
+      "title": "Tài chính doanh nghiệp",
+      "url": "/nghe-nghiep/tai-chinh-doanh-nghiep",
+      "desc": "Hướng chuyển tốt cho người muốn ứng dụng tư duy đầu tư vào ngân sách, dòng tiền, vốn, định giá doanh nghiệp và quyết định tài chính nội bộ."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Trung tâm lớn về ngân hàng, chứng khoán, quản lý quỹ, doanh nghiệp niêm yết, công ty đầu tư, công nghệ tài chính và nhà đầu tư cá nhân."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung cơ quan quản lý, ngân hàng, công ty chứng khoán, quỹ đầu tư, doanh nghiệp nhà nước, tập đoàn lớn và tổ chức tài chính."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có tiềm năng phát triển dịch vụ tài chính, công nghệ, du lịch, bất động sản và các hoạt động đầu tư khu vực miền Trung."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình",
+      "Có nhu cầu ở tài chính cá nhân, ngân hàng, chứng khoán, bảo hiểm và đầu tư gắn với kinh tế vùng Đồng bằng sông Cửu Long."
+    ],
+    [
+      "Đồng Nai mới",
+      "Trung bình – cao",
+      "Nhiều doanh nghiệp sản xuất, khu công nghiệp, logistics và dòng vốn FDI tạo nhu cầu phân tích tài chính, đầu tư và tư vấn vốn."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Trung bình – cao",
+      "Mạnh về công nghiệp, điện tử, FDI và doanh nghiệp vệ tinh, phù hợp các vai trò phân tích doanh nghiệp, đầu tư ngành và tài chính doanh nghiệp."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực lớn đến từ biến động thị trường, kết quả đầu tư, trách nhiệm với vốn và kỳ vọng của khách hàng hoặc lãnh đạo.",
+        "Nhiều quyết định phải đưa ra khi thông tin chưa đầy đủ và thị trường thay đổi nhanh.",
+        "Giai đoạn thị trường giảm mạnh, thanh khoản kém hoặc có sự kiện bất ngờ thường gây căng thẳng cao."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Công việc văn phòng tương đối rõ giờ hơn một số nghề hiện trường, nhưng tâm trí dễ bị thị trường chi phối ngoài giờ làm.",
+        "Mùa báo cáo tài chính, họp nhà đầu tư, biến động lãi suất hoặc khủng hoảng thị trường có thể phải làm thêm nhiều.",
+        "Cấp quản lý đầu tư thường có thu nhập tốt hơn nhưng phải chịu trách nhiệm lớn hơn về hiệu quả vốn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Theo dõi thị trường liên tục dễ gây căng thẳng, mất ngủ và áp lực tinh thần.",
+        "Ngồi nhiều, đọc màn hình lâu và xử lý nhiều dữ liệu có thể gây mỏi mắt, đau cổ, đau lưng.",
+        "Cần xây dựng kỷ luật làm việc, vận động, nghỉ ngơi và tránh để cảm xúc thị trường chi phối đời sống cá nhân."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Không phải người giỏi toán hay đọc nhiều tin tức là sẽ đầu tư giỏi.",
+        "Một luận điểm đúng vẫn có thể thua lỗ nếu sai thời điểm, sai tỷ trọng hoặc quản trị rủi ro kém.",
+        "Đạo đức nghề nghiệp, bảo mật thông tin và tránh xung đột lợi ích là yếu tố sống còn trong nghề.",
+        "Người thành công thường có nhật ký đầu tư, quy trình ra quyết định và khả năng học từ sai lầm."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Nhầm lẫn giữa đầu cơ ngắn hạn và đầu tư có luận điểm rõ ràng.",
+    "Chỉ nhìn giá cổ phiếu mà không hiểu doanh nghiệp, dòng tiền, nợ vay và chất lượng lợi nhuận.",
+    "Quá tự tin vào một kịch bản, không chuẩn bị phương án sai.",
+    "Không quản trị tỷ trọng danh mục, thanh khoản và mức lỗ tối đa.",
+    "Dùng thông tin chưa kiểm chứng, tin đồn hoặc cảm xúc thị trường để ra quyết định.",
+    "Không ghi lại giả định đầu tư nên khó học từ kết quả đúng hoặc sai.",
+    "Bỏ qua quy định tuân thủ, bảo mật thông tin và xung đột lợi ích."
+  ],
+  "faq": [
+    [
+      "Nghề đầu tư tài chính có dễ xin việc không?",
+      "Không quá dễ vì yêu cầu cao về phân tích, tư duy thị trường, đạo đức nghề nghiệp và khả năng chịu áp lực. Tuy nhiên, người có nền tảng tài chính, kế toán, chứng khoán, mô hình tài chính và tiếng Anh tốt sẽ có nhiều cơ hội ở công ty chứng khoán, quản lý quỹ, ngân hàng, bảo hiểm và doanh nghiệp đầu tư."
+    ],
+    [
+      "Muốn làm đầu tư tài chính nên học ngành gì?",
+      "Các ngành phù hợp gồm tài chính, ngân hàng, kế toán, kiểm toán, kinh tế, chứng khoán, toán tài chính, phân tích dữ liệu hoặc quản trị kinh doanh. Quan trọng nhất là biết đọc báo cáo tài chính, định giá, hiểu thị trường và quản trị rủi ro."
+    ],
+    [
+      "CFA có bắt buộc không?",
+      "Không bắt buộc cho mọi vị trí, nhưng CFA là lợi thế lớn nếu muốn theo hướng phân tích đầu tư, quản lý danh mục, quản lý quỹ hoặc làm trong tổ chức tài chính quốc tế."
+    ],
+    [
+      "Đầu tư tài chính khác chứng khoán như thế nào?",
+      "Chứng khoán là một mảng quan trọng của đầu tư tài chính. Đầu tư tài chính rộng hơn, có thể gồm cổ phiếu, trái phiếu, quỹ, tiền gửi, sản phẩm lãi suất, tài sản thay thế, vốn tư nhân hoặc các cơ hội đầu tư khác."
+    ],
+    [
+      "Mất bao lâu để lên giám đốc đầu tư?",
+      "Thông thường cần khoảng 8–12 năm hoặc lâu hơn, tùy năng lực, kết quả đầu tư, quy mô tổ chức và khả năng quản lý danh mục, quản trị rủi ro, lãnh đạo đội ngũ."
+    ],
+    [
+      "AI có thay thế người làm đầu tư tài chính không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các việc tổng hợp tin, đọc báo cáo, tạo mô hình mẫu và kiểm tra dữ liệu. Nhưng quyết định đầu tư, trách nhiệm với vốn, quản trị rủi ro, đạo đức nghề nghiệp và niềm tin nhà đầu tư vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về tài chính, ngân hàng, chứng khoán, kế toán và phân tích kinh doanh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về tài chính, kinh tế, đầu tư, ngân hàng và quản trị kinh doanh.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Tài chính",
+      "strength": "Phù hợp người muốn theo tài chính, chứng khoán, kế toán, kiểm toán, thuế và quản lý vốn.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Ngân hàng",
+      "strength": "Mạnh về ngân hàng, tài chính, thị trường vốn và các nghiệp vụ tài chính.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Ngoại thương",
+      "strength": "Có lợi thế về kinh tế quốc tế, tài chính, tiếng Anh và môi trường cạnh tranh cao.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Đầu tư tài chính là nghề có tiềm năng thu nhập cao nhưng không dành cho người thiếu kỷ luật, thiếu đạo đức nghề nghiệp hoặc ra quyết định theo cảm xúc. Để đi xa, người làm đầu tư cần nền tảng tài chính vững, khả năng đọc doanh nghiệp, định giá, quản lý danh mục, kiểm soát rủi ro, sử dụng dữ liệu và chịu trách nhiệm với vốn được giao. Trong bối cảnh AI và dữ liệu ngày càng phát triển, lợi thế lớn nhất không còn là đọc tin nhanh mà là tư duy độc lập, quy trình đầu tư rõ ràng, quản trị rủi ro tốt và khả năng giữ niềm tin qua nhiều chu kỳ thị trường."
+}

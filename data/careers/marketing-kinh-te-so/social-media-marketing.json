@@ -1,0 +1,681 @@
+{
+  "context": {
+    "field": "Marketing – Kinh tế số",
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Social Media Marketing (Tiếp thị mạng xã hội)",
+  "lead": "Social Media Marketing là nghề phù hợp với người nhạy xu hướng, hiểu hành vi người dùng trên mạng xã hội, biết kể chuyện thương hiệu và có khả năng biến nội dung thành tương tác, cộng đồng, khách hàng hoặc doanh thu. Đây là nghề có nhu cầu lớn trong doanh nghiệp, agency, thương mại điện tử, giáo dục, dịch vụ, F&B, thời trang, làm đẹp, bất động sản và kinh tế số. Để đi xa, người làm Social không nên chỉ đăng bài hay chạy theo xu hướng, mà cần hiểu chiến lược nội dung, xây dựng cộng đồng, dữ liệu nền tảng, quản trị khủng hoảng, quảng cáo trả phí, thương mại qua nội dung và vai trò của AI trong sản xuất nội dung.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "7/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực cạnh tranh"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Nhạy xu hướng",
+        "ci-good"
+      ],
+      [
+        "Thích nội dung và cộng đồng",
+        "ci-good"
+      ],
+      [
+        "Biết quan sát hành vi người dùng",
+        "ci-good"
+      ],
+      [
+        "Áp lực tương tác và phản hồi nhanh",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại thay đổi liên tục",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo nội dung",
+        "Rất cao"
+      ],
+      [
+        "Logic dữ liệu",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu khác biệt giữa từng nền tảng mạng xã hội thay vì đăng cùng một nội dung ở mọi nơi.",
+      "Biết chuyển mục tiêu kinh doanh thành kế hoạch nội dung, cộng đồng và chỉ số đo lường.",
+      "Theo dõi xu hướng nhanh nhưng không đánh mất định vị thương hiệu.",
+      "Có khả năng đọc số liệu, tối ưu nội dung và xử lý phản hồi tiêu cực một cách bình tĩnh."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Social Media Marketing"
+    ],
+    [
+      "Tên tiếng Việt gần nhất",
+      "Tiếp thị qua mạng xã hội"
+    ],
+    [
+      "Lĩnh vực",
+      "Marketing – truyền thông – kinh tế số"
+    ],
+    [
+      "Nhóm tính chất",
+      "Nội dung, cộng đồng, nền tảng số, thương hiệu"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–35"
+    ],
+    [
+      "Môi trường",
+      "Doanh nghiệp, agency, thương mại điện tử, truyền thông, startup, làm việc linh hoạt"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật nền tảng/xu hướng",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Content, thiết kế, quay dựng, quảng cáo số, bán hàng, chăm sóc khách hàng, KOL/KOC, nhà sáng tạo nội dung, cộng đồng người dùng, báo chí và đối tác truyền thông"
+    ]
+  ],
+  "path": [
+    {
+      "key": "social-executive",
+      "title": "Chuyên viên Social",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề Social, thường phụ trách lịch đăng bài, viết nội dung ngắn, theo dõi tương tác, phản hồi cộng đồng và hỗ trợ triển khai chiến dịch trên các nền tảng mạng xã hội.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần hiểu hành vi người dùng, giọng thương hiệu, cách vận hành từng nền tảng và cách đọc số liệu cơ bản thay vì chỉ đăng bài theo yêu cầu.",
+      "tasks": [
+        "Lên lịch và đăng nội dung mạng xã hội",
+        "Viết nội dung ngắn cho bài đăng, video ngắn, story hoặc mô tả sản phẩm",
+        "Theo dõi bình luận, tin nhắn, tương tác và phản hồi cộng đồng",
+        "Tổng hợp số liệu cơ bản về lượt tiếp cận, tương tác, lưu, chia sẻ và tăng trưởng người theo dõi"
+      ],
+      "skills": [
+        "Viết nội dung mạng xã hội",
+        "Hiểu nền tảng Facebook, TikTok, Instagram, YouTube, LinkedIn hoặc Zalo",
+        "Canva hoặc công cụ thiết kế cơ bản",
+        "Đọc số liệu tương tác cơ bản"
+      ],
+      "next": [
+        "Nắm chắc giọng thương hiệu và chân dung khách hàng",
+        "Biết lập lịch nội dung theo tuần hoặc tháng",
+        "Hiểu các chỉ số như lượt tiếp cận, tương tác, tỷ lệ nhấp và tỷ lệ chuyển đổi cơ bản",
+        "Rèn kỹ năng xử lý bình luận tiêu cực và phản hồi nhanh"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Đọc hiểu brief, lịch nội dung, báo cáo nền tảng và thuật ngữ marketing cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Viết tốt, biết công cụ quản lý mạng xã hội, hiểu dữ liệu nền tảng, phối hợp với thiết kế và quảng cáo.",
+        "discipline": "Yêu cầu đúng giọng thương hiệu, đúng lịch đăng, báo cáo rõ ràng và tuân thủ quy trình phê duyệt nội dung."
+      }
+    },
+    {
+      "key": "senior-social-executive",
+      "title": "Chuyên viên Social cấp cao",
+      "income": "15–28 triệu/tháng",
+      "desc": "Phụ trách kế hoạch nội dung, quản lý nhiều kênh mạng xã hội, đề xuất ý tưởng chiến dịch, theo dõi hiệu quả và phối hợp với các bộ phận để đạt mục tiêu truyền thông hoặc bán hàng.",
+      "insight": "Đây là bước chuyển từ người thực thi sang người biết lập kế hoạch. Chuyên viên cấp cao cần hiểu mục tiêu thương hiệu, hành trình khách hàng, dữ liệu nội dung và cách tối ưu từng nền tảng.",
+      "tasks": [
+        "Xây dựng kế hoạch nội dung theo tháng hoặc theo chiến dịch",
+        "Đề xuất ý tưởng video ngắn, bài đăng, chuỗi nội dung và hoạt động cộng đồng",
+        "Phân tích hiệu quả nội dung và tối ưu lịch đăng, định dạng, thông điệp",
+        "Phối hợp với thiết kế, quay dựng, quảng cáo, bán hàng và chăm sóc khách hàng"
+      ],
+      "skills": [
+        "Chiến lược nội dung mạng xã hội",
+        "Phân tích dữ liệu nền tảng",
+        "Quản lý cộng đồng",
+        "Lập báo cáo và đề xuất tối ưu"
+      ],
+      "next": [
+        "Biết xây dựng trụ cột nội dung cho thương hiệu",
+        "Có khả năng phân tích nội dung thắng/thua bằng số liệu",
+        "Hiểu phối hợp giữa nội dung tự nhiên và quảng cáo trả phí",
+        "Rèn kỹ năng hướng dẫn nhân sự mới hoặc cộng tác viên nội dung"
+      ],
+      "fdi": {
+        "salary": "22–40 triệu/tháng",
+        "english": "Cần đọc hiểu báo cáo, tài liệu nền tảng và có thể viết hoặc chỉnh nội dung tiếng Anh cơ bản nếu thương hiệu quốc tế yêu cầu.",
+        "skills": "Lập kế hoạch nội dung, quản lý lịch đăng, báo cáo dữ liệu, phối hợp đa phòng ban và hiểu nguyên tắc thương hiệu.",
+        "discipline": "Yêu cầu quy trình phê duyệt chặt chẽ, kiểm soát rủi ro nội dung và báo cáo hiệu quả định kỳ."
+      }
+    },
+    {
+      "key": "social-team-leader",
+      "title": "Trưởng nhóm Social",
+      "income": "25–45 triệu/tháng",
+      "desc": "Quản lý nhóm Social, điều phối nội dung, cộng đồng, chiến dịch và báo cáo hiệu quả trên nhiều nền tảng mạng xã hội.",
+      "insight": "Trưởng nhóm Social cần chuyển từ làm nội dung tốt sang quản lý hệ thống nội dung. Vai trò này đòi hỏi biết phân công, kiểm soát chất lượng, đọc dữ liệu và giữ định vị thương hiệu ổn định.",
+      "tasks": [
+        "Quản lý lịch nội dung và phân công nhân sự trong nhóm",
+        "Kiểm duyệt nội dung trước khi xuất bản",
+        "Theo dõi hiệu quả kênh, chiến dịch và hoạt động cộng đồng",
+        "Phối hợp với quảng cáo số, thương mại điện tử, quan hệ công chúng và chăm sóc khách hàng"
+      ],
+      "skills": [
+        "Quản lý nhóm nội dung",
+        "Kiểm soát chất lượng nội dung",
+        "Đọc báo cáo nền tảng",
+        "Xử lý khủng hoảng truyền thông bước đầu"
+      ],
+      "next": [
+        "Biết quản lý nhiều nền tảng và nhiều chiến dịch cùng lúc",
+        "Có năng lực xây dựng quy trình sản xuất nội dung",
+        "Hiểu ngân sách, chỉ số hiệu quả và mục tiêu kinh doanh",
+        "Rèn kỹ năng quản lý khủng hoảng, phản hồi cộng đồng và báo cáo cho cấp quản lý"
+      ],
+      "fdi": {
+        "salary": "40–70 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để họp, trình bày kế hoạch và báo cáo với quản lý hoặc khu vực nếu cần.",
+        "skills": "Quản lý nhóm, chiến lược nội dung, báo cáo hiệu quả, quản trị rủi ro nội dung và phối hợp chiến dịch.",
+        "discipline": "Áp lực cao về hình ảnh thương hiệu, tốc độ phản hồi, kiểm soát nội dung và mục tiêu tăng trưởng."
+      }
+    },
+    {
+      "key": "social-media-manager",
+      "title": "Trưởng phòng Social Media",
+      "income": "40–80 triệu/tháng",
+      "desc": "Quản lý chiến lược mạng xã hội của thương hiệu hoặc nhiều nhãn hàng, chịu trách nhiệm về định vị, nội dung, cộng đồng, chiến dịch, ngân sách và hiệu quả truyền thông số.",
+      "insight": "Ở cấp trưởng phòng, Social Media không còn là đăng bài mà là quản trị tài sản truyền thông số của thương hiệu. Người làm tốt cần hiểu chiến lược thương hiệu, dữ liệu, quảng cáo, cộng đồng, khủng hoảng và doanh thu.",
+      "tasks": [
+        "Xây dựng chiến lược mạng xã hội theo mục tiêu thương hiệu và kinh doanh",
+        "Quản lý đội ngũ Social, nội dung, cộng đồng và đối tác sáng tạo",
+        "Phối hợp với quảng cáo số, bán hàng, thương mại điện tử và quan hệ công chúng",
+        "Theo dõi ngân sách, chỉ số hiệu quả, rủi ro truyền thông và tăng trưởng kênh"
+      ],
+      "skills": [
+        "Chiến lược mạng xã hội",
+        "Quản lý ngân sách truyền thông",
+        "Quản trị cộng đồng và khủng hoảng",
+        "Lãnh đạo phòng ban"
+      ],
+      "next": [
+        "Nắm vững chiến lược truyền thông số đa kênh",
+        "Biết gắn mạng xã hội với nhận diện thương hiệu, doanh thu và dữ liệu khách hàng",
+        "Có năng lực làm việc với lãnh đạo, agency, nền tảng và đối tác nhà sáng tạo",
+        "Phát triển tư duy điều hành truyền thông cấp cao"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để trình bày chiến lược, báo cáo hiệu quả và phối hợp với đội khu vực hoặc tập đoàn.",
+        "skills": "Chiến lược thương hiệu, quản lý truyền thông số, phân tích dữ liệu, quản trị khủng hoảng, quản lý đội nhóm.",
+        "discipline": "Chuẩn mực cao về phê duyệt nội dung, bảo vệ thương hiệu, quản trị rủi ro và báo cáo theo hệ thống."
+      }
+    },
+    {
+      "key": "digital-communications-director",
+      "title": "Giám đốc truyền thông số",
+      "income": "80–200+ triệu/tháng",
+      "desc": "Cấp quản lý cao, chịu trách nhiệm định hướng truyền thông số, danh tiếng thương hiệu, hệ sinh thái nội dung, cộng đồng, dữ liệu, nền tảng và tăng trưởng ảnh hưởng số của doanh nghiệp.",
+      "insight": "Ở cấp giám đốc, năng lực Social chỉ là nền tảng. Điều quan trọng hơn là tư duy truyền thông tích hợp, quản trị danh tiếng, dữ liệu khách hàng, công nghệ, khủng hoảng và năng lực dẫn dắt đội ngũ đa chuyên môn.",
+      "tasks": [
+        "Xây dựng chiến lược truyền thông số dài hạn",
+        "Quản trị danh tiếng thương hiệu trên môi trường số",
+        "Điều phối Social, nội dung, quảng cáo số, quan hệ công chúng, cộng đồng và nhà sáng tạo",
+        "Tham gia quyết định về ngân sách, tăng trưởng, dữ liệu khách hàng và rủi ro truyền thông"
+      ],
+      "skills": [
+        "Chiến lược truyền thông số",
+        "Quản trị danh tiếng",
+        "Lãnh đạo cấp cao",
+        "Ra quyết định dựa trên dữ liệu"
+      ],
+      "next": [
+        "Mở rộng sang vai trò Giám đốc Marketing",
+        "Phát triển năng lực quản trị thương hiệu cấp công ty",
+        "Tham gia chiến lược tăng trưởng số và dữ liệu khách hàng",
+        "Tư vấn truyền thông, thương hiệu hoặc kinh tế nhà sáng tạo cấp cao"
+      ],
+      "fdi": {
+        "salary": "150–300+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, đối tác quốc tế, nền tảng và đội ngũ khu vực.",
+        "skills": "Chiến lược truyền thông số, quản trị thương hiệu, quản trị khủng hoảng, dữ liệu khách hàng, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu bảo vệ danh tiếng, minh bạch dữ liệu, tốc độ ra quyết định và trách nhiệm lớn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-mang-xa-hoi",
+      "title": "Chuyên viên mạng xã hội",
+      "short": "Lên lịch, viết nội dung, đăng bài, theo dõi tương tác và báo cáo hiệu quả kênh mạng xã hội.",
+      "subtitle": "Vị trí phổ biến nhất cho người mới vào nghề Social.",
+      "role": "Triển khai hoạt động hằng ngày trên các kênh mạng xã hội của thương hiệu.",
+      "responsibilities": [
+        "Đảm bảo nội dung được đăng đúng lịch, đúng giọng thương hiệu.",
+        "Theo dõi tương tác, phản hồi và tình trạng kênh.",
+        "Hỗ trợ tăng nhận biết thương hiệu, tương tác và chuyển đổi cơ bản."
+      ],
+      "tasks": [
+        "Viết bài đăng, mô tả video, nội dung story hoặc nội dung ngắn.",
+        "Đăng bài và kiểm tra hiển thị trên từng nền tảng.",
+        "Theo dõi bình luận, tin nhắn và phản hồi người dùng.",
+        "Tổng hợp số liệu tuần hoặc tháng."
+      ],
+      "skills": [
+        "Viết ngắn gọn",
+        "Hiểu mạng xã hội",
+        "Canva",
+        "Đọc số liệu cơ bản"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành marketing, truyền thông, báo chí, quan hệ công chúng, thương mại điện tử hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có năng lực viết, tư duy nội dung, hiểu nền tảng và có sản phẩm thực tế."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch đăng, phản hồi cộng đồng và cập nhật xu hướng.",
+        "Trong ngày viết nội dung, đăng bài, phối hợp thiết kế/quay dựng và theo dõi tương tác.",
+        "Cuối ngày cập nhật số liệu, ghi nhận phản hồi nổi bật và chuẩn bị nội dung tiếp theo."
+      ],
+      "next": "Muốn lên chuyên viên cấp cao cần học lập kế hoạch nội dung, phân tích số liệu, tối ưu định dạng và hiểu mục tiêu kinh doanh."
+    },
+    {
+      "key": "chuyen-vien-phat-trien-cong-dong",
+      "title": "Chuyên viên phát triển cộng đồng",
+      "short": "Xây dựng, chăm sóc và phát triển cộng đồng người dùng, khách hàng hoặc người hâm mộ thương hiệu.",
+      "subtitle": "Phù hợp người giao tiếp tốt, kiên nhẫn và hiểu tâm lý cộng đồng.",
+      "role": "Duy trì tương tác, tạo hoạt động cộng đồng và biến người theo dõi thành nhóm người dùng gắn bó hơn với thương hiệu.",
+      "responsibilities": [
+        "Tăng chất lượng tương tác trong cộng đồng.",
+        "Giữ môi trường thảo luận tích cực, đúng quy định và đúng định vị thương hiệu.",
+        "Phát hiện vấn đề, phản hồi tiêu cực hoặc cơ hội nội dung từ cộng đồng."
+      ],
+      "tasks": [
+        "Quản lý nhóm cộng đồng, kênh trao đổi hoặc trang người hâm mộ.",
+        "Tổ chức hoạt động tương tác, thử thách, bình chọn hoặc hỏi đáp.",
+        "Phản hồi, điều phối thảo luận và xử lý bình luận tiêu cực.",
+        "Tổng hợp phản hồi người dùng để báo cáo cho marketing, sản phẩm hoặc chăm sóc khách hàng."
+      ],
+      "skills": [
+        "Giao tiếp cộng đồng",
+        "Điều phối thảo luận",
+        "Xử lý xung đột",
+        "Thấu hiểu người dùng"
+      ],
+      "degree": [
+        "Marketing, truyền thông, quan hệ công chúng, tâm lý học, xã hội học, quản trị kinh doanh hoặc ngành liên quan.",
+        "Ưu tiên người từng quản lý cộng đồng, câu lạc bộ, nhóm khách hàng hoặc kênh nội dung cá nhân."
+      ],
+      "day": [
+        "Sáng kiểm tra bài đăng, bình luận, tin nhắn và vấn đề cần xử lý.",
+        "Trong ngày tạo hoạt động cộng đồng, phản hồi người dùng và phối hợp với nội dung/chăm sóc khách hàng.",
+        "Cuối ngày tổng hợp phản hồi nổi bật, cảnh báo rủi ro và ý tưởng cải thiện cộng đồng."
+      ],
+      "next": "Có thể phát triển lên quản lý cộng đồng, trưởng nhóm Social hoặc chuyên viên chiến lược cộng đồng."
+    },
+    {
+      "key": "social-executive",
+      "title": "Social Executive",
+      "short": "Triển khai kế hoạch Social theo chiến dịch, theo dõi nội dung, cộng đồng, số liệu và phối hợp với các bộ phận liên quan.",
+      "subtitle": "Tên chức danh tiếng Anh phổ biến trong agency và doanh nghiệp có hệ thống marketing chuyên nghiệp.",
+      "role": "Thực thi kế hoạch mạng xã hội từ ý tưởng, lịch nội dung, phối hợp sản xuất đến báo cáo hiệu quả.",
+      "responsibilities": [
+        "Đảm bảo chiến dịch Social được triển khai đúng tiến độ.",
+        "Phối hợp giữa nội dung, thiết kế, quảng cáo, người ảnh hưởng và khách hàng nội bộ.",
+        "Theo dõi chỉ số hiệu quả và đề xuất tối ưu."
+      ],
+      "tasks": [
+        "Nhận brief và chuyển thành kế hoạch nội dung chi tiết.",
+        "Theo dõi tiến độ sản xuất bài đăng, video, hình ảnh và nội dung tương tác.",
+        "Làm việc với người ảnh hưởng, cộng tác viên hoặc đối tác sáng tạo khi cần.",
+        "Lập báo cáo sau chiến dịch."
+      ],
+      "skills": [
+        "Quản lý chiến dịch nhỏ",
+        "Làm việc với brief",
+        "Phối hợp đa bộ phận",
+        "Báo cáo hiệu quả"
+      ],
+      "degree": [
+        "Marketing, truyền thông, quảng cáo, quan hệ công chúng, thương mại điện tử hoặc ngành liên quan.",
+        "Agency thường ưu tiên người có khả năng làm nhiều nhãn hàng, chịu deadline và giao tiếp tốt."
+      ],
+      "day": [
+        "Sáng kiểm tra tiến độ chiến dịch, phản hồi từ khách hàng nội bộ hoặc quản lý.",
+        "Trong ngày phối hợp sản xuất nội dung, theo dõi đăng tải và xử lý phát sinh.",
+        "Cuối ngày cập nhật trạng thái công việc, số liệu và việc cần ưu tiên."
+      ],
+      "next": "Có thể phát triển lên chuyên viên Social cấp cao, trưởng nhóm Social hoặc chuyển sang tiếp thị nội dung, tiếp thị số."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Chiến lược nội dung mạng xã hội",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Viết nội dung ngắn",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu nền tảng",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý cộng đồng",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Quản trị khủng hoảng truyền thông",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Nền tảng",
+      "items": [
+        {
+          "text": "Facebook",
+          "url": ""
+        },
+        {
+          "text": "TikTok",
+          "url": ""
+        },
+        {
+          "text": "YouTube",
+          "url": ""
+        },
+        {
+          "text": "Instagram",
+          "url": ""
+        },
+        {
+          "text": "LinkedIn",
+          "url": ""
+        },
+        {
+          "text": "Zalo",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Công cụ",
+      "items": [
+        {
+          "text": "Meta Business Suite",
+          "url": ""
+        },
+        {
+          "text": "TikTok Creative Center",
+          "url": ""
+        },
+        {
+          "text": "YouTube Studio",
+          "url": ""
+        },
+        {
+          "text": "Canva",
+          "url": ""
+        },
+        {
+          "text": "CapCut",
+          "url": ""
+        },
+        {
+          "text": "Google Analytics",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "AI hỗ trợ viết và lên ý tưởng",
+          "url": ""
+        },
+        {
+          "text": "Quay dựng video ngắn",
+          "url": ""
+        },
+        {
+          "text": "Quảng cáo trả phí trên mạng xã hội",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng làm việc với KOL/KOC",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết nháp nội dung",
+      "Cao",
+      "AI có thể tạo nhiều phương án tiêu đề, mô tả, kịch bản ngắn và lịch nội dung, nhưng vẫn cần người kiểm soát giọng thương hiệu, bối cảnh và tính phù hợp."
+    ],
+    [
+      "Lên ý tưởng chiến dịch",
+      "Trung bình – cao",
+      "AI hỗ trợ gợi ý ý tưởng, phân nhóm nội dung và biến tấu thông điệp, nhưng ý tưởng tốt vẫn cần hiểu thị trường, thương hiệu và hành vi người dùng Việt Nam."
+    ],
+    [
+      "Thiết kế và dựng video cơ bản",
+      "Trung bình – cao",
+      "Công cụ AI có thể hỗ trợ tạo hình ảnh, phụ đề, cắt video, chỉnh âm thanh và tái sử dụng nội dung nhanh hơn."
+    ],
+    [
+      "Quản trị cộng đồng và xử lý khủng hoảng",
+      "Thấp – trung bình",
+      "AI có thể gợi ý phản hồi hoặc phát hiện cảm xúc tiêu cực, nhưng các tình huống nhạy cảm vẫn cần con người đánh giá rủi ro và chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để tăng tốc nghiên cứu, viết nháp, tạo ý tưởng và phân tích nội dung thay vì chỉ dùng để sao chép bài đăng.",
+      "Phát triển năng lực chiến lược nội dung, định vị thương hiệu và hiểu hành vi người dùng để không bị thay thế bởi công cụ.",
+      "Biết đọc số liệu nền tảng, phát hiện nội dung hiệu quả và tối ưu theo mục tiêu kinh doanh.",
+      "Nâng cấp kỹ năng video ngắn, kể chuyện thương hiệu, quản lý cộng đồng và xử lý khủng hoảng.",
+      "Hiểu thương mại qua nội dung, người ảnh hưởng, cộng đồng và dữ liệu khách hàng."
+    ]
+  },
+  "forecast": [
+    [
+      "Video ngắn tiếp tục là định dạng chủ lực",
+      "TikTok, Reels, Shorts và video ngắn trên các nền tảng sẽ tiếp tục là kênh quan trọng để tạo nhận biết, tương tác và bán hàng."
+    ],
+    [
+      "Nội dung do AI tạo ra làm thị trường cạnh tranh hơn",
+      "Số lượng nội dung tăng mạnh khiến thương hiệu cần giọng nói riêng, góc nhìn thật, dữ liệu người dùng và khả năng xây dựng cộng đồng."
+    ],
+    [
+      "Social gắn chặt hơn với bán hàng và chăm sóc khách hàng",
+      "Mạng xã hội không chỉ để truyền thông mà còn là nơi tư vấn, chốt đơn, xử lý phản hồi, tạo cộng đồng và nuôi dưỡng khách hàng."
+    ],
+    [
+      "Quản trị rủi ro nội dung quan trọng hơn",
+      "Nội dung sai, phản hồi chậm hoặc xử lý khủng hoảng kém có thể ảnh hưởng trực tiếp đến uy tín thương hiệu trong thời gian ngắn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Content Marketing (Tiếp thị nội dung)",
+      "url": "/nghe-nghiep/content-marketing",
+      "desc": "Gần với Social ở kỹ năng viết, lập kế hoạch nội dung, hiểu khách hàng và xây dựng thông điệp thương hiệu."
+    },
+    {
+      "title": "Digital Marketing (Tiếp thị số)",
+      "url": "/nghe-nghiep/digital-marketing",
+      "desc": "Phù hợp người muốn mở rộng sang quảng cáo trả phí, dữ liệu, chuyển đổi, tối ưu kênh và chiến dịch đa nền tảng."
+    },
+    {
+      "title": "Sáng tạo nội dung số",
+      "url": "/nghe-nghiep/sang-tao-noi-dung-so",
+      "desc": "Phù hợp người hiểu nền tảng, nhà sáng tạo, cộng đồng, nội dung cá nhân, hợp tác thương hiệu và kiếm tiền từ ảnh hưởng số."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Trung tâm lớn về marketing, thương mại điện tử, bán lẻ, F&B, thời trang, làm đẹp, startup, agency và kinh tế nhà sáng tạo."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều tập đoàn, cơ quan, doanh nghiệp dịch vụ, giáo dục, công nghệ, agency, truyền thông và thương mại điện tử."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Thị trường tăng trưởng trong du lịch, dịch vụ, giáo dục, bất động sản, công nghệ và doanh nghiệp hướng đến khách hàng trẻ."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Nhu cầu tăng từ logistics, công nghiệp, dịch vụ, giáo dục, bán lẻ và doanh nghiệp địa phương cần xây dựng thương hiệu số."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Phù hợp với thương mại địa phương, nông sản, giáo dục, dịch vụ, du lịch miền Tây và kinh doanh qua nền tảng số."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Trung bình – cao",
+      "Có tiềm năng trong du lịch, khách sạn, F&B, dịch vụ địa phương, bất động sản nghỉ dưỡng và xây dựng thương hiệu điểm đến."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ tốc độ xu hướng, lịch đăng liên tục, chỉ số tương tác, phản hồi người dùng và yêu cầu tăng trưởng kênh.",
+        "Chiến dịch lớn, ra mắt sản phẩm, sự kiện hoặc khủng hoảng truyền thông có thể khiến công việc kéo dài ngoài giờ.",
+        "Nội dung có thể bị đánh giá công khai ngay lập tức, nên người làm nghề cần vững tâm lý và biết học từ phản hồi."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Công việc văn phòng hoặc làm linh hoạt có thể cân bằng tốt nếu thương hiệu có quy trình nội dung rõ.",
+        "Agency, thương mại điện tử, giải trí, F&B hoặc chiến dịch nhiều nền tảng thường có deadline gấp và thay đổi nhanh.",
+        "Khi lên quản lý, thời gian viết bài giảm nhưng áp lực chiến lược, con người, khủng hoảng và kết quả kinh doanh tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Theo dõi mạng xã hội liên tục dễ gây quá tải thông tin, căng thẳng và mất tập trung.",
+        "Làm việc nhiều với màn hình, lịch đăng ngoài giờ và phản hồi tiêu cực có thể ảnh hưởng đến giấc ngủ và tinh thần.",
+        "Cần thiết lập giới hạn công việc, quy trình phản hồi khủng hoảng và phân ca quản lý cộng đồng nếu kênh lớn."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Người làm Social không chỉ đăng bài; họ đang quản lý một phần hình ảnh và quan hệ của thương hiệu với công chúng.",
+        "Nội dung viral chưa chắc là nội dung tốt nếu không phục vụ đúng mục tiêu thương hiệu hoặc kinh doanh.",
+        "Muốn tăng thu nhập cần biết chiến lược, dữ liệu, quảng cáo, cộng đồng và quản trị rủi ro, không chỉ viết caption hay bắt trend."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chạy theo xu hướng mà không kiểm tra xem có phù hợp với thương hiệu hay không.",
+    "Chỉ quan tâm lượt thích, không đo lường chất lượng tương tác, khách hàng tiềm năng hoặc chuyển đổi.",
+    "Đăng cùng một nội dung lên mọi nền tảng mà không điều chỉnh theo hành vi người dùng từng kênh.",
+    "Không lưu lại dữ liệu, bài học chiến dịch và phản hồi cộng đồng để tối ưu lần sau.",
+    "Dùng AI tạo nội dung hàng loạt nhưng không kiểm tra giọng thương hiệu, tính đúng sai và rủi ro truyền thông."
+  ],
+  "faq": [
+    [
+      "Social Media Marketing có dễ xin việc không?",
+      "Có. Nhu cầu tuyển dụng ổn định vì hầu hết doanh nghiệp đều cần hiện diện trên mạng xã hội. Tuy nhiên, vị trí tốt thường yêu cầu có sản phẩm thực tế, biết viết, hiểu nền tảng, đọc số liệu và phối hợp với thiết kế hoặc quay dựng."
+    ],
+    [
+      "Social Media Marketing có phải chỉ là đăng bài không?",
+      "Không. Đăng bài chỉ là phần thực thi. Nghề này còn bao gồm lập kế hoạch nội dung, xây dựng cộng đồng, phân tích dữ liệu, quản trị hình ảnh thương hiệu, phối hợp quảng cáo và xử lý phản hồi người dùng."
+    ],
+    [
+      "Người trái ngành có theo nghề Social được không?",
+      "Có thể. Người trái ngành nên bắt đầu bằng kỹ năng viết, hiểu nền tảng, xây kênh cá nhân hoặc làm dự án nhỏ để có hồ sơ năng lực thực tế."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm Social?",
+      "Thông thường cần khoảng 3–5 năm nếu có kinh nghiệm nhiều nền tảng, biết lập kế hoạch, phân tích số liệu, quản lý cộng đồng và hướng dẫn nhân sự mới."
+    ],
+    [
+      "AI có làm nghề Social mất việc không?",
+      "AI sẽ thay thế nhiều phần việc viết nháp, lên ý tưởng cơ bản, tạo hình ảnh và dựng video đơn giản. Nhưng chiến lược thương hiệu, hiểu cộng đồng, xử lý khủng hoảng và ra quyết định nội dung vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về marketing, quản trị kinh doanh, truyền thông và nghiên cứu thị trường.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp người muốn theo marketing, kinh doanh số, thương mại điện tử và quản trị thương hiệu.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Báo chí và Tuyên truyền",
+      "strength": "Mạnh về báo chí, truyền thông, quan hệ công chúng, nội dung và tư duy công chúng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Có lợi thế về truyền thông số, công nghệ, thiết kế, kinh doanh số và môi trường thực hành.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Social Media Marketing là nghề hấp dẫn trong marketing hiện đại vì gắn trực tiếp với mạng xã hội, nội dung, cộng đồng, thương hiệu và tăng trưởng số. Nghề này phù hợp với người nhạy xu hướng, viết tốt, hiểu hành vi người dùng và chịu được áp lực phản hồi nhanh. Để đi xa, người làm Social cần vượt khỏi việc đăng bài, nâng cấp lên chiến lược nội dung, dữ liệu nền tảng, quản trị cộng đồng, xử lý khủng hoảng, quảng cáo trả phí, AI và truyền thông số tổng thể."
+}

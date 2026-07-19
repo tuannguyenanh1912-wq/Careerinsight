@@ -1,0 +1,689 @@
+{
+  "context": {
+    "field": "Thiết kế – Đa phương tiện – Sáng tạo số",
+    "fieldUrl": "/linh-vuc/thiet-ke-da-phuong-tien-sang-tao-so",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Game Art",
+  "lead": "Game Art là nghề phù hợp với người có năng khiếu mỹ thuật, thích thế giới trò chơi, nhân vật, bối cảnh, màu sắc và kể chuyện bằng hình ảnh. Đây là nhóm nghề quan trọng trong ngành game, tham gia tạo nên phong cách thị giác, nhân vật, môi trường, đạo cụ, giao diện và cảm xúc trải nghiệm của người chơi. Để đi xa, người làm Game Art cần vượt khỏi việc vẽ đẹp đơn thuần, hiểu quy trình sản xuất game, yêu cầu kỹ thuật của game engine, tối ưu tài nguyên, làm việc với thiết kế game, lập trình, hoạt họa và định hướng mỹ thuật tổng thể.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "7/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực cạnh tranh"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích vẽ và hình ảnh",
+        "ci-good"
+      ],
+      [
+        "Yêu thích game",
+        "ci-good"
+      ],
+      [
+        "Có gu thẩm mỹ",
+        "ci-good"
+      ],
+      [
+        "Cần portfolio mạnh",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại sửa bài nhiều lần",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Sáng tạo thị giác",
+        "Rất cao"
+      ],
+      [
+        "Kỷ luật luyện tập",
+        "Cao"
+      ],
+      [
+        "Tư duy kỹ thuật",
+        "Trung bình – cao"
+      ],
+      [
+        "Giao tiếp nhóm",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Có nền tảng mỹ thuật vững: hình khối, ánh sáng, màu sắc, bố cục, giải phẫu và phối cảnh.",
+      "Hiểu phong cách thị giác của từng dòng game như game di động, game nhập vai, game chiến thuật, game casual hoặc game AAA.",
+      "Biết nhận phản hồi, sửa sản phẩm nhanh và giữ chất lượng ổn định qua nhiều vòng duyệt.",
+      "Có khả năng làm việc theo quy trình sản xuất game, hiểu giới hạn kỹ thuật, tối ưu tài nguyên và phối hợp tốt với thiết kế game, lập trình, hoạt họa."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Game Art"
+    ],
+    [
+      "Tên tiếng Việt gần nghĩa",
+      "Mỹ thuật game / Họa sĩ game"
+    ],
+    [
+      "Tên quốc tế",
+      "Game Artist"
+    ],
+    [
+      "Lĩnh vực",
+      "Thiết kế – đã phương tiện – sáng tạo số"
+    ],
+    [
+      "Nhóm tính chất",
+      "Mỹ thuật số, sáng tạo hình ảnh, sản xuất game"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–38"
+    ],
+    [
+      "Môi trường",
+      "Studio game, công ty gia công mỹ thuật game, công ty giải trí số, làm việc từ xa hoặc tự do"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/xu hướng",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Nhà thiết kế game, lập trình game, hoạt họa, dựng hình 3D, đạo diễn mỹ thuật, nhà sản xuất, cộng đồng họa sĩ số, studio game trong và ngoài nước"
+    ]
+  ],
+  "path": [
+    {
+      "key": "game-artist",
+      "title": "Họa sĩ game",
+      "income": "10–20 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề Game Art, thường thực hiện các sản phẩm mỹ thuật theo yêu cầu như nhân vật, đạo cụ, môi trường, biểu tượng, vật phẩm hoặc hình ảnh quảng bá trong game.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần tập trung vào kỹ năng mỹ thuật cơ bản, tốc độ hoàn thiện bài, khả năng đọc yêu cầu, làm đúng phong cách và xây portfolio thay vì chỉ vẽ theo sở thích cá nhân.",
+      "tasks": [
+        "Vẽ nhân vật, vật phẩm, đạo cụ hoặc bối cảnh theo yêu cầu",
+        "Chỉnh sửa sản phẩm theo phản hồi của trưởng nhóm hoặc giám đốc mỹ thuật",
+        "Chuẩn bị file mỹ thuật đúng định dạng cho nhóm kỹ thuật",
+        "Tham gia nghiên cứu phong cách hình ảnh và moodboard cho dự án"
+      ],
+      "skills": [
+        "Mỹ thuật cơ bản",
+        "Vẽ số",
+        "Photoshop hoặc phần mềm vẽ tương đương",
+        "Hiểu phong cách hình ảnh game"
+      ],
+      "next": [
+        "Xây portfolio có ít nhất 8–12 sản phẩm tốt theo một định hướng rõ ràng",
+        "Nắm chắc ánh sáng, màu sắc, giải phẫu, phối cảnh và bố cục",
+        "Biết làm việc theo brief và sửa bài theo phản hồi",
+        "Hiểu quy trình đưa tài nguyên mỹ thuật vào game ở mức cơ bản"
+      ],
+      "fdi": {
+        "salary": "15–30 triệu/tháng",
+        "english": "Đọc hiểu yêu cầu mỹ thuật, phản hồi và thuật ngữ sản xuất game bằng tiếng Anh là lợi thế.",
+        "skills": "Vẽ số tốt, quản lý file chuẩn, hiểu phong cách quốc tế, biết game engine hoặc quy trình sản xuất game là điểm cộng.",
+        "discipline": "Yêu cầu đúng deadline, đúng phong cách, quản lý phiên bản file rõ ràng và phản hồi nhanh."
+      }
+    },
+    {
+      "key": "senior-game-artist",
+      "title": "Họa sĩ game cấp cao",
+      "income": "20–40 triệu/tháng",
+      "desc": "Họa sĩ có kinh nghiệm, phụ trách tài nguyên mỹ thuật phức tạp hơn, giữ chất lượng hình ảnh ổn định và có thể hướng dẫn họa sĩ mới trong dự án.",
+      "insight": "Đây là bước chuyển từ người làm theo yêu cầu sang người góp phần định hình chất lượng mỹ thuật. Họa sĩ cấp cao cần có gu thẩm mỹ rõ, hiểu kỹ thuật và biết tối ưu sản phẩm cho game.",
+      "tasks": [
+        "Thực hiện các nhân vật, bối cảnh hoặc bộ tài nguyên quan trọng",
+        "Rà soát chất lượng sản phẩm của họa sĩ junior",
+        "Đề xuất hướng hình ảnh phù hợp với lối chơi và đối tượng người chơi",
+        "Phối hợp với lập trình, hoạt họa và thiết kế game để tối ưu tài nguyên"
+      ],
+      "skills": [
+        "Phong cách mỹ thuật ổn định",
+        "Tối ưu tài nguyên game",
+        "Phản biện hình ảnh",
+        "Hướng dẫn họa sĩ mới"
+      ],
+      "next": [
+        "Có khả năng giữ đồng nhất phong cách cho nhiều asset trong cùng dự án",
+        "Hiểu ràng buộc kỹ thuật như kích thước, dung lượng, texture, polygon hoặc hiệu năng",
+        "Biết góp ý sản phẩm cho người khác một cách rõ ràng",
+        "Rèn năng lực quản lý tiến độ và chất lượng nhóm nhỏ"
+      ],
+      "fdi": {
+        "salary": "30–60 triệu/tháng",
+        "english": "Cần đọc hiểu brief, trao đổi phản hồi và làm việc với khách hàng hoặc nhóm quốc tế bằng tiếng Anh ở mức khá.",
+        "skills": "Concept art, dựng hình 3D cơ bản hoặc hiểu pipeline game là lợi thế; portfolio cần thể hiện chất lượng thương mại.",
+        "discipline": "Yêu cầu chất lượng ổn định, giao file đúng chuẩn, sửa nhanh và phối hợp đa bộ phận."
+      }
+    },
+    {
+      "key": "game-art-lead",
+      "title": "Trưởng nhóm Game Art",
+      "income": "35–70 triệu/tháng",
+      "desc": "Người quản lý nhóm họa sĩ game, phân công công việc, kiểm soát chất lượng hình ảnh, tiến độ và sự đồng nhất phong cách mỹ thuật của dự án.",
+      "insight": "Trưởng nhóm Game Art không chỉ vẽ tốt mà phải biết dẫn dắt đội ngũ. Thành công phụ thuộc vào khả năng chia nhỏ việc, kiểm soát chất lượng, phản hồi hiệu quả và giữ tinh thần sáng tạo trong deadline.",
+      "tasks": [
+        "Phân công công việc cho họa sĩ trong nhóm",
+        "Kiểm tra chất lượng nhân vật, môi trường, đạo cụ và giao diện hình ảnh",
+        "Xây dựng hướng dẫn phong cách mỹ thuật cho dự án",
+        "Làm việc với thiết kế game, lập trình, hoạt họa và quản lý sản xuất"
+      ],
+      "skills": [
+        "Quản lý nhóm sáng tạo",
+        "Kiểm soát phong cách hình ảnh",
+        "Lập kế hoạch sản xuất mỹ thuật",
+        "Giao tiếp và phản hồi sản phẩm"
+      ],
+      "next": [
+        "Biết xây dựng art bible hoặc tài liệu định hướng mỹ thuật",
+        "Có khả năng lập kế hoạch sản xuất asset theo sprint hoặc milestone",
+        "Quản lý chất lượng và tiến độ của nhiều họa sĩ cùng lúc",
+        "Rèn tư duy mỹ thuật cấp dự án, không chỉ cấp sản phẩm lẻ"
+      ],
+      "fdi": {
+        "salary": "60–100 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, phản hồi, trình bày hướng mỹ thuật và trao đổi với khách hàng quốc tế.",
+        "skills": "Quản lý pipeline mỹ thuật, kiểm soát chất lượng, hiểu game engine, biết phối hợp với sản xuất và kỹ thuật.",
+        "discipline": "Áp lực cao về tiến độ, chất lượng, giao tiếp, tài liệu hóa và quản lý kỳ vọng khách hàng."
+      }
+    },
+    {
+      "key": "game-art-director",
+      "title": "Giám đốc mỹ thuật game",
+      "income": "60–150 triệu/tháng",
+      "desc": "Người chịu trách nhiệm định hướng mỹ thuật tổng thể của game, từ phong cách nhân vật, môi trường, màu sắc, ánh sáng, giao diện hình ảnh đến chất lượng thẩm mỹ cuối cùng.",
+      "insight": "Ở cấp này, năng lực vẽ chỉ là nền tảng. Điều quan trọng hơn là tư duy thị giác toàn cục, khả năng ra quyết định mỹ thuật, dẫn dắt nhiều nhóm và bảo vệ phong cách hình ảnh trước yêu cầu kinh doanh, kỹ thuật và trải nghiệm người chơi.",
+      "tasks": [
+        "Xây dựng phong cách mỹ thuật tổng thể của game",
+        "Duyệt concept, nhân vật, môi trường, giao diện và tài nguyên hình ảnh quan trọng",
+        "Làm việc với giám đốc sáng tạo, thiết kế game, kỹ thuật và sản xuất",
+        "Đảm bảo hình ảnh game phù hợp với thị trường, người chơi và năng lực sản xuất"
+      ],
+      "skills": [
+        "Định hướng mỹ thuật",
+        "Lãnh đạo sáng tạo",
+        "Tư duy trải nghiệm người chơi",
+        "Quản lý chất lượng hình ảnh"
+      ],
+      "next": [
+        "Mở rộng năng lực từ mỹ thuật sang trải nghiệm tổng thể của game",
+        "Hiểu thị trường, người chơi, thương hiệu và chiến lược sản phẩm",
+        "Phát triển khả năng ra quyết định ở cấp dự án hoặc nhiều dự án",
+        "Rèn năng lực dẫn dắt sáng tạo liên phòng ban"
+      ],
+      "fdi": {
+        "salary": "100–220 triệu/tháng tùy quy mô studio và dự án",
+        "english": "Cần tiếng Anh chuyên nghiệp để trình bày định hướng mỹ thuật, phản biện sáng tạo và làm việc với studio, khách hàng hoặc nhà phát hành quốc tế.",
+        "skills": "Định hướng nghệ thuật, quản lý đội ngũ, tài liệu hóa phong cách, hiểu sản xuất game và xu hướng thị trường toàn cầu.",
+        "discipline": "Chịu trách nhiệm lớn về chất lượng hình ảnh, tiến độ mỹ thuật, tính nhất quán thương hiệu và hiệu quả sản xuất."
+      }
+    },
+    {
+      "key": "game-creative-director",
+      "title": "Giám đốc sáng tạo game",
+      "income": "100–300+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình sáng tạo game, chịu trách nhiệm về tầm nhìn sáng tạo tổng thể: thế giới game, trải nghiệm người chơi, phong cách hình ảnh, cảm xúc, câu chuyện, nhận diện sản phẩm và hướng phát triển dài hạn.",
+      "insight": "Giám đốc sáng tạo game không chỉ quyết định game trông như thế nào mà còn định hình game mang lại cảm giác gì, phục vụ ai và khác biệt ra sao. Đây là vai trò cần kết hợp mỹ thuật, thiết kế game, thị trường, kể chuyện, sản xuất và lãnh đạo.",
+      "tasks": [
+        "Xây dựng tầm nhìn sáng tạo cho game hoặc dòng sản phẩm game",
+        "Định hướng thế giới, nhân vật, mỹ thuật, trải nghiệm và cảm xúc người chơi",
+        "Làm việc với lãnh đạo sản phẩm, sản xuất, thiết kế game, kỹ thuật và tiếp thị",
+        "Ra quyết định về phong cách, phạm vi sáng tạo, ưu tiên sản xuất và bản sắc thương hiệu game"
+      ],
+      "skills": [
+        "Tư duy sáng tạo cấp sản phẩm",
+        "Lãnh đạo liên phòng ban",
+        "Kể chuyện và xây dựng thế giới",
+        "Chiến lược trải nghiệm người chơi"
+      ],
+      "next": [
+        "Sáng lập hoặc đồng sáng lập studio game",
+        "Giám đốc sản phẩm game",
+        "Giám đốc sáng tạo cấp công ty",
+        "Tư vấn sáng tạo, xây dựng thương hiệu game hoặc phát triển tài sản trí tuệ"
+      ],
+      "fdi": {
+        "salary": "180–500+ triệu/tháng tùy studio, thị trường và quyền lợi dự án",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp lãnh đạo để làm việc với nhà phát hành, đối tác, đội ngũ đa quốc gia và cộng đồng quốc tế.",
+        "skills": "Tầm nhìn sáng tạo, lãnh đạo sản phẩm, định hướng thương hiệu, hiểu thị trường game, quản lý đội ngũ cấp cao.",
+        "discipline": "Áp lực rất cao vì quyết định sáng tạo ảnh hưởng trực tiếp đến bản sắc sản phẩm, chi phí sản xuất, khả năng thương mại và thành công dài hạn của game."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "hoa-si-game",
+      "title": "Họa sĩ game",
+      "short": "Tạo hình ảnh, nhân vật, đạo cụ, bối cảnh hoặc tài nguyên mỹ thuật phục vụ sản xuất game.",
+      "subtitle": "Vị trí nền tảng, phù hợp người có năng khiếu vẽ và muốn bước vào ngành game.",
+      "role": "Thực hiện các sản phẩm mỹ thuật theo yêu cầu dự án, đảm bảo đúng phong cách, đúng kỹ thuật và có thể đưa vào quy trình sản xuất game.",
+      "responsibilities": [
+        "Đảm bảo sản phẩm mỹ thuật đúng brief, đúng phong cách và đúng tiến độ.",
+        "Chỉnh sửa sản phẩm theo phản hồi của trưởng nhóm hoặc giám đốc mỹ thuật.",
+        "Chuẩn bị file sạch, đúng lớp, đúng định dạng và dễ bàn giao cho nhóm kỹ thuật."
+      ],
+      "tasks": [
+        "Vẽ nhân vật, vật phẩm, biểu tượng, đạo cụ hoặc bối cảnh.",
+        "Tìm tư liệu tham khảo và xây dựng moodboard.",
+        "Hoàn thiện màu sắc, ánh sáng, chi tiết và file bàn giao.",
+        "Phối hợp với hoạt họa, giao diện hoặc lập trình khi tài nguyên được đưa vào game."
+      ],
+      "skills": [
+        "Vẽ số",
+        "Mỹ thuật cơ bản",
+        "Photoshop",
+        "Tiếp nhận phản hồi"
+      ],
+      "degree": [
+        "Có thể học thiết kế đồ họa, mỹ thuật ứng dụng, truyền thông đa phương tiện, hoạt hình, công nghệ game hoặc tự học qua portfolio.",
+        "Bằng cấp là lợi thế, nhưng portfolio và năng lực thực tế thường quan trọng hơn."
+      ],
+      "day": [
+        "Sáng đọc brief, kiểm tra phản hồi và tìm tư liệu tham khảo.",
+        "Trong ngày phác thảo, lên màu, hoàn thiện asset và trao đổi với trưởng nhóm.",
+        "Cuối ngày cập nhật file, gửi bản duyệt và ghi chú các điểm cần sửa."
+      ],
+      "next": "Muốn lên họa sĩ game cấp cao cần có portfolio mạnh, tốc độ làm việc tốt, hiểu phong cách game và biết tối ưu tài nguyên."
+    },
+    {
+      "key": "thiet-ke-nhan-vat-game",
+      "title": "Thiết kế nhân vật game",
+      "short": "Xây dựng ngoại hình, trang phục, biểu cảm, phụ kiện và cá tính thị giác của nhân vật trong game.",
+      "subtitle": "Phù hợp người mạnh về giải phẫu, tạo hình, thời trang, kể chuyện bằng hình ảnh và cá tính nhân vật.",
+      "role": "Tạo ý tưởng và hoàn thiện thiết kế nhân vật phù hợp với thế giới game, lối chơi, đối tượng người chơi và phong cách mỹ thuật của dự án.",
+      "responsibilities": [
+        "Đảm bảo nhân vật có nhận diện rõ, phù hợp bối cảnh và vai trò trong game.",
+        "Thiết kế nhân vật có khả năng triển khai sang dựng hình, hoạt họa hoặc sản xuất asset.",
+        "Giữ sự nhất quán giữa phong cách nhân vật và thế giới game."
+      ],
+      "tasks": [
+        "Nghiên cứu tính cách, vai trò và bối cảnh của nhân vật.",
+        "Phác thảo nhiều phương án tạo hình.",
+        "Thiết kế trang phục, vũ khí, phụ kiện và bảng màu.",
+        "Chuẩn bị bản turnaround, biểu cảm hoặc sheet hướng dẫn cho nhóm 3D/hoạt họa."
+      ],
+      "skills": [
+        "Giải phẫu",
+        "Thiết kế trang phục",
+        "Tạo hình nhân vật",
+        "Kể chuyện bằng hình ảnh"
+      ],
+      "degree": [
+        "Mỹ thuật, minh họa, hoạt hình, thiết kế nhân vật hoặc truyền thông đa phương tiện là lợi thế.",
+        "Người tự học vẫn có thể vào nghề nếu portfolio nhân vật đủ mạnh."
+      ],
+      "day": [
+        "Sáng nghiên cứu brief nhân vật, thế giới game và tư liệu tham khảo.",
+        "Trong ngày phác thảo dáng, trang phục, phụ kiện, biểu cảm và phương án màu.",
+        "Cuối ngày chọn phương án tốt, hoàn thiện chi tiết và gửi duyệt."
+      ],
+      "next": "Có thể phát triển thành họa sĩ game cấp cao, concept artist, trưởng nhóm Game Art hoặc giám đốc mỹ thuật game."
+    },
+    {
+      "key": "thiet-ke-moi-truong-game",
+      "title": "Thiết kế môi trường game",
+      "short": "Thiết kế bối cảnh, không gian, bản đồ, cảnh quan, kiến trúc, ánh sáng và cảm xúc thị giác của thế giới game.",
+      "subtitle": "Phù hợp người mạnh về phối cảnh, kiến trúc, ánh sáng, bố cục và xây dựng thế giới.",
+      "role": "Tạo hình môi trường game sao cho vừa đẹp, vừa phục vụ lối chơi, dẫn hướng người chơi và thể hiện được không khí của thế giới game.",
+      "responsibilities": [
+        "Đảm bảo môi trường game có bố cục rõ, phong cách thống nhất và hỗ trợ trải nghiệm chơi.",
+        "Thiết kế bối cảnh có thể triển khai sang dựng hình, bố trí màn chơi hoặc sản xuất asset.",
+        "Phối hợp với thiết kế màn chơi, dựng hình 3D và kỹ thuật để tối ưu hình ảnh."
+      ],
+      "tasks": [
+        "Nghiên cứu bối cảnh, thời kỳ, địa hình, kiến trúc và phong cách thế giới game.",
+        "Vẽ thumbnail, mood painting, bản phối cảnh hoặc concept môi trường.",
+        "Thiết kế đạo cụ môi trường, vật liệu, ánh sáng và bảng màu.",
+        "Hỗ trợ nhóm 3D hoặc level design chuyển ý tưởng thành không gian chơi được."
+      ],
+      "skills": [
+        "Phối cảnh",
+        "Ánh sáng và màu sắc",
+        "Thiết kế bối cảnh",
+        "Tư duy không gian"
+      ],
+      "degree": [
+        "Mỹ thuật, kiến trúc, thiết kế nội thất, hoạt hình, thiết kế game hoặc truyền thông đa phương tiện là lợi thế.",
+        "Người có nền tảng kiến trúc hoặc 3D có thể chuyển sang mảng môi trường game nếu bổ sung phong cách game và kể chuyện thị giác."
+      ],
+      "day": [
+        "Sáng nghiên cứu bản đồ, lối chơi, tài liệu thế giới và tư liệu tham khảo.",
+        "Trong ngày phác thảo bố cục, phối cảnh, màu sắc, ánh sáng và chi tiết môi trường.",
+        "Cuối ngày trao đổi với thiết kế màn chơi hoặc nhóm 3D để kiểm tra tính khả thi."
+      ],
+      "next": "Có thể phát triển thành họa sĩ môi trường cấp cao, trưởng nhóm Game Art, giám đốc mỹ thuật game hoặc chuyển sang thiết kế 3D."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Mỹ thuật cơ bản",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Vẽ số",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế nhân vật và môi trường",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu quy trình sản xuất game",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Tối ưu tài nguyên mỹ thuật",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Photoshop",
+          "url": ""
+        },
+        {
+          "text": "Clip Studio Paint",
+          "url": ""
+        },
+        {
+          "text": "Procreate",
+          "url": ""
+        },
+        {
+          "text": "Blender",
+          "url": ""
+        },
+        {
+          "text": "Maya",
+          "url": ""
+        },
+        {
+          "text": "ZBrush",
+          "url": ""
+        },
+        {
+          "text": "Substance 3D Painter",
+          "url": ""
+        },
+        {
+          "text": "Unity",
+          "url": ""
+        },
+        {
+          "text": "Unreal Engine",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ / hồ sơ năng lực",
+      "items": [
+        {
+          "text": "Portfolio Game Art",
+          "url": ""
+        },
+        {
+          "text": "ArtStation portfolio",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ thiết kế game hoặc mỹ thuật số",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ Unity hoặc Unreal Engine nếu theo hướng kỹ thuật mỹ thuật",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành game",
+          "url": ""
+        },
+        {
+          "text": "Hiểu game engine",
+          "url": ""
+        },
+        {
+          "text": "Biết dựng hình 3D",
+          "url": ""
+        },
+        {
+          "text": "Biết hoạt họa cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Biết dùng AI tạo ảnh một cách có kiểm soát",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo ý tưởng hình ảnh ban đầu",
+      "Cao",
+      "AI tạo ảnh có thể hỗ trợ phác thảo moodboard, phong cách, biến thể nhân vật hoặc môi trường nhanh hơn, nhưng vẫn cần họa sĩ chọn lọc, chỉnh sửa và bảo đảm tính nhất quán."
+    ],
+    [
+      "Vẽ asset đơn giản hoặc biến thể hình ảnh",
+      "Trung bình – cao",
+      "Một số vật phẩm, biểu tượng, texture hoặc biến thể hình ảnh có thể được AI hỗ trợ, nhất là ở giai đoạn ý tưởng hoặc sản xuất số lượng lớn."
+    ],
+    [
+      "Thiết kế nhân vật và môi trường có bản sắc",
+      "Trung bình",
+      "AI có thể tạo gợi ý, nhưng nhân vật hoặc thế giới game cần cá tính, logic thiết kế, khả năng triển khai và sự phù hợp với gameplay vẫn cần con người kiểm soát."
+    ],
+    [
+      "Định hướng mỹ thuật và lãnh đạo sáng tạo",
+      "Thấp",
+      "AI chưa thay thế được quyết định mỹ thuật cấp dự án, quản lý phong cách, làm việc với đội ngũ và chịu trách nhiệm về bản sắc sáng tạo của game."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ học vẽ đẹp, cần học cách dùng AI như công cụ hỗ trợ ý tưởng, tham khảo, biến thể và tăng tốc quy trình.",
+      "Xây dựng phong cách cá nhân và tư duy thiết kế rõ ràng để không bị hòa lẫn với hình ảnh AI đại trà.",
+      "Hiểu quy trình sản xuất game, game engine, tối ưu tài nguyên và yêu cầu kỹ thuật để tạo giá trị ngoài việc tạo ảnh.",
+      "Tăng năng lực concept, kể chuyện thị giác, xây dựng thế giới và giải quyết vấn đề thiết kế.",
+      "Rèn portfolio có định hướng rõ: nhân vật, môi trường, asset 2D, 3D hoặc kỹ thuật mỹ thuật."
+    ]
+  },
+  "forecast": [
+    [
+      "AI làm thay đổi cách sản xuất hình ảnh game",
+      "Các công đoạn tạo ý tưởng, biến thể, moodboard, texture và thử phong cách sẽ được hỗ trợ mạnh bởi AI, khiến tốc độ sản xuất tăng nhưng tiêu chuẩn portfolio cũng cao hơn."
+    ],
+    [
+      "Game Art vẫn cần người có gu và hiểu sản xuất",
+      "Studio vẫn cần họa sĩ biết kiểm soát phong cách, sửa sản phẩm, tối ưu tài nguyên, làm việc theo quy trình game và bảo đảm tính nhất quán."
+    ],
+    [
+      "Cơ hội tăng ở mảng game di động, game độc lập và gia công quốc tế",
+      "Việt Nam có lợi thế nhân lực sáng tạo số, studio gia công mỹ thuật game và thị trường game di động lớn, nhưng cạnh tranh sẽ mạnh hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "3D Design",
+      "url": "/nghe-nghiep/3d-design",
+      "desc": "Phù hợp họa sĩ game muốn chuyển sang dựng hình nhân vật, môi trường, đạo cụ, texture hoặc sản xuất asset 3D."
+    },
+    {
+      "title": "Họa sĩ minh họa",
+      "url": "/nghe-nghiep/hoa-si-minh-hoa",
+      "desc": "Phù hợp người mạnh về vẽ tay, kể chuyện bằng hình ảnh, bìa sách, tranh quảng bá, concept và phong cách cá nhân."
+    },
+    {
+      "title": "Phát triển game",
+      "url": "/nghe-nghiep/phat-trien-game",
+      "desc": "Phù hợp người muốn mở rộng từ mỹ thuật sang thiết kế game, lập trình, sản xuất nguyên mẫu hoặc làm game độc lập."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Là trung tâm lớn về game, quảng cáo, truyền thông số, studio sáng tạo và công ty công nghệ; sau sáp nhập với Bình Dương và Bà Rịa – Vũng Tàu, quy mô thị trường nhân lực và doanh nghiệp sáng tạo càng rộng hơn."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều công ty công nghệ, studio game, giáo dục sáng tạo, truyền thông số và cộng đồng thiết kế mạnh."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Có lợi thế công nghệ, du lịch, nhân lực trẻ và môi trường phù hợp cho studio nhỏ, công ty game, thiết kế số và làm việc từ xa."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Thị trường sáng tạo số chưa lớn bằng Hà Nội và TP.HCM nhưng có tiềm năng nhờ đô thị lớn, logistics, công nghiệp và kết nối vùng."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình",
+      "Có tiềm năng phát triển nhân lực sáng tạo số ở khu vực Tây Nam Bộ, phù hợp với đào tạo, làm việc từ xa, game di động và nội dung số."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực lớn đến từ deadline, vòng duyệt nhiều lần, yêu cầu sửa chi tiết và tiêu chuẩn hình ảnh ngày càng cao.",
+        "Dự án game thường thay đổi yêu cầu theo gameplay, thị trường hoặc phản hồi của nhà phát hành.",
+        "Họa sĩ cần chịu được việc sản phẩm cá nhân bị chỉnh sửa, loại bỏ hoặc làm lại để phù hợp với tổng thể dự án."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Studio có quy trình tốt thường cân bằng hơn, nhưng giai đoạn gần mốc phát hành hoặc nộp milestone có thể phải làm thêm giờ.",
+        "Làm tự do có sự linh hoạt cao hơn nhưng thu nhập và lịch làm việc dễ biến động.",
+        "Khi lên trưởng nhóm hoặc giám đốc mỹ thuật, thời gian vẽ trực tiếp giảm nhưng áp lực quản lý, họp và quyết định tăng lên."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi vẽ lâu dễ gây đau cổ, đau lưng, mỏi mắt, đau cổ tay và căng thẳng thị giác.",
+        "Làm việc sáng tạo liên tục dễ gặp bí ý tưởng, kiệt sức hoặc tự so sánh với người khác.",
+        "Cần chủ động nghỉ mắt, luyện tập cổ tay, vận động, quản lý giấc ngủ và giữ nhịp luyện tập bền vững."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Vẽ đẹp chưa đủ để vào ngành game; sản phẩm phải đúng phong cách, đúng kỹ thuật và dùng được trong game.",
+        "Portfolio quan trọng hơn bằng cấp, nhưng portfolio phải có định hướng rõ chứ không chỉ là nhiều tranh rời rạc.",
+        "Người biết kết hợp mỹ thuật, 3D, game engine, tiếng Anh và giao tiếp nhóm thường đi xa hơn người chỉ vẽ theo cảm hứng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ vẽ theo sở thích cá nhân mà không học cách làm theo brief và phong cách dự án.",
+    "Portfolio quá dàn trải, không thể hiện rõ mình mạnh về nhân vật, môi trường, asset 2D, 3D hay concept.",
+    "Không học nền tảng mỹ thuật cơ bản như giải phẫu, ánh sáng, màu sắc, phối cảnh và bố cục.",
+    "Không hiểu quy trình sản xuất game, dẫn đến file đẹp nhưng khó sử dụng trong game.",
+    "Lạm dụng AI tạo ảnh mà không phát triển tư duy thiết kế, gu thẩm mỹ và khả năng chỉnh sửa chuyên nghiệp."
+  ],
+  "faq": [
+    [
+      "Nghề Game Art có cần biết lập trình không?",
+      "Không bắt buộc. Tuy nhiên, hiểu cơ bản về game engine, giới hạn kỹ thuật, cách asset được đưa vào game và cách phối hợp với lập trình sẽ giúp làm việc hiệu quả hơn."
+    ],
+    [
+      "Không học đại học mỹ thuật có làm Game Art được không?",
+      "Có thể. Ngành này đánh giá rất mạnh qua portfolio, kỹ năng thực tế và khả năng làm việc theo dự án. Tuy nhiên, học bài bản giúp rút ngắn thời gian xây nền tảng mỹ thuật."
+    ],
+    [
+      "Game Art khác thiết kế đồ họa như thế nào?",
+      "Thiết kế đồ họa thường phục vụ truyền thông, thương hiệu, bố cục và ấn phẩm. Game Art phục vụ sản xuất game, cần hiểu nhân vật, môi trường, asset, phong cách, gameplay, tối ưu tài nguyên và quy trình kỹ thuật."
+    ],
+    [
+      "Mới bắt đầu nên học 2D hay 3D trước?",
+      "Nếu mạnh vẽ tay và tạo hình, có thể bắt đầu từ 2D Game Art, thiết kế nhân vật hoặc môi trường. Nếu thích không gian, mô hình, vật liệu và kỹ thuật, có thể học 3D. Dù chọn hướng nào, nền tảng mỹ thuật vẫn rất quan trọng."
+    ],
+    [
+      "AI có làm họa sĩ game mất việc không?",
+      "AI sẽ ảnh hưởng mạnh đến các phần việc tạo ý tưởng nhanh, biến thể hình ảnh và asset đơn giản. Nhưng họa sĩ có nền tảng mỹ thuật, gu thẩm mỹ, hiểu game, biết kiểm soát phong cách và dùng AI như công cụ sẽ vẫn có lợi thế."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Mỹ thuật Công nghiệp",
+      "strength": "Mạnh về nền tảng mỹ thuật ứng dụng, tạo hình, màu sắc, bố cục và thiết kế thị giác.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kiến trúc TP.HCM",
+      "strength": "Có nền tảng tốt về mỹ thuật, thiết kế, không gian, phối cảnh và tư duy hình ảnh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn học thiết kế mỹ thuật số, công nghệ game, truyền thông đa phương tiện và môi trường công nghệ.",
+      "url": ""
+    },
+    {
+      "name": "Đại học RMIT Việt Nam",
+      "strength": "Có lợi thế về thiết kế, truyền thông số, tư duy sáng tạo quốc tế và portfolio.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Hoa Sen",
+      "strength": "Phù hợp với định hướng thiết kế, truyền thông đa phương tiện, mỹ thuật số và sáng tạo nội dung.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Game Art là nghề hấp dẫn trong nhóm thiết kế – đa phương tiện – sáng tạo số, phù hợp với người yêu mỹ thuật và game nhưng cũng đòi hỏi kỷ luật luyện tập rất cao. Cơ hội nghề nghiệp đến từ game di động, studio gia công quốc tế, game độc lập, 3D, nội dung số và làm việc từ xa. Tuy nhiên, cạnh tranh và tác động của AI sẽ ngày càng mạnh. Người muốn đi xa cần xây nền tảng mỹ thuật vững, portfolio rõ định hướng, hiểu quy trình sản xuất game, biết dùng công cụ số, cập nhật AI có kiểm soát và phát triển tư duy sáng tạo ở cấp sản phẩm."
+}

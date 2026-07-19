@@ -1,0 +1,683 @@
+{
+  "context": {
+    "field": "Giáo dục – Đào tạo",
+    "fieldUrl": "/linh-vuc/giao-duc-dao-tao",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Giáo viên phổ thông",
+  "lead": "Nghề giáo viên phổ thông phù hợp với người yêu thích giáo dục, kiên nhẫn, có khả năng truyền đạt, quản lý lớp học và đồng hành dài hạn với sự phát triển của học sinh. Đây là nghề có vai trò xã hội lớn, nhu cầu ổn định trên toàn quốc, đặc biệt trong bối cảnh chương trình giáo dục phổ thông mới, chuyển đổi số trường học, phân hóa học sinh và yêu cầu đổi mới phương pháp dạy học. Để đi xa, giáo viên không chỉ cần dạy tốt môn học mà còn cần năng lực sư phạm, đánh giá học sinh, chủ nhiệm, phối hợp với phụ huynh, ứng dụng công nghệ, phát triển chuyên môn và tham gia quản trị nhà trường.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Yêu thích trẻ em và học sinh",
+        "ci-good"
+      ],
+      [
+        "Kiên nhẫn",
+        "ci-good"
+      ],
+      [
+        "Truyền đạt tốt",
+        "ci-good"
+      ],
+      [
+        "Áp lực hồ sơ và phụ huynh",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người thiếu kiên trì",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy sư phạm",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Sáng tạo",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Có năng lực truyền đạt rõ ràng, biết biến kiến thức thành hoạt động học phù hợp với độ tuổi học sinh.",
+      "Kiên nhẫn, công bằng, tôn trọng học sinh và có khả năng quản lý cảm xúc khi làm việc với lớp học, phụ huynh và đồng nghiệp.",
+      "Chủ động cập nhật chương trình giáo dục, phương pháp dạy học, kiểm tra đánh giá và công nghệ hỗ trợ giảng dạy.",
+      "Không chỉ dạy kiến thức mà còn biết quan sát, hỗ trợ tâm lý, định hướng thói quen học tập và phát triển phẩm chất cho học sinh."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Giáo viên phổ thông"
+    ],
+    [
+      "Tên quốc tế",
+      "General Education Teacher / School Teacher"
+    ],
+    [
+      "Lĩnh vực",
+      "Giáo dục – đào tạo"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sư phạm, truyền đạt, chăm sóc phát triển học sinh"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–50"
+    ],
+    [
+      "Môi trường",
+      "Trường tiểu học, trường trung học cơ sở, trường trung học phổ thông, trường phổ thông nhiều cấp"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Ban giám hiệu, tổ chuyên môn, giáo viên chủ nhiệm, phụ huynh, chuyên viên phòng/sở giáo dục, trung tâm đào tạo, chuyên gia tâm lý học đường"
+    ]
+  ],
+  "path": [
+    {
+      "key": "general-education-teacher",
+      "title": "Giáo viên phổ thông",
+      "income": "8–18 triệu/tháng",
+      "desc": "Cấp nền tảng trong nghề, trực tiếp giảng dạy, quản lý lớp học, đánh giá học sinh, phối hợp phụ huynh và tham gia hoạt động giáo dục của nhà trường.",
+      "insight": "Giai đoạn đầu không chỉ là học cách đứng lớp mà còn là học cách thiết kế bài dạy, quản lý hành vi học sinh, đánh giá tiến bộ và làm việc với phụ huynh. Giáo viên đi nhanh thường là người chuẩn bị bài kỹ, phản hồi học sinh tốt và có kỷ luật nghề nghiệp.",
+      "tasks": [
+        "Soạn kế hoạch bài dạy và tổ chức hoạt động học",
+        "Giảng dạy theo chương trình và mục tiêu của cấp học",
+        "Kiểm tra, đánh giá và nhận xét sự tiến bộ của học sinh",
+        "Quản lý lớp học, phối hợp phụ huynh và tham gia hoạt động của trường"
+      ],
+      "skills": [
+        "Nghiệp vụ sư phạm",
+        "Quản lý lớp học",
+        "Thiết kế bài giảng",
+        "Giao tiếp với học sinh và phụ huynh"
+      ],
+      "next": [
+        "Nắm chắc chương trình môn học và yêu cầu cần đạt của cấp học",
+        "Rèn kỹ năng tổ chức lớp học, xử lý tình huống sư phạm và phản hồi học sinh",
+        "Biết sử dụng công cụ số để soạn bài, giao bài, kiểm tra và lưu trữ học liệu",
+        "Tích lũy minh chứng chuyên môn, tiết dạy tốt, sáng kiến và kết quả học sinh"
+      ],
+      "fdi": {
+        "salary": "12–30 triệu/tháng tùy loại hình trường",
+        "english": "Tiếng Anh là lợi thế rõ ở trường song ngữ, trường quốc tế hoặc chương trình tích hợp; với giáo viên không dạy tiếng Anh, đọc hiểu tài liệu chuyên môn bằng tiếng Anh là lợi thế.",
+        "skills": "Phương pháp dạy học hiện đại, quản lý lớp học tích cực, công nghệ giáo dục, đánh giá theo năng lực và giao tiếp phụ huynh.",
+        "discipline": "Yêu cầu cao về kế hoạch bài dạy, chuẩn đầu ra, minh chứng đánh giá, bảo vệ học sinh và chuẩn mực ứng xử."
+      }
+    },
+    {
+      "key": "senior-general-education-teacher",
+      "title": "Giáo viên cấp cao",
+      "income": "15–30 triệu/tháng",
+      "desc": "Giáo viên có năng lực chuyên môn vững, kinh nghiệm đứng lớp, có thể hướng dẫn đồng nghiệp, xây dựng học liệu, bồi dưỡng học sinh và tham gia cải tiến chuyên môn của tổ/nhà trường.",
+      "insight": "Ở cấp này, giáo viên cần chuyển từ dạy tốt lớp của mình sang tạo ảnh hưởng chuyên môn rộng hơn. Năng lực quan trọng là phân tích kết quả học tập, thiết kế học liệu, hỗ trợ đồng nghiệp và giải quyết tình huống giáo dục khó.",
+      "tasks": [
+        "Thiết kế bài dạy, học liệu và chuyên đề chuyên môn",
+        "Bồi dưỡng học sinh, hỗ trợ học sinh yếu hoặc học sinh có nhu cầu đặc thù",
+        "Hướng dẫn giáo viên mới hoặc chia sẻ kinh nghiệm trong tổ chuyên môn",
+        "Tham gia nghiên cứu bài học, đổi mới kiểm tra đánh giá và hoạt động chuyên môn"
+      ],
+      "skills": [
+        "Chuyên môn môn học sâu",
+        "Thiết kế học liệu",
+        "Đánh giá năng lực học sinh",
+        "Cố vấn và hỗ trợ đồng nghiệp"
+      ],
+      "next": [
+        "Có tiết dạy mẫu, chuyên đề hoặc sáng kiến được áp dụng thực tế",
+        "Biết phân tích dữ liệu học tập để điều chỉnh phương pháp dạy",
+        "Có khả năng hướng dẫn giáo viên trẻ và phối hợp tốt trong tổ chuyên môn",
+        "Xây dựng uy tín với học sinh, phụ huynh, đồng nghiệp và ban giám hiệu"
+      ],
+      "fdi": {
+        "salary": "25–50 triệu/tháng tùy trường và môn học",
+        "english": "Tiếng Anh tốt giúp tiếp cận tài liệu quốc tế, chương trình song ngữ, phương pháp dạy học mới và cơ hội ở hệ thống trường tư thục chất lượng cao.",
+        "skills": "Thiết kế chương trình, đánh giá học sinh, giáo dục cá nhân hóa, công nghệ giáo dục và giao tiếp phụ huynh chuyên nghiệp.",
+        "discipline": "Cần minh chứng rõ về kết quả học sinh, chuẩn bị bài, phản hồi học tập và phát triển chuyên môn liên tục."
+      }
+    },
+    {
+      "key": "subject-group-leader",
+      "title": "Tổ trưởng chuyên môn",
+      "income": "18–35 triệu/tháng",
+      "desc": "Người phụ trách điều phối hoạt động chuyên môn của tổ, xây dựng kế hoạch dạy học, kiểm tra hồ sơ chuyên môn, tổ chức sinh hoạt chuyên đề và hỗ trợ giáo viên trong cùng bộ môn hoặc khối lớp.",
+      "insight": "Tổ trưởng chuyên môn là bước chuyển từ giáo viên giỏi sang quản lý chuyên môn. Vai trò này đòi hỏi công bằng, biết phân công, biết phản hồi đồng nghiệp và giữ chất lượng dạy học ổn định trong tổ.",
+      "tasks": [
+        "Xây dựng và theo dõi kế hoạch chuyên môn của tổ",
+        "Tổ chức sinh hoạt chuyên môn, dự giờ, góp ý tiết dạy",
+        "Phối hợp kiểm tra đánh giá, đề kiểm tra và chất lượng học sinh",
+        "Báo cáo chuyên môn với ban giám hiệu và hỗ trợ giáo viên trong tổ"
+      ],
+      "skills": [
+        "Quản lý chuyên môn",
+        "Dự giờ và phản hồi sư phạm",
+        "Lập kế hoạch giáo dục",
+        "Điều phối nhóm giáo viên"
+      ],
+      "next": [
+        "Hiểu quy định chuyên môn, kiểm tra đánh giá và hồ sơ nhà trường",
+        "Có khả năng xử lý mâu thuẫn, tạo đồng thuận và nâng chất lượng tổ",
+        "Biết quản lý dữ liệu học tập, phân tích kết quả kiểm tra và đề xuất cải tiến",
+        "Rèn năng lực quản trị nhà trường, truyền thông nội bộ và làm việc với phụ huynh"
+      ],
+      "fdi": {
+        "salary": "35–70 triệu/tháng ở hệ thống tư thục, song ngữ hoặc quốc tế",
+        "english": "Tiếng Anh làm việc là lợi thế lớn khi quản lý chương trình tích hợp, làm việc với giáo viên nước ngoài hoặc đọc tài liệu đào tạo quốc tế.",
+        "skills": "Quản lý chương trình, huấn luyện giáo viên, kiểm định chất lượng, quản lý dữ liệu học tập và truyền thông phụ huynh.",
+        "discipline": "Yêu cầu tiêu chuẩn hóa quy trình, minh chứng chất lượng, bảo mật dữ liệu học sinh và phản hồi chuyên nghiệp."
+      }
+    },
+    {
+      "key": "vice-principal",
+      "title": "Phó hiệu trưởng",
+      "income": "22–45 triệu/tháng",
+      "desc": "Cán bộ quản lý nhà trường phụ trách một hoặc nhiều mảng như chuyên môn, học sinh, cơ sở vật chất, hoạt động giáo dục, kiểm tra nội bộ hoặc phối hợp phụ huynh.",
+      "insight": "Phó hiệu trưởng không chỉ là giáo viên giỏi được bổ nhiệm mà là người quản trị vận hành trường học. Cần hiểu quy định, nhân sự, chất lượng dạy học, truyền thông, an toàn học đường và trách nhiệm giải trình.",
+      "tasks": [
+        "Quản lý kế hoạch chuyên môn hoặc hoạt động giáo dục của trường",
+        "Điều phối tổ chuyên môn, giáo viên chủ nhiệm và các bộ phận liên quan",
+        "Theo dõi chất lượng dạy học, kỷ luật học sinh và an toàn trường học",
+        "Tham gia kiểm tra nội bộ, báo cáo, truyền thông với phụ huynh và cơ quan quản lý"
+      ],
+      "skills": [
+        "Quản trị nhà trường",
+        "Lãnh đạo đội ngũ giáo viên",
+        "Xử lý khủng hoảng học đường",
+        "Hiểu quy định giáo dục"
+      ],
+      "next": [
+        "Nắm vững quản lý nhân sự, tài chính cơ bản, kiểm định chất lượng và pháp lý giáo dục",
+        "Có năng lực xây dựng văn hóa nhà trường và xử lý vấn đề nhạy cảm với phụ huynh/học sinh",
+        "Biết xây dựng hệ thống dữ liệu, quy trình và tiêu chuẩn vận hành",
+        "Phát triển tư duy lãnh đạo cấp trường và trách nhiệm xã hội của nhà giáo"
+      ],
+      "fdi": {
+        "salary": "50–100+ triệu/tháng tùy hệ thống trường",
+        "english": "Tiếng Anh tốt là yêu cầu quan trọng trong trường song ngữ, quốc tế hoặc hệ thống có chương trình nước ngoài.",
+        "skills": "Quản trị học thuật, vận hành trường học, bảo vệ trẻ em, truyền thông phụ huynh, kiểm định và quản lý đội ngũ.",
+        "discipline": "Áp lực cao về chất lượng dạy học, an toàn học sinh, trải nghiệm phụ huynh và tuân thủ quy trình."
+      }
+    },
+    {
+      "key": "principal",
+      "title": "Hiệu trưởng",
+      "income": "30–70+ triệu/tháng",
+      "desc": "Người đứng đầu nhà trường, chịu trách nhiệm toàn diện về chiến lược phát triển, chất lượng giáo dục, đội ngũ, tài chính, văn hóa trường học, an toàn học sinh và quan hệ với cơ quan quản lý, phụ huynh, cộng đồng.",
+      "insight": "Ở cấp hiệu trưởng, năng lực giảng dạy là nền tảng nhưng chưa đủ. Điều quan trọng hơn là lãnh đạo tổ chức giáo dục, xây dựng văn hóa, quản trị rủi ro, phát triển đội ngũ và đảm bảo chất lượng học sinh trong dài hạn.",
+      "tasks": [
+        "Xây dựng chiến lược phát triển nhà trường",
+        "Quản lý đội ngũ giáo viên, nhân sự, tài chính và cơ sở vật chất",
+        "Chịu trách nhiệm về chất lượng giáo dục, an toàn và văn hóa học đường",
+        "Làm việc với cơ quan quản lý, phụ huynh, đối tác và cộng đồng"
+      ],
+      "skills": [
+        "Lãnh đạo giáo dục",
+        "Quản trị chiến lược nhà trường",
+        "Quản lý nhân sự và tài chính",
+        "Truyền thông và xử lý khủng hoảng"
+      ],
+      "next": [
+        "Mở rộng vai trò sang quản lý hệ thống trường hoặc cụm trường",
+        "Tham gia hoạch định chương trình, đào tạo giáo viên hoặc tư vấn quản trị giáo dục",
+        "Phát triển năng lực kiểm định, chuyển đổi số và quản trị chất lượng giáo dục",
+        "Xây dựng uy tín chuyên môn và ảnh hưởng xã hội trong lĩnh vực giáo dục"
+      ],
+      "fdi": {
+        "salary": "80–200+ triệu/tháng tùy quy mô trường và hệ thống",
+        "english": "Tiếng Anh chuyên nghiệp là lợi thế lớn hoặc yêu cầu bắt buộc trong trường quốc tế, song ngữ và hệ thống giáo dục có yếu tố nước ngoài.",
+        "skills": "Lãnh đạo giáo dục, quản trị hệ thống, kiểm định chất lượng, chiến lược tuyển sinh, truyền thông phụ huynh và phát triển đội ngũ.",
+        "discipline": "Chịu trách nhiệm toàn diện về chất lượng, tài chính, pháp lý, an toàn học sinh, danh tiếng và sự phát triển bền vững của nhà trường."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "giao-vien-tieu-hoc",
+      "title": "Giáo viên tiểu học",
+      "short": "Dạy học sinh cấp tiểu học, hình thành nền tảng đọc, viết, tính toán, thói quen học tập và kỹ năng xã hội cơ bản.",
+      "subtitle": "Phù hợp người kiên nhẫn, yêu trẻ nhỏ, có khả năng bao quát nhiều môn và chăm sóc sự phát triển toàn diện.",
+      "role": "Tổ chức hoạt động học tập và giáo dục cho học sinh tiểu học, đồng thời phối hợp chặt chẽ với phụ huynh để hình thành nề nếp, kỹ năng và nền tảng học tập ban đầu.",
+      "responsibilities": [
+        "Đảm bảo học sinh hình thành năng lực đọc, viết, tính toán và thói quen học tập cơ bản.",
+        "Theo dõi sự phát triển về nhận thức, cảm xúc, hành vi và kỹ năng xã hội của học sinh.",
+        "Phối hợp với phụ huynh để hỗ trợ học sinh trong học tập, nề nếp và sinh hoạt trường lớp."
+      ],
+      "tasks": [
+        "Soạn bài và tổ chức hoạt động học phù hợp với lứa tuổi tiểu học.",
+        "Dạy nhiều môn hoặc phối hợp với giáo viên bộ môn theo phân công.",
+        "Nhận xét, đánh giá thường xuyên và hỗ trợ học sinh chưa theo kịp.",
+        "Quản lý lớp, rèn nề nếp, giao tiếp phụ huynh và tham gia hoạt động nhà trường."
+      ],
+      "skills": [
+        "Sư phạm tiểu học",
+        "Kiên nhẫn",
+        "Quản lý lớp nhỏ tuổi",
+        "Giao tiếp với phụ huynh"
+      ],
+      "degree": [
+        "Tốt nghiệp ngành giáo dục tiểu học hoặc ngành phù hợp theo quy định tuyển dụng.",
+        "Cần đạt chuẩn trình độ đào tạo giáo viên theo quy định hiện hành; với giáo viên phổ thông, yêu cầu tối thiểu thường là trình độ đại học sư phạm hoặc bằng đại học phù hợp kèm nghiệp vụ sư phạm."
+      ],
+      "day": [
+        "Sáng đón lớp, ổn định nề nếp, dạy các tiết học chính và theo dõi sự tham gia của học sinh.",
+        "Trong ngày chấm bài, nhận xét, hỗ trợ học sinh yếu, xử lý tình huống lớp học và phối hợp giáo viên bộ môn.",
+        "Cuối ngày cập nhật tình hình học sinh, chuẩn bị bài, trao đổi với phụ huynh khi cần."
+      ],
+      "next": "Muốn phát triển cần nâng cao năng lực quản lý lớp, đánh giá thường xuyên, giáo dục cảm xúc – xã hội, sử dụng học liệu số và tham gia chuyên đề chuyên môn."
+    },
+    {
+      "key": "giao-vien-thcs",
+      "title": "Giáo viên THCS",
+      "short": "Giảng dạy học sinh trung học cơ sở, giúp học sinh chuyển từ học nền tảng sang tư duy bộ môn, tự học và định hướng năng lực.",
+      "subtitle": "Phù hợp người có chuyên môn môn học vững, biết quản lý tuổi dậy thì và hỗ trợ học sinh hình thành phương pháp học.",
+      "role": "Dạy học theo bộ môn, kiểm tra đánh giá, quản lý lớp hoặc chủ nhiệm, hỗ trợ học sinh ở giai đoạn thay đổi mạnh về tâm lý, học tập và quan hệ xã hội.",
+      "responsibilities": [
+        "Đảm bảo học sinh đạt yêu cầu kiến thức, kỹ năng và năng lực bộ môn.",
+        "Theo dõi thái độ học tập, hành vi, tâm lý tuổi dậy thì và phối hợp giáo dục học sinh.",
+        "Phối hợp với giáo viên chủ nhiệm, phụ huynh và tổ chuyên môn để nâng chất lượng học tập."
+      ],
+      "tasks": [
+        "Soạn kế hoạch bài dạy theo chương trình môn học.",
+        "Tổ chức hoạt động học, kiểm tra đánh giá và phản hồi kết quả.",
+        "Quản lý lớp học, xử lý tình huống sư phạm và hỗ trợ học sinh khó khăn.",
+        "Tham gia sinh hoạt tổ chuyên môn, bồi dưỡng học sinh và hoạt động trải nghiệm."
+      ],
+      "skills": [
+        "Chuyên môn môn học",
+        "Quản lý lớp tuổi thiếu niên",
+        "Đánh giá học sinh",
+        "Tư vấn học tập"
+      ],
+      "degree": [
+        "Tốt nghiệp đại học sư phạm chuyên ngành phù hợp hoặc đại học chuyên ngành phù hợp kèm chứng chỉ nghiệp vụ sư phạm theo quy định.",
+        "Cần đáp ứng tiêu chuẩn chức danh nghề nghiệp, chuẩn nghề nghiệp giáo viên và yêu cầu tuyển dụng của địa phương/nhà trường."
+      ],
+      "day": [
+        "Sáng hoặc chiều dạy theo thời khóa biểu, kiểm tra bài cũ, tổ chức hoạt động học và đánh giá trên lớp.",
+        "Ngoài giờ dạy chấm bài, nhập điểm, chuẩn bị học liệu, trao đổi học sinh/phụ huynh khi cần.",
+        "Theo tuần tham gia sinh hoạt chuyên môn, dự giờ, họp tổ, hoạt động chủ nhiệm hoặc bồi dưỡng học sinh."
+      ],
+      "next": "Muốn phát triển cần nâng cao chuyên môn bộ môn, kỹ năng giáo dục học sinh tuổi dậy thì, thiết kế kiểm tra đánh giá và năng lực chủ nhiệm."
+    },
+    {
+      "key": "giao-vien-thpt",
+      "title": "Giáo viên THPT",
+      "short": "Giảng dạy học sinh trung học phổ thông, hỗ trợ chuẩn bị thi cử, định hướng nghề nghiệp, phát triển năng lực tự học và lựa chọn tương lai.",
+      "subtitle": "Phù hợp người có chuyên môn sâu, khả năng truyền đạt tốt và chịu được áp lực kết quả học tập, thi cử.",
+      "role": "Dạy học theo môn chuyên sâu, đánh giá năng lực học sinh, hỗ trợ ôn tập, nghiên cứu học tập, hướng nghiệp và phối hợp với phụ huynh trong giai đoạn học sinh chuẩn bị lựa chọn nghề nghiệp.",
+      "responsibilities": [
+        "Đảm bảo học sinh đạt yêu cầu môn học và phát triển năng lực tự học.",
+        "Hỗ trợ học sinh ôn tập, thi tốt nghiệp, tuyển sinh hoặc định hướng nghề nghiệp.",
+        "Phối hợp với nhà trường, phụ huynh và tổ chuyên môn để nâng cao chất lượng giáo dục."
+      ],
+      "tasks": [
+        "Soạn bài theo chuyên đề, chương trình và định hướng kiểm tra đánh giá.",
+        "Giảng dạy, luyện tập, đánh giá năng lực và phản hồi kết quả học sinh.",
+        "Bồi dưỡng học sinh giỏi, hỗ trợ học sinh yếu hoặc học sinh cần định hướng học tập.",
+        "Tham gia hoạt động hướng nghiệp, nghiên cứu khoa học học sinh hoặc hoạt động chuyên môn."
+      ],
+      "skills": [
+        "Chuyên môn sâu",
+        "Dạy học phân hóa",
+        "Ôn luyện và đánh giá",
+        "Hướng nghiệp học sinh"
+      ],
+      "degree": [
+        "Tốt nghiệp đại học sư phạm chuyên ngành phù hợp hoặc đại học chuyên ngành phù hợp kèm nghiệp vụ sư phạm theo quy định.",
+        "Với một số trường chất lượng cao, trường chuyên, trường tư thục hoặc song ngữ, bằng thạc sĩ, năng lực nghiên cứu hoặc tiếng Anh là lợi thế."
+      ],
+      "day": [
+        "Dạy theo thời khóa biểu, tổ chức hoạt động học và kiểm tra mức độ hiểu bài của học sinh.",
+        "Ngoài giờ dạy chấm bài, chuẩn bị đề, xây dựng học liệu, hỗ trợ học sinh ôn tập hoặc giải đáp cá nhân.",
+        "Theo giai đoạn thi cử tập trung vào ôn tập, phân tích đề, theo dõi tiến bộ và tư vấn lựa chọn môn/khối/ngành."
+      ],
+      "next": "Muốn phát triển cần nâng cao chuyên môn sâu, năng lực phân tích kết quả học tập, bồi dưỡng học sinh, hướng nghiệp và dẫn dắt chuyên môn trong tổ."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Nghiệp vụ sư phạm",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý lớp học",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế bài giảng",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Đánh giá học sinh",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp với phụ huynh",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ giảng dạy",
+      "items": [
+        {
+          "text": "Sách giáo khoa và học liệu số",
+          "url": ""
+        },
+        {
+          "text": "PowerPoint",
+          "url": ""
+        },
+        {
+          "text": "Google Classroom",
+          "url": ""
+        },
+        {
+          "text": "Microsoft Teams",
+          "url": ""
+        },
+        {
+          "text": "Canva",
+          "url": ""
+        },
+        {
+          "text": "Azota",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ / điều kiện nghề nghiệp",
+      "items": [
+        {
+          "text": "Bằng sư phạm hoặc bằng đại học phù hợp kèm nghiệp vụ sư phạm",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ bồi dưỡng chức danh nghề nghiệp theo yêu cầu từng giai đoạn",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ ứng dụng công nghệ thông tin cơ bản/nâng cao là lợi thế",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ ngoại ngữ là lợi thế ở trường song ngữ hoặc quốc tế",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tư vấn tâm lý học đường cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Giáo dục hòa nhập",
+          "url": ""
+        },
+        {
+          "text": "Thiết kế học liệu số",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng AI trong soạn bài và phản hồi học tập",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Soạn giáo án, phiếu học tập và câu hỏi luyện tập",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ tạo ý tưởng bài dạy, câu hỏi, rubric đánh giá và học liệu mẫu, nhưng giáo viên vẫn phải kiểm tra độ chính xác, độ phù hợp với chương trình và đặc điểm học sinh."
+    ],
+    [
+      "Chấm bài trắc nghiệm và phân tích kết quả học tập",
+      "Cao",
+      "Phần mềm và AI có thể tự động hóa nhiều phần việc chấm điểm, thống kê, phân nhóm học sinh và phát hiện lỗ hổng kiến thức."
+    ],
+    [
+      "Giảng dạy, quản lý lớp học và hỗ trợ cảm xúc học sinh",
+      "Thấp",
+      "Tương tác người thật, quan sát hành vi, tạo động lực và xử lý tình huống sư phạm vẫn là phần khó thay thế."
+    ],
+    [
+      "Cá nhân hóa học tập",
+      "Trung bình",
+      "AI có thể gợi ý bài tập theo năng lực từng học sinh, nhưng giáo viên cần quyết định mục tiêu, mức độ, cách phản hồi và hỗ trợ phù hợp."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Biết dùng AI để soạn học liệu, tạo câu hỏi, phân tích kết quả học tập nhưng luôn kiểm chứng nội dung trước khi dùng.",
+      "Nâng cấp năng lực giáo dục cảm xúc, quản lý lớp học, tư vấn học sinh và phối hợp phụ huynh vì đây là phần AI khó thay thế.",
+      "Chuyển từ truyền đạt một chiều sang tổ chức hoạt động học, dạy học phân hóa và phát triển năng lực tự học.",
+      "Biết khai thác học liệu số, nền tảng học trực tuyến, dữ liệu học tập và công cụ kiểm tra đánh giá.",
+      "Phát triển thương hiệu chuyên môn cá nhân thông qua tiết dạy tốt, học liệu chất lượng, chuyên đề, sáng kiến và kết quả học sinh."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu giáo viên vẫn ổn định nhưng yêu cầu nghề tăng",
+      "Giáo viên phổ thông vẫn là lực lượng cốt lõi của hệ thống giáo dục, nhưng yêu cầu về chuẩn nghề nghiệp, công nghệ, đánh giá học sinh và phối hợp phụ huynh ngày càng cao."
+    ],
+    [
+      "Chuyển đổi số làm thay đổi cách dạy và cách đánh giá",
+      "Học liệu số, lớp học trực tuyến, phần mềm quản lý học tập và AI sẽ giảm một phần việc hành chính, nhưng cũng buộc giáo viên phải biết thiết kế hoạt động học tốt hơn."
+    ],
+    [
+      "Giáo viên giỏi kỹ năng con người sẽ có lợi thế",
+      "Trong bối cảnh học sinh chịu nhiều áp lực tâm lý, giáo viên có năng lực lắng nghe, đồng hành, tư vấn, quản lý lớp và giáo dục cá nhân hóa sẽ được đánh giá cao."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Giảng dạy tiếng Anh",
+      "url": "/nghe-nghiep/giang-day-tieng-anh",
+      "desc": "Phù hợp giáo viên có nền tảng ngoại ngữ, muốn mở rộng sang trung tâm, trường song ngữ, luyện thi hoặc giảng dạy trực tuyến."
+    },
+    {
+      "title": "Giáo dục đặc biệt",
+      "url": "/nghe-nghiep/giao-duc-dac-biet",
+      "desc": "Phù hợp người kiên nhẫn, yêu thích hỗ trợ học sinh có nhu cầu đặc thù và muốn phát triển trong giáo dục hòa nhập."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Dân số học sinh lớn, hệ thống trường công, tư thục, song ngữ, quốc tế và trung tâm giáo dục phát triển mạnh sau sắp xếp đơn vị hành chính."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhu cầu cao ở trường công lập, tư thục, chất lượng cao, song ngữ và các hệ thống giáo dục bổ trợ."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Sau sắp xếp địa phương, nhu cầu giáo viên gắn với đô thị, khu dân cư mới, du lịch, dịch vụ và mở rộng mạng lưới trường học."
+    ],
+    [
+      "Cần Thơ mới",
+      "Cao",
+      "Trung tâm giáo dục lớn của vùng Tây Nam Bộ, có nhu cầu giáo viên ở cả trường công, tư thục và trung tâm bồi dưỡng."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Nhu cầu tăng theo đô thị công nghiệp, khu kinh tế, trường tư thục và các khu dân cư mới."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Khu vực công nghiệp và FDI phát triển, nhu cầu trường học, giáo viên phổ thông và giáo viên tiếng Anh có xu hướng tăng."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Dân số lao động lớn, đô thị hóa và khu công nghiệp tạo nhu cầu ổn định về giáo viên phổ thông."
+    ],
+    [
+      "Đắk Lắk mới",
+      "Trung bình – cao",
+      "Nhu cầu giáo viên gắn với mở rộng tiếp cận giáo dục, giáo dục vùng dân tộc, vùng xa và nâng chất lượng trường học."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực không chỉ đến từ giờ dạy mà còn từ soạn bài, chấm bài, hồ sơ, họp chuyên môn, phụ huynh, thi cử và quản lý lớp.",
+        "Giáo viên chủ nhiệm thường chịu áp lực cao hơn vì phải theo dõi học sinh, phối hợp phụ huynh và xử lý nhiều tình huống ngoài giờ lên lớp.",
+        "Các giai đoạn kiểm tra, thi học kỳ, xét tốt nghiệp, tuyển sinh hoặc thanh tra chuyên môn có thể tăng mạnh khối lượng công việc."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Lịch làm việc có vẻ ổn định nhưng giáo viên thường phải soạn bài, chấm bài, nhập điểm hoặc trao đổi phụ huynh ngoài giờ.",
+        "Nghỉ hè là lợi thế của nghề, nhưng nhiều giáo viên vẫn tham gia bồi dưỡng chuyên môn, trực trường, tuyển sinh hoặc dạy bổ trợ.",
+        "Khi lên tổ trưởng, phó hiệu trưởng hoặc hiệu trưởng, thời gian quản lý và xử lý công việc tăng lên rõ rệt."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Đứng lớp nhiều dễ ảnh hưởng giọng nói, cổ họng, lưng, chân và mắt.",
+        "Áp lực cảm xúc kéo dài từ học sinh, phụ huynh và hồ sơ có thể gây căng thẳng tinh thần.",
+        "Cần rèn kỹ năng quản lý cảm xúc, bảo vệ giọng nói, nghỉ ngơi hợp lý và đặt ranh giới giao tiếp ngoài giờ."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Dạy giỏi chưa đủ để thăng tiến; giáo viên cần biết làm hồ sơ, chuyên đề, sinh hoạt chuyên môn và phối hợp hệ thống.",
+        "Quan hệ với phụ huynh là một phần quan trọng của nghề, đặc biệt ở tiểu học và các trường tư thục.",
+        "Giáo viên có kỹ năng công nghệ, tiếng Anh, tâm lý học đường hoặc giáo dục hòa nhập thường có nhiều hướng phát triển hơn."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung truyền đạt kiến thức mà chưa biết tổ chức hoạt động học cho học sinh.",
+    "Không cập nhật chương trình, phương pháp dạy học, kiểm tra đánh giá và chuẩn nghề nghiệp mới.",
+    "Thiếu kỹ năng quản lý lớp, xử lý tình huống sư phạm và giao tiếp với phụ huynh.",
+    "Lạm dụng AI hoặc học liệu có sẵn mà không kiểm chứng độ chính xác, tính phù hợp với học sinh.",
+    "Không tích lũy minh chứng chuyên môn, tiết dạy tốt, sáng kiến, chuyên đề và kết quả học sinh để phát triển nghề nghiệp."
+  ],
+  "faq": [
+    [
+      "Nghề giáo viên phổ thông có ổn định không?",
+      "Có. Giáo viên phổ thông là nghề có nhu cầu ổn định vì hệ thống trường học luôn cần đội ngũ giảng dạy. Tuy nhiên, yêu cầu nghề ngày càng cao về chuẩn trình độ, phương pháp dạy học, công nghệ, đánh giá học sinh và phối hợp phụ huynh."
+    ],
+    [
+      "Muốn làm giáo viên phổ thông cần học ngành gì?",
+      "Thông thường nên học ngành sư phạm phù hợp với cấp học hoặc môn học. Người học ngành ngoài sư phạm cần có bằng đại học phù hợp và đáp ứng yêu cầu nghiệp vụ sư phạm, tuyển dụng, chuẩn chức danh nghề nghiệp theo quy định hiện hành."
+    ],
+    [
+      "Giáo viên tiểu học, THCS và THPT khác nhau thế nào?",
+      "Giáo viên tiểu học tập trung nhiều vào nền tảng, nề nếp và phát triển toàn diện ban đầu. Giáo viên THCS tập trung vào môn học, tâm lý tuổi dậy thì và phương pháp học. Giáo viên THPT cần chuyên môn sâu hơn, hỗ trợ thi cử, tự học và hướng nghiệp."
+    ],
+    [
+      "AI có thay thế giáo viên phổ thông không?",
+      "AI có thể hỗ trợ soạn bài, tạo học liệu, chấm một số dạng bài và phân tích dữ liệu học tập. Nhưng vai trò quản lý lớp, truyền cảm hứng, quan sát cảm xúc, giáo dục nhân cách, tư vấn và phối hợp phụ huynh vẫn cần giáo viên."
+    ],
+    [
+      "Mất bao lâu để lên tổ trưởng chuyên môn hoặc ban giám hiệu?",
+      "Thường cần nhiều năm giảng dạy ổn định, có uy tín chuyên môn, kết quả học sinh tốt, khả năng hỗ trợ đồng nghiệp và đáp ứng điều kiện bổ nhiệm của từng cơ sở giáo dục. Lên phó hiệu trưởng hoặc hiệu trưởng còn cần năng lực quản trị nhà trường và tiêu chuẩn theo quy định."
+    ],
+    [
+      "Giáo viên phổ thông có thể tăng thu nhập bằng cách nào?",
+      "Có thể tăng thu nhập qua nâng hạng chức danh, phụ cấp, trường tư thục hoặc song ngữ, dạy bồi dưỡng đúng quy định, viết học liệu, đào tạo trực tuyến, làm chuyên đề, cố vấn học tập hoặc chuyển sang quản lý giáo dục."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Sư phạm Hà Nội",
+      "strength": "Một trong những cơ sở đào tạo sư phạm trọng điểm, mạnh về đào tạo giáo viên phổ thông, nghiên cứu giáo dục và bồi dưỡng chuyên môn.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm TP.HCM",
+      "strength": "Mạnh về đào tạo giáo viên các cấp, tâm lý giáo dục, đổi mới phương pháp dạy học và nhu cầu giáo viên tại khu vực phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Giáo dục – Đại học Quốc gia Hà Nội",
+      "strength": "Phù hợp người muốn kết hợp giáo dục, khoa học học tập, quản lý giáo dục và phát triển chương trình.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm – Đại học Đà Nẵng",
+      "strength": "Đào tạo giáo viên cho khu vực miền Trung – Tây Nguyên, có nhiều ngành sư phạm phổ thông.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Cần Thơ",
+      "strength": "Có vai trò quan trọng trong đào tạo giáo viên và nguồn nhân lực giáo dục cho vùng Tây Nam Bộ.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Giáo viên phổ thông là nghề ổn định, có ý nghĩa xã hội lớn và có lộ trình phát triển rõ từ giáo viên đứng lớp đến quản lý chuyên môn, ban giám hiệu và lãnh đạo nhà trường. Tuy nhiên, đây không phải nghề nhẹ nhàng như nhiều người nghĩ: áp lực đến từ lớp học, phụ huynh, hồ sơ, đổi mới chương trình, công nghệ và trách nhiệm với sự phát triển của học sinh. Người muốn đi xa cần kết hợp tình yêu nghề với năng lực sư phạm, quản lý lớp học, công nghệ giáo dục, đánh giá học sinh, giao tiếp phụ huynh và khả năng lãnh đạo chuyên môn."
+}

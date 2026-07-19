@@ -1,0 +1,667 @@
+{
+  "context": {
+    "field": "Nhân sự – Hành chính – Pháp lý doanh nghiệp",
+    "fieldUrl": "/linh-vuc/nhan-su-hanh-chinh-phap-ly-doanh-nghiep",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "C&B – Lương thưởng & phúc lợi",
+  "lead": "C&B – Lương thưởng & phúc lợi là nghề phù hợp với người cẩn thận, kín đáo, thích số liệu, luật lao động, bảo hiểm, thuế thu nhập cá nhân và chính sách đãi ngộ. Đây là vị trí quan trọng trong phòng nhân sự vì ảnh hưởng trực tiếp đến tiền lương, quyền lợi, chi phí nhân sự, sự hài lòng của người lao động và mức độ tuân thủ pháp luật của doanh nghiệp. Sau năm 2025, nghề C&B càng cần cập nhật nhanh vì chính sách bảo hiểm xã hội, tiền lương, thuế, dữ liệu nhân sự và địa bàn hành chính có nhiều thay đổi.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Thích số liệu",
+        "ci-good"
+      ],
+      [
+        "Kín đáo",
+        "ci-good"
+      ],
+      [
+        "Áp lực kỳ lương",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại luật và chi tiết",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Cao"
+      ],
+      [
+        "Logic số liệu",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo",
+        "Trung bình"
+      ]
+    ],
+    "success_traits": [
+      "Cẩn thận với từng dòng dữ liệu lương, công, bảo hiểm, thuế và phụ cấp.",
+      "Chủ động cập nhật Bộ luật Lao động, bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp, thuế thu nhập cá nhân và lương tối thiểu vùng.",
+      "Giữ bí mật thông tin lương thưởng, dữ liệu cá nhân và hồ sơ người lao động.",
+      "Biết giải thích chính sách rõ ràng, công bằng và có cơ sở pháp lý cho nhân viên, quản lý và ban lãnh đạo."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "C&B – Lương thưởng & phúc lợi"
+    ],
+    [
+      "Tên quốc tế",
+      "Compensation & Benefits"
+    ],
+    [
+      "Lĩnh vực",
+      "Nhân sự – hành chính – pháp lý doanh nghiệp"
+    ],
+    [
+      "Nhóm tính chất",
+      "Văn phòng, số liệu, chính sách, tuân thủ"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–40"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, phòng nhân sự, doanh nghiệp nhiều lao động, nhà máy, tập đoàn, công ty dịch vụ"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Nhân sự, kế toán, pháp chế, công đoàn, bảo hiểm xã hội, cơ quan thuế, quản lý các phòng ban, nhà cung cấp phần mềm nhân sự"
+    ]
+  ],
+  "path": [
+    {
+      "key": "cb-specialist",
+      "title": "Chuyên viên C&B",
+      "income": "9–16 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề C&B, thường phụ trách chấm công, tính lương cơ bản, hồ sơ bảo hiểm, thuế thu nhập cá nhân, hợp đồng lao động và hỗ trợ chính sách phúc lợi.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học chắc cách đọc bảng công, tính lương, xử lý nghỉ phép, tăng ca, bảo hiểm, thuế và hồ sơ nhân sự thay vì chỉ nhập dữ liệu theo mẫu.",
+      "tasks": [
+        "Theo dõi chấm công, nghỉ phép, tăng ca và dữ liệu nhân sự",
+        "Hỗ trợ tính lương, phụ cấp, thưởng và các khoản khấu trừ",
+        "Thực hiện hồ sơ bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp",
+        "Lưu trữ hợp đồng lao động, quyết định nhân sự và hồ sơ liên quan"
+      ],
+      "skills": [
+        "Excel",
+        "Luật lao động cơ bản",
+        "Tính lương",
+        "Cẩn thận và bảo mật dữ liệu"
+      ],
+      "next": [
+        "Nắm chắc quy trình tính lương hằng tháng",
+        "Hiểu các khoản đóng bảo hiểm, thuế thu nhập cá nhân và giảm trừ",
+        "Biết kiểm tra sai lệch dữ liệu công, lương, phép và phụ cấp",
+        "Rèn kỹ năng giải đáp thắc mắc của nhân viên một cách rõ ràng và đúng chính sách"
+      ],
+      "fdi": {
+        "salary": "14–25 triệu/tháng",
+        "english": "Đọc hiểu email, hợp đồng lao động, quy chế phúc lợi và thuật ngữ nhân sự cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Excel tốt, phần mềm nhân sự, bảo mật dữ liệu, hiểu quy trình nội bộ và báo cáo nhân sự.",
+        "discipline": "Yêu cầu cao về đúng hạn, đúng số liệu, bảo mật lương và tuân thủ quy trình phê duyệt."
+      }
+    },
+    {
+      "key": "senior-cb-specialist",
+      "title": "Chuyên viên C&B cấp cao",
+      "income": "16–28 triệu/tháng",
+      "desc": "Vị trí có kinh nghiệm, chịu trách nhiệm sâu hơn về bảng lương, bảo hiểm, thuế, chính sách phúc lợi, báo cáo chi phí nhân sự và xử lý các tình huống phức tạp.",
+      "insight": "Đây là bước chuyển từ làm nghiệp vụ sang kiểm soát rủi ro. Người làm tốt cần biết rà soát chính sách, phát hiện lỗi hệ thống và tư vấn cho quản lý về lương thưởng, phúc lợi, chi phí và tuân thủ.",
+      "tasks": [
+        "Tính và kiểm tra bảng lương cho nhiều nhóm lao động",
+        "Rà soát bảo hiểm, thuế, hợp đồng và các khoản phúc lợi",
+        "Lập báo cáo chi phí lương, biến động nhân sự và ngân sách phúc lợi",
+        "Xử lý thắc mắc, khiếu nại hoặc sai lệch liên quan đến lương thưởng"
+      ],
+      "skills": [
+        "Excel nâng cao",
+        "Luật lao động và bảo hiểm",
+        "Thuế thu nhập cá nhân",
+        "Kiểm soát rủi ro dữ liệu lương"
+      ],
+      "next": [
+        "Hiểu sâu quy chế lương thưởng và hệ thống cấp bậc chức danh",
+        "Biết thiết kế hoặc cải tiến quy trình tính lương",
+        "Có khả năng hướng dẫn chuyên viên mới",
+        "Rèn kỹ năng phối hợp với kế toán, pháp chế, công đoàn và quản lý phòng ban"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng",
+        "english": "Cần đọc hiểu chính sách nội bộ, báo cáo và email bằng tiếng Anh; giao tiếp công việc là lợi thế lớn.",
+        "skills": "Excel nâng cao, phần mềm nhân sự, báo cáo chi phí nhân sự, bảo hiểm, thuế và kiểm soát tuân thủ.",
+        "discipline": "Yêu cầu chuẩn hóa dữ liệu, kiểm tra nhiều lớp, lưu vết thay đổi và tuân thủ kiểm toán nội bộ."
+      }
+    },
+    {
+      "key": "cb-team-leader",
+      "title": "Trưởng nhóm C&B",
+      "income": "25–45 triệu/tháng",
+      "desc": "Quản lý nhóm C&B, phân công nghiệp vụ, kiểm soát bảng lương, bảo hiểm, thuế, phúc lợi và đảm bảo chính sách được vận hành đúng hạn, đúng quy định.",
+      "insight": "Trưởng nhóm C&B cần chuyển từ làm giỏi nghiệp vụ sang quản lý hệ thống. Người ở cấp này phải biết kiểm soát lỗi, đào tạo đội ngũ, chuẩn hóa dữ liệu và làm việc với các phòng ban.",
+      "tasks": [
+        "Quản lý lịch tính lương, phúc lợi, bảo hiểm và thuế",
+        "Kiểm tra bảng lương và báo cáo trước khi trình duyệt",
+        "Hướng dẫn chuyên viên C&B và xử lý tình huống phát sinh",
+        "Cải tiến quy trình, biểu mẫu và hệ thống dữ liệu nhân sự"
+      ],
+      "skills": [
+        "Quản lý nhóm nhỏ",
+        "Kiểm soát bảng lương",
+        "Xây dựng quy trình C&B",
+        "Báo cáo chi phí nhân sự"
+      ],
+      "next": [
+        "Có năng lực quản lý nhiều kỳ lương hoặc nhiều đơn vị thành viên",
+        "Biết xây dựng quy chế lương, thưởng, phụ cấp và phúc lợi",
+        "Hiểu ngân sách nhân sự và tác động tài chính của chính sách đãi ngộ",
+        "Rèn kỹ năng làm việc với ban lãnh đạo và quản lý cấp trung"
+      ],
+      "fdi": {
+        "salary": "40–70 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để giải trình chính sách, báo cáo chi phí và phối hợp với tập đoàn hoặc quản lý nước ngoài.",
+        "skills": "Quản trị dữ liệu nhân sự, kiểm toán lương, ngân sách phúc lợi, chính sách đãi ngộ và phần mềm nhân sự.",
+        "discipline": "Áp lực cao về thời hạn, độ chính xác, bảo mật dữ liệu và tính nhất quán của chính sách."
+      }
+    },
+    {
+      "key": "cb-manager",
+      "title": "Trưởng phòng C&B",
+      "income": "40–80 triệu/tháng",
+      "desc": "Vị trí quản lý chuyên sâu, chịu trách nhiệm xây dựng hệ thống lương thưởng, phúc lợi, chính sách đãi ngộ, ngân sách nhân sự, tuân thủ pháp luật và quản trị rủi ro liên quan đến tiền lương.",
+      "insight": "Ở cấp trưởng phòng, C&B không còn là bộ phận tính lương đơn thuần mà là bộ phận thiết kế chính sách đãi ngộ để giữ người, kiểm soát chi phí và hỗ trợ chiến lược nhân sự.",
+      "tasks": [
+        "Xây dựng quy chế lương, thưởng, phụ cấp và phúc lợi",
+        "Quản lý ngân sách lương thưởng và chi phí nhân sự",
+        "Đảm bảo tuân thủ pháp luật lao động, bảo hiểm và thuế",
+        "Tư vấn chính sách đãi ngộ cho ban lãnh đạo và các phòng ban"
+      ],
+      "skills": [
+        "Thiết kế hệ thống lương thưởng",
+        "Quản trị phúc lợi",
+        "Ngân sách nhân sự",
+        "Tư vấn chính sách và quản trị rủi ro"
+      ],
+      "next": [
+        "Nắm vững chiến lược nhân sự tổng thể",
+        "Hiểu quản trị hiệu suất, cơ cấu tổ chức và hoạch định nhân lực",
+        "Có khả năng cân bằng giữa giữ chân nhân tài và kiểm soát chi phí",
+        "Phát triển tư duy lãnh đạo để mở rộng sang vai trò giám đốc nhân sự"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để xây dựng chính sách, họp với tập đoàn, trình bày báo cáo và xử lý kiểm toán nội bộ.",
+        "skills": "Thiết kế đãi ngộ, khảo sát lương, ngân sách nhân sự, quản trị rủi ro, dữ liệu nhân sự và quan hệ lao động.",
+        "discipline": "Chuẩn mực cao về minh bạch, công bằng nội bộ, kiểm soát chi phí, bảo mật dữ liệu và tuân thủ pháp lý."
+      }
+    },
+    {
+      "key": "hr-director",
+      "title": "Giám đốc nhân sự",
+      "income": "70–200+ triệu/tháng",
+      "desc": "Cấp quản lý cao nhất trong lộ trình này, chịu trách nhiệm toàn diện về chiến lược nhân sự, văn hóa, tổ chức, tuyển dụng, đào tạo, hiệu suất, lương thưởng, quan hệ lao động và phát triển nguồn nhân lực.",
+      "insight": "Ở cấp giám đốc nhân sự, nền tảng C&B là lợi thế lớn vì giúp ra quyết định dựa trên dữ liệu, chi phí và chính sách. Tuy nhiên, để thành công cần mở rộng sang chiến lược nhân sự, tổ chức, lãnh đạo và văn hóa doanh nghiệp.",
+      "tasks": [
+        "Xây dựng chiến lược nhân sự phù hợp với mục tiêu kinh doanh",
+        "Quản trị cơ cấu tổ chức, ngân sách nhân sự và chính sách đãi ngộ",
+        "Lãnh đạo các mảng tuyển dụng, đào tạo, C&B, quan hệ lao động và hành chính nhân sự",
+        "Tư vấn cho ban lãnh đạo về con người, văn hóa, năng suất và rủi ro lao động"
+      ],
+      "skills": [
+        "Chiến lược nhân sự",
+        "Lãnh đạo cấp cao",
+        "Quản trị tổ chức",
+        "Dữ liệu và ngân sách nhân sự"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc vận hành hoặc lãnh đạo khối hỗ trợ",
+        "Tham gia xây dựng chiến lược tổ chức và văn hóa doanh nghiệp",
+        "Tư vấn nhân sự cấp cao cho doanh nghiệp",
+        "Phát triển năng lực quản trị thay đổi, quản trị nhân tài và quản trị rủi ro tổ chức"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, ban điều hành, kiểm toán, tư vấn và lãnh đạo quốc tế.",
+        "skills": "Chiến lược nhân sự, quản trị tổ chức, đãi ngộ tổng thể, quan hệ lao động, dữ liệu nhân sự và lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, công bằng, bảo mật, tốc độ ra quyết định và trách nhiệm lớn với toàn bộ lực lượng lao động."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-cb",
+      "title": "Chuyên viên C&B",
+      "short": "Phụ trách lương thưởng, phúc lợi, bảo hiểm, thuế và dữ liệu nhân sự liên quan.",
+      "subtitle": "Vị trí nền tảng trong phòng nhân sự, đặc biệt quan trọng ở doanh nghiệp có nhiều lao động.",
+      "role": "Vận hành các nghiệp vụ lương thưởng, bảo hiểm, thuế, nghỉ phép, phụ cấp, hồ sơ lao động và chính sách phúc lợi.",
+      "responsibilities": [
+        "Đảm bảo dữ liệu công, lương, bảo hiểm và phúc lợi chính xác.",
+        "Hỗ trợ người lao động hiểu quyền lợi và nghĩa vụ liên quan.",
+        "Phối hợp với kế toán, pháp chế và các phòng ban để vận hành chính sách nhân sự."
+      ],
+      "tasks": [
+        "Tổng hợp công, phép, tăng ca và dữ liệu biến động nhân sự.",
+        "Hỗ trợ tính lương, thưởng, phụ cấp và các khoản khấu trừ.",
+        "Thực hiện hồ sơ bảo hiểm và thuế thu nhập cá nhân.",
+        "Lưu trữ hợp đồng lao động, quyết định lương và hồ sơ phúc lợi."
+      ],
+      "skills": [
+        "Excel",
+        "Tính lương",
+        "Bảo hiểm xã hội",
+        "Bảo mật thông tin"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành quản trị nhân lực, luật, kế toán, quản trị kinh doanh, lao động – xã hội.",
+        "Có thể trái ngành nếu học nghiệp vụ C&B, luật lao động, bảo hiểm và Excel thực tế."
+      ],
+      "day": [
+        "Sáng kiểm tra dữ liệu công, nghỉ phép, tăng ca và yêu cầu từ nhân viên.",
+        "Trong ngày cập nhật hồ sơ nhân sự, bảo hiểm, thuế, phụ cấp và các thay đổi lương.",
+        "Cuối ngày rà soát file dữ liệu, phản hồi thắc mắc và chuẩn bị báo cáo."
+      ],
+      "next": "Muốn lên chuyên viên C&B cấp cao cần nắm chắc tính lương, bảo hiểm, thuế, luật lao động, quy chế nội bộ và kiểm soát lỗi dữ liệu."
+    },
+    {
+      "key": "chuyen-vien-tinh-luong",
+      "title": "Chuyên viên tính lương",
+      "short": "Tập trung vào bảng lương, chấm công, phụ cấp, thưởng, khấu trừ và đối soát dữ liệu lương.",
+      "subtitle": "Phù hợp người cực kỳ cẩn thận, thích số liệu và chịu được áp lực kỳ lương.",
+      "role": "Tính toán, kiểm tra và chuẩn bị bảng lương hằng tháng, đảm bảo người lao động được trả đúng, đủ và đúng hạn.",
+      "responsibilities": [
+        "Đảm bảo bảng lương chính xác và đúng thời hạn.",
+        "Kiểm tra dữ liệu công, tăng ca, nghỉ phép, thưởng, phụ cấp và khấu trừ.",
+        "Phối hợp với kế toán để chi trả lương và hạch toán chi phí nhân sự."
+      ],
+      "tasks": [
+        "Tổng hợp dữ liệu chấm công và biến động lương.",
+        "Tính lương, thưởng, phụ cấp, truy lĩnh và khấu trừ.",
+        "Kiểm tra thuế thu nhập cá nhân, bảo hiểm và các khoản giảm trừ.",
+        "Đối soát bảng lương trước khi trình duyệt."
+      ],
+      "skills": [
+        "Excel nâng cao",
+        "Công thức tính lương",
+        "Đối soát dữ liệu",
+        "Quản lý thời hạn"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành nhân sự, kế toán, tài chính, quản trị kinh doanh hoặc luật.",
+        "Nền tảng kế toán là lợi thế vì liên quan đến chi phí lương, thuế và chứng từ."
+      ],
+      "day": [
+        "Đầu kỳ lương kiểm tra dữ liệu chấm công và thay đổi nhân sự.",
+        "Giữa kỳ xử lý bảng lương, phụ cấp, thưởng, bảo hiểm và thuế.",
+        "Trước ngày trả lương tập trung kiểm tra sai lệch, trình duyệt và phối hợp chi trả."
+      ],
+      "next": "Có thể phát triển thành chuyên viên C&B cấp cao, trưởng nhóm C&B hoặc chuyển sang kế toán tiền lương."
+    },
+    {
+      "key": "chuyen-vien-chinh-sach-phuc-loi",
+      "title": "Chuyên viên chính sách phúc lợi",
+      "short": "Xây dựng, vận hành và cải tiến các chính sách phúc lợi, bảo hiểm, nghỉ phép, chăm sóc sức khỏe và đãi ngộ nhân viên.",
+      "subtitle": "Phù hợp người vừa cẩn thận về chính sách vừa có khả năng lắng nghe nhu cầu nhân viên.",
+      "role": "Quản lý các chương trình phúc lợi và hỗ trợ xây dựng chính sách đãi ngộ phù hợp với ngân sách, pháp luật và nhu cầu người lao động.",
+      "responsibilities": [
+        "Đảm bảo chính sách phúc lợi rõ ràng, công bằng và dễ áp dụng.",
+        "Theo dõi hiệu quả các chương trình phúc lợi.",
+        "Phối hợp với nhà cung cấp bảo hiểm, khám sức khỏe, quà tặng, phúc lợi và các phòng ban."
+      ],
+      "tasks": [
+        "Soạn thảo hoặc cập nhật quy chế phúc lợi.",
+        "Theo dõi nghỉ phép, bảo hiểm sức khỏe, khám sức khỏe và hỗ trợ nhân viên.",
+        "Khảo sát mức độ hài lòng với phúc lợi.",
+        "Tổng hợp chi phí phúc lợi và đề xuất cải tiến chính sách."
+      ],
+      "skills": [
+        "Xây dựng chính sách",
+        "Giao tiếp nội bộ",
+        "Quản lý nhà cung cấp",
+        "Phân tích dữ liệu nhân sự"
+      ],
+      "degree": [
+        "Đại học ngành quản trị nhân lực, luật, quản trị kinh doanh, xã hội học, tâm lý học tổ chức hoặc ngành liên quan.",
+        "Ưu tiên người hiểu luật lao động, phúc lợi doanh nghiệp và truyền thông nội bộ."
+      ],
+      "day": [
+        "Sáng kiểm tra yêu cầu phúc lợi, nghỉ phép, bảo hiểm hoặc hỗ trợ nhân viên.",
+        "Trong ngày làm việc với nhà cung cấp, cập nhật chính sách và xử lý câu hỏi từ nhân viên.",
+        "Cuối ngày tổng hợp dữ liệu sử dụng phúc lợi, chi phí và phản hồi nội bộ."
+      ],
+      "next": "Có thể phát triển lên chuyên viên C&B cấp cao, trưởng nhóm C&B, chuyên viên trải nghiệm nhân viên hoặc HRBP."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Excel",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Tính lương",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Luật lao động và bảo hiểm",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Thuế thu nhập cá nhân",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Bảo mật và kiểm soát dữ liệu nhân sự",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Google Sheets",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản trị nhân sự",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm chấm công",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm bảo hiểm xã hội điện tử",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống thuế điện tử",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ nghiệp vụ C&B",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản trị nhân sự",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ luật lao động thực hành",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ phân tích dữ liệu nhân sự",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh nhân sự",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu nhân sự",
+          "url": ""
+        },
+        {
+          "text": "Thiết kế chính sách đãi ngộ",
+          "url": ""
+        },
+        {
+          "text": "Hiểu kế toán tiền lương",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tổng hợp công, phép, tăng ca",
+      "Cao",
+      "Phần mềm chấm công và AI có thể tự động tổng hợp dữ liệu nếu quy trình và dữ liệu đầu vào chuẩn."
+    ],
+    [
+      "Tính lương theo công thức cố định",
+      "Cao",
+      "Các hệ thống lương có thể tự động hóa nhiều bước tính lương, phụ cấp, khấu trừ và truy lĩnh."
+    ],
+    [
+      "Kiểm tra sai lệch dữ liệu",
+      "Trung bình – cao",
+      "AI có thể phát hiện bất thường trong bảng lương, chấm công, thuế và bảo hiểm, nhưng vẫn cần người xác nhận bối cảnh."
+    ],
+    [
+      "Tư vấn chính sách lương thưởng và phúc lợi",
+      "Thấp – trung bình",
+      "AI hỗ trợ tra cứu và gợi ý, nhưng chính sách đãi ngộ cần hiểu luật, văn hóa, ngân sách, công bằng nội bộ và chiến lược giữ người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học Excel nâng cao, phần mềm quản trị nhân sự và phân tích dữ liệu thay vì chỉ làm bảng lương thủ công.",
+      "Hiểu bản chất luật lao động, bảo hiểm, thuế và chính sách nội bộ để kiểm tra được kết quả do hệ thống tạo ra.",
+      "Nâng cấp từ tính lương sang thiết kế chính sách đãi ngộ, phúc lợi, ngân sách và quản trị rủi ro.",
+      "Biết trình bày dữ liệu lương thưởng cho lãnh đạo bằng biểu đồ, báo cáo và khuyến nghị rõ ràng.",
+      "Cập nhật các thay đổi về bảo hiểm xã hội, lương tối thiểu vùng, thuế thu nhập cá nhân và địa bàn hành chính sau sáp nhập tỉnh thành."
+    ]
+  },
+  "forecast": [
+    [
+      "Tự động hóa bảng lương tăng mạnh",
+      "Chấm công, tính lương, phiếu lương, đối soát cơ bản và báo cáo mẫu sẽ ngày càng được tự động hóa bằng phần mềm và AI."
+    ],
+    [
+      "C&B chiến lược vẫn rất quan trọng",
+      "Doanh nghiệp vẫn cần người thiết kế chính sách đãi ngộ, kiểm soát chi phí nhân sự, xử lý ngoại lệ và tư vấn rủi ro pháp lý."
+    ],
+    [
+      "Pháp luật và dữ liệu trở thành lợi thế",
+      "Người giỏi luật lao động, bảo hiểm, thuế, phân tích dữ liệu và hệ thống nhân sự sẽ có lợi thế rõ rệt về thu nhập."
+    ],
+    [
+      "Sau sáp nhập tỉnh thành, dữ liệu địa bàn cần kiểm tra kỹ",
+      "Từ năm 2025, việc sắp xếp đơn vị hành chính làm thay đổi cách gọi địa bàn, vùng lương và dữ liệu nơi làm việc; C&B cần cập nhật để tránh sai hồ sơ và sai chính sách vùng."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "HRBP - Đối tác nhân sự chiến lược",
+      "url": "/nghe-nghiep/hrbp",
+      "desc": "Phù hợp người muốn mở rộng từ lương thưởng sang tư vấn nhân sự cho phòng ban, quản trị hiệu suất, nhân tài và quan hệ lao động."
+    },
+    {
+      "title": "Kế toán doanh nghiệp",
+      "url": "/nghe-nghiep/ke-toan-doanh-nghiep",
+      "desc": "Gần với C&B ở phần số liệu, chi phí lương, thuế, bảo hiểm, chứng từ và tính tuân thủ."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhu cầu lớn từ tập đoàn, công ty dịch vụ, thương mại, công nghệ, sản xuất, bán lẻ, logistics và doanh nghiệp nhiều lao động."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều trụ sở doanh nghiệp, tập đoàn, ngân hàng, công ty công nghệ, cơ quan, tổ chức và doanh nghiệp dịch vụ chuyên nghiệp."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Mạnh về khu công nghiệp, điện tử, sản xuất, FDI và chuỗi cung ứng; nhu cầu C&B cao do lực lượng lao động lớn."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Mạnh về cảng biển, logistics, công nghiệp, sản xuất và doanh nghiệp FDI cần quản trị lương thưởng, bảo hiểm và ca kíp."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Nhiều khu công nghiệp, nhà máy, logistics và lao động sản xuất; C&B có vai trò quan trọng trong chấm công, ca kíp, tăng ca và phúc lợi."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh vào kỳ chốt công, tính lương, thưởng, quyết toán thuế, điều chỉnh bảo hiểm và cập nhật chính sách mới.",
+        "Sai sót nhỏ trong bảng lương có thể ảnh hưởng trực tiếp đến thu nhập của nhân viên và uy tín phòng nhân sự.",
+        "Công việc đòi hỏi vừa chính xác, vừa bảo mật, vừa phải giải thích được chính sách cho nhiều nhóm người lao động."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Ngoài kỳ lương, công việc thường ổn định hơn nhiều nghề kinh doanh hoặc vận hành.",
+        "Giai đoạn cuối tháng, cuối năm, mùa thưởng, quyết toán thuế hoặc thay đổi chính sách có thể phải làm thêm giờ.",
+        "Khi lên quản lý, áp lực ít nằm ở nhập liệu mà chuyển sang chính sách, ngân sách, rủi ro và xử lý mâu thuẫn lợi ích."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi nhiều, làm bảng tính dài và kiểm tra số liệu dễ gây mỏi mắt, đau cổ, đau lưng.",
+        "Áp lực sai số lương thưởng có thể gây căng thẳng tinh thần, nhất là trong doanh nghiệp đông nhân sự.",
+        "Cần quản lý thời gian, kiểm tra theo checklist và phân quyền dữ liệu để giảm áp lực vào kỳ lương."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "C&B là nghề ít được chú ý khi mọi thứ đúng, nhưng bị soi rất kỹ khi chỉ cần sai một dòng lương.",
+        "Người chỉ biết tính lương sẽ khó tăng thu nhập mạnh nếu không học chính sách, ngân sách, dữ liệu và tư vấn cho lãnh đạo.",
+        "C&B giỏi phải biết cân bằng giữa quyền lợi người lao động, ngân sách doanh nghiệp và rủi ro pháp lý."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học công thức tính lương mà không hiểu luật lao động, bảo hiểm và thuế.",
+    "Không kiểm tra chéo dữ liệu chấm công, hợp đồng, phụ cấp, nghỉ phép và quyết định lương.",
+    "Không cập nhật chính sách mới về bảo hiểm xã hội, lương tối thiểu vùng, thuế thu nhập cá nhân và địa bàn hành chính.",
+    "Thiếu bảo mật khi xử lý dữ liệu lương, thu nhập và thông tin cá nhân.",
+    "Không học phần mềm nhân sự, phân tích dữ liệu và cách trình bày báo cáo chi phí nhân sự."
+  ],
+  "faq": [
+    [
+      "Nghề C&B có dễ xin việc không?",
+      "Có. Hầu hết doanh nghiệp có quy mô nhân sự trung bình trở lên đều cần người phụ trách lương thưởng, bảo hiểm, thuế và phúc lợi. Tuy nhiên, vị trí tốt thường yêu cầu Excel tốt, hiểu luật, bảo mật dữ liệu và kinh nghiệm xử lý bảng lương thực tế."
+    ],
+    [
+      "C&B có phải chỉ là tính lương không?",
+      "Không. Tính lương chỉ là một phần. C&B còn bao gồm chính sách lương thưởng, phúc lợi, bảo hiểm, thuế, hợp đồng, ngân sách nhân sự, báo cáo chi phí và tư vấn rủi ro tuân thủ."
+    ],
+    [
+      "Người trái ngành có học C&B được không?",
+      "Có thể. Người trái ngành nên bắt đầu từ luật lao động cơ bản, bảo hiểm, thuế thu nhập cá nhân, Excel, quy trình chấm công – tính lương và phần mềm nhân sự."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm C&B?",
+      "Thông thường cần khoảng 4–6 năm nếu có kinh nghiệm tính lương, bảo hiểm, thuế, chính sách phúc lợi, kiểm soát dữ liệu và hướng dẫn người khác."
+    ],
+    [
+      "AI có làm nghề C&B mất việc không?",
+      "AI và phần mềm sẽ thay thế nhiều thao tác nhập liệu, tổng hợp công và tính lương lặp lại. Nhưng thiết kế chính sách, xử lý ngoại lệ, tư vấn tuân thủ, bảo mật dữ liệu và cân bằng lợi ích vẫn cần con người."
+    ],
+    [
+      "C&B có cần giỏi tiếng Anh không?",
+      "Doanh nghiệp Việt Nam nhỏ và vừa có thể chưa bắt buộc. Nhưng nếu muốn vào tập đoàn, doanh nghiệp FDI hoặc lên cấp quản lý, tiếng Anh nhân sự là lợi thế lớn."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Lao động – Xã hội",
+      "strength": "Phù hợp người muốn học quản trị nhân lực, tiền lương, bảo hiểm, quan hệ lao động và chính sách lao động.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về quản trị nhân lực, kinh tế lao động, quản trị kinh doanh và phân tích tổ chức.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp người muốn theo quản trị nhân sự, quản trị kinh doanh, dữ liệu nhân sự và quản lý doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Luật TP.HCM",
+      "strength": "Có lợi thế cho người muốn phát triển C&B gắn với luật lao động, hợp đồng, tuân thủ và quan hệ lao động.",
+      "url": ""
+    }
+  ],
+  "conclusion": "C&B – Lương thưởng & phúc lợi là nghề ổn định, có nhu cầu dài hạn và phù hợp với người cẩn thận, thích số liệu, luật và chính sách nhân sự. Tuy nhiên, để đi xa, người làm C&B cần vượt khỏi việc tính lương thủ công, nâng cấp lên tư duy hệ thống, dữ liệu, phúc lợi, ngân sách, tuân thủ và chiến lược đãi ngộ. Trong bối cảnh chính sách bảo hiểm, thuế, lương tối thiểu và địa bàn hành chính thay đổi sau năm 2025, C&B càng cần năng lực cập nhật nhanh, kiểm soát rủi ro và tư vấn chính sách cho doanh nghiệp."
+}

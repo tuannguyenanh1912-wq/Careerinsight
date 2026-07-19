@@ -1,0 +1,685 @@
+{
+  "context": {
+    "field": "Giáo dục – Đào tạo",
+    "fieldUrl": "/linh-vuc/giao-duc-dao-tao",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Instructional Design (Thiết kế đào tạo)",
+  "lead": "Instructional Design là nghề thiết kế trải nghiệm học tập, chương trình học và học liệu sao cho người học đạt được mục tiêu năng lực một cách rõ ràng, đo lường được và phù hợp với bối cảnh. Nghề này phù hợp với người thích giáo dục, tư duy hệ thống, viết nội dung học tập, công nghệ đào tạo và phân tích nhu cầu học viên. Trong bối cảnh học trực tuyến, đào tạo nội bộ doanh nghiệp và trí tuệ nhân tạo phát triển nhanh, người làm Instructional Design cần vượt khỏi việc soạn bài đơn thuần để thành thạo phân tích nhu cầu đào tạo, thiết kế mục tiêu học tập, xây dựng học liệu số, đánh giá hiệu quả học tập và phối hợp với chuyên gia nội dung, giảng viên, đội sản xuất và nền tảng học tập.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "7/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích giáo dục",
+        "ci-good"
+      ],
+      [
+        "Tư duy hệ thống",
+        "ci-good"
+      ],
+      [
+        "Viết tốt",
+        "ci-good"
+      ],
+      [
+        "Cần học công nghệ liên tục",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người chỉ thích dạy trực tiếp",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic hệ thống",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Sáng tạo",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Biết phân tích người học, mục tiêu đào tạo và khoảng cách năng lực trước khi thiết kế học liệu.",
+      "Viết nội dung học tập rõ ràng, có cấu trúc, dễ hiểu và gắn với hành vi cần đạt.",
+      "Kết hợp được sư phạm, công nghệ, truyền thông hình ảnh và đánh giá hiệu quả học tập.",
+      "Làm việc tốt với chuyên gia nội dung, giảng viên, thiết kế, quay dựng, nhân sự và bộ phận vận hành đào tạo."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Instructional Design"
+    ],
+    [
+      "Tên tiếng Việt gần nghĩa",
+      "Thiết kế học tập / Thiết kế học liệu / Thiết kế chương trình học"
+    ],
+    [
+      "Tên quốc tế",
+      "Instructional Designer"
+    ],
+    [
+      "Lĩnh vực",
+      "Giáo dục – đào tạo – công nghệ học tập"
+    ],
+    [
+      "Nhóm tính chất",
+      "Giáo dục, nội dung, công nghệ, thiết kế trải nghiệm học tập"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–42"
+    ],
+    [
+      "Môi trường",
+      "Trung tâm đào tạo, trường học, đại học, doanh nghiệp, công ty công nghệ giáo dục, đào tạo nội bộ"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Giảng viên, chuyên gia nội dung, bộ phận nhân sự đào tạo, thiết kế đồ họa, quay dựng, lập trình học liệu, quản trị hệ thống học tập, quản lý sản phẩm giáo dục"
+    ]
+  ],
+  "path": [
+    {
+      "key": "learning-content-designer",
+      "title": "Chuyên viên thiết kế học liệu",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, thường tham gia biên soạn học liệu, chuyển đổi nội dung chuyên môn thành bài học, slide, bài tập, kịch bản video hoặc khóa học trực tuyến.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên hiểu mục tiêu học tập, cấu trúc bài học, nguyên tắc viết học liệu và cách đánh giá người học thay vì chỉ làm slide đẹp hoặc biên tập nội dung.",
+      "tasks": [
+        "Chuyển nội dung chuyên môn thành bài học dễ hiểu",
+        "Viết mục tiêu học tập, dàn ý bài học, câu hỏi ôn tập và bài kiểm tra",
+        "Thiết kế slide, tài liệu học viên, kịch bản video hoặc học liệu số cơ bản",
+        "Phối hợp với giảng viên hoặc chuyên gia nội dung để rà soát tính chính xác"
+      ],
+      "skills": [
+        "Viết học liệu",
+        "Tư duy sư phạm cơ bản",
+        "PowerPoint hoặc Google Slides",
+        "Biên tập nội dung"
+      ],
+      "next": [
+        "Nắm chắc cách viết mục tiêu học tập theo hành vi đo lường được",
+        "Biết cấu trúc bài học theo mục tiêu, hoạt động, luyện tập và đánh giá",
+        "Làm được học liệu cho ít nhất 2–3 định dạng: tài liệu, slide, video, bài kiểm tra hoặc học liệu trực tuyến",
+        "Rèn kỹ năng làm việc với chuyên gia nội dung và nhận phản hồi"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Đọc hiểu tài liệu đào tạo, tài liệu sản phẩm và phản hồi học viên bằng tiếng Anh là lợi thế. Cần giữ thuật ngữ chuyên môn nhất quán khi làm nội dung song ngữ.",
+        "skills": "Viết học liệu rõ ràng, dùng công cụ trình chiếu, công cụ tạo học liệu trực tuyến và quản lý phiên bản nội dung.",
+        "discipline": "Yêu cầu đúng thời hạn, thống nhất biểu mẫu, kiểm soát chất lượng nội dung và tuân thủ quy trình phê duyệt."
+      }
+    },
+    {
+      "key": "senior-instructional-designer",
+      "title": "Chuyên viên cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách thiết kế khóa học hoặc chương trình học phức tạp hơn, có khả năng phân tích nhu cầu đào tạo, xây dựng mục tiêu, thiết kế hoạt động học tập và đánh giá hiệu quả.",
+      "insight": "Đây là bước chuyển từ người làm học liệu sang người thiết kế trải nghiệm học tập. Người làm tốt cần hiểu người học, bối cảnh đào tạo, tiêu chí đánh giá và cách cải tiến khóa học dựa trên dữ liệu.",
+      "tasks": [
+        "Phân tích nhu cầu đào tạo và chân dung người học",
+        "Thiết kế cấu trúc khóa học, lộ trình học và hoạt động học tập",
+        "Xây dựng ngân hàng câu hỏi, bài tập tình huống và tiêu chí đánh giá",
+        "Rà soát chất lượng học liệu và cải tiến khóa học sau triển khai"
+      ],
+      "skills": [
+        "Phân tích nhu cầu đào tạo",
+        "Thiết kế chương trình học",
+        "Đánh giá học tập",
+        "Công cụ tạo học liệu trực tuyến"
+      ],
+      "next": [
+        "Biết thiết kế khóa học theo mục tiêu năng lực và kết quả đầu ra",
+        "Sử dụng được dữ liệu học tập để cải tiến nội dung",
+        "Có khả năng hướng dẫn chuyên viên mới hoặc cộng tác viên học liệu",
+        "Hiểu quản lý dự án học liệu và quy trình sản xuất khóa học"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu đào tạo, trao đổi với chuyên gia nước ngoài và viết nội dung hoặc kịch bản học liệu bằng tiếng Anh ở mức khá.",
+        "skills": "Thiết kế học tập, phân tích nhu cầu đào tạo, công cụ tạo bài học trực tuyến, hệ thống quản lý học tập và đo lường hiệu quả học tập.",
+        "discipline": "Yêu cầu chất lượng nội dung cao, chuẩn hóa quy trình, quản lý phiên bản và phối hợp nhiều bên."
+      }
+    },
+    {
+      "key": "learning-development-team-lead",
+      "title": "Trưởng nhóm phát triển học liệu",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm thiết kế học liệu, phân công sản xuất nội dung, kiểm soát chất lượng khóa học và phối hợp với các bộ phận đào tạo, chuyên môn, thiết kế, quay dựng hoặc công nghệ.",
+      "insight": "Trưởng nhóm cần chuyển từ làm tốt học liệu cá nhân sang xây dựng tiêu chuẩn và quy trình cho cả nhóm. Đây là giai đoạn quan trọng để phát triển năng lực quản lý chương trình và quản lý sản phẩm học tập.",
+      "tasks": [
+        "Phân công và kiểm tra tiến độ sản xuất học liệu",
+        "Xây dựng tiêu chuẩn chất lượng nội dung và biểu mẫu thiết kế",
+        "Rà soát kịch bản, slide, bài tập, video và bài kiểm tra",
+        "Báo cáo tiến độ, rủi ro và chất lượng học liệu cho quản lý"
+      ],
+      "skills": [
+        "Quản lý nhóm nội dung",
+        "Kiểm soát chất lượng học liệu",
+        "Quản lý dự án đào tạo",
+        "Phản hồi và huấn luyện nhân sự"
+      ],
+      "next": [
+        "Xây dựng thư viện mẫu học liệu, rubrics và quy trình kiểm duyệt nội dung",
+        "Hiểu ngân sách, nguồn lực và kế hoạch sản xuất chương trình học",
+        "Rèn kỹ năng làm việc với lãnh đạo, khách hàng nội bộ hoặc đối tác đào tạo",
+        "Phát triển tư duy chiến lược chương trình thay vì chỉ quản lý từng khóa học"
+      ],
+      "fdi": {
+        "salary": "45–80 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để điều phối dự án học liệu, họp với chuyên gia hoặc xử lý tài liệu đào tạo quốc tế.",
+        "skills": "Quản lý dự án học liệu, tiêu chuẩn hóa nội dung, quản trị hệ thống học tập, phân tích dữ liệu học tập và quản lý đội nhóm.",
+        "discipline": "Áp lực về tiến độ, chất lượng, khả năng mở rộng nội dung và tính nhất quán trên nhiều chương trình."
+      }
+    },
+    {
+      "key": "curriculum-development-manager",
+      "title": "Trưởng phòng phát triển chương trình",
+      "income": "45–90 triệu/tháng",
+      "desc": "Quản lý toàn bộ danh mục chương trình học, định hướng khung năng lực, kế hoạch phát triển khóa học, chất lượng học liệu, đội ngũ sản xuất và hiệu quả đào tạo.",
+      "insight": "Ở cấp này, người làm nghề không chỉ thiết kế từng khóa học mà phải quản lý hệ sinh thái chương trình. Năng lực quan trọng là chiến lược đào tạo, khung năng lực, đo lường hiệu quả và liên kết mục tiêu học tập với mục tiêu tổ chức.",
+      "tasks": [
+        "Xây dựng chiến lược phát triển chương trình học",
+        "Quản lý danh mục khóa học, khung năng lực và lộ trình học tập",
+        "Điều phối đội ngũ thiết kế học liệu, chuyên gia nội dung và công nghệ đào tạo",
+        "Đánh giá hiệu quả chương trình và đề xuất cải tiến"
+      ],
+      "skills": [
+        "Chiến lược chương trình học",
+        "Khung năng lực",
+        "Quản lý phòng ban",
+        "Đo lường hiệu quả đào tạo"
+      ],
+      "next": [
+        "Nắm vững chiến lược đào tạo gắn với mục tiêu kinh doanh hoặc mục tiêu giáo dục",
+        "Biết quản trị ngân sách, nhân sự và danh mục chương trình",
+        "Có khả năng ra quyết định dựa trên dữ liệu học tập và phản hồi người học",
+        "Phát triển năng lực quản trị cấp cao trong giáo dục hoặc đào tạo doanh nghiệp"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với chuyên gia, đối tác, tài liệu quốc tế và báo cáo quản lý.",
+        "skills": "Quản lý chương trình học, quản trị năng lực, học tập số, đo lường hiệu quả đào tạo, quản lý thay đổi và lãnh đạo đội ngũ.",
+        "discipline": "Yêu cầu chuẩn hóa cao, bảo đảm chất lượng, bảo mật nội dung, quản lý ngân sách và chịu trách nhiệm về hiệu quả học tập."
+      }
+    },
+    {
+      "key": "learning-content-development-director",
+      "title": "Giám đốc phát triển học liệu",
+      "income": "80–200+ triệu/tháng",
+      "desc": "Cấp quản lý cao nhất trong lộ trình phát triển học liệu, chịu trách nhiệm chiến lược nội dung học tập, hệ sinh thái chương trình, công nghệ đào tạo, chất lượng học liệu, đội ngũ và tác động học tập ở quy mô lớn.",
+      "insight": "Ở cấp giám đốc, năng lực thiết kế học liệu chỉ là nền tảng. Điều quan trọng hơn là tầm nhìn sản phẩm giáo dục, chiến lược học tập số, quản trị chất lượng, dữ liệu học tập, đổi mới công nghệ và năng lực dẫn dắt tổ chức học tập.",
+      "tasks": [
+        "Xây dựng chiến lược phát triển học liệu và học tập số",
+        "Quản lý danh mục chương trình, ngân sách, đội ngũ và đối tác",
+        "Định hướng tiêu chuẩn chất lượng học liệu, trải nghiệm học tập và đo lường hiệu quả",
+        "Ra quyết định về công nghệ đào tạo, trí tuệ nhân tạo, dữ liệu học tập và mô hình sản xuất nội dung"
+      ],
+      "skills": [
+        "Chiến lược học tập số",
+        "Lãnh đạo cấp cao",
+        "Quản trị chất lượng học liệu",
+        "Dữ liệu học tập và đổi mới giáo dục"
+      ],
+      "next": [
+        "Giám đốc đào tạo",
+        "Giám đốc học tập và phát triển",
+        "Giám đốc sản phẩm giáo dục",
+        "Tư vấn chiến lược đào tạo hoặc công nghệ giáo dục"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô tổ chức",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức chiến lược để làm việc với tập đoàn, đối tác công nghệ, chuyên gia quốc tế và lãnh đạo vùng.",
+        "skills": "Chiến lược đào tạo, quản trị danh mục chương trình, công nghệ học tập, trí tuệ nhân tạo trong giáo dục, dữ liệu học tập, lãnh đạo cấp cao.",
+        "discipline": "Áp lực cao về hiệu quả đào tạo, khả năng mở rộng, chất lượng nội dung, ngân sách và đổi mới liên tục."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-thiet-ke-hoc-lieu",
+      "title": "Chuyên viên thiết kế học liệu",
+      "short": "Thiết kế tài liệu học tập, slide, bài tập, kịch bản video và học liệu số.",
+      "subtitle": "Vị trí nền tảng cho người muốn vào nghề thiết kế học tập.",
+      "role": "Chuyển hóa kiến thức chuyên môn thành học liệu có cấu trúc, dễ học, dễ đánh giá và phù hợp với người học.",
+      "responsibilities": [
+        "Đảm bảo học liệu rõ ràng, đúng mục tiêu và đúng nội dung chuyên môn.",
+        "Phối hợp với chuyên gia nội dung, giảng viên và đội thiết kế để hoàn thiện tài liệu.",
+        "Cập nhật và chỉnh sửa học liệu dựa trên phản hồi của người học hoặc quản lý chương trình."
+      ],
+      "tasks": [
+        "Viết dàn ý bài học, mục tiêu học tập và nội dung chính.",
+        "Thiết kế slide, tài liệu học viên, bài tập và câu hỏi kiểm tra.",
+        "Biên tập kịch bản video, nội dung tương tác hoặc hướng dẫn học tập.",
+        "Rà soát lỗi nội dung, thuật ngữ, cấu trúc và trình bày."
+      ],
+      "skills": [
+        "Viết nội dung học tập",
+        "Tư duy sư phạm",
+        "PowerPoint hoặc Google Slides",
+        "Biên tập và kiểm tra lỗi"
+      ],
+      "degree": [
+        "Đại học giáo dục, sư phạm, tâm lý học, truyền thông, ngôn ngữ, công nghệ giáo dục hoặc ngành liên quan.",
+        "Người trái ngành có thể bắt đầu nếu viết tốt, có tư duy học tập và có sản phẩm học liệu mẫu."
+      ],
+      "day": [
+        "Sáng rà soát mục tiêu bài học, tài liệu chuyên môn và phản hồi cần xử lý.",
+        "Trong ngày viết nội dung, thiết kế slide, soạn bài tập và làm việc với chuyên gia nội dung.",
+        "Cuối ngày kiểm tra chất lượng, cập nhật phiên bản và gửi học liệu để duyệt."
+      ],
+      "next": "Muốn phát triển cần học thiết kế chương trình, công cụ tạo học liệu trực tuyến, đánh giá học tập và phân tích nhu cầu đào tạo."
+    },
+    {
+      "key": "chuyen-vien-e-learning",
+      "title": "Chuyên viên E-learning",
+      "short": "Thiết kế và triển khai khóa học trực tuyến, bài học tương tác, video học tập và nội dung trên hệ thống học tập.",
+      "subtitle": "Phù hợp người thích kết hợp giáo dục, công nghệ và trải nghiệm học tập số.",
+      "role": "Phát triển học liệu trực tuyến và hỗ trợ vận hành khóa học trên nền tảng học tập số.",
+      "responsibilities": [
+        "Đảm bảo khóa học trực tuyến dễ học, dễ truy cập và theo dõi được tiến độ.",
+        "Tối ưu trải nghiệm học tập qua video, bài tương tác, câu hỏi và phản hồi tự động.",
+        "Phối hợp với quản trị hệ thống học tập, thiết kế, quay dựng và giảng viên."
+      ],
+      "tasks": [
+        "Thiết kế kịch bản bài học trực tuyến.",
+        "Tạo bài học tương tác bằng công cụ chuyên dụng.",
+        "Đăng tải, cấu hình khóa học, bài kiểm tra và chứng nhận trên hệ thống học tập.",
+        "Theo dõi dữ liệu học tập, tỷ lệ hoàn thành và phản hồi của học viên."
+      ],
+      "skills": [
+        "Công cụ tạo học liệu trực tuyến",
+        "Thiết kế trải nghiệm học tập số",
+        "Quản trị hệ thống học tập cơ bản",
+        "Phân tích dữ liệu học tập"
+      ],
+      "degree": [
+        "Đại học công nghệ giáo dục, giáo dục, truyền thông đa phương tiện, công nghệ thông tin ứng dụng hoặc ngành liên quan.",
+        "Ưu tiên người có sản phẩm khóa học trực tuyến hoặc kinh nghiệm vận hành nền tảng học tập."
+      ],
+      "day": [
+        "Sáng kiểm tra tiến độ khóa học, lỗi học liệu, phản hồi người học và yêu cầu cập nhật.",
+        "Trong ngày xây dựng bài học tương tác, chỉnh sửa video, cấu hình bài kiểm tra và làm việc với đội sản xuất.",
+        "Cuối ngày kiểm thử khóa học trên hệ thống và ghi nhận các lỗi cần xử lý."
+      ],
+      "next": "Có thể phát triển lên chuyên viên cấp cao, trưởng nhóm phát triển học liệu hoặc quản lý học tập số."
+    },
+    {
+      "key": "chuyen-vien-phat-trien-chuong-trinh-hoc",
+      "title": "Chuyên viên phát triển chương trình học",
+      "short": "Xây dựng khung chương trình, lộ trình học, mục tiêu đầu ra, nội dung khóa học và cách đánh giá.",
+      "subtitle": "Vai trò có tính chiến lược hơn so với chỉ sản xuất học liệu.",
+      "role": "Thiết kế cấu trúc chương trình học dựa trên nhu cầu người học, mục tiêu năng lực và yêu cầu của tổ chức.",
+      "responsibilities": [
+        "Đảm bảo chương trình học có mục tiêu rõ ràng, nội dung hợp lý và đánh giá được kết quả.",
+        "Phối hợp với chuyên gia nội dung, giảng viên, quản lý sản phẩm và bộ phận đào tạo.",
+        "Cải tiến chương trình dựa trên dữ liệu học tập, phản hồi và thay đổi của thị trường."
+      ],
+      "tasks": [
+        "Phân tích nhu cầu học tập và khoảng cách năng lực.",
+        "Xây dựng khung chương trình, lộ trình học và ma trận nội dung.",
+        "Thiết kế tiêu chí đánh giá, bài kiểm tra, bài tập tình huống hoặc dự án cuối khóa.",
+        "Theo dõi hiệu quả chương trình và đề xuất cải tiến."
+      ],
+      "skills": [
+        "Thiết kế chương trình học",
+        "Khung năng lực",
+        "Đánh giá kết quả học tập",
+        "Nghiên cứu người học"
+      ],
+      "degree": [
+        "Đại học giáo dục, sư phạm, quản lý giáo dục, tâm lý học, công nghệ giáo dục hoặc lĩnh vực chuyên môn tương ứng với chương trình.",
+        "Ưu tiên người có kinh nghiệm đào tạo, phát triển học liệu hoặc quản lý khóa học."
+      ],
+      "day": [
+        "Sáng phân tích dữ liệu người học, yêu cầu chương trình và phản hồi từ giảng viên hoặc doanh nghiệp.",
+        "Trong ngày xây dựng cấu trúc khóa học, làm việc với chuyên gia nội dung và rà soát mục tiêu đầu ra.",
+        "Cuối ngày cập nhật ma trận chương trình, tiêu chí đánh giá và kế hoạch phát triển học liệu."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm phát triển học liệu, trưởng phòng phát triển chương trình hoặc chuyển sang đào tạo doanh nghiệp."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Thiết kế mục tiêu học tập",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Viết học liệu",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế chương trình học",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Công cụ tạo học liệu trực tuyến",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Đánh giá hiệu quả học tập",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "PowerPoint",
+          "url": ""
+        },
+        {
+          "text": "Google Slides",
+          "url": ""
+        },
+        {
+          "text": "Canva",
+          "url": ""
+        },
+        {
+          "text": "Articulate Storyline",
+          "url": ""
+        },
+        {
+          "text": "Rise 360",
+          "url": ""
+        },
+        {
+          "text": "Moodle",
+          "url": ""
+        },
+        {
+          "text": "Canvas LMS",
+          "url": ""
+        },
+        {
+          "text": "Google Classroom",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ thiết kế học tập",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ công nghệ giáo dục",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ đào tạo nội bộ",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý dự án",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh học thuật hoặc tiếng Anh đào tạo",
+          "url": ""
+        },
+        {
+          "text": "Thiết kế trải nghiệm người học",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu học tập",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng AI trong thiết kế học liệu",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Lên dàn ý bài học và ý tưởng hoạt động",
+      "Cao",
+      "AI có thể gợi ý cấu trúc bài học, mục tiêu, câu hỏi, bài tập và ví dụ nhanh hơn nhiều so với làm thủ công, nhưng vẫn cần người kiểm tra tính đúng, tính phù hợp và tính sư phạm."
+    ],
+    [
+      "Viết bản nháp học liệu, slide và kịch bản video",
+      "Cao",
+      "AI hỗ trợ rất mạnh ở bước tạo bản nháp, diễn đạt lại, tóm tắt, phân tầng nội dung và tạo câu hỏi kiểm tra."
+    ],
+    [
+      "Cá nhân hóa học tập",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ tạo gợi ý học tập theo trình độ và phản hồi tự động, nhưng cần dữ liệu tốt, quy tắc bảo mật và thiết kế học tập có kiểm soát."
+    ],
+    [
+      "Phân tích nhu cầu đào tạo và đánh giá hiệu quả",
+      "Trung bình",
+      "AI hỗ trợ xử lý khảo sát, phản hồi và dữ liệu học tập, nhưng việc diễn giải nguyên nhân và quyết định chiến lược vẫn cần chuyên gia."
+    ],
+    [
+      "Chiến lược chương trình và quản trị chất lượng học liệu",
+      "Thấp – trung bình",
+      "AI hỗ trợ tham khảo và kiểm tra, nhưng tiêu chuẩn chất lượng, mục tiêu năng lực, định vị chương trình và tác động học tập vẫn cần con người chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để tăng tốc nghiên cứu, lên dàn ý, viết bản nháp, tạo câu hỏi và kiểm tra chất lượng học liệu nhưng không phụ thuộc hoàn toàn vào AI.",
+      "Nâng cấp từ người viết học liệu sang người thiết kế trải nghiệm học tập, mục tiêu năng lực và hệ thống đánh giá.",
+      "Hiểu nguyên tắc đạo đức, bản quyền, bảo mật dữ liệu và tính công bằng khi dùng AI trong giáo dục.",
+      "Biết phân tích dữ liệu học tập để cải tiến khóa học thay vì chỉ dựa vào cảm tính.",
+      "Phát triển năng lực phối hợp đa chức năng với chuyên gia nội dung, giảng viên, công nghệ, thiết kế, nhân sự và lãnh đạo."
+    ]
+  },
+  "forecast": [
+    [
+      "Học tập số tiếp tục mở rộng",
+      "Trường học, đại học, trung tâm đào tạo và doanh nghiệp đều có nhu cầu chuyển đổi nội dung sang hình thức trực tuyến, kết hợp trực tiếp và trực tuyến, hoặc học tập theo năng lực."
+    ],
+    [
+      "AI làm giảm giá trị của người chỉ viết nội dung đơn giản",
+      "Các phần việc như tóm tắt tài liệu, tạo dàn ý, viết câu hỏi và chuyển đổi định dạng học liệu sẽ được AI hỗ trợ mạnh, khiến người chỉ làm sản xuất nội dung cơ bản dễ bị cạnh tranh."
+    ],
+    [
+      "Thiết kế học tập có chiến lược sẽ tăng giá trị",
+      "Người biết phân tích nhu cầu, thiết kế mục tiêu, xây dựng trải nghiệm học tập, đo lường hiệu quả và quản lý chương trình sẽ có lợi thế dài hạn."
+    ],
+    [
+      "Doanh nghiệp cần nhiều nội dung đào tạo nội bộ hơn",
+      "Các tổ chức cần đào tạo nhân sự liên tục về sản phẩm, quy trình, bán hàng, chăm sóc khách hàng, quản lý, tuân thủ và kỹ năng số."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Đào tạo doanh nghiệp",
+      "url": "/nghe-nghiep/dao-tao-doanh-nghiep",
+      "desc": "Phù hợp người muốn chuyển từ thiết kế học liệu sang triển khai đào tạo, huấn luyện nhân sự, xây dựng chương trình nội bộ và đo lường hiệu quả đào tạo."
+    },
+    {
+      "title": "Content Marketing (Tiếp thị nội dung)",
+      "url": "/nghe-nghiep/content-marketing",
+      "desc": "Phù hợp người viết tốt, biết cấu trúc thông tin, hiểu người đọc và muốn chuyển sang nội dung thương hiệu, nội dung giáo dục khách hàng hoặc truyền thông số."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Sau sắp xếp đơn vị hành chính, TP.HCM mới là trung tâm lớn về doanh nghiệp, công nghệ giáo dục, đào tạo nội bộ, trung tâm ngoại ngữ, đại học, nền tảng học trực tuyến và dịch vụ nội dung."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều trường đại học, tổ chức giáo dục, cơ quan đào tạo, doanh nghiệp lớn, trung tâm ngoại ngữ và đơn vị công nghệ giáo dục."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Có nhu cầu từ giáo dục, du lịch, dịch vụ, công nghệ, đào tạo trực tuyến và các doanh nghiệp phát triển nội dung số."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Có tiềm năng ở giáo dục vùng, đào tạo kỹ năng, đào tạo doanh nghiệp, trung tâm ngoại ngữ và chương trình học trực tuyến phục vụ khu vực Tây Nam Bộ."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Nhu cầu đến từ doanh nghiệp công nghiệp, logistics, trường nghề, đào tạo kỹ thuật và chương trình đào tạo nội bộ cho lực lượng lao động."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực thường đến từ deadline sản xuất học liệu, yêu cầu chỉnh sửa nhiều vòng và phối hợp nhiều bên.",
+        "Các dự án chuyển đổi số giáo dục hoặc ra mắt chương trình mới có thể cần làm nhanh, kiểm thử liên tục và cập nhật nội dung gấp.",
+        "Người làm nghề phải cân bằng giữa tính đúng chuyên môn, tính dễ học, tính hấp dẫn và khả năng triển khai thực tế."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "So với nhiều nghề giáo dục trực tiếp, Instructional Design thường có khả năng cân bằng tốt hơn nếu quy trình sản xuất rõ ràng.",
+        "Giai đoạn sát ngày ra mắt khóa học, nghiệm thu học liệu hoặc triển khai hệ thống mới có thể phải làm thêm giờ.",
+        "Vị trí cấp quản lý có quyền chủ động cao hơn nhưng chịu áp lực về chất lượng chương trình, ngân sách và hiệu quả đào tạo."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính nhiều dễ gây mỏi mắt, đau cổ, đau lưng và giảm vận động.",
+        "Việc chỉnh sửa nội dung lặp lại, nhận phản hồi nhiều vòng và chạy deadline có thể gây căng thẳng tinh thần.",
+        "Cần quản lý thời gian, nghỉ mắt, vận động và thiết lập quy trình phản hồi rõ ràng để tránh kiệt sức."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Thiết kế học liệu không chỉ là làm slide đẹp hay viết nội dung hay.",
+        "Người giỏi nghề phải biết vì sao người học cần học, học xong làm được gì và đo lường kết quả như thế nào.",
+        "Nếu không hiểu công nghệ và dữ liệu học tập, người làm học liệu rất dễ bị kẹt ở vai trò biên tập nội dung."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung làm slide đẹp nhưng không rõ mục tiêu học tập.",
+    "Viết học liệu quá dài, quá lý thuyết và không có hoạt động luyện tập.",
+    "Không phân tích người học, bối cảnh học và năng lực đầu ra trước khi thiết kế.",
+    "Không kiểm tra hiệu quả sau triển khai, chỉ hoàn thành học liệu rồi dừng lại.",
+    "Lạm dụng AI để tạo nội dung nhưng không kiểm chứng chuyên môn, bản quyền, độ phù hợp và tính sư phạm.",
+    "Không học công cụ tạo học liệu trực tuyến, hệ thống quản lý học tập và phân tích dữ liệu học tập."
+  ],
+  "faq": [
+    [
+      "Instructional Design nên dịch là gì?",
+      "Có thể hiểu là thiết kế học tập, thiết kế học liệu hoặc thiết kế chương trình học. Tuy nhiên, trong tuyển dụng và môi trường quốc tế, tên Instructional Design vẫn được dùng khá phổ biến, nên có thể giữ tên tiếng Anh kèm giải thích tiếng Việt."
+    ],
+    [
+      "Nghề Instructional Design có dễ xin việc không?",
+      "Nhu cầu đang tăng ở giáo dục trực tuyến, công nghệ giáo dục và đào tạo nội bộ doanh nghiệp. Tuy nhiên, vì tên nghề còn mới ở Việt Nam, nhiều vị trí có thể được gọi bằng tên khác như chuyên viên phát triển học liệu, chuyên viên E-learning, chuyên viên đào tạo hoặc chuyên viên phát triển chương trình."
+    ],
+    [
+      "Người trái ngành có theo nghề này được không?",
+      "Có thể. Người có nền tảng giáo dục, sư phạm, truyền thông, viết nội dung, nhân sự đào tạo, thiết kế hoặc công nghệ giáo dục đều có thể chuyển sang. Điều quan trọng là có sản phẩm học liệu mẫu và hiểu nguyên tắc thiết kế học tập."
+    ],
+    [
+      "AI có thay thế Instructional Designer không?",
+      "AI sẽ thay thế nhiều phần việc bản nháp như lên dàn ý, viết câu hỏi, tóm tắt nội dung và tạo kịch bản sơ bộ. Nhưng người thiết kế học tập vẫn cần phân tích nhu cầu, kiểm soát chất lượng, thiết kế trải nghiệm, đo lường hiệu quả và chịu trách nhiệm về tính đúng đắn của chương trình."
+    ],
+    [
+      "Cần học công cụ nào để bắt đầu?",
+      "Nên bắt đầu với PowerPoint hoặc Google Slides, Canva, một công cụ tạo học liệu trực tuyến như Articulate Storyline hoặc Rise 360, một hệ thống quản lý học tập như Moodle hoặc Canvas LMS, cùng kỹ năng dùng AI để hỗ trợ viết và kiểm tra học liệu."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm phát triển học liệu?",
+      "Thông thường cần khoảng 4–7 năm nếu có kinh nghiệm thiết kế nhiều loại học liệu, quản lý dự án nội dung, hướng dẫn nhân sự mới và hiểu cách đo lường hiệu quả chương trình."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Sư phạm Hà Nội",
+      "strength": "Có nền tảng mạnh về giáo dục học, sư phạm, tâm lý học giáo dục và phát triển chương trình.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm TP.HCM",
+      "strength": "Phù hợp người muốn theo giáo dục, sư phạm, thiết kế chương trình và phát triển học liệu.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Giáo dục – Đại học Quốc gia Hà Nội",
+      "strength": "Có thế mạnh về khoa học giáo dục, quản lý giáo dục, công nghệ giáo dục và phát triển chương trình.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn kết hợp giáo dục, công nghệ, truyền thông số, thiết kế trải nghiệm và sản phẩm học tập số.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Instructional Design là nghề có tiềm năng tốt trong bối cảnh học tập số, đào tạo doanh nghiệp và trí tuệ nhân tạo phát triển nhanh. Đây không chỉ là nghề viết học liệu hay làm khóa học trực tuyến, mà là nghề thiết kế trải nghiệm học tập có mục tiêu, có đánh giá và có tác động thực tế. Người muốn đi xa cần phát triển đồng thời tư duy sư phạm, viết học liệu, công nghệ đào tạo, phân tích dữ liệu, quản lý chương trình và khả năng dùng AI một cách có trách nhiệm."
+}

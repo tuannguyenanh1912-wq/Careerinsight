@@ -1,0 +1,702 @@
+{
+  "context": {
+    "field": "Xây dựng – Kiến trúc – Nội thất",
+    "fieldUrl": "/linh-vuc/xay-dung-kien-truc-noi-that",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Trắc địa",
+  "lead": "Nghề trắc địa phù hợp với người thích làm việc ngoài hiện trường, có tư duy không gian, cẩn thận với số liệu đo đạc và muốn tham gia vào các dự án xây dựng, hạ tầng, quy hoạch, giao thông, bất động sản hoặc quản lý đất đai. Đây là nghề giữ vai trò nền tảng trong khảo sát, định vị, đo vẽ, kiểm tra cao độ, tim trục và dữ liệu địa hình. Để đi xa, người làm trắc địa cần vượt khỏi thao tác đo máy đơn thuần, phát triển năng lực xử lý dữ liệu, đọc bản vẽ, công nghệ GNSS, máy toàn đạc, máy thủy bình, bay chụp UAV, phần mềm bản đồ và quản lý đội khảo sát.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích hiện trường",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận với số liệu",
+        "ci-good"
+      ],
+      [
+        "Tư duy không gian tốt",
+        "ci-good"
+      ],
+      [
+        "Di chuyển nhiều",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại nắng mưa",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình"
+      ],
+      [
+        "Logic số liệu",
+        "Cao"
+      ],
+      [
+        "Tư duy không gian",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình"
+      ]
+    ],
+    "success_traits": [
+      "Cẩn thận khi đặt mốc, đo điểm, ghi số liệu và xử lý dữ liệu khảo sát.",
+      "Hiểu bản vẽ, tọa độ, cao độ, tim trục và yêu cầu kỹ thuật của công trình.",
+      "Sử dụng tốt thiết bị đo đạc như máy toàn đạc, máy thủy bình, GNSS và các công cụ khảo sát hiện đại.",
+      "Chịu được môi trường làm việc ngoài trời, di chuyển nhiều và áp lực sai số rất thấp."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Trắc địa"
+    ],
+    [
+      "Tên quốc tế",
+      "Surveying / Geomatics"
+    ],
+    [
+      "Lĩnh vực",
+      "Xây dựng – kiến trúc – nội thất"
+    ],
+    [
+      "Nhóm tính chất",
+      "Đo đạc, khảo sát, bản đồ, hiện trường"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–42"
+    ],
+    [
+      "Môi trường",
+      "Công trường, khu đất, tuyến đường, địa hình tự nhiên, văn phòng xử lý số liệu"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kỹ sư thi công, tư vấn thiết kế, quy hoạch, chủ đầu tư, địa chính, quản lý dự án, đội khảo sát, nhà cung cấp thiết bị đo đạc"
+    ]
+  ],
+  "path": [
+    {
+      "key": "tro-ly-do-dac",
+      "title": "Trợ lý đo đạc",
+      "income": "7–12 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề trắc địa, hỗ trợ kỹ sư hoặc đội khảo sát trong việc mang thiết bị, dựng mia, đặt gương, ghi chép số liệu và làm quen với quy trình đo đạc hiện trường.",
+      "insight": "Đây là giai đoạn học nghề thực tế. Người mới cần hiểu cách làm việc ngoài hiện trường, cách giữ mốc, cách phối hợp với người đứng máy và ý nghĩa của từng thao tác đo đạc.",
+      "tasks": [
+        "Hỗ trợ vận chuyển và lắp đặt thiết bị đo đạc",
+        "Dựng mia, đặt gương, giữ điểm và đánh dấu vị trí",
+        "Ghi chép số liệu khảo sát theo hướng dẫn",
+        "Hỗ trợ bảo quản thiết bị và chuẩn bị hiện trường đo"
+      ],
+      "skills": [
+        "Kỷ luật hiện trường",
+        "Cẩn thận",
+        "Hiểu thao tác đo đạc cơ bản",
+        "Sức khỏe tốt"
+      ],
+      "next": [
+        "Biết sử dụng cơ bản máy thủy bình và máy toàn đạc",
+        "Hiểu khái niệm tọa độ, cao độ, mốc và tim trục",
+        "Biết ghi chép số liệu rõ ràng, không nhầm lẫn",
+        "Rèn tác phong chính xác, đúng giờ và tuân thủ an toàn"
+      ],
+      "fdi": {
+        "salary": "10–16 triệu/tháng",
+        "english": "Biết một số thuật ngữ kỹ thuật cơ bản bằng tiếng Anh là lợi thế, nhưng chưa phải yêu cầu bắt buộc ở giai đoạn đầu.",
+        "skills": "Kỷ luật công trường, thao tác thiết bị cẩn thận, hỗ trợ đo đạc chính xác.",
+        "discipline": "Yêu cầu cao về an toàn, đúng quy trình, bảo quản thiết bị và tuân thủ hướng dẫn của kỹ sư."
+      }
+    },
+    {
+      "key": "ky-su-trac-dia",
+      "title": "Kỹ sư trắc địa",
+      "income": "12–22 triệu/tháng",
+      "desc": "Vị trí trực tiếp thực hiện đo đạc, khảo sát địa hình, định vị công trình, kiểm tra cao độ, tim trục và xử lý số liệu cơ bản phục vụ thiết kế hoặc thi công.",
+      "insight": "Đây là giai đoạn hình thành năng lực nghề chính. Kỹ sư trắc địa cần không chỉ biết dùng máy mà còn phải hiểu sai số, hệ tọa độ, yêu cầu bản vẽ và hậu quả của việc định vị sai.",
+      "tasks": [
+        "Thực hiện đo đạc địa hình, cao độ và tọa độ",
+        "Định vị tim trục, mốc công trình và điểm khống chế",
+        "Kiểm tra cao độ, kích thước, vị trí trong quá trình thi công",
+        "Xử lý số liệu đo và xuất bản vẽ hoặc báo cáo khảo sát"
+      ],
+      "skills": [
+        "Máy toàn đạc",
+        "Máy thủy bình",
+        "GNSS",
+        "AutoCAD và xử lý số liệu"
+      ],
+      "next": [
+        "Nắm chắc hệ tọa độ, cao độ, sai số và quy trình kiểm tra chéo",
+        "Đọc được bản vẽ xây dựng, hạ tầng hoặc quy hoạch",
+        "Biết xử lý số liệu đo đạc và lập báo cáo khảo sát",
+        "Tích lũy kinh nghiệm ở nhiều loại địa hình và công trình"
+      ],
+      "fdi": {
+        "salary": "18–30 triệu/tháng",
+        "english": "Đọc hiểu bản vẽ, tiêu chuẩn kỹ thuật và thuật ngữ đo đạc bằng tiếng Anh là lợi thế.",
+        "skills": "Sử dụng tốt máy toàn đạc, GNSS, AutoCAD, Civil 3D hoặc phần mềm xử lý số liệu.",
+        "discipline": "Yêu cầu số liệu rõ ràng, kiểm tra sai số chặt chẽ, lưu vết dữ liệu và báo cáo đúng hạn."
+      }
+    },
+    {
+      "key": "ky-su-trac-dia-cap-cao",
+      "title": "Kỹ sư trắc địa cấp cao",
+      "income": "22–35 triệu/tháng",
+      "desc": "Phụ trách các hạng mục khảo sát hoặc định vị phức tạp hơn, kiểm soát sai số, hướng dẫn nhân sự junior và phối hợp trực tiếp với thi công, thiết kế hoặc quản lý dự án.",
+      "insight": "Ở giai đoạn này, năng lực quan trọng không chỉ là đo đúng mà còn là kiểm soát rủi ro sai số, phát hiện bất thường và giải thích số liệu cho các bộ phận khác.",
+      "tasks": [
+        "Lập kế hoạch đo đạc cho hạng mục hoặc khu vực được giao",
+        "Kiểm tra và hiệu chỉnh số liệu đo",
+        "Hướng dẫn trợ lý đo đạc và kỹ sư mới",
+        "Phối hợp xử lý sai lệch giữa bản vẽ và hiện trường"
+      ],
+      "skills": [
+        "Kiểm soát sai số",
+        "Xử lý dữ liệu khảo sát",
+        "Civil 3D hoặc phần mềm bản đồ",
+        "Phối hợp kỹ thuật"
+      ],
+      "next": [
+        "Biết tổ chức đội đo và phân công công việc hiệu quả",
+        "Hiểu sâu yêu cầu khảo sát cho xây dựng, hạ tầng, quy hoạch hoặc địa chính",
+        "Có khả năng kiểm tra độc lập số liệu và phát hiện rủi ro",
+        "Rèn kỹ năng báo cáo, giải trình và làm việc với nhiều bộ phận"
+      ],
+      "fdi": {
+        "salary": "30–50 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, bản vẽ và có thể trao đổi công việc cơ bản bằng tiếng Anh.",
+        "skills": "GNSS, máy toàn đạc, xử lý dữ liệu địa hình, bản đồ số, UAV là lợi thế.",
+        "discipline": "Áp lực cao về độ chính xác, tiến độ khảo sát, lưu trữ dữ liệu và phối hợp nhiều bên."
+      }
+    },
+    {
+      "key": "doi-truong-trac-dia",
+      "title": "Đội trưởng trắc địa",
+      "income": "30–50 triệu/tháng",
+      "desc": "Người quản lý đội khảo sát hoặc đội trắc địa tại dự án, chịu trách nhiệm tổ chức nhân sự, thiết bị, kế hoạch đo đạc, chất lượng số liệu và phối hợp với các bộ phận liên quan.",
+      "insight": "Đội trưởng trắc địa cần chuyển từ kỹ năng cá nhân sang năng lực tổ chức. Người làm tốt phải quản lý con người, thiết bị, lịch đo, sai số, an toàn và chất lượng dữ liệu.",
+      "tasks": [
+        "Quản lý đội trắc địa và phân công công việc",
+        "Lập kế hoạch khảo sát, định vị và kiểm tra hiện trường",
+        "Kiểm soát chất lượng số liệu và báo cáo khảo sát",
+        "Làm việc với chỉ huy công trường, tư vấn thiết kế và chủ đầu tư"
+      ],
+      "skills": [
+        "Quản lý đội khảo sát",
+        "Lập kế hoạch đo đạc",
+        "Kiểm soát chất lượng dữ liệu",
+        "Giao tiếp kỹ thuật"
+      ],
+      "next": [
+        "Có khả năng quản lý nhiều nhóm đo hoặc nhiều dự án cùng lúc",
+        "Hiểu ngân sách thiết bị, nhân sự và chi phí khảo sát",
+        "Biết xây dựng quy trình kiểm soát số liệu và lưu trữ dữ liệu",
+        "Rèn năng lực đào tạo nhân sự và quản trị rủi ro khảo sát"
+      ],
+      "fdi": {
+        "salary": "45–75 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá nếu tham gia dự án quốc tế hoặc làm việc với chuyên gia nước ngoài.",
+        "skills": "Quản lý đội đo, kiểm soát dữ liệu, máy móc hiện đại, bản đồ số, UAV, báo cáo kỹ thuật.",
+        "discipline": "Yêu cầu cao về trách nhiệm số liệu, an toàn hiện trường, bảo quản thiết bị và tiến độ bàn giao."
+      }
+    },
+    {
+      "key": "truong-phong-khao-sat",
+      "title": "Trưởng phòng khảo sát",
+      "income": "45–90+ triệu/tháng",
+      "desc": "Cấp quản lý phòng ban, chịu trách nhiệm về chiến lược khảo sát, nhân sự, thiết bị, quy trình, chất lượng dữ liệu và năng lực cung cấp dịch vụ khảo sát cho nhiều dự án.",
+      "insight": "Ở cấp trưởng phòng, năng lực đo đạc chỉ là nền tảng. Điều quan trọng hơn là quản lý hệ thống khảo sát, công nghệ, ngân sách, nhân sự, tiêu chuẩn dữ liệu và quan hệ với khách hàng hoặc ban dự án.",
+      "tasks": [
+        "Quản lý phòng khảo sát và các đội trắc địa",
+        "Xây dựng quy trình khảo sát, kiểm soát dữ liệu và báo cáo",
+        "Lập kế hoạch thiết bị, nhân sự, ngân sách và tiến độ khảo sát",
+        "Làm việc với ban lãnh đạo, chủ đầu tư, tư vấn và các bộ phận dự án"
+      ],
+      "skills": [
+        "Quản lý phòng ban",
+        "Chiến lược khảo sát",
+        "Quản lý thiết bị và dữ liệu",
+        "Lãnh đạo kỹ thuật"
+      ],
+      "next": [
+        "Giám đốc kỹ thuật khảo sát",
+        "Tư vấn khảo sát độc lập",
+        "Quản lý dự án hạ tầng hoặc bất động sản",
+        "Mở doanh nghiệp dịch vụ khảo sát, đo đạc hoặc bản đồ"
+      ],
+      "fdi": {
+        "salary": "70–150+ triệu/tháng tùy quy mô dự án và doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp nếu quản lý dự án quốc tế, hồ sơ kỹ thuật, báo cáo và làm việc với chuyên gia nước ngoài.",
+        "skills": "Quản lý khảo sát, công nghệ đo đạc hiện đại, bản đồ số, dữ liệu không gian, UAV, quản lý nhân sự và ngân sách.",
+        "discipline": "Chịu trách nhiệm toàn diện về chất lượng dữ liệu, tiến độ khảo sát, an toàn hiện trường và hiệu quả vận hành phòng ban."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "tro-ly-do-dac",
+      "title": "Trợ lý đo đạc",
+      "short": "Hỗ trợ kỹ sư trắc địa trong việc đặt gương, dựng mia, ghi số liệu, đánh dấu điểm và chuẩn bị thiết bị.",
+      "subtitle": "Vị trí phù hợp với người mới bắt đầu học nghề từ thực tế hiện trường.",
+      "role": "Hỗ trợ các thao tác đo đạc ngoài hiện trường và học cách vận hành quy trình khảo sát cơ bản.",
+      "responsibilities": [
+        "Đảm bảo thiết bị, mia, gương và phụ kiện được chuẩn bị đầy đủ.",
+        "Hỗ trợ kỹ sư đo đúng điểm, đúng vị trí và ghi chép chính xác.",
+        "Tuân thủ an toàn khi làm việc tại công trường, tuyến đường hoặc địa hình phức tạp."
+      ],
+      "tasks": [
+        "Mang, lắp đặt và thu dọn thiết bị đo đạc.",
+        "Dựng mia, đặt gương, giữ điểm và đánh dấu vị trí.",
+        "Ghi chép số liệu theo hướng dẫn của kỹ sư.",
+        "Hỗ trợ kiểm tra mốc, cọc, điểm đo và điều kiện hiện trường."
+      ],
+      "skills": [
+        "Sức khỏe tốt",
+        "Cẩn thận",
+        "Kỷ luật hiện trường",
+        "Phối hợp nhóm"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc sinh viên ngành trắc địa, xây dựng, địa chính, cầu đường, hạ tầng.",
+        "Có thể bắt đầu từ lao động kỹ thuật nếu chịu học nghề và làm việc ngoài trời tốt."
+      ],
+      "day": [
+        "Sáng chuẩn bị thiết bị, kiểm tra pin, chân máy, mia, gương và dụng cụ đánh dấu.",
+        "Trong ngày hỗ trợ kỹ sư đo tại các điểm khảo sát hoặc công trường.",
+        "Cuối ngày thu dọn thiết bị, kiểm tra dữ liệu ghi chép và hỗ trợ bàn giao số liệu."
+      ],
+      "next": "Muốn lên kỹ sư trắc địa cần học sử dụng máy thủy bình, máy toàn đạc, GNSS, hiểu tọa độ, cao độ và xử lý số liệu cơ bản."
+    },
+    {
+      "key": "ky-su-trac-dia",
+      "title": "Kỹ sư trắc địa",
+      "short": "Thực hiện đo đạc, định vị, kiểm tra cao độ, tim trục và xử lý số liệu phục vụ thiết kế hoặc thi công.",
+      "subtitle": "Vị trí chính trong nghề trắc địa, yêu cầu kỹ thuật đo đạc và kiểm soát sai số.",
+      "role": "Đo đạc, khảo sát, định vị và cung cấp dữ liệu chính xác cho công trình, hạ tầng, quy hoạch hoặc quản lý đất đai.",
+      "responsibilities": [
+        "Đảm bảo số liệu đo đúng, đủ, có kiểm tra sai số.",
+        "Định vị chính xác các điểm, mốc, tim trục và cao độ theo yêu cầu.",
+        "Phối hợp với kỹ sư thi công, thiết kế, quy hoạch hoặc quản lý dự án."
+      ],
+      "tasks": [
+        "Thiết lập máy toàn đạc, máy thủy bình hoặc thiết bị GNSS.",
+        "Đo tọa độ, cao độ, địa hình và vị trí công trình.",
+        "Xử lý số liệu đo và xuất bản vẽ hoặc bảng dữ liệu.",
+        "Kiểm tra chênh lệch giữa bản vẽ thiết kế và hiện trạng."
+      ],
+      "skills": [
+        "Máy toàn đạc",
+        "Máy thủy bình",
+        "GNSS",
+        "AutoCAD"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành trắc địa, địa chính, bản đồ, xây dựng, giao thông, hạ tầng hoặc ngành kỹ thuật liên quan.",
+        "Ưu tiên người có kinh nghiệm thực tập hoặc làm việc tại công trường."
+      ],
+      "day": [
+        "Sáng kiểm tra yêu cầu đo, bản vẽ, mốc tọa độ, cao độ và thiết bị.",
+        "Trong ngày thực hiện đo đạc ngoài hiện trường, kiểm tra sai số và ghi nhận điều kiện thực tế.",
+        "Chiều xử lý số liệu, kiểm tra chéo và gửi dữ liệu cho bộ phận liên quan."
+      ],
+      "next": "Muốn lên kỹ sư trắc địa cấp cao cần giỏi kiểm soát sai số, xử lý dữ liệu, đọc bản vẽ và phối hợp kỹ thuật."
+    },
+    {
+      "key": "ky-su-khao-sat",
+      "title": "Kỹ sư khảo sát",
+      "short": "Khảo sát hiện trạng địa hình, địa vật, tuyến, khu đất hoặc công trình phục vụ thiết kế, quy hoạch và thi công.",
+      "subtitle": "Phù hợp với người thích đi hiện trường, làm việc với địa hình và dữ liệu nền cho dự án.",
+      "role": "Thu thập dữ liệu khảo sát thực tế để phục vụ thiết kế, lập dự án, thi công, quy hoạch hoặc đánh giá hiện trạng.",
+      "responsibilities": [
+        "Đảm bảo dữ liệu khảo sát phản ánh đúng điều kiện thực tế.",
+        "Xác định đầy đủ địa hình, địa vật, cao độ, ranh giới và các yếu tố ảnh hưởng đến dự án.",
+        "Cung cấp dữ liệu rõ ràng cho thiết kế, quy hoạch, thi công hoặc thẩm định."
+      ],
+      "tasks": [
+        "Khảo sát hiện trạng khu đất, tuyến đường hoặc công trình.",
+        "Đo vẽ địa hình, địa vật và các điểm đặc trưng.",
+        "Tổng hợp ảnh, ghi chú hiện trường và số liệu đo.",
+        "Lập báo cáo khảo sát và bản vẽ hiện trạng."
+      ],
+      "skills": [
+        "Khảo sát địa hình",
+        "Đọc hiện trạng",
+        "Xử lý dữ liệu khảo sát",
+        "Lập báo cáo kỹ thuật"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành trắc địa, bản đồ, địa chính, xây dựng, giao thông hoặc quy hoạch.",
+        "Ưu tiên người có khả năng đi công tác, khảo sát tuyến và làm việc tại địa hình phức tạp."
+      ],
+      "day": [
+        "Sáng kiểm tra phạm vi khảo sát, tuyến đo, bản đồ nền và kế hoạch di chuyển.",
+        "Trong ngày đo đạc, ghi nhận hiện trạng, chụp ảnh, đánh dấu điểm và kiểm tra dữ liệu.",
+        "Cuối ngày tổng hợp số liệu, ảnh hiện trường và các vấn đề cần bổ sung."
+      ],
+      "next": "Có thể phát triển lên kỹ sư trắc địa cấp cao, đội trưởng trắc địa hoặc chuyển ngang sang quy hoạch đô thị."
+    },
+    {
+      "key": "doi-truong-trac-dia",
+      "title": "Đội trưởng trắc địa",
+      "short": "Quản lý đội đo đạc, phân công nhân sự, kiểm soát thiết bị, dữ liệu, tiến độ và chất lượng khảo sát.",
+      "subtitle": "Vai trò quản lý hiện trường trong nghề trắc địa.",
+      "role": "Tổ chức đội khảo sát hoặc đội trắc địa để thực hiện công việc đo đạc, định vị và bàn giao dữ liệu cho dự án.",
+      "responsibilities": [
+        "Đảm bảo đội đo làm đúng kế hoạch, đúng kỹ thuật và an toàn.",
+        "Kiểm soát chất lượng số liệu trước khi bàn giao.",
+        "Quản lý thiết bị, nhân sự, lịch đo và phối hợp với các bên liên quan."
+      ],
+      "tasks": [
+        "Phân công kỹ sư, trợ lý và thiết bị cho từng công việc.",
+        "Kiểm tra mốc, phương án đo và điều kiện hiện trường.",
+        "Rà soát số liệu, sai số và báo cáo khảo sát.",
+        "Làm việc với chỉ huy công trường, thiết kế, chủ đầu tư hoặc tư vấn."
+      ],
+      "skills": [
+        "Quản lý đội nhóm",
+        "Lập kế hoạch khảo sát",
+        "Kiểm soát sai số",
+        "Giao tiếp kỹ thuật"
+      ],
+      "degree": [
+        "Đại học ngành trắc địa, địa chính, bản đồ, xây dựng hoặc giao thông là lợi thế lớn.",
+        "Cần nhiều kinh nghiệm đo đạc thực tế và khả năng quản lý nhân sự ngoài hiện trường."
+      ],
+      "day": [
+        "Sáng giao việc, kiểm tra thiết bị, phạm vi đo và yêu cầu kỹ thuật.",
+        "Trong ngày theo dõi tiến độ các nhóm đo, xử lý phát sinh và kiểm tra chất lượng dữ liệu.",
+        "Cuối ngày rà soát số liệu, cập nhật báo cáo và lập kế hoạch cho ngày tiếp theo."
+      ],
+      "next": "Muốn lên trưởng phòng khảo sát cần phát triển năng lực quản lý nhiều đội, ngân sách, thiết bị, quy trình và chất lượng dữ liệu."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Đo đạc hiện trường",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm soát sai số",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Đọc bản vẽ và bản đồ",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Xử lý dữ liệu khảo sát",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý đội khảo sát",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Thiết bị",
+      "items": [
+        {
+          "text": "Máy toàn đạc",
+          "url": ""
+        },
+        {
+          "text": "Máy thủy bình",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị GNSS",
+          "url": ""
+        },
+        {
+          "text": "Máy quét laser 3D",
+          "url": ""
+        },
+        {
+          "text": "UAV khảo sát",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị đo khoảng cách và phụ kiện mốc",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "AutoCAD",
+          "url": ""
+        },
+        {
+          "text": "Civil 3D",
+          "url": ""
+        },
+        {
+          "text": "MicroStation",
+          "url": ""
+        },
+        {
+          "text": "QGIS",
+          "url": ""
+        },
+        {
+          "text": "ArcGIS",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Bay chụp UAV",
+          "url": ""
+        },
+        {
+          "text": "Xử lý dữ liệu bản đồ số",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kỹ thuật trắc địa",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Xử lý dữ liệu đo đạc lặp lại",
+      "Trung bình",
+      "Phần mềm và AI có thể hỗ trợ làm sạch dữ liệu, kiểm tra bất thường và tạo báo cáo nhanh hơn, nhưng vẫn cần người hiểu sai số và điều kiện đo."
+    ],
+    [
+      "Vẽ bản đồ hiện trạng cơ bản",
+      "Trung bình",
+      "Các công cụ bản đồ số và xử lý ảnh có thể hỗ trợ dựng mô hình, đường đồng mức và bản đồ nền nếu dữ liệu đầu vào chuẩn."
+    ],
+    [
+      "Khảo sát bằng UAV",
+      "Trung bình – cao",
+      "UAV giúp thu thập dữ liệu nhanh hơn trên diện rộng, nhưng vẫn cần người lập kế hoạch bay, kiểm tra điểm khống chế và đánh giá độ chính xác."
+    ],
+    [
+      "Định vị, kiểm tra mốc và xử lý sai lệch tại công trường",
+      "Thấp",
+      "Công việc phụ thuộc vào hiện trạng, sai số, điều kiện thi công và trách nhiệm kỹ thuật nên khó tự động hóa hoàn toàn."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học sử dụng GNSS, máy toàn đạc hiện đại, máy quét laser 3D và UAV thay vì chỉ dùng thiết bị truyền thống.",
+      "Biết xử lý dữ liệu khảo sát bằng phần mềm bản đồ, Civil 3D, QGIS hoặc các công cụ chuyên ngành.",
+      "Hiểu bản chất sai số, hệ tọa độ, cao độ và quy trình kiểm tra chéo để kiểm soát kết quả do phần mềm tạo ra.",
+      "Phát triển kỹ năng đọc bản vẽ, phối hợp với thi công, quy hoạch và quản lý dự án.",
+      "Rèn kỹ năng quản lý đội khảo sát, bảo quản thiết bị và xây dựng quy trình dữ liệu."
+    ]
+  },
+  "forecast": [
+    [
+      "Trắc địa ngày càng số hóa",
+      "Thiết bị GNSS, UAV, quét laser 3D, bản đồ số và phần mềm xử lý dữ liệu sẽ làm thay đổi mạnh cách khảo sát và đo đạc."
+    ],
+    [
+      "Nhân sự chỉ biết thao tác máy sẽ giảm lợi thế",
+      "Người chỉ biết đứng máy nhưng không hiểu xử lý dữ liệu, sai số, bản đồ số và yêu cầu dự án sẽ khó tăng thu nhập dài hạn."
+    ],
+    [
+      "Nhu cầu khảo sát vẫn ổn định",
+      "Xây dựng, hạ tầng, quy hoạch, bất động sản, giao thông, năng lượng và quản lý đất đai vẫn cần dữ liệu đo đạc chính xác."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Thi công hiện trường",
+      "url": "/nghe-nghiep/thi-cong-hien-truong",
+      "desc": "Phù hợp người muốn mở rộng từ đo đạc, định vị sang tổ chức thi công, tiến độ và quản lý công trường."
+    },
+    {
+      "title": "Quy hoạch đô thị",
+      "url": "/nghe-nghiep/quy-hoach-do-thi",
+      "desc": "Phù hợp người mạnh về bản đồ, hiện trạng, địa hình, dữ liệu không gian và muốn tham gia vào định hướng phát triển đô thị."
+    },
+    {
+      "title": "Thẩm định giá",
+      "url": "/nghe-nghiep/tham-dinh-gia",
+      "desc": "Phù hợp người muốn chuyển từ dữ liệu đất đai, vị trí, hiện trạng và hạ tầng sang phân tích giá trị tài sản."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Cao",
+      "Nhu cầu đến từ xây dựng dân dụng, hạ tầng, bất động sản, khu đô thị, giao thông và cải tạo công trình."
+    ],
+    [
+      "Hà Nội",
+      "Cao",
+      "Nhiều dự án hạ tầng, đô thị, công trình công cộng, quy hoạch và khảo sát phục vụ đầu tư xây dựng."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về hạ tầng, logistics, sân bay, khu công nghiệp, khu đô thị và dự án kết nối vùng."
+    ],
+    [
+      "Bình Dương mới",
+      "Cao",
+      "Nhiều khu công nghiệp, nhà xưởng, logistics và dự án FDI cần khảo sát, định vị và kiểm tra cao độ."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có nhu cầu ở mảng hạ tầng, đô thị, du lịch, bất động sản và công trình ven biển."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực lớn nhất đến từ độ chính xác, sai số cho phép và tiến độ bàn giao số liệu.",
+        "Sai một mốc, một cao độ hoặc một tim trục có thể ảnh hưởng nghiêm trọng đến thiết kế, thi công và chi phí sửa lỗi.",
+        "Công việc thường phải phối hợp với nhiều bộ phận, đặc biệt khi hiện trường thay đổi hoặc bản vẽ chưa khớp thực tế."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Dự án gần đô thị có thể cân bằng hơn, nhưng dự án tuyến, hạ tầng, khu công nghiệp hoặc vùng xa có thể phải đi công tác nhiều.",
+        "Giai đoạn khảo sát gấp, bàn giao mốc, kiểm tra cao độ hoặc nghiệm thu có thể phải làm sớm, làm muộn hoặc đi hiện trường liên tục.",
+        "Khi lên đội trưởng hoặc trưởng phòng khảo sát, áp lực quản lý tăng nhưng có quyền chủ động hơn về kế hoạch và nhân sự."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc ngoài trời dễ chịu nắng nóng, mưa, bụi, địa hình khó và nguy cơ mất an toàn tại công trường.",
+        "Di chuyển nhiều, mang thiết bị và đứng lâu có thể gây mệt mỏi thể chất.",
+        "Cần chú ý bảo hộ lao động, chống nắng, nước uống, nghỉ ngơi và bảo quản thiết bị trong điều kiện thời tiết xấu."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Trắc địa là nghề ít được chú ý nhưng sai số nhỏ có thể gây hậu quả rất lớn cho dự án.",
+        "Người giỏi trắc địa không chỉ biết đo máy mà còn biết kiểm tra, nghi ngờ số liệu và phát hiện bất thường.",
+        "Thu nhập tăng mạnh hơn khi biết công nghệ mới, xử lý dữ liệu, quản lý đội khảo sát và phối hợp tốt với thi công hoặc quy hoạch."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học thao tác máy nhưng không hiểu bản chất tọa độ, cao độ và sai số.",
+    "Không kiểm tra chéo mốc, điểm đo và số liệu trước khi bàn giao.",
+    "Ghi chép hiện trường không rõ ràng, dẫn đến khó truy vết khi có sai lệch.",
+    "Không bảo quản thiết bị đo đạc đúng cách.",
+    "Không học phần mềm xử lý dữ liệu, bản đồ số, GNSS, UAV và công nghệ khảo sát mới."
+  ],
+  "faq": [
+    [
+      "Nghề trắc địa có dễ xin việc không?",
+      "Có. Trắc địa có nhu cầu ổn định trong xây dựng, hạ tầng, giao thông, quy hoạch, bất động sản, địa chính và khảo sát công trình. Tuy nhiên, vị trí tốt thường yêu cầu dùng thiết bị tốt, xử lý số liệu được và chịu đi hiện trường."
+    ],
+    [
+      "Làm trắc địa có vất vả không?",
+      "Có. Nghề này thường phải làm ngoài trời, di chuyển nhiều, đi công trường hoặc khảo sát địa hình. Áp lực lớn nằm ở độ chính xác và trách nhiệm với số liệu đo."
+    ],
+    [
+      "Người mới học trắc địa nên bắt đầu từ đâu?",
+      "Nên bắt đầu từ tọa độ, cao độ, bản đồ, máy thủy bình, máy toàn đạc, GNSS, AutoCAD, Excel và cách ghi chép số liệu hiện trường."
+    ],
+    [
+      "Mất bao lâu để lên đội trưởng trắc địa?",
+      "Thông thường cần khoảng 5–8 năm nếu có kinh nghiệm nhiều loại công trình, biết quản lý đội đo, kiểm soát sai số, xử lý dữ liệu và làm việc tốt với các bộ phận dự án."
+    ],
+    [
+      "AI và công nghệ có làm nghề trắc địa mất việc không?",
+      "Công nghệ sẽ thay đổi mạnh nghề trắc địa, đặc biệt ở phần thu thập và xử lý dữ liệu. Nhưng công việc kiểm soát sai số, đặt mốc, đánh giá hiện trường, xử lý phát sinh và chịu trách nhiệm số liệu vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Mỏ - Địa chất",
+      "strength": "Mạnh về trắc địa, bản đồ, địa chính, dữ liệu không gian và khảo sát kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Tài nguyên và Môi trường Hà Nội",
+      "strength": "Phù hợp người muốn theo trắc địa, bản đồ, địa chính, quản lý đất đai và dữ liệu không gian.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng kỹ thuật tốt, phù hợp với xây dựng, hạ tầng, khảo sát và quản lý kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Giao thông Vận tải",
+      "strength": "Phù hợp người muốn theo trắc địa trong công trình giao thông, hạ tầng, cầu đường và tuyến.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Trắc địa là nghề nền tảng trong xây dựng, hạ tầng, quy hoạch và quản lý đất đai. Nghề này phù hợp với người cẩn thận, chịu được hiện trường, có tư duy không gian và trách nhiệm cao với số liệu. Để đi xa, người làm trắc địa cần không chỉ biết thao tác máy mà còn phải hiểu sai số, xử lý dữ liệu, bản đồ số, công nghệ GNSS, UAV, phần mềm chuyên ngành và năng lực quản lý đội khảo sát."
+}

@@ -1,0 +1,702 @@
+{
+  "context": {
+    "field": "Điện – Điện tử – Bán dẫn – Tự động hóa",
+    "fieldUrl": "/linh-vuc/dien-dien-tu-ban-dan-tu-dong-hoa",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Thiết kế vi mạch",
+  "lead": "Thiết kế vi mạch là nghề dành cho người có nền tảng điện tử, tư duy logic mạnh, kiên nhẫn với lỗi kỹ thuật và muốn tham gia vào chuỗi giá trị bán dẫn ở phần có hàm lượng tri thức cao. Nghề này tập trung vào việc thiết kế, kiểm chứng, tối ưu và hoàn thiện mạch tích hợp dùng trong điện thoại, ô tô, thiết bị IoT, trung tâm dữ liệu, AI, thiết bị công nghiệp và nhiều hệ thống điện tử hiện đại. Đây là nghề khó, yêu cầu học sâu và học lâu, nhưng có tiềm năng thu nhập tốt, cơ hội làm việc với doanh nghiệp quốc tế và khả năng phát triển dài hạn trong bối cảnh Việt Nam đang ưu tiên đào tạo nhân lực bán dẫn.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Tư duy logic mạnh",
+        "ci-good"
+      ],
+      [
+        "Thích điện tử và công nghệ lõi",
+        "ci-good"
+      ],
+      [
+        "Kiên nhẫn với lỗi kỹ thuật",
+        "ci-good"
+      ],
+      [
+        "Học sâu và cập nhật liên tục",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại toán và lập trình",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình"
+      ],
+      [
+        "Sáng tạo kỹ thuật",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Có nền tảng vững về mạch điện, điện tử số, kiến trúc máy tính và lập trình.",
+      "Kiên nhẫn kiểm tra lỗi vì thiết kế vi mạch thường sai ở những chi tiết rất nhỏ.",
+      "Biết đọc tài liệu kỹ thuật tiếng Anh vì phần lớn tiêu chuẩn, công cụ và tài liệu ngành dùng tiếng Anh.",
+      "Có tư duy hệ thống, hiểu mối liên hệ giữa thiết kế logic, kiểm chứng, thiết kế vật lý, thời gian trễ, công suất và khả năng sản xuất."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Thiết kế vi mạch"
+    ],
+    [
+      "Tên quốc tế",
+      "IC Design Engineer"
+    ],
+    [
+      "Lĩnh vực",
+      "Điện – điện tử – bán dẫn – tự động hóa"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật lõi, nghiên cứu – phát triển, thiết kế hệ thống"
+    ],
+    [
+      "Thời gian ổn định",
+      "4–6 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng kỹ thuật, phòng nghiên cứu – phát triển, trung tâm thiết kế chip"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/tiêu chuẩn",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kỹ sư thiết kế logic, kỹ sư kiểm chứng, kỹ sư thiết kế vật lý, kỹ sư hệ thống, kỹ sư phần mềm nhúng, đội kiểm thử, đối tác chế tạo và đóng gói chip"
+    ]
+  ],
+  "path": [
+    {
+      "key": "ic-design-engineer",
+      "title": "Kỹ sư thiết kế vi mạch",
+      "income": "18–35 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề thiết kế vi mạch, thường tham gia viết mô tả phần cứng, kiểm tra chức năng, đọc tài liệu kỹ thuật và xử lý các phần việc nhỏ trong một khối thiết kế.",
+      "insight": "Đây là giai đoạn xây nền rất quan trọng. Người mới cần hiểu bản chất mạch số, ngôn ngữ mô tả phần cứng, quy trình thiết kế chip và cách phối hợp với nhóm kiểm chứng, thay vì chỉ học công cụ rời rạc.",
+      "tasks": [
+        "Viết hoặc chỉnh sửa mô tả phần cứng cho các khối mạch đơn giản",
+        "Đọc đặc tả kỹ thuật và chuyển yêu cầu thành thiết kế logic",
+        "Phối hợp với kỹ sư kiểm chứng để tìm và sửa lỗi chức năng",
+        "Hỗ trợ tổng hợp logic, phân tích thời gian và kiểm tra báo cáo kỹ thuật"
+      ],
+      "skills": [
+        "Điện tử số",
+        "Verilog hoặc SystemVerilog",
+        "Tư duy logic",
+        "Đọc tài liệu kỹ thuật tiếng Anh"
+      ],
+      "next": [
+        "Nắm chắc điện tử số, kiến trúc máy tính và thiết kế logic",
+        "Viết mã mô tả phần cứng rõ ràng, dễ kiểm chứng và dễ bảo trì",
+        "Hiểu quy trình thiết kế vi mạch từ đặc tả đến kiểm chứng và bàn giao",
+        "Làm quen với công cụ mô phỏng, tổng hợp logic và phân tích thời gian"
+      ],
+      "fdi": {
+        "salary": "25–50 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, đặc tả, báo cáo lỗi và email chuyên môn bằng tiếng Anh.",
+        "skills": "Verilog, SystemVerilog, Linux, scripting cơ bản, công cụ mô phỏng và tư duy kiểm tra lỗi.",
+        "discipline": "Yêu cầu cao về tính chính xác, quy trình lưu phiên bản, đánh giá mã và tuân thủ chuẩn thiết kế."
+      }
+    },
+    {
+      "key": "senior-ic-engineer",
+      "title": "Kỹ sư cấp cao",
+      "income": "35–70 triệu/tháng",
+      "desc": "Kỹ sư có khả năng phụ trách một khối thiết kế, xử lý lỗi phức tạp, tối ưu hiệu năng, công suất, diện tích và phối hợp với nhiều nhóm kỹ thuật.",
+      "insight": "Đây là giai đoạn chuyển từ làm theo yêu cầu sang làm chủ một phần thiết kế. Người làm tốt cần hiểu sâu kiến trúc, kiểm chứng, ràng buộc thời gian và tác động của thiết kế đến giai đoạn vật lý.",
+      "tasks": [
+        "Phụ trách thiết kế hoặc kiểm chứng một khối chức năng quan trọng",
+        "Phân tích lỗi khó và đề xuất phương án sửa thiết kế",
+        "Tối ưu hiệu năng, công suất, diện tích hoặc độ trễ",
+        "Hướng dẫn kỹ sư mới và tham gia rà soát kỹ thuật"
+      ],
+      "skills": [
+        "Thiết kế logic nâng cao",
+        "Kiểm chứng chức năng",
+        "Phân tích thời gian",
+        "Scripting bằng Python, Tcl hoặc Perl"
+      ],
+      "next": [
+        "Có khả năng sở hữu một khối thiết kế từ đặc tả đến bàn giao",
+        "Hiểu quan hệ giữa thiết kế logic, kiểm chứng, tổng hợp và thiết kế vật lý",
+        "Biết phân tích trade-off giữa hiệu năng, công suất và diện tích",
+        "Rèn kỹ năng hướng dẫn kỹ sư trẻ và trình bày quyết định kỹ thuật"
+      ],
+      "fdi": {
+        "salary": "50–90 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp kỹ thuật, viết tài liệu, trao đổi lỗi và phối hợp với nhóm quốc tế.",
+        "skills": "SystemVerilog, UVM nếu theo kiểm chứng, phân tích thời gian, tối ưu công suất, quy trình thiết kế chuẩn quốc tế.",
+        "discipline": "Áp lực cao về chất lượng thiết kế, thời hạn tape-out, báo cáo lỗi và phối hợp đa múi giờ."
+      }
+    },
+    {
+      "key": "ic-design-team-leader",
+      "title": "Trưởng nhóm thiết kế vi mạch",
+      "income": "60–110 triệu/tháng",
+      "desc": "Quản lý một nhóm kỹ sư phụ trách thiết kế, kiểm chứng hoặc thiết kế vật lý cho một phần sản phẩm chip.",
+      "insight": "Trưởng nhóm cần vừa đủ sâu về kỹ thuật để ra quyết định, vừa đủ tốt về quản lý để phân công, kiểm soát rủi ro và bảo vệ tiến độ. Đây là bước chuyển quan trọng từ chuyên gia cá nhân sang lãnh đạo kỹ thuật.",
+      "tasks": [
+        "Phân chia công việc thiết kế, kiểm chứng hoặc thiết kế vật lý cho nhóm",
+        "Rà soát đặc tả, kiến trúc, mã thiết kế, kế hoạch kiểm chứng và báo cáo kỹ thuật",
+        "Theo dõi tiến độ, lỗi, rủi ro và chất lượng bàn giao",
+        "Phối hợp với nhóm hệ thống, phần mềm nhúng, thiết kế vật lý và quản lý dự án"
+      ],
+      "skills": [
+        "Lãnh đạo kỹ thuật",
+        "Quản lý tiến độ thiết kế chip",
+        "Rà soát thiết kế",
+        "Giao tiếp đa nhóm"
+      ],
+      "next": [
+        "Xây dựng quy trình làm việc và tiêu chuẩn chất lượng cho nhóm",
+        "Biết quản lý rủi ro trước các mốc thiết kế quan trọng",
+        "Có khả năng đào tạo, đánh giá và giữ chân kỹ sư giỏi",
+        "Mở rộng hiểu biết sang kiến trúc hệ thống, kiểm chứng tổng thể và quản lý sản phẩm chip"
+      ],
+      "fdi": {
+        "salary": "90–150 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên môn tốt để họp, báo cáo, phản biện kỹ thuật và làm việc với nhóm toàn cầu.",
+        "skills": "Quản lý nhóm thiết kế, quản lý lỗi, kiểm soát chất lượng, lập kế hoạch kiểm chứng hoặc thiết kế vật lý.",
+        "discipline": "Yêu cầu cao về tiến độ, tính minh bạch, chất lượng bàn giao và năng lực xử lý rủi ro kỹ thuật."
+      }
+    },
+    {
+      "key": "ic-design-manager",
+      "title": "Trưởng phòng thiết kế chip",
+      "income": "100–180 triệu/tháng",
+      "desc": "Quản lý nhiều nhóm kỹ thuật trong phòng thiết kế chip, chịu trách nhiệm về nhân sự, kế hoạch, chất lượng kỹ thuật, quy trình và kết quả bàn giao.",
+      "insight": "Ở cấp trưởng phòng, năng lực kỹ thuật vẫn cần vững nhưng trọng tâm chuyển sang quản trị năng lực đội ngũ, ưu tiên nguồn lực, chuẩn hóa quy trình và đảm bảo sản phẩm đạt yêu cầu thương mại.",
+      "tasks": [
+        "Quản lý nhiều nhóm thiết kế, kiểm chứng hoặc thiết kế vật lý",
+        "Xây dựng kế hoạch nhân sự, đào tạo và phát triển năng lực kỹ thuật",
+        "Kiểm soát tiến độ thiết kế, chất lượng, rủi ro và ngân sách kỹ thuật",
+        "Làm việc với ban lãnh đạo, khách hàng nội bộ hoặc đối tác quốc tế"
+      ],
+      "skills": [
+        "Quản lý phòng kỹ thuật",
+        "Chiến lược phát triển đội ngũ",
+        "Quản trị chất lượng thiết kế",
+        "Ra quyết định kỹ thuật cấp cao"
+      ],
+      "next": [
+        "Phát triển năng lực quản trị danh mục sản phẩm chip",
+        "Hiểu chiến lược công nghệ, thị trường ứng dụng và chuỗi cung ứng bán dẫn",
+        "Biết cân bằng giữa nghiên cứu, tiến độ, chi phí và chất lượng",
+        "Xây dựng văn hóa kỹ thuật có khả năng cạnh tranh quốc tế"
+      ],
+      "fdi": {
+        "salary": "150–250 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành kỹ thuật, báo cáo cấp vùng và làm việc với khách hàng hoặc tập đoàn mẹ.",
+        "skills": "Quản trị tổ chức kỹ thuật, lập kế hoạch nguồn lực, quản trị rủi ro, kiểm soát chất lượng thiết kế và phát triển nhân tài.",
+        "discipline": "Áp lực lớn về cam kết dự án, năng suất đội ngũ, chất lượng sản phẩm và khả năng giữ nhân sự lõi."
+      }
+    },
+    {
+      "key": "ic-design-director",
+      "title": "Giám đốc thiết kế vi mạch",
+      "income": "180–400+ triệu/tháng",
+      "desc": "Cấp lãnh đạo cao trong mảng thiết kế vi mạch, chịu trách nhiệm định hướng công nghệ, năng lực thiết kế, chiến lược nhân sự, danh mục sản phẩm và kết quả của trung tâm hoặc khối thiết kế.",
+      "insight": "Ở cấp giám đốc, năng lực kỹ thuật là nền tảng nhưng yếu tố quyết định là tầm nhìn công nghệ, xây dựng đội ngũ, quản trị danh mục thiết kế, hợp tác quốc tế và chuyển năng lực kỹ thuật thành lợi thế kinh doanh.",
+      "tasks": [
+        "Định hướng chiến lược thiết kế vi mạch và năng lực công nghệ",
+        "Quản lý các phòng hoặc trung tâm thiết kế chip",
+        "Làm việc với khách hàng, đối tác, nhà cung cấp công cụ và ban điều hành",
+        "Ra quyết định về nền tảng công nghệ, đầu tư nhân sự, quy trình và danh mục sản phẩm"
+      ],
+      "skills": [
+        "Chiến lược công nghệ bán dẫn",
+        "Lãnh đạo cấp cao",
+        "Quản trị danh mục sản phẩm chip",
+        "Hợp tác quốc tế và phát triển tổ chức"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc công nghệ",
+        "Điều hành trung tâm nghiên cứu – phát triển bán dẫn",
+        "Tham gia xây dựng chiến lược sản phẩm và hệ sinh thái bán dẫn",
+        "Cố vấn kỹ thuật cấp cao hoặc tham gia khởi nghiệp bán dẫn"
+      ],
+      "fdi": {
+        "salary": "250–600+ triệu/tháng tùy quy mô trung tâm và trách nhiệm khu vực",
+        "english": "Cần tiếng Anh điều hành chuyên nghiệp để làm việc với tập đoàn, khách hàng toàn cầu, đối tác công nghệ và đội ngũ đa quốc gia.",
+        "skills": "Chiến lược thiết kế chip, quản trị tổ chức nghiên cứu – phát triển, quản lý ngân sách, phát triển nhân tài và quan hệ đối tác.",
+        "discipline": "Áp lực rất cao về năng lực cạnh tranh, bảo mật công nghệ, chất lượng sản phẩm, tiến độ chiến lược và trách nhiệm tổ chức."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-thiet-ke-ic",
+      "title": "Kỹ sư thiết kế IC",
+      "short": "Thiết kế các khối mạch số hoặc tương tự trong chip dựa trên đặc tả kỹ thuật.",
+      "subtitle": "Phù hợp người mạnh về điện tử, logic, kiến trúc máy tính và mô tả phần cứng.",
+      "role": "Chuyển yêu cầu kỹ thuật thành thiết kế mạch, viết mô tả phần cứng, tối ưu logic và phối hợp kiểm chứng để đảm bảo thiết kế hoạt động đúng.",
+      "responsibilities": [
+        "Đảm bảo khối thiết kế đáp ứng đặc tả chức năng.",
+        "Viết mã mô tả phần cứng rõ ràng, có khả năng tổng hợp và dễ kiểm chứng.",
+        "Phối hợp với nhóm kiểm chứng, thiết kế vật lý và hệ thống để xử lý lỗi."
+      ],
+      "tasks": [
+        "Đọc đặc tả kỹ thuật và phân tích yêu cầu thiết kế.",
+        "Viết Verilog hoặc SystemVerilog cho khối mạch.",
+        "Chạy mô phỏng, kiểm tra lỗi và sửa thiết kế.",
+        "Rà soát báo cáo tổng hợp, thời gian, diện tích và công suất."
+      ],
+      "skills": [
+        "Điện tử số",
+        "Thiết kế logic",
+        "Verilog/SystemVerilog",
+        "Kiến trúc máy tính"
+      ],
+      "degree": [
+        "Đại học điện tử, viễn thông, kỹ thuật máy tính, tự động hóa, vật lý kỹ thuật hoặc ngành gần.",
+        "Bậc thạc sĩ là lợi thế nếu theo thiết kế chuyên sâu, mạch tương tự hoặc kiến trúc chip."
+      ],
+      "day": [
+        "Sáng đọc đặc tả, kiểm tra lỗi còn tồn và trao đổi với nhóm kiểm chứng.",
+        "Trong ngày viết hoặc sửa mã mô tả phần cứng, chạy mô phỏng và phân tích báo cáo.",
+        "Cuối ngày cập nhật trạng thái lỗi, ghi chú thay đổi và chuẩn bị nội dung rà soát kỹ thuật."
+      ],
+      "next": "Muốn phát triển cần học sâu kiến trúc hệ thống, tối ưu hiệu năng, công suất, diện tích và hiểu quy trình thiết kế từ đầu đến cuối."
+    },
+    {
+      "key": "ky-su-verification",
+      "title": "Kỹ sư kiểm chứng vi mạch",
+      "short": "Xây dựng môi trường kiểm tra để phát hiện lỗi chức năng trong thiết kế chip trước khi sản xuất.",
+      "subtitle": "Vai trò rất quan trọng vì lỗi chip sau khi sản xuất có thể gây thiệt hại lớn.",
+      "role": "Thiết kế kế hoạch kiểm chứng, viết kịch bản kiểm tra, tạo môi trường mô phỏng và đảm bảo thiết kế đáp ứng đặc tả.",
+      "responsibilities": [
+        "Đảm bảo các chức năng quan trọng được kiểm tra đầy đủ.",
+        "Phát hiện lỗi thiết kế càng sớm càng tốt trước các mốc bàn giao.",
+        "Phối hợp với kỹ sư thiết kế để tái hiện, phân tích và đóng lỗi."
+      ],
+      "tasks": [
+        "Đọc đặc tả và lập kế hoạch kiểm chứng.",
+        "Viết môi trường kiểm chứng bằng SystemVerilog hoặc UVM.",
+        "Chạy mô phỏng, phân tích dạng sóng và tìm nguyên nhân lỗi.",
+        "Theo dõi độ phủ kiểm chứng và báo cáo trạng thái lỗi."
+      ],
+      "skills": [
+        "SystemVerilog",
+        "UVM",
+        "Tư duy kiểm thử",
+        "Phân tích lỗi"
+      ],
+      "degree": [
+        "Đại học điện tử, kỹ thuật máy tính, viễn thông, tự động hóa hoặc khoa học máy tính có nền tảng phần cứng.",
+        "Phù hợp người thích tìm lỗi, suy luận logic và làm việc có hệ thống."
+      ],
+      "day": [
+        "Sáng xem danh sách lỗi, kết quả mô phỏng và mục tiêu độ phủ.",
+        "Trong ngày viết kịch bản kiểm tra, chạy mô phỏng hồi quy và phân tích lỗi.",
+        "Cuối ngày cập nhật trạng thái kiểm chứng, trao đổi với nhóm thiết kế và ghi nhận rủi ro."
+      ],
+      "next": "Có thể phát triển thành kỹ sư kiểm chứng cấp cao, trưởng nhóm kiểm chứng hoặc chuyển sang kiến trúc kiểm chứng hệ thống."
+    },
+    {
+      "key": "ky-su-physical-design",
+      "title": "Kỹ sư thiết kế vật lý",
+      "short": "Chuyển thiết kế logic thành bố trí vật lý trên chip, tối ưu thời gian, công suất, diện tích và khả năng sản xuất.",
+      "subtitle": "Cầu nối giữa thiết kế logic và sản xuất chip.",
+      "role": "Thực hiện các bước bố trí vật lý, định tuyến, phân tích thời gian, kiểm tra quy tắc thiết kế và chuẩn bị dữ liệu cho sản xuất.",
+      "responsibilities": [
+        "Đảm bảo thiết kế có thể triển khai vật lý trên công nghệ sản xuất phù hợp.",
+        "Tối ưu thời gian trễ, công suất, diện tích và khả năng đóng mạch.",
+        "Kiểm tra các lỗi vật lý trước khi bàn giao dữ liệu sản xuất."
+      ],
+      "tasks": [
+        "Thiết lập ràng buộc thời gian và thông số công nghệ.",
+        "Thực hiện floorplan, placement, clock tree synthesis và routing.",
+        "Phân tích thời gian tĩnh, công suất và tắc nghẽn định tuyến.",
+        "Kiểm tra DRC, LVS và chuẩn bị dữ liệu tape-out."
+      ],
+      "skills": [
+        "Thiết kế vật lý chip",
+        "Phân tích thời gian tĩnh",
+        "Linux và Tcl",
+        "Hiểu công nghệ bán dẫn"
+      ],
+      "degree": [
+        "Đại học điện tử, vi mạch, kỹ thuật máy tính, vật lý kỹ thuật hoặc ngành liên quan.",
+        "Phù hợp người thích tối ưu, phân tích báo cáo kỹ thuật và làm việc với công cụ chuyên sâu."
+      ],
+      "day": [
+        "Sáng kiểm tra kết quả chạy công cụ, báo cáo thời gian và lỗi thiết kế.",
+        "Trong ngày điều chỉnh ràng buộc, tối ưu bố trí, chạy lại công cụ và phân tích báo cáo.",
+        "Cuối ngày tổng hợp lỗi còn tồn, mức độ rủi ro và phương án xử lý cho nhóm."
+      ],
+      "next": "Có thể phát triển thành kỹ sư thiết kế vật lý cấp cao, trưởng nhóm thiết kế vật lý hoặc chuyên gia tối ưu thời gian và công suất."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Điện tử số và kiến trúc máy tính",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Verilog/SystemVerilog",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm chứng chức năng",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Linux và scripting",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Tiếng Anh kỹ thuật",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm và công cụ",
+      "items": [
+        {
+          "text": "Linux",
+          "url": ""
+        },
+        {
+          "text": "Git",
+          "url": ""
+        },
+        {
+          "text": "Python",
+          "url": ""
+        },
+        {
+          "text": "Tcl",
+          "url": ""
+        },
+        {
+          "text": "Cadence",
+          "url": ""
+        },
+        {
+          "text": "Synopsys",
+          "url": ""
+        },
+        {
+          "text": "Siemens EDA",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Ngôn ngữ và phương pháp",
+      "items": [
+        {
+          "text": "Verilog",
+          "url": ""
+        },
+        {
+          "text": "SystemVerilog",
+          "url": ""
+        },
+        {
+          "text": "UVM",
+          "url": ""
+        },
+        {
+          "text": "VHDL",
+          "url": ""
+        },
+        {
+          "text": "C/C++ cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Python tự động hóa kiểm tra",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Bảo mật phần cứng",
+          "url": ""
+        },
+        {
+          "text": "Thiết kế tiết kiệm công suất",
+          "url": ""
+        },
+        {
+          "text": "AI tăng tốc bằng phần cứng",
+          "url": ""
+        },
+        {
+          "text": "Kỹ thuật đóng gói và kiểm thử chip",
+          "url": ""
+        },
+        {
+          "text": "Kinh nghiệm làm việc với nhóm quốc tế",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết mã mô tả phần cứng mẫu",
+      "Trung bình",
+      "AI có thể hỗ trợ tạo đoạn mã mẫu, gợi ý cấu trúc và giải thích lỗi, nhưng mã thiết kế chip vẫn cần kỹ sư kiểm tra rất kỹ."
+    ],
+    [
+      "Phân tích lỗi mô phỏng cơ bản",
+      "Trung bình",
+      "AI có thể hỗ trợ đọc log, gợi ý nguyên nhân lỗi và tóm tắt báo cáo, nhưng lỗi vi mạch thường phụ thuộc bối cảnh thiết kế cụ thể."
+    ],
+    [
+      "Tối ưu thiết kế vật lý",
+      "Thấp – trung bình",
+      "Công cụ tự động hóa đã hỗ trợ mạnh, nhưng quyết định ràng buộc, trade-off và xử lý lỗi đóng mạch vẫn cần chuyên gia."
+    ],
+    [
+      "Kiến trúc và quyết định thiết kế",
+      "Thấp",
+      "Lựa chọn kiến trúc, tối ưu hiệu năng, công suất, diện tích, độ tin cậy và khả năng sản xuất vẫn cần con người chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng AI như trợ lý đọc tài liệu, kiểm tra log, tạo kịch bản thử nghiệm và tăng tốc công việc lặp lại, không xem AI là người thay thế tư duy kỹ thuật.",
+      "Nắm chắc bản chất điện tử số, kiến trúc máy tính, kiểm chứng và thiết kế vật lý thay vì chỉ biết chạy công cụ.",
+      "Học scripting, tự động hóa quy trình kiểm tra và phân tích báo cáo để tăng năng suất.",
+      "Phát triển khả năng thiết kế tiết kiệm công suất, tối ưu hiệu năng và kiểm chứng quy mô lớn.",
+      "Đầu tư tiếng Anh kỹ thuật vì tài liệu, công cụ, nhóm làm việc và tiêu chuẩn ngành phần lớn dùng tiếng Anh."
+    ]
+  },
+  "forecast": [
+    [
+      "Việt Nam tăng tốc đào tạo nhân lực bán dẫn",
+      "Nhu cầu nhân lực thiết kế chip, kiểm chứng, thiết kế vật lý, đóng gói và kiểm thử được dự báo tiếp tục tăng khi Việt Nam ưu tiên phát triển ngành bán dẫn."
+    ],
+    [
+      "Thiết kế vi mạch vẫn là mảng khó và có rào cản cao",
+      "So với nhiều nghề công nghệ khác, thiết kế vi mạch yêu cầu nền tảng điện tử sâu, quy trình nghiêm ngặt và thời gian đào tạo dài hơn."
+    ],
+    [
+      "Cơ hội tốt nhưng cạnh tranh quốc tế cao",
+      "Người giỏi tiếng Anh, nắm vững công cụ thiết kế, có kinh nghiệm dự án thật và hiểu quy trình chuẩn quốc tế sẽ có lợi thế lớn."
+    ],
+    [
+      "AI làm tăng năng suất nhưng không thay thế hoàn toàn",
+      "AI và tự động hóa thiết kế điện tử sẽ hỗ trợ nhiều khâu lặp lại, nhưng trách nhiệm kỹ thuật, kiểm chứng và quyết định kiến trúc vẫn cần kỹ sư chuyên môn cao."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kỹ thuật bán dẫn",
+      "url": "/nghe-nghiep/ky-thuat-ban-dan",
+      "desc": "Phù hợp người muốn mở rộng từ thiết kế chip sang công nghệ chế tạo, đóng gói, kiểm thử, thiết bị và quy trình bán dẫn."
+    },
+    {
+      "title": "Kỹ thuật nhúng",
+      "url": "/nghe-nghiep/ky-thuat-nhung",
+      "desc": "Gần với thiết kế vi mạch ở phần phần cứng, C/C++, hệ thống số và tối ưu hiệu năng trên thiết bị."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Trung tâm lớn về công nghệ, thiết kế vi mạch, phần mềm nhúng, điện tử và doanh nghiệp công nghệ; sau sáp nhập 2025, không gian công nghiệp – công nghệ mở rộng hơn."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều trường kỹ thuật, viện nghiên cứu, doanh nghiệp công nghệ, viễn thông, quốc phòng công nghệ cao và trung tâm nghiên cứu – phát triển."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Định hướng phát triển công nghệ cao, phần mềm, bán dẫn và trung tâm nhân lực miền Trung; phù hợp với thiết kế chip, kiểm chứng và dịch vụ kỹ thuật."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Cụm điện tử – công nghiệp lớn sau sáp nhập Bắc Ninh và Bắc Giang, có lợi thế chuỗi cung ứng điện tử, sản xuất thiết bị và nhân lực kỹ thuật."
+    ],
+    [
+      "Thái Nguyên mới",
+      "Trung bình – cao",
+      "Có nền tảng sản xuất điện tử lớn và dự án bán dẫn liên quan đến kiểm thử chip, tạo thêm nhu cầu nhân lực bán dẫn và kỹ thuật điện tử."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh trước các mốc bàn giao thiết kế, kiểm chứng, đóng lỗi và tape-out.",
+        "Lỗi nhỏ trong thiết kế có thể gây hậu quả lớn vì chi phí sản xuất thử chip rất cao.",
+        "Công việc đòi hỏi tập trung dài, đọc báo cáo phức tạp và phối hợp nhiều nhóm kỹ thuật."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Ngày thường có thể ổn định hơn công việc công trường hoặc sản xuất ca kíp.",
+        "Giai đoạn sát mốc dự án có thể phải làm thêm giờ, họp với nhóm quốc tế hoặc xử lý lỗi gấp.",
+        "Ở cấp quản lý, thời gian linh hoạt hơn nhưng trách nhiệm về tiến độ và nhân sự lớn hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau cổ, đau lưng và căng thẳng tinh thần.",
+        "Làm việc với lỗi khó trong thời gian dài dễ gây áp lực tâm lý.",
+        "Cần duy trì vận động, nghỉ mắt, quản lý giấc ngủ và tránh làm việc quá sức trong giai đoạn cao điểm."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Đây không phải nghề học vài tháng là làm tốt; nền tảng toán, điện tử, lập trình và tiếng Anh rất quan trọng.",
+        "Nhiều kỹ sư mới bị choáng vì công cụ phức tạp, tài liệu dài và lỗi khó tái hiện.",
+        "Người đi xa thường không chỉ giỏi một công cụ mà hiểu toàn bộ luồng thiết kế và biết phối hợp với nhiều nhóm."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học cú pháp Verilog/SystemVerilog mà không hiểu điện tử số và kiến trúc máy tính.",
+    "Ngại đọc tài liệu tiếng Anh, đặc tả kỹ thuật và báo cáo công cụ.",
+    "Không học Linux, Git và scripting nên làm việc chậm trong môi trường kỹ thuật chuyên nghiệp.",
+    "Chỉ tập trung thiết kế mà xem nhẹ kiểm chứng, trong khi kiểm chứng quyết định rất lớn đến chất lượng chip.",
+    "Không hiểu mối liên hệ giữa thiết kế logic, thiết kế vật lý, công suất, thời gian trễ và khả năng sản xuất.",
+    "Kỳ vọng lương cao quá sớm nhưng chưa có nền tảng dự án thật và tư duy xử lý lỗi."
+  ],
+  "faq": [
+    [
+      "Nghề thiết kế vi mạch có dễ xin việc không?",
+      "Không phải là nghề dễ vào, nhưng nhu cầu đang tăng trong bối cảnh Việt Nam ưu tiên phát triển bán dẫn. Người có nền tảng điện tử tốt, tiếng Anh kỹ thuật, biết Verilog/SystemVerilog, Linux và có dự án thực tế sẽ có lợi thế rõ."
+    ],
+    [
+      "Thiết kế vi mạch khác kỹ thuật bán dẫn như thế nào?",
+      "Thiết kế vi mạch tập trung vào tạo ra thiết kế chip ở mức logic, mạch, kiểm chứng và thiết kế vật lý. Kỹ thuật bán dẫn rộng hơn, bao gồm vật liệu, công nghệ chế tạo, thiết bị, đóng gói, kiểm thử và vận hành sản xuất."
+    ],
+    [
+      "Kỹ sư verification là gì?",
+      "Đây là kỹ sư kiểm chứng vi mạch, chịu trách nhiệm xây dựng môi trường kiểm tra để phát hiện lỗi chức năng trước khi chip được sản xuất. Từ verification nên được giữ vì đây là thuật ngữ quốc tế rất phổ biến trong tuyển dụng bán dẫn."
+    ],
+    [
+      "Physical design là gì?",
+      "Physical design có thể hiểu là thiết kế vật lý chip: bố trí các phần tử trên chip, định tuyến kết nối, tối ưu thời gian, công suất, diện tích và kiểm tra quy tắc trước khi bàn giao sản xuất. Từ này thường xuất hiện trong tin tuyển dụng quốc tế nên nên giữ kèm tiếng Việt."
+    ],
+    [
+      "Người học điện tử có cần giỏi lập trình không?",
+      "Có, nhưng không giống lập trình ứng dụng thông thường. Cần biết mô tả phần cứng, tư duy logic, C/C++ cơ bản, Python hoặc Tcl để tự động hóa, xử lý dữ liệu và làm việc với công cụ."
+    ],
+    [
+      "AI có thay thế kỹ sư thiết kế vi mạch không?",
+      "AI sẽ hỗ trợ nhiều việc như đọc log, tạo mã mẫu, gợi ý kiểm thử và tự động hóa một số bước. Tuy nhiên, thiết kế chip vẫn cần kỹ sư hiểu kiến trúc, ràng buộc kỹ thuật, kiểm chứng, rủi ro sản xuất và chịu trách nhiệm quyết định cuối cùng."
+    ],
+    [
+      "Sinh viên nên chuẩn bị gì để vào nghề?",
+      "Nên học chắc mạch điện, điện tử số, kiến trúc máy tính, Verilog/SystemVerilog, Linux, Git, Python/Tcl và tiếng Anh kỹ thuật. Nên có dự án mô phỏng, kiểm chứng hoặc thiết kế nhỏ để chứng minh năng lực."
+    ],
+    [
+      "Có cần học thạc sĩ không?",
+      "Không bắt buộc cho mọi vị trí, nhưng thạc sĩ là lợi thế với mạch tương tự, kiến trúc chip, xử lý tín hiệu, thiết kế tối ưu công suất hoặc các hướng nghiên cứu – phát triển chuyên sâu."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về điện tử, viễn thông, kỹ thuật máy tính, tự động hóa và các chương trình liên quan đến bán dẫn.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng kỹ thuật mạnh về điện – điện tử, viễn thông, kỹ thuật máy tính và hệ thống nhúng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghệ – Đại học Quốc gia Hà Nội",
+      "strength": "Phù hợp với hướng kỹ thuật máy tính, điện tử, vi mạch, trí tuệ nhân tạo và hệ thống thông minh.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Công nghệ Thông tin – Đại học Quốc gia TP.HCM",
+      "strength": "Phù hợp với người muốn kết hợp phần cứng, phần mềm, hệ thống nhúng, kiểm chứng và công cụ tự động hóa.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Có nền tảng ứng dụng tốt về điện – điện tử, tự động hóa, hệ thống nhúng và kỹ thuật thực hành.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Có lợi thế về phần mềm, tiếng Anh, hợp tác doanh nghiệp và một số hướng đào tạo liên quan bán dẫn, thiết kế chip.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Thiết kế vi mạch là nghề khó nhưng có giá trị dài hạn cao trong lĩnh vực điện tử và bán dẫn. Đây không phải lựa chọn phù hợp với người muốn học nhanh, làm nhanh, nhưng rất đáng theo đuổi với người có tư duy logic, nền tảng kỹ thuật tốt, kiên nhẫn và sẵn sàng học sâu. Để đi xa, người làm nghề cần kết hợp điện tử số, mô tả phần cứng, kiểm chứng, thiết kế vật lý, tiếng Anh kỹ thuật, công cụ tự động hóa và khả năng phối hợp trong môi trường quốc tế."
+}

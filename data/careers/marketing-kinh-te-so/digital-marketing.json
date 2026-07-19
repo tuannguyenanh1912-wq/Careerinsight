@@ -1,0 +1,748 @@
+{
+  "context": {
+    "field": "Marketing – Kinh tế số",
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Digital Marketing (Tiếp thị số)",
+  "lead": "Digital Marketing là nghề phù hợp với người thích truyền thông, dữ liệu, nội dung, công nghệ và hành vi khách hàng trên môi trường số. Đây là nghề có nhu cầu cao trong thương mại điện tử, bán lẻ, giáo dục, tài chính, bất động sản, du lịch, công nghệ và doanh nghiệp chuyển đổi số. Tuy nhiên, để đi xa, người làm Digital Marketing cần vượt khỏi việc chạy quảng cáo hoặc đăng bài đơn lẻ, phát triển năng lực chiến lược kênh số, đo lường hiệu quả, tối ưu chuyển đổi, hiểu khách hàng, phối hợp nội dung – quảng cáo – dữ liệu – thương mại điện tử và sử dụng AI như công cụ tăng năng suất.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "8/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích môi trường số",
+        "ci-good"
+      ],
+      [
+        "Tư duy nội dung và dữ liệu",
+        "ci-good"
+      ],
+      [
+        "Linh hoạt với xu hướng mới",
+        "ci-good"
+      ],
+      [
+        "Áp lực KPI cao",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại thay đổi nhanh",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic dữ liệu",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Sáng tạo",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Không chỉ biết đăng bài hoặc chạy quảng cáo mà hiểu toàn bộ hành trình khách hàng trên môi trường số.",
+      "Biết đọc số liệu, phân tích hiệu quả chiến dịch và tối ưu theo mục tiêu kinh doanh.",
+      "Hiểu mối liên hệ giữa nội dung, quảng cáo, SEO, mạng xã hội, website, thương mại điện tử và chăm sóc khách hàng.",
+      "Cập nhật nhanh nền tảng, thuật toán, hành vi người dùng và công cụ AI hỗ trợ marketing.",
+      "Có khả năng phối hợp với thiết kế, nội dung, bán hàng, sản phẩm, dữ liệu và lãnh đạo doanh nghiệp."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Digital Marketing"
+    ],
+    [
+      "Tên quốc tế",
+      "Digital Marketing Specialist"
+    ],
+    [
+      "Lĩnh vực",
+      "Marketing – truyền thông – kinh tế số"
+    ],
+    [
+      "Nhóm tính chất",
+      "Truyền thông số, dữ liệu, nội dung, quảng cáo, tăng trưởng"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–38"
+    ],
+    [
+      "Môi trường",
+      "Doanh nghiệp, agency, thương mại điện tử, startup, công ty công nghệ, làm việc từ xa"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/nền tảng",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Content, thiết kế, quảng cáo, SEO, thương mại điện tử, bán hàng, sản phẩm, dữ liệu, đối tác truyền thông, nền tảng quảng cáo"
+    ]
+  ],
+  "path": [
+    {
+      "key": "digital-marketing-specialist",
+      "title": "Chuyên viên Digital Marketing",
+      "income": "10–20 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề Digital Marketing, thường phụ trách triển khai nội dung, quảng cáo, mạng xã hội, báo cáo chiến dịch và hỗ trợ các hoạt động marketing số.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên hiểu tổng thể các kênh số trước khi chuyên sâu vào quảng cáo, SEO, nội dung, dữ liệu hay thương mại điện tử.",
+      "tasks": [
+        "Triển khai nội dung trên các kênh số",
+        "Hỗ trợ chạy quảng cáo và theo dõi hiệu quả",
+        "Quản lý fanpage, website, email hoặc kênh thương mại điện tử",
+        "Lập báo cáo chỉ số cơ bản",
+        "Phối hợp với thiết kế, nội dung và bán hàng"
+      ],
+      "skills": [
+        "Tư duy marketing cơ bản",
+        "Viết nội dung số",
+        "Đọc chỉ số chiến dịch",
+        "Biết sử dụng nền tảng quảng cáo và mạng xã hội",
+        "Excel hoặc Google Sheets cơ bản"
+      ],
+      "next": [
+        "Hiểu hành trình khách hàng trên môi trường số",
+        "Biết đọc các chỉ số như lượt tiếp cận, lượt nhấp, tỷ lệ chuyển đổi, chi phí quảng cáo và doanh thu",
+        "Làm được kế hoạch nội dung hoặc chiến dịch nhỏ",
+        "Biết phối hợp giữa nội dung, quảng cáo và bán hàng",
+        "Rèn kỹ năng báo cáo kết quả rõ ràng thay vì chỉ liệt kê số liệu"
+      ],
+      "fdi": {
+        "salary": "15–30 triệu/tháng",
+        "english": "Đọc hiểu tài liệu nền tảng, báo cáo chiến dịch, email công việc và thuật ngữ marketing bằng tiếng Anh là lợi thế lớn.",
+        "skills": "Quản lý chiến dịch số, đọc số liệu, viết nội dung, hiểu quảng cáo, mạng xã hội và công cụ đo lường.",
+        "discipline": "Yêu cầu đúng deadline, báo cáo rõ ràng, tuân thủ nhận diện thương hiệu và quy trình phê duyệt nội dung."
+      }
+    },
+    {
+      "key": "senior-digital-marketing-specialist",
+      "title": "Chuyên viên cấp cao",
+      "income": "20–40 triệu/tháng",
+      "desc": "Vị trí có khả năng tự xây dựng kế hoạch chiến dịch, quản lý nhiều kênh số, phân tích hiệu quả và đề xuất tối ưu dựa trên dữ liệu.",
+      "insight": "Đây là bước chuyển từ người triển khai sang người biết tối ưu. Chuyên viên cấp cao cần hiểu kênh nào tạo khách hàng, kênh nào tạo doanh thu và kênh nào chỉ hỗ trợ nhận diện.",
+      "tasks": [
+        "Lập kế hoạch chiến dịch digital theo mục tiêu kinh doanh",
+        "Theo dõi và tối ưu hiệu quả quảng cáo, nội dung, SEO hoặc mạng xã hội",
+        "Phân tích hành vi khách hàng và phễu chuyển đổi",
+        "Làm việc với agency, đối tác hoặc đội nội bộ",
+        "Đề xuất cải thiện ngân sách, nội dung và kênh triển khai"
+      ],
+      "skills": [
+        "Lập kế hoạch digital",
+        "Phân tích dữ liệu marketing",
+        "Tối ưu chuyển đổi",
+        "Quản lý ngân sách chiến dịch",
+        "Kể chuyện bằng số liệu"
+      ],
+      "next": [
+        "Hiểu sâu ít nhất một mảng như quảng cáo hiệu suất, SEO, nội dung, thương mại điện tử hoặc phân tích marketing",
+        "Biết xây dựng phễu khách hàng và đo hiệu quả từng giai đoạn",
+        "Có khả năng hướng dẫn nhân sự junior",
+        "Biết làm việc với bán hàng, sản phẩm và chăm sóc khách hàng",
+        "Rèn kỹ năng trình bày kế hoạch và kết quả với quản lý"
+      ],
+      "fdi": {
+        "salary": "30–60 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên môn, làm báo cáo và trao đổi với nhóm khu vực hoặc đối tác bằng tiếng Anh.",
+        "skills": "Quản lý chiến dịch đa kênh, phân tích dữ liệu, tối ưu chuyển đổi, quản lý ngân sách và hiểu hành vi khách hàng.",
+        "discipline": "Áp lực cao hơn về KPI, đo lường hiệu quả, tuân thủ thương hiệu và tính minh bạch của báo cáo."
+      }
+    },
+    {
+      "key": "digital-team-lead",
+      "title": "Trưởng nhóm Digital",
+      "income": "35–70 triệu/tháng",
+      "desc": "Quản lý nhóm Digital Marketing, phân công công việc, kiểm soát chất lượng triển khai, theo dõi chỉ số và đảm bảo chiến dịch đạt mục tiêu.",
+      "insight": "Trưởng nhóm Digital cần chuyển từ làm tốt một kênh sang điều phối nhiều người và nhiều kênh. Vai trò này đòi hỏi kỹ năng quản lý, tư duy phễu, năng lực đo lường và phối hợp liên phòng ban.",
+      "tasks": [
+        "Phân công công việc cho nhóm digital",
+        "Xây dựng kế hoạch chiến dịch theo tháng hoặc quý",
+        "Kiểm soát hiệu quả quảng cáo, nội dung, SEO, mạng xã hội và chuyển đổi",
+        "Làm việc với agency, đối tác, bán hàng và sản phẩm",
+        "Huấn luyện thành viên về chỉ số, quy trình và tư duy tối ưu"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Chiến lược kênh số",
+        "Phân tích hiệu quả marketing",
+        "Quản lý ngân sách",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Biết xây dựng quy trình vận hành nhóm digital",
+        "Hiểu cách phân bổ ngân sách theo mục tiêu doanh thu, khách hàng tiềm năng hoặc nhận diện thương hiệu",
+        "Có khả năng quản lý nhiều chiến dịch cùng lúc",
+        "Rèn kỹ năng quản lý hiệu suất nhân sự và phát triển đội nhóm",
+        "Biết kết nối digital với mục tiêu kinh doanh tổng thể"
+      ],
+      "fdi": {
+        "salary": "60–110 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày kế hoạch, báo cáo hiệu quả và phối hợp với nhóm khu vực.",
+        "skills": "Quản lý nhóm digital, chiến lược đa kênh, báo cáo hiệu quả, quản lý ngân sách và tối ưu phễu chuyển đổi.",
+        "discipline": "Yêu cầu cao về KPI, quản lý đội nhóm, tính nhất quán thương hiệu và hiệu quả ngân sách."
+      }
+    },
+    {
+      "key": "digital-marketing-manager",
+      "title": "Trưởng phòng Digital Marketing",
+      "income": "60–120 triệu/tháng",
+      "desc": "Vai trò quản lý cấp phòng, chịu trách nhiệm chiến lược digital, ngân sách, đội ngũ, hiệu quả kênh số và đóng góp của digital vào mục tiêu kinh doanh.",
+      "insight": "Ở cấp trưởng phòng, Digital Marketing không còn là tập hợp các hoạt động rời rạc. Người quản lý phải biến digital thành hệ thống tạo khách hàng, doanh thu, dữ liệu và lợi thế cạnh tranh.",
+      "tasks": [
+        "Xây dựng chiến lược Digital Marketing theo quý hoặc năm",
+        "Quản lý ngân sách, đội ngũ, agency và đối tác",
+        "Theo dõi hiệu quả toàn bộ phễu marketing – bán hàng",
+        "Phối hợp với bán hàng, sản phẩm, thương mại điện tử và lãnh đạo",
+        "Chuẩn hóa hệ thống đo lường và báo cáo hiệu quả"
+      ],
+      "skills": [
+        "Chiến lược Digital Marketing",
+        "Quản lý ngân sách lớn",
+        "Quản lý đội ngũ",
+        "Phân tích dữ liệu marketing",
+        "Tối ưu tăng trưởng"
+      ],
+      "next": [
+        "Hiểu chiến lược thương hiệu, kinh doanh, sản phẩm và khách hàng",
+        "Biết quản lý ngân sách marketing theo hiệu quả đầu tư",
+        "Có khả năng xây dựng đội ngũ đa năng gồm quảng cáo, nội dung, SEO, thương mại điện tử và dữ liệu",
+        "Làm việc trực tiếp với ban lãnh đạo về tăng trưởng, doanh thu và thương hiệu",
+        "Phát triển tư duy quản trị marketing toàn diện thay vì chỉ quản lý kênh số"
+      ],
+      "fdi": {
+        "salary": "100–200 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với lãnh đạo khu vực, agency quốc tế, nền tảng quảng cáo và báo cáo tập đoàn.",
+        "skills": "Chiến lược digital, quản lý ngân sách, quản lý đội nhóm, phân tích tăng trưởng, thương mại điện tử và quản trị thương hiệu số.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm về KPI, ngân sách, thương hiệu, dữ liệu khách hàng và kết quả kinh doanh."
+      }
+    },
+    {
+      "key": "marketing-director",
+      "title": "Giám đốc Marketing",
+      "income": "120–400+ triệu/tháng",
+      "desc": "Cấp lãnh đạo cao trong lộ trình marketing, chịu trách nhiệm chiến lược marketing tổng thể, thương hiệu, tăng trưởng, khách hàng, doanh thu, đội ngũ và hiệu quả đầu tư marketing.",
+      "insight": "Ở cấp Giám đốc Marketing, digital chỉ là một phần trong hệ thống marketing. Điều quan trọng hơn là năng lực lãnh đạo chiến lược, quản trị thương hiệu, tăng trưởng, dữ liệu khách hàng, ngân sách và phối hợp với ban điều hành.",
+      "tasks": [
+        "Xây dựng chiến lược marketing toàn doanh nghiệp",
+        "Quản lý thương hiệu, tăng trưởng, khách hàng và ngân sách",
+        "Dẫn dắt đội ngũ marketing, digital, truyền thông, nội dung và đối tác",
+        "Làm việc với ban lãnh đạo về doanh thu, thị phần, thương hiệu và tăng trưởng",
+        "Định hướng ứng dụng dữ liệu, AI và công nghệ trong hoạt động marketing"
+      ],
+      "skills": [
+        "Chiến lược marketing",
+        "Lãnh đạo cấp cao",
+        "Quản trị thương hiệu",
+        "Quản lý tăng trưởng",
+        "Ra quyết định dựa trên dữ liệu"
+      ],
+      "next": [
+        "Mở rộng phạm vi lãnh đạo sang chiến lược tăng trưởng toàn doanh nghiệp",
+        "Xây dựng hệ thống marketing dựa trên dữ liệu, khách hàng, thương hiệu và hiệu quả đầu tư",
+        "Tham gia hoạch định chiến lược sản phẩm, thị trường, doanh thu và trải nghiệm khách hàng",
+        "Phát triển năng lực điều hành cấp cao để tạo ảnh hưởng ở ban lãnh đạo",
+        "Xây dựng văn hóa marketing hiện đại, biết kết hợp sáng tạo, dữ liệu, công nghệ và kinh doanh"
+      ],
+      "fdi": {
+        "salary": "250–800+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành, có thể trình bày chiến lược marketing với tập đoàn, nhà đầu tư, đối tác và lãnh đạo quốc tế.",
+        "skills": "Chiến lược marketing, quản trị thương hiệu, tăng trưởng, dữ liệu khách hàng, quản lý ngân sách lớn, lãnh đạo tổ chức và chuyển đổi số marketing.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch hiệu quả đầu tư, trách nhiệm với thương hiệu, doanh thu, khách hàng và năng lực cạnh tranh dài hạn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-digital-marketing",
+      "title": "Chuyên viên Digital Marketing",
+      "short": "Triển khai các hoạt động marketing trên kênh số như mạng xã hội, website, quảng cáo, email và báo cáo hiệu quả.",
+      "subtitle": "Vị trí nền tảng, phù hợp người mới muốn hiểu tổng thể marketing số.",
+      "role": "Phối hợp triển khai kế hoạch Digital Marketing, theo dõi hiệu quả kênh số và hỗ trợ các hoạt động tạo khách hàng, tăng nhận diện hoặc thúc đẩy doanh thu.",
+      "responsibilities": [
+        "Đảm bảo các hoạt động digital được triển khai đúng kế hoạch.",
+        "Theo dõi chỉ số cơ bản và báo cáo hiệu quả chiến dịch.",
+        "Phối hợp với nội dung, thiết kế, quảng cáo, bán hàng và chăm sóc khách hàng."
+      ],
+      "tasks": [
+        "Đăng tải và quản lý nội dung trên các kênh số.",
+        "Theo dõi hiệu quả quảng cáo, mạng xã hội, website hoặc email.",
+        "Cập nhật báo cáo chiến dịch định kỳ.",
+        "Hỗ trợ lên ý tưởng nội dung, chương trình và hoạt động truyền thông số."
+      ],
+      "skills": [
+        "Tư duy marketing cơ bản",
+        "Quản lý kênh số",
+        "Đọc số liệu cơ bản",
+        "Viết nội dung ngắn",
+        "Làm việc nhóm"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành marketing, truyền thông, thương mại điện tử, quản trị kinh doanh, kinh tế hoặc công nghệ thông tin.",
+        "Có thể trái ngành nếu có dự án marketing thực tế, hiểu nền tảng số và khả năng học nhanh."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch nội dung, chỉ số kênh và các việc cần triển khai.",
+        "Trong ngày phối hợp đăng nội dung, theo dõi quảng cáo, cập nhật báo cáo và xử lý yêu cầu từ các bộ phận.",
+        "Cuối ngày tổng hợp kết quả, ghi nhận vấn đề và chuẩn bị nội dung hoặc chiến dịch tiếp theo."
+      ],
+      "next": "Muốn phát triển cần hiểu phễu khách hàng, quảng cáo số, SEO, nội dung, đo lường hiệu quả và cách digital tạo ra doanh thu."
+    },
+    {
+      "key": "chuyen-vien-quang-cao-so",
+      "title": "Chuyên viên quảng cáo số",
+      "short": "Lập, vận hành và tối ưu chiến dịch quảng cáo trên các nền tảng số.",
+      "subtitle": "Phù hợp người thích số liệu, thử nghiệm, tối ưu ngân sách và KPI rõ ràng.",
+      "role": "Quản lý chiến dịch quảng cáo nhằm tạo lượt tiếp cận, khách hàng tiềm năng, đơn hàng hoặc doanh thu cho doanh nghiệp.",
+      "responsibilities": [
+        "Đảm bảo chiến dịch quảng cáo chạy đúng mục tiêu, ngân sách và thời gian.",
+        "Theo dõi chi phí, lượt nhấp, chuyển đổi, doanh thu và hiệu quả đầu tư.",
+        "Phối hợp với nội dung, thiết kế, bán hàng và phân tích dữ liệu để tối ưu kết quả."
+      ],
+      "tasks": [
+        "Thiết lập chiến dịch quảng cáo trên nền tảng số.",
+        "Theo dõi chỉ số quảng cáo hằng ngày.",
+        "Thử nghiệm nội dung, tệp khách hàng, ngân sách và trang đích.",
+        "Lập báo cáo hiệu quả và đề xuất tối ưu."
+      ],
+      "skills": [
+        "Quảng cáo số",
+        "Phân tích chỉ số",
+        "Tối ưu ngân sách",
+        "Tư duy thử nghiệm",
+        "Hiểu hành vi khách hàng"
+      ],
+      "degree": [
+        "Marketing, truyền thông, thương mại điện tử, kinh tế, quản trị kinh doanh hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm thực tế với ngân sách quảng cáo và báo cáo hiệu quả."
+      ],
+      "day": [
+        "Sáng kiểm tra chi phí, chuyển đổi và cảnh báo bất thường của chiến dịch.",
+        "Trong ngày điều chỉnh ngân sách, nội dung, tệp khách hàng và theo dõi kết quả thử nghiệm.",
+        "Cuối ngày cập nhật báo cáo, ghi nhận bài học và đề xuất tối ưu cho ngày tiếp theo."
+      ],
+      "next": "Có thể phát triển thành Performance Marketing, trưởng nhóm quảng cáo hoặc quản lý tăng trưởng."
+    },
+    {
+      "key": "chuyen-vien-truyen-thong-so",
+      "title": "Chuyên viên truyền thông số",
+      "short": "Quản lý thông điệp, nội dung, hình ảnh thương hiệu và tương tác cộng đồng trên môi trường số.",
+      "subtitle": "Phù hợp người thích truyền thông, nội dung, thương hiệu và mạng xã hội.",
+      "role": "Xây dựng và duy trì hình ảnh thương hiệu trên các kênh số thông qua nội dung, tương tác, chiến dịch truyền thông và quản lý cộng đồng.",
+      "responsibilities": [
+        "Đảm bảo thông điệp thương hiệu nhất quán trên môi trường số.",
+        "Theo dõi phản hồi, thảo luận và tương tác của khách hàng.",
+        "Phối hợp với nội dung, thiết kế, PR và chăm sóc khách hàng."
+      ],
+      "tasks": [
+        "Lên lịch và quản lý nội dung trên mạng xã hội.",
+        "Theo dõi bình luận, tin nhắn và phản hồi từ cộng đồng.",
+        "Hỗ trợ triển khai chiến dịch truyền thông số.",
+        "Báo cáo chỉ số tương tác, nhận diện và cảm xúc người dùng."
+      ],
+      "skills": [
+        "Truyền thông thương hiệu",
+        "Quản lý mạng xã hội",
+        "Viết nội dung",
+        "Xử lý phản hồi",
+        "Nhạy cảm xu hướng"
+      ],
+      "degree": [
+        "Truyền thông, báo chí, marketing, quan hệ công chúng, ngôn ngữ hoặc ngành liên quan.",
+        "Ưu tiên người viết tốt, hiểu mạng xã hội và có khả năng xử lý tình huống truyền thông."
+      ],
+      "day": [
+        "Sáng kiểm tra kênh mạng xã hội, phản hồi người dùng và lịch đăng nội dung.",
+        "Trong ngày phối hợp nội dung, thiết kế, đăng bài, theo dõi tương tác và xử lý phản hồi.",
+        "Cuối ngày tổng hợp chỉ số, ghi nhận chủ đề nổi bật và đề xuất nội dung tiếp theo."
+      ],
+      "next": "Có thể phát triển sang Content Marketing, quản lý truyền thông số, Social Media Manager hoặc quản lý thương hiệu."
+    }
+    ],
+  "skills": [
+    {
+      "name": "Chiến lược kênh số",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu marketing",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Quảng cáo số",
+      "level": "86%",
+      "percent": "86%",
+      "url": ""
+    },
+    {
+      "name": "Nội dung số",
+      "level": "84%",
+      "percent": "84%",
+      "url": ""
+    },
+    {
+      "name": "Tối ưu chuyển đổi",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu hành vi khách hàng",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Nền tảng và công cụ quảng cáo",
+      "items": [
+        {
+          "text": "Meta Ads",
+          "url": ""
+        },
+        {
+          "text": "Google Ads",
+          "url": ""
+        },
+        {
+          "text": "TikTok Ads",
+          "url": ""
+        },
+        {
+          "text": "LinkedIn Ads",
+          "url": ""
+        },
+        {
+          "text": "Zalo Ads",
+          "url": ""
+        },
+        {
+          "text": "Shopee Ads / Lazada Ads",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Đo lường và phân tích",
+      "items": [
+        {
+          "text": "Google Analytics 4",
+          "url": ""
+        },
+        {
+          "text": "Google Tag Manager",
+          "url": ""
+        },
+        {
+          "text": "Looker Studio",
+          "url": ""
+        },
+        {
+          "text": "Excel / Google Sheets",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        },
+        {
+          "text": "Hotjar hoặc công cụ phân tích hành vi tương đương",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Google Ads Certification",
+          "url": ""
+        },
+        {
+          "text": "Google Analytics Certification",
+          "url": ""
+        },
+        {
+          "text": "Meta Certified Digital Marketing Associate",
+          "url": ""
+        },
+        {
+          "text": "HubSpot Content Marketing",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh marketing số",
+          "url": ""
+        },
+        {
+          "text": "Tư duy dữ liệu và AI ứng dụng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết nội dung ngắn và ý tưởng quảng cáo",
+      "Cao",
+      "AI có thể tạo nhanh tiêu đề, mô tả, kịch bản ngắn, ý tưởng bài đăng và nhiều biến thể nội dung để thử nghiệm."
+    ],
+    [
+      "Tạo báo cáo chiến dịch cơ bản",
+      "Cao",
+      "AI có thể hỗ trợ tóm tắt số liệu, phát hiện xu hướng và viết bản nháp báo cáo nếu dữ liệu đầu vào rõ ràng."
+    ],
+    [
+      "Phân tích từ khóa, khách hàng và nội dung",
+      "Trung bình – cao",
+      "AI giúp gợi ý từ khóa, nhóm khách hàng, chủ đề nội dung và thông điệp, nhưng vẫn cần con người kiểm tra theo thị trường thực tế."
+    ],
+    [
+      "Tối ưu chiến lược kênh và ngân sách",
+      "Trung bình",
+      "AI có thể hỗ trợ dự báo và gợi ý phân bổ ngân sách, nhưng quyết định cuối cùng cần hiểu sản phẩm, thương hiệu, cạnh tranh và mục tiêu kinh doanh."
+    ],
+    [
+      "Xây dựng thương hiệu và xử lý khủng hoảng",
+      "Thấp – trung bình",
+      "AI hỗ trợ soạn thảo và theo dõi phản hồi, nhưng các quyết định liên quan đến thương hiệu, cảm xúc công chúng và khủng hoảng vẫn cần con người chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ biết tạo nội dung hoặc chạy quảng cáo, mà phải hiểu chiến lược, khách hàng, dữ liệu và phễu chuyển đổi.",
+      "Biết dùng AI để tăng tốc nghiên cứu, viết nháp nội dung, tạo ý tưởng, phân tích số liệu và cá nhân hóa thông điệp.",
+      "Rèn kỹ năng kiểm tra đầu ra của AI, tránh nội dung sai, chung chung, lệch thương hiệu hoặc vi phạm chính sách nền tảng.",
+      "Phát triển tư duy dữ liệu để đo hiệu quả marketing bằng doanh thu, khách hàng tiềm năng, chi phí chuyển đổi và giá trị khách hàng.",
+      "Hiểu thương mại điện tử, CRM, SEO, nội dung, quảng cáo và đo lường để không bị giới hạn trong một tác vụ đơn lẻ.",
+      "Nâng cấp kỹ năng chiến lược, phối hợp liên phòng ban và hiểu kinh doanh để đi lên vai trò quản lý."
+    ]
+  },
+  "forecast": [
+    [
+      "Công việc triển khai đơn giản sẽ bị AI hỗ trợ mạnh",
+      "Viết nội dung mẫu, tạo ý tưởng, tóm tắt báo cáo, biến thể quảng cáo và nghiên cứu sơ bộ sẽ ngày càng được AI xử lý nhanh hơn."
+    ],
+    [
+      "Digital Marketing sẽ ngày càng dựa trên dữ liệu",
+      "Doanh nghiệp sẽ yêu cầu người làm marketing giải thích được hiệu quả ngân sách, chi phí chuyển đổi, doanh thu và tác động đến khách hàng."
+    ],
+    [
+      "Ranh giới giữa marketing, thương mại điện tử và dữ liệu sẽ mờ hơn",
+      "Người biết kết hợp quảng cáo, nội dung, SEO, dữ liệu, CRM và thương mại điện tử sẽ có lợi thế lớn hơn người chỉ làm một kênh đơn lẻ."
+    ],
+    [
+      "Cạnh tranh nhân sự cấp junior tăng",
+      "Người mới chỉ biết đăng bài, chạy quảng cáo cơ bản hoặc dùng công cụ theo hướng dẫn sẽ chịu cạnh tranh lớn từ AI và thị trường lao động đông."
+    ],
+    [
+      "Vai trò quản lý marketing cần hiểu AI và công nghệ",
+      "Cấp quản lý sẽ cần biết ứng dụng AI, tự động hóa, đo lường dữ liệu và quản lý hiệu quả đầu tư marketing."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "SEO",
+      "url": "/nghe-nghiep/seo",
+      "desc": "Phù hợp người muốn chuyên sâu vào tìm kiếm, nội dung dài hạn, website, từ khóa và tăng trưởng lưu lượng truy cập tự nhiên."
+    },
+    {
+      "title": "Performance Marketing (Tiếp thị hiệu suất)",
+      "url": "/nghe-nghiep/performance-marketing",
+      "desc": "Phù hợp người thích quảng cáo, số liệu, tối ưu ngân sách, chuyển đổi, doanh thu và KPI rõ ràng."
+    },
+    {
+      "title": "Content Marketing (Tiếp thị nội dung)",
+      "url": "/nghe-nghiep/content-marketing",
+      "desc": "Phù hợp người mạnh về nội dung, kể chuyện thương hiệu, hành vi khách hàng và truyền thông đa kênh."
+    },
+    {
+      "title": "Thương mại điện tử",
+      "url": "/nghe-nghiep/thuong-mai-dien-tu",
+      "desc": "Phù hợp người muốn kết hợp marketing, vận hành bán hàng, dữ liệu, gian hàng số và tăng trưởng doanh thu online."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Sau sắp xếp, TP.HCM mở rộng là thị trường rất lớn cho Digital Marketing nhờ tập trung doanh nghiệp, bán lẻ, thương mại điện tử, tài chính, bất động sản, công nghệ, sản xuất, dịch vụ và hệ sinh thái agency."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều tập đoàn, ngân hàng, giáo dục, công nghệ, bất động sản, thương mại điện tử, truyền thông và agency marketing."
+    ],
+    [
+      "Đà Nẵng mở rộng",
+      "Cao",
+      "Có tiềm năng trong du lịch, dịch vụ, bất động sản, giáo dục, công nghệ, thương mại điện tử và doanh nghiệp phục vụ thị trường miền Trung."
+    ],
+    [
+      "Hải Phòng mở rộng",
+      "Cao",
+      "Nhu cầu tăng từ logistics, cảng biển, công nghiệp, bán lẻ, dịch vụ, bất động sản và doanh nghiệp sản xuất cần chuyển đổi số marketing."
+    ],
+    [
+      "Cần Thơ mở rộng",
+      "Trung bình – cao",
+      "Là trung tâm lớn của Tây Nam Bộ sau sắp xếp, có nhu cầu trong bán lẻ, giáo dục, du lịch, nông sản, logistics, dịch vụ và thương mại điện tử địa phương."
+    ],
+    [
+      "Làm việc từ xa",
+      "Cao",
+      "Digital Marketing có thể làm từ xa tốt với các vai trò nội dung, quảng cáo, SEO, báo cáo, thương mại điện tử và quản lý kênh số nếu quy trình đo lường rõ ràng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh khi chạy chiến dịch lớn, ra mắt sản phẩm, mùa bán hàng cao điểm hoặc khi KPI doanh thu không đạt.",
+        "Nền tảng số thay đổi thuật toán, chính sách quảng cáo và hành vi người dùng liên tục nên người làm nghề phải cập nhật thường xuyên.",
+        "Sai sót trong nội dung, ngân sách quảng cáo hoặc nhắm mục tiêu có thể gây lãng phí chi phí và ảnh hưởng thương hiệu.",
+        "Công việc thường phải phản ứng nhanh với số liệu, xu hướng, phản hồi khách hàng và yêu cầu từ kinh doanh."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Digital Marketing có thể linh hoạt hơn nhiều nghề văn phòng truyền thống, đặc biệt với nội dung, SEO, báo cáo và làm việc từ xa.",
+        "Tuy nhiên các giai đoạn ra mắt chiến dịch, livestream, khuyến mãi lớn hoặc xử lý khủng hoảng truyền thông có thể phải làm ngoài giờ.",
+        "Người làm trong agency thường có nhịp độ nhanh và nhiều deadline hơn so với một số vị trí in-house.",
+        "Khi lên quản lý, thời gian triển khai trực tiếp giảm nhưng áp lực họp, ngân sách, nhân sự và kết quả kinh doanh tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc lâu với màn hình, số liệu, nội dung và nền tảng quảng cáo dễ gây mỏi mắt, đau cổ, đau lưng.",
+        "Áp lực KPI, phản hồi khách hàng, chiến dịch gấp và xu hướng thay đổi nhanh có thể gây căng thẳng tinh thần.",
+        "Người làm quảng cáo hiệu suất hoặc thương mại điện tử thường phải theo dõi số liệu sát hơn trong mùa cao điểm.",
+        "Cần chủ động quản lý thời gian, nghỉ mắt, vận động và xây quy trình kiểm tra chiến dịch để giảm lỗi."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Digital Marketing không chỉ là chạy quảng cáo hoặc đăng bài mạng xã hội.",
+        "Người biết đọc số liệu và hiểu kinh doanh thường đi xa hơn người chỉ làm nội dung theo cảm tính.",
+        "AI giúp làm nhanh hơn nhưng cũng khiến tiêu chuẩn nội dung, phân tích và chiến lược cao hơn.",
+        "Muốn tăng thu nhập mạnh cần hiểu ngân sách, chuyển đổi, doanh thu, khách hàng và thương hiệu, không chỉ biết dùng công cụ."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học chạy quảng cáo mà không hiểu marketing nền tảng, khách hàng và sản phẩm.",
+    "Đăng nội dung đều nhưng không đo hiệu quả bằng chỉ số kinh doanh.",
+    "Không biết đọc dữ liệu quảng cáo, website, phễu chuyển đổi và hành vi khách hàng.",
+    "Phụ thuộc quá nhiều vào AI khiến nội dung chung chung, thiếu bản sắc thương hiệu.",
+    "Không cập nhật chính sách nền tảng, thuật toán và xu hướng hành vi người dùng.",
+    "Không phối hợp với bán hàng, sản phẩm và chăm sóc khách hàng nên chiến dịch thiếu tác động thực tế.",
+    "Chỉ tối ưu chỉ số bề mặt như lượt thích, lượt xem mà bỏ qua khách hàng tiềm năng, doanh thu và lợi nhuận."
+  ],
+  "faq": [
+    [
+      "Digital Marketing có dễ xin việc không?",
+      "Có nhu cầu cao vì hầu hết doanh nghiệp đều cần hiện diện và bán hàng trên kênh số. Tuy nhiên, vị trí tốt thường yêu cầu hiểu kênh số, biết đọc dữ liệu, có tư duy khách hàng và có kinh nghiệm triển khai thực tế."
+    ],
+    [
+      "Người trái ngành có học Digital Marketing được không?",
+      "Có thể. Người trái ngành nên bắt đầu từ marketing nền tảng, nội dung số, quảng cáo cơ bản, SEO, phân tích dữ liệu và thực hành với dự án nhỏ để có kết quả chứng minh năng lực."
+    ],
+    [
+      "Digital Marketing có cần giỏi toán không?",
+      "Không cần giỏi toán cao cấp, nhưng cần biết đọc số liệu, tỷ lệ chuyển đổi, chi phí quảng cáo, doanh thu, lợi nhuận, tăng trưởng và hiệu quả đầu tư marketing."
+    ],
+    [
+      "AI có làm Digital Marketing mất việc không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các việc lặp lại như viết nháp nội dung, tạo ý tưởng, tóm tắt báo cáo và phân tích sơ bộ. Nhưng chiến lược, hiểu khách hàng, định vị thương hiệu, phối hợp kinh doanh và ra quyết định vẫn cần con người."
+    ],
+    [
+      "Nên bắt đầu từ SEO, quảng cáo hay nội dung?",
+      "Nếu thích viết và thương hiệu, có thể bắt đầu từ nội dung hoặc SEO. Nếu thích số liệu và KPI rõ, có thể bắt đầu từ quảng cáo số hoặc Performance Marketing. Nếu muốn tổng quát, nên học nền tảng Digital Marketing trước rồi chọn hướng chuyên sâu."
+    ],
+    [
+      "Làm Digital Marketing ở agency hay in-house tốt hơn?",
+      "Agency giúp học nhanh, tiếp xúc nhiều ngành và nhiều chiến dịch nhưng áp lực cao. In-house giúp hiểu sâu sản phẩm, khách hàng và kinh doanh của một doanh nghiệp. Người mới có thể chọn tùy mục tiêu học nhanh hay phát triển lâu dài trong một ngành."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm Digital?",
+      "Thông thường cần khoảng 3–5 năm nếu có kinh nghiệm triển khai nhiều kênh, biết đọc dữ liệu, quản lý chiến dịch, phối hợp đội nhóm và hướng dẫn người mới."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Mạnh về marketing, quản trị kinh doanh, kinh tế, thương mại và tư duy phân tích thị trường.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp người muốn học marketing, kinh doanh số, thương mại điện tử, dữ liệu và quản trị doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Thương mại",
+      "strength": "Có thế mạnh về thương mại, marketing, thương mại điện tử, bán lẻ và quản trị kinh doanh.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Báo chí và Tuyên truyền",
+      "strength": "Phù hợp người muốn theo truyền thông, nội dung, quan hệ công chúng, thương hiệu và truyền thông số.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn học marketing số, truyền thông số, công nghệ, tiếng Anh và làm dự án thực tế sớm.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Digital Marketing là nghề có cơ hội lớn trong kinh tế số, phù hợp với người thích truyền thông, dữ liệu, công nghệ và khách hàng. Tuy nhiên, nghề này cạnh tranh cao và thay đổi nhanh vì AI, nền tảng số và hành vi người dùng liên tục biến động. Người muốn đi xa cần vượt khỏi việc chạy quảng cáo hoặc đăng bài đơn lẻ, nâng cấp lên tư duy chiến lược, dữ liệu, phễu chuyển đổi, thương hiệu, thương mại điện tử, AI ứng dụng và khả năng tạo tác động thực tế đến tăng trưởng doanh nghiệp."
+}

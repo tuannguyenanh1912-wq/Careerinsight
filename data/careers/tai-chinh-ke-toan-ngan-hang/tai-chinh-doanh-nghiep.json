@@ -1,0 +1,660 @@
+{
+  "context": {
+    "field": "Tài chính – Kế toán – Ngân hàng",
+    "fieldUrl": "/linh-vuc/tai-chinh-ke-toan-ngan-hang",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Tài chính doanh nghiệp",
+  "lead": "Tài chính doanh nghiệp phù hợp với người có tư duy số liệu, thích phân tích hoạt động kinh doanh, ngân sách, dòng tiền và hiệu quả sử dụng vốn. Đây là nghề nằm giữa kế toán, vận hành và chiến lược kinh doanh: không chỉ ghi nhận số liệu quá khứ mà còn dự báo, lập kế hoạch, phân tích hiệu quả và hỗ trợ lãnh đạo ra quyết định. Để đi xa, người làm tài chính doanh nghiệp cần vượt khỏi việc lập bảng báo cáo, phát triển năng lực phân tích, mô hình tài chính, quản trị ngân sách, dòng tiền, kiểm soát chi phí, giao tiếp với các phòng ban và tư duy chiến lược.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích phân tích số liệu",
+        "ci-good"
+      ],
+      [
+        "Tư duy kinh doanh",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận với ngân sách",
+        "ci-good"
+      ],
+      [
+        "Áp lực kỳ kế hoạch và báo cáo",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại làm việc với nhiều phòng ban",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic số liệu",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Tư duy chiến lược",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu báo cáo tài chính, dòng tiền, ngân sách và các chỉ số hiệu quả kinh doanh.",
+      "Không chỉ tổng hợp số liệu mà biết đặt câu hỏi: vì sao doanh thu, chi phí, biên lợi nhuận hoặc dòng tiền thay đổi.",
+      "Giỏi Excel, công cụ phân tích dữ liệu và có khả năng trình bày số liệu thành khuyến nghị dễ hiểu.",
+      "Biết làm việc với kế toán, bán hàng, vận hành, nhân sự, mua hàng và ban lãnh đạo để kiểm soát kế hoạch tài chính."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Tài chính doanh nghiệp"
+    ],
+    [
+      "Tên quốc tế",
+      "Corporate Finance"
+    ],
+    [
+      "Lĩnh vực",
+      "Tài chính – kế toán – ngân hàng"
+    ],
+    [
+      "Nhóm tính chất",
+      "Văn phòng, số liệu, phân tích, quản trị kinh doanh"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–42"
+    ],
+    [
+      "Môi trường",
+      "Doanh nghiệp, tập đoàn, công ty FDI, ngân hàng, công ty tư vấn"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kế toán, kiểm toán, ngân hàng, thuế, bán hàng, vận hành, mua hàng, nhân sự, pháp chế, nhà đầu tư và ban lãnh đạo"
+    ]
+  ],
+  "path": [
+    {
+      "key": "finance-officer",
+      "title": "Chuyên viên tài chính",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề tài chính doanh nghiệp, thường hỗ trợ tổng hợp số liệu, lập báo cáo quản trị, theo dõi ngân sách, dòng tiền và các chỉ số tài chính cơ bản.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần hiểu báo cáo tài chính, cách doanh nghiệp tạo doanh thu, phát sinh chi phí và chuyển lợi nhuận thành dòng tiền, thay vì chỉ làm bảng Excel theo mẫu.",
+      "tasks": [
+        "Tổng hợp số liệu tài chính từ kế toán và các phòng ban",
+        "Theo dõi chi phí, doanh thu, dòng tiền và ngân sách cơ bản",
+        "Lập báo cáo tài chính quản trị định kỳ",
+        "Hỗ trợ phân tích chênh lệch giữa kế hoạch và thực tế"
+      ],
+      "skills": [
+        "Excel",
+        "Hiểu báo cáo tài chính",
+        "Tư duy số liệu",
+        "Trình bày báo cáo cơ bản"
+      ],
+      "next": [
+        "Nắm chắc báo cáo kết quả kinh doanh, bảng cân đối kế toán và lưu chuyển tiền tệ",
+        "Hiểu các chỉ số như doanh thu, lợi nhuận gộp, chi phí vận hành, dòng tiền và vốn lưu động",
+        "Làm được báo cáo quản trị định kỳ với số liệu chính xác",
+        "Rèn kỹ năng giải thích biến động số liệu bằng ngôn ngữ kinh doanh"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Đọc hiểu báo cáo, email và thuật ngữ tài chính cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Excel tốt, biết hệ thống ERP, hiểu báo cáo quản trị và quy trình ngân sách.",
+        "discipline": "Yêu cầu đúng hạn, chính xác, bảo mật số liệu và tuân thủ mẫu báo cáo nội bộ."
+      }
+    },
+    {
+      "key": "senior-finance-officer",
+      "title": "Chuyên viên tài chính cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách phân tích sâu hơn về doanh thu, chi phí, lợi nhuận, ngân sách, dòng tiền, hiệu quả phòng ban hoặc hiệu quả dự án.",
+      "insight": "Đây là bước chuyển từ làm báo cáo sang tạo giá trị cho quản lý. Người làm tốt cần biết phát hiện nguyên nhân biến động, cảnh báo rủi ro và đề xuất phương án cải thiện.",
+      "tasks": [
+        "Phân tích kết quả kinh doanh theo phòng ban, sản phẩm hoặc dự án",
+        "Lập và theo dõi ngân sách năm, quý, tháng",
+        "Dự báo dòng tiền, doanh thu, chi phí và lợi nhuận",
+        "Chuẩn bị báo cáo và khuyến nghị cho quản lý"
+      ],
+      "skills": [
+        "Phân tích tài chính",
+        "Lập ngân sách",
+        "Dự báo dòng tiền",
+        "Kể chuyện bằng số liệu"
+      ],
+      "next": [
+        "Xây dựng được mô hình tài chính đơn giản cho doanh nghiệp hoặc dự án",
+        "Hiểu mối liên hệ giữa vận hành, bán hàng, chi phí và dòng tiền",
+        "Biết làm việc độc lập với các phòng ban để thu thập và kiểm tra số liệu",
+        "Rèn kỹ năng trình bày phân tích cho quản lý không chuyên tài chính"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu, báo cáo và có thể trao đổi công việc bằng tiếng Anh.",
+        "skills": "Excel nâng cao, Power BI là lợi thế, phân tích chênh lệch, dự báo và lập ngân sách.",
+        "discipline": "Yêu cầu kiểm soát phiên bản báo cáo, lưu vết giả định và giải trình số liệu rõ ràng."
+      }
+    },
+    {
+      "key": "finance-team-leader",
+      "title": "Trưởng nhóm tài chính",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm chuyên viên tài chính, điều phối báo cáo quản trị, ngân sách, phân tích hiệu quả kinh doanh và phối hợp với các phòng ban.",
+      "insight": "Trưởng nhóm tài chính cần chuyển từ giỏi phân tích cá nhân sang xây dựng quy trình, kiểm soát chất lượng báo cáo và dẫn dắt nhóm tạo ra khuyến nghị có giá trị.",
+      "tasks": [
+        "Phân công và kiểm tra báo cáo của nhóm tài chính",
+        "Quản lý chu kỳ lập ngân sách và dự báo",
+        "Phân tích hiệu quả kinh doanh theo đơn vị, sản phẩm hoặc dự án",
+        "Làm việc với các trưởng bộ phận để kiểm soát chi phí và kế hoạch"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Kiểm soát ngân sách",
+        "Phân tích hiệu quả kinh doanh",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Biết thiết kế hệ thống báo cáo quản trị cho nhiều phòng ban",
+        "Có khả năng kiểm soát chất lượng số liệu và giả định kế hoạch",
+        "Hiểu chiến lược kinh doanh để chuyển thành chỉ tiêu tài chính",
+        "Rèn kỹ năng huấn luyện nhân sự và điều phối chu kỳ ngân sách"
+      ],
+      "fdi": {
+        "salary": "50–85 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày, viết báo cáo và phối hợp với quản lý nước ngoài.",
+        "skills": "Lập kế hoạch tài chính, phân tích chênh lệch, Power BI, ERP, quản lý nhóm và báo cáo quản trị.",
+        "discipline": "Áp lực cao về kỳ ngân sách, báo cáo tháng, chất lượng số liệu và cam kết với kế hoạch."
+      }
+    },
+    {
+      "key": "finance-manager",
+      "title": "Trưởng phòng tài chính",
+      "income": "45–90 triệu/tháng",
+      "desc": "Quản lý phòng tài chính, chịu trách nhiệm về ngân sách, dự báo, dòng tiền, phân tích hiệu quả kinh doanh, kiểm soát chi phí và tư vấn tài chính cho ban lãnh đạo.",
+      "insight": "Ở cấp này, người làm tài chính doanh nghiệp cần trở thành đối tác của kinh doanh. Vai trò không chỉ là kiểm soát chi phí mà còn giúp doanh nghiệp phân bổ nguồn lực, tăng hiệu quả và quản trị rủi ro.",
+      "tasks": [
+        "Xây dựng ngân sách và kế hoạch tài chính toàn doanh nghiệp",
+        "Quản trị dòng tiền, vốn lưu động và hiệu quả sử dụng vốn",
+        "Phân tích lợi nhuận, chi phí và hiệu quả các đơn vị kinh doanh",
+        "Tư vấn quyết định tài chính cho ban lãnh đạo"
+      ],
+      "skills": [
+        "Quản trị tài chính doanh nghiệp",
+        "Quản lý ngân sách",
+        "Quản trị dòng tiền",
+        "Lãnh đạo phòng ban"
+      ],
+      "next": [
+        "Nắm vững chiến lược tài chính và mô hình kinh doanh của doanh nghiệp",
+        "Có khả năng làm việc với ngân hàng, kiểm toán, thuế và nhà đầu tư",
+        "Biết quản trị rủi ro tài chính, dòng tiền và kế hoạch vốn",
+        "Phát triển tư duy điều hành cấp cao và năng lực ra quyết định"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt, có thể họp, trình bày, viết báo cáo tài chính quản trị và trao đổi với tập đoàn mẹ.",
+        "skills": "Lập kế hoạch tài chính, ngân sách, dự báo, kiểm soát chi phí, quản trị rủi ro và làm việc đa phòng ban.",
+        "discipline": "Chuẩn mực làm việc cao, chịu áp lực chỉ tiêu, deadline và báo cáo theo hệ thống tập đoàn."
+      }
+    },
+    {
+      "key": "cfo",
+      "title": "Giám đốc tài chính",
+      "income": "80–250+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình tài chính doanh nghiệp, tập trung vào chiến lược tài chính, vốn, dòng tiền, đầu tư, quản trị rủi ro và hiệu quả tăng trưởng của doanh nghiệp.",
+      "insight": "Ở cấp Giám đốc tài chính, năng lực phân tích chỉ là nền tảng. Điều quan trọng hơn là tư duy chiến lược, quản trị vốn, ra quyết định, làm việc với lãnh đạo, ngân hàng, nhà đầu tư và hội đồng quản trị.",
+      "tasks": [
+        "Xây dựng chiến lược tài chính và kế hoạch vốn",
+        "Quản trị dòng tiền, ngân sách, rủi ro và hiệu quả tài chính",
+        "Làm việc với ngân hàng, kiểm toán, nhà đầu tư và ban lãnh đạo",
+        "Tham gia các quyết định lớn về đầu tư, mở rộng, tái cấu trúc hoặc gọi vốn"
+      ],
+      "skills": [
+        "Chiến lược tài chính",
+        "Quản trị vốn",
+        "Lãnh đạo cấp cao",
+        "Đàm phán và ra quyết định"
+      ],
+      "next": [
+        "Mở rộng sang vai trò điều hành doanh nghiệp",
+        "Tham gia hội đồng quản trị hoặc ban đầu tư",
+        "Tư vấn tài chính, tái cấu trúc hoặc gọi vốn cấp cao",
+        "Phát triển năng lực quản trị tổng thể doanh nghiệp và quản trị rủi ro"
+      ],
+      "fdi": {
+        "salary": "150–350+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, ngân hàng, nhà đầu tư, kiểm toán và hội đồng quản trị.",
+        "skills": "Chiến lược tài chính, quản trị vốn, mua bán – sáp nhập doanh nghiệp, kiểm soát rủi ro, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, chuẩn hóa, tốc độ ra quyết định và trách nhiệm lớn với hiệu quả doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-tai-chinh",
+      "title": "Chuyên viên tài chính",
+      "short": "Tổng hợp số liệu, lập báo cáo quản trị, theo dõi ngân sách, dòng tiền và hiệu quả hoạt động.",
+      "subtitle": "Vị trí nền tảng cho người mới bước vào tài chính doanh nghiệp.",
+      "role": "Hỗ trợ phòng tài chính trong việc theo dõi tình hình tài chính, lập báo cáo và cung cấp số liệu phục vụ quản lý.",
+      "responsibilities": [
+        "Đảm bảo số liệu tài chính được tổng hợp đúng và đúng hạn.",
+        "Hỗ trợ quản lý theo dõi doanh thu, chi phí, lợi nhuận và dòng tiền.",
+        "Phối hợp với kế toán và các phòng ban để kiểm tra số liệu."
+      ],
+      "tasks": [
+        "Thu thập số liệu từ kế toán, bán hàng, vận hành và các phòng ban.",
+        "Lập báo cáo tài chính quản trị định kỳ.",
+        "Theo dõi ngân sách và chi phí thực tế.",
+        "Hỗ trợ phân tích chênh lệch giữa kế hoạch và thực hiện."
+      ],
+      "skills": [
+        "Excel",
+        "Hiểu báo cáo tài chính",
+        "Tổng hợp số liệu",
+        "Giao tiếp nội bộ"
+      ],
+      "degree": [
+        "Đại học tài chính, kế toán, kiểm toán, ngân hàng, kinh tế hoặc quản trị kinh doanh.",
+        "Có thể trái ngành nếu có nền tảng số liệu, Excel tốt và học thêm tài chính doanh nghiệp."
+      ],
+      "day": [
+        "Sáng kiểm tra số liệu mới, cập nhật báo cáo và các yêu cầu từ quản lý.",
+        "Trong ngày làm việc với kế toán hoặc phòng ban để xác nhận số liệu.",
+        "Chiều hoàn thiện báo cáo, kiểm tra chênh lệch và ghi chú nguyên nhân biến động."
+      ],
+      "next": "Muốn lên chuyên viên tài chính cấp cao cần hiểu sâu báo cáo tài chính, ngân sách, dòng tiền và phân tích hiệu quả kinh doanh."
+    },
+    {
+      "key": "chuyen-vien-phan-tich-tai-chinh-noi-bo",
+      "title": "Chuyên viên phân tích tài chính nội bộ",
+      "short": "Phân tích doanh thu, chi phí, lợi nhuận, hiệu quả phòng ban, sản phẩm, dự án hoặc kênh bán hàng.",
+      "subtitle": "Vai trò tạo giá trị bằng phân tích và khuyến nghị cho quản lý.",
+      "role": "Phân tích dữ liệu tài chính nội bộ để phát hiện vấn đề, giải thích biến động và đề xuất giải pháp cải thiện hiệu quả kinh doanh.",
+      "responsibilities": [
+        "Đảm bảo báo cáo phân tích phản ánh đúng nguyên nhân kinh doanh.",
+        "Cảnh báo rủi ro về chi phí, lợi nhuận, dòng tiền hoặc hiệu quả hoạt động.",
+        "Hỗ trợ quản lý ra quyết định dựa trên số liệu."
+      ],
+      "tasks": [
+        "Phân tích doanh thu, biên lợi nhuận và chi phí theo từng nhóm.",
+        "So sánh kế hoạch với thực tế và tìm nguyên nhân chênh lệch.",
+        "Xây dựng bảng chỉ số theo dõi hiệu quả kinh doanh.",
+        "Trình bày nhận định và đề xuất cho quản lý."
+      ],
+      "skills": [
+        "Phân tích tài chính",
+        "Power BI",
+        "Excel nâng cao",
+        "Kể chuyện bằng số liệu"
+      ],
+      "degree": [
+        "Đại học tài chính, kinh tế, kế toán, kiểm toán, ngân hàng, dữ liệu kinh doanh hoặc quản trị.",
+        "Ưu tiên người có kinh nghiệm phân tích số liệu, kế toán quản trị hoặc vận hành kinh doanh."
+      ],
+      "day": [
+        "Sáng cập nhật dữ liệu doanh thu, chi phí, lợi nhuận hoặc chỉ số vận hành.",
+        "Trong ngày phân tích biến động, kiểm tra dữ liệu và trao đổi với các bộ phận liên quan.",
+        "Cuối ngày hoàn thiện báo cáo phân tích, biểu đồ và phần khuyến nghị."
+      ],
+      "next": "Có thể phát triển lên chuyên viên tài chính cấp cao, trưởng nhóm tài chính hoặc chuyển sang phân tích dữ liệu tài chính."
+    },
+    {
+      "key": "chuyen-vien-ngan-sach",
+      "title": "Chuyên viên ngân sách",
+      "short": "Lập, theo dõi và kiểm soát ngân sách của phòng ban, dự án hoặc toàn doanh nghiệp.",
+      "subtitle": "Phù hợp người cẩn thận, có tư duy kế hoạch và kiểm soát chi phí.",
+      "role": "Hỗ trợ xây dựng ngân sách, theo dõi thực hiện ngân sách, phân tích chênh lệch và cảnh báo rủi ro vượt ngân sách.",
+      "responsibilities": [
+        "Đảm bảo ngân sách được lập đúng giả định và phù hợp kế hoạch kinh doanh.",
+        "Theo dõi chi phí thực tế so với ngân sách đã duyệt.",
+        "Cảnh báo sớm các khoản vượt ngân sách hoặc sử dụng ngân sách kém hiệu quả."
+      ],
+      "tasks": [
+        "Thu thập kế hoạch ngân sách từ các phòng ban.",
+        "Tổng hợp ngân sách năm, quý, tháng.",
+        "Theo dõi chi phí thực tế và phân tích chênh lệch.",
+        "Chuẩn bị báo cáo ngân sách cho quản lý."
+      ],
+      "skills": [
+        "Lập ngân sách",
+        "Kiểm soát chi phí",
+        "Excel",
+        "Làm việc với nhiều phòng ban"
+      ],
+      "degree": [
+        "Đại học tài chính, kế toán, kiểm toán, kinh tế hoặc quản trị kinh doanh.",
+        "Ưu tiên người có kinh nghiệm kế toán quản trị, kiểm soát chi phí hoặc kế hoạch kinh doanh."
+      ],
+      "day": [
+        "Sáng rà soát chi phí phát sinh, đề xuất mua sắm hoặc khoản mục cần phê duyệt.",
+        "Trong ngày làm việc với các phòng ban để cập nhật kế hoạch và giải thích chênh lệch.",
+        "Cuối kỳ lập báo cáo ngân sách, cảnh báo rủi ro và đề xuất điều chỉnh."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm tài chính, trưởng phòng tài chính hoặc chuyên sâu về lập kế hoạch và phân tích tài chính."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Excel",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích báo cáo tài chính",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Lập ngân sách và dự báo",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Quản trị dòng tiền",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Trình bày số liệu cho quản lý",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        },
+        {
+          "text": "ERP",
+          "url": ""
+        },
+        {
+          "text": "SAP",
+          "url": ""
+        },
+        {
+          "text": "Oracle NetSuite",
+          "url": ""
+        },
+        {
+          "text": "Google Sheets",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "ACCA",
+          "url": ""
+        },
+        {
+          "text": "CMA",
+          "url": ""
+        },
+        {
+          "text": "CPA Việt Nam",
+          "url": ""
+        },
+        {
+          "text": "CFA",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh tài chính",
+          "url": ""
+        },
+        {
+          "text": "Lập mô hình tài chính",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu kinh doanh",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tổng hợp báo cáo định kỳ",
+      "Cao",
+      "AI và phần mềm quản trị có thể tự động hóa nhiều báo cáo lặp lại nếu dữ liệu đầu vào chuẩn và hệ thống được kết nối tốt."
+    ],
+    [
+      "Phân tích chênh lệch cơ bản",
+      "Trung bình – cao",
+      "AI có thể phát hiện biến động bất thường, so sánh kế hoạch với thực tế và gợi ý nguyên nhân ban đầu."
+    ],
+    [
+      "Lập mô hình dự báo đơn giản",
+      "Trung bình",
+      "Công cụ AI có thể hỗ trợ tạo mô hình, kiểm tra công thức và xây dựng kịch bản, nhưng vẫn cần người kiểm định giả định kinh doanh."
+    ],
+    [
+      "Tư vấn quyết định tài chính",
+      "Thấp – trung bình",
+      "AI hỗ trợ xử lý dữ liệu, nhưng việc ra quyết định về ngân sách, dòng tiền, đầu tư và rủi ro vẫn cần con người chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học Excel nâng cao, Power BI, ERP và tư duy dữ liệu thay vì chỉ làm báo cáo thủ công.",
+      "Hiểu bản chất kinh doanh để giải thích được vì sao số liệu thay đổi, không chỉ mô tả số liệu.",
+      "Biết xây dựng mô hình tài chính, kịch bản ngân sách và dự báo dòng tiền.",
+      "Phát triển kỹ năng trình bày số liệu, kể chuyện bằng dữ liệu và tư vấn cho quản lý.",
+      "Cập nhật công cụ AI hỗ trợ phân tích, kiểm tra công thức, tạo báo cáo và phát hiện bất thường."
+    ]
+  },
+  "forecast": [
+    [
+      "Báo cáo thủ công sẽ giảm mạnh",
+      "Các báo cáo lặp lại, tổng hợp dữ liệu định kỳ và kiểm tra công thức đơn giản sẽ ngày càng được tự động hóa bởi ERP, công cụ phân tích dữ liệu và AI."
+    ],
+    [
+      "Tài chính doanh nghiệp chuyển gần hơn với kinh doanh",
+      "Doanh nghiệp cần người không chỉ biết tài chính mà còn hiểu vận hành, bán hàng, chuỗi cung ứng, nhân sự và chiến lược tăng trưởng."
+    ],
+    [
+      "Kỹ năng phân tích và tư vấn quyết định quyết định thu nhập",
+      "Người biết mô hình tài chính, ngân sách, dòng tiền, phân tích dữ liệu và trình bày khuyến nghị cho lãnh đạo sẽ có lợi thế rõ rệt."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kế toán doanh nghiệp",
+      "url": "/nghe-nghiep/ke-toan-doanh-nghiep",
+      "desc": "Phù hợp người muốn nền tảng số liệu chắc hơn, hiểu chứng từ, thuế, báo cáo tài chính và quy trình kế toán."
+    },
+    {
+      "title": "Phân tích tài chính",
+      "url": "/nghe-nghiep/phan-tich-tai-chinh",
+      "desc": "Phù hợp người muốn chuyên sâu hơn về phân tích tài chính, mô hình tài chính, định giá và báo cáo cho nhà đầu tư hoặc quản lý cấp cao."
+    },
+    {
+      "title": "Đầu tư tài chính",
+      "url": "/nghe-nghiep/dau-tu-tai-chinh",
+      "desc": "Phù hợp người muốn chuyển sang phân tích cơ hội đầu tư, quản lý danh mục, định giá doanh nghiệp hoặc thị trường vốn."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Tập trung nhiều tập đoàn, doanh nghiệp dịch vụ, sản xuất, thương mại, tài chính, bất động sản, logistics và công ty FDI cần tài chính doanh nghiệp, ngân sách và phân tích nội bộ."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều tập đoàn, ngân hàng, công ty tài chính, doanh nghiệp nhà nước, công ty tư vấn, thương mại và dịch vụ có nhu cầu mạnh về tài chính doanh nghiệp."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Mạnh về sản xuất, điện tử, chuỗi cung ứng và FDI nên cần nhân sự tài chính biết ngân sách, chi phí, dòng tiền và báo cáo quản trị."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Nhiều khu công nghiệp, logistics, sản xuất và dự án hạ tầng tạo nhu cầu về quản trị chi phí, vốn lưu động và kế hoạch tài chính."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Mạnh về cảng biển, logistics, công nghiệp, xuất nhập khẩu và sản xuất; phù hợp với tài chính doanh nghiệp trong môi trường vận hành lớn."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng rõ vào kỳ lập ngân sách, đóng báo cáo tháng, quý, năm và khi doanh nghiệp cần tái dự báo kế hoạch.",
+        "Sai sót trong báo cáo tài chính quản trị có thể làm sai lệch quyết định về chi phí, tuyển dụng, đầu tư hoặc dòng tiền.",
+        "Công việc đòi hỏi tập trung cao, kiểm tra số liệu nhiều lần và khả năng giải thích rõ ràng trước quản lý."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "So với kiểm toán hoặc công trường, tài chính doanh nghiệp thường có lịch làm việc ổn định hơn.",
+        "Giai đoạn ngân sách năm, gọi vốn, tái cấu trúc, kiểm toán hoặc báo cáo tập đoàn có thể phải làm thêm giờ.",
+        "Khi lên quản lý, áp lực trách nhiệm tăng nhưng có quyền chủ động cao hơn trong kế hoạch và đội nhóm."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi lâu trước máy tính dễ gây mỏi mắt, đau cổ, đau lưng và giảm vận động.",
+        "Áp lực deadline báo cáo và kỳ ngân sách có thể gây căng thẳng tinh thần.",
+        "Cần chủ động nghỉ mắt, vận động, quản lý thời gian và tránh phụ thuộc vào làm việc ngoài giờ kéo dài."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Người chỉ làm báo cáo theo mẫu sẽ khó tăng lương mạnh nếu không hiểu kinh doanh.",
+        "Tài chính doanh nghiệp giỏi phải biết đặt câu hỏi với số liệu và thách thức giả định của các phòng ban.",
+        "Muốn lên Giám đốc tài chính cần hiểu dòng tiền, vốn, rủi ro, chiến lược và con người, không chỉ giỏi Excel."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học công thức tài chính nhưng không hiểu mô hình kinh doanh của doanh nghiệp.",
+    "Không giỏi Excel, Power BI hoặc công cụ phân tích dữ liệu.",
+    "Chỉ mô tả số liệu mà không giải thích nguyên nhân và khuyến nghị hành động.",
+    "Không hiểu kế toán nên dễ phân tích sai bản chất doanh thu, chi phí, lợi nhuận và dòng tiền.",
+    "Ngại làm việc với phòng ban khác nên không nắm được giả định vận hành đằng sau số liệu."
+  ],
+  "faq": [
+    [
+      "Tài chính doanh nghiệp có dễ xin việc không?",
+      "Có, đặc biệt tại các doanh nghiệp vừa và lớn, tập đoàn, công ty FDI, ngân hàng, công ty tư vấn và doanh nghiệp đang tăng trưởng. Tuy nhiên, vị trí tốt thường yêu cầu Excel tốt, hiểu báo cáo tài chính, phân tích số liệu và có tư duy kinh doanh."
+    ],
+    [
+      "Tài chính doanh nghiệp khác kế toán doanh nghiệp thế nào?",
+      "Kế toán tập trung ghi nhận, kiểm tra và báo cáo số liệu theo chuẩn mực. Tài chính doanh nghiệp dùng số liệu đó để phân tích, lập kế hoạch, dự báo, quản trị dòng tiền, ngân sách và hỗ trợ ra quyết định."
+    ],
+    [
+      "Người mới nên bắt đầu học gì để vào tài chính doanh nghiệp?",
+      "Nên học báo cáo tài chính, Excel nâng cao, phân tích doanh thu – chi phí – lợi nhuận, lập ngân sách, dự báo dòng tiền, Power BI và kỹ năng trình bày số liệu."
+    ],
+    [
+      "Mất bao lâu để lên Trưởng phòng tài chính?",
+      "Thông thường cần khoảng 6–10 năm, tùy năng lực, quy mô doanh nghiệp và kinh nghiệm quản lý. Người có kinh nghiệm ngân sách, dòng tiền, phân tích hiệu quả kinh doanh và quản lý nhóm sẽ đi nhanh hơn."
+    ],
+    [
+      "AI có thay thế nghề tài chính doanh nghiệp không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các việc lặp lại như tổng hợp báo cáo, kiểm tra công thức, phát hiện biến động và tạo dự báo cơ bản. Nhưng phân tích bối cảnh, làm việc với lãnh đạo, ra quyết định ngân sách, dòng tiền và chiến lược vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về tài chính doanh nghiệp, kế toán, kiểm toán, ngân hàng, phân tích dữ liệu kinh doanh và môi trường doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về tài chính, kế toán, quản trị kinh doanh, ngân hàng và phân tích kinh tế.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Tài chính",
+      "strength": "Phù hợp người muốn theo tài chính doanh nghiệp, kế toán, kiểm toán, thuế, ngân hàng và tài chính công.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Ngoại thương",
+      "strength": "Phù hợp người muốn kết hợp tài chính, kinh doanh quốc tế, tiếng Anh và môi trường doanh nghiệp FDI.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Tài chính doanh nghiệp là nghề có lộ trình rõ, thu nhập dài hạn tốt và vai trò ngày càng quan trọng trong các doanh nghiệp tăng trưởng. Đây không phải nghề chỉ làm báo cáo, mà là nghề giúp doanh nghiệp hiểu số liệu, kiểm soát ngân sách, quản trị dòng tiền, đánh giá hiệu quả và ra quyết định. Người muốn đi xa cần kết hợp nền tảng kế toán – tài chính, Excel, Power BI, mô hình tài chính, tiếng Anh, tư duy kinh doanh và khả năng tư vấn cho lãnh đạo."
+}

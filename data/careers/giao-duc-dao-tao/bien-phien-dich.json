@@ -1,0 +1,687 @@
+{
+  "context": {
+    "field": "Giáo dục – Đào tạo",
+    "fieldUrl": "/linh-vuc/giao-duc-dao-tao",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Biên phiên dịch",
+  "lead": "Nghề biên phiên dịch phù hợp với người có năng lực ngôn ngữ tốt, cẩn thận với sắc thái nghĩa, thích làm việc với văn bản, con người, văn hóa và tri thức chuyên ngành. Đây là nghề vẫn có nhu cầu trong giáo dục, doanh nghiệp quốc tế, pháp lý, y tế, kỹ thuật, truyền thông, xuất nhập khẩu, du lịch, ngoại giao và hội nghị. Tuy nhiên, AI và công cụ dịch máy đang thay đổi mạnh phần việc dịch phổ thông, nên người làm nghề muốn đi xa cần phát triển năng lực dịch chuyên ngành, biên tập ngôn ngữ, phiên dịch tình huống phức tạp, quản lý chất lượng, bảo mật thông tin và hiểu sâu bối cảnh văn hóa – chuyên môn.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "8/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Giỏi ngôn ngữ",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận với chi tiết",
+        "ci-good"
+      ],
+      [
+        "Thích văn hóa và tri thức",
+        "ci-good"
+      ],
+      [
+        "Áp lực deadline và độ chính xác",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại học chuyên ngành sâu",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy ngôn ngữ",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Khả năng chịu áp lực",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu ngôn ngữ ở tầng nghĩa, sắc thái, bối cảnh văn hóa và mục đích giao tiếp, không chỉ dịch từng từ.",
+      "Có khả năng tự học chuyên ngành như pháp lý, tài chính, y tế, kỹ thuật, giáo dục, công nghệ hoặc truyền thông.",
+      "Cẩn thận với thuật ngữ, số liệu, tên riêng, mốc thời gian, văn phong và yêu cầu bảo mật.",
+      "Biết dùng công cụ dịch thuật, công cụ kiểm tra thuật ngữ và AI như trợ lý, nhưng vẫn tự chịu trách nhiệm về chất lượng cuối cùng."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Biên phiên dịch"
+    ],
+    [
+      "Tên quốc tế",
+      "Translator / Interpreter"
+    ],
+    [
+      "Lĩnh vực",
+      "Giáo dục – đào tạo – ngôn ngữ – truyền thông"
+    ],
+    [
+      "Nhóm tính chất",
+      "Ngôn ngữ, văn bản, giao tiếp, tri thức chuyên ngành"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–45"
+    ],
+    [
+      "Môi trường",
+      "Trung tâm ngoại ngữ, trường học, doanh nghiệp FDI, công ty dịch thuật, tổ chức quốc tế, hội nghị, dự án, làm tự do"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/ngôn ngữ",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Giảng viên ngoại ngữ, công ty dịch thuật, doanh nghiệp FDI, tổ chức giáo dục, luật sư, bác sĩ, kỹ sư, chuyên gia ngành, khách hàng quốc tế, cộng đồng dịch thuật"
+    ]
+  ],
+  "path": [
+    {
+      "key": "translator-interpreter",
+      "title": "Biên phiên dịch",
+      "income": "8–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, thường đảm nhận dịch văn bản phổ thông, email, tài liệu nội bộ, phụ đề, nội dung đào tạo hoặc phiên dịch cơ bản trong các buổi làm việc không quá phức tạp.",
+      "insight": "Đây là giai đoạn xây nền ngôn ngữ và thói quen nghề nghiệp. Người mới cần học cách tra cứu thuật ngữ, hiểu yêu cầu khách hàng, kiểm tra lỗi và giữ tính nhất quán thay vì chỉ dịch nhanh.",
+      "tasks": [
+        "Dịch văn bản, email, tài liệu nội bộ hoặc nội dung đào tạo",
+        "Phiên dịch nối tiếp trong các buổi trao đổi cơ bản",
+        "Tra cứu thuật ngữ và lập bảng thuật ngữ cá nhân",
+        "Kiểm tra lỗi chính tả, ngữ pháp, tên riêng, số liệu và định dạng"
+      ],
+      "skills": [
+        "Ngoại ngữ tốt",
+        "Tiếng Việt chuẩn",
+        "Tra cứu thuật ngữ",
+        "Cẩn thận và đúng hạn"
+      ],
+      "next": [
+        "Nâng trình độ ngoại ngữ lên mức làm việc chuyên nghiệp",
+        "Rèn khả năng viết tiếng Việt rõ ràng, đúng văn phong",
+        "Xây dựng bảng thuật ngữ theo từng lĩnh vực",
+        "Làm quen với công cụ hỗ trợ dịch thuật và quy trình kiểm soát chất lượng"
+      ],
+      "fdi": {
+        "salary": "12–25 triệu/tháng",
+        "english": "Nếu làm với tiếng Anh, cần đọc hiểu tài liệu, email và thuật ngữ chuyên ngành; với ngôn ngữ khác cần đạt năng lực giao tiếp công việc tốt.",
+        "skills": "Dịch văn bản, phiên dịch cơ bản, xử lý tài liệu, bảo mật thông tin và phối hợp đa phòng ban.",
+        "discipline": "Yêu cầu đúng hạn, chính xác, giữ bí mật tài liệu và tuân thủ quy trình phê duyệt nội dung."
+      }
+    },
+    {
+      "key": "senior-translator-interpreter",
+      "title": "Biên phiên dịch cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách tài liệu hoặc buổi phiên dịch có độ khó cao hơn, yêu cầu hiểu chuyên ngành, xử lý sắc thái, văn phong và đảm bảo chất lượng đầu ra.",
+      "insight": "Đây là bước chuyển từ dịch đúng nghĩa sang dịch đúng bối cảnh. Người làm tốt cần có chuyên môn ngành, biết giải thích lựa chọn dịch thuật và làm việc độc lập với khách hàng hoặc chuyên gia.",
+      "tasks": [
+        "Dịch tài liệu chuyên ngành có độ khó trung bình đến cao",
+        "Phiên dịch trong họp kỹ thuật, đào tạo, đàm phán hoặc sự kiện chuyên môn",
+        "Biên tập và hiệu đính bản dịch của người khác",
+        "Xây dựng thuật ngữ, quy chuẩn văn phong và quy trình kiểm tra chất lượng"
+      ],
+      "skills": [
+        "Dịch chuyên ngành",
+        "Biên tập bản dịch",
+        "Phiên dịch nối tiếp",
+        "Quản lý thuật ngữ"
+      ],
+      "next": [
+        "Chọn 1–2 chuyên ngành mũi nhọn để đào sâu",
+        "Rèn kỹ năng hiệu đính và phản hồi bản dịch",
+        "Biết dùng AI và công cụ dịch thuật có kiểm soát",
+        "Bắt đầu hướng dẫn người mới và quản lý chất lượng nhóm nhỏ"
+      ],
+      "fdi": {
+        "salary": "25–50 triệu/tháng",
+        "english": "Cần giao tiếp công việc tốt, có thể xử lý họp, tài liệu và báo cáo chuyên ngành; nếu làm song ngữ khác cần năng lực tương đương.",
+        "skills": "Dịch chuyên ngành, phiên dịch họp, hiệu đính, quản lý thuật ngữ, bảo mật tài liệu.",
+        "discipline": "Yêu cầu cao về độ chính xác, thái độ chuyên nghiệp, khả năng giữ bình tĩnh và xử lý thông tin nhạy cảm."
+      }
+    },
+    {
+      "key": "translation-team-leader",
+      "title": "Trưởng nhóm biên phiên dịch",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm biên phiên dịch, phân công công việc, kiểm soát chất lượng, thống nhất thuật ngữ và đảm bảo tiến độ dự án ngôn ngữ.",
+      "insight": "Trưởng nhóm không chỉ dịch giỏi mà phải biết xây quy trình, huấn luyện người khác, kiểm tra chất lượng và giao tiếp với khách hàng hoặc các bộ phận chuyên môn.",
+      "tasks": [
+        "Phân công tài liệu, ca phiên dịch hoặc dự án ngôn ngữ",
+        "Rà soát chất lượng bản dịch và thống nhất thuật ngữ",
+        "Làm việc với khách hàng, chuyên gia hoặc phòng ban nội bộ",
+        "Đào tạo, góp ý và chuẩn hóa cách làm cho thành viên nhóm"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Hiệu đính chuyên sâu",
+        "Quản lý tiến độ",
+        "Giao tiếp với khách hàng"
+      ],
+      "next": [
+        "Xây dựng quy trình kiểm soát chất lượng bản dịch",
+        "Biết ước lượng thời gian, chi phí và nguồn lực dịch thuật",
+        "Phát triển năng lực quản lý khách hàng và xử lý phản hồi",
+        "Hiểu công nghệ dịch thuật, bộ nhớ dịch và hệ thống quản lý dự án"
+      ],
+      "fdi": {
+        "salary": "45–75 triệu/tháng",
+        "english": "Cần năng lực họp, trình bày, phản hồi chất lượng và xử lý vấn đề bằng ngoại ngữ ở mức chuyên nghiệp.",
+        "skills": "Quản lý nhóm dịch, kiểm soát chất lượng, quản lý thuật ngữ, điều phối dự án, chăm sóc khách hàng nội bộ hoặc bên ngoài.",
+        "discipline": "Áp lực cao về tiến độ, tiêu chuẩn chất lượng, tính nhất quán và trách nhiệm với kết quả của cả nhóm."
+      }
+    },
+    {
+      "key": "language-manager",
+      "title": "Quản lý ngôn ngữ",
+      "income": "45–80 triệu/tháng",
+      "desc": "Vai trò quản lý cấp trung, chịu trách nhiệm về hệ thống thuật ngữ, tiêu chuẩn ngôn ngữ, chất lượng bản dịch, nguồn lực biên phiên dịch và công nghệ hỗ trợ dịch thuật.",
+      "insight": "Ở cấp này, năng lực dịch là nền tảng. Giá trị chính nằm ở việc xây hệ thống ngôn ngữ nhất quán, quản trị chất lượng, tối ưu quy trình và kết nối ngôn ngữ với mục tiêu kinh doanh hoặc đào tạo.",
+      "tasks": [
+        "Xây dựng chuẩn thuật ngữ, văn phong và quy trình dịch thuật",
+        "Quản lý chất lượng biên dịch, phiên dịch và hiệu đính",
+        "Lựa chọn, đào tạo và đánh giá cộng tác viên hoặc nhân sự dịch thuật",
+        "Ứng dụng AI, bộ nhớ dịch và công cụ quản lý dự án ngôn ngữ"
+      ],
+      "skills": [
+        "Quản lý chất lượng ngôn ngữ",
+        "Quản lý dự án dịch thuật",
+        "Chiến lược thuật ngữ",
+        "Tối ưu quy trình bằng công nghệ"
+      ],
+      "next": [
+        "Hiểu ngân sách, giá dịch vụ và hiệu quả vận hành nhóm ngôn ngữ",
+        "Biết quản lý nhà cung cấp, cộng tác viên và dự án đa ngôn ngữ",
+        "Phát triển tư duy sản phẩm, thương hiệu và trải nghiệm người đọc/người nghe",
+        "Rèn năng lực lãnh đạo phòng ban và làm việc với cấp điều hành"
+      ],
+      "fdi": {
+        "salary": "70–120 triệu/tháng",
+        "english": "Cần ngoại ngữ chuyên nghiệp, có thể làm việc với đội ngũ đa quốc gia, nhà cung cấp quốc tế và tài liệu chiến lược.",
+        "skills": "Quản lý chất lượng, quản lý dự án ngôn ngữ, công cụ dịch thuật, dữ liệu thuật ngữ, quản lý nhà cung cấp.",
+        "discipline": "Chuẩn mực cao về chất lượng, bảo mật, kiểm soát phiên bản và khả năng đo lường hiệu quả vận hành."
+      }
+    },
+    {
+      "key": "translation-director",
+      "title": "Giám đốc dịch thuật",
+      "income": "70–180+ triệu/tháng",
+      "desc": "Cấp quản lý cao, chịu trách nhiệm chiến lược dịch thuật, chất lượng ngôn ngữ, vận hành đội ngũ, khách hàng, công nghệ, chi phí và phát triển dịch vụ ngôn ngữ.",
+      "insight": "Ở cấp giám đốc dịch thuật, người làm nghề cần tư duy điều hành: xây dịch vụ, quản trị tài chính, phát triển khách hàng, lựa chọn công nghệ và định vị chất lượng trong bối cảnh AI thay đổi ngành dịch.",
+      "tasks": [
+        "Xây dựng chiến lược dịch vụ và chất lượng ngôn ngữ",
+        "Quản lý phòng dịch thuật, cộng tác viên, nhà cung cấp và khách hàng lớn",
+        "Quyết định quy trình, công nghệ, giá dịch vụ và tiêu chuẩn bảo mật",
+        "Phát triển mảng dịch chuyên ngành, đào tạo, nội địa hóa hoặc dịch hội nghị"
+      ],
+      "skills": [
+        "Lãnh đạo cấp cao",
+        "Chiến lược dịch thuật",
+        "Quản trị vận hành",
+        "Phát triển khách hàng và dịch vụ"
+      ],
+      "next": [
+        "Mở công ty dịch thuật hoặc trung tâm đào tạo ngôn ngữ",
+        "Tư vấn chiến lược ngôn ngữ cho doanh nghiệp và tổ chức giáo dục",
+        "Phát triển nền tảng dịch thuật, nội địa hóa hoặc đào tạo trực tuyến",
+        "Tham gia quản lý học thuật, truyền thông quốc tế hoặc hợp tác giáo dục"
+      ],
+      "fdi": {
+        "salary": "120–250+ triệu/tháng tùy quy mô tổ chức",
+        "english": "Cần ngoại ngữ chuyên nghiệp ở cấp điều hành, có thể đàm phán, trình bày chiến lược và quản lý đối tác quốc tế.",
+        "skills": "Chiến lược ngôn ngữ, quản trị chất lượng, quản lý tài chính, phát triển kinh doanh, công nghệ dịch thuật và lãnh đạo tổ chức.",
+        "discipline": "Áp lực rất cao về chất lượng, thương hiệu, bảo mật, chi phí, doanh thu và khả năng thích ứng với AI."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "bien-dich-vien",
+      "title": "Biên dịch viên",
+      "short": "Dịch văn bản, tài liệu, nội dung đào tạo, truyền thông, hợp đồng hoặc tài liệu chuyên môn từ ngôn ngữ này sang ngôn ngữ khác.",
+      "subtitle": "Phù hợp người cẩn thận, viết tiếng Việt tốt và thích làm việc sâu với văn bản.",
+      "role": "Chuyển ngữ văn bản sao cho đúng nghĩa, đúng văn phong, đúng thuật ngữ và phù hợp mục đích sử dụng.",
+      "responsibilities": [
+        "Đảm bảo bản dịch chính xác, dễ hiểu và thống nhất thuật ngữ.",
+        "Giữ đúng định dạng, yêu cầu bảo mật và deadline.",
+        "Tra cứu, kiểm tra và hiệu đính trước khi bàn giao."
+      ],
+      "tasks": [
+        "Đọc yêu cầu dịch và xác định đối tượng người đọc.",
+        "Tra cứu thuật ngữ, bối cảnh và tài liệu tham khảo.",
+        "Dịch văn bản và kiểm tra lỗi ngữ nghĩa, chính tả, số liệu, tên riêng.",
+        "Chỉnh văn phong theo mục đích: học thuật, thương mại, pháp lý, truyền thông hoặc nội bộ."
+      ],
+      "skills": [
+        "Ngoại ngữ đọc hiểu tốt",
+        "Viết tiếng Việt chuẩn",
+        "Tra cứu thuật ngữ",
+        "Biên tập văn bản"
+      ],
+      "degree": [
+        "Đại học ngành ngôn ngữ, biên phiên dịch, sư phạm ngoại ngữ, quốc tế học hoặc ngành chuyên môn có năng lực ngoại ngữ tốt.",
+        "Có thể trái ngành nếu có chứng chỉ ngoại ngữ, năng lực viết tốt và kinh nghiệm dịch thực tế."
+      ],
+      "day": [
+        "Sáng nhận tài liệu, kiểm tra yêu cầu, thời hạn và thuật ngữ cần thống nhất.",
+        "Trong ngày dịch, tra cứu, đối chiếu tài liệu tham khảo và xử lý phần khó.",
+        "Cuối ngày tự hiệu đính, kiểm tra định dạng, số liệu và bàn giao bản dịch."
+      ],
+      "next": "Muốn lên biên phiên dịch cấp cao cần chọn chuyên ngành, rèn kỹ năng hiệu đính, quản lý thuật ngữ và dùng công cụ hỗ trợ dịch thuật có kiểm soát."
+    },
+    {
+      "key": "phien-dich-vien",
+      "title": "Phiên dịch viên",
+      "short": "Chuyển ngữ lời nói trong cuộc họp, hội thảo, lớp đào tạo, đàm phán, sự kiện hoặc chuyến công tác.",
+      "subtitle": "Phù hợp người phản xạ nhanh, giao tiếp tốt, chịu áp lực và giữ bình tĩnh trước nhiều người.",
+      "role": "Giúp các bên giao tiếp trực tiếp bằng cách chuyển ý nhanh, chính xác, đúng sắc thái và phù hợp bối cảnh.",
+      "responsibilities": [
+        "Đảm bảo thông điệp được truyền đạt chính xác và trung lập.",
+        "Chuẩn bị thuật ngữ, tài liệu và bối cảnh trước buổi phiên dịch.",
+        "Giữ bảo mật thông tin và thái độ chuyên nghiệp trong mọi tình huống."
+      ],
+      "tasks": [
+        "Nhận tài liệu, lịch trình và danh sách thuật ngữ trước buổi dịch.",
+        "Phiên dịch nối tiếp hoặc hỗ trợ giao tiếp trong cuộc họp, lớp học, sự kiện.",
+        "Ghi chú nhanh ý chính, số liệu, tên riêng và cam kết quan trọng.",
+        "Trao đổi sau buổi dịch để làm rõ nội dung hoặc chuẩn bị biên bản nếu cần."
+      ],
+      "skills": [
+        "Nghe nói ngoại ngữ tốt",
+        "Ghi chú phiên dịch",
+        "Phản xạ nhanh",
+        "Kiểm soát áp lực"
+      ],
+      "degree": [
+        "Đại học ngành biên phiên dịch, ngôn ngữ, sư phạm ngoại ngữ, quan hệ quốc tế hoặc ngành liên quan.",
+        "Kinh nghiệm thực tế, giọng nói rõ, tác phong chuyên nghiệp và hiểu chuyên ngành quan trọng không kém bằng cấp."
+      ],
+      "day": [
+        "Trước buổi dịch chuẩn bị tài liệu, thuật ngữ và bối cảnh người tham dự.",
+        "Trong buổi dịch lắng nghe, ghi chú, chuyển ý và xử lý tình huống giao tiếp.",
+        "Sau buổi dịch tổng hợp thuật ngữ mới, rút kinh nghiệm và cập nhật tài liệu cá nhân."
+      ],
+      "next": "Có thể phát triển lên phiên dịch chuyên ngành, phiên dịch hội nghị, trưởng nhóm biên phiên dịch hoặc quản lý ngôn ngữ."
+    },
+    {
+      "key": "bien-dich-chuyen-nganh",
+      "title": "Biên dịch chuyên ngành",
+      "short": "Dịch tài liệu pháp lý, y tế, tài chính, kỹ thuật, công nghệ, giáo dục, học thuật hoặc truyền thông có yêu cầu thuật ngữ cao.",
+      "subtitle": "Phù hợp người muốn tăng thu nhập bằng chuyên môn sâu thay vì chỉ cạnh tranh bằng tốc độ dịch.",
+      "role": "Chuyển ngữ tài liệu chuyên môn với độ chính xác cao, đảm bảo đúng thuật ngữ, logic ngành và bối cảnh sử dụng.",
+      "responsibilities": [
+        "Đảm bảo thuật ngữ chuyên ngành chính xác và nhất quán.",
+        "Nhận diện rủi ro khi văn bản có yếu tố pháp lý, kỹ thuật, y tế hoặc tài chính.",
+        "Phối hợp với chuyên gia ngành để kiểm tra nội dung khi cần."
+      ],
+      "tasks": [
+        "Phân tích tài liệu đầu vào và xác định nhóm thuật ngữ trọng yếu.",
+        "Dịch tài liệu chuyên ngành, hợp đồng, hướng dẫn kỹ thuật, hồ sơ đào tạo hoặc báo cáo.",
+        "Đối chiếu với tiêu chuẩn, tài liệu gốc hoặc nguồn tham khảo đáng tin cậy.",
+        "Hiệu đính và ghi chú các điểm cần xác nhận với khách hàng hoặc chuyên gia."
+      ],
+      "skills": [
+        "Dịch chuyên ngành",
+        "Tư duy nghiên cứu",
+        "Quản lý thuật ngữ",
+        "Kiểm soát rủi ro nội dung"
+      ],
+      "degree": [
+        "Đại học ngành ngôn ngữ hoặc ngành chuyên môn liên quan như luật, y dược, tài chính, kỹ thuật, công nghệ, giáo dục.",
+        "Lợi thế lớn nếu có kinh nghiệm làm việc trong chính lĩnh vực chuyên ngành cần dịch."
+      ],
+      "day": [
+        "Sáng đọc tài liệu, lập danh sách thuật ngữ và xác định phần rủi ro cao.",
+        "Trong ngày dịch, tra cứu nguồn chuyên môn và đối chiếu logic nội dung.",
+        "Cuối ngày hiệu đính, kiểm tra thuật ngữ, số liệu, tên riêng và ghi chú các điểm cần xác nhận."
+      ],
+      "next": "Có thể phát triển thành biên dịch viên cấp cao, chuyên gia hiệu đính, quản lý chất lượng ngôn ngữ hoặc tư vấn dịch thuật chuyên ngành."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Ngoại ngữ làm việc chuyên nghiệp",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Tiếng Việt chuẩn và linh hoạt văn phong",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Tra cứu và quản lý thuật ngữ",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Dịch chuyên ngành",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Hiệu đính và kiểm soát chất lượng",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ",
+      "items": [
+        {
+          "text": "Microsoft Word",
+          "url": ""
+        },
+        {
+          "text": "Google Docs",
+          "url": ""
+        },
+        {
+          "text": "Trados",
+          "url": ""
+        },
+        {
+          "text": "MemoQ",
+          "url": ""
+        },
+        {
+          "text": "Smartcat",
+          "url": ""
+        },
+        {
+          "text": "DeepL",
+          "url": ""
+        },
+        {
+          "text": "ChatGPT",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "IELTS",
+          "url": ""
+        },
+        {
+          "text": "TOEFL",
+          "url": ""
+        },
+        {
+          "text": "TOEIC",
+          "url": ""
+        },
+        {
+          "text": "Cambridge C1 Advanced / C2 Proficiency",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ biên phiên dịch chuyên ngành",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Ngoại ngữ thứ hai",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức pháp lý, y tế, tài chính, kỹ thuật hoặc công nghệ",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng biên tập tiếng Việt",
+          "url": ""
+        },
+        {
+          "text": "Bảo mật thông tin và đạo đức nghề dịch",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Dịch văn bản phổ thông",
+      "Cao",
+      "Dịch máy và AI có thể xử lý nhanh nhiều tài liệu phổ thông, email, nội dung ngắn và bản dịch nháp."
+    ],
+    [
+      "Tra cứu thuật ngữ và gợi ý văn phong",
+      "Cao",
+      "AI hỗ trợ tìm thuật ngữ, tạo phương án diễn đạt và so sánh nhiều cách dịch, nhưng vẫn có thể sai bối cảnh hoặc sai chuyên ngành."
+    ],
+    [
+      "Hiệu đính bản dịch",
+      "Trung bình – cao",
+      "AI hỗ trợ phát hiện lỗi ngữ pháp, chính tả, độ trôi chảy và nhất quán, nhưng cần người kiểm tra nghĩa, rủi ro pháp lý và tính phù hợp văn hóa."
+    ],
+    [
+      "Phiên dịch trực tiếp trong tình huống phức tạp",
+      "Trung bình",
+      "Công nghệ nhận dạng giọng nói và dịch thời gian thực tiến bộ nhanh, nhưng các cuộc họp nhạy cảm, đàm phán, hội nghị chuyên sâu vẫn cần con người."
+    ],
+    [
+      "Dịch chuyên ngành rủi ro cao",
+      "Thấp – trung bình",
+      "Tài liệu pháp lý, y tế, kỹ thuật, tài chính, học thuật hoặc truyền thông thương hiệu vẫn cần người có chuyên môn và chịu trách nhiệm chất lượng."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không cạnh tranh bằng dịch phổ thông giá rẻ; hãy đi vào dịch chuyên ngành, hiệu đính, kiểm soát chất lượng và tư vấn ngôn ngữ.",
+      "Dùng AI như trợ lý tạo bản nháp, tra cứu, so sánh văn phong, nhưng luôn kiểm tra thuật ngữ, bối cảnh và rủi ro.",
+      "Phát triển tiếng Việt mạnh vì bản dịch tốt không chỉ đúng ngoại ngữ mà còn phải tự nhiên, chuẩn và phù hợp người đọc Việt Nam.",
+      "Xây dựng chuyên môn sâu ở ít nhất một lĩnh vực như giáo dục, pháp lý, y tế, tài chính, kỹ thuật, công nghệ hoặc truyền thông.",
+      "Học công cụ hỗ trợ dịch thuật, bộ nhớ dịch, quản lý thuật ngữ và quy trình bảo mật tài liệu.",
+      "Rèn năng lực phiên dịch trong tình huống thật: lắng nghe, ghi chú, xử lý áp lực, giữ trung lập và bảo mật."
+    ]
+  },
+  "forecast": [
+    [
+      "Dịch phổ thông bị tự động hóa mạnh",
+      "Các tài liệu đơn giản, nội dung ngắn và bản dịch nháp sẽ ngày càng được xử lý bằng AI, làm giảm lợi thế của người chỉ dịch theo câu chữ."
+    ],
+    [
+      "Nhu cầu dịch chuyên ngành vẫn còn",
+      "Doanh nghiệp, trường học, bệnh viện, công ty luật, nhà máy, dự án FDI và tổ chức quốc tế vẫn cần người hiểu ngôn ngữ lẫn chuyên môn."
+    ],
+    [
+      "Vai trò chuyển từ người dịch sang người kiểm soát chất lượng",
+      "Biên phiên dịch viên tương lai sẽ phải biết hiệu đính, kiểm tra rủi ro, quản lý thuật ngữ và chịu trách nhiệm đầu ra sau khi dùng công nghệ."
+    ],
+    [
+      "Phiên dịch con người vẫn quan trọng trong tình huống nhạy cảm",
+      "Đàm phán, đào tạo chuyên sâu, tư vấn pháp lý, y tế, ngoại giao, hội nghị và sự kiện thương hiệu vẫn cần khả năng xử lý sắc thái, cảm xúc và bối cảnh."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Giảng dạy tiếng Anh",
+      "url": "/nghe-nghiep/giang-day-tieng-anh",
+      "desc": "Phù hợp người có nền tảng ngoại ngữ tốt, muốn chuyển sang đào tạo, thiết kế bài giảng, luyện thi hoặc dạy giao tiếp."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Sau sắp xếp đơn vị hành chính năm 2025, TP.HCM là thị trường lớn cho biên phiên dịch trong doanh nghiệp FDI, giáo dục, truyền thông, luật, y tế, công nghệ, xuất nhập khẩu, du lịch và sự kiện."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung cơ quan, trường đại học, tổ chức quốc tế, công ty dịch thuật, doanh nghiệp, hội nghị, ngoại giao và giáo dục ngoại ngữ."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có nhu cầu từ du lịch, dịch vụ, công nghệ, giáo dục quốc tế, hội nghị và doanh nghiệp có yếu tố nước ngoài."
+    ],
+    [
+      "Bắc Ninh",
+      "Cao",
+      "Sau sắp xếp, khu vực này có nhu cầu từ sản xuất, điện tử, khu công nghiệp, FDI và chuỗi cung ứng, đặc biệt với tiếng Anh, tiếng Trung, tiếng Hàn, tiếng Nhật."
+    ],
+    [
+      "Hải Phòng",
+      "Cao",
+      "Nhu cầu đến từ cảng biển, logistics, sản xuất, khu công nghiệp, xuất nhập khẩu và dự án quốc tế."
+    ],
+    [
+      "Cần Thơ",
+      "Trung bình – cao",
+      "Trung tâm vùng Đồng bằng sông Cửu Long, có nhu cầu trong giáo dục, nông nghiệp, thủy sản, du lịch, hợp tác quốc tế và thương mại."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao khi gặp tài liệu khó, deadline gấp, khách hàng yêu cầu sửa nhiều hoặc buổi phiên dịch có nội dung nhạy cảm.",
+        "Phiên dịch viên phải giữ bình tĩnh, phản xạ nhanh và không được để cảm xúc cá nhân làm sai lệch thông điệp.",
+        "Biên dịch viên dễ chịu áp lực chất lượng vì lỗi nhỏ về thuật ngữ, số liệu hoặc tên riêng có thể gây hậu quả lớn."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Biên dịch văn bản có thể linh hoạt hơn nếu làm tự do hoặc làm theo dự án, nhưng deadline thường không ổn định.",
+        "Phiên dịch hội nghị, sự kiện hoặc công tác có thể phải làm buổi tối, cuối tuần hoặc di chuyển nhiều.",
+        "Vai trò quản lý ngôn ngữ có lịch làm việc ổn định hơn nhưng áp lực trách nhiệm chất lượng và khách hàng cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Biên dịch viên ngồi lâu, nhìn màn hình nhiều nên dễ mỏi mắt, đau cổ, đau lưng và căng thẳng tinh thần.",
+        "Phiên dịch viên dễ mệt vì phải tập trung cao độ, nghe – ghi nhớ – xử lý – nói gần như cùng lúc.",
+        "Cần quản lý giấc ngủ, nghỉ mắt, luyện giọng, duy trì vốn từ và giảm tải trong các giai đoạn dự án dày đặc."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Giỏi ngoại ngữ chưa đủ; người dịch giỏi còn phải viết tiếng Việt tốt và hiểu chuyên ngành.",
+        "Dịch máy khiến việc dịch phổ thông dễ bị ép giá, nhưng lại làm tăng giá trị của người biết hiệu đính và kiểm soát chất lượng.",
+        "Người có chuyên môn kép như ngôn ngữ + luật, ngôn ngữ + y tế, ngôn ngữ + kỹ thuật hoặc ngôn ngữ + giáo dục thường có lợi thế thu nhập tốt hơn."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học ngoại ngữ mà không rèn tiếng Việt, khiến bản dịch đúng chữ nhưng khó đọc.",
+    "Dịch từng từ, không hiểu bối cảnh, mục đích giao tiếp và đối tượng người đọc.",
+    "Không xây dựng bảng thuật ngữ và không kiểm tra tính nhất quán.",
+    "Quá phụ thuộc vào AI hoặc dịch máy mà không kiểm tra lại nghĩa, thuật ngữ và rủi ro.",
+    "Không chọn chuyên ngành mũi nhọn nên dễ cạnh tranh ở phân khúc dịch phổ thông giá thấp.",
+    "Thiếu kỹ năng bảo mật tài liệu, quản lý phiên bản và giao tiếp chuyên nghiệp với khách hàng."
+  ],
+  "faq": [
+    [
+      "Nghề biên phiên dịch có còn đáng học khi AI phát triển không?",
+      "Có, nhưng cách làm nghề sẽ thay đổi. Dịch phổ thông bị AI ảnh hưởng mạnh, còn dịch chuyên ngành, hiệu đính, quản lý chất lượng, phiên dịch tình huống phức tạp và tư vấn ngôn ngữ vẫn cần con người có chuyên môn."
+    ],
+    [
+      "Biên dịch và phiên dịch khác nhau như thế nào?",
+      "Biên dịch làm việc với văn bản viết, có thời gian tra cứu và chỉnh sửa. Phiên dịch làm việc với lời nói trong thời gian thực hoặc gần thời gian thực, cần phản xạ nhanh, trí nhớ tốt, ghi chú tốt và khả năng chịu áp lực."
+    ],
+    [
+      "Người mới nên bắt đầu từ ngôn ngữ nào?",
+      "Tiếng Anh có thị trường rộng nhưng cạnh tranh cao. Tiếng Trung, Hàn, Nhật có nhu cầu tốt trong FDI, sản xuất, thương mại và giáo dục. Lựa chọn tốt nhất là kết hợp ngôn ngữ mạnh với một chuyên ngành có nhu cầu."
+    ],
+    [
+      "Muốn tăng thu nhập trong nghề biên phiên dịch cần làm gì?",
+      "Cần đi vào chuyên ngành, rèn kỹ năng hiệu đính, học công cụ dịch thuật, xây hồ sơ dự án, phát triển khách hàng và nâng khả năng giao tiếp chuyên nghiệp. Phiên dịch hội nghị hoặc dịch chuyên ngành sâu thường có thu nhập tốt hơn dịch phổ thông."
+    ],
+    [
+      "Có cần bằng đại học ngôn ngữ mới làm được biên phiên dịch không?",
+      "Không bắt buộc trong mọi trường hợp, nhưng bằng ngôn ngữ, biên phiên dịch hoặc sư phạm ngoại ngữ là lợi thế. Người trái ngành vẫn có thể làm nếu ngoại ngữ tốt, tiếng Việt tốt, có chuyên môn ngành và có sản phẩm dịch thực tế."
+    ],
+    [
+      "Biên phiên dịch có thể làm tự do không?",
+      "Có. Đây là nghề có nhiều cơ hội làm tự do theo dự án. Tuy nhiên, làm tự do cần tự tìm khách hàng, báo giá, quản lý deadline, hợp đồng, thanh toán, chất lượng và uy tín cá nhân."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Ngoại ngữ – Đại học Quốc gia Hà Nội",
+      "strength": "Mạnh về đào tạo ngoại ngữ, biên phiên dịch, sư phạm ngoại ngữ và nghiên cứu ngôn ngữ.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Hà Nội",
+      "strength": "Có thế mạnh lâu năm về ngôn ngữ, biên phiên dịch, ngoại ngữ ứng dụng và môi trường đa ngôn ngữ.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Ngoại thương",
+      "strength": "Phù hợp người muốn kết hợp ngoại ngữ với kinh tế, thương mại quốc tế, kinh doanh và môi trường doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm TP.HCM",
+      "strength": "Có nền tảng tốt về ngoại ngữ, sư phạm ngoại ngữ và hướng chuyển sang giảng dạy tiếng Anh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Xã hội và Nhân văn – Đại học Quốc gia TP.HCM",
+      "strength": "Phù hợp người học ngôn ngữ, văn hóa, quốc tế học, truyền thông và các lĩnh vực xã hội nhân văn.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Biên phiên dịch là nghề giàu tính tri thức, phù hợp với người giỏi ngôn ngữ, viết tốt, cẩn thận và ham học chuyên ngành. AI đang làm giảm giá trị của dịch phổ thông, nhưng đồng thời mở cơ hội cho người biết dùng công nghệ để hiệu đính, quản lý thuật ngữ, kiểm soát chất lượng và xử lý nội dung chuyên sâu. Muốn đi xa trong nghề, người học cần phát triển năng lực tiếng Việt, ngoại ngữ, chuyên ngành, đạo đức nghề nghiệp, bảo mật, công cụ dịch thuật và tư duy quản lý chất lượng."
+}

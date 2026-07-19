@@ -1,0 +1,683 @@
+{
+  "context": {
+    "field": "Nghệ thuật – Truyền thông – Giải trí",
+    "fieldUrl": "/linh-vuc/nghe-thuat-truyen-thong-giai-tri",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "MC – Dẫn chương trình",
+  "lead": "MC – Dẫn chương trình là nghề phù hợp với người có khả năng nói trước đám đông, phản xạ nhanh, cảm nhận sân khấu tốt, biết kết nối khán giả và kiểm soát không khí chương trình. Nghề này xuất hiện trong sự kiện, truyền hình, phát thanh, hội nghị, giải trí, giáo dục, thể thao, livestream bán hàng và nội dung số. Đây là nghề có cơ hội rộng nhưng cạnh tranh cao; để đi xa, MC cần vượt khỏi việc đọc kịch bản, phát triển năng lực biên tập nội dung dẫn, xử lý tình huống trực tiếp, xây dựng hình ảnh cá nhân, hiểu sản xuất chương trình, hiểu thương hiệu và quản lý đội ngũ nội dung.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "6/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực cạnh tranh"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Giao tiếp tốt",
+        "ci-good"
+      ],
+      [
+        "Thích sân khấu",
+        "ci-good"
+      ],
+      [
+        "Phản xạ nhanh",
+        "ci-good"
+      ],
+      [
+        "Thu nhập không đều giai đoạn đầu",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người sợ xuất hiện trước đám đông",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Rất cao"
+      ],
+      [
+        "Ngôn ngữ nói",
+        "Rất cao"
+      ],
+      [
+        "Xử lý tình huống",
+        "Cao"
+      ],
+      [
+        "Tư duy nội dung",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Có giọng nói rõ, phát âm tốt, biết điều tiết nhịp độ, cảm xúc và năng lượng khi dẫn.",
+      "Biết chuẩn bị kịch bản, nghiên cứu khách mời, sản phẩm, thương hiệu, khán giả và mục tiêu chương trình.",
+      "Bình tĩnh khi sân khấu lỗi kỹ thuật, khách mời nói quá giờ, chương trình trễ, khán giả phản ứng bất ngờ hoặc livestream gặp sự cố.",
+      "Biết xây dựng hình ảnh cá nhân, giữ uy tín nghề nghiệp và liên tục luyện nói, luyện tư duy, luyện kiến thức xã hội."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "MC – Dẫn chương trình"
+    ],
+    [
+      "Tên quốc tế",
+      "Master of Ceremonies / Presenter / Host"
+    ],
+    [
+      "Lĩnh vực",
+      "Nghệ thuật – giải trí – biểu diễn"
+    ],
+    [
+      "Nhóm tính chất",
+      "Biểu đạt, sân khấu, truyền thông, nội dung, dịch vụ"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–6 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–45"
+    ],
+    [
+      "Môi trường",
+      "Sân khấu, trường quay, sự kiện, hội nghị, livestream, nền tảng nội dung số"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật xu hướng/nội dung",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Đơn vị tổ chức sự kiện, nhà sản xuất chương trình, đạo diễn, biên tập viên, nhãn hàng, agency, ekip quay dựng, nghệ sĩ, KOL/KOC, sàn thương mại điện tử, khách sạn, trung tâm hội nghị"
+    ]
+  ],
+  "path": [
+    {
+      "key": "mc",
+      "title": "MC",
+      "income": "8–20 triệu/tháng hoặc 500 nghìn–5 triệu/buổi",
+      "desc": "Cấp khởi đầu trong nghề dẫn chương trình, thường nhận các sự kiện nhỏ, hội thảo, chương trình nội bộ, livestream cơ bản hoặc vai trò dẫn phụ.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên luyện giọng, luyện phát âm, luyện kịch bản, phong thái sân khấu và khả năng làm việc với ekip thay vì chỉ tập trung vào ngoại hình hoặc độ nổi tiếng.",
+      "tasks": [
+        "Chuẩn bị kịch bản dẫn theo yêu cầu chương trình",
+        "Dẫn chương trình theo lịch trình và chỉ đạo của ekip",
+        "Kết nối khán giả, khách mời và ban tổ chức",
+        "Xử lý các phát sinh cơ bản trong lúc dẫn"
+      ],
+      "skills": [
+        "Giọng nói rõ",
+        "Phát âm chuẩn",
+        "Đọc kịch bản",
+        "Tự tin trước đám đông"
+      ],
+      "next": [
+        "Luyện phát âm, hơi thở, nhịp nói và biểu cảm khuôn mặt",
+        "Biết tự chỉnh kịch bản cho tự nhiên hơn nhưng không sai thông điệp",
+        "Dẫn được các chương trình nhỏ mà không phụ thuộc hoàn toàn vào giấy",
+        "Xây dựng hồ sơ cá nhân, video mẫu và mạng lưới khách hàng đầu tiên"
+      ],
+      "fdi": {
+        "salary": "1–8 triệu/buổi hoặc 15–30 triệu/tháng",
+        "english": "Tiếng Anh giao tiếp là lợi thế lớn; với sự kiện quốc tế cần có khả năng dẫn song ngữ ở mức chuyên nghiệp.",
+        "skills": "Dẫn sự kiện, giao tiếp sân khấu, kịch bản song ngữ, tác phong chuyên nghiệp, làm việc với khách hàng doanh nghiệp.",
+        "discipline": "Yêu cầu đúng giờ, trang phục phù hợp, giữ hình ảnh cá nhân, tuân thủ kịch bản và bảo mật thông tin chương trình."
+      }
+    },
+    {
+      "key": "senior-mc",
+      "title": "MC cấp cao",
+      "income": "20–50 triệu/tháng hoặc 3–15 triệu/buổi",
+      "desc": "MC có kinh nghiệm, dẫn được chương trình quy mô vừa đến lớn, biết xử lý sân khấu, làm việc với khách hàng và điều chỉnh nội dung theo nhiều bối cảnh.",
+      "insight": "MC cấp cao không chỉ nói tốt mà phải hiểu mục tiêu chương trình, tâm lý khán giả, thương hiệu, nhịp sân khấu và cách phối hợp với đạo diễn, âm thanh, ánh sáng, màn hình, khách mời.",
+      "tasks": [
+        "Dẫn sự kiện, tọa đàm, hội nghị, lễ ra mắt, chương trình nội bộ hoặc livestream có kịch bản phức tạp",
+        "Trao đổi với khách hàng để nắm mục tiêu, thông điệp và điểm nhạy cảm",
+        "Chỉnh sửa lời dẫn, câu chuyển, phần tương tác và xử lý khoảng trống chương trình",
+        "Hỗ trợ hướng dẫn MC phụ hoặc cộng tác viên dẫn chương trình"
+      ],
+      "skills": [
+        "Xử lý tình huống sân khấu",
+        "Biên tập lời dẫn",
+        "Giao tiếp với khách hàng",
+        "Tư duy khán giả"
+      ],
+      "next": [
+        "Dẫn được nhiều định dạng chương trình khác nhau",
+        "Có phong cách cá nhân rõ nhưng vẫn linh hoạt theo thương hiệu",
+        "Biết phối hợp với đạo diễn sân khấu, biên tập viên và ban tổ chức",
+        "Xây dựng uy tín qua đúng giờ, đúng kịch bản, ứng biến tốt và không gây rủi ro truyền thông"
+      ],
+      "fdi": {
+        "salary": "8–25 triệu/buổi",
+        "english": "Cần tiếng Anh tốt nếu dẫn cho doanh nghiệp nước ngoài, sự kiện hội nghị, khách sạn cao cấp hoặc triển lãm quốc tế.",
+        "skills": "Dẫn song ngữ, quản lý không khí sự kiện, hiểu nghi thức doanh nghiệp, giao tiếp đa văn hóa.",
+        "discipline": "Chuẩn mực cao về hình ảnh, phát ngôn, bảo mật, kịch bản và khả năng đại diện cho thương hiệu."
+      }
+    },
+    {
+      "key": "main-mc",
+      "title": "MC chính",
+      "income": "40–100+ triệu/tháng hoặc 10–50+ triệu/buổi",
+      "desc": "MC giữ vai trò trung tâm của chương trình, có khả năng dẫn dắt toàn bộ mạch nội dung, kiểm soát không khí, xử lý tình huống trực tiếp và đại diện hình ảnh cho chương trình hoặc thương hiệu.",
+      "insight": "MC chính cần có bản lĩnh sân khấu, kiến thức nền rộng và khả năng làm chủ chương trình. Ở cấp này, sai sót nhỏ trong phát ngôn, thái độ hoặc xử lý khủng hoảng có thể ảnh hưởng lớn đến hình ảnh cá nhân và đơn vị tổ chức.",
+      "tasks": [
+        "Dẫn chính các sự kiện lớn, chương trình truyền hình, talkshow, lễ trao giải, hội nghị cấp cao hoặc livestream thương mại quy mô lớn",
+        "Làm việc với đạo diễn, biên tập viên, khách mời, nhãn hàng và ekip sản xuất",
+        "Kiểm soát nhịp chương trình, thời lượng, tương tác và cảm xúc khán giả",
+        "Xử lý sự cố trực tiếp, khủng hoảng lời nói hoặc tình huống ngoài kịch bản"
+      ],
+      "skills": [
+        "Làm chủ sân khấu",
+        "Tư duy nội dung trực tiếp",
+        "Quản lý hình ảnh cá nhân",
+        "Ứng biến nâng cao"
+      ],
+      "next": [
+        "Có năng lực tham gia xây dựng format và mạch chương trình",
+        "Biết phân tích khán giả, thương hiệu và mục tiêu truyền thông",
+        "Rèn kỹ năng dẫn dắt khách mời, phỏng vấn và kiểm soát rủi ro phát ngôn",
+        "Mở rộng sang sản xuất nội dung, đào tạo MC hoặc quản lý nội dung dẫn chương trình"
+      ],
+      "fdi": {
+        "salary": "20–80+ triệu/buổi",
+        "english": "Tiếng Anh chuyên nghiệp là lợi thế rất lớn trong sự kiện quốc tế, hội nghị cấp cao, truyền hình đối ngoại và livestream xuyên biên giới.",
+        "skills": "Dẫn chương trình cấp cao, phỏng vấn, điều tiết thảo luận, quản trị rủi ro phát ngôn, hình ảnh cá nhân.",
+        "discipline": "Áp lực cao về độ chính xác, tính trung lập, kiểm soát cảm xúc, giữ hình ảnh và xử lý khủng hoảng."
+      }
+    },
+    {
+      "key": "hosting-content-manager",
+      "title": "Quản lý nội dung dẫn chương trình",
+      "income": "50–120 triệu/tháng",
+      "desc": "Vai trò quản lý nội dung liên quan đến lời dẫn, format, kịch bản, nhịp chương trình, đội ngũ MC, tiêu chuẩn phát ngôn và trải nghiệm khán giả.",
+      "insight": "Đây là giai đoạn chuyển từ người đứng trước sân khấu sang người thiết kế trải nghiệm dẫn chương trình. Năng lực quan trọng là tư duy nội dung, quản lý ekip, kiểm soát chất lượng và hiểu mục tiêu truyền thông.",
+      "tasks": [
+        "Xây dựng định hướng lời dẫn, format và mạch nội dung chương trình",
+        "Quản lý kịch bản, câu hỏi, phần tương tác, lời giới thiệu và xử lý điểm nhạy cảm",
+        "Phối hợp với đạo diễn, sản xuất, nhãn hàng, biên tập viên và đội MC",
+        "Đào tạo, phân vai và kiểm soát chất lượng MC trong nhiều chương trình"
+      ],
+      "skills": [
+        "Quản lý nội dung chương trình",
+        "Biên tập kịch bản dẫn",
+        "Huấn luyện MC",
+        "Kiểm soát rủi ro phát ngôn"
+      ],
+      "next": [
+        "Biết xây dựng tiêu chuẩn dẫn chương trình cho tổ chức",
+        "Có khả năng quản lý nhiều format như sự kiện, truyền hình, livestream và nội dung số",
+        "Hiểu chiến lược thương hiệu, trải nghiệm khán giả và đo lường hiệu quả nội dung",
+        "Phát triển năng lực lãnh đạo nội dung ở cấp bộ phận hoặc công ty"
+      ],
+      "fdi": {
+        "salary": "80–180 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để xử lý tài liệu, brief, kịch bản, khách mời và đối tác nước ngoài.",
+        "skills": "Chiến lược nội dung, quản lý format, đào tạo người dẫn, kiểm duyệt phát ngôn, quản lý sản xuất.",
+        "discipline": "Yêu cầu cao về chuẩn nội dung, bảo mật thông tin, quyền hình ảnh, pháp lý quảng cáo và trách nhiệm truyền thông."
+      }
+    },
+    {
+      "key": "hosting-content-director",
+      "title": "Giám đốc nội dung dẫn chương trình",
+      "income": "80–250+ triệu/tháng",
+      "desc": "Cấp quản lý cao, chịu trách nhiệm chiến lược nội dung dẫn chương trình, hệ thống người dẫn, tiêu chuẩn thương hiệu, format, chất lượng trải nghiệm khán giả và hiệu quả thương mại của nội dung.",
+      "insight": "Ở cấp giám đốc nội dung dẫn chương trình, năng lực MC chỉ là nền tảng. Điều quan trọng hơn là chiến lược nội dung, quản trị thương hiệu, phát triển đội ngũ, kiểm soát rủi ro truyền thông và tạo giá trị kinh doanh từ chương trình.",
+      "tasks": [
+        "Xây dựng chiến lược nội dung dẫn chương trình cho sự kiện, truyền hình, livestream hoặc nền tảng số",
+        "Quản lý đội ngũ MC, biên tập viên, sản xuất nội dung và cộng tác viên",
+        "Định hình tiêu chuẩn phát ngôn, phong cách dẫn, trải nghiệm khán giả và hình ảnh thương hiệu",
+        "Làm việc với ban lãnh đạo, nhãn hàng, đối tác truyền thông và nền tảng phân phối nội dung"
+      ],
+      "skills": [
+        "Chiến lược nội dung",
+        "Lãnh đạo đội ngũ sáng tạo",
+        "Quản trị thương hiệu cá nhân và tổ chức",
+        "Quản lý rủi ro truyền thông"
+      ],
+      "next": [
+        "Giám đốc sáng tạo",
+        "Giám đốc nội dung",
+        "Nhà sản xuất chương trình",
+        "Founder agency MC, sự kiện hoặc nội dung số",
+        "Cố vấn truyền thông, đào tạo người dẫn hoặc phát triển học viện MC"
+      ],
+      "fdi": {
+        "salary": "150–400+ triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với đối tác quốc tế, format nước ngoài, bản quyền chương trình và chiến dịch khu vực.",
+        "skills": "Chiến lược nội dung đa nền tảng, quản trị đội ngũ, phát triển format, quản lý thương hiệu, pháp lý truyền thông.",
+        "discipline": "Áp lực rất cao về kết quả nội dung, doanh thu, hình ảnh thương hiệu, rủi ro phát ngôn và quản trị đội ngũ."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "mc-su-kien",
+      "title": "MC sự kiện",
+      "short": "Dẫn hội nghị, lễ khai trương, tiệc doanh nghiệp, ra mắt sản phẩm, lễ trao giải, hội thảo và chương trình sân khấu.",
+      "subtitle": "Phù hợp người thích tương tác trực tiếp, sân khấu và môi trường đa dạng.",
+      "role": "Kết nối ban tổ chức, khách mời, khán giả và các phần nội dung trong sự kiện để chương trình diễn ra mạch lạc, đúng không khí và đúng mục tiêu.",
+      "responsibilities": [
+        "Đảm bảo chương trình diễn ra đúng kịch bản, đúng thời lượng và đúng tinh thần thương hiệu.",
+        "Giữ không khí sân khấu, dẫn dắt khán giả và hỗ trợ các phần chuyển cảnh.",
+        "Phối hợp với đạo diễn, âm thanh, ánh sáng, lễ tân, nghệ sĩ, khách mời và ban tổ chức."
+      ],
+      "tasks": [
+        "Nghiên cứu kịch bản, thông tin khách mời, thương hiệu và mục tiêu sự kiện.",
+        "Dẫn khai mạc, giới thiệu đại biểu, kết nối các tiết mục và điều phối tương tác.",
+        "Xử lý khoảng trống sân khấu, thay đổi lịch trình, lỗi kỹ thuật hoặc khách mời đến muộn.",
+        "Tổng kết chương trình và giữ hình ảnh chuyên nghiệp sau sự kiện."
+      ],
+      "skills": [
+        "Làm chủ sân khấu",
+        "Giọng nói truyền cảm",
+        "Ứng biến trực tiếp",
+        "Hiểu nghi thức sự kiện"
+      ],
+      "degree": [
+        "Không bắt buộc một ngành học duy nhất; có thể học báo chí, truyền thông, quan hệ công chúng, nghệ thuật, du lịch, ngoại ngữ hoặc các khóa đào tạo MC.",
+        "Kinh nghiệm thực chiến, video mẫu, tác phong và mạng lưới khách hàng thường quan trọng hơn bằng cấp."
+      ],
+      "day": [
+        "Trước chương trình đọc kịch bản, trao đổi với ban tổ chức, tập dượt và kiểm tra sân khấu.",
+        "Trong chương trình dẫn theo mạch nội dung, giữ năng lượng, xử lý phát sinh và phối hợp với ekip.",
+        "Sau chương trình nhận phản hồi, cập nhật video/hình ảnh và duy trì quan hệ với khách hàng."
+      ],
+      "next": "Muốn phát triển cần xây dựng phong cách riêng, dẫn được nhiều loại sự kiện và học thêm kịch bản, thương hiệu, nghi thức, tiếng Anh hoặc dẫn song ngữ."
+    },
+    {
+      "key": "mc-truyen-hinh",
+      "title": "MC truyền hình",
+      "short": "Dẫn bản tin, talkshow, gameshow, chương trình giải trí, giáo dục, thể thao hoặc chuyên đề truyền hình.",
+      "subtitle": "Đòi hỏi phát âm chuẩn, kiến thức nền tốt và khả năng làm việc với máy quay.",
+      "role": "Truyền tải nội dung chương trình qua hình ảnh và lời nói, giữ nhịp nội dung, kết nối khách mời và đảm bảo tính chuẩn xác khi lên sóng.",
+      "responsibilities": [
+        "Đảm bảo lời dẫn chính xác, phù hợp format và tiêu chuẩn phát sóng.",
+        "Phối hợp với biên tập viên, đạo diễn, quay phim, âm thanh, ánh sáng và khách mời.",
+        "Giữ hình ảnh, phát ngôn và thái độ phù hợp với tính chất chương trình."
+      ],
+      "tasks": [
+        "Nghiên cứu chủ đề, kịch bản, khách mời và câu hỏi phỏng vấn.",
+        "Dẫn trước máy quay, đọc máy nhắc chữ hoặc tương tác trực tiếp với khách mời.",
+        "Ghi hình lại khi cần, xử lý lỗi lời nói và điều chỉnh biểu cảm theo yêu cầu đạo diễn.",
+        "Tham gia họp nội dung, tổng duyệt và rút kinh nghiệm sau ghi hình/phát sóng."
+      ],
+      "skills": [
+        "Phát âm chuẩn",
+        "Làm việc với máy quay",
+        "Phỏng vấn",
+        "Kiến thức xã hội"
+      ],
+      "degree": [
+        "Ưu tiên báo chí, truyền thông, phát thanh truyền hình, ngôn ngữ, nghệ thuật, quan hệ công chúng hoặc ngành liên quan.",
+        "Giọng nói, khả năng biên tập, kiến thức nền và kinh nghiệm lên hình là lợi thế lớn."
+      ],
+      "day": [
+        "Trước ghi hình nghiên cứu chủ đề, đọc kịch bản và trao đổi với biên tập viên.",
+        "Trong ghi hình dẫn chương trình, phối hợp máy quay, tương tác khách mời và điều chỉnh theo đạo diễn.",
+        "Sau ghi hình xem lại lỗi, ghi chú phản hồi và chuẩn bị cho số tiếp theo."
+      ],
+      "next": "Có thể phát triển thành MC chính, biên tập viên dẫn, nhà sản xuất chương trình hoặc quản lý nội dung dẫn chương trình."
+    },
+    {
+      "key": "mc-livestream",
+      "title": "MC livestream",
+      "short": "Dẫn livestream bán hàng, ra mắt sản phẩm, giao lưu trực tuyến, sự kiện online hoặc nội dung tương tác thời gian thực.",
+      "subtitle": "Phù hợp người phản xạ nhanh, hiểu nền tảng số, biết giữ chân người xem và chuyển đổi hành động.",
+      "role": "Dẫn dắt nội dung trực tuyến, tương tác với người xem, giới thiệu sản phẩm/dịch vụ, xử lý bình luận và giữ nhịp phiên livestream.",
+      "responsibilities": [
+        "Giữ người xem ở lại bằng cách nói rõ, nhịp tốt, tương tác liên tục và xử lý bình luận nhanh.",
+        "Truyền tải đúng thông tin sản phẩm, khuyến mãi, chính sách và lời kêu gọi hành động.",
+        "Phối hợp với vận hành sàn, kỹ thuật, quản lý đơn hàng, nhãn hàng và đội nội dung."
+      ],
+      "tasks": [
+        "Chuẩn bị kịch bản livestream, điểm bán hàng, câu mở đầu, câu chuyển và lời chốt.",
+        "Giới thiệu sản phẩm, trả lời câu hỏi, xử lý phản đối và nhắc ưu đãi theo khung giờ.",
+        "Theo dõi bình luận, số người xem, đơn hàng, tương tác và nhịp chương trình.",
+        "Rút kinh nghiệm sau phiên dựa trên dữ liệu xem, giữ chân, nhấp mua và doanh thu."
+      ],
+      "skills": [
+        "Tương tác trực tuyến",
+        "Nói bán hàng",
+        "Hiểu nền tảng số",
+        "Phản xạ với bình luận"
+      ],
+      "degree": [
+        "Không bắt buộc bằng cấp chuyên ngành; phù hợp với người học truyền thông, marketing, thương mại điện tử, bán hàng, nghệ thuật hoặc ngoại ngữ.",
+        "Kinh nghiệm bán hàng, hiểu sản phẩm, giọng nói tốt và khả năng giữ năng lượng trong nhiều giờ là lợi thế lớn."
+      ],
+      "day": [
+        "Trước phiên kiểm tra sản phẩm, kịch bản, ưu đãi, thiết bị, ánh sáng và đường truyền.",
+        "Trong phiên dẫn nội dung, tương tác bình luận, giới thiệu sản phẩm và phối hợp vận hành.",
+        "Sau phiên xem lại số liệu, nhận phản hồi, cải thiện lời dẫn và kịch bản bán hàng."
+      ],
+      "next": "Có thể phát triển thành MC livestream cấp cao, host thương mại điện tử, trưởng nhóm host, quản lý nội dung livestream hoặc chuyển sang livestream bán hàng chuyên nghiệp."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Giọng nói và phát âm",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Ứng biến sân khấu",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Biên tập lời dẫn",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Tư duy khán giả",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý hình ảnh cá nhân",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ nghề nghiệp",
+      "items": [
+        {
+          "text": "Máy nhắc chữ",
+          "url": ""
+        },
+        {
+          "text": "Micro không dây",
+          "url": ""
+        },
+        {
+          "text": "Tai nghe kiểm âm",
+          "url": ""
+        },
+        {
+          "text": "Bảng kịch bản chương trình",
+          "url": ""
+        },
+        {
+          "text": "Canva",
+          "url": ""
+        },
+        {
+          "text": "Google Docs",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Nền tảng và môi trường làm việc",
+      "items": [
+        {
+          "text": "YouTube",
+          "url": ""
+        },
+        {
+          "text": "TikTok",
+          "url": ""
+        },
+        {
+          "text": "Facebook",
+          "url": ""
+        },
+        {
+          "text": "Shopee Live",
+          "url": ""
+        },
+        {
+          "text": "Trường quay",
+          "url": ""
+        },
+        {
+          "text": "Sân khấu sự kiện",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh giao tiếp hoặc dẫn song ngữ",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng phỏng vấn",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng bán hàng trực tiếp",
+          "url": ""
+        },
+        {
+          "text": "Hiểu sản xuất chương trình",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết nháp kịch bản dẫn",
+      "Cao",
+      "AI có thể hỗ trợ tạo cấu trúc chương trình, câu chuyển, lời giới thiệu, câu hỏi phỏng vấn và phiên bản lời dẫn theo nhiều phong cách."
+    ],
+    [
+      "Đọc lời dẫn đơn giản bằng giọng tổng hợp",
+      "Trung bình – cao",
+      "Giọng nói nhân tạo và người dẫn ảo có thể thay thế một số nội dung lặp lại, bản tin đơn giản hoặc video tự động."
+    ],
+    [
+      "Phân tích dữ liệu livestream",
+      "Trung bình",
+      "AI có thể hỗ trợ phân tích giữ chân người xem, bình luận, thời điểm rớt người xem và đề xuất cách cải thiện kịch bản."
+    ],
+    [
+      "Làm chủ sân khấu, tương tác cảm xúc và xử lý khủng hoảng trực tiếp",
+      "Thấp – trung bình",
+      "Phản xạ người thật, cảm xúc, uy tín cá nhân, khả năng đọc không khí và xử lý tình huống nhạy cảm vẫn khó thay thế."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng AI để chuẩn bị kịch bản, nghiên cứu chủ đề, luyện câu hỏi và tạo nhiều phương án lời dẫn, nhưng phải tự kiểm duyệt nội dung.",
+      "Phát triển phong cách cá nhân, cảm xúc thật, khả năng tương tác trực tiếp và bản lĩnh sân khấu để khác biệt với giọng đọc tự động.",
+      "Học kỹ năng nội dung số, livestream, phân tích dữ liệu người xem và tối ưu tương tác.",
+      "Nâng cấp từ người đọc lời dẫn sang người thiết kế trải nghiệm chương trình, phỏng vấn, điều tiết thảo luận và quản lý nội dung.",
+      "Rèn kiến thức pháp lý cơ bản về quảng cáo, bản quyền, phát ngôn, hình ảnh cá nhân và nội dung nhạy cảm."
+    ]
+  },
+  "forecast": [
+    [
+      "Livestream tiếp tục chuyên nghiệp hóa",
+      "Livestream bán hàng không còn chỉ dựa vào vài cá nhân nổi bật mà chuyển dần sang đội ngũ host, kịch bản, dữ liệu, quy chuẩn pháp lý và quản trị thương hiệu."
+    ],
+    [
+      "MC đa nền tảng có lợi thế hơn MC chỉ dẫn sự kiện truyền thống",
+      "Người biết dẫn sân khấu, lên hình, quay video ngắn, livestream và làm nội dung cá nhân sẽ có nhiều nguồn thu hơn."
+    ],
+    [
+      "AI làm tăng yêu cầu về bản sắc cá nhân",
+      "Khi kịch bản và giọng đọc cơ bản dễ được hỗ trợ bởi công nghệ, MC cần nổi bật bằng tư duy, cảm xúc, phong cách, độ tin cậy và khả năng ứng biến thật."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Tổ chức sự kiện",
+      "url": "/nghe-nghiep/to-chuc-su-kien",
+      "desc": "Phù hợp MC muốn mở rộng sang thiết kế chương trình, điều phối sân khấu, làm việc với khách hàng, nhà cung cấp và ekip sản xuất."
+    },
+    {
+      "title": "Livestream bán hàng",
+      "url": "/nghe-nghiep/livestream-ban-hang",
+      "desc": "Phù hợp người có khả năng nói cuốn hút, hiểu sản phẩm, phản xạ nhanh với bình luận và muốn tăng thu nhập qua thương mại điện tử."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Trung tâm lớn về truyền thông, giải trí, sự kiện, thương mại điện tử, livestream, agency, nhãn hàng và sản xuất nội dung; nhu cầu MC sự kiện, MC livestream và người dẫn nội dung số rất mạnh."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Mạnh về truyền hình, báo chí, cơ quan, hội nghị, sự kiện doanh nghiệp, giáo dục, văn hóa và chương trình chính luận – chuyên đề."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Sau sáp nhập với Quảng Nam, khu vực Đà Nẵng mới có lợi thế du lịch, hội nghị, sự kiện, lễ hội, khách sạn và truyền thông địa phương."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Trung bình – cao",
+      "Khu vực Nha Trang – Cam Ranh có nhu cầu MC cho du lịch, khách sạn, sự kiện biển, giải trí, lễ hội và thương hiệu dịch vụ."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Có nhu cầu từ sự kiện doanh nghiệp, khu công nghiệp, bất động sản, cảng biển, du lịch và truyền thông địa phương."
+    ],
+    [
+      "Cần Thơ",
+      "Trung bình – cao",
+      "Là trung tâm vùng Đồng bằng sông Cửu Long, có nhu cầu MC cho sự kiện địa phương, giáo dục, thương mại, du lịch, hội chợ và livestream bán hàng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực lớn nhất là xuất hiện trực tiếp trước khán giả, máy quay hoặc người xem livestream, nơi sai sót dễ bị ghi lại và lan truyền.",
+        "Lịch làm việc thường phụ thuộc sự kiện, cuối tuần, buổi tối, lễ Tết, mùa cưới, mùa hội nghị hoặc chiến dịch bán hàng.",
+        "MC phải giữ năng lượng, nụ cười, giọng nói và sự tỉnh táo ngay cả khi chương trình kéo dài, kịch bản thay đổi hoặc khách hàng gây áp lực."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Giai đoạn mới vào nghề thường phải nhận nhiều show nhỏ, giờ giấc không đều và di chuyển nhiều.",
+        "MC sự kiện thường bận vào cuối tuần hoặc buổi tối; MC truyền hình có lịch ghi hình theo ekip; MC livestream có thể phải lên sóng nhiều giờ liên tục.",
+        "Khi có thương hiệu cá nhân và khách hàng ổn định, người làm nghề có thể chọn chương trình phù hợp hơn nhưng trách nhiệm hình ảnh cũng cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Dùng giọng liên tục dễ gây khàn tiếng, viêm họng, mệt thanh quản nếu không luyện hơi và chăm sóc giọng.",
+        "Trang điểm, ánh sáng sân khấu, đứng lâu, di chuyển nhiều và lịch thất thường có thể ảnh hưởng sức khỏe.",
+        "Áp lực hình ảnh, nhận xét công chúng và cạnh tranh có thể gây căng thẳng tinh thần nếu không quản lý cảm xúc tốt."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "MC không chỉ là người nói hay; người giỏi phải biết đọc không khí, hiểu mục tiêu chương trình và bảo vệ thông điệp của khách hàng.",
+        "Thu nhập có thể rất cao nhưng không đều nếu thiếu thương hiệu cá nhân, mạng lưới khách hàng và năng lực chuyên môn rõ.",
+        "Ngoại hình có thể giúp mở cửa, nhưng giọng nói, kiến thức, tác phong, đạo đức nghề và khả năng xử lý sự cố mới giữ người làm nghề đi lâu."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung ngoại hình mà không luyện giọng, phát âm, hơi thở và kiến thức nền.",
+    "Đọc kịch bản máy móc, không hiểu mục tiêu chương trình, thương hiệu và khán giả.",
+    "Ứng biến quá đà, đùa sai ngữ cảnh hoặc phát ngôn rủi ro trên sân khấu/livestream.",
+    "Không chuẩn bị trước thông tin khách mời, sản phẩm, nghi thức, tên riêng và thứ tự chương trình.",
+    "Không xây dựng video mẫu, hồ sơ cá nhân, hình ảnh chuyên nghiệp và mạng lưới khách hàng.",
+    "Không chăm sóc giọng nói, sức khỏe và tinh thần trong lịch làm việc dày."
+  ],
+  "faq": [
+    [
+      "Nghề MC có cần bằng đại học không?",
+      "Không bắt buộc một bằng cấp duy nhất. Tuy nhiên, nền tảng báo chí, truyền thông, ngoại ngữ, nghệ thuật, quan hệ công chúng hoặc du lịch có lợi thế. Quan trọng nhất là giọng nói, tư duy, kỹ năng sân khấu, kinh nghiệm thực tế và uy tín cá nhân."
+    ],
+    [
+      "Người hướng nội có làm MC được không?",
+      "Có thể, nếu người đó luyện được khả năng biểu đạt trước đám đông, chuẩn bị kỹ và kiểm soát năng lượng. Tuy nhiên, nghề này đòi hỏi xuất hiện nhiều, giao tiếp liên tục và chịu áp lực công chúng nên người hướng nội cần rèn sức bền xã hội."
+    ],
+    [
+      "MC sự kiện, MC truyền hình và MC livestream khác nhau thế nào?",
+      "MC sự kiện tập trung sân khấu trực tiếp và không khí chương trình. MC truyền hình cần chuẩn phát âm, làm việc với máy quay và nội dung phát sóng. MC livestream cần tương tác thời gian thực, giữ chân người xem và phản xạ với bình luận hoặc dữ liệu bán hàng."
+    ],
+    [
+      "Mất bao lâu để trở thành MC chuyên nghiệp?",
+      "Thông thường cần 2–5 năm thực chiến để hình thành phong cách, có khách hàng ổn định và xử lý tốt nhiều loại chương trình. Với MC chính hoặc quản lý nội dung, thời gian có thể dài hơn tùy năng lực và mạng lưới."
+    ],
+    [
+      "AI có làm nghề MC mất việc không?",
+      "AI sẽ hỗ trợ mạnh việc viết kịch bản, giọng đọc tự động và nội dung đơn giản. Nhưng MC có bản sắc, cảm xúc thật, kiến thức, tương tác trực tiếp và khả năng xử lý khủng hoảng vẫn rất khó thay thế."
+    ],
+    [
+      "Người mới nên bắt đầu từ đâu?",
+      "Nên bắt đầu bằng luyện phát âm, hơi thở, đọc kịch bản, quay video mẫu, nhận các chương trình nhỏ, học nghi thức sự kiện, xây dựng hồ sơ cá nhân và xin phản hồi từ người có kinh nghiệm."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Báo chí và Tuyên truyền",
+      "strength": "Phù hợp người muốn phát triển nền tảng báo chí, truyền thông, phát thanh, truyền hình, dẫn chương trình và tư duy nội dung.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sân khấu – Điện ảnh Hà Nội",
+      "strength": "Mạnh về biểu diễn, sân khấu, điện ảnh, truyền hình và kỹ năng xuất hiện trước công chúng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sân khấu – Điện ảnh TP.HCM",
+      "strength": "Phù hợp người muốn theo nghệ thuật biểu diễn, sân khấu, truyền hình và môi trường giải trí phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Xã hội và Nhân văn TP.HCM",
+      "strength": "Có nền tảng tốt về báo chí, truyền thông, ngôn ngữ, văn hóa và giao tiếp xã hội.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Văn Lang",
+      "strength": "Phù hợp với các hướng truyền thông, quan hệ công chúng, nghệ thuật, sự kiện và nội dung sáng tạo.",
+      "url": ""
+    }
+  ],
+  "conclusion": "MC – Dẫn chương trình là nghề hấp dẫn, nhiều cơ hội trong sự kiện, truyền hình, giải trí, nội dung số và livestream bán hàng, nhưng cũng có cạnh tranh cao và thu nhập không đều ở giai đoạn đầu. Người thành công không chỉ nói hay mà còn biết chuẩn bị nội dung, làm chủ sân khấu, hiểu khán giả, giữ hình ảnh, xử lý tình huống và phát triển thương hiệu cá nhân. Trong tương lai, AI sẽ hỗ trợ nhiều phần việc kịch bản và giọng đọc, nhưng MC có cảm xúc thật, tư duy nội dung, khả năng tương tác và bản lĩnh trực tiếp vẫn giữ giá trị rất lớn."
+}

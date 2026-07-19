@@ -1,0 +1,655 @@
+{
+  "context": {
+    "field": "Nông nghiệp – Thực phẩm – Môi trường",
+    "fieldUrl": "/linh-vuc/nong-nghiep-thuc-pham-moi-truong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Thủy sản",
+  "lead": "Nghề thủy sản phù hợp với người thích sinh học ứng dụng, môi trường nước, vật nuôi thủy sản và sản xuất thực tế. Đây là ngành quan trọng của Việt Nam, đặc biệt ở Đồng bằng sông Cửu Long, với nhu cầu nhân lực trong nuôi tôm, cá tra, giống thủy sản, thức ăn, thuốc thú y thủy sản, quản lý vùng nuôi, kiểm soát môi trường và chuỗi cung ứng nguyên liệu cho chế biến xuất khẩu. Để đi xa, người làm thủy sản cần vượt khỏi vai trò chăm sóc ao nuôi đơn thuần, phát triển năng lực quản lý kỹ thuật, phòng bệnh, dữ liệu ao nuôi, an toàn sinh học, tiêu chuẩn vùng nuôi, truy xuất nguồn gốc và vận hành quy mô lớn.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích sinh học và vật nuôi",
+        "ci-good"
+      ],
+      [
+        "Chịu được môi trường ao trại",
+        "ci-good"
+      ],
+      [
+        "Quan sát kỹ",
+        "ci-good"
+      ],
+      [
+        "Làm việc theo mùa vụ",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại đi vùng nuôi",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình"
+      ],
+      [
+        "Tư duy sinh học – môi trường",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp với nông hộ và đội trại",
+        "Cao"
+      ],
+      [
+        "Phân tích số liệu ao nuôi",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Quan sát tốt các dấu hiệu sức khỏe vật nuôi, màu nước, đáy ao, thức ăn và hành vi bất thường.",
+      "Hiểu môi trường nước, dịch bệnh, dinh dưỡng, an toàn sinh học và quy trình nuôi theo từng đối tượng.",
+      "Chịu được điều kiện làm việc ngoài trời, di chuyển vùng nuôi, trực ca và áp lực mùa vụ.",
+      "Biết ghi chép, phân tích dữ liệu ao nuôi và đưa ra quyết định kỹ thuật dựa trên bằng chứng thay vì cảm tính."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Thủy sản"
+    ],
+    [
+      "Tên quốc tế",
+      "Aquaculture / Fisheries"
+    ],
+    [
+      "Lĩnh vực",
+      "Nông nghiệp – thực phẩm – môi trường"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sinh học ứng dụng, sản xuất, môi trường nước, vận hành vùng nuôi"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Ao nuôi, trại giống, vùng nuôi, nhà máy chế biến, phòng kỹ thuật, phòng kiểm nghiệm"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Nông hộ, chủ trại, hợp tác xã, doanh nghiệp chế biến, nhà cung cấp giống, thức ăn, thuốc thú y thủy sản, phòng kiểm nghiệm, cán bộ thủy sản địa phương, đơn vị chứng nhận vùng nuôi"
+    ]
+  ],
+  "path": [
+    {
+      "key": "aquaculture-technician",
+      "title": "Kỹ thuật viên thủy sản",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề thủy sản, thường hỗ trợ chăm sóc ao nuôi, kiểm tra môi trường nước, cho ăn, theo dõi sức khỏe vật nuôi và ghi chép số liệu sản xuất.",
+      "insight": "Đây là giai đoạn xây nền thực tế. Người mới cần học cách quan sát ao nuôi, đo chỉ tiêu nước, nhận biết dấu hiệu bệnh và tuân thủ quy trình hơn là chỉ làm việc theo kinh nghiệm truyền miệng.",
+      "tasks": [
+        "Theo dõi chất lượng nước, màu nước và tình trạng ao nuôi",
+        "Hỗ trợ cho ăn, kiểm tra sàng ăn và điều chỉnh lượng thức ăn",
+        "Ghi chép số liệu tăng trưởng, tỷ lệ sống, thời tiết và dấu hiệu bất thường",
+        "Hỗ trợ xử lý ao, lấy mẫu, vệ sinh thiết bị và thực hiện an toàn sinh học"
+      ],
+      "skills": [
+        "Đo chỉ tiêu môi trường nước",
+        "Quan sát sức khỏe vật nuôi",
+        "Ghi chép số liệu ao nuôi",
+        "Tuân thủ quy trình kỹ thuật"
+      ],
+      "next": [
+        "Nắm chắc các chỉ tiêu nước cơ bản như pH, oxy hòa tan, độ kiềm, độ mặn, nhiệt độ và khí độc",
+        "Hiểu quy trình nuôi của ít nhất một đối tượng chính như tôm, cá tra, cá rô phi hoặc nhuyễn thể",
+        "Biết nhận diện sớm dấu hiệu stress, bệnh và bất thường trong ao nuôi",
+        "Rèn kỹ năng báo cáo rõ ràng cho kỹ sư hoặc quản lý vùng nuôi"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Đọc hiểu hướng dẫn kỹ thuật, nhãn sản phẩm, biểu mẫu ghi chép và thuật ngữ thủy sản cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Ghi chép chuẩn, sử dụng thiết bị đo nước, tuân thủ an toàn sinh học, biết phần mềm hoặc biểu mẫu quản lý trại.",
+        "discipline": "Yêu cầu cao về đúng quy trình, vệ sinh, ghi chép, truy xuất nguồn gốc và tuân thủ tiêu chuẩn vùng nuôi."
+      }
+    },
+    {
+      "key": "aquaculture-engineer",
+      "title": "Kỹ sư thủy sản",
+      "income": "15–28 triệu/tháng",
+      "desc": "Vị trí kỹ thuật chính tại trại nuôi, vùng nuôi hoặc doanh nghiệp thủy sản, chịu trách nhiệm theo dõi quy trình nuôi, môi trường, dinh dưỡng, phòng bệnh và hiệu quả sản xuất.",
+      "insight": "Đây là bước chuyển từ làm theo hướng dẫn sang ra quyết định kỹ thuật. Kỹ sư thủy sản cần hiểu mối quan hệ giữa môi trường, con giống, thức ăn, bệnh, chi phí và năng suất.",
+      "tasks": [
+        "Lập và theo dõi kế hoạch nuôi theo từng giai đoạn",
+        "Phân tích chỉ tiêu nước, tăng trưởng, lượng ăn và tỷ lệ sống",
+        "Tư vấn xử lý môi trường, phòng bệnh và điều chỉnh quy trình",
+        "Phối hợp với đội trại, nông hộ, phòng xét nghiệm và nhà cung cấp kỹ thuật"
+      ],
+      "skills": [
+        "Sinh lý và bệnh học thủy sản",
+        "Quản lý môi trường nước",
+        "Dinh dưỡng và thức ăn thủy sản",
+        "Phân tích dữ liệu sản xuất"
+      ],
+      "next": [
+        "Có năng lực chẩn đoán vấn đề kỹ thuật dựa trên dữ liệu và quan sát thực tế",
+        "Hiểu chi phí thức ăn, thuốc, con giống, điện nước và tỷ lệ chuyển đổi thức ăn",
+        "Biết xây dựng quy trình phòng bệnh, an toàn sinh học và xử lý sự cố",
+        "Rèn kỹ năng đào tạo kỹ thuật viên và làm việc với nông hộ hoặc đội trại"
+      ],
+      "fdi": {
+        "salary": "22–40 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, tiêu chuẩn nuôi, báo cáo chất lượng và có thể trao đổi công việc cơ bản bằng tiếng Anh.",
+        "skills": "Quản lý ao nuôi bằng dữ liệu, phòng bệnh, kiểm soát thức ăn, an toàn sinh học, truy xuất nguồn gốc.",
+        "discipline": "Yêu cầu báo cáo chuẩn, tuân thủ quy trình, kiểm soát rủi ro dịch bệnh và tiêu chuẩn chất lượng nghiêm ngặt hơn."
+      }
+    },
+    {
+      "key": "senior-aquaculture-engineer",
+      "title": "Kỹ sư thủy sản cấp cao",
+      "income": "25–45 triệu/tháng",
+      "desc": "Phụ trách kỹ thuật cho nhiều ao, nhiều trại hoặc nhóm nông hộ liên kết; chịu trách nhiệm sâu hơn về năng suất, tỷ lệ sống, chi phí, dịch bệnh và cải tiến quy trình.",
+      "insight": "Ở cấp này, kỹ sư không chỉ xử lý vấn đề từng ao mà phải nhìn toàn bộ hệ thống sản xuất. Người giỏi biết cân bằng năng suất, rủi ro sinh học, chi phí và yêu cầu chất lượng đầu ra.",
+      "tasks": [
+        "Giám sát kỹ thuật nhiều ao hoặc nhiều cụm nuôi",
+        "Phân tích nguyên nhân hao hụt, chậm lớn, bệnh và biến động môi trường",
+        "Cải tiến quy trình cho ăn, thay nước, xử lý đáy ao và phòng bệnh",
+        "Đào tạo kỹ thuật viên, nông hộ hoặc đội vận hành vùng nuôi"
+      ],
+      "skills": [
+        "Phân tích nguyên nhân kỹ thuật",
+        "Quản lý rủi ro dịch bệnh",
+        "Tối ưu chi phí nuôi",
+        "Đào tạo và giám sát đội kỹ thuật"
+      ],
+      "next": [
+        "Biết lập kế hoạch sản xuất theo mùa vụ, vùng nuôi và mục tiêu sản lượng",
+        "Có năng lực chuẩn hóa quy trình kỹ thuật cho nhiều điểm nuôi",
+        "Hiểu tiêu chuẩn chứng nhận, truy xuất nguồn gốc và yêu cầu nhà máy chế biến",
+        "Rèn kỹ năng quản lý đội nhóm, ngân sách kỹ thuật và phối hợp liên phòng ban"
+      ],
+      "fdi": {
+        "salary": "35–65 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để đọc báo cáo kỹ thuật, tiêu chuẩn quốc tế, trao đổi với chuyên gia và khách hàng nội bộ.",
+        "skills": "Quản lý sản xuất bằng dữ liệu, tiêu chuẩn vùng nuôi, an toàn sinh học, đánh giá rủi ro, đào tạo đội kỹ thuật.",
+        "discipline": "Áp lực cao về năng suất, tỷ lệ sống, chất lượng nguyên liệu, kiểm soát dịch bệnh và tuân thủ chứng nhận."
+      }
+    },
+    {
+      "key": "farming-area-manager",
+      "title": "Quản lý vùng nuôi",
+      "income": "35–80 triệu/tháng",
+      "desc": "Vị trí quản lý chịu trách nhiệm nhiều ao, nhiều trại hoặc vùng liên kết nuôi; kết nối kỹ thuật, sản xuất, thu mua, tiêu chuẩn, môi trường, nhân sự và hiệu quả kinh tế vùng nuôi.",
+      "insight": "Đây là bước ngoặt từ chuyên môn kỹ thuật sang quản lý sản xuất. Quản lý vùng nuôi cần hiểu con người, nông hộ, dữ liệu, chi phí, tiêu chuẩn, rủi ro môi trường và kế hoạch nguyên liệu cho nhà máy.",
+      "tasks": [
+        "Lập kế hoạch sản xuất và sản lượng vùng nuôi",
+        "Quản lý đội kỹ thuật, kỹ thuật viên và đối tác nuôi liên kết",
+        "Kiểm soát chất lượng nguyên liệu, truy xuất nguồn gốc và tiêu chuẩn vùng nuôi",
+        "Theo dõi chi phí, năng suất, tỷ lệ sống, rủi ro dịch bệnh và môi trường"
+      ],
+      "skills": [
+        "Quản lý vùng nuôi",
+        "Lãnh đạo đội kỹ thuật",
+        "Kiểm soát chi phí sản xuất",
+        "Tiêu chuẩn và truy xuất nguồn gốc"
+      ],
+      "next": [
+        "Có năng lực quản lý ngân sách, sản lượng và hiệu quả vùng nuôi",
+        "Biết phối hợp với nhà máy chế biến, thu mua, chất lượng, môi trường và kinh doanh",
+        "Hiểu các tiêu chuẩn nuôi bền vững và yêu cầu thị trường xuất khẩu",
+        "Phát triển tư duy vận hành chuỗi giá trị thủy sản thay vì chỉ quản lý kỹ thuật ao nuôi"
+      ],
+      "fdi": {
+        "salary": "60–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, viết báo cáo, làm việc với chuyên gia, đơn vị chứng nhận và khách hàng quốc tế khi cần.",
+        "skills": "Quản lý vùng nuôi quy mô lớn, quản trị dữ liệu sản xuất, tiêu chuẩn quốc tế, an toàn sinh học, quản lý nhân sự và ngân sách.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm về sản lượng, chất lượng, truy xuất nguồn gốc, rủi ro môi trường và hiệu quả kinh tế."
+      }
+    },
+    {
+      "key": "aquaculture-operations-director",
+      "title": "Giám đốc vận hành thủy sản",
+      "income": "70–200+ triệu/tháng",
+      "desc": "Cấp quản lý cao, chịu trách nhiệm toàn diện về vận hành vùng nuôi, sản xuất nguyên liệu, tiêu chuẩn chất lượng, chi phí, nhân sự, rủi ro dịch bệnh, môi trường và phối hợp chuỗi chế biến – xuất khẩu.",
+      "insight": "Ở cấp giám đốc vận hành, kiến thức kỹ thuật là nền tảng nhưng chưa đủ. Điều quan trọng hơn là quản trị hệ thống, dữ liệu, tài chính sản xuất, tiêu chuẩn quốc tế, phát triển vùng nuôi bền vững và ra quyết định trong bối cảnh biến đổi khí hậu, thị trường và dịch bệnh.",
+      "tasks": [
+        "Xây dựng chiến lược vận hành vùng nuôi và sản xuất nguyên liệu",
+        "Quản lý ngân sách, sản lượng, năng suất, chất lượng và rủi ro toàn hệ thống",
+        "Làm việc với ban lãnh đạo, nhà máy, đối tác nuôi, đơn vị chứng nhận và khách hàng lớn",
+        "Thúc đẩy số hóa vùng nuôi, tiêu chuẩn bền vững, an toàn sinh học và hiệu quả chuỗi cung ứng"
+      ],
+      "skills": [
+        "Chiến lược vận hành thủy sản",
+        "Quản trị sản xuất quy mô lớn",
+        "Tài chính sản xuất và kiểm soát chi phí",
+        "Lãnh đạo cấp cao"
+      ],
+      "next": [
+        "Mở rộng sang giám đốc chuỗi cung ứng thủy sản",
+        "Điều hành doanh nghiệp nuôi trồng hoặc chế biến thủy sản",
+        "Tư vấn phát triển vùng nuôi và tiêu chuẩn bền vững",
+        "Tham gia đầu tư nông nghiệp công nghệ cao hoặc kinh tế biển"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô doanh nghiệp và vùng nuôi",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, khách hàng quốc tế, đơn vị chứng nhận và chuyên gia nước ngoài.",
+        "skills": "Quản trị vận hành, chiến lược vùng nuôi, quản lý rủi ro, tiêu chuẩn bền vững, dữ liệu sản xuất, lãnh đạo đa bộ phận.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, kiểm soát rủi ro, trách nhiệm môi trường, chất lượng và hiệu quả tài chính lớn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-nuoi-trong-thuy-san",
+      "title": "Kỹ sư nuôi trồng thủy sản",
+      "short": "Quản lý kỹ thuật nuôi, môi trường nước, dinh dưỡng, phòng bệnh và hiệu quả sản xuất ao nuôi.",
+      "subtitle": "Vai trò kỹ thuật cốt lõi trong trại nuôi, doanh nghiệp thủy sản và vùng nuôi liên kết.",
+      "role": "Theo dõi và tối ưu quy trình nuôi để đảm bảo vật nuôi phát triển tốt, giảm rủi ro bệnh, kiểm soát chi phí và đạt yêu cầu chất lượng nguyên liệu.",
+      "responsibilities": [
+        "Đảm bảo quy trình nuôi đúng kỹ thuật và phù hợp điều kiện thực tế vùng nuôi.",
+        "Theo dõi môi trường, sức khỏe vật nuôi, thức ăn, tăng trưởng và tỷ lệ sống.",
+        "Phối hợp với kỹ thuật viên, chủ trại, phòng xét nghiệm, thu mua và nhà máy chế biến."
+      ],
+      "tasks": [
+        "Lập kế hoạch thả giống, cho ăn, kiểm tra tăng trưởng và thu hoạch.",
+        "Phân tích chỉ tiêu nước và đề xuất biện pháp xử lý.",
+        "Theo dõi dấu hiệu bệnh, lấy mẫu và phối hợp xét nghiệm khi cần.",
+        "Tổng hợp báo cáo kỹ thuật, chi phí, năng suất và rủi ro ao nuôi."
+      ],
+      "skills": [
+        "Nuôi trồng thủy sản",
+        "Quản lý môi trường nước",
+        "Phòng bệnh thủy sản",
+        "Phân tích dữ liệu ao nuôi"
+      ],
+      "degree": [
+        "Đại học ngành nuôi trồng thủy sản, bệnh học thủy sản, quản lý tài nguyên thủy sản, công nghệ sinh học thủy sản hoặc ngành gần.",
+        "Có thể bắt đầu từ kỹ thuật viên nếu học cao đẳng, trung cấp hoặc có kinh nghiệm trại nuôi thực tế."
+      ],
+      "day": [
+        "Sáng kiểm tra ao, thiết bị, chỉ tiêu nước, sàng ăn và tình trạng vật nuôi.",
+        "Trong ngày theo dõi lượng ăn, môi trường, ghi chép số liệu và xử lý vấn đề phát sinh.",
+        "Chiều tổng hợp dữ liệu, trao đổi với đội trại và chuẩn bị kế hoạch kỹ thuật ngày tiếp theo."
+      ],
+      "next": "Muốn lên kỹ sư cấp cao cần giỏi phân tích nguyên nhân kỹ thuật, quản lý chi phí nuôi, kiểm soát bệnh và đào tạo đội kỹ thuật."
+    },
+    {
+      "key": "ky-thuat-vien-thuy-san",
+      "title": "Kỹ thuật viên thủy sản",
+      "short": "Hỗ trợ chăm sóc ao nuôi, đo nước, cho ăn, ghi chép số liệu và thực hiện quy trình kỹ thuật hằng ngày.",
+      "subtitle": "Phù hợp người mới vào nghề, thích làm thực tế tại ao trại và học từ hiện trường.",
+      "role": "Thực hiện các công việc kỹ thuật cơ bản tại trại nuôi hoặc vùng nuôi theo hướng dẫn của kỹ sư và quản lý.",
+      "responsibilities": [
+        "Đảm bảo công việc hằng ngày ở ao nuôi được thực hiện đúng quy trình.",
+        "Ghi nhận đầy đủ số liệu môi trường, lượng ăn, thời tiết và tình trạng vật nuôi.",
+        "Báo cáo sớm các dấu hiệu bất thường để kỹ sư xử lý kịp thời."
+      ],
+      "tasks": [
+        "Đo pH, độ mặn, nhiệt độ, oxy hòa tan và các chỉ tiêu cơ bản.",
+        "Cho ăn, kiểm tra sàng ăn và quan sát hoạt động của vật nuôi.",
+        "Vệ sinh thiết bị, kiểm tra quạt nước, máy bơm, ao lắng và hệ thống cấp thoát nước.",
+        "Ghi nhật ký ao nuôi và hỗ trợ lấy mẫu khi cần."
+      ],
+      "skills": [
+        "Thao tác ao trại",
+        "Đo nước cơ bản",
+        "Quan sát thực tế",
+        "Kỷ luật và cẩn thận"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học thủy sản, nông nghiệp, sinh học ứng dụng hoặc môi trường.",
+        "Có thể học nghề từ thực tế nếu chịu khó, kỷ luật và được đào tạo quy trình bài bản."
+      ],
+      "day": [
+        "Sáng đo nước, kiểm tra ao và chuẩn bị cho ăn.",
+        "Trong ngày theo dõi sàng ăn, thiết bị, thời tiết và dấu hiệu bất thường.",
+        "Cuối ngày ghi chép số liệu, vệ sinh khu vực và báo cáo kỹ sư phụ trách."
+      ],
+      "next": "Muốn lên kỹ sư thủy sản cần học thêm sinh học thủy sản, bệnh, môi trường nước, dinh dưỡng, dữ liệu sản xuất và quy trình nuôi đầy đủ."
+    },
+    {
+      "key": "quan-ly-vung-nuoi",
+      "title": "Quản lý vùng nuôi",
+      "short": "Quản lý nhiều ao, nhiều trại hoặc vùng liên kết nuôi, kiểm soát kỹ thuật, sản lượng, chất lượng và truy xuất nguồn gốc.",
+      "subtitle": "Vai trò quản lý quan trọng trong doanh nghiệp nuôi trồng và chế biến thủy sản xuất khẩu.",
+      "role": "Điều hành hoạt động vùng nuôi để đảm bảo sản lượng, chất lượng nguyên liệu, tiêu chuẩn kỹ thuật, chi phí và yêu cầu bền vững.",
+      "responsibilities": [
+        "Đảm bảo vùng nuôi vận hành ổn định, có sản lượng và chất lượng phù hợp kế hoạch.",
+        "Quản lý đội kỹ thuật, kỹ thuật viên, nông hộ liên kết và các điểm nuôi.",
+        "Kiểm soát hồ sơ vùng nuôi, truy xuất nguồn gốc, an toàn sinh học và rủi ro môi trường."
+      ],
+      "tasks": [
+        "Lập kế hoạch sản xuất, thả giống, thu hoạch và cung ứng nguyên liệu.",
+        "Theo dõi năng suất, tỷ lệ sống, chi phí, dịch bệnh và chất lượng nước toàn vùng.",
+        "Tổ chức đào tạo kỹ thuật, kiểm tra tuân thủ và cải tiến quy trình nuôi.",
+        "Làm việc với nhà máy, thu mua, phòng chất lượng, đơn vị chứng nhận và chính quyền địa phương khi cần."
+      ],
+      "skills": [
+        "Quản lý sản xuất thủy sản",
+        "Lãnh đạo đội kỹ thuật",
+        "Kiểm soát chất lượng và truy xuất nguồn gốc",
+        "Quản lý chi phí vùng nuôi"
+      ],
+      "degree": [
+        "Đại học thủy sản, nông nghiệp, môi trường, quản lý tài nguyên hoặc ngành liên quan.",
+        "Ưu tiên người có nhiều năm kinh nghiệm thực tế ở trại nuôi, vùng nuôi hoặc chuỗi liên kết."
+      ],
+      "day": [
+        "Sáng rà soát báo cáo vùng nuôi, rủi ro kỹ thuật và kế hoạch kiểm tra trong ngày.",
+        "Trong ngày đi vùng nuôi, làm việc với đội kỹ thuật, nông hộ và các bộ phận liên quan.",
+        "Cuối ngày tổng hợp số liệu, cập nhật rủi ro, sản lượng và kế hoạch xử lý."
+      ],
+      "next": "Có thể phát triển lên giám đốc vận hành thủy sản nếu có năng lực quản trị sản xuất, ngân sách, nhân sự, tiêu chuẩn và chuỗi cung ứng nguyên liệu."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Quản lý môi trường nước",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Kỹ thuật nuôi trồng thủy sản",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Phòng bệnh và an toàn sinh học",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu ao nuôi",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý vùng nuôi và đội kỹ thuật",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Thiết bị và công cụ",
+      "items": [
+        {
+          "text": "Máy đo pH",
+          "url": ""
+        },
+        {
+          "text": "Máy đo oxy hòa tan",
+          "url": ""
+        },
+        {
+          "text": "Khúc xạ kế đo độ mặn",
+          "url": ""
+        },
+        {
+          "text": "Bộ kiểm tra nhanh chỉ tiêu nước",
+          "url": ""
+        },
+        {
+          "text": "Kính hiển vi cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Excel hoặc bảng tính quản lý ao nuôi",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Tiêu chuẩn và chứng nhận",
+      "items": [
+        {
+          "text": "VietGAP thủy sản",
+          "url": ""
+        },
+        {
+          "text": "ASC",
+          "url": ""
+        },
+        {
+          "text": "BAP",
+          "url": ""
+        },
+        {
+          "text": "HACCP",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành thủy sản",
+          "url": ""
+        },
+        {
+          "text": "Cảm biến ao nuôi và ghi dữ liệu tự động",
+          "url": ""
+        },
+        {
+          "text": "Truy xuất nguồn gốc",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Ghi chép và tổng hợp dữ liệu ao nuôi",
+      "Trung bình – cao",
+      "Phần mềm và AI có thể hỗ trợ nhập liệu, tổng hợp chỉ tiêu nước, lượng ăn, tăng trưởng và tạo báo cáo nhanh hơn."
+    ],
+    [
+      "Cảnh báo bất thường môi trường nước",
+      "Trung bình",
+      "Cảm biến và hệ thống phân tích dữ liệu có thể cảnh báo biến động pH, oxy, nhiệt độ hoặc rủi ro môi trường, nhưng vẫn cần người kiểm tra thực tế."
+    ],
+    [
+      "Tư vấn điều chỉnh lượng ăn",
+      "Trung bình",
+      "AI có thể hỗ trợ dự báo nhu cầu thức ăn dựa trên dữ liệu, nhưng kỹ sư vẫn phải kết hợp thời tiết, sức khỏe vật nuôi và quan sát sàng ăn."
+    ],
+    [
+      "Xử lý dịch bệnh và quyết định kỹ thuật phức tạp",
+      "Thấp",
+      "Dịch bệnh, thời tiết, nguồn nước, con giống và điều kiện ao nuôi rất phức tạp nên vẫn cần chuyên gia hoặc kỹ sư có kinh nghiệm chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách ghi chép, đọc và phân tích dữ liệu ao nuôi thay vì chỉ dựa vào kinh nghiệm cảm tính.",
+      "Biết sử dụng cảm biến, thiết bị đo nước, phần mềm quản lý trại và bảng tính để ra quyết định kỹ thuật.",
+      "Hiểu sâu an toàn sinh học, phòng bệnh, truy xuất nguồn gốc và tiêu chuẩn nuôi bền vững.",
+      "Phát triển kỹ năng giao tiếp với nông hộ, đội trại, nhà máy, đơn vị chứng nhận và khách hàng nội bộ.",
+      "Nâng cấp tiếng Anh chuyên ngành để đọc tài liệu kỹ thuật, tiêu chuẩn quốc tế và làm việc với doanh nghiệp xuất khẩu hoặc FDI."
+    ]
+  },
+  "forecast": [
+    [
+      "Nuôi trồng thủy sản tiếp tục giữ vai trò lớn ở Đồng bằng sông Cửu Long",
+      "Đồng bằng sông Cửu Long vẫn là vùng trọng điểm của nuôi trồng thủy sản Việt Nam, đặc biệt với tôm nước lợ, cá tra và các mô hình nuôi thích ứng biến đổi khí hậu."
+    ],
+    [
+      "Vùng nuôi sẽ chuyển mạnh sang chuẩn hóa và truy xuất nguồn gốc",
+      "Do yêu cầu xuất khẩu, doanh nghiệp cần vùng nuôi có hồ sơ rõ ràng, kiểm soát dư lượng, an toàn sinh học, chứng nhận và dữ liệu sản xuất minh bạch."
+    ],
+    [
+      "Kỹ sư biết dữ liệu và tiêu chuẩn sẽ có lợi thế",
+      "Người chỉ biết chăm ao theo kinh nghiệm sẽ khó tăng thu nhập mạnh; người biết dữ liệu, tiêu chuẩn, quản lý vùng nuôi và chi phí sẽ có cơ hội lên quản lý."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Công nghệ thực phẩm",
+      "url": "/nghe-nghiep/cong-nghe-thuc-pham",
+      "desc": "Phù hợp người muốn chuyển từ vùng nuôi sang chế biến, kiểm soát chất lượng, an toàn thực phẩm và phát triển sản phẩm thủy sản."
+    },
+    {
+      "title": "Môi trường",
+      "url": "/nghe-nghiep/moi-truong",
+      "desc": "Phù hợp người quan tâm đến nước thải, chất lượng nước, hệ sinh thái, kiểm soát ô nhiễm và phát triển nuôi trồng bền vững."
+    }
+  ],
+  "market": [
+    [
+      "Cà Mau mới",
+      "Rất cao",
+      "Trọng điểm tôm nước lợ, tôm sinh thái, tôm công nghệ cao, giống thủy sản, chế biến xuất khẩu và vùng nuôi ven biển sau sáp nhập hành chính."
+    ],
+    [
+      "Cần Thơ mới",
+      "Rất cao",
+      "Trung tâm lớn của Đồng bằng sông Cửu Long về dịch vụ, logistics, chế biến, nghiên cứu, đào tạo và kết nối vùng nuôi thủy sản."
+    ],
+    [
+      "An Giang mới",
+      "Rất cao",
+      "Vùng mạnh về cá tra, nuôi thủy sản nước ngọt, chuỗi nguyên liệu cho chế biến và xuất khẩu ở khu vực sông Mekong."
+    ],
+    [
+      "Vĩnh Long mới",
+      "Cao",
+      "Có lợi thế thủy sản nước ngọt, nuôi lồng bè, vùng nguyên liệu, chế biến và kết nối các tỉnh ven sông, ven biển sau sáp nhập."
+    ],
+    [
+      "Thành phố Hồ Chí Minh mới",
+      "Cao",
+      "Trung tâm tiêu thụ, xuất nhập khẩu, logistics, kiểm nghiệm, thương mại thủy sản và quản lý chuỗi cung ứng sau mở rộng địa giới."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh khi thời tiết biến động, dịch bệnh xuất hiện, nước xấu, vật nuôi giảm ăn hoặc gần thời điểm thu hoạch.",
+        "Sai sót trong xử lý môi trường, phòng bệnh hoặc cho ăn có thể gây thiệt hại lớn cho cả ao nuôi hoặc vùng nuôi.",
+        "Công việc đòi hỏi theo dõi liên tục, đôi khi phải trực ca, xử lý sự cố ban đêm hoặc di chuyển gấp đến vùng nuôi."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Kỹ thuật viên và kỹ sư làm tại trại có thể phải ở xa trung tâm, xa gia đình hoặc làm theo mùa vụ.",
+        "Vị trí quản lý vùng nuôi thường di chuyển nhiều giữa các ao, trại, nông hộ và nhà máy.",
+        "Khi lên cấp quản lý cao, thời gian linh hoạt hơn nhưng trách nhiệm về sản lượng, chất lượng và rủi ro lớn hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc ngoài trời, gần ao hồ, nước mặn, hóa chất xử lý nước hoặc môi trường ẩm có thể ảnh hưởng sức khỏe nếu không bảo hộ đúng.",
+        "Di chuyển vùng nuôi, thức khuya xử lý sự cố và áp lực mùa vụ có thể gây mệt mỏi kéo dài.",
+        "Cần chú ý bảo hộ lao động, vệ sinh cá nhân, ngủ nghỉ, uống nước và kiểm soát stress trong mùa cao điểm."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Người làm thủy sản giỏi không chỉ biết nuôi mà phải biết phòng rủi ro trước khi sự cố xảy ra.",
+        "Kinh nghiệm thực tế rất quan trọng, nhưng nếu không biết dữ liệu, tiêu chuẩn và truy xuất nguồn gốc thì khó lên quản lý vùng nuôi lớn.",
+        "Thu nhập tốt thường đến với người chịu đi vùng nuôi, hiểu kỹ thuật sâu, quản lý được đội nhóm và kết nối được với doanh nghiệp chế biến."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học lý thuyết mà không đi ao trại để quan sát thực tế.",
+    "Xử lý ao nuôi theo kinh nghiệm truyền miệng nhưng không dựa trên chỉ tiêu nước và dữ liệu.",
+    "Không ghi chép đầy đủ, khiến khó truy nguyên nguyên nhân khi xảy ra bệnh hoặc hao hụt.",
+    "Xem nhẹ an toàn sinh học, vệ sinh thiết bị, kiểm soát nguồn nước và con giống.",
+    "Không học tiêu chuẩn, truy xuất nguồn gốc, dữ liệu sản xuất và tiếng Anh chuyên ngành."
+  ],
+  "faq": [
+    [
+      "Nghề thủy sản có dễ xin việc không?",
+      "Có. Việt Nam có nhu cầu nhân lực thủy sản trong trại nuôi, vùng nuôi, giống, thức ăn, thuốc thú y thủy sản, kiểm nghiệm, chế biến và xuất khẩu. Tuy nhiên, vị trí tốt thường yêu cầu kinh nghiệm thực tế, hiểu môi trường nước, bệnh, dữ liệu và tiêu chuẩn vùng nuôi."
+    ],
+    [
+      "Làm thủy sản có vất vả không?",
+      "Có. Công việc thường gắn với ao trại, vùng nuôi, thời tiết, mùa vụ và rủi ro dịch bệnh. Người không chịu được môi trường sản xuất thực tế sẽ khó theo lâu dài."
+    ],
+    [
+      "Mất bao lâu để lên quản lý vùng nuôi?",
+      "Thông thường cần khoảng 5–8 năm nếu có kinh nghiệm kỹ thuật vững, từng quản lý nhiều ao hoặc nhiều trại, biết kiểm soát chi phí, dịch bệnh, tiêu chuẩn và đội kỹ thuật."
+    ],
+    [
+      "AI có thay thế kỹ sư thủy sản không?",
+      "AI có thể hỗ trợ ghi chép, phân tích dữ liệu, cảnh báo môi trường và dự báo rủi ro. Tuy nhiên, quyết định kỹ thuật tại ao nuôi, xử lý dịch bệnh, làm việc với nông hộ và chịu trách nhiệm sản xuất vẫn cần con người."
+    ],
+    [
+      "Người mới nên học gì để theo nghề thủy sản?",
+      "Nên học môi trường nước, sinh học thủy sản, bệnh học, dinh dưỡng, quy trình nuôi, an toàn sinh học, Excel, thiết bị đo nước, ghi chép dữ liệu và tiêu chuẩn vùng nuôi."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Đại học Cần Thơ",
+      "strength": "Mạnh về thủy sản, nông nghiệp, môi trường và nghiên cứu ứng dụng tại Đồng bằng sông Cửu Long.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Nha Trang",
+      "strength": "Có thế mạnh truyền thống về thủy sản, nuôi trồng, khai thác, chế biến và công nghệ biển.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Nông Lâm TP.HCM",
+      "strength": "Phù hợp người muốn học thủy sản, nông nghiệp ứng dụng, môi trường và chuỗi sản xuất thực phẩm.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Nông nghiệp Việt Nam",
+      "strength": "Có nền tảng về nông nghiệp, thủy sản, môi trường và quản lý sản xuất nông nghiệp.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Thủy sản là nghề có vai trò lớn trong nông nghiệp, thực phẩm và xuất khẩu của Việt Nam, đặc biệt tại Đồng bằng sông Cửu Long. Đây là nghề phù hợp với người thích sinh học ứng dụng, sản xuất thực tế và môi trường nước. Để đi xa, người làm thủy sản cần nâng cấp từ thao tác ao nuôi sang quản lý kỹ thuật, dữ liệu, an toàn sinh học, tiêu chuẩn vùng nuôi, truy xuất nguồn gốc, chi phí và vận hành quy mô lớn."
+}

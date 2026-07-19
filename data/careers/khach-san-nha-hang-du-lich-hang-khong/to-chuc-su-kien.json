@@ -1,0 +1,678 @@
+{
+  "context": {
+    "field": "Khách sạn – Nhà hàng – Du lịch – Hàng không",
+    "fieldUrl": "/linh-vuc/khach-san-nha-hang-du-lich-hang-khong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Tổ chức sự kiện",
+  "lead": "Nghề tổ chức sự kiện phù hợp với người năng động, giao tiếp tốt, chịu được áp lực cao, thích phối hợp nhiều bên và muốn tạo ra những trải nghiệm trực tiếp cho khách hàng. Đây là nghề có nhu cầu ổn định trong du lịch, khách sạn, nhà hàng, hội nghị, triển lãm, lễ hội, giải trí, truyền thông và doanh nghiệp. Để đi xa, người làm sự kiện không chỉ cần sáng tạo mà còn phải giỏi lập kế hoạch, điều phối nhân sự, kiểm soát ngân sách, quản trị rủi ro, xử lý khủng hoảng và đo lường hiệu quả sau sự kiện.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích giao tiếp",
+        "ci-good"
+      ],
+      [
+        "Năng động",
+        "ci-good"
+      ],
+      [
+        "Chịu áp lực tốt",
+        "ci-good"
+      ],
+      [
+        "Thường làm ngoài giờ",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại thay đổi",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Tổ chức công việc",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Sáng tạo",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Biết lập kế hoạch chi tiết, chia đầu việc rõ và theo sát tiến độ đến phút cuối.",
+      "Giao tiếp tốt với khách hàng, nhà cung cấp, địa điểm, nhân sự vận hành và đội kỹ thuật.",
+      "Chịu được áp lực thay đổi liên tục, xử lý nhanh khi phát sinh tại hiện trường.",
+      "Có tư duy ngân sách, rủi ro, trải nghiệm khách tham dự và hiệu quả truyền thông."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Tổ chức sự kiện"
+    ],
+    [
+      "Tên quốc tế",
+      "Event Management"
+    ],
+    [
+      "Lĩnh vực",
+      "Khách sạn – nhà hàng – du lịch – hàng không"
+    ],
+    [
+      "Nhóm tính chất",
+      "Dịch vụ, trải nghiệm, điều phối, truyền thông"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "23–38"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, khách sạn, trung tâm hội nghị, sân khấu, khu du lịch, không gian ngoài trời"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật xu hướng thị trường",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Khách sạn, nhà hàng, địa điểm tổ chức, âm thanh ánh sáng, thiết kế, in ấn, truyền thông, nghệ sĩ, MC, nhà cung cấp, đối tác du lịch, đội vận hành"
+    ]
+  ],
+  "path": [
+    {
+      "key": "event-executive",
+      "title": "Chuyên viên sự kiện",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề tổ chức sự kiện, thường phụ trách điều phối đầu việc, liên hệ nhà cung cấp, chuẩn bị hồ sơ, hỗ trợ vận hành và theo dõi tiến độ sự kiện.",
+      "insight": "Đây là giai đoạn học nghề thực tế. Người mới nên ưu tiên rèn kỹ năng lập danh sách công việc, ghi chú chi tiết, giao tiếp đúng hạn và hiểu toàn bộ quy trình trước – trong – sau sự kiện.",
+      "tasks": [
+        "Hỗ trợ lập kế hoạch sự kiện",
+        "Liên hệ địa điểm, nhà cung cấp và nhân sự hỗ trợ",
+        "Theo dõi tiến độ chuẩn bị hạng mục được giao",
+        "Hỗ trợ vận hành tại hiện trường sự kiện"
+      ],
+      "skills": [
+        "Giao tiếp",
+        "Quản lý thời gian",
+        "Lập danh sách công việc",
+        "Tin học văn phòng"
+      ],
+      "next": [
+        "Hiểu quy trình tổ chức sự kiện từ tiếp nhận yêu cầu đến tổng kết sau sự kiện",
+        "Biết làm bảng tiến độ, bảng ngân sách và kịch bản vận hành cơ bản",
+        "Rèn kỹ năng làm việc với nhà cung cấp và địa điểm tổ chức",
+        "Tập xử lý các phát sinh nhỏ tại hiện trường"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Đọc hiểu email, chương trình, yêu cầu khách hàng và trao đổi cơ bản bằng tiếng Anh là lợi thế lớn.",
+        "skills": "Quản lý đầu việc, bảng tiến độ, bảng ngân sách, giao tiếp dịch vụ, trình bày cơ bản.",
+        "discipline": "Yêu cầu đúng giờ, phản hồi nhanh, quy trình rõ ràng và tiêu chuẩn dịch vụ cao hơn."
+      }
+    },
+    {
+      "key": "senior-event-executive",
+      "title": "Chuyên viên cấp cao",
+      "income": "15–25 triệu/tháng",
+      "desc": "Phụ trách các hạng mục quan trọng hoặc sự kiện quy mô vừa, có khả năng làm việc trực tiếp với khách hàng, điều phối nhà cung cấp và kiểm soát chất lượng triển khai.",
+      "insight": "Ở giai đoạn này, người làm sự kiện cần chuyển từ hỗ trợ sang chủ động quản lý. Điểm khác biệt nằm ở khả năng dự báo rủi ro, bám ngân sách và giữ trải nghiệm khách hàng ổn định.",
+      "tasks": [
+        "Lập kế hoạch triển khai chi tiết cho sự kiện",
+        "Phối hợp nhà cung cấp, địa điểm, thiết kế và kỹ thuật",
+        "Theo dõi ngân sách, tiến độ và chất lượng hạng mục",
+        "Báo cáo tình trạng triển khai cho quản lý hoặc khách hàng"
+      ],
+      "skills": [
+        "Lập kế hoạch sự kiện",
+        "Điều phối nhà cung cấp",
+        "Kiểm soát ngân sách",
+        "Xử lý phát sinh"
+      ],
+      "next": [
+        "Có khả năng quản lý một sự kiện quy mô vừa từ đầu đến cuối",
+        "Biết xây dựng phương án dự phòng cho thời tiết, kỹ thuật, nhân sự và khách mời",
+        "Rèn kỹ năng trình bày ý tưởng và bảo vệ kế hoạch với khách hàng",
+        "Hướng dẫn được nhân sự mới hoặc cộng tác viên sự kiện"
+      ],
+      "fdi": {
+        "salary": "22–40 triệu/tháng",
+        "english": "Cần giao tiếp công việc bằng tiếng Anh, đặc biệt với khách doanh nghiệp, khách du lịch quốc tế hoặc sự kiện hội nghị.",
+        "skills": "Lập kế hoạch, điều phối nhiều bên, kiểm soát ngân sách, chăm sóc khách hàng, trình bày đề xuất.",
+        "discipline": "Áp lực cao về tiêu chuẩn trải nghiệm, tiến độ, hình ảnh thương hiệu và an toàn sự kiện."
+      }
+    },
+    {
+      "key": "event-team-leader",
+      "title": "Trưởng nhóm sự kiện",
+      "income": "22–40 triệu/tháng",
+      "desc": "Quản lý nhóm triển khai sự kiện, phân công nhân sự, kiểm soát tiến độ, ngân sách, nhà cung cấp và chất lượng vận hành trong phạm vi dự án được giao.",
+      "insight": "Trưởng nhóm sự kiện không chỉ làm tốt phần việc cá nhân mà phải đảm bảo cả nhóm chạy đúng nhịp. Năng lực quan trọng là điều phối, đào tạo, kiểm soát rủi ro và ra quyết định tại hiện trường.",
+      "tasks": [
+        "Phân công công việc cho nhóm sự kiện",
+        "Kiểm soát tiến độ, ngân sách và chất lượng triển khai",
+        "Làm việc với khách hàng, địa điểm và nhà cung cấp chính",
+        "Điều phối hiện trường trong ngày diễn ra sự kiện"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Điều phối hiện trường",
+        "Kiểm soát rủi ro",
+        "Đàm phán với nhà cung cấp"
+      ],
+      "next": [
+        "Quản lý được nhiều sự kiện cùng lúc hoặc sự kiện quy mô lớn",
+        "Biết thiết lập quy trình làm việc và tiêu chuẩn vận hành cho nhóm",
+        "Hiểu sâu ngân sách, hợp đồng, nghiệm thu và thanh toán nhà cung cấp",
+        "Phát triển tư duy quản lý khách hàng và hiệu quả kinh doanh"
+      ],
+      "fdi": {
+        "salary": "35–60 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày kế hoạch và xử lý tình huống với khách hàng hoặc đối tác quốc tế.",
+        "skills": "Quản lý nhóm, quản lý ngân sách, điều phối sự kiện lớn, kiểm soát rủi ro, báo cáo sau sự kiện.",
+        "discipline": "Yêu cầu cao về tiêu chuẩn thương hiệu, an toàn, trải nghiệm khách tham dự và khả năng phối hợp đa bộ phận."
+      }
+    },
+    {
+      "key": "event-manager",
+      "title": "Trưởng phòng sự kiện",
+      "income": "35–80 triệu/tháng",
+      "desc": "Vị trí quản lý phòng ban, chịu trách nhiệm chiến lược sự kiện, đội ngũ, ngân sách, chất lượng dịch vụ, quan hệ khách hàng và hiệu quả kinh doanh của mảng sự kiện.",
+      "insight": "Đây là giai đoạn người làm sự kiện cần nâng cấp từ điều phối dự án sang quản trị bộ phận. Thành công phụ thuộc vào năng lực xây đội ngũ, bán ý tưởng, tối ưu ngân sách và tạo doanh thu ổn định.",
+      "tasks": [
+        "Xây dựng kế hoạch và chiến lược sự kiện theo tháng, quý, năm",
+        "Quản lý đội ngũ chuyên viên, điều phối viên và cộng tác viên",
+        "Duy trì quan hệ khách hàng, đối tác và nhà cung cấp chiến lược",
+        "Kiểm soát ngân sách, lợi nhuận, chất lượng và rủi ro sự kiện"
+      ],
+      "skills": [
+        "Quản trị phòng ban",
+        "Chiến lược sự kiện",
+        "Quản lý khách hàng",
+        "Quản lý ngân sách và lợi nhuận"
+      ],
+      "next": [
+        "Xây dựng danh mục nhà cung cấp và đối tác chiến lược",
+        "Có khả năng phát triển sản phẩm sự kiện mới cho doanh nghiệp",
+        "Biết đo lường hiệu quả truyền thông, doanh thu và trải nghiệm khách tham dự",
+        "Phát triển tư duy điều hành cấp cao trong ngành dịch vụ – du lịch – giải trí"
+      ],
+      "fdi": {
+        "salary": "60–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt, có thể trình bày kế hoạch, đàm phán và báo cáo với khách hàng hoặc ban lãnh đạo nước ngoài.",
+        "skills": "Quản trị đội ngũ, chiến lược sự kiện, phát triển khách hàng, quản lý ngân sách, quản trị thương hiệu.",
+        "discipline": "Chuẩn mực làm việc cao, chịu áp lực KPI, ngân sách, hình ảnh thương hiệu và sự hài lòng của khách hàng."
+      }
+    },
+    {
+      "key": "event-director",
+      "title": "Giám đốc sự kiện",
+      "income": "70–200+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình tổ chức sự kiện, chịu trách nhiệm định hướng chiến lược, doanh thu, thương hiệu, danh mục sự kiện, đối tác lớn và năng lực vận hành tổng thể.",
+      "insight": "Ở cấp giám đốc sự kiện, năng lực tổ chức chỉ là nền tảng. Điều quan trọng hơn là tư duy kinh doanh, định vị thương hiệu, phát triển khách hàng lớn, quản lý rủi ro và xây hệ sinh thái đối tác.",
+      "tasks": [
+        "Xây dựng chiến lược phát triển mảng sự kiện",
+        "Quản lý doanh thu, lợi nhuận và danh mục khách hàng lớn",
+        "Phát triển quan hệ với khách sạn, khu du lịch, hãng hàng không, thương hiệu và cơ quan quản lý",
+        "Ra quyết định về mô hình sự kiện, ngân sách, nhân sự và rủi ro cấp cao"
+      ],
+      "skills": [
+        "Lãnh đạo cấp cao",
+        "Chiến lược kinh doanh sự kiện",
+        "Phát triển đối tác",
+        "Quản trị rủi ro và thương hiệu"
+      ],
+      "next": [
+        "Điều hành công ty sự kiện hoặc truyền thông",
+        "Phát triển chuỗi sự kiện riêng",
+        "Tư vấn chiến lược sự kiện cho doanh nghiệp, địa phương hoặc điểm đến du lịch",
+        "Mở rộng sang quản trị du lịch, giải trí, khách sạn hoặc kinh doanh trải nghiệm"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô doanh nghiệp và dự án",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với khách hàng quốc tế, tập đoàn, khách sạn, hãng hàng không và đối tác khu vực.",
+        "skills": "Chiến lược sự kiện, phát triển kinh doanh, quản trị thương hiệu, quản lý đối tác, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu khả năng ra quyết định nhanh, bảo vệ hình ảnh thương hiệu và chịu trách nhiệm về hiệu quả kinh doanh."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "dieu-phoi-su-kien",
+      "title": "Điều phối sự kiện",
+      "short": "Theo dõi đầu việc, nhân sự, nhà cung cấp và vận hành tại hiện trường sự kiện.",
+      "subtitle": "Phù hợp người mới vào nghề, nhanh nhẹn, giao tiếp tốt và chịu được áp lực hiện trường.",
+      "role": "Điều phối các đầu việc trước, trong và sau sự kiện để đảm bảo chương trình diễn ra đúng kế hoạch.",
+      "responsibilities": [
+        "Đảm bảo các hạng mục chuẩn bị đúng thời hạn.",
+        "Phối hợp nhân sự, nhà cung cấp và địa điểm tổ chức.",
+        "Cập nhật tình trạng công việc và báo ngay khi có phát sinh."
+      ],
+      "tasks": [
+        "Lập và cập nhật danh sách công việc.",
+        "Theo dõi tiến độ chuẩn bị vật dụng, nhân sự, thiết bị và tài liệu.",
+        "Điều phối đón khách, hậu cần, sân khấu, quà tặng hoặc khu vực trải nghiệm.",
+        "Ghi nhận vấn đề phát sinh trong ngày diễn ra sự kiện."
+      ],
+      "skills": [
+        "Quản lý thời gian",
+        "Giao tiếp rõ ràng",
+        "Theo dõi chi tiết",
+        "Phản ứng nhanh"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành du lịch, khách sạn, truyền thông, marketing, quản trị kinh doanh hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có kỹ năng giao tiếp, tổ chức công việc và kinh nghiệm cộng tác viên sự kiện."
+      ],
+      "day": [
+        "Sáng kiểm tra danh sách công việc, nhà cung cấp và tiến độ chuẩn bị.",
+        "Trong ngày gọi xác nhận, cập nhật hạng mục, xử lý thay đổi nhỏ.",
+        "Ngày diễn ra sự kiện tập trung điều phối nhân sự, khách mời, hậu cần và báo cáo phát sinh."
+      ],
+      "next": "Muốn lên chuyên viên tổ chức sự kiện cần học lập kế hoạch, ngân sách, kịch bản chương trình, làm việc với khách hàng và quản lý nhà cung cấp."
+    },
+    {
+      "key": "chuyen-vien-to-chuc-su-kien",
+      "title": "Chuyên viên tổ chức sự kiện",
+      "short": "Lập kế hoạch, triển khai, phối hợp nhà cung cấp và kiểm soát chất lượng sự kiện.",
+      "subtitle": "Vai trò trung tâm trong quá trình biến ý tưởng thành chương trình thực tế.",
+      "role": "Phụ trách triển khai sự kiện từ nhận yêu cầu, lập kế hoạch, chuẩn bị hạng mục đến vận hành và tổng kết.",
+      "responsibilities": [
+        "Đảm bảo sự kiện đúng mục tiêu, đúng ngân sách và đúng trải nghiệm mong muốn.",
+        "Quản lý tiến độ triển khai giữa nhiều bên liên quan.",
+        "Theo dõi chất lượng nhà cung cấp và mức độ hài lòng của khách hàng."
+      ],
+      "tasks": [
+        "Tiếp nhận yêu cầu và đề xuất ý tưởng tổ chức.",
+        "Lập kế hoạch chi tiết, ngân sách và lịch triển khai.",
+        "Làm việc với địa điểm, âm thanh ánh sáng, thiết kế, in ấn, nhân sự và truyền thông.",
+        "Theo dõi vận hành và lập báo cáo tổng kết sau sự kiện."
+      ],
+      "skills": [
+        "Lập kế hoạch",
+        "Quản lý ngân sách",
+        "Đàm phán",
+        "Viết đề xuất sự kiện"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành quản trị sự kiện, du lịch, khách sạn, truyền thông, marketing hoặc quản trị kinh doanh.",
+        "Ưu tiên người có kinh nghiệm thực tập, cộng tác viên hoặc điều phối sự kiện thực tế."
+      ],
+      "day": [
+        "Sáng rà soát tiến độ, phản hồi khách hàng và việc cần xử lý trong ngày.",
+        "Trong ngày họp với nhà cung cấp, cập nhật ngân sách, chỉnh kế hoạch và chuẩn bị tài liệu.",
+        "Cuối ngày cập nhật tiến độ, rủi ro và đầu việc cho nhóm."
+      ],
+      "next": "Muốn lên chuyên viên cấp cao cần quản lý được sự kiện độc lập, hiểu ngân sách, hợp đồng, phương án dự phòng và kỹ năng trình bày với khách hàng."
+    },
+    {
+      "key": "quan-ly-su-kien",
+      "title": "Quản lý sự kiện",
+      "short": "Quản lý toàn bộ kế hoạch, đội ngũ, ngân sách, nhà cung cấp, rủi ro và chất lượng sự kiện.",
+      "subtitle": "Phù hợp người đã có kinh nghiệm triển khai nhiều sự kiện và có năng lực dẫn dắt nhóm.",
+      "role": "Chịu trách nhiệm chính về kết quả triển khai sự kiện, từ mục tiêu, ngân sách, chất lượng đến trải nghiệm khách tham dự.",
+      "responsibilities": [
+        "Đảm bảo sự kiện đạt mục tiêu kinh doanh, truyền thông hoặc trải nghiệm dịch vụ.",
+        "Quản lý đội ngũ sự kiện và các nhà cung cấp chính.",
+        "Kiểm soát rủi ro, ngân sách, tiến độ và hình ảnh thương hiệu."
+      ],
+      "tasks": [
+        "Xây dựng kế hoạch tổng thể và phân công nhân sự.",
+        "Duyệt ngân sách, kịch bản, thiết kế, nhà cung cấp và phương án vận hành.",
+        "Làm việc trực tiếp với khách hàng, ban lãnh đạo hoặc đối tác chiến lược.",
+        "Điều hành hiện trường và tổng kết hiệu quả sau sự kiện."
+      ],
+      "skills": [
+        "Lãnh đạo nhóm",
+        "Quản lý ngân sách",
+        "Quản trị rủi ro",
+        "Quan hệ khách hàng"
+      ],
+      "degree": [
+        "Đại học ngành du lịch, khách sạn, truyền thông, marketing, quản trị kinh doanh hoặc ngành liên quan là lợi thế.",
+        "Kinh nghiệm thực tế quan trọng hơn bằng cấp ở các vị trí quản lý."
+      ],
+      "day": [
+        "Sáng họp tiến độ, kiểm tra ngân sách và các rủi ro chính.",
+        "Trong ngày làm việc với khách hàng, nhà cung cấp, đội sáng tạo, đội vận hành và truyền thông.",
+        "Sau sự kiện đánh giá hiệu quả, chi phí, phản hồi khách hàng và bài học cải thiện."
+      ],
+      "next": "Có thể phát triển lên trưởng phòng sự kiện, giám đốc sự kiện hoặc mở công ty tổ chức sự kiện riêng."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Lập kế hoạch sự kiện",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Điều phối nhiều bên",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp và đàm phán",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý ngân sách",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Xử lý khủng hoảng tại hiện trường",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel hoặc Google Sheets",
+          "url": ""
+        },
+        {
+          "text": "PowerPoint hoặc Google Slides",
+          "url": ""
+        },
+        {
+          "text": "Trello",
+          "url": ""
+        },
+        {
+          "text": "Notion",
+          "url": ""
+        },
+        {
+          "text": "Canva",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý đăng ký khách tham dự",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Nghiệp vụ tổ chức sự kiện",
+          "url": ""
+        },
+        {
+          "text": "Quản trị khách sạn – du lịch",
+          "url": ""
+        },
+        {
+          "text": "Quản lý dự án",
+          "url": ""
+        },
+        {
+          "text": "An toàn sự kiện và quản lý đám đông",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh dịch vụ – du lịch",
+          "url": ""
+        },
+        {
+          "text": "Hiểu biết về truyền thông và quan hệ công chúng",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng dẫn chương trình hoặc điều phối sân khấu",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Lên ý tưởng sự kiện sơ bộ",
+      "Trung bình – cao",
+      "AI có thể gợi ý chủ đề, tên chương trình, ý tưởng hoạt động, nội dung truyền thông và kịch bản mẫu rất nhanh."
+    ],
+    [
+      "Viết tài liệu, lời dẫn và nội dung truyền thông",
+      "Cao",
+      "AI hỗ trợ mạnh trong viết thư mời, nội dung mạng xã hội, kịch bản dẫn chương trình, thông cáo và báo cáo sau sự kiện."
+    ],
+    [
+      "Lập danh sách công việc và ngân sách mẫu",
+      "Trung bình",
+      "AI có thể tạo khung kế hoạch, bảng chi phí và danh sách rủi ro, nhưng số liệu thực tế vẫn cần người kiểm tra."
+    ],
+    [
+      "Điều phối hiện trường và xử lý phát sinh",
+      "Thấp",
+      "Các tình huống thực tế như khách đến trễ, sự cố kỹ thuật, thay đổi thời tiết, quá tải nhân sự và phản ứng khách hàng vẫn cần con người xử lý trực tiếp."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng AI để tăng tốc viết đề xuất, kịch bản, thư mời, nội dung truyền thông và báo cáo, nhưng không phụ thuộc hoàn toàn.",
+      "Nâng cấp năng lực điều phối hiện trường, xử lý khủng hoảng, quản lý nhà cung cấp và chăm sóc khách hàng.",
+      "Biết dùng dữ liệu đăng ký, phản hồi khách tham dự và chi phí để đánh giá hiệu quả sự kiện.",
+      "Học thêm quản lý ngân sách, hợp đồng, an toàn sự kiện và truyền thông tích hợp.",
+      "Phát triển tiếng Anh dịch vụ – du lịch để tham gia sự kiện quốc tế, hội nghị, triển lãm và khách doanh nghiệp nước ngoài."
+    ]
+  },
+  "forecast": [
+    [
+      "Sự kiện trực tiếp phục hồi mạnh nhưng yêu cầu chuyên nghiệp hơn",
+      "Doanh nghiệp, khách sạn, điểm đến du lịch và thương hiệu vẫn cần sự kiện trực tiếp để tạo trải nghiệm, kết nối khách hàng và xây dựng hình ảnh."
+    ],
+    [
+      "Sự kiện kết hợp trực tiếp và trực tuyến trở thành tiêu chuẩn",
+      "Người làm sự kiện cần hiểu phát trực tuyến, đăng ký số, quản lý dữ liệu khách tham dự, nội dung mạng xã hội và đo lường hiệu quả."
+    ],
+    [
+      "Du lịch hội nghị, hội thảo, khen thưởng và triển lãm tiếp tục mở rộng",
+      "Sự phát triển của du lịch MICE, hạ tầng khách sạn, trung tâm hội nghị và điểm đến mới tạo thêm nhu cầu cho nhân sự sự kiện."
+    ],
+    [
+      "An toàn, pháp lý và quản lý rủi ro được chú trọng hơn",
+      "Các sự kiện đông người, ngoài trời, có yếu tố biểu diễn hoặc du lịch cần chuẩn hóa quy trình an toàn, giấy phép, bảo hiểm và phương án dự phòng."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "PR – Quan hệ công chúng",
+      "url": "/nghe-nghiep/pr-quan-he-cong-chung",
+      "desc": "Phù hợp người mạnh về truyền thông, quan hệ báo chí, quản lý hình ảnh và xử lý thông điệp cho thương hiệu."
+    },
+    {
+      "title": "Quản trị F&B",
+      "url": "/nghe-nghiep/quan-tri-fb",
+      "desc": "Phù hợp người muốn chuyển sang vận hành nhà hàng, tiệc, dịch vụ ăn uống và trải nghiệm khách hàng."
+    },
+    {
+      "title": "Điều hành tour",
+      "url": "/nghe-nghiep/dieu-hanh-tour",
+      "desc": "Gần với sự kiện ở năng lực điều phối lịch trình, nhà cung cấp, khách hàng, hướng dẫn viên và xử lý phát sinh dịch vụ."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Trung tâm lớn về doanh nghiệp, khách sạn, hội nghị, triển lãm, giải trí, thương hiệu, du lịch đô thị và sự kiện quốc tế; sau sắp xếp hành chính, vùng thị trường mở rộng hơn về cả công nghiệp, biển, nghỉ dưỡng và hội nghị."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều sự kiện chính trị, ngoại giao, doanh nghiệp, hội nghị, triển lãm, giáo dục, văn hóa và du lịch MICE."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Lợi thế về du lịch biển, hội nghị, lễ hội, sự kiện ngoài trời, khách sạn – nghỉ dưỡng và kết nối miền Trung sau sắp xếp hành chính."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Cao",
+      "Mạnh về du lịch biển, nghỉ dưỡng, hội nghị khách sạn, sự kiện doanh nghiệp, tiệc và hoạt động trải nghiệm điểm đến."
+    ],
+    [
+      "Quảng Ninh",
+      "Cao",
+      "Có lợi thế du lịch, nghỉ dưỡng, vịnh biển, hạ tầng sự kiện, hội nghị và các hoạt động văn hóa – giải trí."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Trung tâm dịch vụ và du lịch của Đồng bằng sông Cửu Long, phù hợp sự kiện doanh nghiệp, hội chợ, lễ hội, du lịch trải nghiệm và hội nghị khu vực."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh trước ngày diễn ra sự kiện, đặc biệt ở các giai đoạn chốt kịch bản, thiết kế, nhà cung cấp, khách mời và tổng duyệt.",
+        "Sự kiện chỉ diễn ra một lần nên sai sót nhỏ có thể ảnh hưởng trực tiếp đến hình ảnh khách hàng hoặc thương hiệu.",
+        "Người làm sự kiện phải xử lý nhiều thay đổi cùng lúc, từ thời tiết, kỹ thuật, nhân sự, khách đến trễ đến yêu cầu phát sinh của khách hàng."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nghề này thường làm ngoài giờ, cuối tuần, buổi tối hoặc ngày lễ tùy lịch sự kiện.",
+        "Giai đoạn cao điểm có thể phải di chuyển nhiều, làm việc tại địa điểm tổ chức hoặc theo đoàn khách.",
+        "Khi lên quản lý, thời gian cá nhân có thể chủ động hơn nhưng áp lực trách nhiệm và khách hàng lớn hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Thường phải đứng lâu, di chuyển nhiều, thiếu ngủ trong giai đoạn tổng duyệt và ngày diễn ra sự kiện.",
+        "Áp lực tinh thần cao do phải xử lý tình huống nhanh và giữ thái độ chuyên nghiệp với khách hàng.",
+        "Cần rèn thể lực, quản lý giấc ngủ, chuẩn bị vật dụng cá nhân và biết phân quyền để tránh kiệt sức."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Tổ chức sự kiện không chỉ là sáng tạo mà phần lớn là quản lý chi tiết, deadline, ngân sách và con người.",
+        "Người làm tốt thường có mạng lưới nhà cung cấp mạnh và khả năng giữ bình tĩnh khi mọi thứ thay đổi.",
+        "Thu nhập cao thường đến khi bạn quản lý được khách hàng lớn, sự kiện lớn, đội nhóm và lợi nhuận, không chỉ chạy hiện trường."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung ý tưởng đẹp nhưng không kiểm soát ngân sách, tiến độ và khả năng triển khai.",
+    "Không có phương án dự phòng cho thời tiết, kỹ thuật, nhân sự, khách mời và an toàn.",
+    "Giao tiếp mơ hồ với nhà cung cấp khiến sai lệch về thời gian, hạng mục, chất lượng hoặc chi phí.",
+    "Không lập biên bản, hợp đồng, xác nhận thay đổi và nghiệm thu rõ ràng.",
+    "Không tổng kết sau sự kiện nên lặp lại lỗi cũ và không đo được hiệu quả."
+  ],
+  "faq": [
+    [
+      "Nghề tổ chức sự kiện có dễ xin việc không?",
+      "Có. Nhu cầu tuyển dụng có ở công ty sự kiện, khách sạn, nhà hàng, khu du lịch, trung tâm hội nghị, công ty truyền thông, doanh nghiệp lớn và đơn vị tổ chức hội chợ – triển lãm. Tuy nhiên, nghề này ưu tiên kinh nghiệm thực tế, khả năng giao tiếp, chịu áp lực và điều phối hơn là chỉ bằng cấp."
+    ],
+    [
+      "Tổ chức sự kiện có cần giỏi sáng tạo không?",
+      "Cần, nhưng sáng tạo không phải yếu tố duy nhất. Người làm sự kiện phải giỏi lập kế hoạch, kiểm soát chi tiết, ngân sách, nhà cung cấp, rủi ro và trải nghiệm khách tham dự."
+    ],
+    [
+      "Người hướng nội có làm sự kiện được không?",
+      "Có thể, nếu người đó có khả năng tổ chức tốt, giao tiếp rõ ràng và chịu được áp lực phối hợp. Tuy nhiên, nghề này thường phù hợp hơn với người không ngại tương tác, di chuyển và xử lý tình huống trực tiếp."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm sự kiện?",
+      "Thông thường cần khoảng 3–5 năm nếu có kinh nghiệm triển khai nhiều loại sự kiện, biết quản lý ngân sách, nhà cung cấp, nhân sự và có khả năng điều phối hiện trường độc lập."
+    ],
+    [
+      "AI có thay thế nghề tổ chức sự kiện không?",
+      "AI sẽ hỗ trợ mạnh phần ý tưởng, viết nội dung, lập kế hoạch mẫu và báo cáo. Nhưng phần điều phối hiện trường, xử lý khủng hoảng, chăm sóc khách hàng, đàm phán và ra quyết định vẫn cần con người."
+    ],
+    [
+      "Muốn làm sự kiện trong khách sạn – du lịch cần học thêm gì?",
+      "Nên học tiếng Anh dịch vụ, nghiệp vụ khách sạn, quy trình đặt tiệc – hội nghị, chăm sóc khách hàng, điều phối nhà cung cấp, an toàn sự kiện và kiến thức về du lịch MICE."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Khoa học Xã hội và Nhân văn – Đại học Quốc gia Hà Nội",
+      "strength": "Phù hợp với các hướng truyền thông, quan hệ công chúng, du lịch, văn hóa và tổ chức hoạt động cộng đồng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về quản trị kinh doanh, marketing, du lịch, khách sạn và quản lý dịch vụ.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Văn Lang",
+      "strength": "Có thế mạnh về truyền thông, quan hệ công chúng, du lịch, khách sạn và các ngành dịch vụ sáng tạo.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Hoa Sen",
+      "strength": "Phù hợp với người muốn theo quản trị khách sạn, nhà hàng, du lịch, sự kiện và dịch vụ khách hàng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Có nền tảng tốt về quản trị kinh doanh, marketing, du lịch, dịch vụ và phát triển sự kiện theo hướng thương mại.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Tổ chức sự kiện là nghề năng động, nhiều cơ hội trong khách sạn, nhà hàng, du lịch, hàng không, truyền thông và doanh nghiệp. Nghề này phù hợp với người thích giao tiếp, điều phối, sáng tạo và chịu được áp lực cao. Để phát triển dài hạn, người làm sự kiện cần vượt khỏi vai trò chạy chương trình, nâng cấp lên quản lý ngân sách, khách hàng, nhà cung cấp, rủi ro, dữ liệu hiệu quả và chiến lược trải nghiệm."
+}

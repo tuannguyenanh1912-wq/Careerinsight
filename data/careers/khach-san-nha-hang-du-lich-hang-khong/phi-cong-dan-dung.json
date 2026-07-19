@@ -1,0 +1,677 @@
+{
+  "context": {
+    "field": "Khách sạn – Nhà hàng – Du lịch – Hàng không",
+    "fieldUrl": "/linh-vuc/khach-san-nha-hang-du-lich-hang-khong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Phi công dân dụng",
+  "lead": "Nghề phi công dân dụng phù hợp với người có sức khỏe tốt, kỷ luật cao, chịu được áp lực lớn, tiếng Anh tốt và có khả năng ra quyết định chính xác trong môi trường an toàn nghiêm ngặt. Đây là một trong những nghề có thu nhập cao và tiêu chuẩn đầu vào khắt khe nhất trong lĩnh vực hàng không. Để đi xa, phi công không chỉ cần giờ bay và kỹ năng điều khiển tàu bay, mà còn phải duy trì sức khỏe, năng lực phối hợp tổ bay, tuân thủ quy trình, năng lực xử lý tình huống, đào tạo thế hệ sau và quản trị an toàn bay.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "10/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "2/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "10/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Sức khỏe rất tốt",
+        "ci-good"
+      ],
+      [
+        "Kỷ luật cao",
+        "ci-good"
+      ],
+      [
+        "Tiếng Anh tốt",
+        "ci-good"
+      ],
+      [
+        "Chi phí đào tạo rất cao",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người sợ áp lực an toàn",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình"
+      ],
+      [
+        "Tư duy kỹ thuật",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Kỷ luật quy trình",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Duy trì sức khỏe thể chất, thị lực, thính lực, tâm lý và khả năng tập trung theo tiêu chuẩn y tế hàng không.",
+      "Tuân thủ tuyệt đối quy trình khai thác, an toàn bay, phân công tổ bay và chỉ dẫn kiểm soát không lưu.",
+      "Giao tiếp tiếng Anh hàng không rõ ràng, chuẩn xác, đặc biệt trong tình huống thời tiết xấu, thay đổi đường bay hoặc bất thường kỹ thuật.",
+      "Bình tĩnh khi ra quyết định, biết phối hợp với cơ trưởng, cơ phó, tiếp viên, điều phái bay, kỹ thuật và kiểm soát không lưu."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Phi công dân dụng"
+    ],
+    [
+      "Tên quốc tế",
+      "Commercial Pilot / Airline Pilot"
+    ],
+    [
+      "Lĩnh vực",
+      "Khách sạn – nhà hàng – du lịch – hàng không"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, vận hành bay, an toàn, kỷ luật cao"
+    ],
+    [
+      "Thời gian ổn định",
+      "5–8 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–50"
+    ],
+    [
+      "Môi trường",
+      "Buồng lái, sân bay, trung tâm huấn luyện, đường bay nội địa và quốc tế"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Rất cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Hãng hàng không, trung tâm huấn luyện bay, Cục Hàng không Việt Nam, giáo viên bay, bác sĩ y khoa hàng không, kiểm soát không lưu, điều phái bay, kỹ thuật tàu bay"
+    ]
+  ],
+  "path": [
+    {
+      "key": "first-officer",
+      "title": "Cơ phó",
+      "income": "60–120 triệu/tháng",
+      "desc": "Vị trí phi công khai thác ban đầu trên máy bay thương mại, làm việc dưới quyền cơ trưởng và tham gia điều khiển tàu bay theo phân công.",
+      "insight": "Đây là giai đoạn tích lũy giờ bay, kinh nghiệm khai thác và kỷ luật vận hành. Người mới cần học cách phối hợp tổ bay, tuân thủ quy trình và xử lý tình huống dưới sự giám sát của cơ trưởng.",
+      "tasks": [
+        "Chuẩn bị trước chuyến bay cùng cơ trưởng",
+        "Thực hiện phần việc điều khiển tàu bay theo phân công",
+        "Theo dõi hệ thống, thông số bay và tình trạng thời tiết",
+        "Giao tiếp với kiểm soát không lưu và phối hợp với tổ bay"
+      ],
+      "skills": [
+        "Kỹ năng bay cơ bản",
+        "Tiếng Anh hàng không",
+        "Quản lý nguồn lực tổ bay",
+        "Tuân thủ quy trình khai thác"
+      ],
+      "next": [
+        "Tích lũy giờ bay an toàn và ổn định",
+        "Duy trì chứng nhận sức khỏe hạng 1",
+        "Nắm chắc quy trình khai thác tiêu chuẩn của hãng",
+        "Rèn năng lực phối hợp với cơ trưởng, tiếp viên, điều phái bay và kiểm soát không lưu"
+      ],
+      "fdi": {
+        "salary": "90–180 triệu/tháng tùy hãng, loại tàu bay và lịch bay",
+        "english": "Cần tiếng Anh hàng không ở mức làm việc, phát âm rõ, hiểu thuật ngữ khai thác, khí tượng, kiểm soát không lưu và quy trình khẩn nguy.",
+        "skills": "Giấy phép phi công thương mại, năng định thiết bị, năng định loại tàu bay phù hợp, quản lý nguồn lực tổ bay, xử lý tình huống.",
+        "discipline": "Yêu cầu rất cao về đúng giờ, sức khỏe, kiểm tra định kỳ, hồ sơ bay, tuân thủ quy trình và văn hóa an toàn."
+      }
+    },
+    {
+      "key": "captain",
+      "title": "Cơ trưởng",
+      "income": "120–250+ triệu/tháng",
+      "desc": "Người chỉ huy chuyến bay, chịu trách nhiệm cao nhất về an toàn, vận hành, quyết định khai thác và phối hợp toàn bộ tổ bay.",
+      "insight": "Cơ trưởng không chỉ là người bay giỏi mà còn là người ra quyết định cuối cùng. Trọng tâm chuyển từ kỹ năng cá nhân sang lãnh đạo buồng lái, quản trị rủi ro và chịu trách nhiệm an toàn.",
+      "tasks": [
+        "Chỉ huy và điều hành chuyến bay",
+        "Ra quyết định về an toàn, thời tiết, kỹ thuật và khai thác",
+        "Phân công nhiệm vụ cho cơ phó và phối hợp tổ bay",
+        "Xử lý bất thường, khẩn nguy hoặc thay đổi kế hoạch bay"
+      ],
+      "skills": [
+        "Lãnh đạo buồng lái",
+        "Ra quyết định trong áp lực",
+        "Quản trị rủi ro bay",
+        "Kinh nghiệm khai thác đường bay"
+      ],
+      "next": [
+        "Duy trì thành tích bay an toàn và hồ sơ khai thác tốt",
+        "Phát triển năng lực huấn luyện, đánh giá và kèm cặp cơ phó",
+        "Hiểu sâu quy trình khai thác, tiêu chuẩn an toàn và văn hóa hãng",
+        "Rèn kỹ năng phản hồi, hướng dẫn và truyền đạt kinh nghiệm bay"
+      ],
+      "fdi": {
+        "salary": "180–350+ triệu/tháng tùy hãng, loại tàu bay, đường bay và hợp đồng",
+        "english": "Cần tiếng Anh hàng không chuyên nghiệp, xử lý được tình huống bất thường, họp khai thác và giao tiếp quốc tế.",
+        "skills": "Giấy phép phù hợp, năng định loại tàu bay, kinh nghiệm giờ bay, quản lý nguồn lực tổ bay, ra quyết định và lãnh đạo.",
+        "discipline": "Áp lực trách nhiệm rất cao vì cơ trưởng chịu trách nhiệm cuối cùng về an toàn và quyết định khai thác."
+      }
+    },
+    {
+      "key": "flight-instructor",
+      "title": "Giáo viên bay",
+      "income": "130–280+ triệu/tháng",
+      "desc": "Phi công có năng lực huấn luyện, hướng dẫn học viên hoặc phi công đang chuyển loại, nâng cấp kỹ năng và chuẩn hóa quy trình bay.",
+      "insight": "Đây là bước chuyển từ người khai thác giỏi sang người đào tạo người khác. Giáo viên bay cần kiên nhẫn, chuẩn hóa kiến thức và biết đánh giá lỗi một cách khách quan.",
+      "tasks": [
+        "Huấn luyện bay thực tế hoặc buồng lái mô phỏng",
+        "Hướng dẫn quy trình chuẩn và kỹ năng xử lý tình huống",
+        "Đánh giá năng lực học viên hoặc phi công chuyển loại",
+        "Ghi nhận kết quả huấn luyện và đề xuất kế hoạch cải thiện"
+      ],
+      "skills": [
+        "Kỹ năng huấn luyện",
+        "Đánh giá năng lực bay",
+        "Giao tiếp sư phạm",
+        "Chuẩn hóa quy trình"
+      ],
+      "next": [
+        "Nâng cao năng lực thiết kế bài huấn luyện",
+        "Tham gia đánh giá tiêu chuẩn đào tạo của hãng",
+        "Rèn kỹ năng phản hồi, phân tích lỗi và quản lý rủi ro trong huấn luyện",
+        "Phát triển năng lực giám sát chương trình đào tạo bay"
+      ],
+      "fdi": {
+        "salary": "200–400+ triệu/tháng tùy phạm vi huấn luyện và năng định",
+        "english": "Cần tiếng Anh tốt để hướng dẫn, đánh giá, viết nhận xét huấn luyện và làm việc với giáo trình quốc tế.",
+        "skills": "Giấy phép và năng định giáo viên bay phù hợp, kinh nghiệm khai thác, kỹ năng sư phạm, đánh giá an toàn.",
+        "discipline": "Yêu cầu khách quan, chuẩn mực, không bỏ qua lỗi nhỏ và luôn đặt an toàn huấn luyện lên hàng đầu."
+      }
+    },
+    {
+      "key": "flight-training-supervisor",
+      "title": "Giám sát đào tạo bay",
+      "income": "160–350+ triệu/tháng",
+      "desc": "Vai trò quản lý chuyên môn trong đào tạo bay, giám sát chất lượng huấn luyện, tiêu chuẩn đánh giá, hồ sơ đào tạo và năng lực giáo viên.",
+      "insight": "Ở cấp này, năng lực bay vẫn quan trọng nhưng trọng tâm là kiểm soát chất lượng đào tạo, chuẩn hóa hệ thống và đảm bảo phi công được huấn luyện đúng tiêu chuẩn an toàn.",
+      "tasks": [
+        "Giám sát chương trình đào tạo bay",
+        "Kiểm tra chất lượng giáo viên và học viên",
+        "Rà soát hồ sơ huấn luyện, đánh giá và tái huấn luyện",
+        "Phối hợp với bộ phận an toàn, khai thác bay và quản lý chất lượng"
+      ],
+      "skills": [
+        "Quản lý đào tạo bay",
+        "Kiểm soát chất lượng huấn luyện",
+        "Phân tích dữ liệu huấn luyện",
+        "Quản trị an toàn"
+      ],
+      "next": [
+        "Xây dựng tiêu chuẩn đào tạo theo chiến lược của hãng",
+        "Quản lý đội ngũ giáo viên và chương trình huấn luyện nhiều loại tàu bay",
+        "Phối hợp với cơ quan quản lý, kiểm tra và đánh giá năng lực định kỳ",
+        "Phát triển tư duy lãnh đạo cấp phòng đào tạo bay"
+      ],
+      "fdi": {
+        "salary": "250–500+ triệu/tháng tùy hãng và quy mô đội bay",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tài liệu đào tạo, kiểm tra quốc tế, nhà sản xuất tàu bay và chuyên gia huấn luyện.",
+        "skills": "Quản lý đào tạo bay, kiểm soát chất lượng, phân tích dữ liệu an toàn, quản lý giáo viên, hiểu chuẩn khai thác quốc tế.",
+        "discipline": "Yêu cầu minh bạch, chuẩn hóa, lưu vết hồ sơ và chịu trách nhiệm cao về chất lượng đào tạo phi công."
+      }
+    },
+    {
+      "key": "flight-training-director",
+      "title": "Giám đốc đào tạo bay",
+      "income": "250–700+ triệu/tháng",
+      "desc": "Cấp lãnh đạo cao trong khối huấn luyện bay, chịu trách nhiệm chiến lược đào tạo phi công, chuẩn an toàn, năng lực đội bay, giáo trình, ngân sách và hệ thống đánh giá.",
+      "insight": "Ở cấp giám đốc đào tạo bay, năng lực chuyên môn bay là nền tảng. Điều quan trọng hơn là xây dựng hệ thống đào tạo an toàn, hiệu quả, có khả năng mở rộng và đáp ứng yêu cầu khai thác của hãng.",
+      "tasks": [
+        "Xây dựng chiến lược đào tạo phi công",
+        "Quản lý ngân sách, giáo trình, giáo viên và năng lực đào tạo",
+        "Làm việc với cơ quan quản lý, hãng bay, trung tâm huấn luyện và nhà sản xuất tàu bay",
+        "Giám sát chuẩn an toàn, kiểm tra định kỳ và cải tiến chương trình huấn luyện"
+      ],
+      "skills": [
+        "Chiến lược đào tạo bay",
+        "Lãnh đạo cấp cao",
+        "Quản trị an toàn hàng không",
+        "Quản lý hệ thống huấn luyện"
+      ],
+      "next": [
+        "Mở rộng sang quản lý khai thác bay cấp hãng",
+        "Tham gia ban an toàn hoặc ban điều hành hàng không",
+        "Tư vấn huấn luyện bay và an toàn hàng không",
+        "Phát triển năng lực quản trị tổng thể trong ngành hàng không"
+      ],
+      "fdi": {
+        "salary": "400–900+ triệu/tháng tùy quy mô hãng, đội bay và trách nhiệm khu vực",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành, có thể họp, đàm phán, trình bày và xử lý tài liệu kỹ thuật – pháp lý quốc tế.",
+        "skills": "Chiến lược huấn luyện, quản trị an toàn, quản lý ngân sách, quản lý đội ngũ chuyên gia, kiểm soát chất lượng đào tạo.",
+        "discipline": "Áp lực rất cao vì chất lượng đào tạo ảnh hưởng trực tiếp đến an toàn bay, uy tín hãng và năng lực vận hành đội bay."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "co-pho",
+      "title": "Cơ phó",
+      "short": "Phi công làm việc cùng cơ trưởng, tham gia điều khiển tàu bay và theo dõi vận hành chuyến bay.",
+      "subtitle": "Vị trí khai thác quan trọng sau giai đoạn đào tạo và chuyển loại.",
+      "role": "Thực hiện nhiệm vụ bay theo phân công, hỗ trợ cơ trưởng trong chuẩn bị, điều khiển, theo dõi và xử lý tình huống chuyến bay.",
+      "responsibilities": [
+        "Đảm bảo phần việc được phân công thực hiện đúng quy trình.",
+        "Theo dõi hệ thống, thông số bay, thời tiết và chỉ dẫn kiểm soát không lưu.",
+        "Phối hợp với cơ trưởng, tiếp viên, điều phái bay và kỹ thuật để bảo đảm an toàn chuyến bay."
+      ],
+      "tasks": [
+        "Tham gia họp chuẩn bị trước chuyến bay.",
+        "Kiểm tra tài liệu, kế hoạch bay, thời tiết và nhiên liệu theo phân công.",
+        "Điều khiển tàu bay hoặc theo dõi hệ thống theo vai trò được phân nhiệm.",
+        "Ghi nhận và báo cáo các tình huống bất thường sau chuyến bay."
+      ],
+      "skills": [
+        "Kỹ năng bay",
+        "Tiếng Anh hàng không",
+        "Quản lý nguồn lực tổ bay",
+        "Tập trung và kỷ luật"
+      ],
+      "degree": [
+        "Tốt nghiệp trung học phổ thông trở lên là điều kiện phổ biến để tham gia một số chương trình đào tạo phi công cơ bản.",
+        "Cần đáp ứng tiêu chuẩn tuyển sinh, tiếng Anh, sức khỏe hạng 1 và hoàn thành chương trình đào tạo được chấp thuận.",
+        "Không bắt buộc phải học đại học hàng không, nhưng nền tảng toán, lý, tiếng Anh và kỹ thuật là lợi thế lớn."
+      ],
+      "day": [
+        "Trước chuyến bay: kiểm tra lịch bay, hồ sơ, thời tiết, kế hoạch bay và họp tổ bay.",
+        "Trong chuyến bay: phối hợp điều khiển, theo dõi hệ thống, giao tiếp kiểm soát không lưu và tuân thủ quy trình.",
+        "Sau chuyến bay: hoàn tất báo cáo, ghi nhận bất thường và chuẩn bị cho chuyến tiếp theo nếu có."
+      ],
+      "next": "Muốn lên cơ trưởng cần tích lũy giờ bay, duy trì hồ sơ an toàn, vượt qua các kỳ kiểm tra, chứng minh năng lực ra quyết định và lãnh đạo buồng lái."
+    },
+    {
+      "key": "phi-cong-thuong-mai",
+      "title": "Phi công thương mại",
+      "short": "Phi công có giấy phép thương mại, đủ điều kiện thực hiện hoạt động bay có trả công theo phạm vi giấy phép và năng định.",
+      "subtitle": "Nền tảng pháp lý – chuyên môn quan trọng để làm việc trong hàng không dân dụng.",
+      "role": "Vận hành tàu bay theo giấy phép, năng định và nhiệm vụ được giao trong môi trường khai thác dân dụng.",
+      "responsibilities": [
+        "Duy trì hiệu lực giấy phép, năng định, sức khỏe và kiểm tra định kỳ.",
+        "Tuân thủ quy định khai thác, giới hạn thời gian bay và tiêu chuẩn an toàn.",
+        "Cập nhật kiến thức, quy trình, khí tượng, điều hướng và kỹ thuật bay."
+      ],
+      "tasks": [
+        "Hoàn thành huấn luyện lý thuyết và thực hành theo chương trình.",
+        "Duy trì hồ sơ giờ bay, kiểm tra năng lực và chứng nhận y tế.",
+        "Tham gia chuyển loại tàu bay khi được hãng phân công.",
+        "Thực hiện nhiệm vụ khai thác hoặc huấn luyện theo phạm vi giấy phép."
+      ],
+      "skills": [
+        "Điều khiển tàu bay",
+        "Điều hướng hàng không",
+        "Khí tượng hàng không",
+        "Quy trình an toàn"
+      ],
+      "degree": [
+        "Cần hoàn thành chương trình đào tạo phi công theo lộ trình được cơ quan có thẩm quyền chấp thuận.",
+        "Các yêu cầu thường gồm tiếng Anh tốt, sức khỏe hạng 1, kiến thức hàng không và năng lực thực hành bay.",
+        "Một số chương trình tuyển sinh phi công của hãng có thể yêu cầu độ tuổi, quốc tịch và chứng chỉ tiếng Anh cụ thể."
+      ],
+      "day": [
+        "Giai đoạn đào tạo: học lý thuyết, bay huấn luyện, bay thiết bị, mô phỏng và kiểm tra.",
+        "Giai đoạn khai thác: chuẩn bị chuyến bay, thực hiện nhiệm vụ bay, báo cáo sau chuyến bay.",
+        "Giai đoạn định kỳ: kiểm tra sức khỏe, kiểm tra năng lực, tái huấn luyện và cập nhật quy trình."
+      ],
+      "next": "Có thể phát triển thành cơ phó hãng hàng không, cơ trưởng sau khi đủ điều kiện giờ bay và năng lực khai thác."
+    },
+    {
+      "key": "co-truong",
+      "title": "Cơ trưởng",
+      "short": "Người chỉ huy chuyến bay, chịu trách nhiệm cao nhất về an toàn và quyết định khai thác.",
+      "subtitle": "Vị trí trọng tâm của nghề phi công dân dụng.",
+      "role": "Chỉ huy buồng lái, ra quyết định cuối cùng về vận hành, an toàn, phối hợp tổ bay và xử lý tình huống.",
+      "responsibilities": [
+        "Chịu trách nhiệm chính về an toàn chuyến bay.",
+        "Quản lý cơ phó, tổ bay và phối hợp với các bộ phận khai thác.",
+        "Đưa ra quyết định khi có thời tiết xấu, bất thường kỹ thuật hoặc thay đổi kế hoạch bay."
+      ],
+      "tasks": [
+        "Chủ trì chuẩn bị trước chuyến bay.",
+        "Phân công nhiệm vụ cho cơ phó và phối hợp tổ bay.",
+        "Ra quyết định cất cánh, hạ cánh, chuyển hướng hoặc xử lý khẩn nguy.",
+        "Đánh giá sau chuyến bay và báo cáo các vấn đề khai thác."
+      ],
+      "skills": [
+        "Lãnh đạo buồng lái",
+        "Ra quyết định",
+        "Quản trị rủi ro",
+        "Giao tiếp hàng không"
+      ],
+      "degree": [
+        "Cần có giấy phép, năng định, giờ bay và kết quả kiểm tra theo yêu cầu của cơ quan quản lý và hãng bay.",
+        "Cần đáp ứng tiêu chuẩn sức khỏe, năng lực khai thác, kỹ năng lãnh đạo và kinh nghiệm thực tế.",
+        "Đào tạo nâng cấp cơ trưởng thường do hãng tổ chức theo tiêu chuẩn nội bộ và quy định hàng không."
+      ],
+      "day": [
+        "Trước chuyến bay: kiểm tra toàn bộ kế hoạch, thời tiết, nhiên liệu, tình trạng tàu bay và phân công tổ bay.",
+        "Trong chuyến bay: chỉ huy buồng lái, ra quyết định và duy trì an toàn khai thác.",
+        "Sau chuyến bay: đánh giá hoạt động, báo cáo bất thường và phản hồi cho tổ bay khi cần."
+      ],
+      "next": "Có thể phát triển thành giáo viên bay, kiểm tra viên, giám sát đào tạo bay hoặc quản lý khai thác bay."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Sức khỏe và khả năng chịu áp lực",
+      "level": "100%",
+      "percent": "100%",
+      "url": ""
+    },
+    {
+      "name": "Tiếng Anh hàng không",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Tuân thủ quy trình an toàn",
+      "level": "100%",
+      "percent": "100%",
+      "url": ""
+    },
+    {
+      "name": "Kỹ năng điều khiển tàu bay",
+      "level": "98%",
+      "percent": "98%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý nguồn lực tổ bay",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ và hệ thống",
+      "items": [
+        {
+          "text": "Buồng lái mô phỏng",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống quản lý bay",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống liên lạc hàng không",
+          "url": ""
+        },
+        {
+          "text": "Tài liệu khai thác của hãng",
+          "url": ""
+        },
+        {
+          "text": "Bản tin khí tượng hàng không",
+          "url": ""
+        },
+        {
+          "text": "Hồ sơ kế hoạch bay",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Giấy phép và chứng nhận",
+      "items": [
+        {
+          "text": "Giấy phép phi công tư nhân",
+          "url": ""
+        },
+        {
+          "text": "Giấy phép phi công thương mại",
+          "url": ""
+        },
+        {
+          "text": "Năng định bay bằng thiết bị",
+          "url": ""
+        },
+        {
+          "text": "Năng định nhiều động cơ",
+          "url": ""
+        },
+        {
+          "text": "Năng định loại tàu bay",
+          "url": ""
+        },
+        {
+          "text": "Chứng nhận sức khỏe hạng 1",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh hàng không mức cao",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức khí tượng hàng không",
+          "url": ""
+        },
+        {
+          "text": "Quản trị an toàn hàng không",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng huấn luyện và đánh giá",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tự động hóa điều khiển bay",
+      "Cao về hỗ trợ, thấp về thay thế",
+      "Tàu bay hiện đại có nhiều hệ thống tự động hỗ trợ điều khiển và quản lý chuyến bay, nhưng phi công vẫn chịu trách nhiệm giám sát, ra quyết định và xử lý bất thường."
+    ],
+    [
+      "Theo dõi thông số và cảnh báo hệ thống",
+      "Trung bình – cao",
+      "Công nghệ có thể hỗ trợ cảnh báo, tối ưu đường bay và theo dõi dữ liệu, nhưng cần phi công hiểu bối cảnh và quyết định đúng thời điểm."
+    ],
+    [
+      "Lập kế hoạch bay và tối ưu nhiên liệu",
+      "Trung bình",
+      "Phần mềm và trí tuệ nhân tạo có thể hỗ trợ tính toán, nhưng phi công và bộ phận điều phái vẫn cần kiểm tra rủi ro thời tiết, tải trọng, sân bay dự bị và giới hạn khai thác."
+    ],
+    [
+      "Ra quyết định trong tình huống bất thường",
+      "Thấp",
+      "Các tình huống khẩn nguy, thời tiết phức tạp, bất thường kỹ thuật và phối hợp con người vẫn cần kinh nghiệm, phán đoán và trách nhiệm của phi công."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Hiểu sâu hệ thống tự động của tàu bay thay vì chỉ biết thao tác theo quy trình.",
+      "Rèn năng lực giám sát, phát hiện sai lệch và can thiệp đúng lúc khi hệ thống tự động hoạt động không như kỳ vọng.",
+      "Duy trì kỹ năng bay thủ công, xử lý tình huống và ra quyết định trong điều kiện áp lực cao.",
+      "Phát triển năng lực quản lý nguồn lực tổ bay, giao tiếp và lãnh đạo buồng lái.",
+      "Nâng cấp kiến thức dữ liệu bay, an toàn khai thác và đào tạo để tiến vào các vai trò giáo viên hoặc quản lý đào tạo."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu phi công phục hồi theo tăng trưởng hàng không",
+      "Du lịch, thương mại, hàng không giá rẻ, đường bay quốc tế và mở rộng đội bay tiếp tục tạo nhu cầu dài hạn với phi công đạt chuẩn."
+    ],
+    [
+      "Tiêu chuẩn tuyển chọn ngày càng khắt khe",
+      "Sức khỏe, tiếng Anh, tâm lý, kỷ luật, hồ sơ đào tạo và khả năng thích nghi với công nghệ buồng lái hiện đại sẽ được đánh giá chặt hơn."
+    ],
+    [
+      "Chi phí đào tạo vẫn là rào cản lớn",
+      "Người theo nghề cần chuẩn bị tài chính, lộ trình đào tạo, khả năng thi tuyển và phương án dự phòng vì chi phí học phi công rất cao."
+    ],
+    [
+      "Tự động hóa tăng nhưng chưa thay thế phi công",
+      "Công nghệ giúp giảm tải và tăng an toàn, nhưng trách nhiệm pháp lý, giám sát hệ thống và quyết định trong tình huống bất thường vẫn thuộc về con người."
+    ]
+  ],
+  "transitions": [],
+  "market": [
+    [
+      "Thành phố Hà Nội",
+      "Rất cao",
+      "Trung tâm khai thác lớn với sân bay Nội Bài, nhiều đường bay nội địa và quốc tế, phù hợp cơ phó, cơ trưởng, giáo viên bay và nhân sự khai thác bay."
+    ],
+    [
+      "Thành phố Hồ Chí Minh mới",
+      "Rất cao",
+      "Sau sắp xếp hành chính, khu vực TP.HCM mở rộng tiếp tục là đầu mối hàng không lớn nhất phía Nam với sân bay Tân Sơn Nhất và liên kết vùng Đông Nam Bộ."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Đầu mối hàng không miền Trung, có vai trò quan trọng với du lịch, đường bay nội địa, quốc tế và khai thác mùa cao điểm."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Có nhu cầu hàng không gắn với cảng biển, logistics, công nghiệp, du lịch và kết nối vùng duyên hải phía Bắc."
+    ],
+    [
+      "Khánh Hòa",
+      "Cao",
+      "Khu vực có sân bay Cam Ranh, mạnh về du lịch quốc tế, nghỉ dưỡng và đường bay mùa cao điểm."
+    ],
+    [
+      "An Giang mới",
+      "Trung bình – cao",
+      "Khu vực Phú Quốc sau sắp xếp thuộc không gian hành chính mới, tiếp tục có vai trò lớn với du lịch biển đảo và khai thác hàng không du lịch."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình",
+      "Đầu mối hàng không vùng Đồng bằng sông Cửu Long, có tiềm năng tăng trưởng khi du lịch, thương mại và kết nối vùng phát triển."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực rất cao vì phi công chịu trách nhiệm trực tiếp đến an toàn sinh mạng hành khách và tổ bay.",
+        "Công việc đòi hỏi tập trung dài, ra quyết định nhanh và tuân thủ tuyệt đối quy trình.",
+        "Các tình huống thời tiết xấu, chậm chuyến, thay đổi đường bay hoặc bất thường kỹ thuật có thể tạo áp lực lớn."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Lịch bay thay đổi, bay sớm, bay đêm, bay cuối tuần hoặc ngày lễ có thể ảnh hưởng mạnh đến sinh hoạt gia đình.",
+        "Phi công đường bay quốc tế có thể phải xa nhà nhiều ngày, lệch múi giờ và cần thời gian hồi phục.",
+        "Khi lên vai trò đào tạo hoặc quản lý, lịch làm việc có thể ổn định hơn nhưng trách nhiệm chuyên môn tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Nghề yêu cầu duy trì sức khỏe nghiêm ngặt; mất chứng nhận y tế có thể ảnh hưởng trực tiếp đến khả năng bay.",
+        "Lệch múi giờ, thiếu ngủ, áp suất, tiếng ồn và lịch bay dày có thể ảnh hưởng thể chất và tinh thần.",
+        "Cần quản lý giấc ngủ, dinh dưỡng, thể lực, kiểm tra y tế định kỳ và hạn chế các thói quen gây rủi ro sức khỏe."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Thu nhập cao nhưng chi phí đào tạo, áp lực kiểm tra và yêu cầu sức khỏe cũng rất cao.",
+        "Không phải ai học xong cũng chắc chắn được hãng tuyển hoặc được bay ngay; kết quả phụ thuộc giấy phép, năng định, thị trường và năng lực cá nhân.",
+        "Phi công phải học và kiểm tra gần như suốt sự nghiệp, không có giai đoạn hoàn toàn ngừng cập nhật."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chọn nghề chỉ vì thu nhập cao mà không đánh giá sức khỏe, tiếng Anh, chi phí đào tạo và áp lực an toàn.",
+    "Không chuẩn bị tài chính đủ dài cho lộ trình học, thi, chuyển loại và thời gian chờ tuyển dụng.",
+    "Xem nhẹ tiếng Anh hàng không, phát âm, nghe hiểu kiểm soát không lưu và giao tiếp trong tình huống khẩn.",
+    "Không duy trì thể lực, giấc ngủ và thói quen sống phù hợp với nghề bay.",
+    "Không tìm hiểu kỹ trung tâm đào tạo, giấy phép, khả năng chuyển đổi bằng cấp và yêu cầu của hãng bay."
+  ],
+  "faq": [
+    [
+      "Nghề phi công dân dụng có dễ xin việc không?",
+      "Không dễ. Nhu cầu dài hạn có, nhưng đầu vào rất khắt khe về sức khỏe, tiếng Anh, chi phí đào tạo, giấy phép, năng định, giờ bay và nhu cầu tuyển dụng từng hãng."
+    ],
+    [
+      "Học phi công có bắt buộc phải học đại học không?",
+      "Không phải chương trình nào cũng bắt buộc đại học. Một số chương trình tuyển sinh phi công yêu cầu tốt nghiệp trung học phổ thông trở lên, nhưng người học phải đạt tiêu chuẩn sức khỏe, tiếng Anh, năng lực học thuật và hoàn thành đào tạo bay theo quy định."
+    ],
+    [
+      "Cần tiếng Anh ở mức nào để làm phi công?",
+      "Cần tiếng Anh tốt, đặc biệt là tiếng Anh hàng không. Nhiều chương trình tuyển sinh hoặc hãng bay đặt yêu cầu chứng chỉ tiếng Anh cụ thể; trong khai thác thực tế, phi công phải nghe – nói rõ ràng với kiểm soát không lưu và tổ bay."
+    ],
+    [
+      "Chi phí học phi công có cao không?",
+      "Rất cao. Chi phí phụ thuộc chương trình, quốc gia đào tạo, giờ bay, loại giấy phép, chuyển loại tàu bay và chính sách tài trợ hoặc cam kết của từng hãng."
+    ],
+    [
+      "Mất bao lâu để từ cơ phó lên cơ trưởng?",
+      "Thường cần nhiều năm tích lũy giờ bay, kinh nghiệm khai thác, kết quả kiểm tra tốt, sức khỏe ổn định và đạt tiêu chuẩn nâng cấp của hãng. Thời gian cụ thể phụ thuộc loại tàu bay, tốc độ phát triển đội bay và năng lực cá nhân."
+    ],
+    [
+      "AI có thay thế phi công không?",
+      "Trong tương lai gần, AI và tự động hóa chủ yếu hỗ trợ phi công chứ khó thay thế hoàn toàn. Phi công vẫn cần giám sát hệ thống, ra quyết định, xử lý bất thường và chịu trách nhiệm an toàn."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Phi công Bay Việt",
+      "strength": "Đơn vị đào tạo phi công tại Việt Nam, có lộ trình từ tuyển sinh, đào tạo cơ bản, đào tạo giấy phép và huấn luyện chuyển tiếp theo tiêu chuẩn hàng không.",
+      "url": ""
+    },
+    {
+      "name": "Trung tâm Huấn luyện bay – Vietnam Airlines",
+      "strength": "Gắn với hệ sinh thái đào tạo và huấn luyện phi công của hãng hàng không, phù hợp người tìm hiểu lộ trình tuyển sinh phi công trong nước.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Hàng không Việt Nam",
+      "strength": "Phù hợp người muốn học nền tảng về hàng không, khai thác, quản lý vận tải hàng không và các mảng liên quan đến ngành bay.",
+      "url": ""
+    },
+    {
+      "name": "Các trường bay quốc tế được công nhận",
+      "strength": "Phù hợp giai đoạn đào tạo bay thực hành, giấy phép và giờ bay theo chương trình được hãng hoặc cơ quan quản lý chấp thuận.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Phi công dân dụng là nghề có thu nhập rất cao, danh giá và có nhu cầu dài hạn trong ngành hàng không, nhưng cũng là nghề có rào cản lớn về sức khỏe, tiếng Anh, chi phí đào tạo, kỷ luật và áp lực an toàn. Người phù hợp cần chuẩn bị kỹ lộ trình tài chính, tiêu chuẩn y tế, năng lực học tập, khả năng chịu áp lực và tinh thần học suốt đời. Để đi xa, phi công cần phát triển từ kỹ năng bay sang lãnh đạo buồng lái, huấn luyện, quản trị an toàn và quản lý đào tạo bay."
+}

@@ -1,0 +1,678 @@
+{
+  "context": {
+    "field": "Marketing – Kinh tế số",
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Hoạch định truyền thông",
+  "lead": "Nghề hoạch định truyền thông phù hợp với người có tư duy chiến lược, thích phân tích khách hàng, kênh truyền thông, ngân sách và hiệu quả chiến dịch. Đây là nghề đứng giữa marketing, truyền thông, dữ liệu, sáng tạo và kinh doanh: người làm không chỉ chọn kênh quảng cáo mà còn phải hiểu mục tiêu thương hiệu, hành trình khách hàng, thị trường, hành vi tiêu dùng và cách phân bổ ngân sách để tạo tác động truyền thông rõ ràng. Để đi xa, người làm hoạch định truyền thông cần vượt khỏi việc lập kế hoạch kênh đơn lẻ, phát triển năng lực chiến lược, nghiên cứu, đo lường, phối hợp đa phòng ban và quản trị truyền thông tích hợp.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích chiến lược",
+        "ci-good"
+      ],
+      [
+        "Tư duy dữ liệu",
+        "ci-good"
+      ],
+      [
+        "Hiểu khách hàng",
+        "ci-good"
+      ],
+      [
+        "Áp lực theo chiến dịch",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại phân tích",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình"
+      ],
+      [
+        "Logic dữ liệu",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Sáng tạo",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Biết chuyển mục tiêu kinh doanh thành mục tiêu truyền thông rõ ràng.",
+      "Hiểu hành trình khách hàng, vai trò từng kênh và cách phối hợp kênh trả phí, kênh sở hữu, kênh lan truyền.",
+      "Có khả năng đọc số liệu, rút ra insight và điều chỉnh kế hoạch theo hiệu quả thực tế.",
+      "Giao tiếp tốt với khách hàng, đội sáng tạo, đội nội dung, đội quảng cáo, nghiên cứu thị trường và ban lãnh đạo."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Hoạch định truyền thông"
+    ],
+    [
+      "Tên quốc tế",
+      "Media Planning"
+    ],
+    [
+      "Lĩnh vực",
+      "Marketing – truyền thông – kinh tế số"
+    ],
+    [
+      "Nhóm tính chất",
+      "Chiến lược, dữ liệu, khách hàng, kênh truyền thông"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–40"
+    ],
+    [
+      "Môi trường",
+      "Công ty truyền thông, agency, thương hiệu, nền tảng số, thương mại điện tử"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật xu hướng/nền tảng",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Đội thương hiệu, sáng tạo, nội dung, quảng cáo số, nghiên cứu thị trường, bán hàng, thương mại điện tử, báo chí, nhà cung cấp truyền thông và nền tảng quảng cáo"
+    ]
+  ],
+  "path": [
+    {
+      "key": "media-planning-executive",
+      "title": "Chuyên viên hoạch định truyền thông",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề hoạch định truyền thông, thường hỗ trợ nghiên cứu khách hàng, phân tích kênh, lập kế hoạch truyền thông, theo dõi ngân sách và tổng hợp báo cáo chiến dịch.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên học cách hiểu mục tiêu chiến dịch, đọc dữ liệu kênh, phân tích đối tượng mục tiêu và trình bày kế hoạch rõ ràng thay vì chỉ làm bảng ngân sách hoặc lịch đăng tải.",
+      "tasks": [
+        "Thu thập thông tin thị trường, khách hàng và đối thủ",
+        "Hỗ trợ lập kế hoạch kênh truyền thông",
+        "Theo dõi ngân sách, lịch triển khai và chỉ số chiến dịch",
+        "Tổng hợp báo cáo hiệu quả truyền thông"
+      ],
+      "skills": [
+        "Tư duy marketing cơ bản",
+        "Excel hoặc Google Sheets",
+        "Phân tích khách hàng",
+        "Trình bày kế hoạch"
+      ],
+      "next": [
+        "Hiểu rõ mục tiêu nhận biết, cân nhắc, chuyển đổi và giữ chân khách hàng",
+        "Nắm vai trò của các kênh như mạng xã hội, tìm kiếm, video, báo chí, KOL/KOC, thương mại điện tử và sự kiện",
+        "Biết đọc các chỉ số cơ bản như độ phủ, tần suất, lượt tiếp cận, tương tác, chi phí và chuyển đổi",
+        "Rèn kỹ năng viết đề xuất truyền thông ngắn gọn, logic và dễ hiểu"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Cần đọc hiểu báo cáo, tài liệu nền tảng, brief và thuật ngữ truyền thông bằng tiếng Anh; giao tiếp cơ bản là lợi thế.",
+        "skills": "Biết dùng Excel/Google Sheets, công cụ phân tích nền tảng, lập kế hoạch kênh và báo cáo chiến dịch.",
+        "discipline": "Yêu cầu đúng deadline, trình bày rõ giả định, lưu vết số liệu và phối hợp theo quy trình."
+      }
+    },
+    {
+      "key": "senior-media-planner",
+      "title": "Chuyên viên cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách xây dựng kế hoạch truyền thông cho chiến dịch hoặc nhóm sản phẩm, có khả năng phân tích dữ liệu, đề xuất kênh, phân bổ ngân sách và làm việc trực tiếp với khách hàng hoặc quản lý thương hiệu.",
+      "insight": "Đây là bước chuyển từ hỗ trợ kế hoạch sang sở hữu một phần chiến lược truyền thông. Người làm tốt cần biết giải thích vì sao chọn kênh, ngân sách, thông điệp và cách đo lường.",
+      "tasks": [
+        "Xây dựng kế hoạch truyền thông theo mục tiêu chiến dịch",
+        "Phân tích đối tượng mục tiêu, kênh và điểm chạm truyền thông",
+        "Đề xuất phân bổ ngân sách theo giai đoạn",
+        "Theo dõi hiệu quả và tối ưu kế hoạch khi chiến dịch chạy"
+      ],
+      "skills": [
+        "Lập kế hoạch truyền thông tích hợp",
+        "Phân tích dữ liệu chiến dịch",
+        "Phân bổ ngân sách",
+        "Thuyết trình và bảo vệ đề xuất"
+      ],
+      "next": [
+        "Biết xây dựng chiến lược theo phễu khách hàng và hành trình mua hàng",
+        "Hiểu cách phối hợp truyền thông thương hiệu và truyền thông chuyển đổi",
+        "Có khả năng đánh giá hiệu quả giữa nhiều kênh",
+        "Rèn kỹ năng hướng dẫn nhân sự mới và quản lý một phần chiến dịch"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần đọc, viết và thuyết trình kế hoạch bằng tiếng Anh ở mức khá khi làm với thương hiệu hoặc quản lý nước ngoài.",
+        "skills": "Phân tích dữ liệu, lập kế hoạch đa kênh, báo cáo hiệu quả, hiểu công cụ quảng cáo số và nghiên cứu thị trường.",
+        "discipline": "Áp lực cao hơn về độ chính xác, tính logic của kế hoạch và khả năng giải trình với nhiều bên."
+      }
+    },
+    {
+      "key": "media-planning-team-lead",
+      "title": "Trưởng nhóm hoạch định truyền thông",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm hoạch định truyền thông, phân công nghiên cứu, kiểm tra kế hoạch kênh, ngân sách, báo cáo và phối hợp với các nhóm sáng tạo, quảng cáo, nội dung, thương hiệu.",
+      "insight": "Trưởng nhóm cần chuyển từ làm kế hoạch cá nhân sang kiểm soát chất lượng tư duy của cả nhóm. Đây là giai đoạn quan trọng để phát triển năng lực quản lý và tư duy chiến lược truyền thông.",
+      "tasks": [
+        "Quản lý nhóm chuyên viên hoạch định truyền thông",
+        "Rà soát chiến lược kênh, ngân sách và kế hoạch triển khai",
+        "Phối hợp với sáng tạo, nội dung, quảng cáo, nghiên cứu và khách hàng",
+        "Đánh giá hiệu quả chiến dịch và đề xuất cải thiện"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Chiến lược truyền thông",
+        "Đo lường hiệu quả",
+        "Điều phối đa bộ phận"
+      ],
+      "next": [
+        "Có năng lực xây dựng khung chiến lược truyền thông cho nhiều nhóm sản phẩm",
+        "Biết quản lý năng lực nhân sự và quy trình lập kế hoạch",
+        "Hiểu ngân sách năm, kế hoạch quý và cách gắn truyền thông với mục tiêu kinh doanh",
+        "Rèn kỹ năng làm việc với lãnh đạo, khách hàng lớn và đối tác truyền thông"
+      ],
+      "fdi": {
+        "salary": "50–85 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, thuyết trình, viết kế hoạch và xử lý phản hồi từ khu vực hoặc tập đoàn.",
+        "skills": "Quản lý chiến dịch đa kênh, đo lường hiệu quả, quản trị ngân sách, hiểu thương hiệu và hiệu quả kinh doanh.",
+        "discipline": "Yêu cầu quản trị deadline, chất lượng đầu ra, phối hợp đa bên và chịu trách nhiệm về kết quả của nhóm."
+      }
+    },
+    {
+      "key": "communications-manager",
+      "title": "Trưởng phòng truyền thông",
+      "income": "45–90 triệu/tháng",
+      "desc": "Vị trí quản lý cấp phòng, chịu trách nhiệm chiến lược truyền thông, ngân sách, kênh truyền thông, thông điệp, hiệu quả chiến dịch và hình ảnh thương hiệu trên nhiều điểm chạm.",
+      "insight": "Ở cấp trưởng phòng, hoạch định truyền thông không còn là chọn kênh mà là quản trị toàn bộ tác động truyền thông đến thương hiệu, doanh thu, niềm tin khách hàng và rủi ro danh tiếng.",
+      "tasks": [
+        "Xây dựng chiến lược truyền thông theo năm, quý và chiến dịch",
+        "Quản lý ngân sách truyền thông và hiệu quả đầu tư",
+        "Làm việc với ban lãnh đạo, agency, báo chí, đối tác và các phòng ban",
+        "Quản lý rủi ro truyền thông và nhất quán thông điệp thương hiệu"
+      ],
+      "skills": [
+        "Chiến lược truyền thông thương hiệu",
+        "Quản trị ngân sách",
+        "Lãnh đạo phòng ban",
+        "Quản trị khủng hoảng truyền thông"
+      ],
+      "next": [
+        "Nắm vững chiến lược thương hiệu và chiến lược kinh doanh",
+        "Có khả năng quản trị truyền thông tích hợp trên nhiều kênh và nhiều thị trường",
+        "Biết xây dựng hệ thống đo lường hiệu quả truyền thông",
+        "Phát triển năng lực lãnh đạo cấp cao và quản trị danh tiếng doanh nghiệp"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với khu vực, tập đoàn, agency quốc tế và đối tác truyền thông.",
+        "skills": "Chiến lược truyền thông tích hợp, quản trị thương hiệu, quản trị danh tiếng, ngân sách, dữ liệu và lãnh đạo đội nhóm.",
+        "discipline": "Áp lực cao về chỉ tiêu, hình ảnh thương hiệu, tốc độ phản ứng và phối hợp với nhiều bên liên quan."
+      }
+    },
+    {
+      "key": "communications-director",
+      "title": "Giám đốc truyền thông",
+      "income": "80–250+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình truyền thông, chịu trách nhiệm định hướng chiến lược truyền thông toàn doanh nghiệp, danh tiếng thương hiệu, quan hệ công chúng, truyền thông nội bộ, truyền thông số và tác động đến tăng trưởng kinh doanh.",
+      "insight": "Ở cấp giám đốc truyền thông, năng lực lập kế hoạch chỉ là nền tảng. Điều quan trọng hơn là tư duy lãnh đạo, quản trị danh tiếng, ra quyết định trong khủng hoảng, làm việc với ban điều hành và gắn truyền thông với tăng trưởng dài hạn.",
+      "tasks": [
+        "Định hướng chiến lược truyền thông toàn doanh nghiệp",
+        "Quản trị danh tiếng thương hiệu và truyền thông khủng hoảng",
+        "Lãnh đạo đội truyền thông, agency và đối tác chiến lược",
+        "Tham gia các quyết định lớn về thương hiệu, thị trường, sản phẩm và tăng trưởng"
+      ],
+      "skills": [
+        "Lãnh đạo cấp cao",
+        "Quản trị danh tiếng",
+        "Chiến lược thương hiệu",
+        "Ra quyết định trong khủng hoảng"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc marketing",
+        "Tham gia ban điều hành doanh nghiệp",
+        "Tư vấn chiến lược truyền thông và thương hiệu",
+        "Phát triển năng lực quản trị tăng trưởng và chuyển đổi số truyền thông"
+      ],
+      "fdi": {
+        "salary": "150–350+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, truyền thông quốc tế, lãnh đạo khu vực và đối tác chiến lược.",
+        "skills": "Chiến lược truyền thông cấp doanh nghiệp, quản trị danh tiếng, truyền thông khủng hoảng, lãnh đạo cấp cao, dữ liệu truyền thông.",
+        "discipline": "Áp lực rất cao, yêu cầu ra quyết định nhanh, thận trọng, minh bạch và chịu trách nhiệm lớn với hình ảnh doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+  {
+    "key": "media-planner",
+    "title": "Chuyên viên hoạch định truyền thông",
+    "short": "Nghiên cứu khách hàng, lập kế hoạch truyền thông và phân bổ ngân sách cho chiến dịch.",
+    "subtitle": "Vị trí cốt lõi của nghề hoạch định truyền thông.",
+    "role": "Nghiên cứu hành vi khách hàng, lựa chọn kênh truyền thông phù hợp, xây dựng kế hoạch triển khai và phân bổ ngân sách để đạt mục tiêu truyền thông.",
+    "responsibilities": [
+      "Đảm bảo kế hoạch truyền thông phù hợp với mục tiêu kinh doanh và marketing.",
+      "Phân bổ ngân sách hợp lý giữa các kênh truyền thông.",
+      "Đề xuất chiến lược tiếp cận khách hàng mục tiêu.",
+      "Theo dõi và đánh giá hiệu quả kế hoạch truyền thông."
+    ],
+    "tasks": [
+      "Nghiên cứu khách hàng mục tiêu và hành vi tiếp nhận thông tin.",
+      "Phân tích thị trường và đối thủ cạnh tranh.",
+      "Lập kế hoạch truyền thông cho chiến dịch.",
+      "Đề xuất ngân sách và phân bổ nguồn lực.",
+      "Theo dõi kết quả và đề xuất tối ưu."
+    ],
+    "skills": [
+      "Nghiên cứu thị trường",
+      "Phân tích dữ liệu",
+      "Lập kế hoạch",
+      "Tư duy chiến lược",
+      "Kỹ năng trình bày"
+    ],
+    "degree": [
+      "Đại học marketing, truyền thông, báo chí, quản trị kinh doanh hoặc ngành liên quan.",
+      "Ưu tiên ứng viên có kiến thức về hành vi khách hàng và nghiên cứu thị trường."
+    ],
+    "day": [
+      "Sáng phân tích dữ liệu chiến dịch và thị trường.",
+      "Trong ngày xây dựng hoặc điều chỉnh kế hoạch truyền thông.",
+      "Làm việc với các bộ phận marketing, nội dung và quảng cáo để triển khai kế hoạch."
+    ],
+    "next": "Có thể phát triển lên chuyên viên hoạch định truyền thông cấp cao hoặc trưởng nhóm hoạch định truyền thông."
+  },
+  {
+    "key": "integrated-media-planner",
+    "title": "Chuyên viên hoạch định truyền thông tích hợp",
+    "short": "Xây dựng kế hoạch phối hợp nhiều kênh truyền thông trong cùng một chiến dịch.",
+    "subtitle": "Phù hợp với các doanh nghiệp lớn, tập đoàn và agency truyền thông.",
+    "role": "Xây dựng kế hoạch truyền thông tổng thể, phối hợp nhiều kênh như mạng xã hội, báo chí, quảng cáo ngoài trời, sự kiện và người ảnh hưởng nhằm tạo hiệu quả đồng bộ.",
+    "responsibilities": [
+      "Đảm bảo các kênh truyền thông hoạt động thống nhất.",
+      "Tối ưu hiệu quả tổng thể thay vì từng kênh riêng lẻ.",
+      "Xây dựng lộ trình tiếp cận khách hàng xuyên suốt.",
+      "Đánh giá hiệu quả tổng thể của chiến dịch truyền thông."
+    ],
+    "tasks": [
+      "Lập kế hoạch truyền thông đa kênh.",
+      "Xác định vai trò của từng kênh trong chiến dịch.",
+      "Phối hợp với các bộ phận nội dung, quảng cáo, PR và thương hiệu.",
+      "Theo dõi mức độ đóng góp của từng kênh."
+    ],
+    "skills": [
+      "Hoạch định truyền thông",
+      "Tư duy tích hợp",
+      "Quản lý dự án",
+      "Phân tích hành trình khách hàng",
+      "Kỹ năng phối hợp đa phòng ban"
+    ],
+    "degree": [
+      "Đại học marketing, truyền thông, quản trị kinh doanh hoặc ngành liên quan.",
+      "Ưu tiên ứng viên có kinh nghiệm làm việc với nhiều kênh truyền thông."
+    ],
+    "day": [
+      "Theo dõi hiệu quả các kênh đang triển khai.",
+      "Điều chỉnh kế hoạch phối hợp giữa các kênh truyền thông.",
+      "Làm việc với agency, đối tác và các nhóm chuyên môn."
+    ],
+    "next": "Có thể phát triển lên trưởng nhóm hoạch định truyền thông hoặc quản lý chiến lược truyền thông."
+  },
+  {
+    "key": "communication-strategist",
+    "title": "Chuyên viên chiến lược truyền thông",
+    "short": "Nghiên cứu thị trường, khách hàng và xây dựng định hướng truyền thông dài hạn.",
+    "subtitle": "Vị trí có tính chiến lược cao trong nghề hoạch định truyền thông.",
+    "role": "Phân tích thị trường, xu hướng tiêu dùng, hành vi khách hàng và bối cảnh cạnh tranh để xây dựng chiến lược truyền thông cho thương hiệu hoặc doanh nghiệp.",
+    "responsibilities": [
+      "Định hướng chiến lược truyền thông cho thương hiệu.",
+      "Xác định thông điệp và hướng tiếp cận khách hàng.",
+      "Phát hiện cơ hội tăng trưởng thông qua truyền thông.",
+      "Đảm bảo các chiến dịch phù hợp với định vị thương hiệu."
+    ],
+    "tasks": [
+      "Nghiên cứu khách hàng và thị trường.",
+      "Phân tích dữ liệu truyền thông và xu hướng ngành.",
+      "Xây dựng chiến lược truyền thông trung và dài hạn.",
+      "Tư vấn định hướng cho các chiến dịch lớn."
+    ],
+    "skills": [
+      "Tư duy chiến lược",
+      "Nghiên cứu thị trường",
+      "Phân tích dữ liệu",
+      "Xây dựng thông điệp",
+      "Thuyết trình và tư vấn"
+    ],
+    "degree": [
+      "Đại học marketing, truyền thông, kinh doanh hoặc ngành liên quan.",
+      "Ưu tiên người có kinh nghiệm nghiên cứu thị trường, thương hiệu hoặc hoạch định truyền thông."
+    ],
+    "day": [
+      "Phân tích dữ liệu khách hàng và thị trường.",
+      "Xây dựng hoặc rà soát chiến lược truyền thông.",
+      "Làm việc với lãnh đạo, bộ phận thương hiệu và marketing để định hướng chiến dịch."
+    ],
+    "next": "Có thể phát triển lên trưởng nhóm hoạch định truyền thông, trưởng phòng truyền thông hoặc giám đốc truyền thông."
+  }
+  ],
+  "skills": [
+    {
+      "name": "Lập kế hoạch truyền thông",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích khách hàng & thị trường",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Đo lường hiệu quả chiến dịch",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Quản trị ngân sách truyền thông",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Thuyết trình & bảo vệ kế hoạch",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ",
+      "items": [
+        {
+          "text": "Excel / Google Sheets",
+          "url": ""
+        },
+        {
+          "text": "Google Analytics",
+          "url": ""
+        },
+        {
+          "text": "Meta Ads Manager",
+          "url": ""
+        },
+        {
+          "text": "Google Ads",
+          "url": ""
+        },
+        {
+          "text": "TikTok Ads Manager",
+          "url": ""
+        },
+        {
+          "text": "Looker Studio",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Nền tảng & dữ liệu",
+      "items": [
+        {
+          "text": "Mạng xã hội",
+          "url": ""
+        },
+        {
+          "text": "Tìm kiếm",
+          "url": ""
+        },
+        {
+          "text": "Video ngắn",
+          "url": ""
+        },
+        {
+          "text": "Thương mại điện tử",
+          "url": ""
+        },
+        {
+          "text": "Dữ liệu khách hàng sở hữu",
+          "url": ""
+        },
+        {
+          "text": "Khảo sát thị trường",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh ngành marketing",
+          "url": ""
+        },
+        {
+          "text": "Tư duy dữ liệu",
+          "url": ""
+        },
+        {
+          "text": "Viết brief sáng tạo",
+          "url": ""
+        },
+        {
+          "text": "Quản trị thương hiệu",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tổng hợp dữ liệu và báo cáo chiến dịch",
+      "Cao",
+      "AI có thể hỗ trợ tổng hợp số liệu, tạo bảng báo cáo, phát hiện bất thường và đề xuất góc nhìn ban đầu."
+    ],
+    [
+      "Nghiên cứu khách hàng và đối thủ",
+      "Trung bình – cao",
+      "AI hỗ trợ thu thập, tóm tắt và phân nhóm thông tin nhanh hơn, nhưng vẫn cần con người kiểm chứng nguồn và hiểu bối cảnh thị trường."
+    ],
+    [
+      "Gợi ý kênh, thông điệp và lịch triển khai",
+      "Trung bình",
+      "AI có thể gợi ý cấu trúc kế hoạch, nhưng lựa chọn chiến lược cần dựa trên mục tiêu thương hiệu, ngân sách, dữ liệu và kinh nghiệm thực tế."
+    ],
+    [
+      "Thuyết phục lãnh đạo, khách hàng và xử lý khủng hoảng",
+      "Thấp",
+      "Các quyết định liên quan đến danh tiếng, chính trị nội bộ, rủi ro thương hiệu và đàm phán vẫn cần con người chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng AI để tăng tốc nghiên cứu, tóm tắt dữ liệu, lập khung kế hoạch và tạo nhiều phương án truyền thông.",
+      "Không phụ thuộc hoàn toàn vào AI; phải biết kiểm chứng dữ liệu, nguồn thông tin và giả định chiến lược.",
+      "Nâng cấp năng lực phân tích hành trình khách hàng, đo lường hiệu quả và phân bổ ngân sách.",
+      "Hiểu dữ liệu khách hàng sở hữu, quyền riêng tư dữ liệu và cách giảm phụ thuộc vào một nền tảng quảng cáo.",
+      "Phát triển kỹ năng kể chuyện bằng dữ liệu, thuyết trình và tư vấn chiến lược cho lãnh đạo hoặc khách hàng."
+    ]
+  },
+  "forecast": [
+    [
+      "Truyền thông ngày càng dựa trên dữ liệu",
+      "Người làm hoạch định truyền thông cần hiểu dữ liệu hành vi, dữ liệu nền tảng, dữ liệu bán hàng và dữ liệu khách hàng sở hữu để lập kế hoạch chính xác hơn."
+    ],
+    [
+      "Hành trình khách hàng không còn tuyến tính",
+      "Người tiêu dùng có thể biết đến, cân nhắc, so sánh và mua hàng qua nhiều điểm chạm như mạng xã hội, tìm kiếm, video ngắn, sàn thương mại điện tử, cộng đồng và nội dung từ người ảnh hưởng."
+    ],
+    [
+      "AI làm giảm giá trị của công việc lập kế hoạch máy móc",
+      "Các phần việc tóm tắt dữ liệu, lập bảng, tạo báo cáo và gợi ý ý tưởng cơ bản sẽ được tự động hóa nhiều hơn; giá trị cao nằm ở chiến lược, phán đoán và phối hợp thực thi."
+    ],
+    [
+      "Quản trị thương hiệu và rủi ro truyền thông quan trọng hơn",
+      "Trong môi trường mạng xã hội lan truyền nhanh, người làm truyền thông cần biết dự báo phản ứng công chúng, kiểm soát thông điệp và phối hợp xử lý khủng hoảng."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Performance Marketing (Tiếp thị hiệu suất)",
+      "url": "/nghe-nghiep/performance-marketing",
+      "desc": "Phù hợp người muốn đi sâu vào quảng cáo theo hiệu quả, tối ưu chi phí, chuyển đổi, dữ liệu và tăng trưởng doanh thu."
+    },
+    {
+      "title": "Digital Marketing (Tiếp thị số)",
+      "url": "/nghe-nghiep/digital-marketing",
+      "desc": "Hướng chuyển gần với hoạch định truyền thông, mở rộng sang triển khai kênh số, nội dung, quảng cáo, dữ liệu và thương mại điện tử."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Trung tâm lớn nhất về agency, thương hiệu, thương mại điện tử, bán lẻ, tài chính, công nghệ, tiêu dùng nhanh và truyền thông số sau giai đoạn sắp xếp đơn vị hành chính."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều tập đoàn, cơ quan, báo chí, doanh nghiệp công nghệ, giáo dục, tài chính, bất động sản và agency truyền thông."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Thị trường phát triển nhờ du lịch, dịch vụ, công nghệ, giáo dục, bất động sản và các doanh nghiệp hướng tới miền Trung."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Có tiềm năng ở thương mại, tiêu dùng, nông nghiệp, giáo dục, y tế và truyền thông khu vực Đồng bằng sông Cửu Long sau sắp xếp tỉnh thành."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Nhu cầu tăng từ logistics, cảng biển, công nghiệp, bất động sản, bán lẻ và dịch vụ đô thị."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh trước thời điểm trình kế hoạch, ra mắt chiến dịch, báo cáo kết quả hoặc xử lý phản hồi từ khách hàng và lãnh đạo.",
+        "Kế hoạch truyền thông thường phải thay đổi khi ngân sách, mục tiêu, sản phẩm, phản ứng thị trường hoặc thuật toán nền tảng thay đổi.",
+        "Người làm nghề cần chịu được phản biện vì kế hoạch thường bị hỏi về lý do chọn kênh, ngân sách, chỉ số và hiệu quả."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Công việc văn phòng tương đối linh hoạt hơn các nghề hiện trường, nhưng giai đoạn chiến dịch lớn có thể phải làm thêm giờ.",
+        "Agency thường áp lực deadline và yêu cầu phản hồi nhanh hơn phía thương hiệu.",
+        "Khi lên quản lý, thời gian họp, duyệt kế hoạch, xử lý khủng hoảng và làm việc với nhiều bên sẽ tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu, làm slide, bảng số liệu và báo cáo nhiều dễ gây mỏi mắt, đau cổ vai gáy.",
+        "Áp lực deadline, phản hồi liên tục và thay đổi kế hoạch có thể gây căng thẳng tinh thần.",
+        "Cần quản lý thời gian, giới hạn thông báo công việc và giữ nhịp nghỉ ngơi trong mùa chiến dịch."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Hoạch định truyền thông không phải chỉ chọn kênh quảng cáo, mà là ra quyết định về ưu tiên, ngân sách, đối tượng và thông điệp.",
+        "Người làm kế hoạch giỏi phải hiểu cả sáng tạo, dữ liệu, quảng cáo, thương hiệu và kinh doanh.",
+        "Nếu chỉ biết làm slide đẹp nhưng không biết phân tích dữ liệu và bảo vệ lập luận, rất khó lên cấp quản lý."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Lập kế hoạch theo cảm tính, không dựa trên mục tiêu, dữ liệu và hành vi khách hàng.",
+    "Chỉ chạy theo kênh đang thịnh hành mà không xem kênh đó có phù hợp với mục tiêu truyền thông hay không.",
+    "Không phân biệt rõ mục tiêu nhận biết, tương tác, cân nhắc, chuyển đổi và giữ chân khách hàng.",
+    "Không kiểm tra giả định ngân sách, tần suất, độ phủ và khả năng triển khai thực tế.",
+    "Không học đo lường hiệu quả, dữ liệu nền tảng, công cụ báo cáo và tư duy kinh doanh."
+  ],
+  "faq": [
+    [
+      "Hoạch định truyền thông có phải là chạy quảng cáo không?",
+      "Không hoàn toàn. Chạy quảng cáo là một phần trong triển khai kênh. Hoạch định truyền thông tập trung vào chiến lược chọn kênh, phân bổ ngân sách, xác định đối tượng, lịch triển khai và đo lường hiệu quả."
+    ],
+    [
+      "Người mới cần học gì để làm hoạch định truyền thông?",
+      "Nên học nền tảng marketing, hành vi khách hàng, lập kế hoạch truyền thông, phân tích dữ liệu, Excel hoặc Google Sheets, các nền tảng quảng cáo số và kỹ năng thuyết trình."
+    ],
+    [
+      "Nghề này phù hợp làm ở agency hay client hơn?",
+      "Cả hai đều phù hợp. Agency giúp học nhanh nhiều ngành hàng và nhiều chiến dịch. Phía thương hiệu giúp hiểu sâu sản phẩm, khách hàng, ngân sách dài hạn và phối hợp nội bộ."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm hoạch định truyền thông?",
+      "Thông thường cần khoảng 4–7 năm nếu có kinh nghiệm lập kế hoạch đa kênh, quản lý chiến dịch, phân tích hiệu quả, hướng dẫn nhân sự và làm việc trực tiếp với khách hàng hoặc lãnh đạo."
+    ],
+    [
+      "AI có thay thế nghề hoạch định truyền thông không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các phần việc tóm tắt dữ liệu, tạo khung kế hoạch, viết báo cáo và gợi ý ý tưởng cơ bản. Nhưng chiến lược, phán đoán thị trường, quản trị thương hiệu, thuyết phục con người và xử lý khủng hoảng vẫn cần người làm truyền thông có kinh nghiệm."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp người muốn học marketing, kinh doanh, truyền thông số, dữ liệu và quản trị thương hiệu.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về marketing, quản trị kinh doanh, kinh tế và nghiên cứu thị trường.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Báo chí và Tuyên truyền",
+      "strength": "Mạnh về truyền thông, quan hệ công chúng, báo chí, nội dung và chiến lược thông điệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học RMIT Việt Nam",
+      "strength": "Phù hợp người muốn học truyền thông chuyên nghiệp, marketing, sáng tạo và môi trường quốc tế.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Hoạch định truyền thông là nghề phù hợp với người thích chiến lược, dữ liệu, khách hàng và truyền thông tích hợp. Đây là vị trí quan trọng trong bối cảnh doanh nghiệp phải cạnh tranh trên nhiều điểm chạm số, từ mạng xã hội, tìm kiếm, video ngắn, thương mại điện tử đến cộng đồng và dữ liệu khách hàng sở hữu. Để đi xa, người làm nghề cần vượt khỏi việc lập kế hoạch kênh đơn lẻ, nâng cấp lên tư duy chiến lược, đo lường hiệu quả, quản trị ngân sách, hiểu thương hiệu, sử dụng AI đúng cách và có khả năng thuyết phục lãnh đạo hoặc khách hàng bằng lập luận rõ ràng."
+}

@@ -1,0 +1,668 @@
+{
+  "context": {
+    "field": "Nông nghiệp – Thực phẩm – Môi trường",
+    "fieldUrl": "/linh-vuc/nong-nghiep-thuc-pham-moi-truong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Lâm nghiệp",
+  "lead": "Nghề lâm nghiệp phù hợp với người yêu thiên nhiên, chịu được điều kiện làm việc ngoài thực địa, có trách nhiệm với tài nguyên rừng và quan tâm đến phát triển bền vững. Đây là nghề kết hợp giữa kỹ thuật trồng, chăm sóc, bảo vệ, phục hồi rừng, quản lý tài nguyên, bảo tồn đa dạng sinh học và làm việc với cộng đồng địa phương. Trong bối cảnh biến đổi khí hậu, thị trường tín chỉ các-bon rừng, chi trả dịch vụ môi trường rừng và yêu cầu quản lý rừng bền vững ngày càng quan trọng, người làm lâm nghiệp cần vượt khỏi công việc tuần tra hoặc trồng rừng truyền thống để phát triển năng lực dữ liệu không gian, quản lý dự án, pháp luật lâm nghiệp, bảo tồn và kinh tế rừng.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Yêu thiên nhiên",
+        "ci-good"
+      ],
+      [
+        "Chịu được thực địa",
+        "ci-good"
+      ],
+      [
+        "Có trách nhiệm cộng đồng",
+        "ci-good"
+      ],
+      [
+        "Di chuyển nhiều",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại rừng núi, nắng mưa",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình"
+      ],
+      [
+        "Tư duy sinh thái",
+        "Rất cao"
+      ],
+      [
+        "Kỷ luật thực địa",
+        "Cao"
+      ],
+      [
+        "Giao tiếp cộng đồng",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu sinh thái rừng, cây rừng, đất, nước, cháy rừng, sâu bệnh và quy luật phục hồi rừng.",
+      "Làm việc tốt ngoài thực địa, biết quan sát, ghi chép, đo đạc và xử lý tình huống ở địa bàn khó.",
+      "Có khả năng phối hợp với kiểm lâm, ban quản lý rừng, chính quyền địa phương, cộng đồng và doanh nghiệp.",
+      "Biết dùng bản đồ, dữ liệu không gian, thiết bị định vị và phần mềm quản lý rừng để ra quyết định chính xác hơn."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Lâm nghiệp"
+    ],
+    [
+      "Tên quốc tế",
+      "Forestry"
+    ],
+    [
+      "Lĩnh vực",
+      "Nông nghiệp – thực phẩm – môi trường"
+    ],
+    [
+      "Nhóm tính chất",
+      "Tài nguyên rừng, thực địa, bảo tồn, quản lý sinh thái"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Rừng, vườn quốc gia, khu bảo tồn, ban quản lý rừng, doanh nghiệp lâm nghiệp, cơ quan quản lý nhà nước, tổ chức phát triển"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kiểm lâm, ban quản lý rừng, chính quyền địa phương, cộng đồng dân cư, doanh nghiệp lâm nghiệp, tổ chức bảo tồn, đơn vị đo đạc bản đồ, viện trường, chuyên gia môi trường"
+    ]
+  ],
+  "path": [
+    {
+      "key": "forestry-engineer",
+      "title": "Kỹ sư lâm nghiệp",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề lâm nghiệp, thường tham gia trồng rừng, chăm sóc rừng, điều tra hiện trạng, theo dõi sinh trưởng cây rừng, hỗ trợ bảo vệ rừng và lập báo cáo kỹ thuật.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần hiểu rừng ngoài thực tế, không chỉ học lý thuyết về cây rừng. Kinh nghiệm đi tuyến, đo đạc, lập ô tiêu chuẩn, đọc bản đồ và làm việc với người dân là nền tảng rất quan trọng.",
+      "tasks": [
+        "Khảo sát hiện trạng rừng và đất lâm nghiệp",
+        "Hỗ trợ trồng, chăm sóc, khoanh nuôi và phục hồi rừng",
+        "Ghi nhận số liệu sinh trưởng, sâu bệnh, cháy rừng và tác động con người",
+        "Lập báo cáo kỹ thuật, bản đồ đơn giản và hồ sơ hiện trường"
+      ],
+      "skills": [
+        "Điều tra rừng cơ bản",
+        "Nhận biết cây rừng",
+        "Định vị và đọc bản đồ",
+        "Ghi chép số liệu thực địa"
+      ],
+      "next": [
+        "Nắm chắc kỹ thuật trồng, chăm sóc, khoanh nuôi và phục hồi rừng",
+        "Biết sử dụng thiết bị định vị, bản đồ số và bảng dữ liệu thực địa",
+        "Hiểu quy định cơ bản về bảo vệ rừng, đất lâm nghiệp và phòng cháy chữa cháy rừng",
+        "Rèn kỹ năng làm việc với cộng đồng địa phương và lực lượng bảo vệ rừng"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Đọc hiểu tài liệu kỹ thuật, tiêu chuẩn quản lý rừng bền vững và email cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Bản đồ số, dữ liệu thực địa, quản lý hồ sơ rừng, kiến thức môi trường và an toàn khi đi thực địa.",
+        "discipline": "Yêu cầu cao về ghi chép chính xác, tuân thủ quy trình khảo sát, bảo hộ lao động và đạo đức khi làm việc với cộng đồng."
+      }
+    },
+    {
+      "key": "senior-forestry-engineer",
+      "title": "Kỹ sư lâm nghiệp cấp cao",
+      "income": "15–25 triệu/tháng",
+      "desc": "Phụ trách các khu vực, lô rừng hoặc dự án lâm nghiệp phức tạp hơn, có khả năng lập kế hoạch kỹ thuật, kiểm tra hiện trường, hướng dẫn nhân sự mới và phối hợp với nhiều bên liên quan.",
+      "insight": "Ở cấp này, người làm lâm nghiệp cần chuyển từ thực hiện công việc kỹ thuật sang kiểm soát chất lượng dữ liệu, kế hoạch và hiệu quả quản lý rừng. Khả năng phân tích bản đồ, rủi ro cháy rừng, sinh trưởng rừng và xung đột sử dụng đất bắt đầu trở nên quan trọng.",
+      "tasks": [
+        "Lập kế hoạch trồng, chăm sóc, khai thác, phục hồi hoặc bảo vệ rừng",
+        "Kiểm tra chất lượng số liệu điều tra rừng và hồ sơ kỹ thuật",
+        "Theo dõi rủi ro cháy rừng, sâu bệnh, xâm lấn và suy thoái rừng",
+        "Hướng dẫn kỹ thuật cho nhân sự mới, đội tuần tra hoặc cộng đồng tham gia bảo vệ rừng"
+      ],
+      "skills": [
+        "Quản lý lô rừng",
+        "Phân tích bản đồ số",
+        "Lập kế hoạch kỹ thuật",
+        "Giám sát hiện trường"
+      ],
+      "next": [
+        "Có năng lực lập kế hoạch quản lý rừng theo năm và theo mùa vụ",
+        "Hiểu sâu hơn về pháp luật lâm nghiệp, chi trả dịch vụ môi trường rừng và hồ sơ quản lý rừng",
+        "Biết đánh giá rủi ro cháy rừng, suy thoái rừng và xung đột với cộng đồng",
+        "Rèn kỹ năng quản lý nhóm nhỏ và báo cáo cho lãnh đạo dự án hoặc ban quản lý"
+      ],
+      "fdi": {
+        "salary": "22–38 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, báo cáo dự án và trao đổi cơ bản với chuyên gia hoặc tổ chức quốc tế.",
+        "skills": "Hệ thống thông tin địa lý, ảnh vệ tinh cơ bản, quản lý dữ liệu, giám sát đa dạng sinh học và lập báo cáo dự án.",
+        "discipline": "Yêu cầu minh bạch số liệu, lưu vết hồ sơ, phối hợp nhiều bên và tuân thủ tiêu chuẩn môi trường – xã hội."
+      }
+    },
+    {
+      "key": "forest-management-team-leader",
+      "title": "Trưởng nhóm quản lý rừng",
+      "income": "22–40 triệu/tháng",
+      "desc": "Quản lý một nhóm kỹ sư, nhân viên bảo vệ rừng hoặc cộng tác viên địa phương, chịu trách nhiệm kế hoạch tuần tra, quản lý hiện trạng rừng, phục hồi rừng, phòng cháy chữa cháy và báo cáo kết quả.",
+      "insight": "Đây là bước chuyển từ chuyên môn cá nhân sang quản lý con người và địa bàn. Trưởng nhóm quản lý rừng cần vừa hiểu kỹ thuật, vừa biết tổ chức lực lượng, làm việc với chính quyền, cộng đồng và xử lý tình huống nhạy cảm ngoài thực địa.",
+      "tasks": [
+        "Tổ chức tuần tra, giám sát và bảo vệ rừng",
+        "Phân công nhân sự, kiểm tra hiện trường và tổng hợp báo cáo",
+        "Phối hợp với kiểm lâm, chính quyền, cộng đồng và các bên liên quan",
+        "Theo dõi các chương trình trồng rừng, phục hồi rừng, chi trả dịch vụ môi trường rừng hoặc bảo tồn"
+      ],
+      "skills": [
+        "Quản lý nhóm thực địa",
+        "Phối hợp cộng đồng",
+        "Quản lý rủi ro rừng",
+        "Báo cáo và giải trình số liệu"
+      ],
+      "next": [
+        "Nắm vững quy trình quản lý rừng, bảo vệ rừng, phòng cháy chữa cháy rừng và xử lý vi phạm",
+        "Có khả năng lập ngân sách hoạt động và kế hoạch nhân sự cho địa bàn",
+        "Biết làm việc với cộng đồng, chính quyền, doanh nghiệp và tổ chức bảo tồn",
+        "Phát triển năng lực quản lý dự án, quản lý dữ liệu và truyền thông rủi ro"
+      ],
+      "fdi": {
+        "salary": "35–60 triệu/tháng",
+        "english": "Cần giao tiếp công việc bằng tiếng Anh nếu tham gia dự án bảo tồn, khí hậu hoặc phát triển bền vững có yếu tố quốc tế.",
+        "skills": "Quản lý dự án thực địa, dữ liệu không gian, báo cáo tác động môi trường – xã hội, điều phối cộng đồng.",
+        "discipline": "Áp lực cao về trách nhiệm địa bàn, an toàn thực địa, tính chính xác báo cáo và tuân thủ cam kết dự án."
+      }
+    },
+    {
+      "key": "forestry-department-manager",
+      "title": "Trưởng phòng lâm nghiệp",
+      "income": "35–70 triệu/tháng",
+      "desc": "Vị trí quản lý cấp phòng, chịu trách nhiệm kế hoạch lâm nghiệp, ngân sách, nhân sự, hồ sơ pháp lý, quản lý rừng bền vững, bảo tồn, phòng cháy chữa cháy và phối hợp với các cơ quan, đối tác.",
+      "insight": "Ở cấp trưởng phòng, chuyên môn lâm nghiệp chỉ là nền tảng. Người làm tốt phải biết quản trị nguồn lực, hồ sơ pháp lý, ngân sách, dữ liệu, quan hệ địa phương và các chương trình phát triển bền vững.",
+      "tasks": [
+        "Xây dựng kế hoạch quản lý rừng, bảo vệ rừng, trồng rừng và phục hồi rừng",
+        "Quản lý ngân sách, nhân sự, nhà thầu và hồ sơ lâm nghiệp",
+        "Làm việc với cơ quan quản lý, kiểm lâm, địa phương, tổ chức bảo tồn và doanh nghiệp",
+        "Theo dõi chứng nhận quản lý rừng bền vững, dịch vụ môi trường rừng và các chương trình khí hậu nếu có"
+      ],
+      "skills": [
+        "Quản trị phòng ban",
+        "Pháp luật lâm nghiệp",
+        "Quản lý ngân sách",
+        "Quản lý dự án lâm nghiệp"
+      ],
+      "next": [
+        "Có năng lực hoạch định chiến lược quản lý tài nguyên rừng",
+        "Hiểu kinh tế rừng, dịch vụ hệ sinh thái và cơ chế tài chính xanh",
+        "Biết quản lý rủi ro pháp lý, xung đột đất rừng và quan hệ cộng đồng",
+        "Phát triển tư duy điều hành cấp cao và quản trị đa bên"
+      ],
+      "fdi": {
+        "salary": "60–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, viết báo cáo, đàm phán và làm việc với tổ chức quốc tế, nhà tài trợ hoặc tập đoàn có tiêu chuẩn bền vững.",
+        "skills": "Quản lý tài nguyên rừng, chứng nhận rừng, tài chính các-bon, quản lý rủi ro, quản trị dữ liệu và lãnh đạo đội ngũ.",
+        "discipline": "Chuẩn mực làm việc cao, yêu cầu minh bạch, bằng chứng hồ sơ, kiểm toán dự án và trách nhiệm xã hội – môi trường."
+      }
+    },
+    {
+      "key": "forest-resource-management-director",
+      "title": "Giám đốc quản lý tài nguyên rừng",
+      "income": "60–180+ triệu/tháng",
+      "desc": "Cấp quản lý cao, chịu trách nhiệm chiến lược quản lý tài nguyên rừng, bảo tồn, khai thác bền vững, tài chính rừng, quan hệ đối tác, tuân thủ pháp luật và tác động dài hạn đến môi trường – cộng đồng.",
+      "insight": "Ở cấp giám đốc, năng lực kỹ thuật lâm nghiệp chỉ là nền tảng. Điều quan trọng hơn là tư duy chiến lược, quản trị tài nguyên, tài chính xanh, chính sách công, quan hệ cộng đồng và năng lực làm việc với chính quyền, nhà tài trợ, doanh nghiệp và tổ chức quốc tế.",
+      "tasks": [
+        "Xây dựng chiến lược quản lý tài nguyên rừng và bảo tồn dài hạn",
+        "Quản trị ngân sách, nhân sự, đối tác, rủi ro và hiệu quả chương trình",
+        "Làm việc với cơ quan nhà nước, tổ chức quốc tế, doanh nghiệp và cộng đồng",
+        "Định hướng các chương trình quản lý rừng bền vững, dịch vụ môi trường rừng, tín chỉ các-bon rừng và phục hồi hệ sinh thái"
+      ],
+      "skills": [
+        "Chiến lược tài nguyên rừng",
+        "Lãnh đạo cấp cao",
+        "Quản trị tài chính xanh",
+        "Đàm phán và quản trị đa bên"
+      ],
+      "next": [
+        "Mở rộng sang điều hành tổ chức bảo tồn hoặc doanh nghiệp lâm nghiệp",
+        "Tham gia tư vấn chính sách, tài chính các-bon hoặc phát triển bền vững",
+        "Đảm nhiệm vai trò quản lý cấp vùng trong tổ chức quốc tế",
+        "Tham gia hội đồng chuyên môn, chương trình khí hậu hoặc chiến lược tài nguyên thiên nhiên"
+      ],
+      "fdi": {
+        "salary": "100–250+ triệu/tháng tùy tổ chức và quy mô chương trình",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với nhà tài trợ, đối tác quốc tế, chuyên gia kỹ thuật, cơ quan quản lý và lãnh đạo cấp vùng.",
+        "skills": "Chiến lược bảo tồn, quản lý rừng bền vững, tài chính khí hậu, tín chỉ các-bon rừng, quản trị rủi ro và lãnh đạo đa văn hóa.",
+        "discipline": "Áp lực cao về minh bạch, tác động môi trường – xã hội, tuân thủ pháp lý, trách nhiệm với cộng đồng và kết quả dài hạn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-lam-nghiep",
+      "title": "Kỹ sư lâm nghiệp",
+      "short": "Thực hiện kỹ thuật trồng, chăm sóc, bảo vệ, phục hồi và theo dõi hiện trạng rừng.",
+      "subtitle": "Vị trí nền tảng trong các doanh nghiệp lâm nghiệp, ban quản lý rừng, dự án phục hồi rừng và cơ quan chuyên môn.",
+      "role": "Triển khai công việc kỹ thuật lâm nghiệp ngoài thực địa và hỗ trợ quản lý hồ sơ, số liệu, bản đồ liên quan đến rừng.",
+      "responsibilities": [
+        "Đảm bảo hoạt động trồng, chăm sóc, khoanh nuôi và phục hồi rừng đúng kỹ thuật.",
+        "Ghi nhận số liệu hiện trường chính xác, có thể kiểm tra và truy xuất.",
+        "Hỗ trợ bảo vệ rừng, phòng cháy chữa cháy rừng và theo dõi tác động môi trường."
+      ],
+      "tasks": [
+        "Khảo sát đất rừng, hiện trạng cây rừng và điều kiện sinh thái.",
+        "Theo dõi trồng rừng, chăm sóc rừng, tỉa thưa, khoanh nuôi và phục hồi rừng.",
+        "Ghi nhận sâu bệnh, cháy rừng, khai thác trái phép hoặc xâm lấn đất rừng.",
+        "Lập báo cáo hiện trường, bảng số liệu và bản đồ đơn giản."
+      ],
+      "skills": [
+        "Kỹ thuật lâm sinh",
+        "Nhận biết cây rừng",
+        "Định vị và bản đồ",
+        "Ghi chép số liệu thực địa"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành lâm nghiệp, quản lý tài nguyên rừng, khoa học môi trường, nông lâm hoặc ngành liên quan.",
+        "Người trái ngành có thể bắt đầu ở vai trò hỗ trợ dự án thực địa nếu có sức khỏe, kỹ năng đi rừng và học bổ sung kỹ thuật lâm nghiệp."
+      ],
+      "day": [
+        "Sáng chuẩn bị kế hoạch tuyến khảo sát, thiết bị định vị, biểu mẫu và dụng cụ bảo hộ.",
+        "Trong ngày đi hiện trường, đo đạc, ghi nhận số liệu, chụp ảnh, trao đổi với đội bảo vệ rừng hoặc người dân.",
+        "Cuối ngày nhập dữ liệu, kiểm tra sai lệch, cập nhật bản đồ và viết báo cáo ngắn."
+      ],
+      "next": "Muốn lên kỹ sư lâm nghiệp cấp cao cần học thêm quản lý dữ liệu rừng, bản đồ số, pháp luật lâm nghiệp, phòng cháy chữa cháy rừng và kỹ năng phối hợp cộng đồng."
+    },
+    {
+      "key": "ky-su-quan-ly-rung",
+      "title": "Kỹ sư quản lý rừng",
+      "short": "Lập kế hoạch, giám sát và kiểm soát hoạt động quản lý, bảo vệ, phục hồi và sử dụng rừng bền vững.",
+      "subtitle": "Phù hợp người muốn đi sâu vào quản trị tài nguyên rừng, hồ sơ pháp lý, dữ liệu và phối hợp nhiều bên.",
+      "role": "Quản lý hiện trạng rừng, kế hoạch bảo vệ rừng, phục hồi rừng, sử dụng đất lâm nghiệp và hồ sơ kỹ thuật phục vụ quyết định quản lý.",
+      "responsibilities": [
+        "Đảm bảo rừng được quản lý theo kế hoạch, đúng quy định và có dữ liệu minh chứng.",
+        "Theo dõi biến động diện tích, chất lượng rừng, rủi ro cháy rừng và tác động từ con người.",
+        "Phối hợp với kiểm lâm, chính quyền, cộng đồng, doanh nghiệp và tổ chức hỗ trợ kỹ thuật."
+      ],
+      "tasks": [
+        "Lập kế hoạch tuần tra, bảo vệ, trồng, chăm sóc hoặc phục hồi rừng.",
+        "Cập nhật bản đồ rừng, lô rừng, tuyến tuần tra và khu vực rủi ro.",
+        "Tổng hợp số liệu chi trả dịch vụ môi trường rừng hoặc chương trình hỗ trợ nếu có.",
+        "Kiểm tra hồ sơ quản lý rừng, báo cáo biến động và đề xuất giải pháp."
+      ],
+      "skills": [
+        "Quản lý tài nguyên rừng",
+        "Hệ thống thông tin địa lý",
+        "Pháp luật lâm nghiệp",
+        "Lập kế hoạch và báo cáo"
+      ],
+      "degree": [
+        "Đại học ngành quản lý tài nguyên rừng, lâm sinh, lâm nghiệp đô thị, khoa học môi trường hoặc ngành gần.",
+        "Ưu tiên người có kinh nghiệm thực địa, bản đồ số và làm việc với cơ quan địa phương."
+      ],
+      "day": [
+        "Sáng kiểm tra kế hoạch quản lý, dữ liệu bản đồ và các vấn đề phát sinh từ tuyến tuần tra.",
+        "Trong ngày đi thực địa hoặc làm việc với các bên liên quan để xác minh hiện trạng, xử lý hồ sơ và cập nhật số liệu.",
+        "Chiều tổng hợp báo cáo, cập nhật bản đồ, đề xuất biện pháp quản lý hoặc cảnh báo rủi ro."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm quản lý rừng, trưởng phòng lâm nghiệp hoặc chuyên gia quản lý tài nguyên thiên nhiên."
+    },
+    {
+      "key": "chuyen-vien-bao-ton-rung",
+      "title": "Chuyên viên bảo tồn rừng",
+      "short": "Theo dõi đa dạng sinh học, phục hồi sinh cảnh, phối hợp cộng đồng và triển khai các chương trình bảo tồn rừng.",
+      "subtitle": "Phù hợp người quan tâm đến bảo tồn thiên nhiên, động thực vật hoang dã, cộng đồng và phát triển bền vững.",
+      "role": "Triển khai hoạt động bảo tồn rừng, giám sát đa dạng sinh học, giảm tác động tiêu cực lên hệ sinh thái và hỗ trợ sinh kế bền vững cho cộng đồng liên quan.",
+      "responsibilities": [
+        "Góp phần bảo vệ hệ sinh thái rừng, loài nguy cấp và sinh cảnh quan trọng.",
+        "Thu thập dữ liệu về đa dạng sinh học, tác động con người và hiệu quả phục hồi.",
+        "Làm việc với cộng đồng, kiểm lâm, tổ chức bảo tồn và ban quản lý khu bảo tồn."
+      ],
+      "tasks": [
+        "Khảo sát thực vật, động vật, sinh cảnh và các mối đe dọa.",
+        "Theo dõi bẫy ảnh, tuyến giám sát, điểm nóng xâm hại rừng hoặc săn bắt trái phép.",
+        "Tổ chức truyền thông cộng đồng, tập huấn bảo tồn hoặc hoạt động sinh kế bền vững.",
+        "Viết báo cáo bảo tồn, báo cáo nhà tài trợ và hồ sơ tác động."
+      ],
+      "skills": [
+        "Bảo tồn đa dạng sinh học",
+        "Khảo sát thực địa",
+        "Làm việc với cộng đồng",
+        "Viết báo cáo dự án"
+      ],
+      "degree": [
+        "Đại học lâm nghiệp, sinh học, sinh thái học, môi trường, quản lý tài nguyên thiên nhiên hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm đi rừng, nghiên cứu thực địa, truyền thông cộng đồng hoặc dự án bảo tồn."
+      ],
+      "day": [
+        "Sáng chuẩn bị tuyến khảo sát, thiết bị, biểu mẫu, máy ảnh hoặc bẫy ảnh nếu có.",
+        "Trong ngày khảo sát sinh cảnh, ghi nhận dấu vết, phỏng vấn cộng đồng hoặc phối hợp tuần tra.",
+        "Cuối ngày nhập dữ liệu, kiểm tra ảnh, tổng hợp phát hiện và cập nhật báo cáo dự án."
+      ],
+      "next": "Có thể phát triển thành điều phối viên dự án bảo tồn, trưởng nhóm quản lý rừng, chuyên gia môi trường hoặc quản lý chương trình tài nguyên thiên nhiên."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Điều tra và quản lý rừng",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Kỹ thuật lâm sinh",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Bản đồ số và dữ liệu không gian",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Pháp luật lâm nghiệp",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Làm việc với cộng đồng",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ và phần mềm",
+      "items": [
+        {
+          "text": "Máy định vị GPS",
+          "url": ""
+        },
+        {
+          "text": "QGIS",
+          "url": ""
+        },
+        {
+          "text": "Google Earth",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng thu thập dữ liệu thực địa",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị bay không người lái",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và bồi dưỡng",
+      "items": [
+        {
+          "text": "Chứng chỉ quản lý rừng bền vững",
+          "url": ""
+        },
+        {
+          "text": "Bồi dưỡng phòng cháy chữa cháy rừng",
+          "url": ""
+        },
+        {
+          "text": "Bồi dưỡng hệ thống thông tin địa lý",
+          "url": ""
+        },
+        {
+          "text": "Bồi dưỡng đánh giá tác động môi trường",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành môi trường và lâm nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức tín chỉ các-bon rừng",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng truyền thông cộng đồng",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng quản lý dự án phát triển bền vững",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Nhập liệu và tổng hợp báo cáo hiện trường",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ chuẩn hóa biểu mẫu, kiểm tra lỗi dữ liệu, tóm tắt nhật ký thực địa và tạo báo cáo nháp."
+    ],
+    [
+      "Phân tích ảnh vệ tinh và cảnh báo biến động rừng",
+      "Trung bình",
+      "Công nghệ viễn thám, dữ liệu vệ tinh và mô hình nhận dạng có thể hỗ trợ phát hiện mất rừng, cháy rừng hoặc biến động che phủ rừng."
+    ],
+    [
+      "Nhận diện loài và phân loại ảnh thực địa",
+      "Trung bình",
+      "AI có thể hỗ trợ phân loại ảnh cây, động vật hoặc bẫy ảnh, nhưng vẫn cần chuyên gia xác minh trong các trường hợp khó."
+    ],
+    [
+      "Làm việc với cộng đồng và xử lý xung đột tài nguyên",
+      "Thấp",
+      "Các vấn đề sinh kế, tập quán, đất rừng, lợi ích cộng đồng và niềm tin địa phương vẫn cần con người trực tiếp làm việc và chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học bản đồ số, dữ liệu không gian, viễn thám cơ bản và công cụ thu thập dữ liệu thực địa thay vì chỉ làm báo cáo thủ công.",
+      "Hiểu bản chất sinh thái rừng, pháp luật lâm nghiệp và quản lý cộng đồng để kiểm tra được kết quả do phần mềm gợi ý.",
+      "Biết phân tích dữ liệu rừng, lập bản đồ rủi ro, theo dõi biến động rừng và trình bày kết quả cho lãnh đạo hoặc đối tác.",
+      "Cập nhật kiến thức về dịch vụ môi trường rừng, tín chỉ các-bon rừng, phục hồi hệ sinh thái và quản lý rừng bền vững.",
+      "Phát triển kỹ năng giao tiếp với cộng đồng, chính quyền, kiểm lâm, doanh nghiệp và tổ chức bảo tồn."
+    ]
+  },
+  "forecast": [
+    [
+      "Quản lý rừng ngày càng dựa trên dữ liệu",
+      "Bản đồ số, ảnh vệ tinh, thiết bị bay không người lái, ứng dụng thực địa và cơ sở dữ liệu rừng sẽ trở thành công cụ quan trọng trong quản lý, giám sát và báo cáo."
+    ],
+    [
+      "Tài chính rừng và tín chỉ các-bon mở thêm cơ hội",
+      "Các chương trình giảm phát thải, hấp thụ các-bon, chi trả dịch vụ môi trường rừng và quản lý rừng bền vững tạo thêm nhu cầu nhân lực hiểu cả lâm nghiệp, môi trường, dữ liệu và hồ sơ minh chứng."
+    ],
+    [
+      "Bảo tồn gắn với sinh kế cộng đồng sẽ quan trọng hơn",
+      "Quản lý rừng hiệu quả không chỉ là tuần tra, mà còn cần làm việc với cộng đồng, sinh kế bền vững, giảm xung đột và bảo vệ đa dạng sinh học."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Môi trường",
+      "url": "/nghe-nghiep/moi-truong",
+      "desc": "Hướng chuyển phù hợp vì lâm nghiệp có nền tảng gần với quản lý tài nguyên, đa dạng sinh học, đánh giá tác động môi trường, khí hậu và phát triển bền vững."
+    }
+  ],
+  "market": [
+    [
+      "Lâm Đồng mới",
+      "Rất cao",
+      "Khu vực có thế mạnh về rừng, nông lâm kết hợp, bảo tồn, du lịch sinh thái, cây công nghiệp, phục hồi hệ sinh thái và quản lý tài nguyên vùng cao."
+    ],
+    [
+      "Đắk Lắk mới",
+      "Rất cao",
+      "Nhu cầu lớn về quản lý rừng, phòng cháy chữa cháy rừng, bảo tồn, sinh kế cộng đồng, nông lâm kết hợp và giám sát biến động tài nguyên."
+    ],
+    [
+      "Gia Lai mới",
+      "Cao",
+      "Có nhiều không gian rừng, vùng đệm, khu bảo tồn, dự án nông lâm nghiệp và nhu cầu quản lý tài nguyên gắn với cộng đồng địa phương."
+    ],
+    [
+      "Quảng Ngãi mới",
+      "Cao",
+      "Sau sắp xếp địa giới, khu vực có cả không gian rừng núi, đa dạng sinh học, thủy điện, vùng đầu nguồn và nhu cầu quản lý rừng phòng hộ."
+    ],
+    [
+      "Tuyên Quang mới",
+      "Cao",
+      "Khu vực miền núi phía Bắc có nhu cầu về bảo vệ rừng, phát triển rừng sản xuất, quản lý rừng phòng hộ, bảo tồn và sinh kế lâm nghiệp."
+    ],
+    [
+      "Lào Cai mới",
+      "Cao",
+      "Có thế mạnh về rừng đầu nguồn, đa dạng sinh học, du lịch sinh thái, cộng đồng dân tộc và nhu cầu giám sát tài nguyên vùng núi."
+    ],
+    [
+      "Thanh Hóa",
+      "Trung bình – cao",
+      "Có nhiều khu vực rừng phòng hộ, rừng đặc dụng, vùng đệm, lâm sản và nhu cầu phục hồi rừng gắn với sinh kế địa phương."
+    ],
+    [
+      "Nghệ An",
+      "Trung bình – cao",
+      "Có không gian rừng lớn, khu bảo tồn, vùng biên giới và nhu cầu nhân lực cho quản lý rừng, bảo tồn và phát triển lâm nghiệp bền vững."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng trong mùa khô, mùa cháy rừng, giai đoạn kiểm kê rừng, nghiệm thu trồng rừng hoặc khi có xung đột đất rừng.",
+        "Công việc thực địa có thể gặp thời tiết xấu, địa hình khó, di chuyển xa và rủi ro an toàn.",
+        "Sai sót trong số liệu rừng, bản đồ, hồ sơ pháp lý hoặc báo cáo dự án có thể ảnh hưởng đến quyết định quản lý và nguồn tài chính."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Công việc tại cơ quan, doanh nghiệp hoặc ban quản lý gần nơi ở có thể tương đối ổn định.",
+        "Dự án bảo tồn, khảo sát, kiểm kê rừng hoặc tuần tra dài ngày có thể phải đi xa và ở lại địa bàn.",
+        "Khi lên quản lý, thời gian thực địa có thể giảm nhưng áp lực về trách nhiệm, ngân sách, đối tác và báo cáo tăng lên."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Đi rừng nhiều dễ gặp nắng nóng, mưa, vắt, côn trùng, địa hình dốc và nguy cơ tai nạn thực địa.",
+        "Làm việc với máy tính và bản đồ lâu cũng có thể gây mỏi mắt, đau lưng, căng thẳng khi xử lý dữ liệu lớn.",
+        "Cần chú ý bảo hộ, sức bền, kỹ năng sơ cứu, nước uống, định vị và quy trình an toàn khi đi tuyến."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Lâm nghiệp không chỉ là trồng cây; phần khó là quản lý đất rừng, con người, sinh kế, pháp lý và lợi ích dài hạn.",
+        "Người giỏi thực địa nhưng không biết dữ liệu, bản đồ và báo cáo sẽ khó tiến lên quản lý.",
+        "Thu nhập có thể không tăng nhanh ở giai đoạn đầu, nhưng sẽ tốt hơn nếu đi vào quản lý dự án, dữ liệu rừng, tài chính các-bon, chứng nhận rừng hoặc tổ chức quốc tế."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học lý thuyết cây rừng nhưng thiếu kỹ năng đi thực địa và ghi nhận số liệu.",
+    "Không biết sử dụng bản đồ số, thiết bị định vị và công cụ quản lý dữ liệu.",
+    "Xem nhẹ pháp luật lâm nghiệp, hồ sơ đất rừng, phòng cháy chữa cháy rừng và quy trình làm việc với chính quyền.",
+    "Không rèn kỹ năng giao tiếp với cộng đồng, dẫn đến khó xử lý xung đột và khó triển khai dự án.",
+    "Không cập nhật xu hướng quản lý rừng bền vững, dịch vụ môi trường rừng, tín chỉ các-bon rừng và bảo tồn đa dạng sinh học."
+  ],
+  "faq": [
+    [
+      "Nghề lâm nghiệp có dễ xin việc không?",
+      "Có cơ hội ổn định ở ban quản lý rừng, doanh nghiệp lâm nghiệp, cơ quan chuyên môn, dự án bảo tồn, tổ chức phát triển, công ty tư vấn môi trường và các chương trình quản lý tài nguyên. Tuy nhiên, vị trí tốt thường yêu cầu kỹ năng thực địa, bản đồ số, báo cáo và hiểu pháp luật lâm nghiệp."
+    ],
+    [
+      "Làm lâm nghiệp có phải thường xuyên đi rừng không?",
+      "Có, đặc biệt ở giai đoạn kỹ sư và quản lý rừng. Tần suất đi rừng tùy vị trí: kỹ sư thực địa và bảo tồn đi nhiều hơn, còn vị trí quản lý, dữ liệu hoặc phòng ban có thể cân bằng hơn giữa văn phòng và thực địa."
+    ],
+    [
+      "Thu nhập nghề lâm nghiệp có cao không?",
+      "Giai đoạn đầu thu nhập thường ở mức trung bình so với nhiều ngành kỹ thuật. Thu nhập tăng tốt hơn khi có năng lực quản lý dự án, dữ liệu không gian, chứng nhận rừng, tín chỉ các-bon, tiếng Anh hoặc làm trong tổ chức quốc tế, doanh nghiệp lớn và chương trình phát triển bền vững."
+    ],
+    [
+      "AI có thay thế nghề lâm nghiệp không?",
+      "AI có thể hỗ trợ phân tích ảnh vệ tinh, phát hiện biến động rừng, tổng hợp báo cáo và nhận diện mẫu dữ liệu. Nhưng công việc đi thực địa, làm việc với cộng đồng, xử lý xung đột tài nguyên và ra quyết định quản lý rừng vẫn cần con người."
+    ],
+    [
+      "Người trái ngành có chuyển sang lâm nghiệp được không?",
+      "Có thể, nhất là từ môi trường, sinh học, địa lý, nông nghiệp, quản lý tài nguyên, phát triển cộng đồng hoặc dữ liệu bản đồ. Tuy nhiên cần học bổ sung kỹ thuật lâm sinh, pháp luật lâm nghiệp, điều tra rừng và kỹ năng thực địa."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Đại học Lâm nghiệp",
+      "strength": "Cơ sở đào tạo chuyên sâu về lâm nghiệp, quản lý tài nguyên rừng, môi trường, sinh thái, cảnh quan và các ngành liên quan đến tài nguyên thiên nhiên.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Nông Lâm TP.HCM",
+      "strength": "Có nền tảng mạnh về nông lâm nghiệp, tài nguyên rừng, môi trường, công nghệ sinh học và phát triển nông thôn.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Nông Lâm – Đại học Huế",
+      "strength": "Phù hợp người muốn theo lâm nghiệp, nông nghiệp, môi trường, quản lý tài nguyên và phát triển vùng miền Trung – Tây Nguyên.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Tây Nguyên",
+      "strength": "Có lợi thế địa bàn Tây Nguyên, phù hợp với định hướng lâm nghiệp, tài nguyên, môi trường, nông lâm kết hợp và phát triển cộng đồng."
+    }
+  ],
+  "conclusion": "Lâm nghiệp là nghề có ý nghĩa xã hội và môi trường lớn, phù hợp với người yêu thiên nhiên, chịu được thực địa và muốn đóng góp vào bảo vệ tài nguyên rừng. Đây không còn là nghề chỉ xoay quanh trồng cây hay tuần tra rừng, mà đang mở rộng sang quản lý dữ liệu, bản đồ số, bảo tồn, sinh kế cộng đồng, dịch vụ môi trường rừng, tín chỉ các-bon và quản lý rừng bền vững. Người muốn đi xa cần kết hợp kỹ thuật lâm nghiệp với pháp luật, dữ liệu, quản lý dự án, giao tiếp cộng đồng và tư duy phát triển bền vững."
+}

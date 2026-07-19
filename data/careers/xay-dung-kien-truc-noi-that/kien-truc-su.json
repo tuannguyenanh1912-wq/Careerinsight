@@ -1,0 +1,699 @@
+{
+  "context": {
+    "field": "Xây dựng – Kiến trúc – Nội thất",
+    "fieldUrl": "/linh-vuc/xay-dung-kien-truc-noi-that",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Kiến trúc sư",
+  "lead": "Nghề kiến trúc sư phù hợp với người có tư duy thẩm mỹ, khả năng hình dung không gian, thích thiết kế công trình và muốn tạo ra sản phẩm có giá trị sử dụng lâu dài. Đây là nghề kết hợp giữa sáng tạo, kỹ thuật, công năng, pháp lý xây dựng và khả năng làm việc với khách hàng, kỹ sư, nhà thầu. Để đi xa, kiến trúc sư cần vượt khỏi việc vẽ đẹp, phát triển năng lực triển khai hồ sơ, quản lý thiết kế, hiểu vật liệu, tiêu chuẩn, chi phí và điều phối nhiều bộ môn trong dự án.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích sáng tạo không gian",
+        "ci-good"
+      ],
+      [
+        "Có gu thẩm mỹ",
+        "ci-good"
+      ],
+      [
+        "Kiên nhẫn với chi tiết",
+        "ci-good"
+      ],
+      [
+        "Áp lực sửa thiết kế nhiều lần",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại phản biện",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy hình ảnh",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Sáng tạo",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Có khả năng hình dung không gian, tỷ lệ, ánh sáng, vật liệu và trải nghiệm sử dụng.",
+      "Không chỉ thiết kế đẹp mà còn hiểu công năng, kết cấu cơ bản, kỹ thuật và khả năng thi công.",
+      "Biết lắng nghe khách hàng, bảo vệ ý tưởng và điều chỉnh thiết kế theo ràng buộc thực tế.",
+      "Chịu được áp lực sửa phương án, deadline hồ sơ và phối hợp nhiều bộ môn."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Kiến trúc sư"
+    ],
+    [
+      "Tên quốc tế",
+      "Architect"
+    ],
+    [
+      "Lĩnh vực",
+      "Xây dựng – kiến trúc – nội thất"
+    ],
+    [
+      "Nhóm tính chất",
+      "Thiết kế, sáng tạo, kỹ thuật, không gian"
+    ],
+    [
+      "Thời gian ổn định",
+      "4–6 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "27–45"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng thiết kế, công trường, gặp khách hàng, làm việc theo dự án"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Chủ đầu tư, khách hàng, kỹ sư kết cấu, kỹ sư cơ điện, nhà thầu, họa viên, nội thất, cảnh quan, quy hoạch, quản lý dự án"
+    ]
+  ],
+  "path": [
+    {
+      "key": "hoa-vien-kien-truc",
+      "title": "Họa viên kiến trúc",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề kiến trúc, thường phụ trách vẽ lại bản vẽ, dựng mô hình, chỉnh sửa hồ sơ và hỗ trợ kiến trúc sư triển khai.",
+      "insight": "Đây là giai đoạn rèn kỹ năng nền. Người mới nên ưu tiên vẽ chính xác, hiểu quy chuẩn bản vẽ, tỷ lệ, cấu tạo cơ bản và cách tổ chức hồ sơ thay vì chỉ thao tác phần mềm.",
+      "tasks": [
+        "Vẽ bản vẽ kiến trúc theo hướng dẫn",
+        "Dựng mô hình 3D cơ bản",
+        "Chỉnh sửa mặt bằng, mặt đứng, mặt cắt",
+        "Hỗ trợ hoàn thiện hồ sơ thiết kế"
+      ],
+      "skills": [
+        "AutoCAD",
+        "SketchUp hoặc Revit cơ bản",
+        "Đọc bản vẽ",
+        "Cẩn thận với chi tiết"
+      ],
+      "next": [
+        "Nắm chắc quy chuẩn trình bày bản vẽ kiến trúc",
+        "Hiểu mặt bằng, mặt đứng, mặt cắt và chi tiết cấu tạo cơ bản",
+        "Biết phối hợp bản vẽ kiến trúc với kết cấu, cơ điện ở mức cơ bản",
+        "Rèn tốc độ vẽ và khả năng kiểm tra lỗi hồ sơ"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Đọc hiểu tên bản vẽ, ghi chú kỹ thuật, email và thuật ngữ kiến trúc cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "AutoCAD, Revit, SketchUp, trình bày hồ sơ rõ ràng, làm việc đúng quy trình.",
+        "discipline": "Yêu cầu cao về tiêu chuẩn bản vẽ, quản lý phiên bản hồ sơ, deadline và tính chính xác."
+      }
+    },
+    {
+      "key": "kien-truc-su-trien-khai",
+      "title": "Kiến trúc sư triển khai",
+      "income": "15–28 triệu/tháng",
+      "desc": "Vị trí phụ trách triển khai hồ sơ kỹ thuật từ phương án thiết kế, đảm bảo bản vẽ đủ rõ để thi công, phối hợp và phê duyệt.",
+      "insight": "Đây là giai đoạn chuyển từ vẽ theo yêu cầu sang hiểu cấu tạo, kỹ thuật và tính khả thi của thiết kế. Người làm tốt vị trí này thường có nền rất chắc để lên thiết kế hoặc chủ trì.",
+      "tasks": [
+        "Triển khai hồ sơ thiết kế cơ sở và thiết kế kỹ thuật",
+        "Vẽ chi tiết cấu tạo kiến trúc",
+        "Phối hợp bản vẽ với kết cấu, cơ điện và nội thất",
+        "Rà soát lỗi hồ sơ trước khi phát hành"
+      ],
+      "skills": [
+        "Triển khai hồ sơ",
+        "Cấu tạo kiến trúc",
+        "Revit hoặc AutoCAD nâng cao",
+        "Phối hợp bộ môn"
+      ],
+      "next": [
+        "Hiểu quy chuẩn, tiêu chuẩn và pháp lý thiết kế cơ bản",
+        "Biết xử lý xung đột giữa kiến trúc, kết cấu và cơ điện",
+        "Nắm vật liệu, cấu tạo, chi tiết và khả năng thi công",
+        "Rèn tư duy kiểm soát chất lượng hồ sơ"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu thiết kế, ghi chú kỹ thuật, tiêu chuẩn và trao đổi công việc cơ bản bằng tiếng Anh.",
+        "skills": "Revit, BIM, phối hợp hồ sơ, quản lý bản vẽ, hiểu tiêu chuẩn thiết kế quốc tế là lợi thế.",
+        "discipline": "Yêu cầu chuẩn hóa hồ sơ, kiểm soát xung đột, quản lý phiên bản và phối hợp nhiều nhóm thiết kế."
+      }
+    },
+    {
+      "key": "kien-truc-su-thiet-ke",
+      "title": "Kiến trúc sư thiết kế",
+      "income": "20–40 triệu/tháng",
+      "desc": "Vị trí tập trung vào ý tưởng thiết kế, công năng, hình khối, mặt đứng, vật liệu, trải nghiệm không gian và trình bày phương án cho khách hàng hoặc chủ đầu tư.",
+      "insight": "Đây là bước quan trọng để kiến trúc sư tạo dấu ấn cá nhân. Tuy nhiên, thiết kế tốt không chỉ đẹp mà còn phải phù hợp ngân sách, kỹ thuật, pháp lý và nhu cầu sử dụng.",
+      "tasks": [
+        "Phát triển ý tưởng thiết kế kiến trúc",
+        "Tổ chức mặt bằng công năng",
+        "Thiết kế hình khối, mặt đứng, vật liệu và không gian",
+        "Trình bày phương án với khách hàng hoặc chủ đầu tư"
+      ],
+      "skills": [
+        "Tư duy không gian",
+        "Thiết kế công năng",
+        "Thẩm mỹ kiến trúc",
+        "Trình bày ý tưởng"
+      ],
+      "next": [
+        "Xây dựng phong cách thiết kế rõ ràng",
+        "Hiểu chi phí, vật liệu và khả năng thi công",
+        "Rèn kỹ năng thuyết trình, phản biện và bảo vệ phương án",
+        "Biết dẫn dắt nhóm triển khai hồ sơ"
+      ],
+      "fdi": {
+        "salary": "35–70 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để trình bày ý tưởng, đọc tài liệu thiết kế và phối hợp với nhóm quốc tế.",
+        "skills": "Thiết kế ý tưởng, Revit, BIM, trình bày phương án, dựng hình, hiểu tiêu chuẩn thiết kế và xu hướng quốc tế.",
+        "discipline": "Áp lực cao về chất lượng ý tưởng, deadline, phản hồi khách hàng và phối hợp kỹ thuật."
+      }
+    },
+    {
+      "key": "chu-tri-kien-truc",
+      "title": "Chủ trì kiến trúc",
+      "income": "35–80 triệu/tháng",
+      "desc": "Người chịu trách nhiệm chính về định hướng thiết kế, chất lượng hồ sơ kiến trúc, phối hợp bộ môn và làm việc với khách hàng, chủ đầu tư, cơ quan thẩm định hoặc nhà thầu.",
+      "insight": "Chủ trì kiến trúc không chỉ thiết kế mà còn quản lý thiết kế. Vai trò này đòi hỏi năng lực dẫn dắt nhóm, kiểm soát chất lượng, xử lý mâu thuẫn kỹ thuật và chịu trách nhiệm chuyên môn.",
+      "tasks": [
+        "Định hướng và kiểm soát thiết kế kiến trúc",
+        "Quản lý nhóm kiến trúc sư và họa viên",
+        "Phối hợp với kết cấu, cơ điện, nội thất, cảnh quan và quy hoạch",
+        "Làm việc với khách hàng, chủ đầu tư và các bên phê duyệt"
+      ],
+      "skills": [
+        "Quản lý thiết kế",
+        "Lãnh đạo nhóm",
+        "Kiểm soát chất lượng hồ sơ",
+        "Làm việc với khách hàng"
+      ],
+      "next": [
+        "Có năng lực quản lý nhiều dự án hoặc nhiều nhóm thiết kế",
+        "Hiểu ngân sách, pháp lý, tiến độ và chiến lược thiết kế",
+        "Biết xây dựng tiêu chuẩn thiết kế nội bộ",
+        "Phát triển tư duy điều hành bộ phận thiết kế"
+      ],
+      "fdi": {
+        "salary": "60–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt, có thể họp, trình bày, phản biện và xử lý hồ sơ với nhóm quốc tế.",
+        "skills": "Quản lý thiết kế, BIM, phối hợp đa bộ môn, kiểm soát tiêu chuẩn, quản lý tiến độ và chất lượng hồ sơ.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm lớn về chất lượng thiết kế, phối hợp và tiến độ phát hành hồ sơ."
+      }
+    },
+    {
+      "key": "giam-doc-thiet-ke",
+      "title": "Giám đốc thiết kế",
+      "income": "70–200+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong lộ trình kiến trúc, chịu trách nhiệm chiến lược thiết kế, định vị thẩm mỹ, chất lượng sản phẩm, đội ngũ thiết kế và hiệu quả thiết kế trong toàn bộ dự án hoặc doanh nghiệp.",
+      "insight": "Ở cấp giám đốc thiết kế, năng lực thiết kế cá nhân chỉ là nền tảng. Điều quan trọng hơn là tầm nhìn, quản trị đội ngũ, quyết định chiến lược, làm việc với lãnh đạo, chủ đầu tư và kiểm soát chất lượng thiết kế ở quy mô lớn.",
+      "tasks": [
+        "Xây dựng định hướng thiết kế cho dự án hoặc doanh nghiệp",
+        "Quản lý các nhóm kiến trúc, nội thất, cảnh quan và phối hợp kỹ thuật",
+        "Làm việc với lãnh đạo, chủ đầu tư, tư vấn và nhà thầu",
+        "Kiểm soát chất lượng, ngân sách, tiến độ và giá trị thương mại của thiết kế"
+      ],
+      "skills": [
+        "Tầm nhìn thiết kế",
+        "Lãnh đạo cấp cao",
+        "Quản trị thiết kế",
+        "Ra quyết định chiến lược"
+      ],
+      "next": [
+        "Mở văn phòng thiết kế riêng",
+        "Giám đốc sáng tạo trong lĩnh vực kiến trúc – nội thất",
+        "Cố vấn thiết kế cho chủ đầu tư hoặc tập đoàn bất động sản",
+        "Tham gia phát triển dự án, quy hoạch hoặc quản lý sản phẩm bất động sản"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô dự án và doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với chủ đầu tư, tư vấn quốc tế, ban lãnh đạo và đối tác nước ngoài.",
+        "skills": "Chiến lược thiết kế, quản trị đội ngũ, quản lý tiêu chuẩn, thiết kế bền vững, BIM, quản lý khách hàng cấp cao.",
+        "discipline": "Áp lực rất cao về chất lượng thiết kế, thương hiệu, ngân sách, tiến độ và trách nhiệm với nhiều dự án."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "hoa-vien-kien-truc",
+      "title": "Họa viên kiến trúc",
+      "short": "Vẽ bản vẽ kiến trúc, dựng mô hình và hỗ trợ hoàn thiện hồ sơ thiết kế.",
+      "subtitle": "Phù hợp người mới bắt đầu, cần rèn phần mềm, bản vẽ và tư duy hồ sơ.",
+      "role": "Hỗ trợ kiến trúc sư trong việc triển khai bản vẽ, chỉnh sửa hồ sơ, dựng hình và chuẩn bị tài liệu thiết kế.",
+      "responsibilities": [
+        "Đảm bảo bản vẽ đúng yêu cầu, đúng tỷ lệ và đúng tiêu chuẩn trình bày.",
+        "Hỗ trợ cập nhật thay đổi thiết kế kịp thời.",
+        "Lưu trữ và quản lý file thiết kế theo quy định của nhóm."
+      ],
+      "tasks": [
+        "Vẽ mặt bằng, mặt đứng, mặt cắt theo hướng dẫn.",
+        "Chỉnh sửa bản vẽ khi có phản hồi.",
+        "Dựng mô hình kiến trúc cơ bản.",
+        "Hỗ trợ xuất bản vẽ, phối cảnh hoặc tài liệu trình bày."
+      ],
+      "skills": [
+        "AutoCAD",
+        "SketchUp",
+        "Revit cơ bản",
+        "Cẩn thận với chi tiết"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học kiến trúc, xây dựng, thiết kế công trình.",
+        "Có thể bắt đầu từ khóa học phần mềm nếu có năng lực vẽ và hiểu bản vẽ tốt."
+      ],
+      "day": [
+        "Sáng nhận đầu việc, kiểm tra bản vẽ và danh sách chỉnh sửa.",
+        "Trong ngày vẽ, dựng mô hình, chỉnh hồ sơ theo góp ý của kiến trúc sư.",
+        "Cuối ngày kiểm tra lỗi bản vẽ, lưu file và cập nhật tiến độ."
+      ],
+      "next": "Muốn lên kiến trúc sư triển khai cần hiểu cấu tạo kiến trúc, quy chuẩn bản vẽ, phối hợp bộ môn và kiểm soát lỗi hồ sơ."
+    },
+    {
+      "key": "kien-truc-su-trien-khai",
+      "title": "Kiến trúc sư triển khai",
+      "short": "Triển khai hồ sơ kỹ thuật, chi tiết cấu tạo và phối hợp bản vẽ giữa các bộ môn.",
+      "subtitle": "Vị trí nền tảng để hiểu tính khả thi của thiết kế.",
+      "role": "Chuyển phương án thiết kế thành hồ sơ kỹ thuật rõ ràng, đầy đủ và có thể thi công.",
+      "responsibilities": [
+        "Đảm bảo hồ sơ kiến trúc đầy đủ, chính xác và phù hợp với yêu cầu dự án.",
+        "Phối hợp với kết cấu, cơ điện, nội thất, cảnh quan và các bộ môn liên quan.",
+        "Phát hiện xung đột bản vẽ và đề xuất cách xử lý."
+      ],
+      "tasks": [
+        "Triển khai bản vẽ thiết kế cơ sở, thiết kế kỹ thuật hoặc bản vẽ thi công.",
+        "Vẽ chi tiết cấu tạo kiến trúc.",
+        "Kiểm tra sự phù hợp giữa bản vẽ kiến trúc và các bộ môn khác.",
+        "Cập nhật hồ sơ theo phản hồi của chủ trì hoặc khách hàng."
+      ],
+      "skills": [
+        "Cấu tạo kiến trúc",
+        "Revit",
+        "AutoCAD nâng cao",
+        "Phối hợp hồ sơ"
+      ],
+      "degree": [
+        "Đại học kiến trúc, xây dựng hoặc ngành thiết kế công trình.",
+        "Ưu tiên người đã có kinh nghiệm triển khai hồ sơ thực tế."
+      ],
+      "day": [
+        "Sáng rà soát hồ sơ, phản hồi và các điểm cần phối hợp.",
+        "Trong ngày triển khai bản vẽ, kiểm tra chi tiết, trao đổi với các bộ môn.",
+        "Cuối ngày cập nhật bản vẽ, ghi chú thay đổi và báo cáo tiến độ."
+      ],
+      "next": "Có thể phát triển lên kiến trúc sư thiết kế, chủ trì kiến trúc hoặc chuyên sâu BIM."
+    },
+    {
+      "key": "kien-truc-su-thiet-ke",
+      "title": "Kiến trúc sư thiết kế",
+      "short": "Phát triển ý tưởng, công năng, hình khối, mặt đứng, vật liệu và trải nghiệm không gian.",
+      "subtitle": "Vai trò thể hiện rõ năng lực sáng tạo và tư duy kiến trúc.",
+      "role": "Thiết kế phương án kiến trúc đáp ứng nhu cầu sử dụng, thẩm mỹ, kỹ thuật, ngân sách và định hướng của khách hàng hoặc chủ đầu tư.",
+      "responsibilities": [
+        "Đưa ra ý tưởng thiết kế phù hợp với bối cảnh và yêu cầu dự án.",
+        "Tổ chức công năng, không gian, hình khối và vật liệu.",
+        "Trình bày và bảo vệ phương án thiết kế trước khách hàng hoặc nhóm dự án."
+      ],
+      "tasks": [
+        "Nghiên cứu nhiệm vụ thiết kế và hiện trạng.",
+        "Lên phương án mặt bằng, hình khối, mặt đứng.",
+        "Chọn hướng vật liệu, ánh sáng, màu sắc và phong cách.",
+        "Chuẩn bị bản trình bày, phối cảnh và thuyết minh ý tưởng."
+      ],
+      "skills": [
+        "Tư duy không gian",
+        "Thiết kế công năng",
+        "Thẩm mỹ kiến trúc",
+        "Trình bày phương án"
+      ],
+      "degree": [
+        "Đại học kiến trúc hoặc ngành thiết kế công trình.",
+        "Cần hồ sơ năng lực cá nhân thể hiện tư duy thiết kế và dự án đã tham gia."
+      ],
+      "day": [
+        "Sáng nghiên cứu yêu cầu, hình ảnh tham khảo, hiện trạng và ràng buộc dự án.",
+        "Trong ngày phát triển ý tưởng, dựng mô hình, thử phương án và trao đổi với nhóm.",
+        "Cuối ngày hoàn thiện bản trình bày, nhận góp ý và điều chỉnh thiết kế."
+      ],
+      "next": "Muốn lên chủ trì kiến trúc cần hiểu quản lý hồ sơ, phối hợp kỹ thuật, làm việc với khách hàng và dẫn dắt nhóm."
+    },
+    {
+      "key": "kien-truc-su-chu-tri",
+      "title": "Kiến trúc sư chủ trì",
+      "short": "Dẫn dắt thiết kế, kiểm soát hồ sơ, phối hợp bộ môn và chịu trách nhiệm chuyên môn kiến trúc.",
+      "subtitle": "Vị trí quan trọng trước khi lên quản lý thiết kế cấp cao.",
+      "role": "Chịu trách nhiệm định hướng, kiểm soát và điều phối thiết kế kiến trúc trong dự án.",
+      "responsibilities": [
+        "Đảm bảo chất lượng thiết kế và hồ sơ kiến trúc.",
+        "Điều phối nhóm kiến trúc và phối hợp với các bộ môn.",
+        "Làm việc với khách hàng, chủ đầu tư, tư vấn, nhà thầu và cơ quan liên quan."
+      ],
+      "tasks": [
+        "Định hướng phương án thiết kế.",
+        "Phân công công việc cho nhóm kiến trúc.",
+        "Rà soát hồ sơ trước khi phát hành.",
+        "Xử lý xung đột thiết kế và phản hồi từ các bên."
+      ],
+      "skills": [
+        "Quản lý thiết kế",
+        "Lãnh đạo nhóm",
+        "Kiểm soát hồ sơ",
+        "Giao tiếp với khách hàng"
+      ],
+      "degree": [
+        "Đại học kiến trúc và kinh nghiệm thực tế nhiều dự án.",
+        "Có chứng chỉ hành nghề kiến trúc là lợi thế hoặc yêu cầu bắt buộc với một số vai trò."
+      ],
+      "day": [
+        "Sáng họp nhóm, rà soát tiến độ, vấn đề kỹ thuật và phản hồi khách hàng.",
+        "Trong ngày kiểm tra phương án, góp ý hồ sơ, phối hợp bộ môn và làm việc với các bên.",
+        "Cuối ngày chốt hướng xử lý, phân công việc tiếp theo và kiểm tra rủi ro hồ sơ."
+      ],
+      "next": "Có thể phát triển lên giám đốc thiết kế, quản lý thiết kế cho chủ đầu tư hoặc mở văn phòng riêng."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tư duy không gian",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Đọc và triển khai bản vẽ",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Thẩm mỹ kiến trúc",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Phần mềm thiết kế",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Phối hợp bộ môn",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "AutoCAD",
+          "url": ""
+        },
+        {
+          "text": "Revit",
+          "url": ""
+        },
+        {
+          "text": "SketchUp",
+          "url": ""
+        },
+        {
+          "text": "Lumion",
+          "url": ""
+        },
+        {
+          "text": "Enscape",
+          "url": ""
+        },
+        {
+          "text": "Photoshop",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ hành nghề kiến trúc",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ BIM",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý dự án xây dựng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ thiết kế công trình xanh",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành kiến trúc",
+          "url": ""
+        },
+        {
+          "text": "BIM",
+          "url": ""
+        },
+        {
+          "text": "Thiết kế bền vững",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo hình ảnh ý tưởng ban đầu",
+      "Cao",
+      "AI có thể hỗ trợ tạo hình ảnh tham khảo, gợi ý phong cách, vật liệu và bầu không khí không gian rất nhanh."
+    ],
+    [
+      "Dựng phương án sơ bộ",
+      "Trung bình – cao",
+      "AI và phần mềm thiết kế có thể hỗ trợ tạo phương án ban đầu, nhưng vẫn cần kiến trúc sư kiểm soát công năng, kỹ thuật, pháp lý và bối cảnh."
+    ],
+    [
+      "Triển khai hồ sơ kỹ thuật",
+      "Trung bình",
+      "BIM và công cụ tự động hóa có thể hỗ trợ triển khai, kiểm tra xung đột và quản lý bản vẽ, nhưng chi tiết thiết kế vẫn cần người có kinh nghiệm."
+    ],
+    [
+      "Làm việc với khách hàng và ra quyết định thiết kế",
+      "Thấp",
+      "Việc hiểu nhu cầu, thuyết phục khách hàng, xử lý mâu thuẫn và chịu trách nhiệm thiết kế vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Sử dụng AI như công cụ hỗ trợ ý tưởng, nghiên cứu phong cách và trình bày, không phụ thuộc hoàn toàn vào hình ảnh AI.",
+      "Nâng cấp năng lực thiết kế công năng, pháp lý, vật liệu, chi phí và khả năng thi công.",
+      "Học Revit, BIM và quy trình phối hợp hồ sơ số để không bị kẹt ở vẽ 2D truyền thống.",
+      "Phát triển gu thẩm mỹ cá nhân, tư duy thiết kế bền vững và năng lực kể chuyện bằng thiết kế.",
+      "Rèn kỹ năng làm việc với khách hàng, bảo vệ phương án và điều phối nhóm thiết kế."
+    ]
+  },
+  "forecast": [
+    [
+      "AI thay đổi giai đoạn lên ý tưởng",
+      "Việc tạo hình ảnh tham khảo, phối cảnh ý tưởng và thử phong cách sẽ nhanh hơn, làm tăng yêu cầu về tư duy chọn lọc và kiểm soát thiết kế."
+    ],
+    [
+      "Hồ sơ thiết kế ngày càng số hóa",
+      "BIM, Revit và quy trình phối hợp mô hình sẽ trở thành lợi thế quan trọng trong các dự án lớn, FDI và công trình phức tạp."
+    ],
+    [
+      "Kiến trúc sư cần hiểu nhiều hơn ngoài thẩm mỹ",
+      "Thị trường sẽ ưu tiên người vừa có thiết kế tốt, vừa hiểu công năng, pháp lý, chi phí, vật liệu, bền vững và trải nghiệm người dùng."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Thiết kế nội thất",
+      "url": "/nghe-nghiep/thiet-ke-noi-that",
+      "desc": "Phù hợp kiến trúc sư muốn đi sâu vào không gian bên trong, vật liệu, ánh sáng, đồ nội thất và trải nghiệm sử dụng."
+    },
+    {
+      "title": "Thiết kế cảnh quan",
+      "url": "/nghe-nghiep/thiet-ke-canh-quan",
+      "desc": "Phù hợp người thích không gian ngoài trời, cây xanh, mặt nước, cảnh quan đô thị và môi trường sống."
+    },
+    {
+      "title": "Quy hoạch đô thị",
+      "url": "/nghe-nghiep/quy-hoach-do-thi",
+      "desc": "Phù hợp người muốn mở rộng từ công trình đơn lẻ sang tổ chức không gian đô thị, hạ tầng, cộng đồng và phát triển vùng."
+    },
+    {
+      "title": "BIM",
+      "url": "/nghe-nghiep/bim",
+      "desc": "Phù hợp người mạnh về mô hình số, phối hợp hồ sơ, kiểm soát xung đột và quy trình thiết kế – thi công hiện đại."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhiều nhu cầu từ nhà ở, căn hộ, văn phòng, thương mại, khách sạn, nội thất, cải tạo và dự án bất động sản."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều văn phòng thiết kế, chủ đầu tư, dự án dân dụng, công cộng, quy hoạch và bất động sản."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có nhu cầu ở mảng khách sạn, nghỉ dưỡng, nhà ở, thương mại, cải tạo đô thị và cảnh quan."
+    ],
+    [
+      "Bình Dương mới",
+      "Trung bình – cao",
+      "Nhu cầu tăng từ khu đô thị, nhà ở, công trình dịch vụ, nhà xưởng, văn phòng và hạ tầng đô thị."
+    ],
+    [
+      "Đồng Nai mới",
+      "Trung bình – cao",
+      "Có tiềm năng từ đô thị hóa, hạ tầng, khu dân cư, công nghiệp, logistics và phát triển bất động sản."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao vào giai đoạn chốt phương án, nộp hồ sơ, thuyết trình với khách hàng hoặc điều chỉnh theo phản hồi.",
+        "Thiết kế có thể phải sửa nhiều lần do thay đổi ngân sách, nhu cầu, pháp lý hoặc ý kiến chủ đầu tư.",
+        "Công việc đòi hỏi tập trung cao, khả năng chịu phản biện và kiểm soát chi tiết hồ sơ."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Văn phòng thiết kế có thể làm thêm giờ khi sát hạn nộp hồ sơ hoặc thi tuyển phương án.",
+        "Người làm tự do có quyền chủ động hơn nhưng thu nhập và lịch làm việc có thể không ổn định.",
+        "Khi lên chủ trì hoặc giám đốc thiết kế, áp lực trách nhiệm tăng nhưng khả năng kiểm soát thời gian và thu nhập tốt hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau cổ, đau lưng và căng thẳng.",
+        "Thức khuya làm phối cảnh, hồ sơ hoặc chỉnh phương án có thể ảnh hưởng sức khỏe nếu kéo dài.",
+        "Cần duy trì vận động, nghỉ mắt, quản lý deadline và giới hạn số lần sửa không kiểm soát."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Kiến trúc sư không chỉ vẽ đẹp mà phải xử lý rất nhiều ràng buộc về công năng, pháp lý, kỹ thuật và chi phí.",
+        "Người giỏi phần mềm nhưng thiếu tư duy thiết kế và hiểu công trình thực tế sẽ khó đi xa.",
+        "Thu nhập cao thường đến khi kiến trúc sư biết quản lý thiết kế, làm việc với khách hàng và tạo giá trị thương mại cho dự án."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung làm phối cảnh đẹp nhưng không hiểu công năng, cấu tạo và khả năng thi công.",
+    "Không rèn kỹ năng triển khai hồ sơ kỹ thuật.",
+    "Thiếu khả năng lắng nghe khách hàng và bảo vệ phương án một cách logic.",
+    "Không cập nhật phần mềm, BIM, vật liệu, tiêu chuẩn và xu hướng thiết kế mới.",
+    "Không xây dựng hồ sơ năng lực cá nhân nên khó chứng minh năng lực khi chuyển việc hoặc nhận dự án."
+  ],
+  "faq": [
+    [
+      "Nghề kiến trúc sư có dễ xin việc không?",
+      "Có cơ hội việc làm ở văn phòng thiết kế, công ty xây dựng, nội thất, chủ đầu tư và bất động sản. Tuy nhiên, cạnh tranh cao vì nhà tuyển dụng thường đánh giá qua hồ sơ năng lực, phần mềm, tư duy thiết kế và kinh nghiệm dự án."
+    ],
+    [
+      "Kiến trúc sư có cần vẽ tay giỏi không?",
+      "Vẽ tay là lợi thế để phác thảo ý tưởng, nhưng không phải yếu tố duy nhất. Kiến trúc sư hiện nay cần tư duy không gian, phần mềm, hồ sơ kỹ thuật, giao tiếp và hiểu công trình thực tế."
+    ],
+    [
+      "Mất bao lâu để lên kiến trúc sư chủ trì?",
+      "Thông thường cần khoảng 6–10 năm nếu đã trải qua triển khai hồ sơ, thiết kế phương án, phối hợp bộ môn, làm việc với khách hàng và quản lý nhóm."
+    ],
+    [
+      "AI có làm kiến trúc sư mất việc không?",
+      "AI sẽ ảnh hưởng mạnh đến giai đoạn tạo ý tưởng, hình ảnh và trình bày nhanh. Tuy nhiên, công năng, pháp lý, kỹ thuật, chi phí, phối hợp hồ sơ và làm việc với khách hàng vẫn cần kiến trúc sư có chuyên môn."
+    ],
+    [
+      "Người mới nên học phần mềm nào trước?",
+      "Nên bắt đầu với AutoCAD, SketchUp, Photoshop và một công cụ dựng hình hoặc diễn họa. Sau đó nên học Revit và BIM nếu muốn làm dự án lớn hoặc vào công ty chuyên nghiệp."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kiến trúc TP.HCM",
+      "strength": "Mạnh về kiến trúc, quy hoạch, nội thất, mỹ thuật ứng dụng và môi trường thiết kế.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kiến trúc Hà Nội",
+      "strength": "Có nền tảng mạnh về kiến trúc công trình, quy hoạch, nội thất và thiết kế đô thị.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Xây dựng Hà Nội",
+      "strength": "Phù hợp người muốn kết hợp kiến trúc với kỹ thuật công trình, xây dựng và quản lý dự án.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng kỹ thuật tốt, phù hợp với hướng kiến trúc kỹ thuật, công trình và phối hợp đa bộ môn.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Kiến trúc sư là nghề giàu tính sáng tạo nhưng cũng đòi hỏi kỷ luật kỹ thuật, khả năng triển khai hồ sơ, giao tiếp và chịu áp lực cao. Người thành công không chỉ có gu thẩm mỹ mà còn hiểu công năng, vật liệu, chi phí, pháp lý, khả năng thi công và nhu cầu người sử dụng. Trong tương lai, AI và BIM sẽ thay đổi cách làm nghề, nhưng kiến trúc sư có tư duy thiết kế tốt, biết quản lý hồ sơ, làm việc với khách hàng và dẫn dắt đội ngũ vẫn có giá trị rất lớn."
+}

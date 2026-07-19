@@ -1,0 +1,698 @@
+{
+  "context": {
+    "field": "Xây dựng – Kiến trúc – Nội thất",
+    "fieldUrl": "/linh-vuc/xay-dung-kien-truc-noi-that",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "HSE công trình",
+  "lead": "HSE công trình là nghề phụ trách an toàn lao động, sức khỏe nghề nghiệp và môi trường tại công trường xây dựng. Nghề này phù hợp với người cẩn thận, nguyên tắc, có khả năng quan sát rủi ro, giao tiếp tốt và dám nhắc nhở người khác tuân thủ quy định an toàn. Đây là vị trí ngày càng quan trọng trong các dự án xây dựng dân dụng, công nghiệp, hạ tầng, nhà xưởng và dự án FDI. Để đi xa, người làm HSE không chỉ kiểm tra bảo hộ hay nhắc nhở công nhân, mà cần hiểu hệ thống quản lý an toàn, pháp luật lao động, đánh giá rủi ro, đào tạo hiện trường, điều tra sự cố và xây dựng văn hóa an toàn cho dự án.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "3/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Nguyên tắc",
+        "ci-good"
+      ],
+      [
+        "Quan sát rủi ro tốt",
+        "ci-good"
+      ],
+      [
+        "Phải nhắc nhở nhiều người",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại va chạm",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy hệ thống",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Sáng tạo",
+        "Trung bình"
+      ]
+    ],
+    "success_traits": [
+      "Có khả năng nhận diện nguy cơ mất an toàn trước khi xảy ra sự cố.",
+      "Giao tiếp rõ ràng, đủ cứng rắn nhưng không gây đối đầu không cần thiết.",
+      "Hiểu quy định pháp luật, nội quy công trường và quy trình an toàn của dự án.",
+      "Biết đào tạo, kiểm tra, ghi nhận, báo cáo và cải tiến hệ thống an toàn."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "HSE công trình"
+    ],
+    [
+      "Tên quốc tế",
+      "Construction HSE / Safety Engineer"
+    ],
+    [
+      "Lĩnh vực",
+      "Xây dựng – kiến trúc – nội thất"
+    ],
+    [
+      "Nhóm tính chất",
+      "An toàn lao động, sức khỏe nghề nghiệp, môi trường, kiểm soát rủi ro"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Công trường xây dựng, nhà xưởng, dự án hạ tầng, khu công nghiệp"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Chỉ huy công trường, kỹ sư thi công, QAQC, nhân sự, nhà thầu phụ, tổ đội, chủ đầu tư, tư vấn giám sát, cơ quan quản lý lao động"
+    ]
+  ],
+  "path": [
+    {
+      "key": "hse",
+      "title": "HSE",
+      "income": "9–16 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề HSE công trình, thường hỗ trợ kiểm tra bảo hộ lao động, nhắc nhở an toàn, ghi nhận vi phạm, theo dõi hồ sơ và hỗ trợ đào tạo an toàn cho công nhân.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần hiểu quy định an toàn cơ bản, các nguy cơ thường gặp tại công trường và cách giao tiếp với tổ đội, thay vì chỉ đi kiểm tra mũ, giày, dây an toàn một cách hình thức.",
+      "tasks": [
+        "Kiểm tra việc sử dụng bảo hộ lao động tại công trường",
+        "Theo dõi điều kiện an toàn khu vực thi công",
+        "Ghi nhận vi phạm và nguy cơ mất an toàn",
+        "Hỗ trợ đào tạo an toàn đầu vào cho công nhân"
+      ],
+      "skills": [
+        "Quan sát hiện trường",
+        "Kiến thức an toàn lao động cơ bản",
+        "Giao tiếp với tổ đội",
+        "Ghi chép và báo cáo"
+      ],
+      "next": [
+        "Nắm chắc quy định an toàn lao động cơ bản trong xây dựng",
+        "Biết nhận diện rủi ro khi làm việc trên cao, điện, thiết bị nâng, đào đất và không gian hạn chế",
+        "Lập được biên bản kiểm tra an toàn rõ ràng",
+        "Rèn kỹ năng nhắc nhở, hướng dẫn và xử lý tình huống tại hiện trường"
+      ],
+      "fdi": {
+        "salary": "14–25 triệu/tháng",
+        "english": "Đọc hiểu nội quy an toàn, biểu mẫu kiểm tra, biển báo và thuật ngữ HSE cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Kiểm tra hiện trường, báo cáo an toàn, đào tạo cơ bản, tuân thủ quy trình dự án.",
+        "discipline": "Yêu cầu kỷ luật cao, báo cáo đầy đủ, ghi nhận minh bạch và không bỏ qua vi phạm an toàn."
+      }
+    },
+    {
+      "key": "senior-hse",
+      "title": "HSE cấp cao",
+      "income": "16–28 triệu/tháng",
+      "desc": "Phụ trách kiểm soát an toàn cho nhiều khu vực hoặc hạng mục, có khả năng đánh giá rủi ro, tổ chức huấn luyện, điều tra sự cố và phối hợp với chỉ huy công trường.",
+      "insight": "Đây là giai đoạn chuyển từ người kiểm tra sang người kiểm soát hệ thống an toàn. HSE cấp cao cần biết phân tích nguyên nhân, đề xuất biện pháp phòng ngừa và thuyết phục đội thi công tuân thủ.",
+      "tasks": [
+        "Đánh giá rủi ro trước khi thi công",
+        "Tổ chức huấn luyện và nhắc nhở an toàn định kỳ",
+        "Kiểm tra biện pháp an toàn của nhà thầu phụ",
+        "Điều tra sự cố, gần sự cố và lập báo cáo khắc phục"
+      ],
+      "skills": [
+        "Đánh giá rủi ro",
+        "Đào tạo an toàn",
+        "Điều tra sự cố",
+        "Phối hợp với thi công"
+      ],
+      "next": [
+        "Hiểu hệ thống quản lý an toàn của dự án",
+        "Biết lập kế hoạch kiểm tra an toàn theo tuần và theo hạng mục",
+        "Có khả năng phân tích nguyên nhân gốc rễ của sự cố",
+        "Rèn kỹ năng hướng dẫn HSE junior và làm việc với nhà thầu phụ"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng",
+        "english": "Cần đọc hiểu quy trình, báo cáo, tài liệu huấn luyện và có thể trao đổi công việc HSE bằng tiếng Anh.",
+        "skills": "Đánh giá rủi ro, huấn luyện an toàn, điều tra sự cố, quản lý nhà thầu phụ, báo cáo theo chuẩn dự án.",
+        "discipline": "Yêu cầu tuân thủ nghiêm ngặt, có bằng chứng hồ sơ rõ ràng và không chấp nhận xử lý hình thức."
+      }
+    },
+    {
+      "key": "hse-team-leader",
+      "title": "Trưởng nhóm HSE",
+      "income": "25–45 triệu/tháng",
+      "desc": "Quản lý nhóm HSE tại công trường hoặc một phần dự án, phân công kiểm tra, theo dõi hệ thống an toàn, làm việc với các bộ phận và báo cáo cho quản lý dự án.",
+      "insight": "Trưởng nhóm HSE cần chuyển từ giỏi chuyên môn cá nhân sang quản lý con người, quy trình, hồ sơ và văn hóa an toàn. Đây là bước quan trọng trước khi lên quản lý HSE công trường.",
+      "tasks": [
+        "Phân công công việc cho nhóm HSE",
+        "Kiểm soát kế hoạch kiểm tra và huấn luyện an toàn",
+        "Làm việc với thi công, QAQC, nhân sự và nhà thầu phụ",
+        "Tổng hợp báo cáo an toàn, vi phạm, sự cố và hành động khắc phục"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Lập kế hoạch an toàn",
+        "Kiểm soát hồ sơ HSE",
+        "Giao tiếp đa bộ phận"
+      ],
+      "next": [
+        "Biết xây dựng kế hoạch HSE cho toàn công trường",
+        "Hiểu chỉ số an toàn, báo cáo quản trị và kiểm soát nhà thầu phụ",
+        "Có khả năng xử lý xung đột giữa an toàn và tiến độ",
+        "Rèn kỹ năng lãnh đạo và làm việc với chủ đầu tư, tư vấn giám sát"
+      ],
+      "fdi": {
+        "salary": "40–70 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để họp, báo cáo và trao đổi với chủ đầu tư hoặc chuyên gia nước ngoài.",
+        "skills": "Quản lý hệ thống HSE, huấn luyện, đánh giá rủi ro, kiểm soát nhà thầu phụ, điều tra sự cố.",
+        "discipline": "Áp lực cao vì phải duy trì tiêu chuẩn an toàn trong khi dự án vẫn chịu sức ép tiến độ."
+      }
+    },
+    {
+      "key": "site-hse-manager",
+      "title": "Quản lý HSE công trường",
+      "income": "40–80 triệu/tháng",
+      "desc": "Người chịu trách nhiệm chính về hệ thống an toàn, sức khỏe nghề nghiệp và môi trường tại công trường, phối hợp với ban chỉ huy, chủ đầu tư, tư vấn và nhà thầu phụ.",
+      "insight": "Ở cấp này, HSE không chỉ là kiểm tra vi phạm mà là quản trị rủi ro công trường. Người làm tốt cần cân bằng giữa an toàn, tiến độ, chi phí, pháp lý và uy tín dự án.",
+      "tasks": [
+        "Xây dựng và triển khai kế hoạch HSE toàn công trường",
+        "Kiểm soát hệ thống đào tạo, cấp phép làm việc và đánh giá rủi ro",
+        "Làm việc với chủ đầu tư, tư vấn giám sát và nhà thầu phụ",
+        "Quản lý sự cố, điều tra nguyên nhân và báo cáo cấp dự án"
+      ],
+      "skills": [
+        "Quản lý hệ thống HSE",
+        "Lãnh đạo công trường",
+        "Quản trị rủi ro",
+        "Làm việc với chủ đầu tư và nhà thầu phụ"
+      ],
+      "next": [
+        "Nắm vững pháp luật an toàn lao động và môi trường",
+        "Biết xây dựng hệ thống HSE cho nhiều dự án hoặc nhiều nhà thầu",
+        "Có năng lực kiểm toán nội bộ và cải tiến quy trình",
+        "Phát triển tư duy quản trị cấp phòng ban"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt, có thể họp, trình bày, đào tạo và lập báo cáo HSE bằng tiếng Anh.",
+        "skills": "Hệ thống quản lý HSE, ISO 45001, ISO 14001, kiểm toán nội bộ, điều tra sự cố, quản lý khủng hoảng.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm lớn về tính mạng, tuân thủ, hình ảnh dự án và rủi ro pháp lý."
+      }
+    },
+    {
+      "key": "hse-department-manager",
+      "title": "Trưởng phòng HSE",
+      "income": "60–150+ triệu/tháng",
+      "desc": "Cấp quản lý phòng ban, chịu trách nhiệm xây dựng chính sách, tiêu chuẩn, hệ thống kiểm soát và văn hóa HSE cho doanh nghiệp hoặc nhiều dự án.",
+      "insight": "Trưởng phòng HSE cần có tư duy hệ thống và quản trị cấp doanh nghiệp. Thành công không chỉ nằm ở việc giảm tai nạn, mà còn ở khả năng xây dựng văn hóa an toàn bền vững và kiểm soát rủi ro trên toàn tổ chức.",
+      "tasks": [
+        "Xây dựng chính sách và quy trình HSE của doanh nghiệp",
+        "Quản lý đội ngũ HSE tại nhiều dự án",
+        "Kiểm toán, đánh giá và cải tiến hệ thống HSE",
+        "Làm việc với ban lãnh đạo, chủ đầu tư, cơ quan quản lý và đối tác"
+      ],
+      "skills": [
+        "Chiến lược HSE",
+        "Quản lý phòng ban",
+        "Kiểm toán hệ thống",
+        "Lãnh đạo và thay đổi văn hóa an toàn"
+      ],
+      "next": [
+        "Giám đốc HSE",
+        "Giám đốc vận hành phụ trách an toàn",
+        "Tư vấn hệ thống HSE",
+        "Chuyên gia kiểm toán và đào tạo an toàn"
+      ],
+      "fdi": {
+        "salary": "120–250+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, chủ đầu tư quốc tế, kiểm toán viên và cơ quan quản lý.",
+        "skills": "Chiến lược HSE, quản trị rủi ro, ISO 45001, ISO 14001, đào tạo, kiểm toán, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao vì chịu trách nhiệm về hệ thống, tuân thủ, sự cố nghiêm trọng và uy tín doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nhan-vien-an-toan",
+      "title": "Nhân viên an toàn",
+      "short": "Kiểm tra bảo hộ, nhắc nhở an toàn, ghi nhận vi phạm và hỗ trợ hồ sơ HSE tại công trường.",
+      "subtitle": "Phù hợp người mới bắt đầu, cần cẩn thận và không ngại đi hiện trường.",
+      "role": "Theo dõi việc tuân thủ an toàn cơ bản tại công trường và hỗ trợ kỹ sư HSE trong kiểm tra, đào tạo, báo cáo.",
+      "responsibilities": [
+        "Đảm bảo công nhân sử dụng bảo hộ lao động đúng quy định.",
+        "Ghi nhận nguy cơ mất an toàn và báo cáo kịp thời.",
+        "Hỗ trợ tổ chức đào tạo an toàn đầu vào."
+      ],
+      "tasks": [
+        "Kiểm tra mũ, giày, áo phản quang, dây an toàn và thiết bị bảo hộ.",
+        "Đi tuần tra các khu vực thi công.",
+        "Ghi nhận vi phạm và nhắc nhở tổ đội.",
+        "Hỗ trợ lưu trữ hồ sơ an toàn."
+      ],
+      "skills": [
+        "Quan sát",
+        "Giao tiếp hiện trường",
+        "Hiểu nội quy an toàn",
+        "Ghi chép báo cáo"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học ngành bảo hộ lao động, xây dựng, môi trường, kỹ thuật hoặc ngành liên quan.",
+        "Có thể bắt đầu nếu đã học chứng chỉ an toàn lao động và được đào tạo thực tế tại công trường."
+      ],
+      "day": [
+        "Sáng kiểm tra điều kiện an toàn trước khi thi công.",
+        "Trong ngày đi tuần tra, nhắc nhở và ghi nhận vi phạm.",
+        "Cuối ngày cập nhật báo cáo, hình ảnh và việc cần khắc phục."
+      ],
+      "next": "Muốn lên kỹ sư an toàn cần học đánh giá rủi ro, biện pháp an toàn, hồ sơ HSE và kỹ năng đào tạo hiện trường."
+    },
+    {
+      "key": "ky-su-an-toan",
+      "title": "Kỹ sư an toàn",
+      "short": "Đánh giá rủi ro, kiểm tra biện pháp an toàn, đào tạo công nhân và xử lý sự cố tại công trường.",
+      "subtitle": "Vị trí nòng cốt trong hệ thống an toàn công trình.",
+      "role": "Kiểm soát an toàn thi công theo hạng mục, đánh giá rủi ro, đề xuất biện pháp phòng ngừa và phối hợp với đội thi công.",
+      "responsibilities": [
+        "Đảm bảo hạng mục thi công có biện pháp an toàn phù hợp.",
+        "Theo dõi việc tuân thủ của tổ đội và nhà thầu phụ.",
+        "Điều tra, báo cáo và đề xuất khắc phục khi có sự cố hoặc gần sự cố."
+      ],
+      "tasks": [
+        "Rà soát biện pháp an toàn trước khi thi công.",
+        "Tổ chức họp an toàn đầu ca hoặc theo hạng mục.",
+        "Kiểm tra giàn giáo, làm việc trên cao, điện, thiết bị nâng và khu vực nguy hiểm.",
+        "Lập báo cáo rủi ro, vi phạm và hành động khắc phục."
+      ],
+      "skills": [
+        "Đánh giá rủi ro",
+        "Kiến thức an toàn xây dựng",
+        "Đào tạo hiện trường",
+        "Xử lý tình huống"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng bảo hộ lao động, kỹ thuật an toàn, xây dựng, môi trường hoặc ngành kỹ thuật liên quan.",
+        "Ưu tiên người có chứng chỉ an toàn lao động và kinh nghiệm công trường."
+      ],
+      "day": [
+        "Sáng kiểm tra kế hoạch thi công và rủi ro trong ngày.",
+        "Trong ngày kiểm tra hiện trường, họp an toàn, xử lý vi phạm và hỗ trợ thi công an toàn.",
+        "Cuối ngày tổng hợp báo cáo và theo dõi các điểm chưa khắc phục."
+      ],
+      "next": "Có thể phát triển lên HSE cấp cao hoặc trưởng nhóm HSE nếu biết quản lý hệ thống, hồ sơ và nhà thầu phụ."
+    },
+    {
+      "key": "chuyen-vien-hse",
+      "title": "Chuyên viên HSE",
+      "short": "Quản lý hồ sơ, đào tạo, kiểm tra, báo cáo và cải tiến hệ thống an toàn – sức khỏe – môi trường.",
+      "subtitle": "Vai trò kết hợp giữa hiện trường, hồ sơ và hệ thống quản lý.",
+      "role": "Triển khai các hoạt động HSE theo kế hoạch dự án, bao gồm kiểm tra hiện trường, đào tạo, hồ sơ, báo cáo và cải tiến.",
+      "responsibilities": [
+        "Đảm bảo hệ thống HSE được vận hành đúng quy trình.",
+        "Theo dõi hồ sơ đào tạo, cấp phép làm việc, kiểm tra thiết bị và báo cáo sự cố.",
+        "Phối hợp với các bộ phận để duy trì môi trường làm việc an toàn."
+      ],
+      "tasks": [
+        "Lập kế hoạch kiểm tra HSE định kỳ.",
+        "Chuẩn bị tài liệu đào tạo và biểu mẫu an toàn.",
+        "Theo dõi giấy phép làm việc nguy hiểm.",
+        "Tổng hợp chỉ số an toàn, vi phạm và hành động khắc phục."
+      ],
+      "skills": [
+        "Quản lý hồ sơ HSE",
+        "Đào tạo",
+        "Báo cáo",
+        "Tư duy hệ thống"
+      ],
+      "degree": [
+        "Đại học bảo hộ lao động, môi trường, xây dựng, kỹ thuật hoặc quản lý công nghiệp.",
+        "Ưu tiên người hiểu hệ thống ISO 45001, ISO 14001 hoặc đã làm HSE dự án."
+      ],
+      "day": [
+        "Sáng rà soát kế hoạch kiểm tra, đào tạo và hồ sơ cần cập nhật.",
+        "Trong ngày kiểm tra hiện trường, làm việc với các bộ phận và xử lý hồ sơ.",
+        "Cuối ngày cập nhật báo cáo, chỉ số HSE và các hành động cần theo dõi."
+      ],
+      "next": "Có thể lên HSE cấp cao, trưởng nhóm HSE hoặc chuyển sang hệ thống quản lý an toàn cấp doanh nghiệp."
+    },
+    {
+      "key": "giam-sat-an-toan-cong-truong",
+      "title": "Giám sát an toàn công trường",
+      "short": "Giám sát trực tiếp khu vực thi công, kiểm soát hành vi an toàn và dừng công việc khi có nguy cơ nghiêm trọng.",
+      "subtitle": "Phù hợp người cứng rắn, bám hiện trường và xử lý tình huống nhanh.",
+      "role": "Theo dõi trực tiếp hoạt động thi công để phát hiện, cảnh báo và ngăn chặn nguy cơ tai nạn lao động.",
+      "responsibilities": [
+        "Đảm bảo khu vực được phân công tuân thủ yêu cầu an toàn.",
+        "Phát hiện nguy cơ và yêu cầu khắc phục kịp thời.",
+        "Báo cáo cho kỹ sư HSE hoặc quản lý HSE khi có tình huống nghiêm trọng."
+      ],
+      "tasks": [
+        "Đi tuần tra công trường theo khu vực.",
+        "Kiểm tra làm việc trên cao, giàn giáo, điện, thiết bị nâng và đường đi nội bộ.",
+        "Nhắc nhở hoặc lập biên bản vi phạm an toàn.",
+        "Theo dõi việc khắc phục sau kiểm tra."
+      ],
+      "skills": [
+        "Giám sát hiện trường",
+        "Nhận diện nguy cơ",
+        "Giao tiếp cứng rắn",
+        "Báo cáo sự cố"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành an toàn, xây dựng, kỹ thuật, môi trường hoặc ngành liên quan.",
+        "Cần chứng chỉ an toàn lao động và kinh nghiệm thực tế tại công trường."
+      ],
+      "day": [
+        "Sáng kiểm tra điều kiện thi công và khu vực nguy cơ cao.",
+        "Trong ngày bám hiện trường, nhắc nhở, ghi nhận vi phạm và yêu cầu khắc phục.",
+        "Cuối ngày báo cáo tình trạng an toàn và các vấn đề còn tồn tại."
+      ],
+      "next": "Có thể phát triển lên kỹ sư an toàn, chuyên viên HSE hoặc trưởng nhóm HSE."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Nhận diện rủi ro an toàn",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Kiến thức an toàn lao động",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp hiện trường",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Đào tạo và nhắc nhở an toàn",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý hồ sơ HSE",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Word",
+          "url": ""
+        },
+        {
+          "text": "PowerPoint",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý HSE",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng báo cáo hiện trường",
+          "url": ""
+        },
+        {
+          "text": "Camera hoặc thiết bị ghi nhận hiện trường",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ an toàn lao động",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ huấn luyện an toàn nhóm phù hợp",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ sơ cấp cứu",
+          "url": ""
+        },
+        {
+          "text": "ISO 45001",
+          "url": ""
+        },
+        {
+          "text": "ISO 14001",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành HSE",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng đào tạo công nhân",
+          "url": ""
+        },
+        {
+          "text": "Điều tra sự cố và phân tích nguyên nhân gốc rễ",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Lập báo cáo an toàn định kỳ",
+      "Trung bình",
+      "AI có thể hỗ trợ tổng hợp hình ảnh, ghi chú, số liệu vi phạm và tạo báo cáo mẫu, nhưng vẫn cần người kiểm tra tính đúng của hiện trường."
+    ],
+    [
+      "Nhận diện nguy cơ qua hình ảnh",
+      "Trung bình",
+      "Camera, phần mềm và AI có thể hỗ trợ phát hiện thiếu bảo hộ hoặc khu vực nguy hiểm, nhưng chưa thay thế được quan sát và phán đoán tại công trường."
+    ],
+    [
+      "Đào tạo kiến thức an toàn cơ bản",
+      "Trung bình",
+      "AI có thể hỗ trợ soạn tài liệu, câu hỏi kiểm tra và nội dung đào tạo, nhưng việc huấn luyện, nhắc nhở và thay đổi hành vi vẫn cần con người."
+    ],
+    [
+      "Dừng việc nguy hiểm và xử lý sự cố",
+      "Thấp",
+      "Quyết định dừng việc, sơ tán, xử lý sự cố và làm việc với các bên liên quan cần con người chịu trách nhiệm trực tiếp."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng phần mềm, biểu mẫu số và dữ liệu để theo dõi vi phạm, sự cố và hành động khắc phục.",
+      "Nâng cấp từ kiểm tra bảo hộ sang đánh giá rủi ro, điều tra sự cố và quản lý hệ thống HSE.",
+      "Hiểu kỹ thuật thi công để nhận diện nguy cơ thực tế chứ không chỉ kiểm tra theo danh sách.",
+      "Phát triển kỹ năng đào tạo, giao tiếp, thuyết phục và xử lý xung đột tại công trường.",
+      "Học tiếng Anh chuyên ngành HSE, ISO 45001, ISO 14001 để làm việc trong dự án FDI hoặc công ty quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "An toàn công trường ngày càng được siết chặt",
+      "Các dự án lớn, dự án FDI, nhà xưởng và hạ tầng ngày càng yêu cầu hệ thống HSE bài bản hơn, hồ sơ đầy đủ hơn và kiểm soát nghiêm hơn."
+    ],
+    [
+      "HSE hình thức sẽ giảm giá trị",
+      "Người chỉ đi nhắc bảo hộ, lập biên bản và làm hồ sơ đối phó sẽ khó phát triển khi doanh nghiệp chuyển sang quản lý rủi ro thực chất."
+    ],
+    [
+      "HSE có năng lực hệ thống sẽ có lợi thế",
+      "Người hiểu luật, đánh giá rủi ro, điều tra sự cố, đào tạo, ISO và quản lý nhà thầu phụ sẽ có cơ hội thu nhập và thăng tiến tốt hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "QAQC xây dựng",
+      "url": "/nghe-nghiep/qaqc-xay-dung",
+      "desc": "Phù hợp người muốn chuyển từ an toàn sang kiểm soát chất lượng, nghiệm thu, hồ sơ kỹ thuật và tiêu chuẩn công trình."
+    },
+    {
+      "title": "Thi công hiện trường",
+      "url": "/nghe-nghiep/thi-cong-hien-truong",
+      "desc": "Phù hợp người muốn tham gia sâu hơn vào tổ chức thi công, tiến độ, tổ đội và kỹ thuật hiện trường."
+    },
+    {
+      "title": "QAQC nhà máy",
+      "url": "/nghe-nghiep/qaqc-nha-may",
+      "desc": "Phù hợp người muốn chuyển sang môi trường sản xuất, kiểm soát quy trình, chất lượng sản phẩm và hệ thống quản lý."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhiều dự án dân dụng, cao tầng, hạ tầng, nhà xưởng, nội thất và khu công nghiệp cần nhân sự HSE công trình."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhu cầu lớn từ dự án xây dựng dân dụng, thương mại, hạ tầng, nhà thầu lớn và chủ đầu tư."
+    ],
+    [
+      "Bình Dương mới",
+      "Cao",
+      "Mạnh về khu công nghiệp, nhà máy, nhà xưởng, logistics và dự án FDI yêu cầu HSE nghiêm ngặt."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Nhiều dự án công nghiệp, hạ tầng, logistics, sân bay và khu đô thị cần đội ngũ an toàn công trường."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Mạnh về cảng biển, logistics, công nghiệp, nhà máy và hạ tầng kết nối."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ nguy cơ tai nạn, tiến độ thi công, hành vi của công nhân và yêu cầu tuân thủ của chủ đầu tư.",
+        "HSE thường phải nhắc nhở, lập biên bản hoặc yêu cầu dừng việc nên dễ gặp va chạm với tổ đội thi công.",
+        "Khi có sự cố, áp lực tăng rất cao vì phải xử lý hiện trường, báo cáo, điều tra và đề xuất khắc phục."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "HSE công trường thường phải đi theo dự án, có thể làm xa nhà hoặc theo ca tùy tính chất công trình.",
+        "Giai đoạn thi công cao điểm, làm đêm, làm việc trên cao hoặc chạy tiến độ có thể cần trực an toàn ngoài giờ.",
+        "Khi lên quản lý HSE, áp lực trách nhiệm tăng nhưng có quyền chủ động và thu nhập tốt hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc ngoài trời dễ bị ảnh hưởng bởi nắng nóng, mưa, bụi, tiếng ồn và môi trường công trường.",
+        "Căng thẳng tinh thần có thể cao vì phải luôn cảnh giác với rủi ro và chịu trách nhiệm khi có sự cố.",
+        "Cần tuân thủ bảo hộ, nghỉ ngơi hợp lý và giữ sức khỏe vì nghề đòi hỏi di chuyển, quan sát và bám hiện trường nhiều."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "HSE giỏi không phải người lập biên bản nhiều nhất mà là người giúp công trường giảm rủi ro thật sự.",
+        "Nếu giao tiếp kém, HSE dễ bị xem là người gây cản trở tiến độ thay vì người bảo vệ an toàn.",
+        "Người hiểu kỹ thuật thi công, luật, hồ sơ và tâm lý tổ đội thường đi xa hơn người chỉ biết kiểm tra theo biểu mẫu."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ kiểm tra bảo hộ lao động mà không đánh giá rủi ro thực tế của công việc.",
+    "Ngại nhắc nhở hoặc xử lý vi phạm vì sợ va chạm với tổ đội.",
+    "Không ghi nhận bằng chứng, hình ảnh, biên bản và hành động khắc phục đầy đủ.",
+    "Không hiểu kỹ thuật thi công nên khó nhận diện nguy cơ ẩn.",
+    "Không cập nhật pháp luật an toàn, tiêu chuẩn ISO, kỹ năng đào tạo và điều tra sự cố."
+  ],
+  "faq": [
+    [
+      "Nghề HSE công trình có dễ xin việc không?",
+      "Có. Các công trình xây dựng, nhà máy, khu công nghiệp, hạ tầng và dự án FDI đều cần nhân sự HSE. Tuy nhiên, vị trí tốt thường yêu cầu kinh nghiệm hiện trường, chứng chỉ an toàn, khả năng báo cáo và giao tiếp tốt."
+    ],
+    [
+      "HSE công trình có nguy hiểm không?",
+      "Có tiếp xúc với môi trường có nguy cơ cao như làm việc trên cao, điện, thiết bị nâng, đào đất, máy móc và khu vực thi công đông người. Tuy nhiên, HSE được đào tạo để nhận diện và kiểm soát rủi ro, đồng thời phải tuân thủ bảo hộ nghiêm ngặt."
+    ],
+    [
+      "Người mới muốn làm HSE cần học gì?",
+      "Nên học an toàn lao động cơ bản, nhận diện rủi ro công trường, sơ cấp cứu, phòng cháy chữa cháy, pháp luật lao động, kỹ năng báo cáo, kỹ năng giao tiếp hiện trường và chứng chỉ an toàn phù hợp."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm HSE?",
+      "Thông thường cần khoảng 4–7 năm nếu có kinh nghiệm công trường, biết đánh giá rủi ro, đào tạo, điều tra sự cố, quản lý hồ sơ và hướng dẫn nhân sự HSE junior."
+    ],
+    [
+      "AI có thay thế nghề HSE không?",
+      "AI có thể hỗ trợ báo cáo, nhận diện hình ảnh, thống kê vi phạm và soạn tài liệu đào tạo. Nhưng việc quan sát hiện trường, dừng việc nguy hiểm, xử lý xung đột, điều tra sự cố và xây dựng văn hóa an toàn vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Đại học Tôn Đức Thắng",
+      "strength": "Có đào tạo liên quan đến bảo hộ lao động, an toàn lao động và môi trường làm việc.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công đoàn",
+      "strength": "Phù hợp người muốn theo bảo hộ lao động, an toàn vệ sinh lao động và quan hệ lao động.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Xây dựng Hà Nội",
+      "strength": "Có nền tảng mạnh về xây dựng, kỹ thuật công trình và môi trường công trường.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Mạnh về kỹ thuật, môi trường, quản lý công nghiệp và tư duy hệ thống kỹ thuật.",
+      "url": ""
+    }
+  ],
+  "conclusion": "HSE công trình là nghề có vai trò quan trọng trong ngành xây dựng vì liên quan trực tiếp đến tính mạng con người, tuân thủ pháp luật, uy tín dự án và năng lực vận hành của doanh nghiệp. Nghề này phù hợp với người nguyên tắc, cẩn thận, giao tiếp tốt và chịu được áp lực hiện trường. Để đi xa, người làm HSE cần nâng cấp từ kiểm tra an toàn cơ bản sang đánh giá rủi ro, đào tạo, điều tra sự cố, quản lý hệ thống, ISO, pháp luật, tiếng Anh và xây dựng văn hóa an toàn thực chất."
+}

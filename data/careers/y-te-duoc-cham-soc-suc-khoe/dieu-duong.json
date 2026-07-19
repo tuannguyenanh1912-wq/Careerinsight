@@ -1,0 +1,699 @@
+{
+  "context": {
+    "field": "Y tế – Điều dưỡng – Chăm sóc sức khỏe",
+    "fieldUrl": "/linh-vuc/y-te-dieu-duong-cham-soc-suc-khoe",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Điều dưỡng",
+  "lead": "Nghề điều dưỡng phù hợp với người có lòng chăm sóc, kỷ luật, chịu được áp lực ca trực và có khả năng giao tiếp với người bệnh, gia đình người bệnh và đội ngũ y tế. Đây là nghề có nhu cầu bền vững trong bệnh viện, phòng khám, trung tâm phục hồi chức năng, chăm sóc người cao tuổi và y tế cộng đồng. Để đi xa, điều dưỡng không chỉ làm theo y lệnh mà cần nâng cấp năng lực đánh giá tình trạng người bệnh, chăm sóc toàn diện, kiểm soát nhiễm khuẩn, quản lý hồ sơ, điều phối ca trực, đào tạo nhân sự và quản trị chất lượng chăm sóc.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "3/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Có lòng chăm sóc",
+        "ci-good"
+      ],
+      [
+        "Chịu được ca trực",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Áp lực cảm xúc cao",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người sợ máu hoặc ngại tiếp xúc bệnh nhân",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Kỷ luật chuyên môn",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Sức bền thể chất",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Giữ bình tĩnh khi người bệnh đau, lo lắng, kích động hoặc chuyển biến nặng.",
+      "Cẩn thận trong chăm sóc, dùng thuốc, theo dõi dấu hiệu sinh tồn và ghi chép hồ sơ.",
+      "Biết giao tiếp rõ ràng với bác sĩ, người bệnh, người nhà và các bộ phận liên quan.",
+      "Có tinh thần học liên tục về quy trình chuyên môn, kiểm soát nhiễm khuẩn, cấp cứu và an toàn người bệnh."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Điều dưỡng"
+    ],
+    [
+      "Tên quốc tế",
+      "Nursing"
+    ],
+    [
+      "Lĩnh vực",
+      "Y tế – điều dưỡng – chăm sóc sức khỏe"
+    ],
+    [
+      "Nhóm tính chất",
+      "Chăm sóc, lâm sàng, dịch vụ y tế, quản lý ca trực"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "23–45"
+    ],
+    [
+      "Môi trường",
+      "Bệnh viện, phòng khám, trung tâm phục hồi chức năng, viện dưỡng lão, chăm sóc tại nhà, y tế cộng đồng"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Bác sĩ, điều dưỡng trưởng, khoa kiểm soát nhiễm khuẩn, dược, xét nghiệm, chẩn đoán hình ảnh, hành chính bệnh viện, bảo hiểm y tế, y tế cơ sở và gia đình người bệnh"
+    ]
+  ],
+  "path": [
+    {
+      "key": "dieu-duong-vien",
+      "title": "Điều dưỡng viên",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề điều dưỡng, trực tiếp chăm sóc người bệnh, thực hiện y lệnh, theo dõi tình trạng sức khỏe và ghi chép hồ sơ chăm sóc.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần nắm chắc quy trình chăm sóc, kỹ thuật điều dưỡng cơ bản, an toàn người bệnh và cách giao tiếp trong môi trường bệnh viện.",
+      "tasks": [
+        "Theo dõi dấu hiệu sinh tồn và tình trạng người bệnh",
+        "Thực hiện chăm sóc cơ bản và hỗ trợ sinh hoạt cho người bệnh",
+        "Thực hiện y lệnh trong phạm vi chuyên môn",
+        "Ghi chép hồ sơ chăm sóc và báo cáo diễn biến bất thường"
+      ],
+      "skills": [
+        "Kỹ thuật điều dưỡng cơ bản",
+        "Giao tiếp với người bệnh",
+        "Kiểm soát nhiễm khuẩn",
+        "Ghi chép hồ sơ chăm sóc"
+      ],
+      "next": [
+        "Thành thạo quy trình chăm sóc người bệnh theo khoa",
+        "Biết nhận diện dấu hiệu nguy cơ và báo cáo kịp thời",
+        "Rèn kỹ năng giao tiếp với người bệnh và người nhà",
+        "Nắm chắc an toàn dùng thuốc, kiểm soát nhiễm khuẩn và phòng ngừa sự cố y khoa"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Đọc hiểu thuật ngữ y khoa cơ bản, hồ sơ, hướng dẫn chăm sóc và giao tiếp đơn giản với người bệnh nước ngoài là lợi thế.",
+        "skills": "Quy trình chăm sóc chuẩn hóa, hồ sơ điện tử, giao tiếp dịch vụ, kiểm soát nhiễm khuẩn và an toàn người bệnh.",
+        "discipline": "Yêu cầu đúng quy trình, đúng giờ, ghi chép đầy đủ, bảo mật thông tin và thái độ phục vụ chuyên nghiệp."
+      }
+    },
+    {
+      "key": "dieu-duong-cap-cao",
+      "title": "Điều dưỡng cấp cao",
+      "income": "15–25 triệu/tháng",
+      "desc": "Điều dưỡng có kinh nghiệm, xử lý được ca bệnh phức tạp hơn, hướng dẫn điều dưỡng mới và phối hợp tốt với bác sĩ trong chăm sóc người bệnh.",
+      "insight": "Đây là bước chuyển từ làm đúng quy trình sang làm chủ tình huống chăm sóc. Điều dưỡng cấp cao cần biết đánh giá nguy cơ, ưu tiên công việc và hỗ trợ đội nhóm.",
+      "tasks": [
+        "Chăm sóc người bệnh nặng hoặc có nhu cầu chăm sóc phức tạp",
+        "Hướng dẫn điều dưỡng mới và sinh viên thực tập",
+        "Theo dõi nguy cơ biến chứng, té ngã, loét tì đè và nhiễm khuẩn",
+        "Phối hợp bác sĩ, dược, xét nghiệm và các bộ phận liên quan"
+      ],
+      "skills": [
+        "Đánh giá tình trạng người bệnh",
+        "Xử lý tình huống lâm sàng",
+        "Hướng dẫn đồng nghiệp",
+        "Quản lý ưu tiên trong ca trực"
+      ],
+      "next": [
+        "Có năng lực điều phối nhóm nhỏ trong ca trực",
+        "Hiểu chỉ số chất lượng chăm sóc và an toàn người bệnh",
+        "Rèn kỹ năng đào tạo, phản hồi và giám sát quy trình",
+        "Bắt đầu học quản lý điều dưỡng và quản trị khoa phòng"
+      ],
+      "fdi": {
+        "salary": "22–35 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên môn ở mức đọc hiểu quy trình, tài liệu đào tạo và giao tiếp cơ bản trong môi trường quốc tế.",
+        "skills": "Chăm sóc người bệnh phức tạp, hồ sơ điện tử, đào tạo nội bộ, phối hợp liên chuyên khoa và báo cáo chất lượng.",
+        "discipline": "Áp lực cao về tuân thủ phác đồ, quy trình, kiểm soát nhiễm khuẩn và trải nghiệm người bệnh."
+      }
+    },
+    {
+      "key": "dieu-duong-truong",
+      "title": "Điều dưỡng trưởng",
+      "income": "22–40 triệu/tháng",
+      "desc": "Người quản lý điều dưỡng ở cấp khoa hoặc đơn vị, chịu trách nhiệm phân công ca trực, giám sát chất lượng chăm sóc, vật tư, hồ sơ và kỷ luật chuyên môn.",
+      "insight": "Điều dưỡng trưởng không chỉ giỏi chăm sóc mà phải biết quản lý con người, quy trình, rủi ro, giao tiếp với bác sĩ và xử lý phản hồi từ người bệnh.",
+      "tasks": [
+        "Phân công ca trực và điều phối nhân sự điều dưỡng",
+        "Giám sát thực hiện quy trình chăm sóc và kiểm soát nhiễm khuẩn",
+        "Quản lý vật tư, dụng cụ, thuốc và hồ sơ liên quan trong phạm vi được giao",
+        "Đào tạo, nhắc nhở và đánh giá điều dưỡng trong khoa"
+      ],
+      "skills": [
+        "Quản lý ca trực",
+        "Giám sát chất lượng chăm sóc",
+        "Đào tạo đội nhóm",
+        "Xử lý phản hồi và sự cố"
+      ],
+      "next": [
+        "Nắm vững quản lý chất lượng bệnh viện",
+        "Biết phân tích chỉ số chăm sóc, sự cố và phản hồi người bệnh",
+        "Có năng lực phối hợp với trưởng khoa, phòng điều dưỡng và các phòng chức năng",
+        "Rèn kỹ năng quản lý nhân sự, lập kế hoạch và cải tiến quy trình"
+      ],
+      "fdi": {
+        "salary": "35–60 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để đọc quy trình, tham gia đào tạo, báo cáo và giao tiếp trong bệnh viện quốc tế.",
+        "skills": "Quản lý điều dưỡng, quản lý chất lượng, đào tạo nội bộ, hồ sơ điện tử, kiểm soát nhiễm khuẩn và dịch vụ người bệnh.",
+        "discipline": "Yêu cầu cao về chuẩn dịch vụ, an toàn người bệnh, kiểm soát rủi ro và trách nhiệm quản lý đội nhóm."
+      }
+    },
+    {
+      "key": "truong-phong-dieu-duong",
+      "title": "Trưởng phòng điều dưỡng",
+      "income": "35–70 triệu/tháng",
+      "desc": "Vị trí quản lý cấp phòng, chịu trách nhiệm tổ chức hệ thống điều dưỡng, tiêu chuẩn chăm sóc, phân bổ nhân lực, đào tạo, kiểm tra chất lượng và phối hợp với ban giám đốc bệnh viện.",
+      "insight": "Đây là giai đoạn điều dưỡng chuyển mạnh sang quản lý hệ thống. Người làm tốt cần hiểu vận hành bệnh viện, chất lượng dịch vụ, nhân sự, ngân sách và quản trị rủi ro.",
+      "tasks": [
+        "Xây dựng kế hoạch nhân sự điều dưỡng toàn bệnh viện hoặc khối chuyên môn",
+        "Chuẩn hóa quy trình chăm sóc và kiểm tra việc thực hiện",
+        "Tổ chức đào tạo, đánh giá năng lực và phát triển đội ngũ điều dưỡng",
+        "Phối hợp các khoa phòng để nâng cao chất lượng chăm sóc và trải nghiệm người bệnh"
+      ],
+      "skills": [
+        "Quản trị điều dưỡng",
+        "Quản lý chất lượng bệnh viện",
+        "Quản lý nhân sự y tế",
+        "Lập kế hoạch và cải tiến quy trình"
+      ],
+      "next": [
+        "Phát triển năng lực quản trị bệnh viện",
+        "Hiểu tài chính vận hành, định biên nhân sự và hiệu quả dịch vụ",
+        "Biết xây dựng hệ thống đào tạo và đánh giá năng lực điều dưỡng",
+        "Rèn tư duy lãnh đạo cấp cao và quản trị thay đổi"
+      ],
+      "fdi": {
+        "salary": "60–110 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để đọc tiêu chuẩn quốc tế, làm việc với chuyên gia, đào tạo và báo cáo quản trị.",
+        "skills": "Quản trị chất lượng, quản trị nhân sự điều dưỡng, tiêu chuẩn dịch vụ, hồ sơ điện tử, kiểm soát rủi ro và cải tiến liên tục.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm về chất lượng chăm sóc, trải nghiệm người bệnh, tuân thủ và hiệu quả đội ngũ."
+      }
+    },
+    {
+      "key": "giam-doc-dieu-duong",
+      "title": "Giám đốc điều dưỡng",
+      "income": "70–150+ triệu/tháng",
+      "desc": "Cấp quản lý cao nhất của hệ thống điều dưỡng trong bệnh viện hoặc chuỗi cơ sở y tế, tập trung vào chiến lược chăm sóc, nhân lực điều dưỡng, chất lượng dịch vụ, an toàn người bệnh và hiệu quả vận hành.",
+      "insight": "Ở cấp giám đốc điều dưỡng, chuyên môn lâm sàng là nền tảng. Điều quan trọng hơn là năng lực lãnh đạo hệ thống, quản trị chất lượng, văn hóa chăm sóc, chuyển đổi số và phối hợp chiến lược với ban điều hành.",
+      "tasks": [
+        "Xây dựng chiến lược phát triển hệ thống điều dưỡng",
+        "Quản trị chất lượng chăm sóc và an toàn người bệnh",
+        "Phát triển đội ngũ điều dưỡng trưởng, chương trình đào tạo và chuẩn năng lực",
+        "Tham gia hoạch định vận hành, dịch vụ, ngân sách và chiến lược bệnh viện"
+      ],
+      "skills": [
+        "Lãnh đạo cấp cao trong y tế",
+        "Chiến lược điều dưỡng",
+        "Quản trị chất lượng và rủi ro",
+        "Quản trị thay đổi và chuyển đổi số"
+      ],
+      "next": [
+        "Mở rộng sang quản trị bệnh viện",
+        "Tham gia ban điều hành cơ sở y tế",
+        "Tư vấn quản lý điều dưỡng hoặc chất lượng bệnh viện",
+        "Phát triển mô hình chăm sóc người cao tuổi, chăm sóc tại nhà hoặc đào tạo điều dưỡng"
+      ],
+      "fdi": {
+        "salary": "100–220+ triệu/tháng tùy quy mô bệnh viện hoặc chuỗi y tế",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với hệ thống quốc tế, tiêu chuẩn chất lượng, chuyên gia nước ngoài và báo cáo cấp tập đoàn.",
+        "skills": "Chiến lược điều dưỡng, quản trị bệnh viện, quản trị chất lượng, trải nghiệm người bệnh, lãnh đạo đa khoa phòng và chuyển đổi số.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, chuẩn hóa, trách nhiệm hệ thống và khả năng ra quyết định trong môi trường y tế phức tạp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "dieu-duong-vien",
+      "title": "Điều dưỡng viên",
+      "short": "Trực tiếp chăm sóc, theo dõi, hỗ trợ điều trị và ghi chép hồ sơ cho người bệnh.",
+      "subtitle": "Vị trí nền tảng trong bệnh viện, phòng khám và cơ sở chăm sóc sức khỏe.",
+      "role": "Thực hiện chăm sóc người bệnh theo kế hoạch chăm sóc và y lệnh trong phạm vi chuyên môn, đồng thời theo dõi diễn biến để báo cáo kịp thời.",
+      "responsibilities": [
+        "Đảm bảo người bệnh được chăm sóc an toàn, đúng quy trình và đúng thời điểm.",
+        "Theo dõi dấu hiệu sinh tồn, đau, ăn uống, vận động, vệ sinh và nguy cơ biến chứng.",
+        "Ghi chép hồ sơ chăm sóc đầy đủ, trung thực và bảo mật thông tin người bệnh."
+      ],
+      "tasks": [
+        "Đo mạch, nhiệt độ, huyết áp, nhịp thở, mức độ đau và các chỉ số theo yêu cầu.",
+        "Hỗ trợ dùng thuốc, truyền dịch, thay băng, chăm sóc vết thương trong phạm vi được phân công.",
+        "Hướng dẫn người bệnh và người nhà về chăm sóc, vệ sinh, dinh dưỡng và phòng ngừa biến chứng.",
+        "Bàn giao ca trực, báo cáo bất thường và phối hợp với bác sĩ khi cần."
+      ],
+      "skills": [
+        "Kỹ thuật điều dưỡng cơ bản",
+        "Giao tiếp đồng cảm",
+        "Kiểm soát nhiễm khuẩn",
+        "Ghi chép hồ sơ"
+      ],
+      "degree": [
+        "Tốt nghiệp cao đẳng điều dưỡng trở lên là yêu cầu phổ biến trong hệ thống y tế hiện nay.",
+        "Cần có chứng chỉ hành nghề hoặc giấy phép hành nghề theo quy định áp dụng cho người hành nghề khám bệnh, chữa bệnh.",
+        "Ưu tiên người có thực tập lâm sàng tốt, kỹ năng giao tiếp và khả năng làm ca trực."
+      ],
+      "day": [
+        "Đầu ca nhận bàn giao, kiểm tra tình trạng người bệnh, y lệnh và việc cần theo dõi.",
+        "Trong ca thực hiện chăm sóc, theo dõi dấu hiệu sinh tồn, hỗ trợ điều trị và xử lý nhu cầu người bệnh.",
+        "Cuối ca cập nhật hồ sơ, báo cáo bất thường và bàn giao đầy đủ cho ca sau."
+      ],
+      "next": "Muốn phát triển cần thành thạo quy trình chăm sóc, kỹ thuật điều dưỡng, an toàn người bệnh, kiểm soát nhiễm khuẩn và kỹ năng giao tiếp trong ca trực."
+    },
+    {
+      "key": "dieu-duong-hanh-chinh",
+      "title": "Điều dưỡng hành chính",
+      "short": "Hỗ trợ điều phối hồ sơ, lịch hẹn, thủ tục, vật tư và luồng thông tin giữa người bệnh, khoa phòng và bộ phận hành chính.",
+      "subtitle": "Phù hợp người có nền tảng điều dưỡng nhưng mạnh về tổ chức, hồ sơ và điều phối dịch vụ.",
+      "role": "Kết nối chuyên môn điều dưỡng với công tác hành chính y tế, giúp hoạt động khoa phòng trôi chảy, đúng quy trình và giảm áp lực cho điều dưỡng lâm sàng.",
+      "responsibilities": [
+        "Đảm bảo hồ sơ, lịch hẹn, thủ tục và thông tin người bệnh được cập nhật chính xác.",
+        "Phối hợp với bác sĩ, điều dưỡng, tiếp nhận, bảo hiểm, dược và các phòng chức năng.",
+        "Hỗ trợ người bệnh và người nhà hiểu quy trình khám, nhập viện, ra viện hoặc chuyển khoa."
+      ],
+      "tasks": [
+        "Chuẩn bị và kiểm tra hồ sơ hành chính liên quan đến người bệnh.",
+        "Sắp xếp lịch hẹn, lịch thủ thuật, lịch chuyển khoa hoặc ra viện theo phân công.",
+        "Theo dõi vật tư, biểu mẫu, hồ sơ và các yêu cầu hỗ trợ trong khoa.",
+        "Hướng dẫn người bệnh hoàn thiện thủ tục và phản hồi thông tin cơ bản."
+      ],
+      "skills": [
+        "Quản lý hồ sơ",
+        "Giao tiếp dịch vụ",
+        "Điều phối công việc",
+        "Sử dụng phần mềm bệnh viện"
+      ],
+      "degree": [
+        "Tốt nghiệp điều dưỡng hoặc ngành y tế liên quan.",
+        "Ưu tiên người có kinh nghiệm lâm sàng, hiểu quy trình bệnh viện và sử dụng tốt phần mềm quản lý bệnh viện.",
+        "Phù hợp với điều dưỡng muốn giảm cường độ lâm sàng nhưng vẫn làm trong môi trường y tế."
+      ],
+      "day": [
+        "Sáng rà soát lịch hẹn, hồ sơ, danh sách người bệnh và công việc hành chính trong ngày.",
+        "Trong ngày phối hợp khoa phòng, tiếp nhận, bảo hiểm, dược và người nhà để xử lý thủ tục.",
+        "Cuối ngày cập nhật hồ sơ, việc tồn và thông tin cần bàn giao."
+      ],
+      "next": "Có thể phát triển thành điều phối viên khoa, thư ký y khoa, quản lý chất lượng dịch vụ hoặc điều dưỡng trưởng nếu tiếp tục phát triển năng lực quản lý."
+    },
+    {
+      "key": "dieu-duong-hoi-suc",
+      "title": "Điều dưỡng hồi sức",
+      "short": "Chăm sóc người bệnh nặng, theo dõi sát chỉ số sinh tồn, máy móc hỗ trợ và phối hợp cấp cứu trong khoa hồi sức.",
+      "subtitle": "Áp lực cao, yêu cầu chuyên môn vững và khả năng phản ứng nhanh.",
+      "role": "Theo dõi, chăm sóc và hỗ trợ điều trị người bệnh nặng hoặc nguy kịch tại hồi sức tích cực, cấp cứu hoặc đơn vị chăm sóc đặc biệt.",
+      "responsibilities": [
+        "Theo dõi liên tục tình trạng người bệnh nặng và báo cáo thay đổi kịp thời.",
+        "Thực hiện chăm sóc chuyên sâu theo y lệnh và quy trình của khoa hồi sức.",
+        "Phối hợp bác sĩ, kỹ thuật viên và điều dưỡng khác trong cấp cứu, theo dõi máy móc và phòng ngừa biến chứng."
+      ],
+      "tasks": [
+        "Theo dõi dấu hiệu sinh tồn, tri giác, hô hấp, tuần hoàn, nước tiểu và các chỉ số quan trọng.",
+        "Chăm sóc người bệnh thở máy, đặt ống, truyền dịch, dùng thuốc vận mạch hoặc có nhiều thiết bị theo dõi.",
+        "Chuẩn bị dụng cụ, thuốc, vật tư và hỗ trợ trong tình huống cấp cứu.",
+        "Ghi chép diễn biến, can thiệp chăm sóc và bàn giao ca chi tiết."
+      ],
+      "skills": [
+        "Chăm sóc hồi sức",
+        "Theo dõi người bệnh nặng",
+        "Phản ứng nhanh",
+        "Làm việc dưới áp lực cao"
+      ],
+      "degree": [
+        "Tốt nghiệp cao đẳng hoặc đại học điều dưỡng.",
+        "Cần được đào tạo thêm về hồi sức, cấp cứu, kiểm soát nhiễm khuẩn và sử dụng thiết bị theo dõi.",
+        "Ưu tiên người có sức bền, tinh thần kỷ luật và khả năng làm ca trực căng thẳng."
+      ],
+      "day": [
+        "Đầu ca nhận bàn giao rất kỹ về tình trạng người bệnh, máy móc, thuốc, đường truyền và nguy cơ.",
+        "Trong ca theo dõi sát diễn biến, thực hiện chăm sóc, hỗ trợ bác sĩ và xử lý cảnh báo từ thiết bị.",
+        "Cuối ca ghi chép chi tiết, bàn giao tình trạng, thuốc, dịch truyền, chỉ số và các việc cần theo dõi tiếp."
+      ],
+      "next": "Có thể phát triển thành điều dưỡng hồi sức cấp cao, điều dưỡng trưởng khoa hồi sức, giảng viên thực hành hoặc chuyên viên đào tạo hồi sức."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Kỹ thuật điều dưỡng lâm sàng",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp với người bệnh và người nhà",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm soát nhiễm khuẩn",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Theo dõi và đánh giá tình trạng người bệnh",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý hồ sơ và bàn giao ca",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ và hệ thống",
+      "items": [
+        {
+          "text": "Hồ sơ bệnh án điện tử",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý bệnh viện",
+          "url": ""
+        },
+        {
+          "text": "Máy theo dõi dấu hiệu sinh tồn",
+          "url": ""
+        },
+        {
+          "text": "Bơm tiêm điện và máy truyền dịch",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống gọi điều dưỡng",
+          "url": ""
+        },
+        {
+          "text": "Bảng kiểm an toàn người bệnh",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và đào tạo",
+      "items": [
+        {
+          "text": "Giấy phép hành nghề khám bệnh, chữa bệnh",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo kiểm soát nhiễm khuẩn",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo cấp cứu cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo an toàn người bệnh",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo chăm sóc người bệnh hồi sức",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh y khoa cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng tư vấn sức khỏe",
+          "url": ""
+        },
+        {
+          "text": "Quản lý chất lượng bệnh viện",
+          "url": ""
+        },
+        {
+          "text": "Tin học văn phòng và hồ sơ số",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Ghi chép và tổng hợp hồ sơ chăm sóc",
+      "Trung bình",
+      "AI có thể hỗ trợ chuyển giọng nói thành văn bản, nhắc biểu mẫu và tổng hợp thông tin, nhưng điều dưỡng vẫn phải kiểm tra tính chính xác và chịu trách nhiệm chuyên môn."
+    ],
+    [
+      "Theo dõi cảnh báo từ thiết bị",
+      "Trung bình",
+      "Thiết bị thông minh có thể cảnh báo bất thường, nhưng cần điều dưỡng đánh giá tình huống, kiểm tra người bệnh thực tế và báo bác sĩ khi cần."
+    ],
+    [
+      "Tư vấn chăm sóc cơ bản",
+      "Trung bình",
+      "AI có thể hỗ trợ thông tin chung về chăm sóc, dinh dưỡng hoặc dùng thuốc, nhưng không thay thế được đánh giá cá nhân hóa tại giường bệnh."
+    ],
+    [
+      "Chăm sóc, trấn an và xử lý cảm xúc người bệnh",
+      "Thấp",
+      "Sự hiện diện, cảm thông, quan sát tinh tế và giao tiếp trực tiếp của điều dưỡng rất khó tự động hóa."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học sử dụng hồ sơ bệnh án điện tử, phần mềm quản lý bệnh viện và công cụ ghi chép số.",
+      "Nâng cấp năng lực đánh giá tình trạng người bệnh thay vì chỉ làm thao tác theo quy trình.",
+      "Hiểu an toàn người bệnh, kiểm soát nhiễm khuẩn, quản lý rủi ro và cải tiến chất lượng.",
+      "Rèn kỹ năng giao tiếp đồng cảm, xử lý phản hồi và phối hợp liên chuyên khoa.",
+      "Phát triển tiếng Anh y khoa cơ bản nếu muốn làm ở bệnh viện quốc tế, du lịch y tế hoặc môi trường có người bệnh nước ngoài."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu điều dưỡng tiếp tục bền vững",
+      "Già hóa dân số, bệnh mạn tính, chăm sóc sau phẫu thuật, phục hồi chức năng và chăm sóc dài hạn làm nhu cầu điều dưỡng duy trì ổn định."
+    ],
+    [
+      "Chăm sóc người cao tuổi tăng mạnh",
+      "Các mô hình viện dưỡng lão, chăm sóc tại nhà, chăm sóc phục hồi và điều dưỡng cộng đồng sẽ mở thêm cơ hội ngoài bệnh viện truyền thống."
+    ],
+    [
+      "Điều dưỡng sẽ làm việc nhiều hơn với công nghệ",
+      "Hồ sơ điện tử, thiết bị theo dõi, phần mềm bệnh viện và công cụ hỗ trợ quyết định sẽ khiến điều dưỡng cần giỏi cả chuyên môn lẫn thao tác số."
+    ],
+    [
+      "Điều dưỡng quản lý có giá trị cao",
+      "Cơ sở y tế ngày càng cần điều dưỡng trưởng, trưởng phòng điều dưỡng và quản lý chất lượng để chuẩn hóa chăm sóc, đào tạo đội ngũ và giảm rủi ro sự cố."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Chăm sóc người cao tuổi",
+      "url": "/nghe-nghiep/cham-soc-nguoi-cao-tuoi",
+      "desc": "Phù hợp điều dưỡng muốn chuyển sang chăm sóc dài hạn, phục hồi chức năng, viện dưỡng lão hoặc chăm sóc tại nhà."
+    },
+    {
+      "title": "Y tế công cộng",
+      "url": "/nghe-nghiep/y-te-cong-cong",
+      "desc": "Phù hợp người muốn mở rộng sang truyền thông sức khỏe, phòng bệnh, quản lý chương trình y tế và chăm sóc cộng đồng."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Trung tâm y tế lớn với nhiều bệnh viện công, bệnh viện tư, phòng khám, cơ sở chăm sóc dài hạn và dịch vụ chăm sóc tại nhà."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều bệnh viện tuyến trung ương, bệnh viện chuyên khoa, trường y, phòng khám và cơ sở y tế tư nhân."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Nhu cầu tốt ở bệnh viện, du lịch y tế, chăm sóc phục hồi, phòng khám và dịch vụ y tế cho khu vực miền Trung."
+    ],
+    [
+      "Cần Thơ mới",
+      "Cao",
+      "Vai trò trung tâm y tế vùng Đồng bằng sông Cửu Long, có nhu cầu điều dưỡng ở bệnh viện đa khoa, chuyên khoa và chăm sóc cộng đồng."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Nhiều khu công nghiệp, đô thị và dân số cơ học tạo nhu cầu chăm sóc sức khỏe, phòng khám, bệnh viện và y tế doanh nghiệp."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Trung bình – cao",
+      "Khu vực công nghiệp và FDI phát triển, nhu cầu điều dưỡng ở bệnh viện, phòng khám, y tế doanh nghiệp và chăm sóc sức khỏe người lao động."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Trung bình – cao",
+      "Nhu cầu từ bệnh viện, du lịch, chăm sóc sức khỏe, phục hồi chức năng và dịch vụ y tế tư nhân."
+    ],
+    [
+      "Lâm Đồng mới",
+      "Trung bình – cao",
+      "Nhu cầu tăng ở chăm sóc người cao tuổi, phục hồi sức khỏe, bệnh viện địa phương và dịch vụ y tế cộng đồng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao do ca trực, người bệnh đông, rủi ro chuyên môn và yêu cầu giao tiếp liên tục.",
+        "Các khoa cấp cứu, hồi sức, ngoại, sản, nhi và truyền nhiễm thường có cường độ cao hơn.",
+        "Sai sót trong chăm sóc, dùng thuốc, ghi chép hoặc bàn giao ca có thể ảnh hưởng trực tiếp đến an toàn người bệnh."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Làm ca kíp, trực đêm, trực lễ Tết có thể ảnh hưởng đến sinh hoạt gia đình.",
+        "Điều dưỡng hành chính hoặc vị trí quản lý thường có lịch ổn định hơn điều dưỡng lâm sàng trực tiếp.",
+        "Khi lên điều dưỡng trưởng hoặc trưởng phòng điều dưỡng, áp lực trách nhiệm tăng nhưng quyền chủ động trong công việc cũng cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Đứng nhiều, di chuyển nhiều, nâng đỡ người bệnh và trực đêm dễ gây mệt mỏi, đau lưng, rối loạn giấc ngủ.",
+        "Tiếp xúc môi trường bệnh viện đòi hỏi tuân thủ nghiêm kiểm soát nhiễm khuẩn và bảo hộ.",
+        "Áp lực cảm xúc khi chứng kiến đau đớn, tử vong hoặc phản ứng tiêu cực từ người nhà có thể gây kiệt sức nghề nghiệp nếu không biết tự chăm sóc."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Điều dưỡng là nghề vừa cần kỹ thuật vừa cần sức bền cảm xúc, không chỉ là chăm sóc theo cảm tính.",
+        "Người làm tốt thường phải giỏi quan sát, ghi chép, báo cáo và dự báo nguy cơ trước khi tình trạng nặng lên.",
+        "Muốn tăng thu nhập và vị thế nghề nghiệp cần học thêm chuyên khoa, quản lý điều dưỡng, tiếng Anh và chất lượng bệnh viện."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học thao tác kỹ thuật mà xem nhẹ giao tiếp với người bệnh và người nhà.",
+    "Ghi chép hồ sơ không đầy đủ, bàn giao ca thiếu thông tin quan trọng.",
+    "Không cập nhật quy trình kiểm soát nhiễm khuẩn, an toàn người bệnh và quy định hành nghề.",
+    "Không rèn sức bền thể chất, quản lý stress và kỹ năng làm việc ca trực.",
+    "Không học hồ sơ điện tử, phần mềm bệnh viện và kỹ năng số trong môi trường y tế hiện đại.",
+    "Nghĩ điều dưỡng chỉ làm theo y lệnh mà không cần tư duy đánh giá, ưu tiên và cảnh báo nguy cơ."
+  ],
+  "faq": [
+    [
+      "Nghề điều dưỡng có dễ xin việc không?",
+      "Có. Điều dưỡng là nghề có nhu cầu bền vững trong bệnh viện, phòng khám, chăm sóc người cao tuổi, phục hồi chức năng và chăm sóc tại nhà. Tuy nhiên, môi trường tốt thường yêu cầu bằng cấp đúng chuyên ngành, giấy phép hành nghề, kỹ năng giao tiếp và khả năng làm ca trực."
+    ],
+    [
+      "Học điều dưỡng có vất vả không?",
+      "Có. Người học cần học lý thuyết y khoa cơ bản, kỹ thuật điều dưỡng, thực hành lâm sàng và chịu áp lực khi tiếp xúc người bệnh thật. Nghề này cần cả kiến thức, kỹ năng, thái độ và sức bền."
+    ],
+    [
+      "Điều dưỡng có phải trực đêm không?",
+      "Phần lớn vị trí điều dưỡng lâm sàng trong bệnh viện có trực đêm hoặc làm ca kíp. Một số vị trí như điều dưỡng hành chính, phòng khám, chăm sóc tại nhà hoặc quản lý có lịch ổn định hơn."
+    ],
+    [
+      "Mất bao lâu để lên điều dưỡng trưởng?",
+      "Thông thường cần khoảng 5–8 năm, tùy năng lực, môi trường làm việc, chuyên khoa, bằng cấp, kỹ năng quản lý và khả năng phối hợp trong khoa phòng."
+    ],
+    [
+      "AI có thay thế điều dưỡng không?",
+      "Khó thay thế hoàn toàn. AI có thể hỗ trợ ghi chép, cảnh báo, nhắc quy trình và cung cấp thông tin, nhưng chăm sóc trực tiếp, đánh giá người bệnh, trấn an tinh thần và xử lý tình huống vẫn cần con người."
+    ],
+    [
+      "Điều dưỡng có thể chuyển sang chăm sóc người cao tuổi không?",
+      "Có. Đây là hướng chuyển ngang rất phù hợp vì tận dụng được kỹ năng chăm sóc, theo dõi sức khỏe, giao tiếp với gia đình và quản lý nhu cầu dài hạn của người cao tuổi."
+    ],
+    [
+      "Điều dưỡng có thể làm y tế công cộng không?",
+      "Có. Điều dưỡng có thể chuyển sang truyền thông sức khỏe, phòng bệnh, tiêm chủng, chăm sóc cộng đồng, quản lý chương trình y tế hoặc giáo dục sức khỏe nếu học thêm kiến thức y tế công cộng."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Y Hà Nội",
+      "strength": "Có nền tảng mạnh về y khoa, điều dưỡng, đào tạo lâm sàng và môi trường bệnh viện tuyến trung ương.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược TP.HCM",
+      "strength": "Mạnh về đào tạo khối ngành sức khỏe, điều dưỡng, thực hành lâm sàng và kết nối hệ thống bệnh viện lớn.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Điều dưỡng Nam Định",
+      "strength": "Trường chuyên sâu về điều dưỡng, phù hợp người muốn theo điều dưỡng lâm sàng, quản lý điều dưỡng hoặc đào tạo điều dưỡng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược Huế",
+      "strength": "Có nền tảng đào tạo y dược lâu đời, phù hợp người muốn học điều dưỡng và làm việc trong hệ thống y tế miền Trung.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược Cần Thơ",
+      "strength": "Phù hợp người muốn theo điều dưỡng và làm việc trong hệ thống y tế khu vực Đồng bằng sông Cửu Long.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Điều dưỡng là nghề có giá trị xã hội cao, nhu cầu bền vững và lộ trình phát triển rõ từ chăm sóc lâm sàng đến quản lý điều dưỡng. Tuy nhiên, đây cũng là nghề áp lực lớn, cần sức bền, kỷ luật, giao tiếp tốt và tinh thần trách nhiệm cao. Người muốn đi xa cần nâng cấp từ kỹ thuật chăm sóc cơ bản sang đánh giá người bệnh, an toàn người bệnh, kiểm soát nhiễm khuẩn, quản lý chất lượng, đào tạo đội nhóm, hồ sơ số và quản trị điều dưỡng."
+}

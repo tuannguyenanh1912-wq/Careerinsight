@@ -1,0 +1,697 @@
+{
+  "context": {
+    "field": "Công nghệ thông tin – Dữ liệu – AI",
+    "fieldUrl": "/linh-vuc/cong-nghe-thong-tin-du-lieu-ai",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Kỹ sư AI Automation",
+  "lead": "Kỹ sư AI Automation là nghề phù hợp với người thích công nghệ, quy trình, tự động hóa và muốn ứng dụng AI vào công việc thực tế của doanh nghiệp. Đây là nghề mới, nhu cầu tăng nhanh khi các công ty muốn tự động hóa chăm sóc khách hàng, bán hàng, vận hành, báo cáo, xử lý tài liệu, marketing và quy trình nội bộ. Để đi xa, người làm AI Automation cần vượt khỏi việc chỉ dùng công cụ kéo thả, phát triển năng lực hiểu quy trình doanh nghiệp, tích hợp API, thiết kế workflow, kiểm soát dữ liệu, bảo mật, đo hiệu quả và triển khai giải pháp AI có thể vận hành ổn định trong môi trường thật.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "9/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích tự động hóa",
+        "ci-good"
+      ],
+      [
+        "Tư duy quy trình",
+        "ci-good"
+      ],
+      [
+        "Ham học công nghệ mới",
+        "ci-good"
+      ],
+      [
+        "Công nghệ thay đổi nhanh",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại thử nghiệm",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic hệ thống",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Tư duy sản phẩm",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu quy trình doanh nghiệp trước khi đưa AI vào tự động hóa.",
+      "Biết kết hợp AI, API, dữ liệu, công cụ tự động hóa và hệ thống nội bộ.",
+      "Có khả năng phân tích điểm nghẽn vận hành và thiết kế giải pháp tiết kiệm thời gian, chi phí.",
+      "Biết kiểm tra đầu ra của AI, quản lý lỗi, bảo mật dữ liệu và rủi ro vận hành.",
+      "Giao tiếp tốt với phòng ban không chuyên kỹ thuật để biến nhu cầu mơ hồ thành quy trình tự động hóa rõ ràng."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Kỹ sư AI Automation"
+    ],
+    [
+      "Tên quốc tế",
+      "AI Automation Engineer"
+    ],
+    [
+      "Lĩnh vực",
+      "Công nghệ thông tin – dữ liệu – AI"
+    ],
+    [
+      "Nhóm tính chất",
+      "Tự động hóa, AI ứng dụng, quy trình, tích hợp hệ thống"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "23–40"
+    ],
+    [
+      "Môi trường",
+      "Công ty công nghệ, doanh nghiệp chuyển đổi số, startup, agency tự động hóa, phòng vận hành, bán hàng, chăm sóc khách hàng, marketing và dữ liệu"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Lập trình viên, AI Engineer, DevOps, Product Manager, Business Analyst, Data Analyst, bộ phận vận hành, bán hàng, marketing, chăm sóc khách hàng, nhân sự và lãnh đạo chuyển đổi số"
+    ]
+  ],
+  "path": [
+    {
+      "key": "ai-automation-engineer",
+      "title": "Kỹ sư AI Automation",
+      "income": "18–35 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề AI Automation, thường phụ trách xây dựng workflow tự động hóa, tích hợp công cụ AI, kết nối API, xử lý dữ liệu đầu vào và hỗ trợ các phòng ban tự động hóa công việc lặp lại.",
+      "insight": "Đây là giai đoạn xây nền. Người mới không nên chỉ học công cụ kéo thả mà cần hiểu logic quy trình, dữ liệu, API, bảo mật cơ bản và cách AI có thể sai trong môi trường thực tế.",
+      "tasks": [
+        "Thiết kế workflow tự động hóa cho quy trình đơn giản",
+        "Tích hợp AI vào chatbot, biểu mẫu, email, báo cáo hoặc hệ thống nội bộ",
+        "Kết nối API giữa các phần mềm doanh nghiệp",
+        "Kiểm tra đầu ra của AI và xử lý lỗi cơ bản",
+        "Viết tài liệu hướng dẫn sử dụng quy trình tự động hóa"
+      ],
+      "skills": [
+        "Tư duy quy trình",
+        "API cơ bản",
+        "Công cụ tự động hóa",
+        "Prompt cho AI",
+        "Kiểm tra lỗi hệ thống"
+      ],
+      "next": [
+        "Nắm chắc cách phân tích quy trình doanh nghiệp",
+        "Hiểu API, dữ liệu đầu vào, dữ liệu đầu ra và logic tích hợp hệ thống",
+        "Biết thiết kế workflow có kiểm soát lỗi và ghi nhận nhật ký xử lý",
+        "Làm được các tự động hóa thực tế cho bán hàng, chăm sóc khách hàng, báo cáo hoặc vận hành",
+        "Biết đo hiệu quả bằng thời gian tiết kiệm, lỗi giảm, chi phí giảm hoặc năng suất tăng"
+      ],
+      "fdi": {
+        "salary": "30–60 triệu/tháng",
+        "english": "Đọc hiểu tài liệu API, tài liệu công cụ AI, hướng dẫn tích hợp và trao đổi kỹ thuật cơ bản bằng tiếng Anh là lợi thế lớn.",
+        "skills": "API, webhook, workflow automation, Python hoặc JavaScript cơ bản, bảo mật dữ liệu và tư duy quy trình.",
+        "discipline": "Yêu cầu cao về kiểm thử, tài liệu hóa, bảo mật dữ liệu, quyền truy cập và khả năng vận hành ổn định."
+      }
+    },
+    {
+      "key": "senior-ai-automation-engineer",
+      "title": "Kỹ sư AI Automation cấp cao",
+      "income": "35–70 triệu/tháng",
+      "desc": "Vị trí có khả năng thiết kế giải pháp tự động hóa phức tạp hơn, tích hợp nhiều hệ thống, xử lý dữ liệu nhạy cảm, kiểm soát lỗi và tối ưu hiệu quả vận hành cho nhiều phòng ban.",
+      "insight": "Đây là bước chuyển từ người triển khai công cụ sang người thiết kế giải pháp. Kỹ sư AI Automation cấp cao cần biết đánh giá rủi ro, chi phí, bảo mật, khả năng mở rộng và tác động thực tế đến quy trình doanh nghiệp.",
+      "tasks": [
+        "Thiết kế kiến trúc workflow tự động hóa nhiều bước",
+        "Tích hợp AI với CRM, ERP, kho dữ liệu, hệ thống chăm sóc khách hàng hoặc phần mềm nội bộ",
+        "Xây dựng cơ chế kiểm tra, phê duyệt và xử lý ngoại lệ",
+        "Tối ưu prompt, dữ liệu ngữ cảnh và độ chính xác của đầu ra AI",
+        "Hướng dẫn nhân sự mới triển khai và kiểm thử tự động hóa"
+      ],
+      "skills": [
+        "Thiết kế workflow phức tạp",
+        "Tích hợp API",
+        "Kiểm soát chất lượng đầu ra AI",
+        "Bảo mật dữ liệu",
+        "Phân tích hiệu quả vận hành"
+      ],
+      "next": [
+        "Biết thiết kế giải pháp AI Automation cho nhiều phòng ban",
+        "Hiểu cách quản lý lỗi, ngoại lệ, phân quyền và dữ liệu nhạy cảm",
+        "Có khả năng đánh giá công cụ AI và nền tảng tự động hóa phù hợp với doanh nghiệp",
+        "Biết hướng dẫn kỹ sư junior và chuẩn hóa quy trình triển khai",
+        "Rèn kỹ năng tư vấn giải pháp với quản lý vận hành, kinh doanh và công nghệ"
+      ],
+      "fdi": {
+        "salary": "60–120 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên sâu, trao đổi giải pháp và trình bày thiết kế kỹ thuật bằng tiếng Anh.",
+        "skills": "Tích hợp hệ thống, kiến trúc giải pháp, bảo mật dữ liệu, kiểm thử tự động hóa, Python/JavaScript và quản lý quy trình.",
+        "discipline": "Áp lực cao hơn về độ ổn định hệ thống, kiểm soát rủi ro, bảo mật và khả năng mở rộng của giải pháp."
+      }
+    },
+    {
+      "key": "ai-automation-team-lead",
+      "title": "Trưởng nhóm tự động hóa AI",
+      "income": "60–110 triệu/tháng",
+      "desc": "Quản lý nhóm triển khai AI Automation, phân công công việc, kiểm soát chất lượng giải pháp, chuẩn hóa quy trình triển khai và phối hợp với nhiều phòng ban để tự động hóa các quy trình có giá trị cao.",
+      "insight": "Trưởng nhóm tự động hóa AI cần chuyển từ làm giải pháp cá nhân sang xây năng lực tự động hóa cho cả nhóm. Vai trò này đòi hỏi kỹ năng quản lý, tư duy hệ thống, ưu tiên bài toán và khả năng làm việc với các phòng ban không chuyên kỹ thuật.",
+      "tasks": [
+        "Phân công và kiểm soát chất lượng công việc của nhóm AI Automation",
+        "Làm việc với các phòng ban để chọn quy trình nên tự động hóa",
+        "Xây dựng tiêu chuẩn thiết kế, kiểm thử và bàn giao workflow",
+        "Theo dõi hiệu quả sau triển khai",
+        "Huấn luyện thành viên về công cụ, tích hợp, bảo mật và tư duy giải pháp"
+      ],
+      "skills": [
+        "Lãnh đạo kỹ thuật",
+        "Quản lý yêu cầu tự động hóa",
+        "Thiết kế giải pháp AI",
+        "Giao tiếp liên phòng ban",
+        "Đo hiệu quả triển khai"
+      ],
+      "next": [
+        "Biết xây dựng danh mục sáng kiến tự động hóa theo giá trị kinh doanh",
+        "Hiểu cách ưu tiên dự án theo chi phí, rủi ro, độ phức tạp và tác động vận hành",
+        "Có khả năng chuẩn hóa tài liệu, quy trình kiểm thử và quy trình bàn giao",
+        "Rèn kỹ năng quản lý hiệu suất đội nhóm và làm việc với quản lý cấp trung",
+        "Biết kết nối AI Automation với mục tiêu chuyển đổi số của doanh nghiệp"
+      ],
+      "fdi": {
+        "salary": "100–180 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày giải pháp và phối hợp với nhóm công nghệ hoặc vận hành quốc tế.",
+        "skills": "Quản lý nhóm kỹ thuật, kiến trúc giải pháp, tự động hóa quy trình, quản trị dữ liệu, bảo mật và quản lý thay đổi.",
+        "discipline": "Yêu cầu chuẩn hóa cao, chịu trách nhiệm với chất lượng giải pháp, tiến độ nhóm và mức độ chấp nhận của người dùng nội bộ."
+      }
+    },
+    {
+      "key": "ai-solutions-manager",
+      "title": "Quản lý giải pháp AI",
+      "income": "100–200 triệu/tháng",
+      "desc": "Vai trò quản lý cấp trung, chịu trách nhiệm xây dựng, triển khai và quản lý các giải pháp AI ứng dụng trong doanh nghiệp, bao gồm tự động hóa quy trình, chatbot, phân tích dữ liệu, hỗ trợ vận hành và nâng cao năng suất.",
+      "insight": "Ở cấp quản lý giải pháp AI, người làm không chỉ triển khai workflow mà phải hiểu chiến lược doanh nghiệp, lựa chọn bài toán đúng, quản lý ngân sách, đo hiệu quả và phối hợp công nghệ với vận hành.",
+      "tasks": [
+        "Xây dựng lộ trình triển khai giải pháp AI cho doanh nghiệp",
+        "Quản lý các dự án AI Automation liên phòng ban",
+        "Lựa chọn công cụ, nền tảng và đối tác công nghệ phù hợp",
+        "Đo hiệu quả, rủi ro và mức độ ứng dụng sau triển khai",
+        "Làm việc với lãnh đạo, công nghệ, pháp chế, dữ liệu và các phòng ban nghiệp vụ"
+      ],
+      "skills": [
+        "Chiến lược AI ứng dụng",
+        "Quản lý dự án công nghệ",
+        "Quản lý thay đổi",
+        "Đánh giá hiệu quả đầu tư",
+        "Quản trị rủi ro AI"
+      ],
+      "next": [
+        "Hiểu chiến lược doanh nghiệp và các điểm nghẽn vận hành có thể cải thiện bằng AI",
+        "Biết quản lý danh mục dự án AI theo giá trị, chi phí, rủi ro và khả năng mở rộng",
+        "Có khả năng làm việc trực tiếp với lãnh đạo cấp cao",
+        "Phát triển năng lực quản trị dữ liệu, bảo mật, tuân thủ và đạo đức AI",
+        "Rèn kỹ năng dẫn dắt chuyển đổi AI ở quy mô nhiều phòng ban"
+      ],
+      "fdi": {
+        "salary": "160–300 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để quản lý dự án quốc tế, làm việc với nhà cung cấp, trình bày chiến lược AI và báo cáo cho lãnh đạo nước ngoài.",
+        "skills": "Quản lý giải pháp AI, quản lý dự án, quản trị dữ liệu, bảo mật, đánh giá hiệu quả đầu tư và quản lý thay đổi.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm với ngân sách, rủi ro, hiệu quả triển khai và mức độ ứng dụng thực tế."
+      }
+    },
+    {
+      "key": "ai-transformation-director",
+      "title": "Giám đốc chuyển đổi AI",
+      "income": "200–600+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình AI Automation, chịu trách nhiệm định hướng chiến lược ứng dụng AI, tự động hóa quy trình, quản trị dữ liệu, năng lực công nghệ và chuyển đổi cách doanh nghiệp vận hành bằng AI.",
+      "insight": "Ở cấp giám đốc chuyển đổi AI, kỹ năng công cụ chỉ là nền tảng. Điều quan trọng hơn là tầm nhìn chiến lược, năng lực điều hành thay đổi, quản trị rủi ro, xây văn hóa ứng dụng AI và biến AI thành lợi thế cạnh tranh cho doanh nghiệp.",
+      "tasks": [
+        "Xây dựng chiến lược chuyển đổi AI cấp doanh nghiệp",
+        "Thiết lập danh mục sáng kiến AI và tự động hóa có tác động lớn",
+        "Làm việc với ban lãnh đạo để đưa AI vào vận hành, sản phẩm, dữ liệu và trải nghiệm khách hàng",
+        "Quản trị rủi ro, bảo mật, tuân thủ và đạo đức AI",
+        "Xây dựng năng lực AI nội bộ và văn hóa làm việc với AI"
+      ],
+      "skills": [
+        "Chiến lược chuyển đổi AI",
+        "Lãnh đạo cấp cao",
+        "Quản trị thay đổi",
+        "Quản trị dữ liệu và rủi ro AI",
+        "Tư duy kinh doanh"
+      ],
+      "next": [
+        "Mở rộng phạm vi lãnh đạo sang chiến lược công nghệ, dữ liệu và AI toàn doanh nghiệp",
+        "Xây dựng mô hình quản trị AI, bảo mật dữ liệu, tuân thủ và đo lường hiệu quả AI cấp tổ chức",
+        "Tham gia hoạch định chiến lược tăng trưởng, vận hành, sản phẩm và trải nghiệm khách hàng dựa trên AI",
+        "Phát triển năng lực điều hành cấp cao để tạo ảnh hưởng ở ban lãnh đạo hoặc hội đồng tư vấn chiến lược",
+        "Xây dựng văn hóa ứng dụng AI có trách nhiệm, hiệu quả và bền vững trong toàn tổ chức"
+      ],
+      "fdi": {
+        "salary": "350–900+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành, có thể trình bày chiến lược AI với tập đoàn, nhà đầu tư, đối tác công nghệ và lãnh đạo quốc tế.",
+        "skills": "Chiến lược AI, chuyển đổi số, quản trị dữ liệu, quản trị rủi ro AI, lãnh đạo tổ chức, đầu tư công nghệ và quản lý thay đổi.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, bảo mật, trách nhiệm với hiệu quả đầu tư AI và tác động dài hạn đến năng lực cạnh tranh của doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-tu-dong-hoa-ai",
+      "title": "Kỹ sư tự động hóa AI",
+      "short": "Thiết kế và triển khai workflow tự động hóa có sử dụng AI để giảm công việc lặp lại trong doanh nghiệp.",
+      "subtitle": "Vị trí nền tảng nhất trong nghề AI Automation.",
+      "role": "Phân tích quy trình, thiết kế workflow, tích hợp AI và kiểm thử tự động hóa để hỗ trợ các phòng ban làm việc nhanh hơn, ít lỗi hơn.",
+      "responsibilities": [
+        "Đảm bảo workflow tự động hóa hoạt động đúng logic nghiệp vụ.",
+        "Kết nối công cụ AI với phần mềm nội bộ, biểu mẫu, email, CRM hoặc hệ thống dữ liệu.",
+        "Kiểm tra lỗi, ghi nhận kết quả và tối ưu quy trình sau triển khai."
+      ],
+      "tasks": [
+        "Khảo sát quy trình thủ công đang mất thời gian.",
+        "Thiết kế workflow tự động hóa bằng công cụ phù hợp.",
+        "Kết nối AI với dữ liệu, biểu mẫu, email hoặc hệ thống quản lý.",
+        "Kiểm thử đầu ra và xử lý lỗi phát sinh.",
+        "Viết hướng dẫn sử dụng cho người dùng nội bộ."
+      ],
+      "skills": [
+        "Tư duy quy trình",
+        "Công cụ tự động hóa",
+        "Prompt cho AI",
+        "API cơ bản",
+        "Kiểm thử workflow"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành công nghệ thông tin, hệ thống thông tin, kỹ thuật phần mềm, dữ liệu, tự động hóa hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có tư duy quy trình tốt, biết công cụ tự động hóa, hiểu dữ liệu và có sản phẩm thực tế."
+      ],
+      "day": [
+        "Sáng kiểm tra các workflow đang chạy và lỗi phát sinh nếu có.",
+        "Trong ngày làm việc với phòng ban để hiểu quy trình, thiết kế tự động hóa và kiểm thử giải pháp.",
+        "Cuối ngày cập nhật tài liệu, ghi nhận lỗi và báo cáo hiệu quả tiết kiệm thời gian hoặc giảm thao tác thủ công."
+      ],
+      "next": "Muốn phát triển cần học sâu API, bảo mật dữ liệu, thiết kế workflow phức tạp, kiểm soát lỗi và đo hiệu quả tự động hóa."
+    },
+    {
+      "key": "chuyen-vien-tich-hop-ai-doanh-nghiep",
+      "title": "Chuyên viên tích hợp AI doanh nghiệp",
+      "short": "Tích hợp AI vào phần mềm, dữ liệu và quy trình nội bộ của doanh nghiệp.",
+      "subtitle": "Phù hợp người thích kết nối hệ thống và đưa AI vào vận hành thực tế.",
+      "role": "Làm cầu nối giữa nhu cầu nghiệp vụ và giải pháp AI, đảm bảo AI được tích hợp đúng vào công cụ doanh nghiệp đang sử dụng.",
+      "responsibilities": [
+        "Hiểu hệ thống hiện có và xác định điểm có thể tích hợp AI.",
+        "Kết nối AI với dữ liệu, phần mềm và quy trình làm việc.",
+        "Đảm bảo tích hợp an toàn, ổn định và dễ sử dụng cho người dùng nội bộ."
+      ],
+      "tasks": [
+        "Phân tích hệ thống phần mềm đang dùng trong doanh nghiệp.",
+        "Kết nối AI với CRM, quản lý công việc, email, kho tài liệu hoặc hệ thống báo cáo.",
+        "Thiết lập luồng dữ liệu vào và ra cho AI.",
+        "Kiểm tra quyền truy cập, dữ liệu nhạy cảm và lỗi tích hợp.",
+        "Hỗ trợ đào tạo người dùng sử dụng tính năng AI mới."
+      ],
+      "skills": [
+        "Tích hợp hệ thống",
+        "API",
+        "Hiểu quy trình doanh nghiệp",
+        "Bảo mật dữ liệu",
+        "Giao tiếp nghiệp vụ"
+      ],
+      "degree": [
+        "Công nghệ thông tin, hệ thống thông tin, kỹ thuật phần mềm, quản trị hệ thống hoặc ngành liên quan.",
+        "Ưu tiên người từng làm với phần mềm doanh nghiệp, CRM, ERP, dữ liệu hoặc chuyển đổi số."
+      ],
+      "day": [
+        "Sáng rà soát yêu cầu tích hợp và trạng thái hệ thống.",
+        "Trong ngày làm việc với kỹ thuật, vận hành và phòng ban nghiệp vụ để thiết kế luồng tích hợp.",
+        "Cuối ngày kiểm tra lỗi, cập nhật tài liệu và xác nhận kết quả với người dùng."
+      ],
+      "next": "Có thể phát triển lên kỹ sư AI Automation cấp cao, kiến trúc sư giải pháp AI hoặc quản lý giải pháp AI."
+    }  
+  ],
+  "skills": [
+    {
+      "name": "Tư duy quy trình",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Tích hợp API",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế workflow tự động hóa",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Prompt cho AI",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Bảo mật và kiểm soát dữ liệu",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp nghiệp vụ",
+      "level": "84%",
+      "percent": "84%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ AI và tự động hóa",
+      "items": [
+        {
+          "text": "OpenAI API",
+          "url": ""
+        },
+        {
+          "text": "Make",
+          "url": ""
+        },
+        {
+          "text": "Zapier",
+          "url": ""
+        },
+        {
+          "text": "n8n",
+          "url": ""
+        },
+        {
+          "text": "Microsoft Power Automate",
+          "url": ""
+        },
+        {
+          "text": "UiPath",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Kỹ thuật cần biết",
+      "items": [
+        {
+          "text": "API",
+          "url": ""
+        },
+        {
+          "text": "Webhook",
+          "url": ""
+        },
+        {
+          "text": "Python",
+          "url": ""
+        },
+        {
+          "text": "JavaScript",
+          "url": ""
+        },
+        {
+          "text": "Cơ sở dữ liệu",
+          "url": ""
+        },
+        {
+          "text": "Quản lý quyền truy cập",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Microsoft AI",
+          "url": ""
+        },
+        {
+          "text": "UiPath Automation",
+          "url": ""
+        },
+        {
+          "text": "Microsoft Power Platform",
+          "url": ""
+        },
+        {
+          "text": "AWS AI Practitioner",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kỹ thuật AI",
+          "url": ""
+        },
+        {
+          "text": "Tư duy chuyển đổi số",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo workflow đơn giản",
+      "Cao",
+      "AI và các công cụ no-code có thể hỗ trợ tạo nhanh các workflow cơ bản, nhưng vẫn cần người hiểu quy trình và kiểm tra lỗi."
+    ],
+    [
+      "Viết prompt và mẫu xử lý văn bản",
+      "Cao",
+      "AI có thể gợi ý prompt, mẫu phân loại, tóm tắt hoặc trích xuất thông tin, nhưng cần người kiểm tra độ chính xác và giới hạn sử dụng."
+    ],
+    [
+      "Viết mã tích hợp API cơ bản",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ viết đoạn mã kết nối API, webhook hoặc xử lý dữ liệu đơn giản, nhưng vẫn cần người hiểu bảo mật, dữ liệu và lỗi hệ thống."
+    ],
+    [
+      "Thiết kế giải pháp tự động hóa doanh nghiệp",
+      "Trung bình",
+      "AI có thể gợi ý kiến trúc và quy trình, nhưng lựa chọn giải pháp đúng phụ thuộc vào bối cảnh doanh nghiệp, ngân sách, dữ liệu và mức độ chấp nhận của người dùng."
+    ],
+    [
+      "Quản trị rủi ro và chuyển đổi AI",
+      "Thấp",
+      "Các quyết định về bảo mật, quyền truy cập, tuân thủ, thay đổi quy trình và trách nhiệm vận hành vẫn cần con người có kinh nghiệm quản trị."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ học công cụ tự động hóa mà phải hiểu quy trình doanh nghiệp, dữ liệu, API và bảo mật.",
+      "Biết dùng AI để tăng tốc thiết kế workflow, viết mã tích hợp, kiểm thử và tạo tài liệu, nhưng vẫn phải kiểm tra kết quả.",
+      "Phát triển năng lực tư vấn giải pháp, đo hiệu quả và giải thích giá trị tự động hóa cho lãnh đạo.",
+      "Học cách thiết kế hệ thống có bước kiểm soát, phê duyệt, xử lý ngoại lệ và ghi nhận nhật ký.",
+      "Rèn tiếng Anh kỹ thuật để đọc tài liệu AI, API, nền tảng tự động hóa và làm việc với công cụ quốc tế.",
+      "Nâng cấp từ người triển khai công cụ thành người thiết kế giải pháp AI có thể mở rộng và vận hành ổn định."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu AI Automation sẽ tăng nhanh",
+      "Doanh nghiệp ngày càng muốn giảm công việc lặp lại trong chăm sóc khách hàng, bán hàng, marketing, nhân sự, tài chính, vận hành và báo cáo."
+    ],
+    [
+      "Người chỉ biết công cụ kéo thả sẽ dễ bị cạnh tranh",
+      "Khi công cụ ngày càng dễ dùng, lợi thế sẽ thuộc về người hiểu quy trình, dữ liệu, tích hợp hệ thống, bảo mật và đo hiệu quả."
+    ],
+    [
+      "AI Automation sẽ trở thành năng lực phổ biến trong doanh nghiệp",
+      "Nhiều phòng ban sẽ tự dùng AI, nhưng vẫn cần chuyên gia thiết kế chuẩn, kiểm soát rủi ro và kết nối hệ thống."
+    ],
+    [
+      "Vai trò này sẽ giao thoa mạnh với AI Engineer, DevOps và Product Manager",
+      "Người biết kết hợp kỹ thuật, sản phẩm, vận hành và quản lý thay đổi sẽ có cơ hội thu nhập cao hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "AI Engineer (Kỹ sư AI)",
+      "url": "/nghe-nghiep/ai-engineer",
+      "desc": "Phù hợp người muốn đi sâu hơn vào xây dựng hệ thống AI, mô hình AI, ứng dụng AI và hạ tầng kỹ thuật cho sản phẩm AI."
+    },
+    {
+      "title": "Product Manager (Quản lý sản phẩm)",
+      "url": "/nghe-nghiep/product-manager",
+      "desc": "Phù hợp người muốn chuyển từ triển khai tự động hóa sang định hướng sản phẩm, nhu cầu người dùng, chiến lược tính năng và kết quả kinh doanh."
+    },
+    {
+      "title": "DevOps",
+      "url": "/nghe-nghiep/devops",
+      "desc": "Phù hợp người thích hạ tầng, triển khai, giám sát hệ thống, tự động hóa kỹ thuật và vận hành sản phẩm ổn định."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Nhu cầu lớn từ công ty công nghệ, thương mại điện tử, tài chính, bán lẻ, logistics, marketing, agency tự động hóa và doanh nghiệp chuyển đổi số."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều ngân hàng, tập đoàn công nghệ, công ty phần mềm, viễn thông, giáo dục, tài chính và doanh nghiệp lớn đang ứng dụng AI vào vận hành."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có tiềm năng trong dịch vụ phần mềm, startup, doanh nghiệp làm việc từ xa, du lịch, chăm sóc khách hàng và vận hành số."
+    ],
+
+    [
+      "Làm việc từ xa",
+      "Rất cao",
+      "AI Automation có khả năng làm việc từ xa tốt nếu người làm có tiếng Anh, kỹ năng tài liệu hóa, quản lý dự án và triển khai công cụ quốc tế."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ việc công nghệ thay đổi nhanh, công cụ mới xuất hiện liên tục và doanh nghiệp kỳ vọng hiệu quả rõ ràng.",
+        "Workflow tự động hóa lỗi có thể ảnh hưởng đến khách hàng, dữ liệu, báo cáo hoặc quy trình vận hành.",
+        "Người làm AI Automation thường phải xử lý yêu cầu mơ hồ từ phòng ban và biến thành giải pháp có thể chạy được.",
+        "Áp lực lớn nhất là cân bằng giữa triển khai nhanh, kiểm soát rủi ro và đảm bảo người dùng nội bộ thật sự sử dụng."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nếu làm trong đội sản phẩm hoặc công ty công nghệ, thời gian có thể khá linh hoạt nhưng phụ thuộc vào tiến độ dự án.",
+        "Khi workflow gặp lỗi ngoài giờ hoặc ảnh hưởng quy trình quan trọng, có thể phải xử lý khẩn cấp.",
+        "Các vị trí tư vấn hoặc triển khai cho khách hàng có thể phải họp nhiều, chạy deadline và hỗ trợ sau bàn giao.",
+        "Khi lên quản lý giải pháp AI, công việc bớt thao tác kỹ thuật trực tiếp nhưng tăng áp lực họp, chiến lược, ngân sách và thay đổi tổ chức."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu, thử nghiệm công cụ liên tục và xử lý lỗi hệ thống có thể gây mỏi mắt, đau lưng và căng thẳng.",
+        "Việc phải học công nghệ mới liên tục dễ tạo áp lực tâm lý nếu không có lộ trình rõ ràng.",
+        "Giai đoạn triển khai hoặc sửa lỗi workflow quan trọng có thể phải làm ngoài giờ.",
+        "Cần chủ động quản lý thời gian, ghi chép tài liệu, kiểm thử có quy trình và tránh phụ thuộc vào trí nhớ cá nhân."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "AI Automation không phải chỉ là biết dùng vài công cụ AI, mà là hiểu quy trình và biến công việc thật thành hệ thống chạy ổn định.",
+        "Giải pháp tự động hóa thất bại thường không phải vì AI kém, mà vì quy trình đầu vào mơ hồ, dữ liệu sai hoặc người dùng không chịu thay đổi.",
+        "Người hiểu cả kỹ thuật và nghiệp vụ sẽ có lợi thế lớn hơn người chỉ biết công cụ.",
+        "Doanh nghiệp không trả tiền cho workflow đẹp, họ trả tiền cho thời gian tiết kiệm, lỗi giảm, doanh thu tăng hoặc chi phí giảm."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học công cụ kéo thả mà không hiểu API, dữ liệu, bảo mật và logic hệ thống.",
+    "Tự động hóa một quy trình chưa được chuẩn hóa khiến lỗi xảy ra nhanh hơn và khó kiểm soát hơn.",
+    "Không kiểm tra đầu ra của AI trước khi đưa vào quy trình thật.",
+    "Không thiết kế bước xử lý ngoại lệ, phê duyệt hoặc dừng khẩn cấp khi AI trả kết quả sai.",
+    "Không đo hiệu quả sau triển khai nên khó chứng minh giá trị với lãnh đạo.",
+    "Không tài liệu hóa workflow, quyền truy cập, nguồn dữ liệu và cách xử lý lỗi.",
+    "Phụ thuộc quá nhiều vào một công cụ hoặc nền tảng mà không hiểu nguyên lý tích hợp."
+  ],
+  "faq": [
+    [
+      "Kỹ sư AI Automation có phải là lập trình viên AI không?",
+      "Không hoàn toàn. Kỹ sư AI Automation tập trung vào ứng dụng AI để tự động hóa quy trình doanh nghiệp, tích hợp công cụ và hệ thống. Lập trình viên hoặc AI Engineer thường đi sâu hơn vào xây dựng hệ thống AI, mô hình, hạ tầng và sản phẩm AI."
+    ],
+    [
+      "Nghề AI Automation có cần giỏi lập trình không?",
+      "Không nhất thiết phải giỏi như lập trình viên phần mềm, nhưng nên biết API, webhook, dữ liệu và một ngôn ngữ như Python hoặc JavaScript ở mức phục vụ tích hợp và xử lý lỗi."
+    ],
+    [
+      "Người trái ngành có học AI Automation được không?",
+      "Có thể. Người trái ngành nên bắt đầu từ tư duy quy trình, công cụ tự động hóa, prompt cho AI, API cơ bản, dữ liệu và các bài toán thực tế trong phòng ban mình hiểu như marketing, bán hàng, nhân sự, tài chính hoặc vận hành."
+    ],
+    [
+      "AI Automation khác RPA như thế nào?",
+      "RPA thường tự động hóa thao tác lặp lại theo quy tắc rõ ràng. AI Automation rộng hơn, có thể kết hợp AI để xử lý văn bản, hội thoại, phân loại, tóm tắt, trích xuất dữ liệu và hỗ trợ quyết định trong quy trình."
+    ],
+    [
+      "AI có làm nghề AI Automation mất việc không?",
+      "AI sẽ giúp tạo workflow, viết mã tích hợp và gợi ý prompt nhanh hơn. Nhưng người hiểu quy trình, dữ liệu, bảo mật, tích hợp hệ thống và quản lý thay đổi vẫn rất cần thiết."
+    ],
+    [
+      "Nên học công cụ nào trước để vào nghề AI Automation?",
+      "Nên bắt đầu với một công cụ tự động hóa như Make, Zapier, n8n hoặc Power Automate, sau đó học API, webhook, cơ sở dữ liệu cơ bản, prompt cho AI và cách kiểm thử workflow."
+    ],
+    [
+      "Nghề AI Automation phù hợp với doanh nghiệp nào?",
+      "Phù hợp với doanh nghiệp có nhiều quy trình lặp lại như chăm sóc khách hàng, bán hàng, marketing, tài chính, nhân sự, vận hành, báo cáo, xử lý tài liệu và quản lý tri thức nội bộ."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về công nghệ thông tin, kỹ thuật phần mềm, hệ thống, dữ liệu, AI và nền tảng kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghệ – Đại học Quốc gia Hà Nội",
+      "strength": "Có thế mạnh về công nghệ thông tin, khoa học máy tính, trí tuệ nhân tạo, dữ liệu và hệ thống phần mềm.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Mạnh về kỹ thuật, công nghệ thông tin, hệ thống, tự động hóa, dữ liệu và tư duy giải pháp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn học thực hành phần mềm, AI ứng dụng, tiếng Anh, sản phẩm số và làm dự án sớm.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Công nghệ Bưu chính Viễn thông",
+      "strength": "Có nền tảng tốt về công nghệ thông tin, hệ thống, mạng, phần mềm, an toàn thông tin và chuyển đổi số.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Kỹ sư AI Automation là nghề mới nhưng có tiềm năng lớn trong giai đoạn doanh nghiệp đẩy mạnh ứng dụng AI vào vận hành. Đây là nghề phù hợp với người vừa có tư duy kỹ thuật, vừa hiểu quy trình và thích cải tiến hiệu suất công việc. Để đi xa, người làm AI Automation cần vượt khỏi việc dùng công cụ đơn lẻ, nâng cấp lên năng lực thiết kế giải pháp, tích hợp hệ thống, kiểm soát dữ liệu, bảo mật, đo hiệu quả và dẫn dắt chuyển đổi AI trong tổ chức."
+}

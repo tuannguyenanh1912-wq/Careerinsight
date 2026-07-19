@@ -1,0 +1,668 @@
+{
+  "context": {
+    "field": "Nông nghiệp – Thực phẩm – Môi trường",
+    "fieldUrl": "/linh-vuc/nong-nghiep-thuc-pham-moi-truong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Môi trường",
+  "lead": "Nghề môi trường phù hợp với người quan tâm đến chất lượng sống, tài nguyên, nước thải, khí thải, chất thải, pháp luật môi trường và phát triển bền vững. Đây là nhóm nghề có nhu cầu ngày càng rõ trong nhà máy, khu công nghiệp, đô thị, nông nghiệp, thực phẩm, y tế, xây dựng và tư vấn dự án. Người làm nghề môi trường không chỉ xử lý kỹ thuật mà còn phải hiểu quy định pháp luật, hồ sơ môi trường, vận hành hệ thống xử lý, đánh giá tác động môi trường, kiểm soát rủi ro và phối hợp với cơ quan quản lý, doanh nghiệp, cộng đồng.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Quan tâm môi trường",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận với quy định",
+        "ci-good"
+      ],
+      [
+        "Thích kỹ thuật xử lý",
+        "ci-good"
+      ],
+      [
+        "Có thể đi hiện trường",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại hồ sơ pháp lý",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Tư duy kỹ thuật",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Ý thức cộng đồng",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu bản chất ô nhiễm nước, khí, chất thải rắn, tiếng ồn và rủi ro môi trường.",
+      "Cập nhật thường xuyên quy định pháp luật, giấy phép môi trường, hồ sơ đánh giá tác động môi trường và yêu cầu kiểm tra.",
+      "Biết vận hành, theo dõi, lấy mẫu, đọc kết quả quan trắc và phát hiện bất thường trong hệ thống xử lý.",
+      "Có khả năng giải thích vấn đề môi trường bằng ngôn ngữ dễ hiểu cho lãnh đạo, công nhân, cơ quan quản lý và cộng đồng."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Môi trường"
+    ],
+    [
+      "Tên quốc tế",
+      "Environmental Engineering / Environmental Management"
+    ],
+    [
+      "Lĩnh vực",
+      "Nông nghiệp – thực phẩm – môi trường"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, pháp lý, hiện trường, quản lý rủi ro"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Nhà máy, khu công nghiệp, phòng tư vấn, dự án, cơ quan quản lý, hiện trường xử lý môi trường"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Cơ quan quản lý môi trường, phòng vận hành, an toàn lao động, sản xuất, pháp chế, tư vấn, phòng thí nghiệm, khu công nghiệp, nhà thầu xử lý môi trường"
+    ]
+  ],
+  "path": [
+    {
+      "key": "environmental-engineer",
+      "title": "Kỹ sư môi trường",
+      "income": "9–16 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề môi trường, thường hỗ trợ vận hành hệ thống xử lý nước thải, khí thải, quản lý chất thải, theo dõi quan trắc và chuẩn bị hồ sơ môi trường cơ bản.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên học chắc quy trình xử lý nước thải, khí thải, chất thải rắn, cách đọc kết quả quan trắc và các loại hồ sơ pháp lý thay vì chỉ làm việc hành chính hoặc đi lấy mẫu đơn thuần.",
+      "tasks": [
+        "Theo dõi vận hành hệ thống xử lý nước thải, khí thải hoặc chất thải",
+        "Ghi nhận thông số vận hành và tình trạng thiết bị",
+        "Hỗ trợ lấy mẫu, quan trắc và tổng hợp kết quả",
+        "Chuẩn bị hồ sơ, báo cáo môi trường theo hướng dẫn"
+      ],
+      "skills": [
+        "Kiến thức xử lý nước thải",
+        "Đọc kết quả quan trắc",
+        "Excel cơ bản",
+        "Cẩn thận với hồ sơ"
+      ],
+      "next": [
+        "Nắm chắc quy trình xử lý nước thải và chất thải tại doanh nghiệp",
+        "Hiểu các chỉ tiêu môi trường phổ biến như pH, COD, BOD, TSS, amoni, bụi, tiếng ồn",
+        "Biết ghi nhật ký vận hành và phát hiện thông số bất thường",
+        "Làm quen với giấy phép môi trường, báo cáo định kỳ và hồ sơ chất thải nguy hại"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Đọc hiểu tài liệu kỹ thuật, bảng an toàn hóa chất, email và thuật ngữ môi trường cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Theo dõi hệ thống xử lý, báo cáo số liệu, tuân thủ quy trình nội bộ, hiểu yêu cầu kiểm toán môi trường của khách hàng.",
+        "discipline": "Yêu cầu cao về ghi chép, an toàn, tuân thủ quy trình và tính minh bạch của số liệu."
+      }
+    },
+    {
+      "key": "senior-environmental-engineer",
+      "title": "Kỹ sư môi trường cấp cao",
+      "income": "16–28 triệu/tháng",
+      "desc": "Phụ trách độc lập hơn về vận hành, kiểm soát chất lượng môi trường, xử lý sự cố, hồ sơ tuân thủ và phối hợp với các phòng ban trong doanh nghiệp hoặc dự án tư vấn.",
+      "insight": "Đây là bước chuyển từ làm theo hướng dẫn sang kiểm soát hệ thống. Người làm tốt cần hiểu cả kỹ thuật xử lý, số liệu quan trắc, pháp luật môi trường và cách làm việc với sản xuất.",
+      "tasks": [
+        "Kiểm soát vận hành hệ thống xử lý môi trường",
+        "Phân tích nguyên nhân khi thông số vượt ngưỡng hoặc hệ thống bất ổn",
+        "Lập báo cáo môi trường định kỳ",
+        "Phối hợp với phòng sản xuất, bảo trì, an toàn lao động và nhà thầu"
+      ],
+      "skills": [
+        "Phân tích số liệu môi trường",
+        "Xử lý sự cố hệ thống",
+        "Hiểu giấy phép môi trường",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Có kinh nghiệm xử lý sự cố nước thải, khí thải hoặc chất thải nguy hại",
+        "Hiểu sâu quy định về đánh giá tác động môi trường, giấy phép môi trường và quan trắc",
+        "Biết xây dựng quy trình vận hành chuẩn cho hệ thống xử lý",
+        "Rèn kỹ năng hướng dẫn nhân viên mới và làm việc với nhà thầu"
+      ],
+      "fdi": {
+        "salary": "22–40 triệu/tháng",
+        "english": "Cần đọc hiểu tiêu chuẩn nội bộ, báo cáo đánh giá, yêu cầu khách hàng và tài liệu kỹ thuật bằng tiếng Anh.",
+        "skills": "Quản lý số liệu môi trường, cải tiến hệ thống xử lý, chuẩn bị kiểm tra nội bộ và kiểm toán nhà máy.",
+        "discipline": "Yêu cầu báo cáo đúng hạn, dữ liệu có kiểm chứng và phản ứng nhanh khi có sự cố."
+      }
+    },
+    {
+      "key": "environmental-team-leader",
+      "title": "Trưởng nhóm môi trường",
+      "income": "25–45 triệu/tháng",
+      "desc": "Quản lý nhóm kỹ sư hoặc chuyên viên môi trường, phân công công việc, kiểm soát tuân thủ, xử lý hồ sơ và theo dõi các chương trình cải thiện môi trường trong nhà máy hoặc dự án.",
+      "insight": "Trưởng nhóm môi trường cần chuyển từ năng lực kỹ thuật cá nhân sang năng lực tổ chức công việc, kiểm soát rủi ro và làm việc với nhiều bên liên quan.",
+      "tasks": [
+        "Quản lý nhóm môi trường",
+        "Kiểm tra việc tuân thủ quy trình môi trường",
+        "Rà soát báo cáo, hồ sơ, kết quả quan trắc và nhật ký vận hành",
+        "Làm việc với cơ quan quản lý, phòng thí nghiệm, nhà thầu và các phòng ban nội bộ"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Kiểm soát tuân thủ",
+        "Rà soát hồ sơ pháp lý",
+        "Lập kế hoạch cải thiện môi trường"
+      ],
+      "next": [
+        "Biết xây dựng kế hoạch môi trường theo tháng, quý, năm",
+        "Có khả năng quản lý ngân sách vận hành hệ thống xử lý",
+        "Hiểu yêu cầu thanh tra, kiểm tra, kiểm toán môi trường và hồ sơ pháp lý",
+        "Rèn năng lực báo cáo cho ban lãnh đạo bằng số liệu rõ ràng"
+      ],
+      "fdi": {
+        "salary": "35–65 triệu/tháng",
+        "english": "Cần giao tiếp công việc, viết báo cáo và giải trình số liệu môi trường bằng tiếng Anh ở mức khá.",
+        "skills": "Quản lý tuân thủ, đánh giá rủi ro, làm việc với kiểm toán khách hàng, ISO 14001 là lợi thế.",
+        "discipline": "Áp lực cao về tuân thủ, kiểm toán, trách nhiệm hồ sơ và xử lý sự cố môi trường."
+      }
+    },
+    {
+      "key": "environmental-manager",
+      "title": "Trưởng phòng môi trường",
+      "income": "40–80 triệu/tháng",
+      "desc": "Vị trí quản lý cấp phòng, chịu trách nhiệm hệ thống quản lý môi trường, giấy phép, tuân thủ pháp luật, ngân sách xử lý, chương trình giảm phát thải và phối hợp chiến lược với các bộ phận khác.",
+      "insight": "Ở cấp trưởng phòng, nghề môi trường không còn là việc xử lý cuối đường ống. Người quản lý cần tham gia từ thiết kế quy trình, lựa chọn công nghệ, kiểm soát rủi ro, tối ưu chi phí và xây dựng văn hóa tuân thủ.",
+      "tasks": [
+        "Quản lý phòng môi trường và hệ thống xử lý",
+        "Kiểm soát giấy phép, báo cáo, quan trắc và hồ sơ pháp lý",
+        "Xây dựng kế hoạch giảm ô nhiễm, tiết kiệm tài nguyên và giảm phát thải",
+        "Làm việc với cơ quan quản lý, khu công nghiệp, khách hàng, nhà thầu và ban lãnh đạo"
+      ],
+      "skills": [
+        "Quản lý hệ thống môi trường",
+        "Pháp luật môi trường",
+        "Quản trị ngân sách",
+        "Lãnh đạo phòng ban"
+      ],
+      "next": [
+        "Nắm vững chiến lược môi trường của doanh nghiệp",
+        "Có khả năng quản trị rủi ro môi trường ở cấp nhà máy hoặc chuỗi cơ sở",
+        "Hiểu kinh tế tuần hoàn, sản xuất sạch hơn, tiết kiệm năng lượng và báo cáo phát triển bền vững",
+        "Phát triển tư duy quản trị cấp cao, làm việc với pháp chế, tài chính, sản xuất và đối tác bên ngoài"
+      ],
+      "fdi": {
+        "salary": "60–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt, có thể họp, trình bày và xử lý kiểm toán môi trường với tập đoàn hoặc khách hàng quốc tế.",
+        "skills": "ISO 14001, quản lý tuân thủ, quản lý rủi ro, kiểm toán môi trường, báo cáo phát triển bền vững.",
+        "discipline": "Chuẩn mực cao về minh bạch dữ liệu, phản ứng sự cố, kiểm toán và trách nhiệm pháp lý."
+      }
+    },
+    {
+      "key": "environmental-director",
+      "title": "Giám đốc môi trường",
+      "income": "80–200+ triệu/tháng",
+      "desc": "Cấp quản lý cao, chịu trách nhiệm chiến lược môi trường, tuân thủ pháp lý, quản trị rủi ro, chuyển đổi xanh, giảm phát thải, quan hệ cơ quan quản lý và uy tín bền vững của doanh nghiệp.",
+      "insight": "Ở cấp giám đốc môi trường, chuyên môn kỹ thuật là nền tảng. Điều quan trọng hơn là năng lực chiến lược, quản trị rủi ro, ảnh hưởng tổ chức, làm việc với lãnh đạo, cơ quan quản lý, nhà đầu tư, khách hàng và cộng đồng.",
+      "tasks": [
+        "Xây dựng chiến lược môi trường và chuyển đổi xanh",
+        "Quản trị rủi ro môi trường trên toàn doanh nghiệp hoặc nhiều nhà máy",
+        "Làm việc với cơ quan quản lý, nhà đầu tư, khách hàng, khu công nghiệp và cộng đồng",
+        "Định hướng giảm phát thải, kinh tế tuần hoàn, sử dụng tài nguyên hiệu quả và báo cáo phát triển bền vững"
+      ],
+      "skills": [
+        "Chiến lược môi trường",
+        "Quản trị rủi ro cấp cao",
+        "Lãnh đạo đa phòng ban",
+        "Đối thoại với cơ quan quản lý và cộng đồng"
+      ],
+      "next": [
+        "Mở rộng sang giám đốc phát triển bền vững",
+        "Tham gia ban điều hành doanh nghiệp sản xuất, khu công nghiệp hoặc tập đoàn",
+        "Tư vấn chiến lược môi trường, chuyển đổi xanh và quản trị rủi ro",
+        "Tham gia các chương trình đầu tư xanh, khu công nghiệp sinh thái hoặc phát triển bền vững cấp ngành"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, khách hàng quốc tế, kiểm toán, nhà đầu tư và tổ chức tư vấn.",
+        "skills": "Chiến lược môi trường, phát triển bền vững, ISO 14001, quản trị phát thải, kiểm toán môi trường, quản trị khủng hoảng.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, trách nhiệm pháp lý, quản trị rủi ro và năng lực ra quyết định trong tình huống nhạy cảm."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-moi-truong",
+      "title": "Kỹ sư môi trường",
+      "short": "Theo dõi hệ thống xử lý môi trường, quan trắc, hồ sơ tuân thủ và cải thiện chất lượng môi trường trong doanh nghiệp hoặc dự án.",
+      "subtitle": "Vị trí nền tảng trong nhà máy, khu công nghiệp, công ty tư vấn và đơn vị xử lý môi trường.",
+      "role": "Thực hiện các công việc kỹ thuật và hồ sơ liên quan đến nước thải, khí thải, chất thải, quan trắc, vận hành hệ thống xử lý và tuân thủ môi trường.",
+      "responsibilities": [
+        "Đảm bảo hệ thống xử lý môi trường vận hành ổn định.",
+        "Theo dõi thông số, nhật ký vận hành và kết quả quan trắc.",
+        "Hỗ trợ doanh nghiệp tuân thủ giấy phép, báo cáo và yêu cầu pháp luật môi trường."
+      ],
+      "tasks": [
+        "Kiểm tra hệ thống xử lý nước thải, khí thải hoặc chất thải.",
+        "Ghi nhận thông số vận hành và phát hiện bất thường.",
+        "Phối hợp lấy mẫu, gửi mẫu và theo dõi kết quả phân tích.",
+        "Hỗ trợ lập báo cáo môi trường định kỳ."
+      ],
+      "skills": [
+        "Kỹ thuật xử lý môi trường",
+        "Đọc kết quả quan trắc",
+        "Excel",
+        "Cẩn thận với hồ sơ"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành kỹ thuật môi trường, công nghệ môi trường, quản lý tài nguyên và môi trường hoặc ngành liên quan.",
+        "Có thể bắt đầu từ vị trí vận hành hệ thống xử lý hoặc trợ lý hồ sơ môi trường nếu chưa nhiều kinh nghiệm."
+      ],
+      "day": [
+        "Sáng kiểm tra hệ thống xử lý, thông số vận hành và việc tồn từ hôm trước.",
+        "Trong ngày phối hợp lấy mẫu, xử lý hồ sơ, kiểm tra hiện trường và làm việc với các bộ phận liên quan.",
+        "Cuối ngày cập nhật nhật ký, số liệu, tình trạng hệ thống và báo cáo sự cố nếu có."
+      ],
+      "next": "Muốn lên kỹ sư môi trường cấp cao cần hiểu sâu hệ thống xử lý, pháp luật môi trường, giấy phép môi trường, quan trắc và xử lý sự cố."
+    },
+    {
+      "key": "chuyen-vien-xu-ly-moi-truong",
+      "title": "Chuyên viên xử lý môi trường",
+      "short": "Tập trung vào vận hành, kiểm soát và tối ưu hệ thống xử lý nước thải, khí thải, chất thải hoặc bùn thải.",
+      "subtitle": "Phù hợp người thích kỹ thuật, thiết bị, vận hành và xử lý sự cố thực tế.",
+      "role": "Theo dõi công nghệ xử lý, hóa chất, thiết bị, thông số vận hành và hiệu quả xử lý của hệ thống môi trường.",
+      "responsibilities": [
+        "Đảm bảo chất lượng đầu ra của hệ thống xử lý đạt yêu cầu.",
+        "Giảm rủi ro sự cố, mùi, tràn, tắc, quá tải hoặc vượt quy chuẩn.",
+        "Đề xuất cải tiến nhằm tiết kiệm hóa chất, điện năng, bùn thải và chi phí vận hành."
+      ],
+      "tasks": [
+        "Kiểm tra bể xử lý, máy thổi khí, bơm, hóa chất, đường ống và tủ điều khiển.",
+        "Theo dõi chỉ tiêu vận hành như pH, lưu lượng, bùn hoạt tính, mùi và màu nước.",
+        "Xử lý sự cố khi hệ thống có dấu hiệu bất thường.",
+        "Đề xuất cải tiến công nghệ hoặc quy trình vận hành."
+      ],
+      "skills": [
+        "Xử lý nước thải",
+        "Xử lý khí thải",
+        "Vận hành thiết bị",
+        "Phân tích nguyên nhân sự cố"
+      ],
+      "degree": [
+        "Đại học, cao đẳng hoặc trung cấp ngành môi trường, cấp thoát nước, hóa học, sinh học ứng dụng hoặc kỹ thuật liên quan.",
+        "Kinh nghiệm vận hành thực tế thường quan trọng không kém bằng cấp."
+      ],
+      "day": [
+        "Sáng kiểm tra thiết bị, hóa chất, thông số đầu vào và đầu ra.",
+        "Trong ngày theo dõi hệ thống, điều chỉnh vận hành và phối hợp bảo trì khi cần.",
+        "Cuối ngày ghi nhật ký vận hành, tình trạng thiết bị và đề xuất xử lý việc tồn."
+      ],
+      "next": "Có thể phát triển lên kỹ sư môi trường cấp cao, trưởng nhóm vận hành môi trường hoặc chuyên gia xử lý nước thải, khí thải."
+    },
+    {
+      "key": "chuyen-vien-danh-gia-tac-dong-moi-truong",
+      "title": "Chuyên viên đánh giá tác động môi trường",
+      "short": "Lập hồ sơ đánh giá tác động môi trường, khảo sát hiện trạng, phân tích tác động và đề xuất biện pháp giảm thiểu.",
+      "subtitle": "Phù hợp người cẩn thận, viết tốt, hiểu pháp luật và có khả năng khảo sát hiện trường.",
+      "role": "Thực hiện khảo sát, thu thập số liệu, phân tích tác động môi trường, xây dựng biện pháp giảm thiểu và hoàn thiện hồ sơ phục vụ thẩm định dự án.",
+      "responsibilities": [
+        "Đảm bảo hồ sơ đánh giá tác động môi trường đầy đủ, logic và đúng quy định.",
+        "Phân tích đúng các nguồn tác động trong xây dựng, vận hành và chấm dứt dự án.",
+        "Phối hợp với chủ dự án, chuyên gia kỹ thuật, phòng thí nghiệm và cơ quan thẩm định."
+      ],
+      "tasks": [
+        "Khảo sát hiện trạng khu vực dự án.",
+        "Thu thập số liệu nền về không khí, nước, đất, tiếng ồn, sinh thái và dân cư.",
+        "Phân tích nguồn phát sinh chất thải và tác động môi trường.",
+        "Soạn hồ sơ, bản vẽ, chương trình quản lý môi trường và biện pháp giảm thiểu."
+      ],
+      "skills": [
+        "Pháp luật môi trường",
+        "Viết báo cáo kỹ thuật",
+        "Khảo sát hiện trường",
+        "Phân tích tác động"
+      ],
+      "degree": [
+        "Đại học ngành môi trường, quản lý tài nguyên, sinh thái, địa lý môi trường, cấp thoát nước hoặc ngành kỹ thuật liên quan.",
+        "Ưu tiên người có khả năng viết tốt, đọc hiểu quy định và làm việc với hồ sơ dự án."
+      ],
+      "day": [
+        "Sáng rà soát hồ sơ pháp lý, bản vẽ, quy mô dự án và danh sách số liệu cần bổ sung.",
+        "Trong ngày khảo sát hiện trường, làm việc với chủ dự án, xử lý dữ liệu hoặc viết báo cáo.",
+        "Giai đoạn nộp hồ sơ tập trung rà soát tính nhất quán, bản đồ, phụ lục, số liệu quan trắc và yêu cầu thẩm định."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm môi trường, chuyên gia tư vấn môi trường, quản lý hồ sơ pháp lý môi trường hoặc trưởng phòng môi trường."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Pháp luật môi trường",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Xử lý nước thải, khí thải và chất thải",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Đánh giá tác động môi trường",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Quan trắc và phân tích số liệu môi trường",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp với cơ quan quản lý và doanh nghiệp",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "QGIS",
+          "url": ""
+        },
+        {
+          "text": "AutoCAD",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý số liệu quan trắc",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm mô phỏng chất lượng nước hoặc không khí",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống giám sát môi trường trực tuyến",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ quan trắc môi trường",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn hóa chất",
+          "url": ""
+        },
+        {
+          "text": "ISO 14001",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn lao động",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành môi trường",
+          "url": ""
+        },
+        {
+          "text": "Đánh giá nội bộ hệ thống quản lý môi trường",
+          "url": ""
+        },
+        {
+          "text": "Kinh tế tuần hoàn",
+          "url": ""
+        },
+        {
+          "text": "Báo cáo phát triển bền vững",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tổng hợp báo cáo môi trường",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ lập dàn ý, chuẩn hóa bảng biểu, rà lỗi chính tả và tổng hợp số liệu, nhưng nội dung pháp lý và số liệu thực tế vẫn cần người kiểm tra."
+    ],
+    [
+      "Phân tích số liệu quan trắc",
+      "Trung bình",
+      "AI và phần mềm dữ liệu có thể phát hiện xu hướng bất thường, so sánh theo thời gian và hỗ trợ trực quan hóa số liệu."
+    ],
+    [
+      "Vận hành hệ thống xử lý môi trường",
+      "Thấp – trung bình",
+      "Cảm biến và tự động hóa có thể hỗ trợ giám sát, nhưng xử lý sự cố thực tế vẫn cần kỹ sư hiểu công nghệ, thiết bị và hiện trạng."
+    ],
+    [
+      "Làm việc với cơ quan quản lý, cộng đồng và xử lý khủng hoảng",
+      "Thấp",
+      "Các tình huống nhạy cảm về pháp lý, truyền thông, khiếu nại và rủi ro môi trường vẫn cần con người có kinh nghiệm và trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để hỗ trợ báo cáo, kiểm tra dữ liệu và chuẩn hóa hồ sơ nhưng không phụ thuộc hoàn toàn vào nội dung do AI tạo.",
+      "Nâng cấp kỹ năng phân tích số liệu quan trắc, giám sát trực tuyến và cảnh báo sớm rủi ro môi trường.",
+      "Hiểu sâu pháp luật môi trường, giấy phép môi trường, đánh giá tác động môi trường và yêu cầu kiểm tra thực tế.",
+      "Phát triển năng lực vận hành hệ thống xử lý, xử lý sự cố và tối ưu chi phí môi trường.",
+      "Học thêm phát triển bền vững, kinh tế tuần hoàn, kiểm kê phát thải và báo cáo môi trường cho doanh nghiệp xuất khẩu."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu tuân thủ môi trường tăng",
+      "Doanh nghiệp sản xuất, khu công nghiệp, thực phẩm, dệt may, điện tử, chăn nuôi, y tế và xây dựng chịu áp lực ngày càng lớn về giấy phép, quan trắc, chất thải và kiểm toán khách hàng."
+    ],
+    [
+      "Môi trường gắn chặt với phát triển bền vững",
+      "Kinh tế tuần hoàn, khu công nghiệp sinh thái, giảm phát thải và báo cáo phát triển bền vững làm nghề môi trường mở rộng ra ngoài phạm vi xử lý nước thải, khí thải truyền thống."
+    ],
+    [
+      "Kỹ năng dữ liệu và pháp lý quyết định thu nhập",
+      "Người chỉ làm vận hành cơ bản sẽ khó tăng lương mạnh; người hiểu luật, số liệu, công nghệ xử lý, kiểm toán và quản trị rủi ro sẽ có lợi thế rõ rệt."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Nông nghiệp công nghệ cao",
+      "url": "/nghe-nghiep/nong-nghiep-cong-nghe-cao",
+      "desc": "Phù hợp người muốn ứng dụng kiến thức nước, đất, chất thải, tuần hoàn tài nguyên và kiểm soát môi trường vào sản xuất nông nghiệp hiện đại."
+    },
+    {
+      "title": "Y tế công cộng",
+      "url": "/nghe-nghiep/y-te-cong-cong",
+      "desc": "Phù hợp người quan tâm đến sức khỏe cộng đồng, ô nhiễm môi trường, nước sạch, vệ sinh, dịch tễ và phòng ngừa rủi ro sức khỏe."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM sau mở rộng",
+      "Rất cao",
+      "Nhu cầu lớn từ nhà máy, khu công nghiệp, xử lý nước thải, thực phẩm, dệt may, điện tử, logistics, bệnh viện, đô thị và dịch vụ tư vấn môi trường."
+    ],
+    [
+      "Hà Nội",
+      "Cao",
+      "Tập trung nhiều cơ quan, viện, công ty tư vấn, dự án đô thị, khu công nghiệp vệ tinh và doanh nghiệp cần hồ sơ pháp lý môi trường."
+    ],
+    [
+      "Đồng Nai sau sắp xếp",
+      "Rất cao",
+      "Mạnh về công nghiệp, logistics, sản xuất, khu công nghiệp và dự án hạ tầng nên cần nhân lực vận hành xử lý môi trường, quan trắc và tuân thủ."
+    ],
+    [
+      "Bắc Ninh sau sắp xếp",
+      "Cao",
+      "Tập trung sản xuất điện tử, công nghiệp phụ trợ và doanh nghiệp FDI, nhu cầu cao về kiểm toán môi trường, hệ thống xử lý và báo cáo tuân thủ."
+    ],
+    [
+      "Hải Phòng sau sắp xếp",
+      "Cao",
+      "Mạnh về cảng biển, logistics, công nghiệp, khu kinh tế và sản xuất xuất khẩu, cần nhân lực môi trường cho nhà máy, khu công nghiệp và dự án hạ tầng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh khi có thanh tra, kiểm tra, sự cố môi trường, kết quả quan trắc bất thường hoặc hồ sơ pháp lý đến hạn.",
+        "Sai sót trong báo cáo, giấy phép, số liệu quan trắc hoặc quản lý chất thải có thể gây rủi ro pháp lý và ảnh hưởng uy tín doanh nghiệp.",
+        "Người làm môi trường thường phải cân bằng giữa yêu cầu sản xuất, chi phí vận hành và yêu cầu tuân thủ."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Vị trí tư vấn hồ sơ có thể bận theo mùa dự án, giai đoạn nộp hồ sơ hoặc thẩm định.",
+        "Vị trí nhà máy thường ổn định hơn nhưng có thể phải xử lý sự cố ngoài giờ nếu hệ thống xử lý gặp vấn đề.",
+        "Khi lên quản lý, thời gian chủ động hơn nhưng trách nhiệm với rủi ro pháp lý và sự cố môi trường cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Một số vị trí phải tiếp xúc với mùi, nước thải, hóa chất, bùn thải, tiếng ồn hoặc khu vực sản xuất.",
+        "Đi hiện trường, lấy mẫu, khảo sát dự án và làm việc tại nhà máy có thể gây mệt mỏi nếu không tuân thủ bảo hộ.",
+        "Cần chú ý trang bị bảo hộ, an toàn hóa chất, vệ sinh cá nhân và kiểm soát căng thẳng khi xử lý sự cố."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Nghề môi trường không chỉ là 'bảo vệ môi trường' theo nghĩa lý tưởng, mà còn là công việc rất thực tế về chi phí, tuân thủ và vận hành.",
+        "Người chỉ biết làm hồ sơ nhưng không hiểu hiện trường dễ gặp khó khi giải trình hoặc xử lý vấn đề thực tế.",
+        "Người chỉ biết vận hành nhưng không hiểu pháp luật và số liệu sẽ khó lên quản lý."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học lý thuyết môi trường nhưng không hiểu hệ thống xử lý thực tế.",
+    "Không cập nhật Luật Bảo vệ môi trường, giấy phép môi trường, quy chuẩn và yêu cầu báo cáo.",
+    "Làm báo cáo theo mẫu cũ mà không kiểm tra tính đúng của số liệu, bản đồ, phụ lục và hiện trạng dự án.",
+    "Không lưu hồ sơ, nhật ký vận hành, chứng từ chất thải và kết quả quan trắc đầy đủ.",
+    "Xem nhẹ kỹ năng giao tiếp với sản xuất, bảo trì, lãnh đạo, cơ quan quản lý và cộng đồng."
+  ],
+  "faq": [
+    [
+      "Nghề môi trường có dễ xin việc không?",
+      "Có, đặc biệt ở nhà máy, khu công nghiệp, công ty tư vấn môi trường, đơn vị xử lý nước thải, khí thải, chất thải và các doanh nghiệp xuất khẩu. Tuy nhiên, vị trí tốt thường yêu cầu vừa hiểu kỹ thuật vừa hiểu hồ sơ pháp lý."
+    ],
+    [
+      "Kỹ sư môi trường làm việc ở đâu?",
+      "Có thể làm tại nhà máy, khu công nghiệp, công ty tư vấn, phòng thí nghiệm, đơn vị quan trắc, doanh nghiệp xử lý môi trường, ban quản lý dự án, cơ quan nhà nước hoặc tổ chức phát triển bền vững."
+    ],
+    [
+      "Nghề môi trường có độc hại không?",
+      "Một số vị trí có tiếp xúc với nước thải, hóa chất, bùn thải, mùi, khí thải hoặc hiện trường ô nhiễm. Nếu tuân thủ bảo hộ, quy trình an toàn và quản lý rủi ro tốt, mức độ nguy hiểm có thể được kiểm soát."
+    ],
+    [
+      "Mất bao lâu để lên trưởng phòng môi trường?",
+      "Thông thường cần khoảng 6–10 năm nếu có kinh nghiệm vận hành, hồ sơ pháp lý, quản lý nhóm, làm việc với cơ quan quản lý và hiểu rủi ro môi trường trong doanh nghiệp."
+    ],
+    [
+      "AI có thay thế nghề môi trường không?",
+      "AI sẽ hỗ trợ mạnh việc tổng hợp báo cáo, phân tích số liệu và cảnh báo bất thường. Tuy nhiên, vận hành hệ thống, xử lý sự cố, giải trình pháp lý, làm việc với cơ quan quản lý và quản trị rủi ro vẫn cần con người."
+    ],
+    [
+      "Người mới nên học gì để theo nghề môi trường?",
+      "Nên học xử lý nước thải, khí thải, chất thải, pháp luật môi trường, đánh giá tác động môi trường, quan trắc, Excel, bản đồ số, an toàn hóa chất và kỹ năng viết báo cáo kỹ thuật."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Tài nguyên và Môi trường Hà Nội",
+      "strength": "Phù hợp người muốn học quản lý tài nguyên, môi trường, khí tượng thủy văn, đất đai và hồ sơ môi trường.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Tài nguyên và Môi trường TP.HCM",
+      "strength": "Có thế mạnh về môi trường, tài nguyên nước, quản lý đất đai, biến đổi khí hậu và ứng dụng thực tế tại khu vực phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về kỹ thuật, công nghệ xử lý, hệ thống công nghiệp và tư duy kỹ thuật môi trường.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng kỹ thuật mạnh, phù hợp với xử lý nước thải, công nghệ môi trường, công nghiệp và dự án FDI.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Nông Lâm TP.HCM",
+      "strength": "Phù hợp người quan tâm môi trường gắn với nông nghiệp, tài nguyên, đất, nước, chất thải và phát triển bền vững.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Môi trường là nghề có ý nghĩa xã hội cao, nhu cầu ổn định và đang mở rộng cùng xu hướng tuân thủ pháp luật, khu công nghiệp xanh, kinh tế tuần hoàn và phát triển bền vững. Tuy nhiên, để đi xa, người làm môi trường cần vượt khỏi hình ảnh chỉ đi lấy mẫu hoặc làm hồ sơ, nâng cấp lên kỹ thuật xử lý, dữ liệu quan trắc, pháp luật môi trường, quản lý rủi ro, giao tiếp đa bên và chiến lược môi trường cấp doanh nghiệp."
+}

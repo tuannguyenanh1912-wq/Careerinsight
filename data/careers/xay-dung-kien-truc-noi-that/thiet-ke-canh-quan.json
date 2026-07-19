@@ -1,0 +1,660 @@
+{
+  "context": {
+    "field": "Xây dựng – Kiến trúc – Nội thất",
+    "fieldUrl": "/linh-vuc/xay-dung-kien-truc-noi-that",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Thiết kế cảnh quan",
+  "lead": "Thiết kế cảnh quan là nghề phù hợp với người có gu thẩm mỹ, yêu thiên nhiên, thích không gian ngoài trời và có khả năng kết hợp giữa kiến trúc, cây xanh, địa hình, vật liệu, ánh sáng và trải nghiệm người dùng. Đây là nghề có nhu cầu trong dự án đô thị, khu dân cư, resort, công viên, trường học, bệnh viện, văn phòng, biệt thự và không gian công cộng. Để đi xa, người làm thiết kế cảnh quan cần vượt khỏi việc vẽ phối cảnh đẹp, phát triển năng lực quy hoạch không gian, hiểu cây xanh, kỹ thuật thi công, vật liệu, khí hậu, ngân sách và phối hợp với nhiều bộ môn thiết kế.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Yêu không gian xanh",
+        "ci-good"
+      ],
+      [
+        "Có gu thẩm mỹ",
+        "ci-good"
+      ],
+      [
+        "Thích thiết kế không gian",
+        "ci-good"
+      ],
+      [
+        "Cần kiên nhẫn chỉnh sửa",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại học cây xanh và kỹ thuật",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Tư duy không gian",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Có gu thẩm mỹ tốt nhưng vẫn hiểu công năng, khí hậu, cây xanh và kỹ thuật thi công.",
+      "Biết kết hợp kiến trúc, cảnh quan, nội thất ngoài trời, ánh sáng, mặt nước và vật liệu.",
+      "Có khả năng trình bày ý tưởng rõ ràng bằng bản vẽ, phối cảnh, mặt bằng và thuyết minh thiết kế.",
+      "Chịu được việc chỉnh sửa nhiều vòng theo yêu cầu của chủ đầu tư, kiến trúc sư chủ trì và các bộ môn liên quan."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Thiết kế cảnh quan"
+    ],
+    [
+      "Tên quốc tế",
+      "Landscape Design / Landscape Architecture"
+    ],
+    [
+      "Lĩnh vực",
+      "Xây dựng – kiến trúc – nội thất"
+    ],
+    [
+      "Nhóm tính chất",
+      "Thiết kế không gian, thẩm mỹ, cây xanh, kỹ thuật"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–42"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng thiết kế, công trường, dự án đô thị, khu nghỉ dưỡng, không gian công cộng"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật xu hướng/vật liệu/công nghệ",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kiến trúc sư, quy hoạch, nội thất, kết cấu, cơ điện, chủ đầu tư, nhà thầu cảnh quan, vườn ươm, nhà cung cấp cây xanh và vật liệu ngoài trời"
+    ]
+  ],
+  "path": [
+    {
+      "key": "chuyen-vien-thiet-ke-canh-quan",
+      "title": "Chuyên viên thiết kế cảnh quan",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, thường hỗ trợ vẽ mặt bằng cảnh quan, phối cảnh, chọn cây xanh, dựng mô hình và hoàn thiện hồ sơ thiết kế theo hướng dẫn.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên học tư duy không gian, tỷ lệ, cây xanh, vật liệu ngoài trời và cách triển khai hồ sơ thay vì chỉ tập trung vào phối cảnh đẹp.",
+      "tasks": [
+        "Vẽ mặt bằng cảnh quan theo định hướng thiết kế",
+        "Hỗ trợ dựng mô hình và phối cảnh",
+        "Tìm kiếm hình ảnh tham khảo, vật liệu và cây xanh",
+        "Triển khai bản vẽ cơ bản trong hồ sơ thiết kế"
+      ],
+      "skills": [
+        "Tư duy không gian",
+        "Vẽ kỹ thuật cơ bản",
+        "Phần mềm thiết kế",
+        "Cảm nhận thẩm mỹ"
+      ],
+      "next": [
+        "Nắm chắc bố cục mặt bằng cảnh quan",
+        "Hiểu nhóm cây xanh, vật liệu lát, ánh sáng và mặt nước cơ bản",
+        "Biết triển khai bản vẽ đúng tiêu chuẩn văn phòng",
+        "Rèn kỹ năng trình bày ý tưởng bằng hình ảnh và bản vẽ"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Đọc hiểu bản vẽ, ghi chú thiết kế, tài liệu vật liệu và thuật ngữ cảnh quan cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "AutoCAD, SketchUp, Photoshop, Lumion hoặc Enscape; biết Revit là lợi thế.",
+        "discipline": "Yêu cầu đúng tiến độ, file sạch, bản vẽ rõ ràng và tuân thủ quy trình phối hợp thiết kế."
+      }
+    },
+    {
+      "key": "kien-truc-su-canh-quan-chinh",
+      "title": "Kiến trúc sư cảnh quan chính",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách thiết kế các khu vực cảnh quan quan trọng, phát triển ý tưởng, kiểm soát bản vẽ và phối hợp với kiến trúc, quy hoạch, nội thất và kỹ thuật.",
+      "insight": "Đây là bước chuyển từ người hỗ trợ bản vẽ sang người có khả năng phát triển phương án thiết kế. Người làm tốt cần biết bảo vệ ý tưởng, kiểm soát công năng, chi phí và khả năng thi công.",
+      "tasks": [
+        "Phát triển phương án thiết kế cảnh quan",
+        "Lựa chọn cây xanh, vật liệu và giải pháp không gian",
+        "Kiểm tra bản vẽ triển khai của nhóm",
+        "Phối hợp với các bộ môn thiết kế liên quan"
+      ],
+      "skills": [
+        "Thiết kế mặt bằng cảnh quan",
+        "Kiến thức cây xanh",
+        "Phối hợp bộ môn",
+        "Trình bày phương án"
+      ],
+      "next": [
+        "Biết làm việc trực tiếp với kiến trúc sư chủ trì và chủ đầu tư",
+        "Hiểu sâu hơn về kỹ thuật thi công cảnh quan",
+        "Kiểm soát được ngân sách, vật liệu và khả năng bảo trì",
+        "Rèn kỹ năng hướng dẫn nhân sự junior"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu thiết kế và có thể trao đổi công việc cơ bản bằng tiếng Anh.",
+        "skills": "AutoCAD, SketchUp, Revit, phần mềm dựng phối cảnh, thuyết trình thiết kế và quản lý hồ sơ.",
+        "discipline": "Yêu cầu phối hợp chặt chẽ, kiểm soát chất lượng bản vẽ và bảo vệ ý tưởng bằng lập luận rõ ràng."
+      }
+    },
+    {
+      "key": "chu-tri-canh-quan",
+      "title": "Chủ trì cảnh quan",
+      "income": "30–55 triệu/tháng",
+      "desc": "Người chịu trách nhiệm chính về phương án cảnh quan của một dự án hoặc một phần dự án, từ ý tưởng, mặt bằng, cây xanh, vật liệu đến phối hợp kỹ thuật.",
+      "insight": "Chủ trì cảnh quan không chỉ thiết kế đẹp mà phải làm cho phương án có thể thi công, vận hành, bảo trì và phù hợp ngân sách. Đây là vai trò cần cả thẩm mỹ, kỹ thuật và quản lý.",
+      "tasks": [
+        "Chủ trì ý tưởng và định hướng thiết kế cảnh quan",
+        "Kiểm soát hồ sơ thiết kế các giai đoạn",
+        "Làm việc với chủ đầu tư, kiến trúc, quy hoạch và kỹ thuật",
+        "Rà soát tính khả thi, chi phí và bảo trì của phương án"
+      ],
+      "skills": [
+        "Chủ trì thiết kế",
+        "Quản lý hồ sơ",
+        "Tư duy kỹ thuật cảnh quan",
+        "Làm việc với khách hàng"
+      ],
+      "next": [
+        "Có khả năng quản lý nhiều khu vực cảnh quan cùng lúc",
+        "Biết phân bổ việc cho nhóm thiết kế",
+        "Hiểu hợp đồng, phạm vi công việc và tiến độ thiết kế",
+        "Rèn kỹ năng quản lý khách hàng và bảo vệ phương án"
+      ],
+      "fdi": {
+        "salary": "50–85 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để họp thiết kế, trình bày phương án và trao đổi với tư vấn hoặc chủ đầu tư quốc tế.",
+        "skills": "Quản lý thiết kế, điều phối bộ môn, kiểm soát hồ sơ, phần mềm thiết kế và thuyết trình.",
+        "discipline": "Áp lực cao về chất lượng thiết kế, tiến độ, phối hợp đa bộ môn và yêu cầu chỉnh sửa."
+      }
+    },
+    {
+      "key": "truong-nhom-canh-quan",
+      "title": "Trưởng nhóm cảnh quan",
+      "income": "40–75 triệu/tháng",
+      "desc": "Quản lý nhóm thiết kế cảnh quan, phân công nhân sự, kiểm soát chất lượng hồ sơ, tiến độ và định hướng thiết kế cho nhiều dự án hoặc nhiều hạng mục.",
+      "insight": "Trưởng nhóm cảnh quan cần chuyển từ làm thiết kế cá nhân sang quản lý con người, quy trình, chất lượng, tiến độ và kỳ vọng của khách hàng.",
+      "tasks": [
+        "Quản lý nhóm thiết kế cảnh quan",
+        "Phân công và kiểm tra chất lượng bản vẽ",
+        "Kiểm soát tiến độ thiết kế",
+        "Làm việc với chủ đầu tư, tư vấn và các bộ môn liên quan"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Kiểm soát chất lượng thiết kế",
+        "Điều phối tiến độ",
+        "Đào tạo nhân sự"
+      ],
+      "next": [
+        "Xây dựng quy trình thiết kế cho nhóm",
+        "Biết quản lý ngân sách giờ công và hiệu quả dự án",
+        "Có khả năng tuyển dụng, đào tạo và giữ người",
+        "Phát triển tư duy quản lý bộ phận"
+      ],
+      "fdi": {
+        "salary": "70–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để quản lý họp, phản hồi thiết kế, báo cáo tiến độ và trình bày với khách hàng quốc tế.",
+        "skills": "Quản lý nhóm thiết kế, quản lý tiến độ, kiểm soát hồ sơ, giao tiếp khách hàng và phối hợp đa quốc gia.",
+        "discipline": "Chuẩn mực cao về tiến độ, chất lượng hồ sơ, tính nhất quán thiết kế và trách nhiệm quản lý nhóm."
+      }
+    },
+    {
+      "key": "truong-bo-phan-canh-quan",
+      "title": "Trưởng bộ phận cảnh quan",
+      "income": "60–150+ triệu/tháng",
+      "desc": "Cấp quản lý cao, chịu trách nhiệm chiến lược thiết kế cảnh quan, năng lực đội ngũ, chất lượng hồ sơ, quan hệ khách hàng, hiệu quả dự án và phát triển dịch vụ cảnh quan của công ty.",
+      "insight": "Ở cấp trưởng bộ phận, năng lực thiết kế là nền tảng. Điều quan trọng hơn là tư duy chiến lược, quản lý đội ngũ, phát triển khách hàng, kiểm soát chất lượng và định vị năng lực cảnh quan của doanh nghiệp.",
+      "tasks": [
+        "Xây dựng định hướng thiết kế cảnh quan cho bộ phận",
+        "Quản lý nhân sự, quy trình và chất lượng hồ sơ",
+        "Làm việc với khách hàng, đối tác và ban lãnh đạo",
+        "Phát triển năng lực, dịch vụ và tiêu chuẩn thiết kế của nhóm"
+      ],
+      "skills": [
+        "Lãnh đạo bộ phận",
+        "Chiến lược thiết kế",
+        "Quản lý khách hàng",
+        "Quản trị chất lượng và hiệu quả dự án"
+      ],
+      "next": [
+        "Giám đốc thiết kế",
+        "Giám đốc sáng tạo",
+        "Mở studio thiết kế cảnh quan",
+        "Tư vấn chiến lược không gian xanh và phát triển dự án"
+      ],
+      "fdi": {
+        "salary": "120–250+ triệu/tháng tùy quy mô công ty và dự án",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với chủ đầu tư, tư vấn quốc tế, tập đoàn và đối tác nước ngoài.",
+        "skills": "Lãnh đạo thiết kế, quản trị bộ phận, phát triển khách hàng, kiểm soát chất lượng và định hướng sáng tạo.",
+        "discipline": "Áp lực rất cao về chất lượng thiết kế, thương hiệu công ty, hiệu quả dự án và năng lực đội ngũ."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-thiet-ke-canh-quan",
+      "title": "Chuyên viên thiết kế cảnh quan",
+      "short": "Hỗ trợ thiết kế mặt bằng, phối cảnh, cây xanh, vật liệu và hồ sơ bản vẽ cảnh quan.",
+      "subtitle": "Phù hợp người mới vào nghề, có gu thẩm mỹ và thích không gian xanh.",
+      "role": "Tham gia phát triển ý tưởng, vẽ bản vẽ, dựng phối cảnh và hoàn thiện hồ sơ thiết kế cảnh quan theo phân công.",
+      "responsibilities": [
+        "Đảm bảo bản vẽ được triển khai đúng định hướng thiết kế.",
+        "Hỗ trợ tìm kiếm cây xanh, vật liệu và hình ảnh tham khảo.",
+        "Phối hợp với nhóm thiết kế để hoàn thiện hồ sơ đúng tiến độ."
+      ],
+      "tasks": [
+        "Vẽ mặt bằng, mặt cắt, chi tiết cảnh quan.",
+        "Dựng mô hình và phối cảnh minh họa.",
+        "Tìm kiếm mẫu cây, vật liệu lát, đèn, ghế, chậu cây và yếu tố ngoài trời.",
+        "Cập nhật bản vẽ theo phản hồi của chủ trì."
+      ],
+      "skills": [
+        "AutoCAD",
+        "SketchUp",
+        "Photoshop",
+        "Tư duy thẩm mỹ"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành kiến trúc cảnh quan, kiến trúc, quy hoạch, thiết kế đô thị, nội thất hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có hồ sơ năng lực tốt, biết phần mềm thiết kế và có hiểu biết về cây xanh, không gian ngoài trời."
+      ],
+      "day": [
+        "Sáng rà soát việc cần làm, bản vẽ cần chỉnh và tài liệu tham khảo.",
+        "Trong ngày vẽ mặt bằng, dựng mô hình, làm phối cảnh hoặc chỉnh hồ sơ.",
+        "Cuối ngày gửi file cho chủ trì kiểm tra và cập nhật phản hồi."
+      ],
+      "next": "Muốn lên kiến trúc sư cảnh quan chính cần hiểu sâu hơn về cây xanh, vật liệu, kỹ thuật thi công, tỷ lệ không gian và cách trình bày phương án."
+    },
+    {
+      "key": "kien-truc-su-canh-quan",
+      "title": "Kiến trúc sư cảnh quan",
+      "short": "Phát triển ý tưởng, thiết kế không gian ngoài trời, cây xanh, vật liệu, ánh sáng và trải nghiệm cảnh quan.",
+      "subtitle": "Vị trí trung tâm trong các công ty thiết kế cảnh quan và kiến trúc.",
+      "role": "Thiết kế và kiểm soát phương án cảnh quan từ ý tưởng đến hồ sơ, đảm bảo không gian đẹp, khả thi và phù hợp với nhu cầu dự án.",
+      "responsibilities": [
+        "Đảm bảo phương án cảnh quan có công năng, thẩm mỹ và tính khả thi.",
+        "Phối hợp với kiến trúc, quy hoạch, nội thất, kết cấu và cơ điện.",
+        "Kiểm soát chất lượng bản vẽ và thông tin thiết kế."
+      ],
+      "tasks": [
+        "Phát triển mặt bằng cảnh quan.",
+        "Lựa chọn cây xanh, vật liệu, ánh sáng và tiện ích ngoài trời.",
+        "Chuẩn bị bản trình bày phương án.",
+        "Rà soát bản vẽ triển khai và phối hợp bộ môn."
+      ],
+      "skills": [
+        "Thiết kế không gian",
+        "Kiến thức cây xanh",
+        "Trình bày ý tưởng",
+        "Phối hợp thiết kế"
+      ],
+      "degree": [
+        "Đại học kiến trúc cảnh quan, kiến trúc, quy hoạch hoặc thiết kế đô thị là lợi thế lớn.",
+        "Cần hồ sơ năng lực thể hiện tư duy không gian, thẩm mỹ và khả năng triển khai."
+      ],
+      "day": [
+        "Sáng họp nhóm hoặc rà soát phản hồi thiết kế.",
+        "Trong ngày phát triển phương án, kiểm tra bản vẽ và phối hợp bộ môn.",
+        "Cuối ngày cập nhật tiến độ, gửi phương án hoặc chuẩn bị nội dung trình bày."
+      ],
+      "next": "Có thể phát triển lên kiến trúc sư cảnh quan chính, chủ trì cảnh quan hoặc chuyển ngang sang kiến trúc, quy hoạch đô thị."
+    },
+    {
+      "key": "chu-tri-canh-quan",
+      "title": "Chủ trì cảnh quan",
+      "short": "Chịu trách nhiệm chính về định hướng thiết kế, chất lượng hồ sơ, phối hợp bộ môn và trình bày phương án cảnh quan.",
+      "subtitle": "Vai trò dành cho người có kinh nghiệm thiết kế, quản lý và làm việc với khách hàng.",
+      "role": "Dẫn dắt phương án cảnh quan của dự án, kiểm soát ý tưởng, hồ sơ, tiến độ, phối hợp và phản hồi từ chủ đầu tư.",
+      "responsibilities": [
+        "Đảm bảo định hướng thiết kế cảnh quan phù hợp với mục tiêu dự án.",
+        "Kiểm soát chất lượng hồ sơ và khả năng thi công.",
+        "Làm việc với khách hàng, chủ đầu tư và các bộ môn liên quan."
+      ],
+      "tasks": [
+        "Định hướng ý tưởng thiết kế cảnh quan.",
+        "Kiểm tra mặt bằng, phối cảnh, danh mục cây và vật liệu.",
+        "Chủ trì họp thiết kế với các bên liên quan.",
+        "Rà soát hồ sơ trước khi phát hành."
+      ],
+      "skills": [
+        "Chủ trì thiết kế",
+        "Quản lý hồ sơ",
+        "Giao tiếp khách hàng",
+        "Kiểm soát kỹ thuật cảnh quan"
+      ],
+      "degree": [
+        "Đại học kiến trúc cảnh quan, kiến trúc, quy hoạch hoặc ngành thiết kế liên quan.",
+        "Cần kinh nghiệm thực tế qua nhiều dự án và hồ sơ năng lực đủ mạnh."
+      ],
+      "day": [
+        "Sáng kiểm tra tiến độ nhóm và phản hồi từ khách hàng hoặc bộ môn.",
+        "Trong ngày rà soát phương án, họp phối hợp, chỉnh định hướng và kiểm tra hồ sơ.",
+        "Cuối ngày chốt đầu việc, phân công nhóm và chuẩn bị nội dung cho lần trình bày tiếp theo."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm cảnh quan, trưởng bộ phận cảnh quan hoặc mở studio thiết kế riêng."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tư duy không gian",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế mặt bằng cảnh quan",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Kiến thức cây xanh và vật liệu",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Phần mềm thiết kế",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Trình bày và bảo vệ phương án",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "AutoCAD",
+          "url": ""
+        },
+        {
+          "text": "SketchUp",
+          "url": ""
+        },
+        {
+          "text": "Photoshop",
+          "url": ""
+        },
+        {
+          "text": "Lumion",
+          "url": ""
+        },
+        {
+          "text": "Enscape",
+          "url": ""
+        },
+        {
+          "text": "Revit",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ hành nghề kiến trúc",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ thiết kế quy hoạch",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ công trình xanh",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý dự án thiết kế",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Kiến thức thực vật cảnh quan",
+          "url": ""
+        },
+        {
+          "text": "Thiết kế công trình xanh",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh chuyên ngành thiết kế",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo hình ảnh ý tưởng cảnh quan",
+      "Cao",
+      "AI có thể hỗ trợ tạo hình ảnh tham khảo, phong cách thiết kế, bảng cảm hứng và ý tưởng sơ bộ rất nhanh."
+    ],
+    [
+      "Dựng phương án phối cảnh cơ bản",
+      "Trung bình – cao",
+      "AI và phần mềm diễn họa có thể hỗ trợ hình ảnh, nhưng vẫn cần người kiểm soát tỷ lệ, công năng, cây xanh, vật liệu và tính khả thi."
+    ],
+    [
+      "Triển khai hồ sơ kỹ thuật",
+      "Trung bình",
+      "Phần mềm và công cụ tự động có thể hỗ trợ bản vẽ, nhưng hồ sơ cảnh quan vẫn cần người hiểu kỹ thuật, thi công và tiêu chuẩn dự án."
+    ],
+    [
+      "Chủ trì thiết kế và làm việc với khách hàng",
+      "Thấp",
+      "Việc định hướng thiết kế, thương lượng, xử lý phản hồi và chịu trách nhiệm phương án vẫn cần năng lực con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để tìm ý tưởng, tạo bảng cảm hứng và thử nhanh nhiều phong cách thiết kế.",
+      "Không phụ thuộc vào hình ảnh đẹp; cần hiểu công năng, cây xanh, vật liệu, khí hậu và kỹ thuật thi công.",
+      "Nâng cấp năng lực triển khai hồ sơ, phối hợp bộ môn và kiểm soát tính khả thi của thiết kế.",
+      "Phát triển gu thẩm mỹ riêng, tư duy không gian và khả năng kể câu chuyện thiết kế.",
+      "Học thêm công trình xanh, thiết kế bền vững, thoát nước cảnh quan và giải pháp thích ứng khí hậu."
+    ]
+  },
+  "forecast": [
+    [
+      "AI làm tăng tốc giai đoạn ý tưởng",
+      "Việc tạo hình ảnh tham khảo, phối cảnh sơ bộ và phong cách thiết kế sẽ nhanh hơn, khiến yêu cầu về gu thẩm mỹ và khả năng chọn lọc càng cao."
+    ],
+    [
+      "Thiết kế bền vững ngày càng quan trọng",
+      "Dự án đô thị, khu nghỉ dưỡng và không gian công cộng sẽ cần nhiều hơn các giải pháp cây xanh, bóng mát, thoát nước, vật liệu bền vững và thích ứng khí hậu."
+    ],
+    [
+      "Người chỉ biết diễn họa sẽ dễ bị cạnh tranh",
+      "Nhân sự biết thiết kế thật, hiểu cây, kỹ thuật, thi công, chi phí và vận hành cảnh quan sẽ có giá trị cao hơn người chỉ làm hình ảnh đẹp."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kiến trúc sư",
+      "url": "/nghe-nghiep/kien-truc-su",
+      "desc": "Phù hợp người muốn mở rộng từ không gian ngoài trời sang thiết kế công trình, mặt bằng, hình khối và trải nghiệm kiến trúc."
+    },
+    {
+      "title": "Quy hoạch đô thị",
+      "url": "/nghe-nghiep/quy-hoach-do-thi",
+      "desc": "Phù hợp người có tư duy không gian lớn, quan tâm đến đô thị, hạ tầng xanh, công viên, quảng trường và cấu trúc phát triển vùng."
+    },
+    {
+      "title": "Thiết kế nội thất",
+      "url": "/nghe-nghiep/thiet-ke-noi-that",
+      "desc": "Phù hợp người muốn chuyển sang không gian bên trong, vật liệu, ánh sáng, trải nghiệm người dùng và phong cách sống."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Cao",
+      "Nhu cầu đến từ khu đô thị, biệt thự, căn hộ, văn phòng, trường học, bệnh viện, công viên, resort và dự án cải tạo không gian xanh."
+    ],
+    [
+      "Hà Nội",
+      "Cao",
+      "Tập trung nhiều công ty kiến trúc, quy hoạch, chủ đầu tư, dự án đô thị, công viên, khu dân cư và công trình công cộng."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có nhu cầu ở mảng nghỉ dưỡng, khách sạn, biệt thự, đô thị ven biển và không gian công cộng."
+    ],
+    [
+      "Khánh Hòa",
+      "Trung bình – cao",
+      "Phù hợp với dự án resort, khách sạn, du lịch, biệt thự nghỉ dưỡng và cảnh quan ven biển."
+    ],
+    [
+      "Lâm Đồng",
+      "Trung bình",
+      "Có tiềm năng ở mảng nghỉ dưỡng, biệt thự vườn, cảnh quan đồi núi, du lịch sinh thái và không gian xanh."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh khi gần hạn trình bày phương án, nộp hồ sơ hoặc điều chỉnh theo phản hồi của chủ đầu tư.",
+        "Thiết kế cảnh quan thường phải phối hợp nhiều bộ môn nên dễ bị ảnh hưởng bởi thay đổi kiến trúc, quy hoạch, giao thông, cơ điện hoặc ngân sách.",
+        "Công việc đòi hỏi cân bằng giữa thẩm mỹ, công năng, cây xanh, kỹ thuật, chi phí và khả năng bảo trì."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Giai đoạn bình thường có thể cân bằng tốt hơn thi công hiện trường.",
+        "Giai đoạn chạy phương án, đấu thầu thiết kế hoặc nộp hồ sơ có thể phải làm thêm giờ nhiều.",
+        "Khi lên vai trò chủ trì hoặc trưởng nhóm, áp lực họp hành, phản hồi khách hàng và quản lý nhân sự tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau vai gáy và đau lưng.",
+        "Làm việc sáng tạo dưới deadline có thể gây căng thẳng tinh thần.",
+        "Khảo sát công trường, vườn ươm hoặc dự án ngoài trời có thể chịu ảnh hưởng bởi nắng nóng, mưa và di chuyển."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Cảnh quan không chỉ là trồng cây và làm đẹp mặt bằng.",
+        "Thiết kế đẹp nhưng khó thi công, khó bảo trì hoặc sai điều kiện khí hậu sẽ gây nhiều vấn đề về sau.",
+        "Người hiểu cây xanh, vật liệu, thoát nước, chi phí và vận hành thường đi xa hơn người chỉ mạnh diễn họa."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung làm phối cảnh đẹp mà không hiểu công năng và kỹ thuật thi công.",
+    "Không học cây xanh, đặc tính sinh trưởng, khí hậu và bảo trì cảnh quan.",
+    "Thiết kế thiếu kiểm soát về vật liệu, thoát nước, ánh sáng và khả năng sử dụng thực tế.",
+    "Không biết phối hợp với kiến trúc, quy hoạch, cơ điện, kết cấu và thi công.",
+    "Không xây dựng hồ sơ năng lực cá nhân đủ tốt để thể hiện tư duy thiết kế."
+  ],
+  "faq": [
+    [
+      "Thiết kế cảnh quan có dễ xin việc không?",
+      "Có cơ hội, nhưng không rộng bằng kiến trúc hoặc nội thất. Vị trí tốt thường tập trung ở công ty kiến trúc, cảnh quan, quy hoạch, chủ đầu tư, công ty bất động sản, resort và đơn vị thiết kế cao cấp."
+    ],
+    [
+      "Thiết kế cảnh quan khác kiến trúc sư như thế nào?",
+      "Kiến trúc sư tập trung nhiều vào công trình và không gian xây dựng. Thiết kế cảnh quan tập trung vào không gian ngoài trời, cây xanh, mặt nước, địa hình, vật liệu, lối đi, quảng trường, sân vườn và trải nghiệm môi trường."
+    ],
+    [
+      "Người học kiến trúc có chuyển sang cảnh quan được không?",
+      "Có. Người học kiến trúc có nền tảng tốt về không gian, tỷ lệ và bản vẽ. Tuy nhiên cần học thêm cây xanh, vật liệu ngoài trời, khí hậu, thoát nước, bảo trì và kỹ thuật cảnh quan."
+    ],
+    [
+      "AI có làm nghề thiết kế cảnh quan mất việc không?",
+      "AI sẽ ảnh hưởng mạnh đến phần tạo ý tưởng hình ảnh và phối cảnh nhanh. Nhưng thiết kế thực tế, chọn cây, xử lý kỹ thuật, phối hợp bộ môn, làm việc với khách hàng và chịu trách nhiệm hồ sơ vẫn cần con người."
+    ],
+    [
+      "Muốn theo nghề thiết kế cảnh quan nên học phần mềm gì?",
+      "Nên học AutoCAD, SketchUp, Photoshop, Lumion hoặc Enscape. Nếu muốn làm trong môi trường chuyên nghiệp hơn, nên học thêm Revit, quy trình phối hợp hồ sơ và công cụ hỗ trợ thiết kế bằng AI."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kiến trúc TP.HCM",
+      "strength": "Phù hợp người muốn theo kiến trúc cảnh quan, kiến trúc, quy hoạch, nội thất và thiết kế không gian.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kiến trúc Hà Nội",
+      "strength": "Có nền tảng mạnh về kiến trúc, quy hoạch, cảnh quan và thiết kế đô thị.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Lâm nghiệp",
+      "strength": "Phù hợp với hướng cảnh quan, cây xanh, lâm viên, môi trường và không gian sinh thái.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Xây dựng Hà Nội",
+      "strength": "Có nền tảng tốt về xây dựng, quy hoạch, hạ tầng và phối hợp kỹ thuật trong dự án.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Thiết kế cảnh quan là nghề kết hợp giữa thẩm mỹ, không gian, cây xanh, kỹ thuật và trải nghiệm sống. Nghề này phù hợp với người yêu thiên nhiên, có gu thiết kế và muốn tạo ra các không gian ngoài trời có giá trị sử dụng lâu dài. Để phát triển bền vững, người làm cảnh quan cần vượt khỏi việc diễn họa đẹp, nâng cấp năng lực thiết kế thực tế, hiểu cây xanh, vật liệu, khí hậu, thi công, chi phí, bảo trì và phối hợp đa bộ môn."
+}

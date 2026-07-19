@@ -1,0 +1,680 @@
+{
+  "context": {
+    "field": "Cơ khí – Chế tạo – Sản xuất công nghiệp",
+    "fieldUrl": "/linh-vuc/co-khi-che-tao-san-xuat-cong-nghiep",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Thiết kế cơ khí",
+  "lead": "Thiết kế cơ khí là nghề phù hợp với người có tư duy kỹ thuật, khả năng hình dung không gian tốt, thích biến yêu cầu sản phẩm hoặc dây chuyền thành bản vẽ, mô hình 3D, cụm chi tiết và hồ sơ chế tạo có thể đưa vào sản xuất. Đây là nghề giữ vai trò cầu nối giữa ý tưởng kỹ thuật, tính toán, vật liệu, gia công, lắp ráp, vận hành và chi phí sản xuất. Để đi xa, người làm thiết kế cơ khí cần vượt khỏi việc vẽ CAD đơn thuần, phát triển năng lực thiết kế theo công năng, tiêu chuẩn, dung sai, công nghệ chế tạo, tối ưu chi phí, phối hợp sản xuất và chịu trách nhiệm kỹ thuật cho sản phẩm hoặc hệ thống cơ khí.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Tư duy không gian tốt",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận với chi tiết kỹ thuật",
+        "ci-good"
+      ],
+      [
+        "Thích bản vẽ và mô hình 3D",
+        "ci-good"
+      ],
+      [
+        "Áp lực sửa thiết kế nhiều lần",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người chỉ thích thao tác nhanh, ít kiểm tra",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Tính chính xác",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu nguyên lý cơ khí, vật liệu, dung sai, lắp ghép, truyền động và công nghệ gia công.",
+      "Sử dụng tốt phần mềm CAD 2D/3D, biết tạo bản vẽ chế tạo, bản vẽ lắp và hồ sơ kỹ thuật rõ ràng.",
+      "Có khả năng thiết kế dựa trên khả năng sản xuất thực tế, chi phí, bảo trì, an toàn và tuổi thọ sản phẩm.",
+      "Biết phối hợp với chế tạo, gia công, lắp ráp, mua hàng, bảo trì và khách hàng để hoàn thiện thiết kế."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Thiết kế cơ khí"
+    ],
+    [
+      "Tên quốc tế",
+      "Mechanical Design Engineer"
+    ],
+    [
+      "Lĩnh vực",
+      "Cơ khí – chế tạo – sản xuất công nghiệp"
+    ],
+    [
+      "Nhóm tính chất",
+      "Thiết kế kỹ thuật, CAD, mô hình 3D, bản vẽ chế tạo, tối ưu sản phẩm"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–42"
+    ],
+    [
+      "Môi trường",
+      "Phòng thiết kế, nhà máy, xưởng chế tạo, công ty khuôn mẫu, R&D, doanh nghiệp sản xuất"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/phần mềm",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kỹ sư chế tạo, kỹ sư sản xuất, kỹ sư bảo trì, kỹ thuật viên gia công, nhà cung cấp vật liệu, nhà cung cấp linh kiện, khách hàng kỹ thuật, bộ phận R&D, QAQC"
+    ]
+  ],
+  "path": [
+    {
+      "key": "ky-su-thiet-ke-co-khi",
+      "title": "Kỹ sư thiết kế cơ khí",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề thiết kế cơ khí, thường thực hiện bản vẽ 2D, mô hình 3D, bóc tách chi tiết, cập nhật hồ sơ kỹ thuật và hỗ trợ thiết kế theo hướng dẫn của kỹ sư cấp cao.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học cách thiết kế để sản xuất được, không chỉ vẽ đẹp trên phần mềm. Cần hiểu dung sai, vật liệu, phương pháp gia công và cách bản vẽ được xưởng sử dụng.",
+      "tasks": [
+        "Dựng mô hình 3D chi tiết và cụm cơ khí",
+        "Triển khai bản vẽ chế tạo 2D và bản vẽ lắp",
+        "Cập nhật danh mục vật tư, linh kiện và hồ sơ kỹ thuật",
+        "Hỗ trợ kiểm tra mẫu, đo đạc và sửa thiết kế theo phản hồi sản xuất"
+      ],
+      "skills": [
+        "CAD 2D/3D",
+        "Đọc và lập bản vẽ kỹ thuật",
+        "Dung sai và lắp ghép",
+        "Hiểu gia công cơ khí cơ bản"
+      ],
+      "next": [
+        "Nắm chắc tiêu chuẩn bản vẽ và ký hiệu kỹ thuật",
+        "Hiểu quy trình gia công phổ biến như tiện, phay, hàn, cắt, chấn, đột, CNC",
+        "Biết chọn vật liệu và linh kiện cơ bản theo yêu cầu sử dụng",
+        "Rèn thói quen kiểm tra lỗi bản vẽ trước khi phát hành"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Đọc hiểu bản vẽ, catalog linh kiện, tiêu chuẩn kỹ thuật và email công việc bằng tiếng Anh là lợi thế lớn.",
+        "skills": "SolidWorks, AutoCAD, Inventor hoặc Creo; Excel; hiểu dung sai, vật liệu, quy trình gia công và tiêu chuẩn bản vẽ.",
+        "discipline": "Yêu cầu cao về quản lý phiên bản thiết kế, tuân thủ quy trình phê duyệt, lưu hồ sơ và phản hồi đúng hạn."
+      }
+    },
+    {
+      "key": "ky-su-thiet-ke-cap-cao",
+      "title": "Kỹ sư thiết kế cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách thiết kế các cụm cơ khí phức tạp hơn, kiểm tra bản vẽ, tối ưu kết cấu, lựa chọn vật liệu, tính toán sơ bộ và phối hợp với sản xuất để đưa thiết kế vào chế tạo.",
+      "insight": "Đây là bước chuyển từ người triển khai bản vẽ sang người chịu trách nhiệm chất lượng thiết kế. Người làm tốt cần biết vì sao thiết kế như vậy, có sản xuất được không, chi phí thế nào và rủi ro vận hành ở đâu.",
+      "tasks": [
+        "Thiết kế cụm máy, đồ gá, khuôn, cơ cấu truyền động hoặc chi tiết chức năng",
+        "Tính toán tải trọng, độ bền, chuyển động và lựa chọn linh kiện phù hợp",
+        "Kiểm tra bản vẽ của kỹ sư trẻ và hướng dẫn sửa lỗi kỹ thuật",
+        "Phối hợp với gia công, lắp ráp và QAQC để xử lý sai lệch thiết kế"
+      ],
+      "skills": [
+        "Thiết kế cụm cơ khí",
+        "Tính toán kỹ thuật",
+        "Lựa chọn vật liệu và linh kiện",
+        "Thiết kế theo khả năng chế tạo"
+      ],
+      "next": [
+        "Có khả năng tự chủ một module thiết kế hoặc nhóm sản phẩm",
+        "Hiểu sâu hơn về tiêu chuẩn, an toàn, bảo trì và tuổi thọ thiết bị",
+        "Biết phân tích lỗi thiết kế từ phản hồi chế tạo và vận hành",
+        "Rèn kỹ năng trình bày phương án thiết kế với cấp trên và khách hàng kỹ thuật"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, tiêu chuẩn, catalog và trao đổi công việc bằng tiếng Anh ở mức khá.",
+        "skills": "CAD 3D nâng cao, GD&T, phân tích kết cấu cơ bản, lựa chọn linh kiện tiêu chuẩn, hiểu quy trình thay đổi kỹ thuật.",
+        "discipline": "Yêu cầu chặt chẽ về kiểm soát thay đổi thiết kế, truy xuất hồ sơ, tiêu chuẩn chất lượng và phối hợp liên phòng ban."
+      }
+    },
+    {
+      "key": "chu-tri-thiet-ke-co-khi",
+      "title": "Chủ trì thiết kế cơ khí",
+      "income": "32–55 triệu/tháng",
+      "desc": "Chịu trách nhiệm chính cho phương án thiết kế của một sản phẩm, cụm máy, dây chuyền hoặc dự án cơ khí; kiểm soát yêu cầu kỹ thuật, giải pháp, bản vẽ, rủi ro và khả năng chế tạo.",
+      "insight": "Chủ trì thiết kế là người quyết định logic kỹ thuật của phương án. Không chỉ biết vẽ và tính toán, vị trí này phải cân bằng công năng, chi phí, tiến độ, độ tin cậy và năng lực sản xuất thực tế.",
+      "tasks": [
+        "Phân tích yêu cầu kỹ thuật và đề xuất phương án thiết kế tổng thể",
+        "Chia module thiết kế, phân công kỹ sư và kiểm tra đầu ra kỹ thuật",
+        "Rà soát bản vẽ, mô hình 3D, BOM và hồ sơ phát hành sản xuất",
+        "Xử lý lỗi thiết kế, thay đổi kỹ thuật và phản hồi từ chế tạo hoặc khách hàng"
+      ],
+      "skills": [
+        "Chủ trì phương án kỹ thuật",
+        "Rà soát thiết kế",
+        "Quản lý thay đổi kỹ thuật",
+        "Phối hợp sản xuất và chế tạo"
+      ],
+      "next": [
+        "Xây dựng tiêu chuẩn thiết kế nội bộ cho nhóm hoặc dòng sản phẩm",
+        "Nâng cao năng lực đánh giá rủi ro kỹ thuật và chi phí vòng đời sản phẩm",
+        "Rèn kỹ năng hướng dẫn kỹ sư trẻ và phản biện kỹ thuật",
+        "Phát triển khả năng làm việc trực tiếp với khách hàng, nhà cung cấp và ban quản lý dự án"
+      ],
+      "fdi": {
+        "salary": "50–85 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp kỹ thuật, giải thích phương án, đọc tiêu chuẩn và trao đổi với chuyên gia nước ngoài.",
+        "skills": "Thiết kế hệ thống cơ khí, DFM/DFA, GD&T, quản lý BOM, ECN/ECR, tiêu chuẩn quốc tế và phối hợp đa bộ phận.",
+        "discipline": "Áp lực cao về chất lượng bản vẽ, kiểm soát rủi ro, thời hạn phát hành thiết kế và trách nhiệm kỹ thuật khi sản xuất hàng loạt."
+      }
+    },
+    {
+      "key": "truong-nhom-thiet-ke-co-khi",
+      "title": "Trưởng nhóm thiết kế cơ khí",
+      "income": "45–75 triệu/tháng",
+      "desc": "Quản lý nhóm kỹ sư thiết kế, phân công công việc, kiểm soát tiến độ thiết kế, chuẩn hóa bản vẽ, đào tạo nhân sự và phối hợp với các bộ phận sản xuất, mua hàng, QAQC, dự án hoặc R&D.",
+      "insight": "Đây là giai đoạn chuyển từ giỏi thiết kế cá nhân sang quản lý năng lực thiết kế của cả nhóm. Người ở vị trí này cần tạo quy trình, chuẩn hóa chất lượng và giúp nhóm giảm lỗi lặp lại.",
+      "tasks": [
+        "Lập kế hoạch thiết kế và phân bổ nguồn lực trong nhóm",
+        "Kiểm tra bản vẽ, mô hình, BOM và hồ sơ kỹ thuật trước khi phát hành",
+        "Đào tạo kỹ sư thiết kế trẻ về tiêu chuẩn, phần mềm và tư duy thiết kế",
+        "Làm việc với sản xuất, mua hàng, QAQC và khách hàng để xử lý vấn đề kỹ thuật"
+      ],
+      "skills": [
+        "Quản lý nhóm thiết kế",
+        "Kiểm soát chất lượng bản vẽ",
+        "Chuẩn hóa quy trình thiết kế",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Thiết lập thư viện tiêu chuẩn, mẫu bản vẽ, checklist và quy trình review thiết kế",
+        "Hiểu sâu mối liên hệ giữa thiết kế, chi phí, chất lượng, tiến độ và năng lực nhà máy",
+        "Rèn kỹ năng quản lý hiệu suất, đào tạo và đánh giá kỹ sư",
+        "Phát triển tư duy quản lý phòng ban và chiến lược kỹ thuật sản phẩm"
+      ],
+      "fdi": {
+        "salary": "70–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để quản lý họp kỹ thuật, báo cáo tiến độ, review thiết kế và phối hợp với đội quốc tế.",
+        "skills": "Quản lý nhóm kỹ thuật, PLM/PDM, quy trình thiết kế, quản lý thay đổi, chuẩn hóa bản vẽ và cải tiến năng suất thiết kế.",
+        "discipline": "Yêu cầu cao về tiến độ, minh bạch hồ sơ, tuân thủ tiêu chuẩn tập đoàn và năng lực quản lý lỗi thiết kế."
+      }
+    },
+    {
+      "key": "truong-phong-thiet-ke-co-khi",
+      "title": "Trưởng phòng thiết kế cơ khí",
+      "income": "70–150+ triệu/tháng",
+      "desc": "Cấp quản lý cao của bộ phận thiết kế cơ khí, chịu trách nhiệm chiến lược thiết kế, năng lực đội ngũ, tiêu chuẩn kỹ thuật, chất lượng hồ sơ, ngân sách thiết kế và hiệu quả phối hợp với sản xuất hoặc R&D.",
+      "insight": "Ở cấp trưởng phòng, năng lực thiết kế cá nhân chỉ là nền tảng. Điều quan trọng hơn là xây dựng hệ thống thiết kế ổn định, giảm phụ thuộc vào cá nhân, kiểm soát rủi ro kỹ thuật và tạo lợi thế cạnh tranh cho sản phẩm hoặc nhà máy.",
+      "tasks": [
+        "Xây dựng tiêu chuẩn thiết kế, quy trình review và hệ thống quản lý hồ sơ kỹ thuật",
+        "Quản lý nhân sự, ngân sách, năng lực phần mềm và hiệu suất của phòng thiết kế",
+        "Phê duyệt phương án thiết kế quan trọng và xử lý rủi ro kỹ thuật cấp cao",
+        "Phối hợp với ban giám đốc, R&D, sản xuất, mua hàng, QAQC và khách hàng chiến lược"
+      ],
+      "skills": [
+        "Quản trị phòng thiết kế",
+        "Chiến lược kỹ thuật sản phẩm",
+        "Quản lý rủi ro thiết kế",
+        "Phát triển đội ngũ kỹ sư"
+      ],
+      "next": [
+        "Mở rộng vai trò sang giám đốc kỹ thuật hoặc giám đốc R&D",
+        "Xây dựng năng lực thiết kế sản phẩm, thiết kế máy hoặc thiết kế khuôn ở cấp hệ thống",
+        "Chuẩn hóa dữ liệu kỹ thuật để phục vụ sản xuất, bảo trì, cải tiến và chuyển giao công nghệ",
+        "Tham gia quyết định công nghệ, đầu tư phần mềm, tự động hóa thiết kế và chiến lược sản phẩm dài hạn"
+      ],
+      "fdi": {
+        "salary": "120–220+ triệu/tháng tùy quy mô nhà máy và mức độ quốc tế hóa",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với lãnh đạo, khách hàng, chuyên gia quốc tế và báo cáo chiến lược kỹ thuật.",
+        "skills": "Quản trị kỹ thuật, phát triển sản phẩm, quản lý thiết kế đa dự án, PLM/PDM, tiêu chuẩn quốc tế, quản lý đội ngũ và ngân sách.",
+        "discipline": "Áp lực rất cao về chất lượng thiết kế, năng lực cạnh tranh sản phẩm, tiến độ dự án, quản trị nhân sự và trách nhiệm kỹ thuật."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-thiet-ke-may",
+      "title": "Kỹ sư thiết kế máy",
+      "short": "Thiết kế máy, cụm máy, cơ cấu truyền động, đồ gá hoặc thiết bị phục vụ sản xuất và tự động hóa.",
+      "subtitle": "Vị trí phổ biến cho người muốn thiết kế sản phẩm cơ khí có tính ứng dụng trực tiếp trong nhà máy.",
+      "role": "Chuyển yêu cầu công năng thành phương án cơ khí, mô hình 3D, bản vẽ chế tạo, bản vẽ lắp, danh mục vật tư và tài liệu kỹ thuật để chế tạo, lắp ráp và vận hành máy.",
+      "responsibilities": [
+        "Đảm bảo thiết kế đáp ứng yêu cầu công năng, an toàn, độ bền và khả năng chế tạo.",
+        "Phối hợp với gia công, lắp ráp, điện – tự động hóa và vận hành để hoàn thiện thiết bị.",
+        "Cập nhật hồ sơ kỹ thuật, xử lý lỗi thiết kế và cải tiến máy sau thử nghiệm hoặc vận hành."
+      ],
+      "tasks": [
+        "Khảo sát yêu cầu kỹ thuật và đề xuất phương án thiết kế máy.",
+        "Dựng mô hình 3D, bản vẽ lắp, bản vẽ chi tiết và BOM.",
+        "Tính toán cơ cấu, lựa chọn motor, truyền động, bạc đạn, xy lanh, ray trượt và linh kiện tiêu chuẩn.",
+        "Theo dõi chế tạo, lắp ráp, chạy thử và sửa đổi thiết kế khi cần."
+      ],
+      "skills": [
+        "Thiết kế máy",
+        "CAD 3D",
+        "Tính toán cơ cấu",
+        "Lựa chọn linh kiện tiêu chuẩn"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành cơ khí, chế tạo máy, cơ điện tử, kỹ thuật cơ khí hoặc ngành liên quan.",
+        "Nên có kinh nghiệm thực tập hoặc làm việc tại xưởng để hiểu cách bản vẽ được gia công và lắp ráp thực tế."
+      ],
+      "day": [
+        "Sáng rà soát yêu cầu kỹ thuật, bản vẽ đang mở và phản hồi từ xưởng hoặc khách hàng.",
+        "Trong ngày dựng mô hình, tính toán, kiểm tra va chạm, cập nhật bản vẽ và trao đổi với các bộ phận liên quan.",
+        "Cuối ngày kiểm tra lại hồ sơ, cập nhật tiến độ thiết kế và ghi nhận vấn đề cần xử lý."
+      ],
+      "next": "Muốn lên cấp cao cần thiết kế được cụm máy độc lập, hiểu gia công – lắp ráp, biết tính toán sơ bộ và giảm lỗi khi phát hành bản vẽ."
+    },
+    {
+      "key": "ky-su-thiet-ke-khuon-mau",
+      "title": "Kỹ sư thiết kế khuôn mẫu",
+      "short": "Thiết kế khuôn ép nhựa, khuôn dập, khuôn đúc hoặc đồ gá khuôn phục vụ sản xuất hàng loạt.",
+      "subtitle": "Vai trò yêu cầu độ chính xác cao, hiểu vật liệu, kết cấu khuôn, dòng chảy, co ngót và khả năng gia công.",
+      "role": "Thiết kế bộ khuôn từ yêu cầu sản phẩm, đảm bảo sản phẩm tạo ra đúng hình dạng, kích thước, độ bền, bề mặt và có thể sản xuất ổn định với chi phí hợp lý.",
+      "responsibilities": [
+        "Đảm bảo thiết kế khuôn đáp ứng yêu cầu sản phẩm và năng lực máy móc của nhà máy.",
+        "Kiểm soát kết cấu khuôn, dung sai, thoát khuôn, hệ thống làm mát, dẫn hướng, đẩy sản phẩm và tuổi thọ khuôn.",
+        "Phối hợp với CNC, EDM, lắp ráp khuôn, thử khuôn và sản xuất để xử lý lỗi."
+      ],
+      "tasks": [
+        "Phân tích sản phẩm, mặt phân khuôn, hướng thoát khuôn và rủi ro biến dạng.",
+        "Dựng thiết kế khuôn 3D, tách insert, lõi, lòng khuôn và các cụm tiêu chuẩn.",
+        "Xuất bản vẽ chế tạo, BOM và dữ liệu cho gia công CNC/EDM.",
+        "Theo dõi thử khuôn, phân tích lỗi sản phẩm và điều chỉnh thiết kế."
+      ],
+      "skills": [
+        "Thiết kế khuôn",
+        "Dung sai chính xác",
+        "Hiểu vật liệu và co ngót",
+        "Phối hợp gia công khuôn"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành cơ khí, chế tạo máy, khuôn mẫu, công nghệ vật liệu hoặc ngành liên quan.",
+        "Nên học thêm về công nghệ ép nhựa, dập, đúc, CNC, EDM và tiêu chuẩn linh kiện khuôn."
+      ],
+      "day": [
+        "Sáng kiểm tra yêu cầu sản phẩm, dữ liệu 3D, tiến độ khuôn và phản hồi từ thử khuôn.",
+        "Trong ngày thiết kế kết cấu khuôn, kiểm tra rủi ro kỹ thuật và trao đổi với gia công hoặc sản xuất.",
+        "Cuối ngày cập nhật bản vẽ, danh mục chi tiết và các điểm cần sửa sau thử khuôn."
+      ],
+      "next": "Có thể phát triển lên kỹ sư thiết kế khuôn cấp cao, chủ trì thiết kế khuôn hoặc trưởng nhóm thiết kế khuôn mẫu."
+    },
+    {
+      "key": "ky-su-cad-cam",
+      "title": "Kỹ sư CAD CAM",
+      "short": "Dựng mô hình, xử lý dữ liệu thiết kế, lập trình gia công và kết nối giữa thiết kế với CNC, khuôn mẫu hoặc chế tạo.",
+      "subtitle": "Vị trí phù hợp với người thích phần mềm kỹ thuật, gia công chính xác và tối ưu đường chạy dao.",
+      "role": "Chuẩn bị dữ liệu CAD, lập trình CAM, tạo quy trình gia công và phối hợp với vận hành CNC để sản xuất chi tiết đúng yêu cầu kỹ thuật.",
+      "responsibilities": [
+        "Đảm bảo dữ liệu thiết kế đủ sạch, đúng kích thước và phù hợp với phương pháp gia công.",
+        "Lập trình đường chạy dao an toàn, hiệu quả và giảm lỗi gia công.",
+        "Phối hợp với thiết kế, CNC, QAQC và xưởng để tối ưu thời gian, chất lượng và chi phí gia công."
+      ],
+      "tasks": [
+        "Nhận bản vẽ, mô hình 3D và phân tích phương án gia công.",
+        "Lập trình CAM, chọn dao, chế độ cắt, gá đặt và mô phỏng va chạm.",
+        "Xuất chương trình CNC, phiếu công nghệ và hướng dẫn gia công.",
+        "Theo dõi chạy thử, điều chỉnh chương trình và xử lý sai lệch kích thước."
+      ],
+      "skills": [
+        "CAD CAM",
+        "Lập trình CNC",
+        "Chọn dao và chế độ cắt",
+        "Mô phỏng gia công"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành cơ khí, chế tạo máy, cơ điện tử, CNC hoặc ngành liên quan.",
+        "Kinh nghiệm thực tế với máy CNC, dụng cụ cắt và vật liệu gia công là lợi thế rất lớn."
+      ],
+      "day": [
+        "Sáng nhận dữ liệu thiết kế, kiểm tra bản vẽ và xác định thứ tự ưu tiên gia công.",
+        "Trong ngày lập trình CAM, mô phỏng, trao đổi với vận hành CNC và chỉnh sửa theo phản hồi thực tế.",
+        "Cuối ngày lưu chương trình, cập nhật phiếu công nghệ và ghi nhận vấn đề cải tiến."
+      ],
+      "next": "Có thể phát triển lên kỹ sư CAM cấp cao, kỹ sư chế tạo, chủ trì công nghệ gia công hoặc trưởng nhóm CAD CAM."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Đọc và lập bản vẽ kỹ thuật",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "CAD 2D/3D",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Dung sai, lắp ghép và GD&T",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu công nghệ gia công và chế tạo",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Tư duy thiết kế theo công năng và chi phí",
+      "level": "86%",
+      "percent": "86%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "SolidWorks",
+          "url": ""
+        },
+        {
+          "text": "AutoCAD",
+          "url": ""
+        },
+        {
+          "text": "Autodesk Inventor",
+          "url": ""
+        },
+        {
+          "text": "Creo Parametric",
+          "url": ""
+        },
+        {
+          "text": "Siemens NX",
+          "url": ""
+        },
+        {
+          "text": "CATIA",
+          "url": ""
+        },
+        {
+          "text": "Mastercam",
+          "url": ""
+        },
+        {
+          "text": "Fusion 360",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ SolidWorks CSWA/CSWP",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ AutoCAD",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ CAD CAM/CNC",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ GD&T",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý dự án kỹ thuật",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh kỹ thuật cơ khí",
+          "url": ""
+        },
+        {
+          "text": "Hiểu DFM/DFA",
+          "url": ""
+        },
+        {
+          "text": "Hiểu PLM/PDM",
+          "url": ""
+        },
+        {
+          "text": "Kinh nghiệm xưởng gia công hoặc lắp ráp",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức tự động hóa và cơ điện tử",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Dựng ý tưởng và phác thảo phương án thiết kế",
+      "Trung bình",
+      "AI có thể hỗ trợ gợi ý phương án, tạo checklist, phân tích yêu cầu và đề xuất cấu trúc thiết kế ban đầu, nhưng kỹ sư vẫn phải kiểm chứng bằng tính toán, tiêu chuẩn và khả năng chế tạo."
+    ],
+    [
+      "Tạo bản vẽ, mô hình và biến thể thiết kế",
+      "Trung bình – cao",
+      "Các công cụ thiết kế sinh tạo và tự động hóa CAD có thể rút ngắn thời gian tạo biến thể, nhưng bản vẽ chế tạo cuối cùng vẫn cần người kiểm tra dung sai, vật liệu, lắp ghép và công nghệ gia công."
+    ],
+    [
+      "Kiểm tra lỗi thiết kế và va chạm",
+      "Trung bình",
+      "Phần mềm mô phỏng, kiểm tra va chạm và phân tích có thể phát hiện lỗi sớm, nhưng việc đánh giá nguyên nhân và quyết định sửa thiết kế vẫn cần chuyên môn cơ khí."
+    ],
+    [
+      "Chịu trách nhiệm kỹ thuật khi sản xuất hoặc vận hành",
+      "Thấp",
+      "AI không thay thế được trách nhiệm kỹ thuật, phê duyệt thiết kế, xử lý lỗi thực tế tại xưởng và cân nhắc rủi ro sản phẩm trong môi trường sản xuất."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Nâng cấp từ người vẽ CAD thành người thiết kế giải pháp có thể sản xuất, lắp ráp, bảo trì và tối ưu chi phí.",
+      "Học sử dụng các công cụ CAD nâng cao, mô phỏng, thiết kế sinh tạo, quản lý dữ liệu kỹ thuật và tự động hóa bản vẽ.",
+      "Hiểu sâu dung sai, GD&T, vật liệu, công nghệ gia công, DFM/DFA và quy trình thay đổi kỹ thuật.",
+      "Xây dựng thư viện thiết kế, checklist kiểm tra bản vẽ, template BOM và quy trình review để giảm lỗi lặp lại.",
+      "Phát triển tiếng Anh kỹ thuật để đọc tiêu chuẩn, catalog, tài liệu phần mềm và tham gia dự án FDI hoặc dự án quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "Thiết kế cơ khí sẽ gắn chặt hơn với tự động hóa và dữ liệu",
+      "Kỹ sư thiết kế không chỉ dựng mô hình 3D mà còn phải hiểu cảm biến, cơ cấu chấp hành, dữ liệu sản xuất, khả năng bảo trì và tích hợp với hệ thống nhà máy."
+    ],
+    [
+      "CAD CAM và mô phỏng sẽ trở thành năng lực nền",
+      "Doanh nghiệp ngày càng cần thiết kế nhanh, ít lỗi, dễ chế tạo và có thể kiểm chứng trước khi sản xuất; người chỉ biết vẽ 2D sẽ bị giới hạn cơ hội."
+    ],
+    [
+      "Người hiểu sản xuất thực tế sẽ có lợi thế lớn",
+      "Thiết kế tốt không chỉ đúng trên máy tính mà phải gia công được, lắp ráp được, chạy ổn định, dễ bảo trì và có chi phí phù hợp với sản xuất hàng loạt."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kỹ sư cơ khí",
+      "url": "/nghe-nghiep/ky-su-co-khi",
+      "desc": "Phù hợp người muốn mở rộng từ thiết kế sang vai trò cơ khí tổng quát hơn, bao gồm vận hành, cải tiến, bảo trì, chế tạo và quản lý kỹ thuật trong nhà máy."
+    },
+    {
+      "title": "Kỹ thuật chế tạo máy",
+      "url": "/nghe-nghiep/ky-thuat-che-tao-may",
+      "desc": "Gần với thiết kế cơ khí ở phần bản vẽ, dung sai, vật liệu, công nghệ gia công và chuyển đổi ý tưởng thiết kế thành sản phẩm chế tạo thực tế."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhiều doanh nghiệp sản xuất, cơ khí chính xác, thiết bị công nghiệp, tự động hóa, khuôn mẫu và nhà máy FDI cần kỹ sư thiết kế cơ khí."
+    ],
+    [
+      "Hà Nội",
+      "Cao",
+      "Có nhu cầu từ doanh nghiệp cơ khí, chế tạo máy, thiết bị công nghiệp, viện nghiên cứu, đơn vị R&D và nhà máy sản xuất."
+    ],
+    [
+      "Bình Dương mới",
+      "Rất cao",
+      "Tập trung nhiều khu công nghiệp, nhà máy FDI, cơ khí phụ trợ, sản xuất hàng loạt, tự động hóa và bảo trì thiết bị."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về sản xuất công nghiệp, cơ khí, khuôn mẫu, linh kiện, logistics và các dự án nhà máy quy mô lớn."
+    ],
+    [
+      "Hải Phòng",
+      "Cao",
+      "Nhu cầu từ sản xuất công nghiệp, cơ khí, ô tô, điện tử, cảng biển, nhà máy FDI và chuỗi cung ứng kỹ thuật."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực lớn nhất đến từ lỗi bản vẽ, thay đổi yêu cầu, tiến độ phát hành thiết kế và phản hồi từ xưởng hoặc khách hàng.",
+        "Thiết kế sai có thể gây tốn vật liệu, chậm gia công, lỗi lắp ráp, phải sửa khuôn hoặc ảnh hưởng cả dây chuyền sản xuất.",
+        "Kỹ sư thiết kế thường phải cân bằng giữa mong muốn kỹ thuật, chi phí, năng lực gia công, thời gian giao hàng và tiêu chuẩn chất lượng."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Công việc văn phòng kỹ thuật thường ổn định hơn công việc công trường, nhưng giai đoạn chạy dự án, thử mẫu hoặc sửa lỗi sản xuất có thể phải làm thêm giờ.",
+        "Doanh nghiệp có quy trình thiết kế tốt, thư viện tiêu chuẩn và kế hoạch rõ ràng thường giúp cân bằng tốt hơn.",
+        "Khi lên chủ trì hoặc trưởng nhóm, thời gian có thể linh hoạt hơn nhưng trách nhiệm giải quyết lỗi và họp kỹ thuật tăng lên."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu, tập trung cao và làm việc với chi tiết nhỏ có thể gây mỏi mắt, đau cổ vai gáy và căng thẳng tinh thần.",
+        "Khi phải xuống xưởng, kỹ sư cần chú ý an toàn máy móc, tiếng ồn, dầu mỡ, bụi kim loại và khu vực gia công.",
+        "Cần duy trì thói quen kiểm tra tư thế làm việc, nghỉ mắt, vận động và quản lý áp lực khi deadline thiết kế dồn dập."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Thiết kế cơ khí giỏi không phải là người dùng phần mềm nhanh nhất mà là người thiết kế ra thứ xưởng làm được và khách hàng dùng được.",
+        "Một bản vẽ thiếu dung sai, thiếu vật liệu, thiếu ghi chú hoặc sai lắp ghép có thể làm cả quy trình sản xuất bị chậm.",
+        "Muốn lên cao phải hiểu sản xuất, chi phí, quản lý thay đổi và cách đào tạo người khác, không chỉ giỏi dựng hình 3D."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung vẽ đẹp trên phần mềm nhưng không kiểm tra khả năng gia công, lắp ráp và bảo trì.",
+    "Không ghi dung sai, vật liệu, xử lý bề mặt, tiêu chuẩn linh kiện hoặc yêu cầu kỹ thuật rõ ràng trên bản vẽ.",
+    "Không kiểm tra va chạm, khe hở, hành trình, tải trọng và điều kiện vận hành trước khi phát hành thiết kế.",
+    "Thiếu trao đổi với xưởng, CNC, lắp ráp, mua hàng hoặc QAQC nên thiết kế khó sản xuất hoặc chi phí cao.",
+    "Không quản lý phiên bản bản vẽ, thay đổi kỹ thuật và hồ sơ phát hành khiến sản xuất dùng nhầm dữ liệu."
+  ],
+  "faq": [
+    [
+      "Thiết kế cơ khí có phải chỉ là vẽ CAD không?",
+      "Không. CAD chỉ là công cụ. Thiết kế cơ khí bao gồm phân tích yêu cầu, lựa chọn phương án, tính toán, chọn vật liệu, dung sai, lắp ghép, công nghệ gia công, kiểm tra rủi ro và tạo hồ sơ để sản xuất được."
+    ],
+    [
+      "Người mới học thiết kế cơ khí nên bắt đầu từ đâu?",
+      "Nên bắt đầu từ đọc bản vẽ kỹ thuật, AutoCAD hoặc SolidWorks, nguyên lý chi tiết máy, dung sai lắp ghép, vật liệu cơ khí và hiểu các phương pháp gia công phổ biến như tiện, phay, hàn, cắt, chấn, CNC."
+    ],
+    [
+      "Thiết kế cơ khí khác kỹ sư cơ khí như thế nào?",
+      "Kỹ sư cơ khí là khái niệm rộng, có thể làm thiết kế, bảo trì, chế tạo, sản xuất hoặc cải tiến. Thiết kế cơ khí là nhánh chuyên sâu vào tạo bản vẽ, mô hình, phương án kỹ thuật và hồ sơ chế tạo cho sản phẩm hoặc thiết bị cơ khí."
+    ],
+    [
+      "Thiết kế khuôn mẫu có khó hơn thiết kế máy không?",
+      "Hai hướng khó theo cách khác nhau. Thiết kế khuôn mẫu đòi hỏi độ chính xác, hiểu vật liệu, co ngót, kết cấu khuôn và gia công khuôn. Thiết kế máy đòi hỏi hiểu cơ cấu, truyền động, an toàn, vận hành và tích hợp nhiều cụm chức năng."
+    ],
+    [
+      "AI có thay thế kỹ sư thiết kế cơ khí không?",
+      "AI và phần mềm thiết kế sinh tạo có thể hỗ trợ tạo phương án, kiểm tra lỗi, tự động hóa bản vẽ và tối ưu mô hình, nhưng khó thay thế hoàn toàn kỹ sư chịu trách nhiệm về công năng, khả năng chế tạo, an toàn, chi phí và lỗi thực tế trong sản xuất."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về cơ khí, chế tạo máy, cơ điện tử, thiết kế kỹ thuật và nền tảng sản xuất công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng kỹ thuật mạnh, phù hợp với cơ khí, chế tạo, thiết kế máy, tự động hóa và sản xuất công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Phù hợp người muốn học cơ khí chế tạo máy, CAD CAM CNC, khuôn mẫu và kỹ thuật ứng dụng trong nhà máy.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp Hà Nội",
+      "strength": "Có thế mạnh về cơ khí, chế tạo máy, công nghệ kỹ thuật cơ khí, CAD CAM và sản xuất công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp TP.HCM",
+      "strength": "Phù hợp với người muốn theo cơ khí ứng dụng, thiết kế, chế tạo, vận hành và kỹ thuật nhà máy.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Thiết kế cơ khí là nghề có nhu cầu ổn định trong sản xuất công nghiệp, cơ khí chính xác, khuôn mẫu, thiết bị, tự động hóa và nhà máy FDI. Nghề này phù hợp với người cẩn thận, có tư duy không gian, thích giải quyết bài toán kỹ thuật và muốn tạo ra sản phẩm có thể chế tạo, lắp ráp, vận hành trong thực tế. Để đi xa, người làm thiết kế cơ khí cần nâng cấp từ kỹ năng vẽ CAD sang năng lực thiết kế theo công năng, dung sai, vật liệu, công nghệ gia công, DFM/DFA, quản lý thay đổi kỹ thuật, phối hợp sản xuất và lãnh đạo đội ngũ thiết kế."
+}

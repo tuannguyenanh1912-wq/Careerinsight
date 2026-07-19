@@ -1,0 +1,655 @@
+{
+  "context": {
+    "field": "Xây dựng – Kiến trúc – Nội thất",
+    "fieldUrl": "/linh-vuc/xay-dung-kien-truc-noi-that",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Thiết kế nội thất",
+  "lead": "Thiết kế nội thất là nghề phù hợp với người có gu thẩm mỹ, tư duy không gian, khả năng lắng nghe nhu cầu khách hàng và biến ý tưởng thành giải pháp sống hoặc làm việc thực tế. Nghề này kết hợp giữa sáng tạo, kỹ thuật, vật liệu, công năng, ánh sáng, màu sắc và ngân sách. Để đi xa, nhà thiết kế nội thất cần vượt khỏi việc làm bản vẽ đẹp, phát triển năng lực tư vấn khách hàng, triển khai kỹ thuật, kiểm soát vật liệu, phối hợp thi công và xây dựng phong cách thiết kế riêng.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Có gu thẩm mỹ",
+        "ci-good"
+      ],
+      [
+        "Thích không gian sống",
+        "ci-good"
+      ],
+      [
+        "Sáng tạo",
+        "ci-good"
+      ],
+      [
+        "Dễ áp lực vì chỉnh sửa nhiều",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người thiếu kiên nhẫn với khách hàng",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Tư duy không gian",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Sáng tạo",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Có gu thẩm mỹ tốt nhưng vẫn hiểu công năng, vật liệu, ngân sách và khả năng thi công.",
+      "Biết lắng nghe khách hàng, đặt câu hỏi đúng và chuyển nhu cầu thành phương án thiết kế rõ ràng.",
+      "Thành thạo phần mềm thiết kế, phối cảnh 3D và triển khai hồ sơ kỹ thuật nội thất.",
+      "Chịu được việc chỉnh sửa nhiều vòng, bảo vệ ý tưởng hợp lý và phối hợp tốt với đội thi công."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Thiết kế nội thất"
+    ],
+    [
+      "Tên quốc tế",
+      "Interior Designer"
+    ],
+    [
+      "Lĩnh vực",
+      "Xây dựng – kiến trúc – nội thất"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sáng tạo, thẩm mỹ, kỹ thuật, không gian"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–40"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng thiết kế, xưởng nội thất, công trình, gặp khách hàng"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật xu hướng/vật liệu",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Khách hàng, kiến trúc sư, đội thi công, xưởng nội thất, nhà cung cấp vật liệu, ánh sáng, thiết bị, nhà thầu"
+    ]
+  ],
+  "path": [
+    {
+      "key": "interior-designer",
+      "title": "Nhà thiết kế nội thất",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề thiết kế nội thất, thường tham gia dựng phối cảnh, triển khai bản vẽ, tìm ý tưởng, chọn vật liệu và hỗ trợ hồ sơ thiết kế.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học bố cục không gian, vật liệu, ánh sáng, kích thước thực tế và cách thiết kế có thể thi công được, thay vì chỉ tập trung làm hình ảnh đẹp.",
+      "tasks": [
+        "Lên ý tưởng thiết kế cơ bản",
+        "Dựng phối cảnh 3D",
+        "Hỗ trợ triển khai bản vẽ nội thất",
+        "Tìm vật liệu, màu sắc, đồ nội thất và hình ảnh tham khảo"
+      ],
+      "skills": [
+        "Tư duy thẩm mỹ",
+        "Phần mềm thiết kế 2D và 3D",
+        "Hiểu công năng không gian",
+        "Cẩn thận với kích thước và chi tiết"
+      ],
+      "next": [
+        "Nắm chắc nguyên lý bố cục, ánh sáng, màu sắc và vật liệu",
+        "Biết đọc và triển khai bản vẽ nội thất cơ bản",
+        "Hiểu kích thước sử dụng thực tế trong nhà ở, văn phòng, cửa hàng",
+        "Rèn khả năng trình bày ý tưởng rõ ràng với trưởng nhóm hoặc khách hàng"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Đọc hiểu tài liệu vật liệu, bản vẽ, email và thuật ngữ thiết kế cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "AutoCAD, SketchUp, 3ds Max, Revit hoặc phần mềm dựng hình; biết trình bày hồ sơ rõ ràng.",
+        "discipline": "Yêu cầu cao về đúng hạn, đúng tiêu chuẩn bản vẽ, quản lý phiên bản thiết kế và phối hợp nhóm."
+      }
+    },
+    {
+      "key": "senior-interior-designer",
+      "title": "Nhà thiết kế nội thất cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách phương án thiết kế phức tạp hơn, làm việc trực tiếp với khách hàng, định hướng thẩm mỹ, kiểm soát hồ sơ và phối hợp với bộ phận triển khai.",
+      "insight": "Đây là bước chuyển từ người làm bản vẽ sang người tạo giải pháp thiết kế. Nhà thiết kế cấp cao cần biết cân bằng giữa gu thẩm mỹ, nhu cầu khách hàng, ngân sách và khả năng thi công.",
+      "tasks": [
+        "Phát triển ý tưởng thiết kế nội thất",
+        "Làm việc với khách hàng để hiểu nhu cầu",
+        "Kiểm soát phối cảnh, vật liệu và bản vẽ",
+        "Phối hợp với đội triển khai và thi công"
+      ],
+      "skills": [
+        "Thiết kế không gian",
+        "Tư vấn khách hàng",
+        "Kiểm soát vật liệu",
+        "Trình bày ý tưởng thiết kế"
+      ],
+      "next": [
+        "Có khả năng dẫn dắt một dự án thiết kế độc lập",
+        "Biết kiểm soát phong cách, ngân sách và tiến độ thiết kế",
+        "Hiểu kỹ thuật thi công nội thất và chi tiết cấu tạo",
+        "Rèn kỹ năng phản biện, bảo vệ phương án và xử lý góp ý"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu, trình bày ý tưởng và trao đổi công việc bằng tiếng Anh ở mức khá.",
+        "skills": "Thiết kế ý tưởng, triển khai hồ sơ, lựa chọn vật liệu, phối hợp kỹ thuật và quản lý tiến độ thiết kế.",
+        "discipline": "Yêu cầu chuẩn hóa hồ sơ, trình bày chuyên nghiệp, tuân thủ quy trình phê duyệt và quản lý thay đổi."
+      }
+    },
+    {
+      "key": "interior-design-team-leader",
+      "title": "Trưởng nhóm thiết kế nội thất",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm thiết kế, phân công công việc, kiểm soát chất lượng bản vẽ, định hướng phong cách và đảm bảo tiến độ hồ sơ thiết kế.",
+      "insight": "Trưởng nhóm thiết kế không chỉ cần gu tốt mà còn phải biết quản lý người, kiểm soát tiến độ, đào tạo nhân sự trẻ và giữ chất lượng đồng nhất cho nhiều dự án.",
+      "tasks": [
+        "Phân công công việc cho nhóm thiết kế",
+        "Kiểm tra phối cảnh, bản vẽ và hồ sơ vật liệu",
+        "Làm việc với khách hàng hoặc bộ phận kinh doanh",
+        "Đảm bảo tiến độ và chất lượng hồ sơ thiết kế"
+      ],
+      "skills": [
+        "Quản lý nhóm thiết kế",
+        "Kiểm soát chất lượng hồ sơ",
+        "Định hướng phong cách",
+        "Giao tiếp với khách hàng"
+      ],
+      "next": [
+        "Biết xây dựng quy trình thiết kế cho nhóm",
+        "Có khả năng kiểm soát nhiều dự án cùng lúc",
+        "Rèn năng lực đào tạo nhân sự và phản hồi thiết kế",
+        "Hiểu sâu hơn về thi công, báo giá, vật liệu và ngân sách"
+      ],
+      "fdi": {
+        "salary": "45–80 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để trao đổi với khách hàng, chuyên gia, nhà cung cấp hoặc đội dự án quốc tế.",
+        "skills": "Quản lý nhóm, kiểm soát hồ sơ, trình bày phương án, điều phối thiết kế và phối hợp thi công.",
+        "discipline": "Áp lực cao về tiến độ, chất lượng thẩm mỹ, tính khả thi và trải nghiệm khách hàng."
+      }
+    },
+    {
+      "key": "lead-interior-designer",
+      "title": "Chủ trì thiết kế nội thất",
+      "income": "45–90 triệu/tháng",
+      "desc": "Người chịu trách nhiệm chính về định hướng thiết kế, ngôn ngữ thẩm mỹ, giải pháp không gian, chất lượng hồ sơ và sự thống nhất của dự án nội thất.",
+      "insight": "Ở cấp chủ trì, năng lực thiết kế phải đi cùng tư duy chiến lược, hiểu thương hiệu, hiểu khách hàng, biết điều phối nhiều bên và chịu trách nhiệm với kết quả cuối cùng.",
+      "tasks": [
+        "Định hướng phong cách thiết kế cho dự án",
+        "Duyệt phương án thiết kế và hồ sơ triển khai",
+        "Làm việc với khách hàng, kiến trúc sư, kỹ thuật và thi công",
+        "Kiểm soát tính đồng bộ giữa ý tưởng, vật liệu, ngân sách và thực tế thi công"
+      ],
+      "skills": [
+        "Tư duy thiết kế cấp dự án",
+        "Chủ trì hồ sơ nội thất",
+        "Quản lý khách hàng",
+        "Kiểm soát thẩm mỹ và kỹ thuật"
+      ],
+      "next": [
+        "Xây dựng phong cách thiết kế riêng",
+        "Có khả năng dẫn dắt các dự án lớn hoặc chuỗi dự án",
+        "Hiểu tài chính thiết kế, ngân sách thi công và quản lý lợi nhuận",
+        "Phát triển năng lực lãnh đạo sáng tạo và thương hiệu cá nhân"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để trình bày ý tưởng, phản hồi thiết kế, xử lý tài liệu và làm việc với khách hàng hoặc đối tác quốc tế.",
+        "skills": "Chủ trì thiết kế, quản lý chất lượng sáng tạo, điều phối liên bộ môn, kiểm soát vật liệu và ngân sách.",
+        "discipline": "Yêu cầu cao về trách nhiệm sáng tạo, chất lượng hồ sơ, trải nghiệm khách hàng và tính khả thi khi thi công."
+      }
+    },
+    {
+      "key": "interior-design-director",
+      "title": "Giám đốc thiết kế nội thất",
+      "income": "80–200+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình thiết kế nội thất, chịu trách nhiệm định hướng sáng tạo, chất lượng thiết kế, đội ngũ, quy trình, khách hàng lớn và bản sắc thiết kế của doanh nghiệp.",
+      "insight": "Ở cấp giám đốc thiết kế, năng lực vẽ hoặc dựng hình không còn là trọng tâm. Điều quan trọng hơn là tầm nhìn thẩm mỹ, lãnh đạo sáng tạo, quản trị đội ngũ, hiểu thị trường và xây dựng uy tín thương hiệu.",
+      "tasks": [
+        "Xây dựng định hướng sáng tạo cho công ty hoặc bộ phận thiết kế",
+        "Quản lý đội ngũ thiết kế nội thất",
+        "Làm việc với khách hàng chiến lược và dự án lớn",
+        "Kiểm soát chất lượng thiết kế, quy trình, thương hiệu và hiệu quả kinh doanh"
+      ],
+      "skills": [
+        "Lãnh đạo sáng tạo",
+        "Chiến lược thiết kế",
+        "Quản trị đội ngũ",
+        "Xây dựng thương hiệu thiết kế"
+      ],
+      "next": [
+        "Mở studio thiết kế riêng",
+        "Trở thành giám đốc sáng tạo",
+        "Tư vấn thiết kế cao cấp",
+        "Phát triển thương hiệu nội thất hoặc vật liệu"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô doanh nghiệp và dự án",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với khách hàng quốc tế, tập đoàn, nhà cung cấp nước ngoài và đội ngũ đa quốc gia.",
+        "skills": "Chiến lược thiết kế, quản trị sáng tạo, phát triển khách hàng, kiểm soát chất lượng và lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao về bản sắc thiết kế, uy tín thương hiệu, tiến độ, ngân sách và sự hài lòng của khách hàng lớn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nha-thiet-ke-noi-that",
+      "title": "Nhà thiết kế nội thất",
+      "short": "Thiết kế không gian nội thất, phối cảnh, vật liệu, màu sắc, ánh sáng và giải pháp công năng.",
+      "subtitle": "Vai trò trung tâm trong nghề thiết kế nội thất.",
+      "role": "Chuyển nhu cầu của khách hàng thành phương án không gian có tính thẩm mỹ, công năng và khả năng thi công.",
+      "responsibilities": [
+        "Đảm bảo phương án thiết kế phù hợp nhu cầu sử dụng.",
+        "Tạo được không gian đẹp, hợp lý và có thể triển khai thực tế.",
+        "Phối hợp với triển khai kỹ thuật, thi công, vật liệu và khách hàng."
+      ],
+      "tasks": [
+        "Trao đổi nhu cầu với khách hàng hoặc trưởng nhóm.",
+        "Lên ý tưởng bố trí mặt bằng, phong cách và vật liệu.",
+        "Dựng phối cảnh 3D hoặc hình ảnh minh họa.",
+        "Điều chỉnh phương án theo góp ý và yêu cầu thực tế."
+      ],
+      "skills": [
+        "Tư duy thẩm mỹ",
+        "Tư duy không gian",
+        "Phần mềm thiết kế",
+        "Giao tiếp với khách hàng"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng thiết kế nội thất, kiến trúc, mỹ thuật ứng dụng hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có năng lực thiết kế, hồ sơ cá nhân tốt và được đào tạo phần mềm, vật liệu, kỹ thuật nội thất."
+      ],
+      "day": [
+        "Sáng kiểm tra yêu cầu thiết kế, mặt bằng, hình ảnh tham khảo và phản hồi từ khách hàng.",
+        "Trong ngày phát triển ý tưởng, dựng phối cảnh, chọn vật liệu và trao đổi với nhóm.",
+        "Cuối ngày cập nhật phương án, xuất hình ảnh hoặc chuẩn bị nội dung trình bày."
+      ],
+      "next": "Muốn lên cấp cao cần giỏi cả ý tưởng, vật liệu, triển khai kỹ thuật, tư vấn khách hàng và phối hợp thi công."
+    },
+    {
+      "key": "chuyen-vien-trien-khai-noi-that",
+      "title": "Chuyên viên triển khai nội thất",
+      "short": "Triển khai bản vẽ kỹ thuật, chi tiết cấu tạo, kích thước, vật liệu và hồ sơ thi công nội thất.",
+      "subtitle": "Phù hợp người cẩn thận, logic kỹ thuật và thích biến ý tưởng thành hồ sơ thi công.",
+      "role": "Chuyển phương án thiết kế thành bản vẽ kỹ thuật để xưởng, đội thi công và nhà thầu có thể thực hiện chính xác.",
+      "responsibilities": [
+        "Đảm bảo bản vẽ triển khai rõ ràng, đúng kích thước và đúng ý tưởng thiết kế.",
+        "Hạn chế sai sót khi sản xuất, lắp đặt và thi công.",
+        "Phối hợp với nhà thiết kế, xưởng, kỹ sư, nhà cung cấp và công trường."
+      ],
+      "tasks": [
+        "Triển khai bản vẽ mặt bằng, trần, sàn, tường và đồ nội thất.",
+        "Vẽ chi tiết cấu tạo tủ, bàn, vách, quầy, cửa và các hạng mục đặc thù.",
+        "Ghi chú vật liệu, kích thước, mã màu và yêu cầu thi công.",
+        "Điều chỉnh bản vẽ theo phản hồi từ xưởng hoặc công trường."
+      ],
+      "skills": [
+        "AutoCAD",
+        "Đọc bản vẽ",
+        "Chi tiết cấu tạo nội thất",
+        "Hiểu vật liệu và thi công"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học thiết kế nội thất, kiến trúc, xây dựng, mộc nội thất hoặc ngành liên quan.",
+        "Người trái ngành có thể theo nếu học tốt AutoCAD, cấu tạo nội thất, vật liệu và quy trình thi công."
+      ],
+      "day": [
+        "Sáng nhận phương án thiết kế và kiểm tra các điểm cần triển khai.",
+        "Trong ngày vẽ chi tiết, kiểm tra kích thước, trao đổi với thiết kế hoặc xưởng.",
+        "Cuối ngày rà soát lỗi bản vẽ, ghi chú vật liệu và cập nhật phiên bản hồ sơ."
+      ],
+      "next": "Có thể phát triển lên nhà thiết kế nội thất cấp cao, trưởng nhóm triển khai, chủ trì hồ sơ hoặc chuyển sang quản lý thi công nội thất."
+    },
+    {
+      "key": "chuyen-vien-thiet-ke-concept",
+      "title": "Chuyên viên thiết kế concept",
+      "short": "Phát triển ý tưởng, phong cách, câu chuyện thiết kế, hình ảnh tham khảo, màu sắc, vật liệu và định hướng không gian.",
+      "subtitle": "Phù hợp người sáng tạo mạnh, có gu thẩm mỹ và khả năng kể chuyện bằng hình ảnh.",
+      "role": "Xây dựng định hướng ý tưởng ban đầu cho dự án nội thất trước khi đi vào phối cảnh chi tiết và triển khai kỹ thuật.",
+      "responsibilities": [
+        "Tạo định hướng thẩm mỹ rõ ràng cho dự án.",
+        "Đảm bảo ý tưởng phù hợp khách hàng, thương hiệu, công năng và ngân sách.",
+        "Truyền đạt được tinh thần thiết kế cho nhóm phối cảnh, triển khai và thi công."
+      ],
+      "tasks": [
+        "Nghiên cứu khách hàng, thương hiệu, phong cách và xu hướng.",
+        "Lập bảng ý tưởng, bảng màu, vật liệu và hình ảnh tham khảo.",
+        "Đề xuất ngôn ngữ thiết kế, ánh sáng, đồ rời và cảm xúc không gian.",
+        "Trình bày ý tưởng cho trưởng nhóm, chủ trì hoặc khách hàng."
+      ],
+      "skills": [
+        "Tư duy ý tưởng",
+        "Thẩm mỹ hình ảnh",
+        "Nghiên cứu xu hướng",
+        "Trình bày phương án"
+      ],
+      "degree": [
+        "Đại học thiết kế nội thất, kiến trúc, mỹ thuật ứng dụng, thiết kế đồ họa hoặc ngành sáng tạo liên quan.",
+        "Hồ sơ cá nhân và gu thẩm mỹ thực tế có vai trò rất quan trọng."
+      ],
+      "day": [
+        "Sáng nghiên cứu yêu cầu dự án, khách hàng, phong cách và hình ảnh tham khảo.",
+        "Trong ngày phát triển bảng ý tưởng, màu sắc, vật liệu và định hướng không gian.",
+        "Cuối ngày chuẩn bị nội dung trình bày hoặc chỉnh sửa theo phản hồi."
+      ],
+      "next": "Có thể phát triển lên nhà thiết kế nội thất cấp cao, chủ trì thiết kế hoặc giám đốc sáng tạo nếu có năng lực định hướng phong cách mạnh."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tư duy thẩm mỹ",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Tư duy không gian",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Phần mềm thiết kế 2D và 3D",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu vật liệu nội thất",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Tư vấn và trình bày ý tưởng",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "AutoCAD",
+          "url": ""
+        },
+        {
+          "text": "SketchUp",
+          "url": ""
+        },
+        {
+          "text": "3ds Max",
+          "url": ""
+        },
+        {
+          "text": "Revit",
+          "url": ""
+        },
+        {
+          "text": "Photoshop",
+          "url": ""
+        },
+        {
+          "text": "Enscape / V-Ray / Corona",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ thiết kế nội thất",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ phần mềm thiết kế 3D",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ thiết kế chiếu sáng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý dự án thiết kế",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành thiết kế",
+          "url": ""
+        },
+        {
+          "text": "Hiểu thi công nội thất",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức vật liệu và ánh sáng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo hình ảnh ý tưởng nhanh",
+      "Cao",
+      "AI có thể hỗ trợ tạo hình ảnh tham khảo, gợi ý phong cách, màu sắc và bố cục ban đầu rất nhanh."
+    ],
+    [
+      "Dựng phương án phối cảnh đơn giản",
+      "Trung bình – cao",
+      "Một số công cụ có thể hỗ trợ tạo hình ảnh không gian, nhưng vẫn cần nhà thiết kế kiểm soát công năng, tỷ lệ, vật liệu và khả năng thi công."
+    ],
+    [
+      "Triển khai bản vẽ kỹ thuật",
+      "Trung bình",
+      "Phần mềm có thể hỗ trợ tự động hóa một phần hồ sơ, nhưng chi tiết cấu tạo, kích thước thực tế và điều kiện thi công vẫn cần con người kiểm tra."
+    ],
+    [
+      "Tư vấn khách hàng và bảo vệ phương án",
+      "Thấp",
+      "AI khó thay thế khả năng lắng nghe, thuyết phục, xử lý cảm xúc khách hàng và cân bằng giữa thẩm mỹ, ngân sách, công năng."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng AI như công cụ hỗ trợ tìm ý tưởng, không phụ thuộc hoàn toàn vào hình ảnh do AI tạo ra.",
+      "Nâng cấp năng lực thiết kế thực tế: công năng, tỷ lệ, vật liệu, ánh sáng, chi tiết cấu tạo và thi công.",
+      "Xây dựng gu thẩm mỹ riêng, khả năng kể chuyện thiết kế và phong cách cá nhân rõ ràng.",
+      "Học thêm triển khai kỹ thuật, quản lý khách hàng, ngân sách và phối hợp thi công.",
+      "Tạo hồ sơ cá nhân chất lượng, thể hiện quá trình tư duy thiết kế chứ không chỉ hình ảnh đẹp."
+    ]
+  },
+  "forecast": [
+    [
+      "Hình ảnh ý tưởng sẽ được tạo nhanh hơn",
+      "AI và thư viện hình ảnh sẽ làm giảm lợi thế của người chỉ biết tạo phối cảnh đẹp nhưng thiếu tư duy thiết kế thực tế."
+    ],
+    [
+      "Thiết kế có tính cá nhân hóa tăng nhu cầu",
+      "Khách hàng ngày càng quan tâm đến không gian sống, trải nghiệm, thương hiệu cá nhân và công năng riêng, tạo cơ hội cho nhà thiết kế có năng lực tư vấn tốt."
+    ],
+    [
+      "Người hiểu thi công và vật liệu sẽ có lợi thế",
+      "Thị trường cần nhà thiết kế không chỉ vẽ đẹp mà còn làm được hồ sơ khả thi, kiểm soát ngân sách và phối hợp thi công hiệu quả."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kiến trúc sư",
+      "url": "/nghe-nghiep/kien-truc-su",
+      "desc": "Phù hợp người muốn mở rộng từ không gian nội thất sang thiết kế công trình, mặt bằng, hình khối và giải pháp kiến trúc tổng thể."
+    },
+    {
+      "title": "Thiết kế cảnh quan",
+      "url": "/nghe-nghiep/thiet-ke-canh-quan",
+      "desc": "Phù hợp người yêu thích không gian xanh, sân vườn, cảnh quan ngoài trời và trải nghiệm môi trường sống."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhu cầu lớn từ căn hộ, nhà phố, biệt thự, văn phòng, cửa hàng, nhà hàng, khách sạn và dự án cao cấp."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều khách hàng nhà ở, văn phòng, showroom, bất động sản và công ty thiết kế nội thất."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có nhu cầu từ khách sạn, căn hộ nghỉ dưỡng, nhà hàng, quán cà phê, biệt thự và không gian du lịch."
+    ],
+    [
+      "Bình Dương mới",
+      "Trung bình – cao",
+      "Nhu cầu tăng từ nhà ở, căn hộ, văn phòng, showroom và không gian thương mại phục vụ khu công nghiệp."
+    ],
+    [
+      "Đồng Nai mới",
+      "Trung bình – cao",
+      "Có cơ hội ở mảng nhà ở, biệt thự, văn phòng, khu đô thị, nhà mẫu và không gian thương mại."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ deadline trình phương án, chỉnh sửa nhiều vòng và kỳ vọng thẩm mỹ của khách hàng.",
+        "Một phương án đẹp nhưng vượt ngân sách hoặc khó thi công vẫn có thể bị từ chối.",
+        "Công việc thường cần phối hợp nhiều bên: khách hàng, thiết kế, triển khai, xưởng, nhà cung cấp và thi công."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Giai đoạn bình thường có thể khá linh hoạt, đặc biệt với công việc thiết kế văn phòng hoặc làm tự do.",
+        "Giai đoạn chốt phương án, bàn giao hồ sơ hoặc thi công gấp có thể phải làm thêm buổi tối và cuối tuần.",
+        "Người làm tự do hoặc mở studio có quyền chủ động cao hơn nhưng cũng phải chịu áp lực khách hàng và doanh thu."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau cổ, đau lưng và căng thẳng tinh thần.",
+        "Deadline kéo dài và chỉnh sửa nhiều có thể gây áp lực sáng tạo.",
+        "Cần cân bằng giữa thời gian làm việc, nghỉ ngơi, cập nhật xu hướng và trải nghiệm thực tế."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Thiết kế nội thất không chỉ là làm hình ảnh đẹp mà còn là giải quyết công năng, ngân sách và thi công.",
+        "Khách hàng thường không nói rõ nhu cầu ngay từ đầu, nhà thiết kế phải biết đặt câu hỏi và dẫn dắt.",
+        "Người có gu tốt nhưng không hiểu vật liệu, kích thước và thi công sẽ khó đi xa."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung làm phối cảnh đẹp nhưng không hiểu công năng và kích thước sử dụng.",
+    "Không học kỹ vật liệu, cấu tạo nội thất và quy trình thi công.",
+    "Thiếu kỹ năng giao tiếp, dẫn đến hiểu sai nhu cầu khách hàng.",
+    "Không quản lý phiên bản bản vẽ, gây nhầm lẫn khi triển khai hoặc thi công.",
+    "Sao chép phong cách trên mạng quá nhiều mà không xây dựng tư duy thiết kế riêng."
+  ],
+  "faq": [
+    [
+      "Nghề thiết kế nội thất có dễ xin việc không?",
+      "Có nếu có hồ sơ cá nhân tốt, biết phần mềm thiết kế, hiểu vật liệu và có khả năng triển khai hoặc phối cảnh. Tuy nhiên, cạnh tranh cao vì nhiều người học phần mềm nhưng chưa có tư duy thiết kế thực tế."
+    ],
+    [
+      "Thiết kế nội thất có cần vẽ tay giỏi không?",
+      "Vẽ tay là lợi thế nhưng không bắt buộc tuyệt đối. Quan trọng hơn là tư duy không gian, thẩm mỹ, công năng, phần mềm thiết kế, vật liệu và khả năng trình bày ý tưởng."
+    ],
+    [
+      "Người trái ngành có học thiết kế nội thất được không?",
+      "Có thể. Người trái ngành cần học nền tảng mỹ thuật, bố cục, màu sắc, phần mềm, vật liệu, kích thước nội thất và kỹ thuật triển khai bản vẽ."
+    ],
+    [
+      "AI có làm nghề thiết kế nội thất mất việc không?",
+      "AI sẽ ảnh hưởng mạnh đến phần tạo hình ảnh ý tưởng và tham khảo phong cách. Nhưng tư vấn khách hàng, kiểm soát công năng, vật liệu, ngân sách, bản vẽ kỹ thuật và thi công vẫn cần nhà thiết kế có năng lực thực tế."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm thiết kế nội thất?",
+      "Thông thường cần khoảng 4–7 năm nếu có kinh nghiệm nhiều loại dự án, biết dẫn dắt ý tưởng, kiểm soát hồ sơ, giao tiếp khách hàng và hướng dẫn nhân sự trẻ."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kiến trúc TP.HCM",
+      "strength": "Mạnh về kiến trúc, thiết kế nội thất, mỹ thuật ứng dụng và tư duy không gian.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kiến trúc Hà Nội",
+      "strength": "Có nền tảng tốt về kiến trúc, nội thất, quy hoạch và thiết kế không gian.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Mỹ thuật Công nghiệp",
+      "strength": "Phù hợp người muốn phát triển thẩm mỹ, tạo hình, thiết kế nội thất và mỹ thuật ứng dụng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Văn Lang",
+      "strength": "Có đào tạo thiết kế nội thất, mỹ thuật ứng dụng và định hướng thực hành thiết kế.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Thiết kế nội thất là nghề giàu tiềm năng cho người có thẩm mỹ, tư duy không gian và khả năng biến nhu cầu của khách hàng thành giải pháp sống thực tế. Tuy nhiên, để đi xa, nhà thiết kế không thể chỉ dựa vào hình ảnh đẹp hoặc phần mềm. Năng lực quan trọng hơn là hiểu công năng, vật liệu, ánh sáng, kỹ thuật triển khai, ngân sách, thi công, tư vấn khách hàng và xây dựng phong cách thiết kế riêng."
+}

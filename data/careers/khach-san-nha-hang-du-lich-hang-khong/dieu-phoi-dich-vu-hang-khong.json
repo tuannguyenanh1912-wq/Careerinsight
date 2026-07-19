@@ -1,0 +1,669 @@
+{
+  "context": {
+    "field": "Khách sạn – Nhà hàng – Du lịch – Hàng không",
+    "fieldUrl": "/linh-vuc/khach-san-nha-hang-du-lich-hang-khong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Điều phối dịch vụ hàng không",
+  "lead": "Điều phối dịch vụ hàng không là nghề phù hợp với người nhanh nhẹn, kỷ luật, giao tiếp tốt, chịu được ca kíp và áp lực thời gian trong môi trường sân bay. Nghề này nằm giữa vận hành chuyến bay, dịch vụ hành khách, phối hợp mặt đất, xử lý phát sinh và đảm bảo trải nghiệm khách hàng tại cảng hàng không. Đây là nhóm nghề có nhu cầu ổn định khi hàng không, du lịch và dịch vụ sân bay phục hồi mạnh, nhưng để đi xa người làm cần vượt khỏi vai trò phục vụ tuyến đầu, phát triển năng lực điều phối, xử lý tình huống, quản lý ca trực, an toàn khai thác và chất lượng dịch vụ.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích môi trường sân bay",
+        "ci-good"
+      ],
+      [
+        "Giao tiếp tốt",
+        "ci-good"
+      ],
+      [
+        "Chịu được ca kíp",
+        "ci-good"
+      ],
+      [
+        "Áp lực giờ bay cao",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người dễ mất bình tĩnh",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Kỷ luật quy trình",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Sáng tạo",
+        "Trung bình"
+      ]
+    ],
+    "success_traits": [
+      "Bình tĩnh khi chuyến bay trễ, đổi cửa ra máy bay, thiếu hành lý, khách nối chuyến gấp hoặc phát sinh khiếu nại.",
+      "Tuân thủ quy trình an toàn, an ninh, giấy tờ, giờ chót làm thủ tục và tiêu chuẩn phục vụ.",
+      "Giao tiếp rõ ràng với hành khách, hãng bay, an ninh, hải quan, xuất nhập cảnh, hành lý, xe thang, suất ăn, vệ sinh tàu bay và các đội mặt đất.",
+      "Có sức bền làm việc theo ca, cuối tuần, lễ Tết và khung giờ cao điểm tại sân bay."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Điều phối dịch vụ hàng không"
+    ],
+    [
+      "Tên quốc tế",
+      "Airport Service Coordinator"
+    ],
+    [
+      "Lĩnh vực",
+      "Khách sạn – nhà hàng – du lịch – hàng không"
+    ],
+    [
+      "Nhóm tính chất",
+      "Dịch vụ, vận hành, điều phối, chăm sóc khách hàng"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–38"
+    ],
+    [
+      "Môi trường",
+      "Sân bay, quầy làm thủ tục, cửa ra máy bay, khu hành lý, phòng điều phối, khu vực hạn chế"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Hãng hàng không, cảng hàng không, an ninh hàng không, xuất nhập cảnh, hải quan, đơn vị phục vụ mặt đất, hành lý, kỹ thuật, vệ sinh tàu bay, suất ăn, xe thang, xe buýt sân đỗ, khách sạn và đại lý du lịch"
+    ]
+  ],
+  "path": [
+    {
+      "key": "ground-staff",
+      "title": "Nhân viên mặt đất",
+      "income": "8–14 triệu/tháng",
+      "desc": "Cấp khởi đầu trong dịch vụ hàng không, thường phụ trách làm thủ tục hành khách, hỗ trợ cửa ra máy bay, hướng dẫn khách, xử lý hành lý hoặc hỗ trợ thông tin chuyến bay.",
+      "insight": "Đây là giai đoạn học nền tảng sân bay. Người mới nên ưu tiên nắm chắc quy trình làm thủ tục, giấy tờ, hành lý, giờ chót, quy định an toàn và cách giao tiếp với khách trong tình huống căng thẳng.",
+      "tasks": [
+        "Hỗ trợ hành khách làm thủ tục chuyến bay",
+        "Kiểm tra giấy tờ, hành lý và thông tin đặt chỗ theo quy trình",
+        "Hướng dẫn khách tại quầy, cửa ra máy bay hoặc khu vực hành lý",
+        "Ghi nhận và báo cáo các phát sinh trong ca trực"
+      ],
+      "skills": [
+        "Giao tiếp dịch vụ",
+        "Tiếng Anh giao tiếp",
+        "Tuân thủ quy trình",
+        "Xử lý tình huống cơ bản"
+      ],
+      "next": [
+        "Nắm chắc quy trình làm thủ tục, lên máy bay và xử lý hành lý",
+        "Hiểu các mốc thời gian quan trọng trước giờ bay",
+        "Biết phối hợp với an ninh, hành lý, cửa ra máy bay và điều phối ca",
+        "Rèn sự bình tĩnh khi khách khiếu nại, chuyến bay trễ hoặc thay đổi thông tin khai thác"
+      ],
+      "fdi": {
+        "salary": "12–20 triệu/tháng",
+        "english": "Cần tiếng Anh giao tiếp tốt để hỗ trợ khách quốc tế, đọc thông báo khai thác và trao đổi với hãng bay nước ngoài.",
+        "skills": "Dịch vụ khách hàng, hệ thống làm thủ tục hành khách, quy trình hành lý, giao tiếp đa văn hóa.",
+        "discipline": "Yêu cầu đúng giờ, đúng quy trình, tác phong chuyên nghiệp và tuân thủ an toàn nghiêm ngặt."
+      }
+    },
+    {
+      "key": "service-coordinator",
+      "title": "Điều phối dịch vụ",
+      "income": "12–22 triệu/tháng",
+      "desc": "Vị trí điều phối hoạt động dịch vụ trong ca trực, theo dõi tiến độ phục vụ chuyến bay, phối hợp các bộ phận và xử lý phát sinh ảnh hưởng đến hành khách hoặc giờ bay.",
+      "insight": "Đây là bước chuyển từ phục vụ trực tiếp sang điều phối vận hành. Người làm tốt cần nhìn được toàn bộ chuỗi dịch vụ quanh một chuyến bay, từ quầy làm thủ tục đến cửa ra máy bay, hành lý, hỗ trợ khách đặc biệt và thông tin khai thác.",
+      "tasks": [
+        "Điều phối nhân sự phục vụ trong ca",
+        "Theo dõi tình trạng chuyến bay, quầy làm thủ tục, cửa ra máy bay và hành lý",
+        "Phối hợp với các đội mặt đất khi có thay đổi giờ bay, cửa ra máy bay hoặc tình trạng khách",
+        "Xử lý sự cố dịch vụ và báo cáo cho cấp trên"
+      ],
+      "skills": [
+        "Điều phối ca trực",
+        "Giao tiếp liên bộ phận",
+        "Xử lý phát sinh",
+        "Theo dõi thông tin khai thác"
+      ],
+      "next": [
+        "Hiểu rõ vai trò của từng bộ phận trong phục vụ chuyến bay",
+        "Biết ưu tiên công việc khi nhiều chuyến bay cùng cao điểm",
+        "Nâng cao kỹ năng xử lý khiếu nại và khách đặc biệt",
+        "Rèn năng lực báo cáo, phân tích nguyên nhân chậm trễ dịch vụ và đề xuất cải thiện"
+      ],
+      "fdi": {
+        "salary": "18–32 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để trao đổi với hãng bay, khách quốc tế và đọc hướng dẫn khai thác.",
+        "skills": "Điều phối dịch vụ sân bay, chăm sóc khách hàng, hệ thống thông tin chuyến bay, báo cáo sự cố.",
+        "discipline": "Áp lực cao về thời gian, giờ chót, phối hợp đa bộ phận và tiêu chuẩn dịch vụ của hãng."
+      }
+    },
+    {
+      "key": "senior-coordinator",
+      "title": "Điều phối cấp cao",
+      "income": "20–35 triệu/tháng",
+      "desc": "Phụ trách các ca trực, nhóm chuyến bay hoặc nhóm dịch vụ phức tạp hơn; có khả năng xử lý sự cố, hướng dẫn nhân viên mới và giám sát chất lượng phục vụ.",
+      "insight": "Ở cấp này, năng lực quan trọng không chỉ là làm nhanh mà là biết dự báo điểm nghẽn, giảm rủi ro chậm dịch vụ, bảo vệ trải nghiệm hành khách và đảm bảo mọi bộ phận cùng chạy theo một kế hoạch.",
+      "tasks": [
+        "Giám sát chất lượng phục vụ trong ca",
+        "Điều phối các tình huống chuyến bay trễ, hủy, đổi cửa ra máy bay hoặc quá tải hành khách",
+        "Hướng dẫn nhân viên mới và hỗ trợ xử lý khách khó",
+        "Tổng hợp báo cáo chất lượng, khiếu nại và chỉ số đúng giờ liên quan đến dịch vụ"
+      ],
+      "skills": [
+        "Giám sát ca trực",
+        "Xử lý khủng hoảng dịch vụ",
+        "Đào tạo nhân viên",
+        "Phân tích nguyên nhân sự cố"
+      ],
+      "next": [
+        "Có khả năng dẫn dắt nhóm trong ca cao điểm",
+        "Biết đọc dữ liệu chất lượng dịch vụ và đúng giờ khai thác",
+        "Hiểu quy trình xử lý bất thường như chậm chuyến, hủy chuyến, khách nối chuyến, thất lạc hành lý",
+        "Phát triển kỹ năng quản lý hiệu suất và đào tạo đội ngũ"
+      ],
+      "fdi": {
+        "salary": "30–50 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt, có thể giải thích sự cố, viết báo cáo và phối hợp với đại diện hãng nước ngoài.",
+        "skills": "Quản lý chất lượng dịch vụ, xử lý bất thường, điều phối nguồn lực, đào tạo tuyến đầu.",
+        "discipline": "Yêu cầu chủ động, chính xác, chịu trách nhiệm cao trong ca và tuân thủ quy trình báo cáo."
+      }
+    },
+    {
+      "key": "coordination-team-leader",
+      "title": "Trưởng nhóm điều phối",
+      "income": "28–45 triệu/tháng",
+      "desc": "Quản lý nhóm điều phối hoặc nhóm dịch vụ trong một khu vực/ca trực, chịu trách nhiệm phân công nhân sự, kiểm soát chất lượng, xử lý sự cố và phối hợp với các bên liên quan.",
+      "insight": "Đây là giai đoạn chuyển mạnh sang quản lý con người và hiệu suất. Trưởng nhóm cần vừa hiểu hiện trường sân bay, vừa biết xây dựng quy trình ca trực, huấn luyện nhân sự và xử lý áp lực từ nhiều bên.",
+      "tasks": [
+        "Phân công nhân sự theo ca, khu vực và lưu lượng chuyến bay",
+        "Kiểm soát chất lượng dịch vụ và chỉ số vận hành của nhóm",
+        "Làm việc với đại diện hãng bay, cảng hàng không và các đơn vị phục vụ",
+        "Xử lý khiếu nại nghiêm trọng, sự cố dịch vụ và báo cáo cấp quản lý"
+      ],
+      "skills": [
+        "Quản lý đội nhóm",
+        "Lập kế hoạch ca trực",
+        "Quản lý chất lượng dịch vụ",
+        "Giao tiếp với đối tác vận hành"
+      ],
+      "next": [
+        "Nắm vững quản lý nguồn lực theo khung giờ cao điểm",
+        "Biết xây dựng tiêu chuẩn phục vụ và kiểm tra tuân thủ",
+        "Có năng lực quản lý khiếu nại, sự cố và truyền thông nội bộ trong ca",
+        "Phát triển tư duy quản lý dịch vụ sân bay ở cấp khu vực hoặc bộ phận"
+      ],
+      "fdi": {
+        "salary": "45–75 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, báo cáo, xử lý khiếu nại và làm việc với hãng hàng không quốc tế.",
+        "skills": "Quản lý ca trực, quản lý chất lượng, huấn luyện đội ngũ, phân tích dữ liệu dịch vụ.",
+        "discipline": "Chuẩn mực cao về tác phong, giờ giấc, hồ sơ sự cố, đánh giá hiệu suất và tuân thủ quy trình."
+      }
+    },
+    {
+      "key": "airport-service-manager",
+      "title": "Quản lý dịch vụ sân bay",
+      "income": "40–80+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong mảng dịch vụ sân bay, chịu trách nhiệm về chất lượng phục vụ, nguồn lực vận hành, trải nghiệm hành khách, quan hệ với hãng bay và hiệu quả của bộ phận dịch vụ.",
+      "insight": "Ở cấp quản lý dịch vụ sân bay, kinh nghiệm tuyến đầu chỉ là nền tảng. Điều quan trọng hơn là quản trị chất lượng, nhân sự, quy trình, dữ liệu vận hành, an toàn, chi phí và quan hệ với nhiều bên trong hệ sinh thái sân bay.",
+      "tasks": [
+        "Xây dựng và cải tiến quy trình dịch vụ sân bay",
+        "Quản lý đội ngũ, ca trực, chất lượng phục vụ và chỉ số vận hành",
+        "Làm việc với hãng hàng không, cảng hàng không, cơ quan chức năng và đối tác dịch vụ",
+        "Quản lý sự cố lớn, khiếu nại nghiêm trọng, kế hoạch cao điểm và đào tạo nhân sự"
+      ],
+      "skills": [
+        "Quản trị dịch vụ sân bay",
+        "Lãnh đạo đội ngũ",
+        "Quản lý chất lượng và trải nghiệm khách hàng",
+        "Ra quyết định trong môi trường áp lực cao"
+      ],
+      "next": [
+        "Mở rộng sang quản lý khai thác mặt đất hoặc quản lý vận hành sân bay",
+        "Phát triển năng lực quản trị đa điểm dịch vụ hoặc nhiều sân bay",
+        "Tham gia xây dựng tiêu chuẩn dịch vụ, đào tạo và kiểm soát chất lượng cấp doanh nghiệp",
+        "Mở rộng sang quản lý trải nghiệm khách hàng trong hàng không, du lịch hoặc khách sạn cao cấp"
+      ],
+      "fdi": {
+        "salary": "70–150+ triệu/tháng tùy hãng bay, đơn vị phục vụ và quy mô sân bay",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với hãng quốc tế, quản lý vùng, đối tác nước ngoài và khách hàng cao cấp.",
+        "skills": "Quản lý vận hành dịch vụ, quản lý chất lượng, phân tích dữ liệu khai thác, quản trị nhân sự và xử lý khủng hoảng.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, tiêu chuẩn dịch vụ quốc tế, tuân thủ an toàn và trách nhiệm lớn với hình ảnh hãng hoặc sân bay."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nhan-vien-mat-dat",
+      "title": "Nhân viên mặt đất",
+      "short": "Hỗ trợ hành khách tại sân bay, làm thủ tục, hướng dẫn cửa ra máy bay và xử lý tình huống dịch vụ cơ bản.",
+      "subtitle": "Vị trí nền tảng cho người mới vào ngành hàng không dịch vụ.",
+      "role": "Là tuyến đầu tiếp xúc với hành khách, đảm bảo hành khách được hướng dẫn đúng quy trình và chuyến bay được phục vụ đúng thời gian.",
+      "responsibilities": [
+        "Đảm bảo hành khách được hỗ trợ đúng thông tin, đúng quy trình và đúng thời hạn.",
+        "Kiểm tra giấy tờ, hành lý, thông tin chuyến bay theo phạm vi được phân công.",
+        "Phối hợp với điều phối, an ninh, hành lý và cửa ra máy bay khi có phát sinh."
+      ],
+      "tasks": [
+        "Hướng dẫn khách làm thủ tục tại quầy hoặc máy tự làm thủ tục.",
+        "Hỗ trợ khách tại cửa ra máy bay, khu vực nối chuyến hoặc băng chuyền hành lý.",
+        "Thông báo thay đổi chuyến bay, cửa ra máy bay hoặc thời gian lên máy bay.",
+        "Ghi nhận khiếu nại ban đầu và chuyển tiếp cho bộ phận phù hợp."
+      ],
+      "skills": [
+        "Giao tiếp dịch vụ",
+        "Tiếng Anh giao tiếp",
+        "Kiểm tra giấy tờ cơ bản",
+        "Kiên nhẫn và bình tĩnh"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học các ngành hàng không, du lịch, khách sạn, ngoại ngữ, quản trị dịch vụ hoặc ngành liên quan.",
+        "Ngoại hình, tác phong, tiếng Anh và khả năng làm ca thường là lợi thế lớn."
+      ],
+      "day": [
+        "Đầu ca nhận phân công, kiểm tra thông tin chuyến bay và khu vực phụ trách.",
+        "Trong ca hỗ trợ hành khách, làm thủ tục, hướng dẫn lên máy bay hoặc xử lý hành lý theo nhiệm vụ.",
+        "Cuối ca bàn giao phát sinh, khiếu nại, hồ sơ còn tồn và ghi nhận các vấn đề cần theo dõi."
+      ],
+      "next": "Muốn lên điều phối dịch vụ cần hiểu toàn bộ luồng phục vụ chuyến bay, làm việc tốt với nhiều bộ phận và xử lý được tình huống áp lực."
+    },
+    {
+      "key": "dieu-phoi-chuyen-bay",
+      "title": "Điều phối chuyến bay",
+      "short": "Theo dõi tiến độ phục vụ chuyến bay, phối hợp các bộ phận mặt đất và hỗ trợ đảm bảo chuyến bay rời bến đúng kế hoạch.",
+      "subtitle": "Vai trò nhạy cảm về thời gian, cần kỷ luật và phối hợp rất tốt.",
+      "role": "Điều phối hoạt động phục vụ quanh một hoặc nhiều chuyến bay, đảm bảo các khâu hành khách, hành lý, cửa ra máy bay và dịch vụ mặt đất diễn ra đúng thứ tự.",
+      "responsibilities": [
+        "Theo dõi các mốc thời gian quan trọng trước giờ bay.",
+        "Cảnh báo sớm nguy cơ chậm dịch vụ hoặc ùn tắc hành khách.",
+        "Phối hợp với đại diện hãng, cảng hàng không và các đội phục vụ mặt đất."
+      ],
+      "tasks": [
+        "Cập nhật tình trạng chuyến bay, cửa ra máy bay, quầy làm thủ tục và hành lý.",
+        "Điều phối nhân sự khi thay đổi giờ bay, đổi cửa hoặc tăng lưu lượng khách.",
+        "Ghi nhận nguyên nhân chậm trễ liên quan đến dịch vụ nếu có.",
+        "Báo cáo tình trạng phục vụ cho trưởng ca hoặc quản lý."
+      ],
+      "skills": [
+        "Theo dõi thông tin khai thác",
+        "Điều phối thời gian thực",
+        "Giao tiếp liên bộ phận",
+        "Báo cáo nhanh và chính xác"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành hàng không, quản trị dịch vụ, du lịch, logistics, ngoại ngữ hoặc ngành liên quan.",
+        "Kinh nghiệm nhân viên mặt đất, cửa ra máy bay hoặc hành lý là lợi thế."
+      ],
+      "day": [
+        "Đầu ca rà soát danh sách chuyến bay, giờ cao điểm, thay đổi khai thác và nguồn lực.",
+        "Trong ca theo dõi từng chuyến, điều phối bộ phận liên quan và xử lý phát sinh.",
+        "Cuối ca tổng hợp báo cáo chậm trễ, sự cố dịch vụ, khiếu nại và việc cần bàn giao."
+      ],
+      "next": "Có thể phát triển lên điều phối cấp cao hoặc trưởng nhóm điều phối nếu quản lý tốt ca trực, dữ liệu vận hành và sự cố."
+    },
+    {
+      "key": "dieu-phoi-dich-vu-san-bay",
+      "title": "Điều phối dịch vụ sân bay",
+      "short": "Điều phối các dịch vụ phục vụ hành khách và chuyến bay trong phạm vi sân bay.",
+      "subtitle": "Vai trò kết nối giữa hành khách, hãng bay, cảng hàng không và các đơn vị dịch vụ.",
+      "role": "Đảm bảo các dịch vụ sân bay được triển khai đúng tiêu chuẩn, đúng thời điểm và phối hợp nhịp nhàng giữa các bên.",
+      "responsibilities": [
+        "Kiểm soát chất lượng dịch vụ trong khu vực hoặc ca trực được giao.",
+        "Phối hợp xử lý khách đặc biệt, khách nối chuyến, thất lạc hành lý, trễ chuyến hoặc quá tải.",
+        "Theo dõi tuân thủ quy trình và đề xuất cải tiến dịch vụ."
+      ],
+      "tasks": [
+        "Phân bổ nhân sự hỗ trợ khu vực quầy, cửa ra máy bay, nối chuyến hoặc hành lý.",
+        "Theo dõi phản hồi hành khách và các điểm nghẽn dịch vụ.",
+        "Làm việc với an ninh, hải quan, xuất nhập cảnh, vệ sinh, xe buýt sân đỗ và các đội hỗ trợ.",
+        "Tổng hợp báo cáo chất lượng dịch vụ, khiếu nại và đề xuất xử lý."
+      ],
+      "skills": [
+        "Điều phối dịch vụ",
+        "Chăm sóc khách hàng",
+        "Quản lý tình huống",
+        "Kỷ luật quy trình"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành hàng không, quản trị dịch vụ, du lịch, khách sạn, ngoại ngữ hoặc quản trị kinh doanh.",
+        "Ưu tiên người có kinh nghiệm phục vụ hành khách, điều phối chuyến bay hoặc vận hành sân bay."
+      ],
+      "day": [
+        "Đầu ca kiểm tra kế hoạch chuyến bay, khu vực đông khách và nhân sự được phân công.",
+        "Trong ca điều phối các điểm dịch vụ, hỗ trợ xử lý sự cố và cập nhật thông tin cho các bên.",
+        "Cuối ca đánh giá chất lượng phục vụ, bàn giao tồn đọng và đề xuất cải thiện quy trình."
+      ],
+      "next": "Muốn lên trưởng nhóm cần rèn quản lý nhân sự, chất lượng dịch vụ, đào tạo đội ngũ và phân tích dữ liệu vận hành."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Giao tiếp dịch vụ",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Tiếng Anh giao tiếp",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Điều phối ca trực",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Xử lý tình huống",
+      "level": "86%",
+      "percent": "86%",
+      "url": ""
+    },
+    {
+      "name": "Tuân thủ quy trình an toàn",
+      "level": "84%",
+      "percent": "84%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Hệ thống và công cụ",
+      "items": [
+        {
+          "text": "Hệ thống làm thủ tục hành khách",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống hiển thị thông tin chuyến bay",
+          "url": ""
+        },
+        {
+          "text": "Bộ đàm và công cụ liên lạc nội bộ",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý ca trực",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Công cụ khảo sát chất lượng dịch vụ",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và đào tạo",
+      "items": [
+        {
+          "text": "Đào tạo an toàn hàng không cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo an ninh hàng không",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo phục vụ hành khách đặc biệt",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo xử lý hàng nguy hiểm theo quy định hàng không",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Ngoại ngữ thứ hai",
+          "url": ""
+        },
+        {
+          "text": "Giao tiếp đa văn hóa",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu dịch vụ",
+          "url": ""
+        },
+        {
+          "text": "Hiểu mã sân bay và mã hãng hàng không",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Hỗ trợ thông tin hành khách cơ bản",
+      "Cao",
+      "Chatbot, ki-ốt tự phục vụ và ứng dụng hãng bay có thể trả lời nhiều câu hỏi lặp lại như giờ bay, cửa ra máy bay, hành lý và thủ tục."
+    ],
+    [
+      "Làm thủ tục tự động",
+      "Trung bình – cao",
+      "Máy tự làm thủ tục, nhận diện giấy tờ và gửi hành lý tự động sẽ giảm bớt phần việc lặp lại tại quầy."
+    ],
+    [
+      "Dự báo ùn tắc và phân bổ nhân sự",
+      "Trung bình",
+      "AI có thể hỗ trợ dự báo lưu lượng khách, điểm nghẽn và nhu cầu nhân sự theo khung giờ, nhưng vẫn cần người điều phối thực tế."
+    ],
+    [
+      "Xử lý sự cố, khiếu nại và điều phối đa bộ phận",
+      "Thấp – trung bình",
+      "Các tình huống căng thẳng, liên quan đến cảm xúc khách hàng, an toàn, an ninh và nhiều bên vẫn cần con người ra quyết định."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Nâng cấp từ phục vụ thông tin đơn giản sang điều phối, xử lý sự cố và quản lý trải nghiệm hành khách.",
+      "Biết sử dụng hệ thống làm thủ tục, thông tin chuyến bay, quản lý ca trực và báo cáo dữ liệu dịch vụ.",
+      "Rèn tiếng Anh, ngoại ngữ thứ hai và giao tiếp đa văn hóa để phục vụ khách quốc tế.",
+      "Hiểu quy trình an toàn, an ninh, khách đặc biệt, hành lý và xử lý bất thường thay vì chỉ làm theo hướng dẫn.",
+      "Phát triển kỹ năng quản lý ca, đào tạo nhân viên, phân tích khiếu nại và cải tiến chất lượng dịch vụ."
+    ]
+  },
+  "forecast": [
+    [
+      "Tự động hóa làm giảm việc lặp lại tại quầy",
+      "Máy tự làm thủ tục, ứng dụng di động, cửa tự động và gửi hành lý tự động sẽ giảm nhu cầu với các nhiệm vụ chỉ nhập liệu hoặc hướng dẫn đơn giản."
+    ],
+    [
+      "Nhu cầu điều phối và xử lý bất thường vẫn quan trọng",
+      "Khi lưu lượng khách tăng, sân bay cần người phối hợp nhiều bộ phận, xử lý trễ chuyến, quá tải, khách nối chuyến, khiếu nại và tình huống đặc biệt."
+    ],
+    [
+      "Dịch vụ sân bay sẽ gắn chặt với dữ liệu và trải nghiệm khách hàng",
+      "Người biết đọc chỉ số dịch vụ, phân tích phản hồi khách hàng và cải tiến quy trình sẽ có lợi thế rõ rệt so với người chỉ làm theo ca."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Quản trị khách sạn",
+      "url": "/nghe-nghiep/quan-tri-khach-san",
+      "desc": "Phù hợp người muốn chuyển từ dịch vụ sân bay sang quản lý lưu trú, lễ tân, vận hành khách sạn và trải nghiệm khách hàng."
+    },
+    {
+      "title": "Chăm sóc khách hàng",
+      "url": "/nghe-nghiep/cham-soc-khach-hang",
+      "desc": "Gần với điều phối dịch vụ hàng không ở kỹ năng giao tiếp, xử lý khiếu nại, quản lý trải nghiệm khách và làm việc theo tiêu chuẩn dịch vụ."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Khu vực có Tân Sơn Nhất, kết nối Long Thành và hệ sinh thái du lịch, thương mại, khách sạn, logistics lớn; nhu cầu nhân sự mặt đất, điều phối và dịch vụ sân bay rất mạnh."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nội Bài là cửa ngõ hàng không lớn phía Bắc, có nhiều chuyến bay quốc tế, nội địa, hàng hóa và nhu cầu nhân sự dịch vụ sân bay ổn định."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Sau sáp nhập với Quảng Nam, khu vực Đà Nẵng mới có lợi thế du lịch, nghỉ dưỡng, hội nghị và sân bay quốc tế, phù hợp nhóm nghề dịch vụ hàng không."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Cao",
+      "Khu vực Cam Ranh – Nha Trang có nhu cầu lớn từ khách du lịch, chuyến bay quốc tế mùa cao điểm và dịch vụ sân bay gắn với du lịch biển."
+    ],
+    [
+      "An Giang mới",
+      "Trung bình – cao",
+      "Khu vực bao gồm Phú Quốc sau sáp nhập Kiên Giang vào An Giang, có nhu cầu dịch vụ hàng không gắn với du lịch đảo và khách quốc tế."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Khu vực Hải Phòng mới có lợi thế cảng biển, công nghiệp, logistics và sân bay Cát Bi, tạo nhu cầu nhân sự dịch vụ hàng không và vận hành mặt đất."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao vào giờ cao điểm, mùa du lịch, dịp lễ Tết, khi chuyến bay trễ, hủy hoặc thay đổi cửa ra máy bay.",
+        "Công việc yêu cầu đứng nhiều, di chuyển nhiều, giao tiếp liên tục và giữ thái độ chuyên nghiệp ngay cả khi khách căng thẳng.",
+        "Sai sót trong giấy tờ, hành lý, thông tin chuyến bay hoặc phối hợp ca có thể ảnh hưởng trực tiếp đến trải nghiệm khách và giờ bay."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Làm việc theo ca, cuối tuần, lễ Tết và khung giờ sớm hoặc muộn là đặc thù phổ biến.",
+        "Người mới thường ít chủ động về lịch hơn, nhưng khi lên điều phối hoặc quản lý ca có thể kiểm soát lịch tốt hơn.",
+        "Mùa cao điểm du lịch và giai đoạn tăng chuyến có thể phải tăng ca hoặc đổi ca linh hoạt."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Đứng lâu, di chuyển nhiều và làm ca đêm có thể ảnh hưởng giấc ngủ, chân, lưng và sức khỏe tổng thể.",
+        "Áp lực cảm xúc khi xử lý khách khó, khiếu nại hoặc chuyến bay bất thường có thể gây căng thẳng tinh thần.",
+        "Cần chú ý ngủ bù, ăn uống đúng giờ, chăm sóc giọng nói và quản lý năng lượng trong ca dài."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Môi trường sân bay nhìn chuyên nghiệp nhưng áp lực thời gian và quy trình rất chặt.",
+        "Người chỉ biết phục vụ theo kịch bản sẽ khó lên cao; người biết điều phối, xử lý bất thường và quản lý ca sẽ có lợi thế.",
+        "Thái độ, tác phong, ngoại ngữ và khả năng giữ bình tĩnh nhiều khi quan trọng không kém bằng cấp."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Nghĩ công việc hàng không chỉ cần ngoại hình mà xem nhẹ kỷ luật, quy trình và áp lực ca kíp.",
+    "Không rèn tiếng Anh giao tiếp và khả năng giải thích rõ ràng cho khách quốc tế.",
+    "Mất bình tĩnh khi khách khiếu nại, chuyến bay trễ hoặc nhiều bộ phận cùng gây áp lực.",
+    "Không ghi nhận và bàn giao sự cố đầy đủ sau ca trực.",
+    "Chỉ làm việc theo hướng dẫn mà không học cách điều phối, đọc thông tin khai thác và hiểu toàn bộ luồng phục vụ chuyến bay."
+  ],
+  "faq": [
+    [
+      "Nghề điều phối dịch vụ hàng không có dễ xin việc không?",
+      "Có cơ hội, nhất là tại các sân bay lớn và khu vực du lịch. Tuy nhiên, vị trí tốt thường yêu cầu tiếng Anh, tác phong dịch vụ, khả năng làm ca, sức khỏe tốt và tuân thủ quy trình nghiêm ngặt."
+    ],
+    [
+      "Nhân viên mặt đất và điều phối dịch vụ khác nhau như thế nào?",
+      "Nhân viên mặt đất thường trực tiếp hỗ trợ hành khách tại quầy, cửa ra máy bay hoặc khu vực hành lý. Điều phối dịch vụ theo dõi và phối hợp nhiều khâu trong ca để đảm bảo chuyến bay và dịch vụ hành khách diễn ra đúng kế hoạch."
+    ],
+    [
+      "Nghề này có cần tiếng Anh không?",
+      "Có. Tiếng Anh là lợi thế gần như bắt buộc ở sân bay quốc tế, đặc biệt khi hỗ trợ khách nước ngoài, làm việc với hãng bay quốc tế hoặc xử lý tình huống bất thường."
+    ],
+    [
+      "Người học du lịch hoặc khách sạn có chuyển sang nghề này được không?",
+      "Có. Nền tảng dịch vụ, giao tiếp, ngoại ngữ và chăm sóc khách hàng rất phù hợp. Cần học thêm quy trình sân bay, an toàn, an ninh hàng không, hành lý và vận hành chuyến bay."
+    ],
+    [
+      "AI có làm nghề này mất việc không?",
+      "AI và tự động hóa sẽ giảm bớt các việc lặp lại như trả lời thông tin cơ bản hoặc làm thủ tục đơn giản. Nhưng điều phối, xử lý sự cố, chăm sóc khách khó và phối hợp đa bộ phận vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Hàng không Việt Nam",
+      "strength": "Phù hợp nhất với người muốn theo hàng không, quản lý hoạt động bay, dịch vụ hàng không và vận hành sân bay.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Hàng không Việt Nam",
+      "strength": "Phù hợp người muốn học thực hành nghiệp vụ hàng không, dịch vụ mặt đất và các quy trình phục vụ sân bay.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng tốt về quản trị dịch vụ, du lịch, kinh doanh và quản lý vận hành.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Xã hội và Nhân văn TP.HCM",
+      "strength": "Phù hợp người muốn phát triển nền tảng ngoại ngữ, du lịch, giao tiếp và dịch vụ khách hàng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Văn Lang",
+      "strength": "Có các hướng đào tạo liên quan đến du lịch, quản trị dịch vụ, khách sạn và kỹ năng dịch vụ.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Điều phối dịch vụ hàng không là nghề có môi trường chuyên nghiệp, nhu cầu ổn định và cơ hội phát triển rõ trong hệ sinh thái hàng không – du lịch – dịch vụ. Nghề này phù hợp với người giao tiếp tốt, kỷ luật, chịu được ca kíp và giữ bình tĩnh trong áp lực thời gian. Để đi xa, người làm cần nâng cấp từ phục vụ tuyến đầu sang điều phối, quản lý ca trực, xử lý bất thường, đào tạo đội ngũ, phân tích chất lượng dịch vụ và quản trị trải nghiệm hành khách."
+}

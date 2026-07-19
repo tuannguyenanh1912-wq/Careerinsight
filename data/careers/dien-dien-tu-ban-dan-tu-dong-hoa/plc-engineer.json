@@ -1,0 +1,713 @@
+{
+  "context": {
+    "field": "Điện – Điện tử – Bán dẫn – Tự động hóa",
+    "fieldUrl": "/linh-vuc/dien-dien-tu-ban-dan-tu-dong-hoa",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "PLC Engineer",
+  "lead": "PLC Engineer là nghề dành cho người thích điều khiển máy móc, dây chuyền sản xuất, hệ thống tự động hóa và xử lý vấn đề kỹ thuật trong môi trường công nghiệp. Ở Việt Nam, nghề này có nhu cầu tốt nhờ sự phát triển của điện tử, bán dẫn, cơ khí chính xác, thực phẩm, dược phẩm, logistics, năng lượng và nhà máy thông minh. Để đi xa, kỹ sư PLC không chỉ biết lập trình bộ điều khiển mà cần hiểu điện công nghiệp, cảm biến, biến tần, truyền thông công nghiệp, giao diện vận hành, hệ thống giám sát, an toàn máy, vận hành nhà máy và quản lý đội kỹ thuật.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích máy móc và hệ thống",
+        "ci-good"
+      ],
+      [
+        "Tư duy logic mạnh",
+        "ci-good"
+      ],
+      [
+        "Giỏi xử lý sự cố",
+        "ci-good"
+      ],
+      [
+        "Có thể đi công tác nhà máy",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại áp lực chạy máy",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo kỹ thuật",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu bản chất điều khiển tự động, tín hiệu vào ra, cảm biến, cơ cấu chấp hành và trình tự vận hành máy.",
+      "Có khả năng đọc bản vẽ điện, phân tích lỗi, kiểm tra tín hiệu và xử lý sự cố tại nhà máy.",
+      "Lập trình rõ ràng, có cấu trúc, dễ bảo trì và có tư duy an toàn khi điều khiển thiết bị thật.",
+      "Biết phối hợp với cơ khí, điện, vận hành, bảo trì, nhà cung cấp máy và quản lý sản xuất."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "PLC Engineer"
+    ],
+    [
+      "Tên tiếng Việt",
+      "Kỹ sư lập trình PLC / Kỹ sư điều khiển tự động"
+    ],
+    [
+      "Tên quốc tế",
+      "PLC Engineer / Automation Control Engineer"
+    ],
+    [
+      "Lĩnh vực",
+      "Điện – điện tử – bán dẫn – tự động hóa"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, lập trình điều khiển, hệ thống công nghiệp"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–42"
+    ],
+    [
+      "Môi trường",
+      "Nhà máy, xưởng sản xuất, phòng kỹ thuật, công trường lắp đặt, văn phòng dự án tự động hóa"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/tiêu chuẩn",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Bộ phận điện, cơ khí, bảo trì, sản xuất, nhà cung cấp thiết bị, tích hợp hệ thống, robot công nghiệp, an toàn máy và quản lý nhà máy"
+    ]
+  ],
+  "path": [
+    {
+      "key": "plc-engineer",
+      "title": "Kỹ sư PLC",
+      "income": "12–22 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề PLC, thường tham gia đọc bản vẽ điện, đấu nối tín hiệu, lập trình chức năng đơn giản, nạp chương trình, kiểm tra thiết bị và hỗ trợ chạy thử máy.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần hiểu điện công nghiệp, tín hiệu số, tín hiệu tương tự, cảm biến, biến tần và nguyên lý vận hành máy trước khi cố học quá nhiều phần mềm.",
+      "tasks": [
+        "Đọc bản vẽ điện và danh sách tín hiệu vào ra",
+        "Lập trình các chức năng điều khiển cơ bản",
+        "Nạp chương trình và kiểm tra tín hiệu trên tủ điện hoặc máy",
+        "Hỗ trợ chạy thử, bàn giao và xử lý lỗi đơn giản"
+      ],
+      "skills": [
+        "Điện công nghiệp cơ bản",
+        "Đọc bản vẽ điện",
+        "Lập trình PLC cơ bản",
+        "Kiểm tra tín hiệu và xử lý lỗi"
+      ],
+      "next": [
+        "Nắm chắc nguyên lý tín hiệu vào ra, rơ-le, cảm biến, van điện, động cơ và biến tần",
+        "Lập trình được trình tự vận hành máy đơn giản, liên động và cảnh báo lỗi",
+        "Biết dùng ít nhất một hệ PLC phổ biến như Siemens, Mitsubishi, Omron hoặc Allen-Bradley",
+        "Rèn kỹ năng ghi chú chương trình, sao lưu phiên bản và kiểm tra an toàn trước khi chạy máy"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu thiết bị, hướng dẫn phần mềm, cảnh báo lỗi và email kỹ thuật bằng tiếng Anh.",
+        "skills": "PLC, HMI, biến tần, cảm biến, bản vẽ điện, kiểm tra tín hiệu và tuân thủ quy trình nhà máy.",
+        "discipline": "Yêu cầu cao về an toàn điện, kiểm soát thay đổi chương trình, ghi nhận lỗi và bàn giao tài liệu."
+      }
+    },
+    {
+      "key": "senior-plc-engineer",
+      "title": "Kỹ sư PLC cấp cao",
+      "income": "22–40 triệu/tháng",
+      "desc": "Phụ trách lập trình các cụm máy hoặc dây chuyền phức tạp hơn, xử lý lỗi vận hành, tối ưu chu trình máy và hướng dẫn kỹ sư mới.",
+      "insight": "Đây là bước chuyển từ lập trình từng chức năng sang thiết kế logic điều khiển có cấu trúc. Người làm tốt cần hiểu quy trình công nghệ, an toàn, truyền thông công nghiệp và cách giảm thời gian dừng máy.",
+      "tasks": [
+        "Thiết kế cấu trúc chương trình PLC cho máy hoặc dây chuyền",
+        "Tích hợp PLC với HMI, biến tần, cân, cảm biến, servo hoặc robot",
+        "Xử lý sự cố dừng máy, lỗi tín hiệu và lỗi truyền thông",
+        "Hướng dẫn kỹ sư mới và chuẩn hóa tài liệu kỹ thuật"
+      ],
+      "skills": [
+        "Lập trình PLC nâng cao",
+        "Giao diện vận hành HMI",
+        "Truyền thông công nghiệp",
+        "Phân tích lỗi hệ thống"
+      ],
+      "next": [
+        "Thiết kế được cấu trúc chương trình dễ bảo trì cho dây chuyền phức tạp",
+        "Hiểu mạng truyền thông công nghiệp như Profinet, Modbus, Ethernet/IP hoặc CC-Link",
+        "Biết tối ưu thời gian chu kỳ, giảm lỗi vận hành và cải thiện độ ổn định máy",
+        "Rèn kỹ năng làm việc với sản xuất, bảo trì, cơ khí và nhà cung cấp thiết bị"
+      ],
+      "fdi": {
+        "salary": "35–65 triệu/tháng",
+        "english": "Cần trao đổi kỹ thuật, đọc tài liệu chuyên sâu và làm việc với chuyên gia nước ngoài ở mức khá.",
+        "skills": "PLC nâng cao, HMI, SCADA cơ bản, servo, biến tần, truyền thông công nghiệp, xử lý lỗi dây chuyền.",
+        "discipline": "Áp lực cao khi chạy thử, bảo trì khẩn cấp hoặc xử lý lỗi ảnh hưởng đến sản lượng nhà máy."
+      }
+    },
+    {
+      "key": "plc-team-leader",
+      "title": "Trưởng nhóm PLC",
+      "income": "35–65 triệu/tháng",
+      "desc": "Quản lý nhóm kỹ sư PLC, phân công lập trình, kiểm tra thiết kế điều khiển, chuẩn hóa mã chương trình, hỗ trợ chạy thử và chịu trách nhiệm kỹ thuật cho nhiều hạng mục tự động hóa.",
+      "insight": "Trưởng nhóm PLC cần chuyển từ làm kỹ thuật cá nhân sang quản lý chất lượng hệ thống. Năng lực quan trọng là phân tích yêu cầu, chia việc, kiểm soát rủi ro, huấn luyện đội ngũ và đảm bảo máy chạy ổn định.",
+      "tasks": [
+        "Phân công và kiểm tra công việc của kỹ sư PLC",
+        "Rà soát cấu trúc chương trình, tiêu chuẩn đặt tên, liên động và cảnh báo",
+        "Làm việc với khách hàng, sản xuất, bảo trì và nhà cung cấp thiết bị",
+        "Hỗ trợ xử lý lỗi phức tạp và nghiệm thu hệ thống"
+      ],
+      "skills": [
+        "Quản lý nhóm kỹ thuật",
+        "Thiết kế hệ thống điều khiển",
+        "Chuẩn hóa chương trình PLC",
+        "Quản lý chạy thử và nghiệm thu"
+      ],
+      "next": [
+        "Xây dựng tiêu chuẩn lập trình và thư viện dùng chung cho nhóm",
+        "Hiểu quản lý tiến độ, chi phí, vật tư và rủi ro kỹ thuật của dự án tự động hóa",
+        "Nâng cao năng lực giao tiếp với quản lý nhà máy, khách hàng và đối tác thiết bị",
+        "Phát triển tư duy quản lý hệ thống điều khiển thay vì chỉ xử lý từng máy riêng lẻ"
+      ],
+      "fdi": {
+        "salary": "60–95 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp kỹ thuật, viết báo cáo, đào tạo và trao đổi với chuyên gia nước ngoài.",
+        "skills": "Quản lý nhóm PLC, SCADA, tiêu chuẩn lập trình, an toàn máy, xử lý lỗi dây chuyền, quản lý tài liệu kỹ thuật.",
+        "discipline": "Yêu cầu cao về chuẩn hóa, an toàn, kiểm soát thay đổi và trách nhiệm khi hệ thống ảnh hưởng đến sản xuất."
+      }
+    },
+    {
+      "key": "control-system-manager",
+      "title": "Quản lý hệ thống điều khiển",
+      "income": "55–100 triệu/tháng",
+      "desc": "Vai trò quản lý cấp hệ thống, chịu trách nhiệm về kiến trúc điều khiển, ổn định dây chuyền, nâng cấp tự động hóa, tích hợp dữ liệu sản xuất và quản trị rủi ro kỹ thuật trong nhà máy hoặc dự án.",
+      "insight": "Ở cấp này, PLC chỉ là một phần của hệ thống. Người làm tốt cần hiểu tổng thể điều khiển, giám sát, dữ liệu, an toàn, bảo trì, năng suất và chiến lược số hóa nhà máy.",
+      "tasks": [
+        "Quản lý hệ thống PLC, HMI, SCADA, biến tần, servo, robot và mạng công nghiệp",
+        "Lập kế hoạch nâng cấp hệ thống điều khiển và tự động hóa",
+        "Phối hợp với sản xuất, bảo trì, công nghệ thông tin công nghiệp và ban quản lý nhà máy",
+        "Kiểm soát an toàn, dự phòng, sao lưu chương trình và tiêu chuẩn vận hành"
+      ],
+      "skills": [
+        "Kiến trúc hệ thống điều khiển",
+        "Quản lý tự động hóa nhà máy",
+        "Tích hợp dữ liệu sản xuất",
+        "Quản trị rủi ro kỹ thuật"
+      ],
+      "next": [
+        "Nắm vững chiến lược tự động hóa và chuyển đổi số nhà máy",
+        "Có khả năng quản lý ngân sách nâng cấp thiết bị và dự án kỹ thuật",
+        "Hiểu an toàn máy, an ninh mạng công nghiệp và độ tin cậy hệ thống",
+        "Phát triển năng lực lãnh đạo kỹ thuật cấp phòng ban"
+      ],
+      "fdi": {
+        "salary": "90–160 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, nhà cung cấp thiết bị, chuyên gia nước ngoài và báo cáo cấp vùng.",
+        "skills": "Quản lý hệ thống điều khiển, SCADA, dữ liệu sản xuất, an toàn máy, an ninh mạng công nghiệp, quản lý dự án tự động hóa.",
+        "discipline": "Chuẩn mực làm việc cao, yêu cầu hệ thống ổn định, truy xuất thay đổi rõ ràng và giảm rủi ro dừng dây chuyền."
+      }
+    },
+    {
+      "key": "automation-technical-director",
+      "title": "Giám đốc kỹ thuật tự động hóa",
+      "income": "90–250+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình kỹ thuật tự động hóa, chịu trách nhiệm chiến lược công nghệ, tiêu chuẩn kỹ thuật, đội ngũ kỹ sư, ngân sách nâng cấp, lựa chọn nền tảng điều khiển và hiệu quả tự động hóa toàn doanh nghiệp.",
+      "insight": "Ở cấp giám đốc kỹ thuật tự động hóa, năng lực lập trình PLC chỉ là nền tảng. Điều quan trọng hơn là tầm nhìn công nghệ, quản trị hệ thống, quản lý con người, ngân sách, an toàn, năng suất và khả năng kết nối kỹ thuật với mục tiêu kinh doanh.",
+      "tasks": [
+        "Xây dựng chiến lược tự động hóa và số hóa nhà máy",
+        "Quản lý đội ngũ kỹ sư điều khiển, điện, robot và tích hợp hệ thống",
+        "Phê duyệt tiêu chuẩn kỹ thuật, kiến trúc điều khiển và kế hoạch đầu tư thiết bị",
+        "Làm việc với ban lãnh đạo, nhà cung cấp, tập đoàn mẹ và các phòng ban sản xuất"
+      ],
+      "skills": [
+        "Chiến lược tự động hóa",
+        "Lãnh đạo kỹ thuật cấp cao",
+        "Quản lý ngân sách công nghệ",
+        "Quản trị hệ thống sản xuất thông minh"
+      ],
+      "next": [
+        "Giám đốc kỹ thuật nhà máy",
+        "Giám đốc vận hành sản xuất",
+        "Tư vấn tự động hóa công nghiệp cấp cao",
+        "Điều hành doanh nghiệp tích hợp hệ thống tự động hóa"
+      ],
+      "fdi": {
+        "salary": "150–350+ triệu/tháng tùy quy mô nhà máy hoặc tập đoàn",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành để làm việc với lãnh đạo khu vực, tập đoàn, nhà cung cấp toàn cầu và chuyên gia quốc tế.",
+        "skills": "Chiến lược tự động hóa, quản trị công nghệ, sản xuất thông minh, an toàn hệ thống, quản lý đội ngũ, quản lý ngân sách và đổi mới kỹ thuật.",
+        "discipline": "Áp lực rất cao vì quyết định kỹ thuật ảnh hưởng trực tiếp đến năng suất, chất lượng, chi phí, an toàn và năng lực cạnh tranh của doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-plc",
+      "title": "Kỹ sư PLC",
+      "short": "Lập trình và kiểm tra bộ điều khiển PLC cho máy móc, dây chuyền và hệ thống sản xuất.",
+      "subtitle": "Vị trí nền tảng trong tự động hóa công nghiệp.",
+      "role": "Thiết kế, lập trình, nạp chương trình, kiểm tra tín hiệu và hỗ trợ vận hành hệ thống điều khiển dùng PLC.",
+      "responsibilities": [
+        "Đảm bảo máy hoặc dây chuyền vận hành đúng trình tự điều khiển.",
+        "Kiểm tra tín hiệu vào ra, liên động, cảnh báo và điều kiện an toàn.",
+        "Phối hợp với điện, cơ khí, bảo trì và vận hành để xử lý lỗi."
+      ],
+      "tasks": [
+        "Đọc bản vẽ điện và danh sách tín hiệu.",
+        "Lập trình PLC cho các chức năng điều khiển.",
+        "Kết nối PLC với màn hình vận hành, biến tần, cảm biến hoặc thiết bị ngoại vi.",
+        "Hỗ trợ chạy thử, sửa lỗi và bàn giao tài liệu."
+      ],
+      "skills": [
+        "Lập trình PLC",
+        "Đọc bản vẽ điện",
+        "Kiểm tra tín hiệu",
+        "Điện công nghiệp"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành tự động hóa, điện – điện tử, cơ điện tử, điều khiển, điện công nghiệp hoặc ngành kỹ thuật liên quan.",
+        "Có thể bắt đầu từ kỹ thuật viên điện, bảo trì hoặc cơ điện nếu có nền tảng thực hành tốt và tự học lập trình PLC."
+      ],
+      "day": [
+        "Sáng kiểm tra yêu cầu kỹ thuật, bản vẽ điện và danh sách tín hiệu cần xử lý.",
+        "Trong ngày lập trình, kiểm tra tín hiệu, nạp chương trình và phối hợp với cơ khí hoặc điện.",
+        "Cuối ngày ghi nhận lỗi, cập nhật chương trình, sao lưu phiên bản và báo cáo tiến độ."
+      ],
+      "next": "Muốn lên kỹ sư PLC cấp cao cần làm chủ ít nhất một hệ PLC phổ biến, hiểu truyền thông công nghiệp, HMI, biến tần, servo và xử lý lỗi dây chuyền."
+    },
+    {
+      "key": "ky-su-lap-trinh-plc",
+      "title": "Kỹ sư lập trình PLC",
+      "short": "Tập trung vào thiết kế logic điều khiển, cấu trúc chương trình và tối ưu vận hành máy.",
+      "subtitle": "Phù hợp người mạnh về logic, thuật toán điều khiển và xử lý tình huống kỹ thuật.",
+      "role": "Xây dựng chương trình điều khiển cho máy tự động, dây chuyền sản xuất hoặc hệ thống công nghiệp theo yêu cầu công nghệ.",
+      "responsibilities": [
+        "Đảm bảo chương trình PLC rõ ràng, ổn định và dễ bảo trì.",
+        "Thiết kế logic điều khiển an toàn, đúng trình tự và phù hợp quy trình vận hành.",
+        "Tối ưu thời gian chu kỳ, giảm lỗi vận hành và giảm thời gian dừng máy."
+      ],
+      "tasks": [
+        "Phân tích yêu cầu vận hành của máy hoặc dây chuyền.",
+        "Xây dựng cấu trúc chương trình PLC.",
+        "Lập trình liên động, cảnh báo, chế độ tay, chế độ tự động và xử lý lỗi.",
+        "Kiểm thử chương trình trước và trong quá trình chạy thử."
+      ],
+      "skills": [
+        "Tư duy logic",
+        "Lập trình PLC nâng cao",
+        "Thiết kế trình tự điều khiển",
+        "Kiểm thử và sửa lỗi"
+      ],
+      "degree": [
+        "Đại học tự động hóa, điều khiển, điện – điện tử, cơ điện tử hoặc kỹ thuật liên quan.",
+        "Ưu tiên người có kinh nghiệm thực tế với máy công nghiệp, dây chuyền hoặc hệ thống tích hợp."
+      ],
+      "day": [
+        "Sáng phân tích yêu cầu, sơ đồ trạng thái và các tình huống lỗi cần xử lý.",
+        "Trong ngày viết chương trình, mô phỏng hoặc kiểm tra trên thiết bị thật.",
+        "Cuối ngày rà soát logic, cập nhật tài liệu và sao lưu chương trình."
+      ],
+      "next": "Có thể phát triển lên kỹ sư PLC cấp cao, trưởng nhóm PLC hoặc kiến trúc sư hệ thống điều khiển."
+    },
+    {
+      "key": "ky-su-dieu-khien-tu-dong",
+      "title": "Kỹ sư điều khiển tự động",
+      "short": "Thiết kế và tích hợp hệ thống điều khiển gồm PLC, cảm biến, biến tần, servo, HMI, SCADA và thiết bị công nghiệp.",
+      "subtitle": "Vai trò rộng hơn PLC, phù hợp với người muốn đi sâu vào hệ thống tự động hóa tổng thể.",
+      "role": "Thiết kế, tích hợp, vận hành và tối ưu hệ thống điều khiển tự động trong nhà máy hoặc dự án công nghiệp.",
+      "responsibilities": [
+        "Đảm bảo hệ thống điều khiển hoạt động ổn định, an toàn và phù hợp quy trình sản xuất.",
+        "Kết nối nhiều thiết bị công nghiệp thành một hệ thống vận hành thống nhất.",
+        "Hỗ trợ nâng cấp tự động hóa, thu thập dữ liệu và cải thiện năng suất."
+      ],
+      "tasks": [
+        "Thiết kế giải pháp điều khiển cho máy hoặc dây chuyền.",
+        "Tích hợp PLC với HMI, SCADA, biến tần, servo, robot hoặc cảm biến thông minh.",
+        "Kiểm tra truyền thông công nghiệp và xử lý lỗi hệ thống.",
+        "Phối hợp chạy thử, nghiệm thu và đào tạo vận hành."
+      ],
+      "skills": [
+        "Tích hợp hệ thống điều khiển",
+        "Truyền thông công nghiệp",
+        "HMI/SCADA",
+        "Tối ưu vận hành"
+      ],
+      "degree": [
+        "Đại học tự động hóa, điều khiển, cơ điện tử, điện – điện tử, robot hoặc kỹ thuật liên quan.",
+        "Ưu tiên người có trải nghiệm cả phần điện, phần mềm điều khiển và vận hành thực tế."
+      ],
+      "day": [
+        "Sáng kiểm tra yêu cầu hệ thống, trạng thái thiết bị và kế hoạch chạy thử.",
+        "Trong ngày cấu hình thiết bị, kiểm tra truyền thông, tối ưu logic và xử lý lỗi.",
+        "Cuối ngày cập nhật tài liệu, hướng dẫn vận hành và danh sách vấn đề cần xử lý."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm PLC, quản lý hệ thống điều khiển, kỹ sư tự động hóa công nghiệp hoặc robot công nghiệp."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Lập trình PLC",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Đọc bản vẽ điện",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "HMI/SCADA",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Truyền thông công nghiệp",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Xử lý sự cố nhà máy",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm và nền tảng kỹ thuật",
+      "items": [
+        {
+          "text": "TIA Portal",
+          "url": ""
+        },
+        {
+          "text": "GX Works",
+          "url": ""
+        },
+        {
+          "text": "CX-Programmer / Sysmac Studio",
+          "url": ""
+        },
+        {
+          "text": "Studio 5000",
+          "url": ""
+        },
+        {
+          "text": "WinCC",
+          "url": ""
+        },
+        {
+          "text": "AutoCAD Electrical",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Thiết bị và hệ thống cần biết",
+      "items": [
+        {
+          "text": "PLC Siemens, Mitsubishi, Omron, Allen-Bradley",
+          "url": ""
+        },
+        {
+          "text": "HMI",
+          "url": ""
+        },
+        {
+          "text": "SCADA",
+          "url": ""
+        },
+        {
+          "text": "Biến tần",
+          "url": ""
+        },
+        {
+          "text": "Servo",
+          "url": ""
+        },
+        {
+          "text": "Cảm biến công nghiệp",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Chứng chỉ PLC Siemens hoặc Mitsubishi",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn điện",
+          "url": ""
+        },
+        {
+          "text": "Robot công nghiệp",
+          "url": ""
+        },
+        {
+          "text": "An toàn máy",
+          "url": ""
+        },
+        {
+          "text": "An ninh mạng công nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kỹ thuật tự động hóa",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết đoạn mã PLC đơn giản",
+      "Trung bình",
+      "AI có thể hỗ trợ gợi ý logic, cấu trúc chương trình và đoạn mã mẫu, nhưng vẫn cần kỹ sư kiểm tra trên thiết bị thật và đảm bảo an toàn."
+    ],
+    [
+      "Tạo tài liệu kỹ thuật và hướng dẫn vận hành",
+      "Trung bình – cao",
+      "AI hỗ trợ tốt trong việc chuẩn hóa tài liệu, dịch tài liệu thiết bị, viết hướng dẫn vận hành và tổng hợp lỗi thường gặp."
+    ],
+    [
+      "Phân tích lỗi từ nhật ký và dữ liệu sản xuất",
+      "Trung bình",
+      "AI có thể phát hiện mẫu lỗi hoặc gợi ý nguyên nhân, nhưng kỹ sư vẫn cần kiểm tra tín hiệu, thiết bị, điều kiện vận hành và hiện trường."
+    ],
+    [
+      "Chạy thử, nghiệm thu và xử lý sự cố máy thật",
+      "Thấp",
+      "Công việc phụ thuộc vào thiết bị vật lý, an toàn, dây điện, cơ khí, vận hành và trách nhiệm tại nhà máy nên khó tự động hóa hoàn toàn."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để đọc tài liệu thiết bị, tạo tài liệu kỹ thuật, kiểm tra logic và hỗ trợ phân tích lỗi.",
+      "Nâng cấp từ lập trình PLC đơn lẻ sang thiết kế hệ thống điều khiển, HMI/SCADA, truyền thông công nghiệp và tích hợp dữ liệu.",
+      "Hiểu an toàn điện, an toàn máy và quy trình chạy thử để không phụ thuộc mù quáng vào mã gợi ý.",
+      "Học thêm robot công nghiệp, servo, thị giác máy và dữ liệu sản xuất để tăng giá trị trong nhà máy thông minh.",
+      "Phát triển tiếng Anh kỹ thuật vì tài liệu thiết bị, phần mềm và dự án FDI thường dùng tiếng Anh."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhà máy thông minh làm tăng nhu cầu kỹ sư điều khiển",
+      "Sản xuất điện tử, bán dẫn, cơ khí chính xác, thực phẩm, dược phẩm và logistics ngày càng cần tự động hóa, giám sát dữ liệu và giảm phụ thuộc lao động thủ công."
+    ],
+    [
+      "PLC vẫn là nền tảng quan trọng trong công nghiệp",
+      "Dù công nghệ phần mềm phát triển, PLC vẫn được dùng rộng rãi vì độ ổn định, khả năng làm việc trong môi trường công nghiệp và tính an toàn khi điều khiển thiết bị thật."
+    ],
+    [
+      "Kỹ sư chỉ biết lập trình cơ bản sẽ bị cạnh tranh",
+      "Người chỉ biết nạp chương trình hoặc sửa lỗi đơn giản sẽ khó tăng thu nhập mạnh. Lợi thế thuộc về người hiểu hệ thống, dữ liệu, robot, an toàn và quản lý kỹ thuật."
+    ],
+    [
+      "Bán dẫn và điện tử tạo thêm nhu cầu kỹ thuật tự động hóa chính xác",
+      "Các nhà máy điện tử, linh kiện, kiểm thử, đóng gói và thiết bị bán dẫn cần hệ thống điều khiển ổn định, truy xuất dữ liệu và bảo trì chính xác."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Tự động hóa công nghiệp",
+      "url": "/nghe-nghiep/tu-dong-hoa-cong-nghiep",
+      "desc": "Hướng mở rộng tự nhiên từ PLC sang thiết kế, tích hợp và quản lý toàn bộ hệ thống tự động hóa trong nhà máy."
+    },
+    {
+      "title": "Robot công nghiệp",
+      "url": "/nghe-nghiep/robot-cong-nghiep",
+      "desc": "Phù hợp người muốn làm sâu về cánh tay robot, dây chuyền tự động, servo, cảm biến, thị giác máy và tích hợp robot với PLC."
+    }
+  ],
+  "market": [
+    [
+      "Bắc Ninh mới",
+      "Rất cao",
+      "Cụm công nghiệp điện tử, linh kiện, thiết bị và chuỗi cung ứng phía Bắc tạo nhu cầu lớn về kỹ sư PLC, tự động hóa, bảo trì điều khiển và tích hợp dây chuyền."
+    ],
+    [
+      "Thái Nguyên mới",
+      "Rất cao",
+      "Khu vực có nền tảng điện tử lớn, đang được chú ý thêm ở mảng bán dẫn, kiểm thử, linh kiện và sản xuất công nghệ cao; nhu cầu kỹ sư điều khiển và bảo trì tự động hóa tăng."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Mạnh về cảng biển, logistics, sản xuất công nghiệp, ô tô, điện tử và khu công nghiệp; phù hợp kỹ sư PLC trong nhà máy và hệ thống tự động hóa kho bãi."
+    ],
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Sau sắp xếp địa giới, vùng công nghiệp – dịch vụ – cảng biển – logistics mở rộng tạo nhu cầu lớn về tự động hóa, điện công nghiệp, robot, nhà máy thông minh và bảo trì kỹ thuật."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Nhiều khu công nghiệp, sản xuất, logistics, cơ khí, thực phẩm, bao bì và nhà máy FDI cần kỹ sư PLC cho dây chuyền và hệ thống điều khiển."
+    ],
+    [
+      "Hà Nội",
+      "Cao",
+      "Tập trung văn phòng kỹ thuật, công ty tích hợp hệ thống, trung tâm nghiên cứu, nhà máy vùng ven và đầu mối tuyển dụng kỹ sư tự động hóa phía Bắc."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có nhu cầu ở mảng điện, điện tử, cơ khí, công nghiệp nhẹ, trung tâm kỹ thuật và doanh nghiệp công nghệ, tuy quy mô thị trường nhỏ hơn các vùng công nghiệp lớn."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh khi chạy thử máy, bàn giao dây chuyền, dừng máy khẩn cấp hoặc lỗi ảnh hưởng đến sản lượng.",
+        "Một lỗi nhỏ trong logic điều khiển, đấu nối tín hiệu hoặc liên động an toàn có thể gây hỏng thiết bị, dừng dây chuyền hoặc rủi ro an toàn.",
+        "Công việc đòi hỏi tập trung cao, kiểm tra nhiều bước và chịu trách nhiệm khi hệ thống vận hành thật."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Kỹ sư làm trong nhà máy ổn định có thể có lịch làm việc đều hơn, nhưng vẫn có ca trực hoặc xử lý sự cố ngoài giờ.",
+        "Kỹ sư làm dự án tích hợp hệ thống thường phải đi công tác, chạy thử tại nhà máy khách hàng và làm ngoài giờ vào giai đoạn nghiệm thu.",
+        "Khi lên quản lý kỹ thuật, áp lực trách nhiệm tăng nhưng có quyền chủ động cao hơn và thu nhập tốt hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc tại nhà máy có thể tiếp xúc tiếng ồn, bụi, nhiệt, tủ điện, máy móc chuyển động và môi trường ca kíp.",
+        "Giai đoạn chạy thử hoặc xử lý lỗi kéo dài dễ gây thiếu ngủ, căng thẳng và mệt mỏi tinh thần.",
+        "Cần tuân thủ bảo hộ lao động, an toàn điện, khóa treo an toàn khi bảo trì và quản lý thời gian nghỉ ngơi."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "PLC Engineer giỏi không chỉ biết viết chương trình mà phải hiểu máy thật chạy như thế nào.",
+        "Nhiều lỗi không nằm trong mã chương trình mà nằm ở cảm biến, dây tín hiệu, cơ khí, khí nén, vận hành hoặc điều kiện sản xuất.",
+        "Muốn tăng thu nhập nhanh cần học thêm HMI/SCADA, truyền thông công nghiệp, robot, servo, an toàn máy và tiếng Anh kỹ thuật."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học phần mềm lập trình nhưng không hiểu điện công nghiệp và thiết bị thật.",
+    "Không đọc kỹ bản vẽ điện, danh sách tín hiệu và yêu cầu vận hành trước khi viết chương trình.",
+    "Viết chương trình khó hiểu, không chú thích, không có cấu trúc và khó bảo trì.",
+    "Không sao lưu chương trình, không quản lý phiên bản và không ghi nhận thay đổi.",
+    "Bỏ qua an toàn máy, liên động, cảnh báo lỗi và quy trình chạy thử.",
+    "Không học truyền thông công nghiệp, HMI/SCADA, biến tần, servo, robot và dữ liệu sản xuất.",
+    "Không rèn tiếng Anh kỹ thuật nên khó đọc tài liệu thiết bị và khó làm dự án FDI."
+  ],
+  "faq": [
+    [
+      "PLC Engineer có nên dịch sang tiếng Việt không?",
+      "Có thể gọi là kỹ sư PLC hoặc kỹ sư lập trình PLC. Tuy nhiên PLC là tên viết tắt quốc tế của bộ điều khiển logic khả trình, được dùng rất phổ biến trong ngành nên nên giữ từ PLC."
+    ],
+    [
+      "Nghề PLC Engineer có dễ xin việc không?",
+      "Có, đặc biệt tại các khu công nghiệp, nhà máy FDI, công ty tích hợp hệ thống, nhà máy điện tử, cơ khí, thực phẩm, dược phẩm, logistics và sản xuất tự động. Tuy nhiên vị trí tốt thường yêu cầu kinh nghiệm thực tế với thiết bị, xử lý lỗi và chạy thử."
+    ],
+    [
+      "Người mới nên bắt đầu học gì để làm PLC?",
+      "Nên bắt đầu từ điện công nghiệp, đọc bản vẽ điện, tín hiệu vào ra, cảm biến, rơ-le, biến tần, động cơ, sau đó học một hệ PLC phổ biến như Siemens hoặc Mitsubishi và thực hành trên mô hình thật nếu có thể."
+    ],
+    [
+      "PLC Engineer khác kỹ sư tự động hóa như thế nào?",
+      "Kỹ sư PLC tập trung nhiều vào lập trình và vận hành bộ điều khiển PLC. Kỹ sư tự động hóa có phạm vi rộng hơn, gồm PLC, HMI/SCADA, robot, cảm biến, truyền thông công nghiệp, dữ liệu sản xuất và tích hợp hệ thống."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm PLC?",
+      "Thông thường cần khoảng 5–8 năm nếu có kinh nghiệm nhiều loại máy, biết xử lý lỗi phức tạp, hiểu truyền thông công nghiệp, HMI/SCADA, an toàn máy và có khả năng hướng dẫn kỹ sư khác."
+    ],
+    [
+      "AI có làm PLC Engineer mất việc không?",
+      "AI có thể hỗ trợ viết mã mẫu, đọc tài liệu, tạo hướng dẫn và phân tích lỗi, nhưng khó thay thế hoàn toàn kỹ sư PLC vì công việc gắn với thiết bị thật, an toàn, vận hành nhà máy và trách nhiệm khi chạy máy."
+    ],
+    [
+      "Nghề này có phù hợp với nữ không?",
+      "Có, nếu yêu thích kỹ thuật điều khiển, tư duy logic và chấp nhận môi trường nhà máy hoặc dự án. Một số vị trí như lập trình, thiết kế hệ thống, HMI/SCADA, tài liệu kỹ thuật và quản lý hệ thống phù hợp với cả nam và nữ."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về điều khiển, tự động hóa, điện – điện tử, cơ điện tử và kỹ thuật công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng mạnh về tự động hóa, điện – điện tử, cơ điện tử, robot và kỹ thuật hệ thống.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Phù hợp người muốn học thực hành về điện công nghiệp, tự động hóa, cơ điện tử, robot và điều khiển.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp Hà Nội",
+      "strength": "Có thế mạnh về điện, tự động hóa, cơ điện tử và đào tạo gần nhu cầu nhà máy.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp TP.HCM",
+      "strength": "Phù hợp định hướng điện công nghiệp, tự động hóa, điều khiển và kỹ thuật ứng dụng trong sản xuất.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Giao thông Vận tải",
+      "strength": "Có nền tảng kỹ thuật điện, điều khiển, tự động hóa và hệ thống kỹ thuật trong giao thông, công nghiệp.",
+      "url": ""
+    }
+  ],
+  "conclusion": "PLC Engineer là nghề có nhu cầu dài hạn tốt trong bối cảnh Việt Nam phát triển sản xuất công nghệ cao, điện tử, bán dẫn, tự động hóa và nhà máy thông minh. Đây là nghề phù hợp với người có tư duy logic, thích máy móc, chịu được áp lực kỹ thuật và muốn nhìn thấy hệ thống thật vận hành. Để đi xa, người làm PLC cần vượt khỏi việc lập trình cơ bản, nâng cấp lên hệ thống điều khiển, HMI/SCADA, truyền thông công nghiệp, robot, an toàn máy, dữ liệu sản xuất, tiếng Anh kỹ thuật và năng lực quản lý tự động hóa."
+}

@@ -1,0 +1,728 @@
+{
+  "context": {
+    "field": "Điện – Điện tử – Bán dẫn – Tự động hóa",
+    "fieldUrl": "/linh-vuc/dien-dien-tu-ban-dan-tu-dong-hoa",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Robot công nghiệp",
+  "lead": "Nghề robot công nghiệp phù hợp với người thích máy móc, tự động hóa, lập trình điều khiển và môi trường nhà máy hiện đại. Đây là nghề ngày càng quan trọng trong sản xuất điện tử, ô tô, cơ khí chính xác, logistics, thực phẩm, dược phẩm và bán dẫn. Người làm robot công nghiệp không chỉ cần biết vận hành cánh tay robot mà còn phải hiểu cơ khí, điện, cảm biến, lập trình, an toàn máy, dây chuyền sản xuất và tích hợp hệ thống. Trong bối cảnh Việt Nam đẩy mạnh sản xuất thông minh, tự động hóa và thu hút FDI công nghệ cao, nghề này có triển vọng tốt nhưng yêu cầu học liên tục, kỷ luật kỹ thuật và khả năng xử lý sự cố thực tế rất cao.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích máy móc và dây chuyền",
+        "ci-good"
+      ],
+      [
+        "Tư duy kỹ thuật tốt",
+        "ci-good"
+      ],
+      [
+        "Giỏi xử lý sự cố",
+        "ci-good"
+      ],
+      [
+        "Có thể làm ca hoặc đi công tác nhà máy",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại học công nghệ mới",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo ứng dụng",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu cơ khí, điện, cảm biến, điều khiển và quy trình sản xuất chứ không chỉ biết bấm chạy robot.",
+      "Có khả năng đọc bản vẽ kỹ thuật, sơ đồ điện, sơ đồ khí nén và tài liệu máy.",
+      "Bình tĩnh khi xử lý lỗi dừng máy, lỗi va chạm, lỗi cảm biến hoặc lỗi phối hợp với dây chuyền.",
+      "Luôn đặt an toàn máy, an toàn người vận hành và độ ổn định sản xuất lên hàng đầu.",
+      "Chủ động học robot của nhiều hãng, phần mềm mô phỏng, PLC, thị giác máy và dữ liệu sản xuất."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Robot công nghiệp"
+    ],
+    [
+      "Tên quốc tế",
+      "Industrial Robotics"
+    ],
+    [
+      "Lĩnh vực",
+      "Điện – điện tử – bán dẫn – tự động hóa"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, lập trình điều khiển, nhà máy, tích hợp hệ thống"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–42"
+    ],
+    [
+      "Môi trường",
+      "Nhà máy, xưởng sản xuất, phòng kỹ thuật, công trường lắp đặt dây chuyền"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kỹ sư tự động hóa, kỹ sư PLC, bảo trì, sản xuất, chất lượng, an toàn, nhà cung cấp robot, tích hợp hệ thống, quản lý nhà máy"
+    ]
+  ],
+  "path": [
+    {
+      "key": "robot-engineer",
+      "title": "Kỹ sư robot",
+      "income": "12–22 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề robot công nghiệp, thường phụ trách vận hành, lập trình cơ bản, hiệu chỉnh điểm chạy, hỗ trợ bảo trì và xử lý lỗi robot trong dây chuyền sản xuất.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên hiểu cấu trúc robot, nguyên lý điều khiển, an toàn máy, cảm biến, cơ cấu chấp hành và quy trình sản xuất thay vì chỉ học thao tác trên tay dạy robot.",
+      "tasks": [
+        "Vận hành và theo dõi robot trong dây chuyền",
+        "Hiệu chỉnh điểm chạy, tốc độ, vùng làm việc và chương trình cơ bản",
+        "Hỗ trợ xử lý lỗi robot, lỗi cảm biến và lỗi giao tiếp với thiết bị xung quanh",
+        "Ghi nhận thông số, nhật ký lỗi và tình trạng thiết bị"
+      ],
+      "skills": [
+        "Cơ bản về robot công nghiệp",
+        "Đọc sơ đồ điện và khí nén",
+        "Lập trình robot cơ bản",
+        "An toàn máy"
+      ],
+      "next": [
+        "Nắm chắc cấu trúc robot, bộ điều khiển, tay dạy và vùng làm việc an toàn",
+        "Biết đọc tài liệu kỹ thuật, mã lỗi và hướng dẫn bảo trì của hãng",
+        "Hiểu cảm biến, cơ cấu gắp, băng tải, đồ gá và thiết bị ngoại vi",
+        "Rèn kỹ năng phân tích lỗi thay vì chỉ khởi động lại máy",
+        "Làm quen với PLC, truyền thông công nghiệp và quy trình sản xuất"
+      ],
+      "fdi": {
+        "salary": "18–32 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, mã lỗi, hướng dẫn vận hành và email kỹ thuật bằng tiếng Anh.",
+        "skills": "Vận hành robot, lập trình cơ bản, đọc sơ đồ điện, hiểu an toàn máy, biết PLC là lợi thế.",
+        "discipline": "Yêu cầu cao về kỷ luật an toàn, ghi chép lỗi, tuân thủ quy trình và giảm thời gian dừng máy."
+      }
+    },
+    {
+      "key": "senior-robot-engineer",
+      "title": "Kỹ sư robot cấp cao",
+      "income": "22–40 triệu/tháng",
+      "desc": "Kỹ sư có khả năng lập trình, tối ưu chuyển động, xử lý sự cố phức tạp, phối hợp robot với PLC, cảm biến, thị giác máy và các thiết bị trong dây chuyền.",
+      "insight": "Đây là bước chuyển từ vận hành sang làm chủ hệ thống. Người làm tốt cần hiểu cả robot, điện điều khiển, cơ khí, sản xuất và chất lượng đầu ra.",
+      "tasks": [
+        "Lập trình và tối ưu chu trình làm việc của robot",
+        "Xử lý lỗi va chạm, sai lệch vị trí, lỗi truyền thông và lỗi thiết bị ngoại vi",
+        "Phối hợp robot với PLC, cảm biến, camera, băng tải và đồ gá",
+        "Cải tiến thời gian chu kỳ, độ ổn định và chất lượng sản phẩm"
+      ],
+      "skills": [
+        "Lập trình robot nâng cao",
+        "PLC cơ bản – trung cấp",
+        "Truyền thông công nghiệp",
+        "Phân tích lỗi dây chuyền"
+      ],
+      "next": [
+        "Làm được nhiều dòng robot hoặc ít nhất hiểu nguyên lý để chuyển đổi giữa các hãng",
+        "Biết thiết kế logic phối hợp robot với PLC và thiết bị ngoại vi",
+        "Hiểu thị giác máy, kiểm tra chất lượng tự động và dữ liệu sản xuất",
+        "Có khả năng hướng dẫn kỹ thuật viên hoặc kỹ sư mới",
+        "Rèn kỹ năng lập kế hoạch cải tiến và báo cáo hiệu quả"
+      ],
+      "fdi": {
+        "salary": "35–60 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên sâu, trao đổi kỹ thuật với chuyên gia nước ngoài và viết báo cáo sự cố bằng tiếng Anh.",
+        "skills": "Lập trình robot, PLC, cảm biến, camera công nghiệp, phân tích lỗi, tối ưu chu kỳ, phần mềm mô phỏng.",
+        "discipline": "Áp lực cao về thời gian dừng máy, chất lượng sản phẩm, an toàn và chuẩn hóa thay đổi kỹ thuật."
+      }
+    },
+    {
+      "key": "robot-team-leader",
+      "title": "Trưởng nhóm robot",
+      "income": "35–65 triệu/tháng",
+      "desc": "Quản lý nhóm kỹ sư robot hoặc kỹ thuật viên robot, chịu trách nhiệm vận hành ổn định, cải tiến, bảo trì, đào tạo và hỗ trợ triển khai các trạm robot trong nhà máy.",
+      "insight": "Trưởng nhóm robot cần chuyển từ giỏi kỹ thuật cá nhân sang quản lý đội nhóm, chuẩn hóa quy trình, giảm rủi ro vận hành và phối hợp với sản xuất, bảo trì, chất lượng.",
+      "tasks": [
+        "Phân công kỹ sư và kỹ thuật viên robot theo ca hoặc theo dự án",
+        "Theo dõi lỗi lặp lại, thời gian dừng máy và kế hoạch cải tiến",
+        "Chuẩn hóa chương trình, tài liệu, điểm sao lưu và quy trình an toàn",
+        "Phối hợp với sản xuất, bảo trì, chất lượng và nhà cung cấp"
+      ],
+      "skills": [
+        "Quản lý nhóm kỹ thuật",
+        "Chuẩn hóa quy trình robot",
+        "Phân tích dữ liệu lỗi",
+        "Cải tiến dây chuyền"
+      ],
+      "next": [
+        "Biết xây dựng tiêu chuẩn lập trình, sao lưu, thay đổi và kiểm tra an toàn robot",
+        "Có năng lực quản lý nhiều trạm robot hoặc nhiều dây chuyền",
+        "Hiểu chi phí dừng máy, hiệu suất thiết bị và chỉ số sản xuất",
+        "Rèn kỹ năng đào tạo đội ngũ và làm việc với quản lý nhà máy",
+        "Bắt đầu tham gia đánh giá đầu tư robot, lựa chọn nhà cung cấp và nghiệm thu dự án"
+      ],
+      "fdi": {
+        "salary": "55–90 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp kỹ thuật, báo cáo, đọc tiêu chuẩn và trao đổi với nhà cung cấp quốc tế.",
+        "skills": "Quản lý đội kỹ thuật, robot, PLC, dữ liệu sản xuất, an toàn máy, cải tiến liên tục, quản lý nhà cung cấp.",
+        "discipline": "Chịu trách nhiệm rõ ràng về hiệu suất dây chuyền, an toàn, chất lượng và năng lực đội nhóm."
+      }
+    },
+    {
+      "key": "industrial-robotics-manager",
+      "title": "Trưởng phòng robot công nghiệp",
+      "income": "55–110 triệu/tháng",
+      "desc": "Vị trí quản lý cấp phòng, phụ trách chiến lược vận hành, bảo trì, cải tiến, tiêu chuẩn kỹ thuật và triển khai robot công nghiệp trong một nhà máy hoặc cụm dây chuyền.",
+      "insight": "Ở cấp này, năng lực kỹ thuật vẫn quan trọng nhưng không đủ. Người quản lý cần biết lập ngân sách, quản lý rủi ro, xây dựng năng lực đội ngũ và chứng minh hiệu quả đầu tư tự động hóa.",
+      "tasks": [
+        "Quản lý phòng robot hoặc nhóm tự động hóa robot",
+        "Xây dựng tiêu chuẩn kỹ thuật, an toàn và quy trình thay đổi chương trình",
+        "Lập kế hoạch bảo trì, cải tiến và nâng cấp hệ thống robot",
+        "Đánh giá nhà cung cấp, nghiệm thu thiết bị và theo dõi hiệu quả đầu tư"
+      ],
+      "skills": [
+        "Quản lý kỹ thuật cấp phòng",
+        "Quản lý ngân sách tự động hóa",
+        "An toàn máy và quản trị rủi ro",
+        "Đánh giá hiệu quả đầu tư"
+      ],
+      "next": [
+        "Có khả năng xây dựng lộ trình tự động hóa robot cho nhà máy",
+        "Hiểu tài chính đầu tư thiết bị, hiệu suất sản xuất và chi phí vòng đời máy",
+        "Biết quản lý dự án triển khai robot từ thiết kế, lắp đặt, chạy thử đến bàn giao",
+        "Phát triển năng lực làm việc với ban giám đốc, sản xuất, tài chính và đối tác công nghệ",
+        "Mở rộng sang quản trị tự động hóa tổng thể, sản xuất thông minh và chuyển đổi số nhà máy"
+      ],
+      "fdi": {
+        "salary": "90–160 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, nhà cung cấp, chuyên gia nước ngoài và hệ thống báo cáo khu vực.",
+        "skills": "Quản lý tự động hóa robot, quản lý dự án, an toàn máy, hiệu suất thiết bị, đánh giá đầu tư, tiêu chuẩn hóa kỹ thuật.",
+        "discipline": "Áp lực cao về ngân sách, tiến độ dự án, hiệu suất dây chuyền, tuân thủ tiêu chuẩn và đào tạo đội ngũ."
+      }
+    },
+    {
+      "key": "robotic-automation-director",
+      "title": "Giám đốc tự động hóa robot",
+      "income": "100–250+ triệu/tháng",
+      "desc": "Cấp lãnh đạo cao trong lộ trình robot công nghiệp, chịu trách nhiệm chiến lược tự động hóa robot, đầu tư công nghệ, năng suất, chất lượng, an toàn và năng lực cạnh tranh của nhà máy hoặc doanh nghiệp sản xuất.",
+      "insight": "Ở cấp giám đốc, trọng tâm không còn là lập trình từng robot mà là quyết định tự động hóa ở đâu, đầu tư bao nhiêu, hoàn vốn thế nào, ảnh hưởng đến con người ra sao và tạo lợi thế sản xuất ra sao.",
+      "tasks": [
+        "Xây dựng chiến lược tự động hóa robot cho nhà máy hoặc tập đoàn",
+        "Phê duyệt ngân sách, công nghệ, nhà cung cấp và lộ trình triển khai",
+        "Quản lý danh mục dự án robot, tự động hóa và sản xuất thông minh",
+        "Làm việc với ban lãnh đạo, nhà máy, tài chính, nhân sự, nhà cung cấp và đối tác công nghệ"
+      ],
+      "skills": [
+        "Chiến lược tự động hóa",
+        "Lãnh đạo cấp cao",
+        "Quản trị đầu tư công nghệ",
+        "Quản trị thay đổi trong nhà máy"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc sản xuất thông minh",
+        "Tham gia điều hành nhà máy hoặc khối vận hành",
+        "Tư vấn chiến lược tự động hóa cho doanh nghiệp sản xuất",
+        "Phát triển năng lực quản trị công nghệ, dữ liệu sản xuất và chuyển đổi số công nghiệp"
+      ],
+      "fdi": {
+        "salary": "160–350+ triệu/tháng tùy quy mô nhà máy và tập đoàn",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành để làm việc với tập đoàn, nhà cung cấp toàn cầu, chuyên gia quốc tế và ban lãnh đạo.",
+        "skills": "Chiến lược tự động hóa, quản trị danh mục dự án, quản trị vốn đầu tư, sản xuất thông minh, dữ liệu nhà máy, lãnh đạo cấp cao.",
+        "discipline": "Chịu trách nhiệm lớn về hiệu quả đầu tư, năng suất, chất lượng, an toàn, nhân sự kỹ thuật và năng lực cạnh tranh dài hạn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-robot",
+      "title": "Kỹ sư robot",
+      "short": "Lập trình, vận hành, hiệu chỉnh và xử lý sự cố robot công nghiệp trong dây chuyền sản xuất.",
+      "subtitle": "Vị trí nền tảng cho người muốn theo chuyên sâu robot công nghiệp.",
+      "role": "Đảm bảo robot hoạt động đúng chương trình, đúng chu kỳ, an toàn và ổn định trong sản xuất.",
+      "responsibilities": [
+        "Duy trì robot vận hành ổn định, giảm lỗi và giảm thời gian dừng máy.",
+        "Hiệu chỉnh chương trình, điểm chạy, tốc độ và vùng làm việc theo yêu cầu sản xuất.",
+        "Phối hợp với bảo trì, sản xuất, chất lượng và kỹ sư tự động hóa khi có sự cố."
+      ],
+      "tasks": [
+        "Kiểm tra trạng thái robot, bộ điều khiển, tay dạy và thiết bị ngoại vi.",
+        "Hiệu chỉnh điểm chạy, chuyển động, tốc độ và chu trình robot.",
+        "Xử lý lỗi va chạm, lỗi cảm biến, lỗi kẹp gắp hoặc lỗi giao tiếp cơ bản.",
+        "Sao lưu chương trình, ghi nhận lỗi và cập nhật tài liệu kỹ thuật."
+      ],
+      "skills": [
+        "Lập trình robot",
+        "Đọc tài liệu kỹ thuật",
+        "An toàn máy",
+        "Phân tích lỗi cơ bản"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành tự động hóa, cơ điện tử, điện – điện tử, điều khiển, robot, cơ khí chính xác hoặc ngành kỹ thuật liên quan.",
+        "Có thể bắt đầu từ kỹ thuật viên robot nếu học thực hành tốt và có kinh nghiệm nhà máy."
+      ],
+      "day": [
+        "Sáng kiểm tra tình trạng robot, lỗi phát sinh và kế hoạch sản xuất.",
+        "Trong ca theo dõi vận hành, hiệu chỉnh điểm chạy, xử lý lỗi và hỗ trợ sản xuất.",
+        "Cuối ca sao lưu chương trình, ghi nhật ký lỗi và bàn giao tình trạng thiết bị."
+      ],
+      "next": "Muốn lên kỹ sư robot cấp cao cần học sâu PLC, cảm biến, truyền thông công nghiệp, thị giác máy và tối ưu chu kỳ robot."
+    },
+    {
+      "key": "ky-su-tich-hop-robot",
+      "title": "Kỹ sư tích hợp robot",
+      "short": "Thiết kế, lắp đặt, lập trình và kết nối robot với PLC, cảm biến, camera, băng tải, đồ gá và dây chuyền sản xuất.",
+      "subtitle": "Vai trò quan trọng trong các dự án tự động hóa và xây dựng trạm robot mới.",
+      "role": "Tích hợp robot vào dây chuyền sản xuất để robot phối hợp đúng với thiết bị, quy trình, an toàn và yêu cầu chất lượng.",
+      "responsibilities": [
+        "Đảm bảo trạm robot được thiết kế, lắp đặt, chạy thử và bàn giao đúng yêu cầu.",
+        "Kết nối robot với PLC, cảm biến, thiết bị an toàn và thiết bị ngoại vi.",
+        "Tối ưu chu kỳ, độ ổn định, khả năng bảo trì và an toàn của hệ thống."
+      ],
+      "tasks": [
+        "Đọc yêu cầu kỹ thuật và đề xuất giải pháp robot.",
+        "Lập trình robot, cấu hình tín hiệu vào ra và phối hợp với PLC.",
+        "Chạy thử, hiệu chỉnh, xử lý lỗi và nghiệm thu trạm robot.",
+        "Chuẩn bị tài liệu vận hành, bảo trì và đào tạo người dùng."
+      ],
+      "skills": [
+        "Tích hợp hệ thống",
+        "PLC",
+        "Cảm biến và thiết bị an toàn",
+        "Phần mềm mô phỏng robot"
+      ],
+      "degree": [
+        "Đại học ngành cơ điện tử, tự động hóa, điều khiển, điện – điện tử, robot hoặc cơ khí.",
+        "Ưu tiên người có kinh nghiệm dự án, lắp đặt dây chuyền hoặc làm với nhà tích hợp hệ thống."
+      ],
+      "day": [
+        "Sáng rà soát tiến độ dự án, bản vẽ, tín hiệu và danh sách lỗi cần xử lý.",
+        "Trong ngày lập trình, đấu nối, chạy thử, phối hợp PLC và kiểm tra an toàn.",
+        "Cuối ngày cập nhật trạng thái chạy thử, lỗi tồn và kế hoạch hiệu chỉnh tiếp theo."
+      ],
+      "next": "Có thể phát triển lên kỹ sư robot cấp cao, trưởng nhóm robot, quản lý dự án tự động hóa hoặc chuyển ngang sang tự động hóa công nghiệp."
+    },
+    {
+      "key": "ky-su-van-hanh-robot",
+      "title": "Kỹ sư vận hành robot",
+      "short": "Theo dõi, vận hành, bảo đảm robot hoạt động ổn định trong sản xuất hàng ngày.",
+      "subtitle": "Phù hợp trong nhà máy điện tử, ô tô, cơ khí, đóng gói, logistics và bán dẫn.",
+      "role": "Đảm bảo robot chạy đúng quy trình, hỗ trợ sản xuất, xử lý lỗi thường gặp và phối hợp bảo trì khi cần.",
+      "responsibilities": [
+        "Giữ dây chuyền robot hoạt động ổn định trong ca sản xuất.",
+        "Phát hiện bất thường sớm để tránh dừng máy kéo dài hoặc lỗi sản phẩm.",
+        "Tuân thủ nghiêm ngặt quy trình an toàn khi làm việc gần robot."
+      ],
+      "tasks": [
+        "Khởi động, dừng, chuyển chế độ và kiểm tra robot theo quy trình.",
+        "Theo dõi thông số vận hành, cảnh báo và mã lỗi.",
+        "Xử lý lỗi đơn giản, gọi hỗ trợ khi có lỗi phức tạp.",
+        "Báo cáo tình trạng thiết bị, sản lượng và lỗi trong ca."
+      ],
+      "skills": [
+        "Vận hành robot",
+        "Hiểu quy trình sản xuất",
+        "An toàn công nghiệp",
+        "Ghi nhận và báo cáo lỗi"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành điện, điện tử, tự động hóa, cơ điện tử, cơ khí hoặc kỹ thuật sản xuất.",
+        "Có thể phát triển từ kỹ thuật viên vận hành máy nếu được đào tạo robot bài bản."
+      ],
+      "day": [
+        "Đầu ca kiểm tra robot, thiết bị ngoại vi, vùng an toàn và kế hoạch sản xuất.",
+        "Trong ca theo dõi vận hành, xử lý cảnh báo, phối hợp sản xuất và bảo trì.",
+        "Cuối ca vệ sinh khu vực, ghi nhật ký lỗi và bàn giao trạng thái hệ thống."
+      ],
+      "next": "Muốn phát triển cần học lập trình robot, PLC cơ bản, cảm biến, bảo trì phòng ngừa và phân tích nguyên nhân lỗi."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Lập trình robot công nghiệp",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "PLC và tín hiệu điều khiển",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Cảm biến, cơ cấu gắp và thiết bị an toàn",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích lỗi và xử lý sự cố dây chuyền",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Phần mềm mô phỏng và tối ưu chu kỳ",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm và nền tảng kỹ thuật",
+      "items": [
+        {
+          "text": "Phần mềm lập trình robot của ABB, FANUC, KUKA, Yaskawa, Kawasaki hoặc Universal Robots",
+          "url": ""
+        },
+        {
+          "text": "RobotStudio",
+          "url": ""
+        },
+        {
+          "text": "ROBOGUIDE",
+          "url": ""
+        },
+        {
+          "text": "KUKA.Sim",
+          "url": ""
+        },
+        {
+          "text": "TIA Portal",
+          "url": ""
+        },
+        {
+          "text": "GX Works",
+          "url": ""
+        },
+        {
+          "text": "Sysmac Studio",
+          "url": ""
+        },
+        {
+          "text": "AutoCAD Electrical",
+          "url": ""
+        },
+        {
+          "text": "SolidWorks hoặc Inventor",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và đào tạo",
+      "items": [
+        {
+          "text": "Đào tạo vận hành và lập trình robot theo hãng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ PLC Siemens, Mitsubishi, Omron hoặc Rockwell",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn máy và an toàn điện công nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo thị giác máy",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo bảo trì robot công nghiệp",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh kỹ thuật",
+          "url": ""
+        },
+        {
+          "text": "Thị giác máy",
+          "url": ""
+        },
+        {
+          "text": "Truyền thông công nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Dữ liệu sản xuất",
+          "url": ""
+        },
+        {
+          "text": "Sản xuất tinh gọn",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo tài liệu hướng dẫn và báo cáo lỗi",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ viết hướng dẫn vận hành, tóm tắt nhật ký lỗi, tạo checklist và chuẩn hóa báo cáo kỹ thuật."
+    ],
+    [
+      "Phân tích dữ liệu lỗi và dự báo bảo trì",
+      "Trung bình",
+      "AI có thể phát hiện mẫu lỗi, dự báo nguy cơ dừng máy và gợi ý bảo trì nếu nhà máy có dữ liệu đủ tốt."
+    ],
+    [
+      "Lập trình robot cơ bản",
+      "Trung bình",
+      "AI và phần mềm mô phỏng có thể hỗ trợ gợi ý logic hoặc tạo chương trình mẫu, nhưng vẫn cần kỹ sư kiểm tra an toàn, va chạm và thực tế dây chuyền."
+    ],
+    [
+      "Tích hợp robot với dây chuyền thực tế",
+      "Thấp – trung bình",
+      "Công việc phụ thuộc vào máy móc, cảm biến, đồ gá, sản phẩm, quy trình và lỗi thực tế nên khó tự động hóa hoàn toàn."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ học thao tác vận hành robot mà phải hiểu PLC, cảm biến, truyền thông công nghiệp và an toàn máy.",
+      "Biết dùng phần mềm mô phỏng để kiểm tra đường chạy, tối ưu chu kỳ và giảm rủi ro va chạm trước khi chạy thật.",
+      "Học cách thu thập và phân tích dữ liệu lỗi, thời gian dừng máy, thời gian chu kỳ và hiệu suất thiết bị.",
+      "Phát triển kỹ năng thị giác máy, kiểm tra chất lượng tự động và phối hợp robot với hệ thống sản xuất thông minh.",
+      "Nâng cấp tiếng Anh kỹ thuật để đọc tài liệu hãng, làm việc với chuyên gia nước ngoài và tham gia dự án FDI.",
+      "Rèn kỹ năng giao tiếp với sản xuất, bảo trì, chất lượng và an toàn để robot tạo giá trị thực tế chứ không chỉ chạy được."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu robot tăng theo sản xuất thông minh",
+      "Khi các nhà máy điện tử, ô tô, cơ khí chính xác, logistics, thực phẩm, dược phẩm và bán dẫn tăng tự động hóa, nhu cầu kỹ sư robot sẽ tiếp tục mở rộng."
+    ],
+    [
+      "Robot hợp tác và thị giác máy phổ biến hơn",
+      "Robot hợp tác, camera công nghiệp và kiểm tra tự động sẽ được dùng nhiều hơn trong các dây chuyền cần linh hoạt, an toàn và chất lượng ổn định."
+    ],
+    [
+      "Kỹ sư chỉ biết vận hành sẽ bị giới hạn thu nhập",
+      "Người chỉ biết chạy máy, reset lỗi hoặc thao tác theo quy trình sẽ khó tăng lương mạnh nếu không học lập trình, PLC, tích hợp hệ thống và phân tích lỗi."
+    ],
+    [
+      "Tích hợp hệ thống trở thành năng lực lõi",
+      "Giá trị cao nhất không nằm ở robot đơn lẻ mà nằm ở khả năng tích hợp robot vào dây chuyền, đồng bộ với sản xuất, chất lượng, an toàn và dữ liệu."
+    ],
+    [
+      "Các trung tâm công nghiệp sau sáp nhập sẽ hút nhân lực robot",
+      "Sau thay đổi đơn vị hành chính cấp tỉnh năm 2025, các địa bàn công nghiệp lớn như TP.HCM mới, Đồng Nai mới, Bắc Ninh mới, Hải Phòng mới và Tây Ninh mới tiếp tục là nơi có nhu cầu cao với kỹ sư robot và tự động hóa."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Tự động hóa công nghiệp",
+      "url": "/nghe-nghiep/tu-dong-hoa-cong-nghiep",
+      "desc": "Hướng chuyển gần nhất vì cùng nền tảng điều khiển, cảm biến, PLC, dây chuyền, thiết bị công nghiệp và sản xuất thông minh."
+    },
+    {
+      "title": "PLC Engineer",
+      "url": "/nghe-nghiep/plc-engineer",
+      "desc": "Phù hợp người muốn chuyên sâu vào lập trình điều khiển, tủ điện, tín hiệu, truyền thông công nghiệp và tích hợp dây chuyền."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Sau sáp nhập với Bình Dương và Bà Rịa – Vũng Tàu, khu vực này có nền sản xuất, khu công nghiệp, cảng biển, logistics và FDI lớn, phù hợp với robot trong điện tử, cơ khí, ô tô, kho vận, thực phẩm và tự động hóa nhà máy."
+    ],
+    [
+      "Đồng Nai mới",
+      "Rất cao",
+      "Sau sáp nhập với Bình Phước, Đồng Nai mới tiếp tục là trung tâm công nghiệp lớn, có nhu cầu tự động hóa trong nhà xưởng, sản xuất linh kiện, cơ khí, chế biến và logistics."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Rất cao",
+      "Sau sáp nhập với Bắc Giang, Bắc Ninh mới là cụm điện tử và sản xuất FDI lớn ở miền Bắc, phù hợp với kỹ sư robot trong điện tử, lắp ráp, kiểm tra tự động và dây chuyền chính xác."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Sau sáp nhập với Hải Dương, Hải Phòng mới có lợi thế cảng biển, công nghiệp phụ trợ, điện tử, ô tô và logistics, tạo nhu cầu robot và tự động hóa trong sản xuất."
+    ],
+    [
+      "Tây Ninh mới",
+      "Trung bình – cao",
+      "Sau sáp nhập với Long An, Tây Ninh mới có vị trí kết nối vùng TP.HCM, nhiều khu công nghiệp và tiềm năng thu hút nhà máy sản xuất cần tự động hóa."
+    ],
+    [
+      "Hà Nội",
+      "Cao",
+      "Hà Nội giữ vai trò trung tâm đào tạo, nghiên cứu, văn phòng kỹ thuật, nhà cung cấp giải pháp và các nhà máy công nghệ ở vùng phụ cận."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có tiềm năng trong công nghệ cao, điện tử, dịch vụ kỹ thuật, đào tạo và kết nối công nghiệp miền Trung."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh khi robot dừng máy, dây chuyền mất sản lượng hoặc có lỗi ảnh hưởng chất lượng sản phẩm.",
+        "Dự án lắp đặt robot mới thường có giai đoạn chạy thử, nghiệm thu và bàn giao rất căng về tiến độ.",
+        "Kỹ sư robot phải tuân thủ an toàn nghiêm ngặt vì lỗi thao tác có thể gây va chạm máy, hư thiết bị hoặc nguy hiểm cho người."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Kỹ sư vận hành robot trong nhà máy có thể phải làm ca, trực sự cố hoặc hỗ trợ cuối tuần khi dây chuyền cần sản xuất liên tục.",
+        "Kỹ sư tích hợp robot thường đi công tác theo dự án, thời gian bận nhất là giai đoạn lắp đặt, chạy thử và nghiệm thu.",
+        "Khi lên quản lý, thời gian chủ động hơn nhưng trách nhiệm về hiệu suất, an toàn, ngân sách và nhân sự tăng rõ rệt."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Môi trường nhà máy có thể có tiếng ồn, ca kíp, áp lực thời gian và yêu cầu tập trung cao.",
+        "Làm việc gần máy móc chuyển động cần tuân thủ bảo hộ, khóa an toàn và quy trình dừng máy.",
+        "Cần giữ sức khỏe mắt, lưng, giấc ngủ và khả năng tập trung khi xử lý sự cố kỹ thuật kéo dài."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Robot chạy được chưa chắc đã là hệ thống tốt; hệ thống tốt phải ổn định, an toàn, dễ bảo trì và phù hợp sản xuất.",
+        "Nhiều lỗi robot thực chất đến từ cảm biến, đồ gá, sản phẩm, khí nén, tín hiệu PLC hoặc thao tác vận hành.",
+        "Người có kinh nghiệm thực tế nhà máy thường tiến nhanh hơn người chỉ học mô phỏng hoặc lý thuyết.",
+        "Muốn lên thu nhập cao cần giỏi tích hợp hệ thống, không chỉ giỏi một dòng robot."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học thao tác trên tay dạy robot mà không hiểu nguyên lý điều khiển và an toàn.",
+    "Không sao lưu chương trình, không ghi nhật ký thay đổi và không quản lý phiên bản chương trình.",
+    "Không kiểm tra vùng an toàn, liên động, cảm biến và nguy cơ va chạm trước khi chạy robot.",
+    "Chỉ nhìn lỗi robot mà bỏ qua lỗi từ đồ gá, khí nén, sản phẩm, băng tải, PLC hoặc cảm biến.",
+    "Không học PLC, truyền thông công nghiệp, thị giác máy và dữ liệu sản xuất.",
+    "Không đọc tài liệu hãng bằng tiếng Anh nên bị giới hạn khi xử lý lỗi nâng cao.",
+    "Tối ưu tốc độ robot nhưng bỏ qua chất lượng sản phẩm, độ bền thiết bị và an toàn vận hành."
+  ],
+  "faq": [
+    [
+      "Nghề robot công nghiệp có dễ xin việc không?",
+      "Cơ hội đang tăng trong các nhà máy điện tử, ô tô, cơ khí chính xác, logistics, thực phẩm, dược phẩm và bán dẫn. Tuy nhiên, vị trí tốt thường yêu cầu thực hành tốt, hiểu PLC, cảm biến, an toàn máy và có khả năng xử lý lỗi thực tế."
+    ],
+    [
+      "Người mới nên học gì để theo nghề robot công nghiệp?",
+      "Nên học cơ điện tử, tự động hóa, điện – điện tử, cơ khí, lập trình robot cơ bản, PLC, cảm biến, khí nén, an toàn máy, đọc bản vẽ kỹ thuật và tiếng Anh kỹ thuật."
+    ],
+    [
+      "Robot công nghiệp khác tự động hóa công nghiệp như thế nào?",
+      "Robot công nghiệp tập trung vào cánh tay robot, bộ điều khiển, chuyển động, cơ cấu gắp và trạm robot. Tự động hóa công nghiệp rộng hơn, bao gồm PLC, tủ điện, cảm biến, truyền động, dây chuyền, giám sát và điều khiển toàn hệ thống."
+    ],
+    [
+      "Có cần giỏi lập trình không?",
+      "Có, nhưng không giống lập trình phần mềm thuần túy. Kỹ sư robot cần hiểu logic điều khiển, chương trình robot, tín hiệu vào ra, phối hợp với PLC và điều kiện an toàn trong dây chuyền."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm robot?",
+      "Thông thường cần khoảng 5–8 năm nếu có kinh nghiệm vận hành, lập trình, xử lý sự cố, tích hợp hệ thống, hướng dẫn đội nhóm và hiểu sản xuất thực tế."
+    ],
+    [
+      "AI có thay thế kỹ sư robot không?",
+      "AI sẽ hỗ trợ tạo tài liệu, phân tích lỗi, dự báo bảo trì và gợi ý chương trình mẫu. Nhưng việc tích hợp robot vào dây chuyền thực tế, xử lý va chạm, an toàn, thiết bị ngoại vi và trách nhiệm sản xuất vẫn cần kỹ sư có kinh nghiệm."
+    ],
+    [
+      "Có cần tiếng Anh không?",
+      "Rất nên có. Tài liệu robot, mã lỗi, hướng dẫn bảo trì, phần mềm hãng và trao đổi với chuyên gia nước ngoài thường dùng tiếng Anh kỹ thuật."
+    ],
+    [
+      "Nghề này phù hợp với nam hơn nữ không?",
+      "Không nên nhìn theo giới tính. Nghề này phù hợp với người có tư duy kỹ thuật, cẩn thận, tuân thủ an toàn, chịu được môi trường nhà máy và học công nghệ liên tục."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về tự động hóa, cơ điện tử, điện – điện tử, điều khiển và hệ thống kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng mạnh về tự động hóa, cơ điện tử, điện – điện tử, robot và kỹ thuật sản xuất.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Phù hợp với người muốn học thực hành về tự động hóa, cơ điện tử, robot, điện công nghiệp và kỹ thuật ứng dụng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp Hà Nội",
+      "strength": "Có thế mạnh về điện, điện tử, tự động hóa, cơ điện tử và đào tạo gắn với sản xuất công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp TP.HCM",
+      "strength": "Phù hợp với định hướng điện công nghiệp, tự động hóa, điều khiển và kỹ thuật nhà máy.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Cần Thơ",
+      "strength": "Có nền tảng kỹ thuật, tự động hóa và cơ điện tử, phù hợp với nhu cầu công nghiệp vùng Đồng bằng sông Cửu Long.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Robot công nghiệp là nghề có triển vọng tốt trong bối cảnh Việt Nam phát triển sản xuất thông minh, điện tử, bán dẫn, cơ khí chính xác và tự động hóa nhà máy. Đây không phải nghề chỉ dành cho người biết vận hành robot, mà là nghề đòi hỏi năng lực tích hợp giữa cơ khí, điện, điều khiển, cảm biến, PLC, an toàn máy, dữ liệu và quy trình sản xuất. Người muốn đi xa cần học liên tục, làm thực tế nhiều, biết tiếng Anh kỹ thuật và nâng cấp từ kỹ sư robot sang chuyên gia tích hợp hệ thống, trưởng nhóm, quản lý robot và lãnh đạo tự động hóa."
+}

@@ -1,0 +1,679 @@
+{
+  "context": {
+    "field": "Nhân sự – Hành chính – Pháp lý doanh nghiệp",
+    "fieldUrl": "/linh-vuc/nhan-su-hanh-chinh-phap-ly-doanh-nghiep",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "HRBP - Đối tác nhân sự chiến lược",
+  "lead": "HRBP là nghề nhân sự phù hợp với người thích làm việc gần hoạt động kinh doanh, hiểu con người, biết phân tích vấn đề tổ chức và có khả năng tư vấn cho quản lý. Khác với nhân sự hành chính truyền thống, HRBP đóng vai trò đối tác nhân sự của từng khối, phòng ban, nhà máy hoặc đơn vị kinh doanh, giúp kết nối chiến lược nhân sự với mục tiêu vận hành, doanh thu, năng suất, văn hóa và hiệu suất. Để đi xa, người làm HRBP cần vượt khỏi việc xử lý vụ việc nhân sự hằng ngày, phát triển tư duy kinh doanh, dữ liệu nhân sự, quản trị hiệu suất, phát triển lãnh đạo, quan hệ lao động và quản trị thay đổi.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích làm việc với con người",
+        "ci-good"
+      ],
+      [
+        "Hiểu kinh doanh",
+        "ci-good"
+      ],
+      [
+        "Giao tiếp tốt",
+        "ci-good"
+      ],
+      [
+        "Áp lực từ nhiều phía",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại xung đột",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Tư duy hệ thống",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Phân tích dữ liệu",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu mục tiêu kinh doanh, mô hình vận hành và áp lực của từng khối hoặc nhà máy.",
+      "Biết tư vấn cho quản lý thay vì chỉ truyền đạt chính sách nhân sự.",
+      "Có khả năng xử lý xung đột, quan hệ lao động và các tình huống nhạy cảm.",
+      "Biết dùng dữ liệu nhân sự để phân tích nghỉ việc, hiệu suất, năng lực, kế thừa và rủi ro nhân sự."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "HRBP"
+    ],
+    [
+      "Tên tiếng Việt",
+      "Đối tác nhân sự kinh doanh"
+    ],
+    [
+      "Tên quốc tế",
+      "Human Resources Business Partner"
+    ],
+    [
+      "Lĩnh vực",
+      "Nhân sự – hành chính – pháp lý doanh nghiệp"
+    ],
+    [
+      "Nhóm tính chất",
+      "Nhân sự chiến lược, tư vấn nội bộ, quản trị tổ chức"
+    ],
+    [
+      "Thời gian ổn định",
+      "4–6 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "27–45"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, khối kinh doanh, nhà máy, chuỗi bán lẻ, doanh nghiệp đa chi nhánh"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Ban giám đốc, quản lý các khối, tuyển dụng, C&B, đào tạo, pháp chế lao động, công đoàn, tài chính, vận hành, truyền thông nội bộ"
+    ]
+  ],
+  "path": [
+    {
+      "key": "hrbp",
+      "title": "HRBP",
+      "income": "15–25 triệu/tháng",
+      "desc": "Cấp khởi đầu trong lộ trình HRBP, thường phụ trách hỗ trợ một phòng ban, một nhóm kinh doanh hoặc một đơn vị vận hành về các vấn đề nhân sự.",
+      "insight": "Giai đoạn này không chỉ cần nắm quy trình nhân sự mà còn phải học cách hiểu quản lý đang cần gì, nhân viên đang vướng gì và chính sách nhân sự tác động thế nào đến kết quả kinh doanh.",
+      "tasks": [
+        "Hỗ trợ quản lý xử lý vấn đề nhân sự hằng ngày",
+        "Theo dõi biến động nhân sự, nghỉ việc, tuyển mới và hiệu suất",
+        "Phối hợp với tuyển dụng, C&B và đào tạo để triển khai giải pháp nhân sự",
+        "Truyền thông chính sách nhân sự đến phòng ban phụ trách"
+      ],
+      "skills": [
+        "Kiến thức nhân sự tổng quát",
+        "Giao tiếp nội bộ",
+        "Luật lao động cơ bản",
+        "Excel và báo cáo nhân sự"
+      ],
+      "next": [
+        "Hiểu đầy đủ các mảng tuyển dụng, C&B, đào tạo, hiệu suất và quan hệ lao động",
+        "Biết đọc dữ liệu nhân sự cơ bản như tỷ lệ nghỉ việc, tỷ lệ tuyển đủ, chi phí nhân sự",
+        "Rèn kỹ năng trao đổi với quản lý tuyến đầu",
+        "Nắm chắc quy trình xử lý kỷ luật, nghỉ việc, điều chuyển và đánh giá hiệu suất"
+      ],
+      "fdi": {
+        "salary": "20–35 triệu/tháng",
+        "english": "Cần đọc hiểu email, chính sách nhân sự, mô tả công việc và báo cáo cơ bản bằng tiếng Anh.",
+        "skills": "HRIS, Excel, báo cáo nhân sự, hiểu quy trình nhân sự chuẩn hóa, kỹ năng trao đổi với quản lý nước ngoài.",
+        "discipline": "Yêu cầu cao về bảo mật thông tin, tuân thủ quy trình, đúng thời hạn và cách xử lý chuyên nghiệp."
+      }
+    },
+    {
+      "key": "senior-hrbp",
+      "title": "HRBP cấp cao",
+      "income": "25–45 triệu/tháng",
+      "desc": "Phụ trách một khối, một nhà máy nhỏ hoặc nhiều phòng ban; trực tiếp tư vấn cho quản lý về nhân sự, hiệu suất, giữ chân nhân tài và xử lý quan hệ lao động.",
+      "insight": "Đây là bước chuyển từ người hỗ trợ vận hành nhân sự sang người tư vấn cho quản lý. HRBP cấp cao cần nhìn ra nguyên nhân gốc của vấn đề thay vì chỉ xử lý từng vụ việc.",
+      "tasks": [
+        "Tư vấn cho quản lý về cơ cấu đội ngũ, hiệu suất và năng lực nhân sự",
+        "Phân tích nguyên nhân nghỉ việc, thiếu người, xung đột hoặc hiệu suất thấp",
+        "Triển khai đánh giá hiệu suất, kế hoạch kế thừa và phát triển nhân tài",
+        "Hỗ trợ xử lý kỷ luật, khiếu nại, tranh chấp và thay đổi tổ chức"
+      ],
+      "skills": [
+        "Tư vấn nội bộ",
+        "Phân tích dữ liệu nhân sự",
+        "Quản trị hiệu suất",
+        "Quan hệ lao động"
+      ],
+      "next": [
+        "Có khả năng làm việc độc lập với trưởng bộ phận hoặc giám đốc khối",
+        "Biết xây dựng giải pháp nhân sự dựa trên dữ liệu và bối cảnh kinh doanh",
+        "Hiểu sâu hơn về ngân sách nhân sự, năng suất lao động và kế hoạch nhân lực",
+        "Rèn kỹ năng xử lý xung đột, đàm phán và ảnh hưởng không dùng quyền lực"
+      ],
+      "fdi": {
+        "salary": "35–65 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để họp, viết báo cáo, giải thích chính sách và trao đổi với quản lý nước ngoài.",
+        "skills": "Quản trị hiệu suất, hoạch định nhân lực, dữ liệu nhân sự, quan hệ lao động, hiểu hệ thống HRIS và quy trình tập đoàn.",
+        "discipline": "Áp lực cao về tính nhất quán, bảo mật, tuân thủ pháp luật lao động và chuẩn mực giao tiếp."
+      }
+    },
+    {
+      "key": "hrbp-manager",
+      "title": "HRBP Manager",
+      "income": "40–75 triệu/tháng",
+      "desc": "Quản lý đội HRBP hoặc phụ trách nhân sự cho một khối lớn, chuỗi khu vực hoặc nhà máy quy mô lớn; chịu trách nhiệm kết nối chiến lược nhân sự với mục tiêu vận hành.",
+      "insight": "Ở cấp quản lý, HRBP cần chuyển từ xử lý vấn đề sang thiết kế hệ thống: cơ cấu tổ chức, kế hoạch nhân lực, quản trị hiệu suất, kế thừa, văn hóa và năng lực lãnh đạo.",
+      "tasks": [
+        "Xây dựng kế hoạch nhân sự cho khối hoặc nhà máy",
+        "Quản lý đội HRBP và phối hợp với các trung tâm chuyên môn nhân sự",
+        "Tư vấn tái cấu trúc, thay đổi tổ chức, kế hoạch kế thừa và giữ chân nhân tài",
+        "Báo cáo rủi ro nhân sự, năng suất lao động và mức độ gắn kết cho lãnh đạo"
+      ],
+      "skills": [
+        "Hoạch định nhân lực",
+        "Quản trị thay đổi",
+        "Lãnh đạo đội nhóm",
+        "Tư duy kinh doanh"
+      ],
+      "next": [
+        "Nắm vững mô hình vận hành của khối phụ trách",
+        "Biết làm việc với tài chính về ngân sách nhân sự và năng suất lao động",
+        "Có khả năng dẫn dắt dự án thay đổi tổ chức",
+        "Phát triển năng lực quản trị nhân sự cấp chiến lược và ảnh hưởng lãnh đạo"
+      ],
+      "fdi": {
+        "salary": "65–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp chiến lược, trình bày dữ liệu và trao đổi với lãnh đạo khu vực hoặc tập đoàn.",
+        "skills": "Hoạch định nhân lực, quản trị thay đổi, dữ liệu nhân sự, phát triển lãnh đạo, quan hệ lao động, ngân sách nhân sự.",
+        "discipline": "Yêu cầu cao về trách nhiệm tư vấn, quản trị rủi ro, bảo mật thông tin và tính nhất quán toàn hệ thống."
+      }
+    },
+    {
+      "key": "business-unit-hr-director",
+      "title": "Giám đốc nhân sự khối",
+      "income": "70–150 triệu/tháng",
+      "desc": "Lãnh đạo nhân sự của một khối kinh doanh, chuỗi vận hành, cụm nhà máy hoặc đơn vị chiến lược; chịu trách nhiệm toàn diện về con người, năng lực, văn hóa và hiệu quả nhân sự của khối.",
+      "insight": "Vai trò này đòi hỏi HRBP trở thành thành viên trong bàn ra quyết định kinh doanh. Năng lực nhân sự phải gắn trực tiếp với tăng trưởng, năng suất, chi phí, văn hóa và rủi ro vận hành.",
+      "tasks": [
+        "Xây dựng chiến lược nhân sự cho khối kinh doanh hoặc cụm vận hành",
+        "Tư vấn cho lãnh đạo khối về cơ cấu tổ chức, nhân tài và hiệu suất",
+        "Quản trị rủi ro nhân sự, quan hệ lao động, văn hóa và kế thừa lãnh đạo",
+        "Phối hợp với Giám đốc nhân sự và ban điều hành để triển khai chiến lược toàn công ty"
+      ],
+      "skills": [
+        "Chiến lược nhân sự",
+        "Tư vấn lãnh đạo cấp cao",
+        "Quản trị tổ chức",
+        "Quản trị rủi ro nhân sự"
+      ],
+      "next": [
+        "Mở rộng năng lực từ một khối sang toàn doanh nghiệp",
+        "Hiểu sâu tài chính nhân sự, năng suất, hiệu quả tổ chức và quản trị văn hóa",
+        "Có khả năng tham gia quyết định về mô hình vận hành và chiến lược tăng trưởng",
+        "Xây dựng đội ngũ nhân sự kế thừa và chuẩn hóa hệ thống quản trị nhân sự"
+      ],
+      "fdi": {
+        "salary": "120–220 triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với lãnh đạo nước ngoài, tập đoàn mẹ, kiểm toán nội bộ và các dự án khu vực.",
+        "skills": "Chiến lược nhân sự, quản trị tổ chức, quan hệ lao động, phát triển lãnh đạo, quản trị thay đổi, dữ liệu nhân sự.",
+        "discipline": "Áp lực rất cao về kết quả kinh doanh, rủi ro lao động, văn hóa tổ chức và kỳ vọng từ ban điều hành."
+      }
+    },
+    {
+      "key": "hr-director",
+      "title": "Giám đốc nhân sự",
+      "income": "100–300+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình HRBP, chịu trách nhiệm toàn diện về chiến lược nhân sự, tổ chức, văn hóa, năng lực lãnh đạo, chính sách, hệ thống và hiệu quả nguồn nhân lực của doanh nghiệp.",
+      "insight": "Ở cấp Giám đốc nhân sự, năng lực chuyên môn nhân sự chỉ là nền tảng. Điều quan trọng hơn là tư duy điều hành, khả năng đồng hành với Tổng giám đốc, quản trị thay đổi, xây dựng văn hóa và bảo vệ sức khỏe tổ chức trong dài hạn.",
+      "tasks": [
+        "Xây dựng chiến lược nhân sự toàn doanh nghiệp",
+        "Thiết kế cơ cấu tổ chức, chính sách, hệ thống lương thưởng và phát triển lãnh đạo",
+        "Quản trị văn hóa, kế thừa, gắn kết, năng suất và rủi ro lao động",
+        "Tham gia các quyết định lớn về tăng trưởng, tái cấu trúc, sáp nhập, mở rộng hoặc chuyển đổi số"
+      ],
+      "skills": [
+        "Lãnh đạo nhân sự cấp cao",
+        "Chiến lược tổ chức",
+        "Quản trị văn hóa",
+        "Ra quyết định điều hành"
+      ],
+      "next": [
+        "Mở rộng sang vai trò điều hành doanh nghiệp",
+        "Tham gia ban điều hành hoặc hội đồng tư vấn nhân sự",
+        "Tư vấn chiến lược nhân sự và chuyển đổi tổ chức",
+        "Dẫn dắt quản trị nhân sự khu vực hoặc tập đoàn"
+      ],
+      "fdi": {
+        "salary": "180–400+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành, có thể trình bày chiến lược, đàm phán và làm việc với tập đoàn hoặc hội đồng quản trị.",
+        "skills": "Chiến lược nhân sự, quản trị tổ chức, chuyển đổi văn hóa, quản trị thay đổi, quản trị nhân tài, quan hệ lao động cấp cao.",
+        "discipline": "Chịu trách nhiệm rất lớn về con người, văn hóa, tuân thủ, năng lực lãnh đạo và tính bền vững của tổ chức."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-hrbp",
+      "title": "Chuyên viên HRBP",
+      "short": "Hỗ trợ phòng ban hoặc đơn vị kinh doanh về tuyển dụng, hiệu suất, chính sách, nghỉ việc và các vấn đề nhân sự hằng ngày.",
+      "subtitle": "Vị trí nền tảng để chuyển từ nhân sự vận hành sang đối tác nhân sự kinh doanh.",
+      "role": "Đóng vai trò cầu nối giữa phòng nhân sự và các phòng ban phụ trách, giúp triển khai chính sách, theo dõi dữ liệu nhân sự và hỗ trợ quản lý xử lý vấn đề con người.",
+      "responsibilities": [
+        "Đảm bảo chính sách nhân sự được triển khai đúng và dễ hiểu.",
+        "Theo dõi biến động nhân sự, tuyển dụng, nghỉ việc và hiệu suất của đơn vị phụ trách.",
+        "Phối hợp với các nhóm tuyển dụng, C&B, đào tạo và truyền thông nội bộ."
+      ],
+      "tasks": [
+        "Cập nhật dữ liệu nhân sự của phòng ban phụ trách.",
+        "Hỗ trợ quản lý xử lý các tình huống nhân sự thường gặp.",
+        "Theo dõi kế hoạch tuyển dụng, thử việc, đánh giá hiệu suất và nghỉ việc.",
+        "Tổng hợp báo cáo nhân sự định kỳ."
+      ],
+      "skills": [
+        "Kiến thức nhân sự tổng quát",
+        "Excel",
+        "Giao tiếp nội bộ",
+        "Luật lao động cơ bản"
+      ],
+      "degree": [
+        "Đại học ngành quản trị nhân lực, quản trị kinh doanh, luật, tâm lý, xã hội học hoặc ngành liên quan.",
+        "Có thể chuyển từ tuyển dụng, C&B, đào tạo, hành chính nhân sự hoặc vận hành nếu hiểu con người và quy trình nhân sự."
+      ],
+      "day": [
+        "Sáng kiểm tra biến động nhân sự, yêu cầu từ quản lý và các việc cần xử lý.",
+        "Trong ngày trao đổi với phòng ban, phối hợp tuyển dụng, C&B hoặc đào tạo để giải quyết vấn đề.",
+        "Cuối ngày cập nhật dữ liệu, tình trạng xử lý và các rủi ro cần báo cáo."
+      ],
+      "next": "Muốn lên HRBP cấp cao cần hiểu sâu hơn về kinh doanh, dữ liệu nhân sự, quan hệ lao động, quản trị hiệu suất và kỹ năng tư vấn cho quản lý."
+    },
+    {
+      "key": "hrbp-khoi",
+      "title": "HRBP khối",
+      "short": "Phụ trách nhân sự cho một khối kinh doanh, khối vận hành, khối công nghệ, bán hàng, tài chính hoặc chuỗi chi nhánh.",
+      "subtitle": "Vai trò yêu cầu hiểu mục tiêu kinh doanh và áp lực vận hành của từng khối.",
+      "role": "Tư vấn và triển khai giải pháp nhân sự cho một khối chức năng hoặc đơn vị kinh doanh, giúp khối đó có đủ người, đúng năng lực, hiệu suất tốt và văn hóa phù hợp.",
+      "responsibilities": [
+        "Đảm bảo kế hoạch nhân sự bám sát mục tiêu của khối.",
+        "Tư vấn cho lãnh đạo khối về cơ cấu đội ngũ, tuyển dụng, hiệu suất và giữ chân nhân tài.",
+        "Phối hợp với các nhóm chuyên môn nhân sự để triển khai giải pháp phù hợp."
+      ],
+      "tasks": [
+        "Làm việc định kỳ với trưởng khối và quản lý cấp trung.",
+        "Phân tích nhu cầu nhân lực, tỷ lệ nghỉ việc, hiệu suất và năng lực đội ngũ.",
+        "Triển khai đánh giá hiệu suất, kế hoạch phát triển và kế hoạch kế thừa.",
+        "Hỗ trợ xử lý xung đột, điều chuyển, tái cấu trúc hoặc thay đổi tổ chức."
+      ],
+      "skills": [
+        "Tư duy kinh doanh",
+        "Phân tích dữ liệu nhân sự",
+        "Tư vấn quản lý",
+        "Quản trị hiệu suất"
+      ],
+      "degree": [
+        "Đại học ngành nhân sự, kinh doanh, luật, tài chính, tâm lý hoặc ngành liên quan.",
+        "Ưu tiên người từng làm trong doanh nghiệp có nhiều phòng ban, nhiều cấp quản lý hoặc mô hình tăng trưởng nhanh."
+      ],
+      "day": [
+        "Sáng rà soát các chỉ số nhân sự, việc tồn và lịch làm việc với quản lý.",
+        "Trong ngày họp với khối phụ trách, xử lý vấn đề nhân sự và phối hợp các nhóm chuyên môn.",
+        "Cuối ngày cập nhật dữ liệu, rủi ro và khuyến nghị cho quản lý hoặc HRBP Manager."
+      ],
+      "next": "Có thể phát triển lên HRBP cấp cao, HRBP Manager hoặc Giám đốc nhân sự khối nếu có năng lực tư vấn chiến lược và quản trị thay đổi."
+    },
+    {
+      "key": "hrbp-nha-may",
+      "title": "HRBP nhà máy",
+      "short": "Phụ trách nhân sự tại nhà máy, tập trung vào lao động sản xuất, quan hệ lao động, ca kíp, năng suất, kỷ luật và giữ chân công nhân.",
+      "subtitle": "Vai trò quan trọng trong sản xuất, FDI, khu công nghiệp và doanh nghiệp có lực lượng lao động lớn.",
+      "role": "Đảm bảo hoạt động nhân sự tại nhà máy ổn định, đúng pháp luật, hỗ trợ sản xuất đạt mục tiêu về năng suất, chất lượng, an toàn và ổn định lao động.",
+      "responsibilities": [
+        "Đảm bảo nhà máy có đủ lao động và quản lý nhân sự ổn định.",
+        "Theo dõi quan hệ lao động, kỷ luật, ca kíp, nghỉ việc và biến động lao động.",
+        "Phối hợp với sản xuất, an toàn lao động, công đoàn, C&B và tuyển dụng."
+      ],
+      "tasks": [
+        "Theo dõi tỷ lệ nghỉ việc, vắng mặt, tăng ca và biến động lao động.",
+        "Hỗ trợ tuyển dụng, hội nhập và giữ chân công nhân.",
+        "Xử lý kỷ luật, khiếu nại, tranh chấp và truyền thông chính sách tại nhà máy.",
+        "Phối hợp với sản xuất để cải thiện năng suất, tinh thần làm việc và tuân thủ nội quy."
+      ],
+      "skills": [
+        "Quan hệ lao động",
+        "Luật lao động",
+        "Giao tiếp với lao động sản xuất",
+        "Xử lý tình huống tại nhà máy"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành nhân sự, luật, quản trị kinh doanh, xã hội học hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm sản xuất, nhà máy, khu công nghiệp hoặc doanh nghiệp FDI."
+      ],
+      "day": [
+        "Sáng kiểm tra biến động lao động, ca kíp, vắng mặt và các vấn đề phát sinh từ sản xuất.",
+        "Trong ngày làm việc với quản lý xưởng, công đoàn, C&B, tuyển dụng và người lao động.",
+        "Cuối ngày cập nhật rủi ro quan hệ lao động, tình trạng xử lý và báo cáo cho quản lý nhân sự."
+      ],
+      "next": "Có thể phát triển lên HRBP cấp cao, HRBP Manager, quản lý nhân sự nhà máy hoặc Giám đốc nhân sự khối sản xuất."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tư vấn nhân sự cho quản lý",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Quan hệ lao động và luật lao động",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Quản trị hiệu suất",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu nhân sự",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Quản trị thay đổi",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Google Sheets",
+          "url": ""
+        },
+        {
+          "text": "HRIS – hệ thống quản trị nhân sự",
+          "url": ""
+        },
+        {
+          "text": "ATS – hệ thống quản lý tuyển dụng",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        },
+        {
+          "text": "Nền tảng khảo sát gắn kết nhân viên",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ quản trị nhân sự",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ luật lao động thực hành",
+          "url": ""
+        },
+        {
+          "text": "SHRM-CP / SHRM-SCP",
+          "url": ""
+        },
+        {
+          "text": "CIPD",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh nhân sự",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu nhân sự",
+          "url": ""
+        },
+        {
+          "text": "Tư duy kinh doanh",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng huấn luyện quản lý",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tổng hợp báo cáo nhân sự",
+      "Cao",
+      "AI và hệ thống nhân sự có thể tự động tổng hợp dữ liệu nghỉ việc, tuyển dụng, vắng mặt, hiệu suất và cảnh báo bất thường nếu dữ liệu đầu vào chuẩn."
+    ],
+    [
+      "Soạn thảo truyền thông chính sách",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ viết thông báo, câu hỏi thường gặp, kịch bản truyền thông và tài liệu nội bộ, nhưng vẫn cần HRBP kiểm tra ngữ cảnh, tính nhạy cảm và pháp lý."
+    ],
+    [
+      "Phân tích xu hướng nhân sự",
+      "Trung bình",
+      "AI hỗ trợ phát hiện xu hướng nghỉ việc, giảm gắn kết hoặc hiệu suất thấp, nhưng cần con người hiểu bối cảnh tổ chức và đưa ra khuyến nghị phù hợp."
+    ],
+    [
+      "Tư vấn lãnh đạo và xử lý xung đột",
+      "Thấp",
+      "Các tình huống liên quan đến con người, lòng tin, văn hóa, xung đột và quyết định nhạy cảm vẫn cần HRBP có kinh nghiệm và năng lực ảnh hưởng."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học phân tích dữ liệu nhân sự thay vì chỉ làm báo cáo thủ công.",
+      "Biết sử dụng HRIS, bảng điều khiển nhân sự, khảo sát gắn kết và công cụ AI hỗ trợ soạn thảo, phân tích.",
+      "Nâng cấp từ xử lý sự vụ sang tư vấn quản lý, quản trị hiệu suất, phát triển lãnh đạo và quản trị thay đổi.",
+      "Hiểu luật lao động, quan hệ lao động và rủi ro pháp lý để kiểm soát các tình huống nhạy cảm.",
+      "Phát triển tư duy kinh doanh, tài chính cơ bản và năng lực nói chuyện bằng ngôn ngữ của lãnh đạo."
+    ]
+  },
+  "forecast": [
+    [
+      "HRBP vận hành đơn thuần sẽ giảm lợi thế",
+      "Các việc như tổng hợp báo cáo, nhắc quy trình, soạn thông báo và trả lời chính sách cơ bản sẽ ngày càng được hỗ trợ bởi hệ thống nhân sự và AI."
+    ],
+    [
+      "HRBP hiểu kinh doanh sẽ tăng giá trị",
+      "Doanh nghiệp cần người có thể tư vấn cho quản lý về năng lực đội ngũ, hiệu suất, giữ chân nhân tài, tái cấu trúc và văn hóa."
+    ],
+    [
+      "Quan hệ lao động và dữ liệu nhân sự trở thành năng lực cốt lõi",
+      "Trong bối cảnh thị trường lao động biến động, doanh nghiệp sản xuất, bán lẻ, công nghệ và dịch vụ cần HRBP biết quản trị rủi ro lao động và ra quyết định dựa trên dữ liệu."
+    ]
+  ],
+  "transitions": [
+     {
+      "title": "Tuyển dụng – Talent Acquisition",
+      "url": "/nghe-nghiep/tuyen-dung-talent-acquisition",
+      "desc": "Phù hợp người mạnh về tìm kiếm nhân tài, hiểu nhu cầu tuyển dụng của khối kinh doanh và xây dựng nguồn ứng viên."
+    },
+    {
+      "title": "C&B – Lương thưởng & phúc lợi",
+      "url": "/nghe-nghiep/cb-luong-thuong-phuc-loi",
+      "desc": "Phù hợp người thích chính sách, dữ liệu, lương thưởng, phúc lợi, ngân sách nhân sự và tính tuân thủ."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Sau sắp xếp hành chính năm 2025, TP.HCM mới là trung tâm lớn về dịch vụ, tài chính, công nghệ, bán lẻ, sản xuất, logistics và FDI; nhu cầu HRBP cao ở doanh nghiệp nhiều phòng ban, nhiều chi nhánh và nhiều lao động."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung tập đoàn, ngân hàng, công nghệ, thương mại, giáo dục, dịch vụ chuyên nghiệp và trụ sở doanh nghiệp; nhu cầu mạnh với HRBP khối và HRBP cấp quản lý."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Mạnh về sản xuất, điện tử, khu công nghiệp, chuỗi cung ứng và doanh nghiệp FDI; nhu cầu nổi bật với HRBP nhà máy, quan hệ lao động và giữ chân lao động."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Có lợi thế cảng biển, logistics, sản xuất, công nghiệp và chuỗi cung ứng; phù hợp HRBP nhà máy, HRBP vận hành và nhân sự khu công nghiệp."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Tập trung sản xuất, logistics, khu công nghiệp và dự án hạ tầng lớn; nhu cầu HRBP cao ở nhà máy, kho vận, xây dựng và doanh nghiệp đa địa điểm."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Trung bình – cao",
+      "Phát triển dịch vụ, công nghệ, du lịch, giáo dục, bất động sản và trung tâm vận hành khu vực; phù hợp HRBP khối dịch vụ, công nghệ và vận hành."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ nhiều phía: lãnh đạo cần kết quả, quản lý cần người, nhân viên cần công bằng, còn phòng nhân sự cần tuân thủ quy trình.",
+        "HRBP thường xử lý các tình huống nhạy cảm như nghỉ việc, kỷ luật, khiếu nại, xung đột, tái cấu trúc và thay đổi chính sách.",
+        "Ở môi trường nhà máy hoặc bán lẻ, áp lực tăng cao khi thiếu lao động, biến động ca kíp, tỷ lệ nghỉ việc cao hoặc quan hệ lao động căng thẳng."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "HRBP văn phòng thường có thời gian ổn định hơn HRBP nhà máy hoặc HRBP phụ trách nhiều chi nhánh.",
+        "Giai đoạn đánh giá hiệu suất, tái cấu trúc, tranh chấp lao động, cao điểm tuyển dụng hoặc thay đổi chính sách có thể phải làm ngoài giờ.",
+        "Càng lên cấp cao, lịch họp với lãnh đạo và trách nhiệm xử lý khủng hoảng tăng, nhưng quyền chủ động và thu nhập cũng tốt hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Áp lực cảm xúc cao vì thường phải nghe, xử lý và cân bằng lợi ích giữa nhiều nhóm người.",
+        "Dễ bị căng thẳng tinh thần nếu thiếu ranh giới công việc, đặc biệt khi xử lý xung đột, khiếu nại hoặc sa thải.",
+        "Cần rèn kỹ năng quản trị cảm xúc, bảo mật thông tin, phục hồi năng lượng và phân tách giữa đồng cảm với gánh trách nhiệm cá nhân."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "HRBP không phải lúc nào cũng được yêu thích, vì nhiều quyết định nhân sự đúng về mặt tổ chức có thể không làm mọi người hài lòng.",
+        "Người làm HRBP nếu chỉ biết chính sách mà không hiểu kinh doanh sẽ khó được quản lý tin tưởng.",
+        "Muốn lên Giám đốc nhân sự cần biết nói chuyện bằng dữ liệu, chi phí, năng suất, rủi ro và chiến lược, không chỉ bằng cảm nhận nhân sự."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ đóng vai trò truyền đạt chính sách mà không tư vấn được cho quản lý.",
+    "Thiếu hiểu biết về kinh doanh, vận hành, tài chính cơ bản và áp lực của phòng ban phụ trách.",
+    "Không nắm chắc luật lao động, quy trình kỷ luật, nghỉ việc, hợp đồng và quan hệ lao động.",
+    "Dựa quá nhiều vào cảm tính, không biết dùng dữ liệu nhân sự để phân tích và thuyết phục.",
+    "Quá thân với một phía khiến mất tính trung lập, giảm uy tín và khó xử lý tình huống nhạy cảm.",
+    "Không bảo mật thông tin nhân sự, lương thưởng, khiếu nại hoặc kế hoạch tái cấu trúc.",
+    "Không phát triển năng lực ảnh hưởng, huấn luyện quản lý và quản trị thay đổi."
+  ],
+  "faq": [
+    [
+      "HRBP là gì?",
+      "HRBP là viết tắt của Human Resources Business Partner, thường hiểu là đối tác nhân sự kinh doanh. Đây là người kết nối hoạt động nhân sự với mục tiêu kinh doanh, tư vấn cho quản lý về con người, hiệu suất, tổ chức, văn hóa và rủi ro nhân sự."
+    ],
+    [
+      "HRBP khác nhân sự tổng hợp như thế nào?",
+      "Nhân sự tổng hợp thường xử lý nhiều nghiệp vụ vận hành như hồ sơ, chấm công, lương, tuyển dụng, hành chính và chính sách. HRBP tập trung nhiều hơn vào tư vấn cho phòng ban, giải quyết vấn đề tổ chức, quản trị hiệu suất, giữ chân nhân tài và hỗ trợ mục tiêu kinh doanh."
+    ],
+    [
+      "Người mới có nên bắt đầu ngay từ HRBP không?",
+      "Có thể, nhưng nên có nền tảng nhân sự tổng quát. Người mới cần hiểu tuyển dụng, C&B, đào tạo, luật lao động, hiệu suất và cách doanh nghiệp vận hành. Nếu chưa có nền tảng, có thể bắt đầu từ tuyển dụng, nhân sự tổng hợp hoặc C&B rồi chuyển sang HRBP."
+    ],
+    [
+      "HRBP nhà máy có gì khác HRBP khối văn phòng?",
+      "HRBP nhà máy tập trung nhiều vào lao động sản xuất, ca kíp, kỷ luật, quan hệ lao động, công đoàn, vắng mặt và nghỉ việc. HRBP khối văn phòng thường tập trung vào cơ cấu đội ngũ, hiệu suất, phát triển nhân tài, văn hóa và năng lực quản lý."
+    ],
+    [
+      "Mất bao lâu để lên HRBP Manager?",
+      "Thông thường cần khoảng 5–8 năm kinh nghiệm nhân sự, trong đó có kinh nghiệm làm việc trực tiếp với quản lý, xử lý dữ liệu nhân sự, quan hệ lao động, hiệu suất và các dự án thay đổi tổ chức."
+    ],
+    [
+      "AI có thay thế HRBP không?",
+      "AI có thể hỗ trợ báo cáo, phân tích dữ liệu, soạn tài liệu và trả lời chính sách cơ bản. Tuy nhiên, tư vấn lãnh đạo, xử lý xung đột, quan hệ lao động, văn hóa và các quyết định nhạy cảm vẫn cần con người có kinh nghiệm."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Mạnh về quản trị nhân lực, quản trị kinh doanh, kinh tế và nền tảng quản lý tổ chức.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp người muốn theo quản trị nhân sự, kinh doanh, dữ liệu quản trị và môi trường doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Lao động – Xã hội",
+      "strength": "Có thế mạnh về quản trị nhân lực, lao động, tiền lương, chính sách và quan hệ lao động.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Thương mại",
+      "strength": "Phù hợp với quản trị nhân lực, quản trị kinh doanh, thương mại và vận hành doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Luật TP.HCM",
+      "strength": "Lợi thế cho người muốn làm HRBP mạnh về luật lao động, quan hệ lao động, hợp đồng và xử lý tranh chấp.",
+      "url": ""
+    }
+  ],
+  "conclusion": "HRBP là nghề nhân sự có giá trị cao trong các doanh nghiệp hiện đại vì nằm ở điểm giao giữa con người, tổ chức và mục tiêu kinh doanh. Đây không phải là vai trò chỉ làm chính sách hay xử lý sự vụ, mà là đối tác tư vấn cho quản lý về nhân lực, hiệu suất, văn hóa, năng lực lãnh đạo và rủi ro tổ chức. Người muốn đi xa trong nghề cần giỏi nhân sự tổng quát, hiểu kinh doanh, nắm luật lao động, biết phân tích dữ liệu, có năng lực ảnh hưởng và đủ bản lĩnh xử lý các tình huống nhạy cảm."
+}

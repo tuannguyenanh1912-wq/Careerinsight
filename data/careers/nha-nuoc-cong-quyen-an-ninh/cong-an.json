@@ -1,0 +1,691 @@
+{
+  "context": {
+    "field": "Nhà nước – Công quyền – An ninh",
+    "fieldUrl": "/linh-vuc/nha-nuoc-cong-quyen-an-ninh",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Công an",
+  "lead": "Nghề công an thuộc lực lượng vũ trang nhân dân, phù hợp với người có ý thức kỷ luật cao, tinh thần phụng sự, bản lĩnh chính trị vững vàng, sức khỏe tốt và sẵn sàng làm việc trong môi trường trách nhiệm lớn. Đây là nghề gắn với bảo vệ an ninh quốc gia, bảo đảm trật tự an toàn xã hội, phòng chống tội phạm và phục vụ Nhân dân. Để phát triển bền vững, người theo nghề cần không chỉ nắm pháp luật và nghiệp vụ mà còn phải rèn đạo đức công vụ, kỹ năng làm việc với người dân, công nghệ số, dữ liệu, ngoại ngữ và khả năng xử lý tình huống trong khuôn khổ pháp luật.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "10/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Kỷ luật cao",
+        "ci-good"
+      ],
+      [
+        "Bản lĩnh tốt",
+        "ci-good"
+      ],
+      [
+        "Tinh thần phục vụ cộng đồng",
+        "ci-good"
+      ],
+      [
+        "Áp lực trách nhiệm lớn",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại quy định nghiêm ngặt",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy pháp luật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp với người dân",
+        "Cao"
+      ],
+      [
+        "Chịu áp lực",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Tuyệt đối tuân thủ pháp luật, điều lệnh, quy trình công tác và đạo đức nghề nghiệp.",
+      "Có bản lĩnh, bình tĩnh trước tình huống phức tạp, mâu thuẫn hoặc nguy hiểm.",
+      "Biết lắng nghe, giải thích và làm việc với người dân một cách chuẩn mực.",
+      "Chủ động học pháp luật, công nghệ, dữ liệu và phương pháp làm việc hiện đại."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Công an"
+    ],
+    [
+      "Tên quốc tế",
+      "Police Officer / Public Security Officer"
+    ],
+    [
+      "Lĩnh vực",
+      "Nhà nước – công quyền – an ninh"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỷ luật, pháp luật, bảo vệ an ninh trật tự, phục vụ Nhân dân"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–6 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Cơ quan công an, địa bàn dân cư, đơn vị nghiệp vụ, hiện trường, trực ban hoặc công tác cơ sở"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Người dân, chính quyền địa phương, viện kiểm sát, tòa án, cơ quan tư pháp, đơn vị nghiệp vụ, tổ dân phố, trường học, doanh nghiệp và lực lượng bảo vệ cơ sở"
+    ]
+  ],
+  "path": [
+    {
+      "key": "can-bo-cong-an",
+      "title": "Cán bộ công an",
+      "income": "Theo lương, cấp bậc hàm, phụ cấp và chế độ của lực lượng Công an nhân dân",
+      "desc": "Cấp khởi đầu hoặc cấp chuyên viên nghiệp vụ trong lực lượng công an, thực hiện nhiệm vụ tại đơn vị, địa bàn hoặc lĩnh vực chuyên môn được phân công.",
+      "insight": "Giai đoạn này quan trọng nhất là xây nền về pháp luật, điều lệnh, tác phong công vụ, nghiệp vụ cơ bản và cách làm việc với người dân. Người mới không nên chỉ học quy trình, mà cần hiểu ý nghĩa pháp lý và trách nhiệm xã hội của từng nhiệm vụ.",
+      "tasks": [
+        "Thực hiện nhiệm vụ bảo đảm an ninh trật tự theo phân công",
+        "Tiếp nhận, xử lý thông tin ban đầu trong phạm vi thẩm quyền",
+        "Hướng dẫn, giải thích quy định pháp luật cho người dân",
+        "Lập hồ sơ, báo cáo và phối hợp với các bộ phận liên quan"
+      ],
+      "skills": [
+        "Kiến thức pháp luật cơ bản",
+        "Điều lệnh và kỷ luật công vụ",
+        "Giao tiếp với người dân",
+        "Soạn thảo hồ sơ, báo cáo"
+      ],
+      "next": [
+        "Nắm chắc pháp luật liên quan đến lĩnh vực được giao",
+        "Rèn tác phong chuẩn mực, chính xác và đúng quy trình",
+        "Có khả năng xử lý tình huống cơ bản tại cơ sở",
+        "Xây dựng uy tín cá nhân qua tinh thần trách nhiệm và thái độ phục vụ"
+      ],
+      "fdi": {
+        "salary": "Không áp dụng theo mô hình FDI như doanh nghiệp; có thể có phụ cấp, chế độ và nhiệm vụ phối hợp với tổ chức, doanh nghiệp nước ngoài theo phân công.",
+        "english": "Ngoại ngữ là lợi thế trong công tác xuất nhập cảnh, an ninh kinh tế, phòng chống tội phạm công nghệ cao, hợp tác quốc tế hoặc địa bàn có nhiều người nước ngoài.",
+        "skills": "Kỹ năng pháp luật, công nghệ thông tin, xử lý dữ liệu, giao tiếp công dân và báo cáo chuẩn hóa.",
+        "discipline": "Yêu cầu kỷ luật, bảo mật, tuân thủ pháp luật và trách nhiệm công vụ rất cao."
+      }
+    },
+    {
+      "key": "can-bo-cap-cao",
+      "title": "Cán bộ cấp cao",
+      "income": "Theo lương, cấp bậc hàm, chức vụ, phụ cấp và chế độ của lực lượng Công an nhân dân",
+      "desc": "Cán bộ có kinh nghiệm, đảm nhiệm công việc chuyên sâu hơn hoặc phụ trách nhóm nhiệm vụ quan trọng trong đơn vị.",
+      "insight": "Đây là giai đoạn chuyển từ làm tốt nhiệm vụ cá nhân sang hướng dẫn, phối hợp và xử lý các việc phức tạp hơn. Năng lực hồ sơ, pháp lý, phân tích tình huống và phối hợp liên ngành bắt đầu quyết định cơ hội thăng tiến.",
+      "tasks": [
+        "Xử lý hồ sơ, vụ việc hoặc chuyên đề phức tạp hơn",
+        "Hướng dẫn cán bộ mới trong quy trình công tác",
+        "Phối hợp với chính quyền, tư pháp và đơn vị nghiệp vụ liên quan",
+        "Tham gia xây dựng kế hoạch công tác theo địa bàn hoặc chuyên đề"
+      ],
+      "skills": [
+        "Phân tích pháp lý",
+        "Quản lý hồ sơ nghiệp vụ",
+        "Phối hợp liên ngành",
+        "Kỹ năng báo cáo và tham mưu"
+      ],
+      "next": [
+        "Có năng lực tham mưu cho lãnh đạo đơn vị",
+        "Biết tổ chức công việc cho nhóm nhỏ",
+        "Nâng cao kỹ năng phân tích dữ liệu, địa bàn và xu hướng vi phạm",
+        "Rèn bản lĩnh xử lý tình huống nhạy cảm, phức tạp"
+      ],
+      "fdi": {
+        "salary": "Không áp dụng thang lương FDI; chế độ phụ thuộc cấp bậc, chức vụ, nhiệm vụ và quy định của Nhà nước.",
+        "english": "Ngoại ngữ tốt giúp tham gia công tác quốc tế, an ninh kinh tế, tội phạm xuyên quốc gia hoặc địa bàn có yếu tố nước ngoài.",
+        "skills": "Pháp luật chuyên sâu, phân tích thông tin, công nghệ số, bảo mật dữ liệu và tham mưu.",
+        "discipline": "Yêu cầu bảo mật, liêm chính, chính xác hồ sơ và trách nhiệm pháp lý cao."
+      }
+    },
+    {
+      "key": "doi-pho",
+      "title": "Đội phó",
+      "income": "Theo lương, cấp bậc hàm, phụ cấp chức vụ và chế độ của lực lượng Công an nhân dân",
+      "desc": "Cấp quản lý trung gian, hỗ trợ đội trưởng điều hành đội hoặc mảng công tác, phân công nhiệm vụ và kiểm soát tiến độ xử lý công việc.",
+      "insight": "Đội phó cần bắt đầu tư duy như người quản lý: không chỉ làm giỏi chuyên môn mà còn biết phân công, kiểm tra, hỗ trợ cán bộ và chịu trách nhiệm về kết quả chung.",
+      "tasks": [
+        "Hỗ trợ điều hành hoạt động của đội",
+        "Phân công và theo dõi nhiệm vụ của cán bộ",
+        "Kiểm tra hồ sơ, báo cáo và tiến độ xử lý công việc",
+        "Tham mưu cho đội trưởng và lãnh đạo đơn vị"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Kiểm tra hồ sơ",
+        "Tham mưu nghiệp vụ",
+        "Xử lý xung đột và áp lực"
+      ],
+      "next": [
+        "Nắm vững toàn bộ chức năng, nhiệm vụ của đội",
+        "Có khả năng quản lý con người và kiểm soát chất lượng công việc",
+        "Biết phối hợp với các đội, đơn vị và cơ quan bên ngoài",
+        "Rèn năng lực ra quyết định trong phạm vi được giao"
+      ],
+      "fdi": {
+        "salary": "Không áp dụng mô hình FDI; thu nhập theo hệ thống lương, phụ cấp và chế độ công vụ.",
+        "english": "Ngoại ngữ là lợi thế nếu đơn vị có nhiệm vụ hợp tác quốc tế, xuất nhập cảnh, an ninh kinh tế hoặc tội phạm công nghệ cao.",
+        "skills": "Quản lý đội nhóm, pháp luật chuyên sâu, phân tích dữ liệu, bảo mật thông tin và lãnh đạo tình huống.",
+        "discipline": "Áp lực cao về trách nhiệm quản lý, tính chuẩn xác của hồ sơ và kết quả đơn vị."
+      }
+    },
+    {
+      "key": "doi-truong",
+      "title": "Đội trưởng",
+      "income": "Theo lương, cấp bậc hàm, phụ cấp chức vụ và chế độ của lực lượng Công an nhân dân",
+      "desc": "Người đứng đầu một đội hoặc mảng công tác, chịu trách nhiệm tổ chức, điều hành, kiểm tra và báo cáo kết quả công việc của đội.",
+      "insight": "Đội trưởng là bước chuyển rõ rệt sang quản lý. Thành công phụ thuộc vào khả năng xây dựng đội ngũ, kiểm soát rủi ro pháp lý, giữ kỷ luật và tạo hiệu quả công tác ổn định.",
+      "tasks": [
+        "Điều hành toàn bộ hoạt động của đội",
+        "Xây dựng kế hoạch công tác theo tháng, quý, năm hoặc chuyên đề",
+        "Kiểm soát chất lượng hồ sơ, báo cáo và kết quả xử lý vụ việc",
+        "Làm việc với lãnh đạo đơn vị, địa phương và cơ quan phối hợp"
+      ],
+      "skills": [
+        "Lãnh đạo đội nhóm",
+        "Lập kế hoạch công tác",
+        "Quản trị rủi ro pháp lý",
+        "Giao tiếp với nhiều bên liên quan"
+      ],
+      "next": [
+        "Có năng lực quản trị toàn diện một đơn vị hoặc địa bàn",
+        "Hiểu sâu công tác tổ chức cán bộ, tài chính, hậu cần và truyền thông nội bộ",
+        "Có năng lực xử lý tình huống lớn, phức tạp, nhạy cảm",
+        "Phát triển tư duy chiến lược về an ninh trật tự và phục vụ Nhân dân"
+      ],
+      "fdi": {
+        "salary": "Không áp dụng lương FDI; chế độ theo quy định lực lượng vũ trang và chức vụ đảm nhiệm.",
+        "english": "Ngoại ngữ tốt giúp làm việc với tổ chức quốc tế, doanh nghiệp nước ngoài, chuyên gia, người nước ngoài hoặc hồ sơ có yếu tố xuyên biên giới.",
+        "skills": "Lãnh đạo, quản trị rủi ro, phân tích địa bàn, chuyển đổi số, bảo mật và truyền thông công vụ.",
+        "discipline": "Yêu cầu rất cao về liêm chính, kỷ luật, trách nhiệm giải trình và chuẩn mực lãnh đạo."
+      }
+    },
+    {
+      "key": "truong-cong-an-don-vi",
+      "title": "Trưởng công an đơn vị",
+      "income": "Theo lương, cấp bậc hàm, phụ cấp chức vụ, trách nhiệm và chế độ của lực lượng Công an nhân dân",
+      "desc": "Vị trí lãnh đạo đơn vị công an ở cấp phù hợp, chịu trách nhiệm chung về tổ chức, nhân sự, kế hoạch, kết quả công tác và phối hợp với hệ thống chính trị, tư pháp, chính quyền địa phương hoặc cấp trên.",
+      "insight": "Ở cấp trưởng đơn vị, chuyên môn chỉ là nền tảng. Điều quan trọng hơn là năng lực lãnh đạo, quản trị tổ chức, kiểm soát rủi ro, xây dựng niềm tin với Nhân dân và bảo đảm đơn vị vận hành đúng pháp luật, đúng kỷ luật, hiệu quả.",
+      "tasks": [
+        "Lãnh đạo và quản lý toàn diện đơn vị",
+        "Xây dựng chiến lược, kế hoạch và chương trình công tác",
+        "Chịu trách nhiệm về kỷ luật, chất lượng, hiệu quả và hình ảnh đơn vị",
+        "Phối hợp với cấp ủy, chính quyền, cơ quan tư pháp và các lực lượng liên quan"
+      ],
+      "skills": [
+        "Lãnh đạo cấp đơn vị",
+        "Quản trị tổ chức công quyền",
+        "Ra quyết định trong áp lực cao",
+        "Trách nhiệm giải trình và quản trị niềm tin công chúng"
+      ],
+      "next": [
+        "Mở rộng năng lực lãnh đạo liên đơn vị hoặc cấp cao hơn",
+        "Tham gia xây dựng chính sách, quy trình và mô hình quản trị an ninh trật tự",
+        "Phát triển năng lực chuyển đổi số, quản trị dữ liệu và cải cách hành chính trong công an",
+        "Đào tạo đội ngũ kế cận và nâng cao chuẩn mực phục vụ Nhân dân"
+      ],
+      "fdi": {
+        "salary": "Không áp dụng mô hình FDI; thu nhập theo hệ thống lương, chức vụ, cấp bậc hàm, phụ cấp và quy định của Nhà nước.",
+        "english": "Ngoại ngữ chuyên nghiệp là lợi thế khi xử lý công việc có yếu tố quốc tế, hợp tác liên ngành hoặc địa bàn có nhiều tổ chức, doanh nghiệp nước ngoài.",
+        "skills": "Lãnh đạo chiến lược, quản trị công, chuyển đổi số, phân tích dữ liệu, truyền thông khủng hoảng và quản trị rủi ro.",
+        "discipline": "Áp lực rất cao về trách nhiệm chính trị, pháp lý, tổ chức, nhân sự và niềm tin của người dân."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "can-bo-cong-an",
+      "title": "Cán bộ công an",
+      "short": "Thực hiện nhiệm vụ bảo đảm an ninh trật tự, xử lý hồ sơ, tiếp dân và phối hợp công tác theo phân công.",
+      "subtitle": "Vai trò nền tảng trong lực lượng công an, có thể làm ở cơ sở, đơn vị nghiệp vụ hoặc bộ phận tham mưu.",
+      "role": "Thực hiện nhiệm vụ công vụ trong phạm vi được giao, bảo đảm công việc đúng pháp luật, đúng quy trình, đúng điều lệnh và phục vụ người dân.",
+      "responsibilities": [
+        "Thực hiện nhiệm vụ bảo đảm an ninh trật tự theo địa bàn hoặc lĩnh vực.",
+        "Tiếp nhận, hướng dẫn và xử lý thông tin trong phạm vi thẩm quyền.",
+        "Lập hồ sơ, báo cáo, phối hợp với các bộ phận và cơ quan liên quan."
+      ],
+      "tasks": [
+        "Tiếp nhận thông tin, đơn từ hoặc yêu cầu hỗ trợ của người dân.",
+        "Thực hiện tuần tra, kiểm tra, xác minh hoặc công tác địa bàn theo phân công.",
+        "Soạn thảo báo cáo, cập nhật hồ sơ và dữ liệu nghiệp vụ.",
+        "Phối hợp với chính quyền, tổ dân phố, trường học, doanh nghiệp hoặc đơn vị liên quan."
+      ],
+      "skills": [
+        "Pháp luật cơ bản",
+        "Điều lệnh Công an nhân dân",
+        "Giao tiếp công dân",
+        "Soạn thảo văn bản và hồ sơ"
+      ],
+      "degree": [
+        "Ưu tiên tốt nghiệp các trường Công an nhân dân theo chuyên ngành phù hợp.",
+        "Một số vị trí chuyên môn có thể tuyển theo nhu cầu ngành, yêu cầu tiêu chuẩn chính trị, sức khỏe, phẩm chất và trình độ theo quy định từng thời kỳ."
+      ],
+      "day": [
+        "Sáng nhận nhiệm vụ, rà soát hồ sơ, kế hoạch hoặc thông tin địa bàn.",
+        "Trong ngày xử lý công việc được phân công, tiếp dân, phối hợp xác minh hoặc làm việc với đơn vị liên quan.",
+        "Cuối ngày cập nhật báo cáo, hồ sơ, dữ liệu và bàn giao thông tin cần theo dõi."
+      ],
+      "next": "Muốn lên cán bộ cấp cao cần nắm chắc pháp luật, có hồ sơ công tác tốt, kỷ luật tốt, kỹ năng xử lý tình huống và uy tín trong đơn vị."
+    },
+    {
+      "key": "dieu-tra-vien",
+      "title": "Điều tra viên",
+      "short": "Tiến hành hoạt động điều tra theo quy định pháp luật, thu thập, đánh giá chứng cứ và xử lý hồ sơ vụ án trong phạm vi thẩm quyền.",
+      "subtitle": "Vai trò đòi hỏi pháp luật tố tụng, đạo đức nghề nghiệp và trách nhiệm pháp lý rất cao.",
+      "role": "Thực hiện hoạt động điều tra hình sự theo phân công và thẩm quyền, bảo đảm khách quan, đúng pháp luật, đúng trình tự thủ tục.",
+      "responsibilities": [
+        "Bảo đảm hoạt động điều tra tuân thủ pháp luật và quyền con người, quyền công dân.",
+        "Thu thập, kiểm tra, đánh giá tài liệu, chứng cứ theo quy định.",
+        "Phối hợp với viện kiểm sát, tòa án và các đơn vị liên quan trong quá trình tố tụng."
+      ],
+      "tasks": [
+        "Nghiên cứu hồ sơ, tài liệu và căn cứ pháp lý.",
+        "Thực hiện các hoạt động điều tra theo quyết định, phân công và thẩm quyền.",
+        "Lập biên bản, báo cáo, đề xuất hướng xử lý vụ việc.",
+        "Bảo quản hồ sơ, tài liệu, vật chứng và thông tin theo quy định."
+      ],
+      "skills": [
+        "Luật hình sự và tố tụng hình sự",
+        "Tư duy phân tích chứng cứ",
+        "Viết hồ sơ pháp lý",
+        "Bản lĩnh và liêm chính nghề nghiệp"
+      ],
+      "degree": [
+        "Thường cần nền tảng đào tạo nghiệp vụ công an, pháp luật và đáp ứng tiêu chuẩn bổ nhiệm điều tra viên theo quy định.",
+        "Cần cập nhật thường xuyên các quy định tố tụng, hình sự, dữ liệu điện tử và quyền con người trong hoạt động tư pháp."
+      ],
+      "day": [
+        "Sáng nghiên cứu hồ sơ, kế hoạch làm việc hoặc tài liệu vụ việc.",
+        "Trong ngày thực hiện hoạt động tố tụng, làm việc với người liên quan hoặc phối hợp cơ quan tư pháp.",
+        "Cuối ngày hoàn thiện biên bản, cập nhật hồ sơ, báo cáo và đề xuất bước xử lý tiếp theo."
+      ],
+      "next": "Có thể phát triển lên điều tra viên có kinh nghiệm, cán bộ cấp cao, đội phó, đội trưởng hoặc vị trí quản lý trong cơ quan điều tra."
+    },
+    {
+      "key": "can-bo-an-ninh",
+      "title": "Cán bộ an ninh",
+      "short": "Thực hiện công tác bảo vệ an ninh quốc gia, an ninh địa bàn, an ninh kinh tế, an ninh nội bộ hoặc các lĩnh vực an ninh chuyên trách.",
+      "subtitle": "Phù hợp người có tư duy phân tích, kín đáo, thận trọng, bảo mật và hiểu bối cảnh chính trị – xã hội.",
+      "role": "Theo dõi, phân tích, tham mưu và thực hiện công tác bảo vệ an ninh theo lĩnh vực hoặc địa bàn được phân công.",
+      "responsibilities": [
+        "Nắm tình hình, phân tích rủi ro và tham mưu biện pháp bảo đảm an ninh.",
+        "Phối hợp với cơ quan, tổ chức, doanh nghiệp, địa phương trong công tác phòng ngừa.",
+        "Bảo mật thông tin, hồ sơ và phương án công tác theo quy định."
+      ],
+      "tasks": [
+        "Thu thập, tổng hợp và phân tích thông tin theo phân công hợp pháp.",
+        "Lập báo cáo tình hình, đánh giá rủi ro và đề xuất phương án xử lý.",
+        "Phối hợp bảo đảm an ninh sự kiện, địa bàn, cơ quan hoặc lĩnh vực phụ trách.",
+        "Tham gia tuyên truyền, hướng dẫn phòng ngừa rủi ro an ninh theo chức năng."
+      ],
+      "skills": [
+        "Phân tích thông tin",
+        "Bảo mật dữ liệu",
+        "Pháp luật về an ninh",
+        "Ngoại ngữ và công nghệ là lợi thế"
+      ],
+      "degree": [
+        "Ưu tiên các chuyên ngành an ninh, pháp luật, công nghệ thông tin, ngoại ngữ hoặc lĩnh vực chuyên môn phù hợp nhu cầu ngành.",
+        "Cần tiêu chuẩn chính trị, đạo đức, sức khỏe và kỷ luật đặc biệt cao."
+      ],
+      "day": [
+        "Sáng cập nhật thông tin, báo cáo, tình hình địa bàn hoặc lĩnh vực phụ trách.",
+        "Trong ngày phân tích dữ liệu, làm việc với cơ quan liên quan hoặc tham mưu phương án phòng ngừa.",
+        "Cuối ngày tổng hợp nhận định, cập nhật hồ sơ và báo cáo lãnh đạo."
+      ],
+      "next": "Có thể phát triển chuyên sâu trong lĩnh vực an ninh hoặc lên các vị trí quản lý đội, phòng, đơn vị theo năng lực và tiêu chuẩn ngành."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Pháp luật và quy trình công vụ",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Kỷ luật, điều lệnh và đạo đức nghề nghiệp",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp với người dân",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích thông tin và hồ sơ",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Công nghệ số và bảo mật dữ liệu",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ nghiệp vụ và hành chính",
+      "items": [
+        {
+          "text": "Hệ thống quản lý hồ sơ điện tử",
+          "url": ""
+        },
+        {
+          "text": "Cơ sở dữ liệu dân cư và dữ liệu chuyên ngành theo phân quyền",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm soạn thảo văn bản",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống báo cáo, thống kê và điều hành tác nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị bảo hộ, liên lạc và phương tiện công vụ theo quy định",
+          "url": ""
+        },
+        {
+          "text": "Công cụ phân tích dữ liệu phục vụ tham mưu",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Đào tạo và chứng nhận",
+      "items": [
+        {
+          "text": "Đào tạo trong hệ thống trường Công an nhân dân",
+          "url": ""
+        },
+        {
+          "text": "Bồi dưỡng pháp luật, nghiệp vụ và điều lệnh",
+          "url": ""
+        },
+        {
+          "text": "Bồi dưỡng điều tra hình sự theo tiêu chuẩn chức danh",
+          "url": ""
+        },
+        {
+          "text": "Bồi dưỡng an ninh mạng, dữ liệu và chuyển đổi số",
+          "url": ""
+        },
+        {
+          "text": "Ngoại ngữ phục vụ công tác chuyên môn",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Phân tích dữ liệu",
+          "url": ""
+        },
+        {
+          "text": "An ninh mạng",
+          "url": ""
+        },
+        {
+          "text": "Ngoại ngữ",
+          "url": ""
+        },
+        {
+          "text": "Tâm lý học ứng dụng",
+          "url": ""
+        },
+        {
+          "text": "Truyền thông công vụ",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Soạn thảo báo cáo hành chính cơ bản",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ gợi ý cấu trúc, tóm tắt và chuẩn hóa văn bản, nhưng nội dung công vụ vẫn cần cán bộ kiểm tra pháp lý, bảo mật và trách nhiệm."
+    ],
+    [
+      "Tổng hợp dữ liệu, thống kê, báo cáo tình hình",
+      "Trung bình",
+      "Các hệ thống dữ liệu và AI có thể hỗ trợ nhận diện xu hướng, nhưng việc đánh giá bối cảnh, tính hợp pháp và quyết định xử lý vẫn cần con người."
+    ],
+    [
+      "Giao tiếp, tiếp dân và xử lý tình huống thực tế",
+      "Thấp",
+      "Công việc liên quan cảm xúc, mâu thuẫn, quyền lợi người dân và trách nhiệm công vụ nên khó tự động hóa hoàn toàn."
+    ],
+    [
+      "Điều tra, đánh giá chứng cứ và tham mưu xử lý",
+      "Thấp – trung bình",
+      "AI có thể hỗ trợ tìm kiếm, phân loại tài liệu hoặc dữ liệu số, nhưng không thay thế được đánh giá pháp lý, tính khách quan và trách nhiệm tố tụng."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học sử dụng dữ liệu, hồ sơ điện tử và công cụ số phục vụ quản lý an ninh trật tự.",
+      "Nắm chắc pháp luật, quyền công dân, quy trình tố tụng và trách nhiệm giải trình để kiểm soát kết quả do công nghệ hỗ trợ.",
+      "Rèn kỹ năng giao tiếp công dân, hòa giải, xử lý khủng hoảng và truyền thông công vụ.",
+      "Nâng cao hiểu biết về an ninh mạng, tội phạm công nghệ cao, dữ liệu cá nhân và bảo mật thông tin.",
+      "Phát triển ngoại ngữ và năng lực phối hợp quốc tế nếu làm ở lĩnh vực có yếu tố nước ngoài."
+    ]
+  },
+  "forecast": [
+    [
+      "Công an cơ sở và quản lý địa bàn ngày càng dựa trên dữ liệu",
+      "Sau sắp xếp đơn vị hành chính và đẩy mạnh chuyển đổi số, công tác nắm địa bàn, quản lý dân cư, xử lý hồ sơ và báo cáo sẽ ngày càng gắn với dữ liệu điện tử."
+    ],
+    [
+      "Tội phạm công nghệ cao làm thay đổi yêu cầu năng lực",
+      "Cán bộ công an tương lai cần hiểu công nghệ, dữ liệu số, tài chính số, mạng xã hội, an ninh mạng và bảo vệ dữ liệu cá nhân."
+    ],
+    [
+      "Chuẩn mực phục vụ Nhân dân và trách nhiệm giải trình tăng lên",
+      "Người làm nghề cần không chỉ giỏi nghiệp vụ mà còn phải minh bạch, đúng pháp luật, giao tiếp chuẩn mực và tôn trọng quyền, lợi ích hợp pháp của người dân."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "An ninh",
+      "url": "/nghe-nghiep/an-ninh",
+      "desc": "Hướng chuyển ngang gần nhất, phù hợp người muốn chuyên sâu về bảo vệ an ninh quốc gia, an ninh địa bàn, an ninh kinh tế, an ninh nội bộ hoặc an ninh mạng trong khuôn khổ pháp luật."
+    }
+  ],
+  "market": [
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Trung tâm chính trị, hành chính, ngoại giao và đô thị lớn; nhu cầu bảo đảm an ninh trật tự, quản lý dân cư, sự kiện, giao thông, an ninh mạng và phòng chống tội phạm cao."
+    ],
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Siêu đô thị kinh tế sau sắp xếp, dân số và hoạt động thương mại lớn; nhu cầu cao về an ninh trật tự, phòng chống tội phạm, quản lý cư trú, giao thông, kinh tế và công nghệ cao."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Trung tâm đô thị, du lịch, dịch vụ và công nghệ của miền Trung; nhu cầu lớn về an ninh du lịch, trật tự đô thị, sự kiện, người nước ngoài và an ninh mạng."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Đô thị cảng, công nghiệp, logistics và giao thương quốc tế; cần năng lực về an ninh kinh tế, cảng biển, trật tự xã hội, giao thông và phòng chống tội phạm xuyên địa bàn."
+    ],
+    [
+      "Cần Thơ mới",
+      "Cao",
+      "Trung tâm vùng Đồng bằng sông Cửu Long; nhu cầu về quản lý địa bàn, an ninh nông nghiệp, giao thông thủy bộ, đô thị hóa và phòng chống tội phạm liên tỉnh."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Khu vực công nghiệp, FDI và chuỗi cung ứng phát triển; nhu cầu về an ninh kinh tế, lao động, cư trú, khu công nghiệp và người nước ngoài."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Địa bàn công nghiệp, hạ tầng, sân bay, logistics và đô thị hóa nhanh; cần lực lượng bảo đảm an ninh trật tự, giao thông, phòng cháy chữa cháy và quản lý dân cư."
+    ],
+    [
+      "Quảng Ninh",
+      "Cao",
+      "Địa bàn biên giới, cảng biển, du lịch, cửa khẩu và kinh tế dịch vụ; nhu cầu cao về an ninh biên giới, du lịch, xuất nhập cảnh và trật tự xã hội."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao do tính chất công vụ, trách nhiệm pháp lý, yêu cầu kỷ luật và khả năng phát sinh tình huống bất ngờ.",
+        "Có thể phải trực, làm việc ngoài giờ, xử lý vụ việc khẩn cấp hoặc tham gia cao điểm bảo đảm an ninh trật tự.",
+        "Sai sót trong quy trình, hồ sơ hoặc ứng xử có thể ảnh hưởng lớn đến quyền lợi người dân, uy tín đơn vị và trách nhiệm cá nhân."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Một số vị trí có lịch trực, nhiệm vụ đột xuất hoặc công tác địa bàn nên khó cố định thời gian cá nhân.",
+        "Giai đoạn cao điểm lễ, Tết, sự kiện lớn, thiên tai, dịch bệnh hoặc chuyên án có thể phải ưu tiên nhiệm vụ.",
+        "Khi lên vị trí quản lý, quyền chủ động tăng nhưng trách nhiệm, áp lực và thời gian xử lý công việc cũng cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Công việc có thể gây căng thẳng tinh thần do tiếp xúc với mâu thuẫn, vi phạm pháp luật, nguy cơ rủi ro hoặc áp lực dư luận.",
+        "Một số vị trí cần sức khỏe tốt, thể lực bền, khả năng trực đêm, di chuyển và làm việc trong điều kiện khó khăn.",
+        "Cần duy trì rèn luyện thể lực, quản lý stress, kỷ luật sinh hoạt và hỗ trợ tâm lý khi cần."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Nghề công an không chỉ là quyền hạn mà chủ yếu là trách nhiệm, kỷ luật và sự giám sát rất cao.",
+        "Người giao tiếp kém với người dân hoặc xem nhẹ quy trình pháp lý sẽ khó phát triển bền vững.",
+        "Công nghệ, dữ liệu và kỹ năng mềm ngày càng quan trọng, kể cả với các vị trí truyền thống."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ chú trọng quyền hạn mà xem nhẹ trách nhiệm phục vụ Nhân dân.",
+    "Không cập nhật pháp luật, quy trình nghiệp vụ và yêu cầu bảo vệ quyền công dân.",
+    "Giao tiếp cứng nhắc, thiếu lắng nghe hoặc thiếu chuẩn mực trong tiếp dân.",
+    "Không rèn thể lực, bản lĩnh tâm lý và khả năng làm việc trong áp lực.",
+    "Thiếu kỹ năng công nghệ, dữ liệu, bảo mật và ngoại ngữ trong bối cảnh tội phạm ngày càng số hóa."
+  ],
+  "faq": [
+    [
+      "Nghề công an có ổn định không?",
+      "Có. Đây là nghề thuộc lực lượng vũ trang nhân dân, có hệ thống tổ chức, lộ trình chức vụ, cấp bậc và chế độ theo quy định của Nhà nước. Tuy nhiên, mức độ ổn định đi kèm kỷ luật nghiêm, trách nhiệm cao và yêu cầu phục vụ lâu dài."
+    ],
+    [
+      "Làm công an có cần học trường công an không?",
+      "Phần lớn vị trí nghiệp vụ trong lực lượng Công an nhân dân ưu tiên hoặc yêu cầu đào tạo trong hệ thống trường Công an nhân dân. Một số vị trí chuyên môn có thể tuyển theo nhu cầu ngành và phải đáp ứng tiêu chuẩn chính trị, sức khỏe, đạo đức, trình độ theo quy định từng thời kỳ."
+    ],
+    [
+      "Nghề công an có áp lực không?",
+      "Có. Áp lực đến từ trách nhiệm pháp lý, kỷ luật, trực chiến, tình huống phát sinh, tiếp xúc với vi phạm pháp luật và yêu cầu bảo đảm quyền lợi hợp pháp của người dân."
+    ],
+    [
+      "AI có thay thế công an không?",
+      "AI khó thay thế hoàn toàn. Công nghệ có thể hỗ trợ báo cáo, dữ liệu, nhận diện xu hướng và xử lý hồ sơ, nhưng quyết định công vụ, giao tiếp với người dân, đánh giá pháp lý và trách nhiệm thực thi vẫn cần con người."
+    ],
+    [
+      "Điều tra viên khác cán bộ công an thông thường như thế nào?",
+      "Điều tra viên là chức danh thực hiện hoạt động điều tra theo quy định pháp luật và thẩm quyền tố tụng. Công việc đòi hỏi kiến thức pháp luật hình sự, tố tụng hình sự, đánh giá chứng cứ, đạo đức nghề nghiệp và trách nhiệm pháp lý rất cao."
+    ],
+    [
+      "Cán bộ an ninh cần năng lực gì nổi bật?",
+      "Cần tư duy phân tích, khả năng bảo mật, hiểu pháp luật về an ninh, nắm tình hình, viết báo cáo tham mưu, kỹ năng công nghệ và ngoại ngữ nếu làm lĩnh vực có yếu tố nước ngoài hoặc an ninh mạng."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện An ninh nhân dân",
+      "strength": "Mạnh về đào tạo các lĩnh vực an ninh, bảo vệ an ninh quốc gia, an ninh nội bộ, an ninh kinh tế và các chuyên ngành liên quan.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Cảnh sát nhân dân",
+      "strength": "Mạnh về đào tạo cảnh sát, điều tra, quản lý trật tự an toàn xã hội, phòng chống tội phạm và nghiệp vụ công an.",
+      "url": ""
+    },
+    {
+      "name": "Đại học An ninh nhân dân",
+      "strength": "Phù hợp người muốn theo các lĩnh vực an ninh, công tác địa bàn, an ninh xã hội và nghiệp vụ an ninh tại khu vực phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Cảnh sát nhân dân",
+      "strength": "Phù hợp người muốn theo cảnh sát, điều tra, quản lý hành chính về trật tự xã hội và các nghiệp vụ cảnh sát tại khu vực phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Phòng cháy chữa cháy",
+      "strength": "Mạnh về phòng cháy chữa cháy, cứu nạn cứu hộ, an toàn công trình và quản lý rủi ro cháy nổ.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Kỹ thuật và Công nghệ an ninh",
+      "strength": "Phù hợp người muốn theo kỹ thuật, công nghệ, hậu cần, thông tin, dữ liệu và hỗ trợ kỹ thuật trong lực lượng Công an nhân dân.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Công an là nghề đặc thù, ổn định nhưng áp lực lớn, đòi hỏi kỷ luật, bản lĩnh, pháp luật, đạo đức nghề nghiệp và tinh thần phục vụ Nhân dân. Trong bối cảnh sau sắp xếp đơn vị hành chính cấp tỉnh từ năm 2025 và chuyển đổi số mạnh, người theo nghề cần nâng cấp năng lực pháp lý, công nghệ, dữ liệu, giao tiếp công dân, ngoại ngữ và quản trị rủi ro để phát triển từ cán bộ cơ sở lên các vị trí lãnh đạo đơn vị."
+}

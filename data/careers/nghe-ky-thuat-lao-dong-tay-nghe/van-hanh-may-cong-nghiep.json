@@ -1,0 +1,736 @@
+{
+  "context": {
+    "field": "Nghề kỹ thuật – Lao động tay nghề",
+    "fieldUrl": "/linh-vuc/nghe-ky-thuat-lao-dong-tay-nghe",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Vận hành máy công nghiệp",
+  "lead": "Nghề vận hành máy công nghiệp phù hợp với người cẩn thận, thích làm việc với máy móc, quy trình sản xuất và môi trường nhà xưởng. Đây là nhóm nghề có nhu cầu ổn định trong các ngành điện tử, cơ khí, nhựa, bao bì, dệt may, thực phẩm, gỗ, vật liệu xây dựng và sản xuất công nghiệp. Khi nhà máy chuyển sang tự động hóa, người vận hành muốn đi xa cần vượt khỏi thao tác bấm máy đơn thuần, hiểu quy trình, thông số kỹ thuật, an toàn, chất lượng, bảo trì cơ bản, dữ liệu sản xuất và điều phối dây chuyền.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích máy móc",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận và kỷ luật",
+        "ci-good"
+      ],
+      [
+        "Chịu được ca kíp",
+        "ci-warn"
+      ],
+      [
+        "Môi trường nhà xưởng",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ghét quy trình lặp lại",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy kỹ thuật",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình"
+      ],
+      [
+        "Sáng tạo",
+        "Thấp – trung bình"
+      ]
+    ],
+    "success_traits": [
+      "Tuân thủ quy trình vận hành, an toàn lao động và tiêu chuẩn chất lượng.",
+      "Không chỉ bấm máy mà biết đọc thông số, nhận biết lỗi và xử lý bất thường ban đầu.",
+      "Có ý thức 5S, kỷ luật ca kíp và trách nhiệm với sản lượng.",
+      "Chủ động học thêm bảo trì cơ bản, tự động hóa, CNC, robot hoặc điều phối dây chuyền."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Vận hành máy công nghiệp"
+    ],
+    [
+      "Tên quốc tế",
+      "Industrial Machine Operator"
+    ],
+    [
+      "Lĩnh vực",
+      "Nghề kỹ thuật – lao động tay nghề – sản xuất công nghiệp"
+    ],
+    [
+      "Nhóm tính chất",
+      "Nhà xưởng, máy móc, quy trình, sản xuất"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "20–40"
+    ],
+    [
+      "Môi trường",
+      "Nhà máy, xưởng sản xuất, dây chuyền công nghiệp, có thể làm theo ca"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/quy trình",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Tổ trưởng sản xuất, kỹ thuật bảo trì, QAQC, kho vật tư, kỹ sư quy trình, quản lý sản xuất, HSE, nhân sự nhà máy"
+    ]
+  ],
+  "path": [
+    {
+      "key": "machine-operator",
+      "title": "Nhân viên vận hành máy",
+      "income": "8–14 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, trực tiếp vận hành máy hoặc một cụm máy theo hướng dẫn, quy trình và kế hoạch sản xuất.",
+      "insight": "Đây là giai đoạn xây nền kỷ luật công nghiệp. Người mới cần hiểu thao tác chuẩn, an toàn, thông số cơ bản, lỗi thường gặp và cách báo cáo sự cố thay vì chỉ làm theo thói quen.",
+      "tasks": [
+        "Khởi động, vận hành và dừng máy theo quy trình",
+        "Theo dõi thông số máy trong ca làm việc",
+        "Kiểm tra sản phẩm đầu ra cơ bản",
+        "Ghi chép sản lượng, lỗi máy và tình trạng vận hành"
+      ],
+      "skills": [
+        "Tuân thủ quy trình",
+        "Đọc thông số máy cơ bản",
+        "An toàn lao động",
+        "Kỷ luật ca kíp"
+      ],
+      "next": [
+        "Nắm chắc quy trình vận hành tiêu chuẩn",
+        "Hiểu các lỗi máy thường gặp và cách xử lý ban đầu",
+        "Biết kiểm tra chất lượng sản phẩm cơ bản",
+        "Rèn tác phong công nghiệp, 5S và báo cáo ca rõ ràng"
+      ],
+      "fdi": {
+        "salary": "10–18 triệu/tháng",
+        "english": "Biết đọc ký hiệu máy, bảng hướng dẫn, cảnh báo an toàn và thuật ngữ sản xuất cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Tuân thủ SOP, 5S, an toàn lao động, đọc thông số máy, ghi chép dữ liệu sản xuất.",
+        "discipline": "Yêu cầu đúng giờ, đúng quy trình, tuân thủ an toàn và tiêu chuẩn chất lượng nghiêm ngặt hơn."
+      }
+    },
+    {
+      "key": "senior-machine-technician",
+      "title": "Kỹ thuật viên vận hành cấp cao",
+      "income": "14–22 triệu/tháng",
+      "desc": "Vị trí có kinh nghiệm, vận hành được máy phức tạp hơn, hỗ trợ chỉnh thông số, hướng dẫn người mới và xử lý lỗi vận hành thường gặp.",
+      "insight": "Đây là bước chuyển từ lao động thao tác sang nhân sự kỹ thuật nhà máy. Người làm tốt cần hiểu mối liên hệ giữa thông số máy, nguyên liệu, chất lượng sản phẩm và năng suất.",
+      "tasks": [
+        "Vận hành máy hoặc dây chuyền có độ phức tạp cao hơn",
+        "Điều chỉnh thông số trong phạm vi cho phép",
+        "Hỗ trợ đào tạo nhân viên mới",
+        "Phối hợp với bảo trì và QAQC khi có lỗi"
+      ],
+      "skills": [
+        "Đọc tài liệu kỹ thuật cơ bản",
+        "Phân tích lỗi vận hành",
+        "Kiểm soát chất lượng",
+        "Hướng dẫn người mới"
+      ],
+      "next": [
+        "Nắm được nguyên lý vận hành của máy chính",
+        "Hiểu liên hệ giữa máy, nguyên liệu, khuôn/dụng cụ và sản phẩm",
+        "Biết lập báo cáo lỗi và đề xuất cải tiến nhỏ",
+        "Rèn kỹ năng điều phối nhóm nhỏ trong ca"
+      ],
+      "fdi": {
+        "salary": "18–28 triệu/tháng",
+        "english": "Cần đọc hiểu hướng dẫn máy, thông số kỹ thuật và tài liệu nội bộ ở mức cơ bản đến khá.",
+        "skills": "SOP, OEE cơ bản, TPM cơ bản, 5S, kiểm soát lỗi, giao tiếp với bảo trì và chất lượng.",
+        "discipline": "Yêu cầu ổn định sản lượng, giảm lỗi, ghi nhận dữ liệu đầy đủ và tuân thủ tiêu chuẩn nhà máy."
+      }
+    },
+    {
+      "key": "operation-team-leader",
+      "title": "Tổ trưởng vận hành",
+      "income": "18–30 triệu/tháng",
+      "desc": "Quản lý một nhóm vận hành trong ca hoặc khu vực máy, phân công nhân sự, theo dõi sản lượng, chất lượng, an toàn và tình trạng thiết bị.",
+      "insight": "Đây là bước ngoặt từ người vận hành giỏi sang quản lý tuyến đầu. Tổ trưởng không chỉ biết máy mà còn phải biết quản lý con người, kỷ luật ca, năng suất và phối hợp liên bộ phận.",
+      "tasks": [
+        "Phân công nhân sự trong ca sản xuất",
+        "Theo dõi sản lượng, lỗi và thời gian dừng máy",
+        "Hướng dẫn thao tác chuẩn cho nhân viên",
+        "Phối hợp với bảo trì, QAQC, kho và quản lý sản xuất"
+      ],
+      "skills": [
+        "Quản lý nhóm nhỏ",
+        "Báo cáo sản xuất",
+        "Xử lý sự cố ca",
+        "Giao tiếp nhà xưởng"
+      ],
+      "next": [
+        "Biết đọc và phân tích báo cáo sản xuất theo ca",
+        "Hiểu chỉ số năng suất, lỗi, hao hụt và thời gian dừng máy",
+        "Có khả năng đào tạo, nhắc việc và giữ kỷ luật nhóm",
+        "Bắt đầu học quản lý sản xuất, kế hoạch và cải tiến quy trình"
+      ],
+      "fdi": {
+        "salary": "25–40 triệu/tháng",
+        "english": "Cần giao tiếp cơ bản với quản lý nước ngoài hoặc đọc báo cáo, hướng dẫn nội bộ bằng tiếng Anh.",
+        "skills": "Quản lý ca, OEE, 5S, TPM, Kaizen, báo cáo sản xuất, kiểm soát an toàn và chất lượng.",
+        "discipline": "Áp lực cao hơn về sản lượng, lỗi, kỷ luật lao động và phối hợp đa bộ phận."
+      }
+    },
+    {
+      "key": "operation-supervisor",
+      "title": "Quản đốc vận hành",
+      "income": "28–50 triệu/tháng",
+      "desc": "Quản lý vận hành một khu vực sản xuất, nhiều tổ/ca hoặc nhiều dây chuyền, chịu trách nhiệm về sản lượng, năng suất, chất lượng, an toàn và nhân sự.",
+      "insight": "Ở cấp quản đốc, người làm nghề cần chuyển mạnh sang tư duy quản trị sản xuất: kế hoạch, năng suất, chi phí, nhân sự, tiêu chuẩn chất lượng và cải tiến liên tục.",
+      "tasks": [
+        "Quản lý nhiều tổ vận hành hoặc dây chuyền",
+        "Theo dõi kế hoạch sản xuất và năng suất",
+        "Kiểm soát lỗi, hao hụt, an toàn và kỷ luật nhà xưởng",
+        "Phối hợp với bảo trì, chất lượng, kho, kế hoạch và nhân sự"
+      ],
+      "skills": [
+        "Quản lý sản xuất",
+        "Phân tích năng suất",
+        "Lãnh đạo tuyến đầu",
+        "Cải tiến quy trình"
+      ],
+      "next": [
+        "Nắm vững quản trị sản xuất, năng suất và chi phí vận hành",
+        "Biết xây dựng quy trình, tiêu chuẩn thao tác và kế hoạch nhân sự",
+        "Có khả năng làm việc với các phòng ban kỹ thuật, chất lượng, kế hoạch và kho",
+        "Phát triển tư duy điều hành nhà máy"
+      ],
+      "fdi": {
+        "salary": "40–80 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá tốt để họp, đọc báo cáo, trình bày vấn đề và phối hợp với quản lý nước ngoài.",
+        "skills": "Lean Manufacturing, OEE, TPM, Kaizen, quản trị ca, phân tích dữ liệu sản xuất, ERP/MES là lợi thế.",
+        "discipline": "Yêu cầu cao về KPI sản xuất, chất lượng, an toàn, tuân thủ quy trình và cải tiến liên tục."
+      }
+    },
+    {
+      "key": "production-operation-director",
+      "title": "Giám đốc vận hành sản xuất",
+      "income": "50–150+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong lộ trình vận hành, chịu trách nhiệm chiến lược về năng lực sản xuất, hiệu suất nhà máy, chất lượng, chi phí, an toàn, con người và cải tiến hệ thống.",
+      "insight": "Ở cấp giám đốc vận hành sản xuất, kinh nghiệm vận hành máy chỉ là nền tảng. Điều quan trọng hơn là năng lực quản trị nhà máy, tối ưu chi phí, xây hệ thống, chuyển đổi số và phát triển đội ngũ quản lý cấp dưới.",
+      "tasks": [
+        "Xây dựng chiến lược vận hành sản xuất",
+        "Quản lý năng suất, chất lượng, chi phí và an toàn toàn nhà máy",
+        "Triển khai cải tiến, tự động hóa và số hóa vận hành",
+        "Làm việc với ban lãnh đạo, khách hàng, chuỗi cung ứng và các phòng ban chức năng"
+      ],
+      "skills": [
+        "Quản trị vận hành",
+        "Chiến lược sản xuất",
+        "Lãnh đạo cấp cao",
+        "Chuyển đổi số nhà máy"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc nhà máy",
+        "Tham gia điều hành chuỗi cung ứng hoặc vận hành đa nhà máy",
+        "Tư vấn cải tiến sản xuất hoặc tự động hóa nhà máy",
+        "Phát triển năng lực quản trị tổng thể doanh nghiệp sản xuất"
+      ],
+      "fdi": {
+        "salary": "100–250+ triệu/tháng tùy quy mô nhà máy",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, khách hàng quốc tế, chuyên gia nước ngoài và hệ thống báo cáo toàn cầu.",
+        "skills": "Operations Management, Lean, Six Sigma, ERP/MES, tự động hóa, quản trị chi phí, quản trị thay đổi.",
+        "discipline": "Áp lực rất cao về sản lượng, chất lượng, chi phí, giao hàng, an toàn, tuân thủ và trách nhiệm hệ thống."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nhan-vien-van-hanh-may",
+      "title": "Nhân viên vận hành máy",
+      "short": "Vận hành máy sản xuất theo quy trình, theo dõi thông số và kiểm tra sản phẩm đầu ra.",
+      "subtitle": "Phù hợp người mới bắt đầu trong nhà máy, xưởng sản xuất hoặc khu công nghiệp.",
+      "role": "Trực tiếp vận hành máy hoặc cụm máy theo hướng dẫn, đảm bảo máy chạy ổn định, sản phẩm đạt yêu cầu và ca làm việc tuân thủ an toàn.",
+      "responsibilities": [
+        "Đảm bảo máy hoạt động theo đúng quy trình vận hành.",
+        "Theo dõi sản lượng, lỗi và tình trạng máy trong ca.",
+        "Phát hiện bất thường và báo cho tổ trưởng hoặc kỹ thuật bảo trì kịp thời."
+      ],
+      "tasks": [
+        "Chuẩn bị khu vực làm việc, nguyên liệu và dụng cụ trước ca.",
+        "Khởi động, vận hành và dừng máy theo quy trình.",
+        "Theo dõi thông số, tiếng ồn, rung, nhiệt độ hoặc tín hiệu cảnh báo.",
+        "Ghi nhận sản lượng, lỗi sản phẩm và thời gian dừng máy."
+      ],
+      "skills": [
+        "Tuân thủ SOP",
+        "An toàn lao động",
+        "Quan sát lỗi",
+        "Kỷ luật ca kíp"
+      ],
+      "degree": [
+        "Tốt nghiệp trung học phổ thông, trung cấp hoặc cao đẳng nghề là lợi thế.",
+        "Ưu tiên ngành cơ khí, điện công nghiệp, tự động hóa, kỹ thuật sản xuất, công nghệ thực phẩm, công nghệ vật liệu hoặc ngành liên quan."
+      ],
+      "day": [
+        "Đầu ca nhận bàn giao máy, kiểm tra an toàn và chuẩn bị nguyên liệu.",
+        "Trong ca vận hành máy, theo dõi thông số, kiểm tra sản phẩm và ghi nhận lỗi.",
+        "Cuối ca vệ sinh khu vực, bàn giao tình trạng máy và báo cáo sản lượng."
+      ],
+      "next": "Muốn lên kỹ thuật viên vận hành cấp cao cần hiểu nguyên lý máy, xử lý lỗi cơ bản, đọc thông số tốt và có tác phong công nghiệp ổn định."
+    },
+    {
+      "key": "ky-thuat-vien-van-hanh-day-chuyen",
+      "title": "Kỹ thuật viên vận hành dây chuyền",
+      "short": "Theo dõi nhiều máy hoặc một dây chuyền, phối hợp vận hành liên tục để đảm bảo năng suất và chất lượng.",
+      "subtitle": "Vai trò quan trọng trong nhà máy tự động hóa, bán tự động hoặc dây chuyền sản xuất liên tục.",
+      "role": "Vận hành, theo dõi và phối hợp các công đoạn trong dây chuyền sản xuất để đảm bảo dòng sản xuất ổn định.",
+      "responsibilities": [
+        "Đảm bảo dây chuyền chạy đúng kế hoạch sản xuất.",
+        "Theo dõi lỗi phát sinh giữa các công đoạn.",
+        "Phối hợp với bảo trì, QAQC và tổ trưởng khi dây chuyền có bất thường."
+      ],
+      "tasks": [
+        "Kiểm tra trạng thái máy và điểm nghẽn trên dây chuyền.",
+        "Theo dõi thông số vận hành, tốc độ, sản lượng và lỗi.",
+        "Hỗ trợ đổi mã hàng, thay khuôn, thay vật tư hoặc cài đặt thông số.",
+        "Ghi nhận dữ liệu vận hành và đề xuất cải tiến nhỏ."
+      ],
+      "skills": [
+        "Hiểu quy trình dây chuyền",
+        "Đọc thông số kỹ thuật",
+        "Phối hợp nhóm",
+        "Xử lý lỗi vận hành"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học thực hành ngành cơ khí, điện, tự động hóa, điều khiển công nghiệp, sản xuất hoặc công nghệ liên quan.",
+        "Kinh nghiệm vận hành máy trong nhà máy là lợi thế lớn."
+      ],
+      "day": [
+        "Đầu ca kiểm tra kế hoạch sản xuất, tình trạng dây chuyền và nguyên liệu.",
+        "Trong ca theo dõi sản lượng, chất lượng, điểm nghẽn và sự cố vận hành.",
+        "Cuối ca tổng hợp dữ liệu, bàn giao tình trạng dây chuyền và các lỗi cần theo dõi."
+      ],
+      "next": "Có thể phát triển lên tổ trưởng vận hành, kỹ thuật viên cấp cao, bảo trì sản xuất hoặc quản lý sản xuất tuyến đầu."
+    },
+    {
+      "key": "dieu-phoi-van-hanh-may",
+      "title": "Điều phối vận hành máy",
+      "short": "Sắp xếp máy, nhân sự, lịch chạy và phối hợp giữa vận hành, kế hoạch, kho, chất lượng và bảo trì.",
+      "subtitle": "Phù hợp người hiểu vận hành thực tế và có khả năng tổ chức công việc.",
+      "role": "Điều phối hoạt động vận hành máy theo kế hoạch sản xuất, đảm bảo máy, người, nguyên liệu và thông tin được phối hợp đúng thời điểm.",
+      "responsibilities": [
+        "Đảm bảo kế hoạch chạy máy được triển khai thông suốt.",
+        "Giảm thời gian chờ, chồng chéo, thiếu nguyên liệu hoặc thiếu nhân sự.",
+        "Theo dõi tình trạng máy và báo cáo rủi ro ảnh hưởng đến sản xuất."
+      ],
+      "tasks": [
+        "Cập nhật kế hoạch chạy máy theo ngày hoặc theo ca.",
+        "Điều phối nhân sự, máy, khuôn/dụng cụ, nguyên liệu và vật tư.",
+        "Theo dõi tiến độ sản xuất và xử lý điểm nghẽn.",
+        "Báo cáo tình trạng vận hành cho tổ trưởng, quản đốc hoặc kế hoạch sản xuất."
+      ],
+      "skills": [
+        "Điều phối sản xuất",
+        "Excel",
+        "Giao tiếp nhà xưởng",
+        "Quản lý thời gian"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học ngành kỹ thuật, quản lý công nghiệp, sản xuất, logistics nội bộ hoặc ngành liên quan.",
+        "Ưu tiên người từng làm vận hành máy, kho sản xuất hoặc kế hoạch sản xuất."
+      ],
+      "day": [
+        "Sáng/đầu ca rà soát kế hoạch sản xuất, nhân sự, máy khả dụng và nguyên liệu.",
+        "Trong ca theo dõi tiến độ, điều phối thay đổi và xử lý các điểm nghẽn.",
+        "Cuối ca cập nhật kết quả sản xuất, việc tồn và kế hoạch ca tiếp theo."
+      ],
+      "next": "Có thể phát triển lên tổ trưởng vận hành, quản đốc vận hành hoặc chuyển sang kế hoạch sản xuất, quản lý sản xuất."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tuân thủ quy trình vận hành",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "An toàn lao động",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Đọc thông số máy",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm soát chất lượng đầu ra",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Bảo trì cơ bản và xử lý lỗi",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Máy móc / hệ thống thường gặp",
+      "items": [
+        {
+          "text": "Máy CNC",
+          "url": ""
+        },
+        {
+          "text": "Máy ép nhựa",
+          "url": ""
+        },
+        {
+          "text": "Máy đóng gói",
+          "url": ""
+        },
+        {
+          "text": "Máy dập / máy cắt / máy chấn",
+          "url": ""
+        },
+        {
+          "text": "Dây chuyền tự động",
+          "url": ""
+        },
+        {
+          "text": "Robot công nghiệp",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Phần mềm / công cụ",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "MES",
+          "url": ""
+        },
+        {
+          "text": "ERP",
+          "url": ""
+        },
+        {
+          "text": "HMI / SCADA",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm ghi nhận OEE",
+          "url": ""
+        },
+        {
+          "text": "Mã vạch / QR trong sản xuất",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ / đào tạo lợi thế",
+      "items": [
+        {
+          "text": "An toàn lao động",
+          "url": ""
+        },
+        {
+          "text": "5S",
+          "url": ""
+        },
+        {
+          "text": "TPM",
+          "url": ""
+        },
+        {
+          "text": "Lean Manufacturing",
+          "url": ""
+        },
+        {
+          "text": "Vận hành CNC",
+          "url": ""
+        },
+        {
+          "text": "Điện công nghiệp cơ bản",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh kỹ thuật cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Đọc bản vẽ kỹ thuật",
+          "url": ""
+        },
+        {
+          "text": "Hiểu chất lượng sản phẩm",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng báo cáo ca",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Theo dõi thông số máy",
+      "Trung bình – cao",
+      "Cảm biến, hệ thống SCADA/MES và AI có thể tự động ghi nhận, cảnh báo bất thường và phân tích dữ liệu vận hành."
+    ],
+    [
+      "Ghi chép sản lượng và báo cáo ca",
+      "Cao",
+      "Phần mềm sản xuất có thể tự động hóa nhiều phần ghi nhận dữ liệu, tổng hợp sản lượng, lỗi và thời gian dừng máy."
+    ],
+    [
+      "Thao tác vận hành lặp lại",
+      "Trung bình – cao",
+      "Robot, tự động hóa và dây chuyền thông minh có thể thay thế một số thao tác đơn giản, đặc biệt ở nhà máy quy mô lớn."
+    ],
+    [
+      "Xử lý sự cố thực tế tại máy",
+      "Thấp – trung bình",
+      "AI có thể gợi ý nguyên nhân lỗi, nhưng vẫn cần người tại chỗ kiểm tra cơ khí, điện, nguyên liệu, khuôn/dụng cụ và điều kiện vận hành."
+    ],
+    [
+      "Điều phối con người trong ca",
+      "Thấp",
+      "Việc sắp xếp nhân sự, xử lý kỷ luật, phối hợp nhóm và ứng phó thực tế vẫn cần người quản lý hiện trường sản xuất."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không dừng ở thao tác bấm máy; cần hiểu thông số, nguyên lý vận hành và lỗi thường gặp.",
+      "Học HMI, SCADA, MES, ERP hoặc hệ thống ghi nhận dữ liệu sản xuất nếu có điều kiện.",
+      "Biết đọc báo cáo sản xuất, thời gian dừng máy, tỷ lệ lỗi, hao hụt và chỉ số OEE cơ bản.",
+      "Học bảo trì tự quản, 5S, TPM, Lean và cải tiến nhỏ tại dây chuyền.",
+      "Phát triển kỹ năng phối hợp với bảo trì, QAQC, kho, kế hoạch và quản lý sản xuất.",
+      "Nâng cấp sang vận hành CNC, robot, dây chuyền tự động hoặc điều phối vận hành để tăng giá trị nghề nghiệp."
+    ]
+  },
+  "forecast": [
+    [
+      "Tự động hóa làm giảm việc thao tác đơn giản",
+      "Các nhà máy sẽ tăng dùng cảm biến, robot, dây chuyền tự động và phần mềm quản lý sản xuất, khiến công việc chỉ lặp lại thao tác dễ bị thay thế hơn."
+    ],
+    [
+      "Thiếu hụt lao động kỹ thuật bậc trung",
+      "Nhóm biết vận hành máy CNC, robot, thiết bị tự động, dây chuyền hiện đại và hiểu tiêu chuẩn nhà máy vẫn có nhu cầu cao, đặc biệt trong doanh nghiệp FDI."
+    ],
+    [
+      "Kỹ năng dữ liệu sản xuất trở thành lợi thế",
+      "Người biết đọc thông số, ghi nhận lỗi, phân tích nguyên nhân dừng máy và đề xuất cải tiến sẽ có cơ hội lên tổ trưởng, quản đốc hoặc quản lý sản xuất."
+    ],
+    [
+      "An toàn và chất lượng ngày càng quan trọng",
+      "Nhà máy hiện đại yêu cầu kỷ luật vận hành, truy xuất dữ liệu, giảm lỗi, giảm lãng phí và tuân thủ tiêu chuẩn an toàn nghiêm ngặt hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Quản lý sản xuất",
+      "url": "/nghe-nghiep/quan-ly-san-xuat",
+      "desc": "Phù hợp người đã hiểu vận hành nhà máy, biết điều phối ca, kiểm soát sản lượng, chất lượng, nhân sự và cải tiến năng suất."
+    },
+    {
+      "title": "Gia công CNC",
+      "url": "/nghe-nghiep/gia-cong-cnc",
+      "desc": "Phù hợp người muốn đi sâu vào máy CNC, đọc bản vẽ kỹ thuật, lập trình gia công, kiểm soát dung sai và sản phẩm cơ khí chính xác."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Nhu cầu lớn từ sản xuất, cơ khí, bao bì, thực phẩm, điện tử, logistics và các khu công nghiệp trong vùng đô thị – công nghiệp mở rộng."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Rất cao",
+      "Mạnh về điện tử, linh kiện, FDI, lắp ráp và chuỗi cung ứng công nghiệp; nhu cầu cao với vận hành dây chuyền, thiết bị tự động và kiểm soát chất lượng."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Mạnh về cảng biển, logistics, công nghiệp chế biến chế tạo, ô tô, cơ khí và các khu công nghiệp ven biển."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Tập trung nhiều nhà máy sản xuất, cơ khí, gỗ, nhựa, bao bì, logistics và công nghiệp hỗ trợ."
+    ],
+    [
+      "Tây Ninh mới",
+      "Cao",
+      "Khu vực công nghiệp phía Nam có nhiều nhà máy dệt may, nhựa, cơ khí, chế biến và sản xuất xuất khẩu."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có nhu cầu trong sản xuất công nghiệp, cơ khí, điện – điện tử, thực phẩm và các khu công nghiệp miền Trung."
+    ],
+    [
+      "Hưng Yên mới",
+      "Cao",
+      "Phát triển mạnh các khu công nghiệp, công nghiệp hỗ trợ, sản xuất linh kiện, bao bì, điện tử và cơ khí."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Nhu cầu đến từ chế biến thực phẩm, thủy sản, nông sản, bao bì và công nghiệp phục vụ vùng Đồng bằng sông Cửu Long."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực chính đến từ sản lượng, lỗi sản phẩm, thời gian dừng máy và yêu cầu giao hàng.",
+        "Công việc có thể làm theo ca ngày, ca đêm, tăng ca hoặc đổi ca theo kế hoạch sản xuất.",
+        "Sai thao tác có thể gây lỗi hàng loạt, hư máy, mất an toàn hoặc ảnh hưởng tiến độ toàn dây chuyền."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Làm ca kíp có thể ảnh hưởng giấc ngủ, sinh hoạt gia đình và thời gian cá nhân.",
+        "Nhà máy có mùa cao điểm sản xuất thường tăng ca nhiều hơn.",
+        "Khi lên tổ trưởng hoặc quản đốc, lịch làm việc có thể chủ động hơn nhưng trách nhiệm và áp lực cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Đứng lâu, tiếng ồn, nhiệt, bụi, dầu mỡ, hóa chất hoặc thao tác lặp lại có thể ảnh hưởng sức khỏe nếu không tuân thủ bảo hộ.",
+        "Ca đêm và tăng ca kéo dài dễ gây mệt mỏi, rối loạn giấc ngủ và giảm tập trung.",
+        "Cần sử dụng bảo hộ đầy đủ, tuân thủ an toàn, nghỉ hợp lý và báo cáo nguy cơ tại máy."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Người chỉ biết bấm máy nhiều năm thường khó tăng lương mạnh.",
+        "Người hiểu lỗi máy, chất lượng, bảo trì cơ bản và dữ liệu sản xuất thường được giao máy khó hơn và dễ lên tổ trưởng.",
+        "Kỷ luật, thái độ và độ tin cậy trong ca sản xuất đôi khi quan trọng không kém tay nghề.",
+        "Muốn đi xa cần học thêm quản lý sản xuất, cải tiến, tự động hóa hoặc CNC."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ làm theo thói quen mà không hiểu quy trình vận hành chuẩn.",
+    "Bỏ qua cảnh báo an toàn hoặc tự ý can thiệp máy ngoài phạm vi cho phép.",
+    "Không ghi chép lỗi, thời gian dừng máy và sản lượng đầy đủ.",
+    "Không học cách đọc thông số, bản vẽ, hướng dẫn kỹ thuật hoặc tiêu chuẩn chất lượng.",
+    "Không phối hợp tốt với bảo trì, QAQC, kho và tổ trưởng khi có bất thường.",
+    "Nghĩ nghề vận hành máy chỉ là lao động phổ thông nên không nâng cấp kỹ năng kỹ thuật."
+  ],
+  "faq": [
+    [
+      "Nghề vận hành máy công nghiệp có dễ xin việc không?",
+      "Khá dễ nếu chấp nhận môi trường nhà máy, ca kíp và có kỷ luật tốt. Nhu cầu ổn định ở khu công nghiệp, nhà máy sản xuất, doanh nghiệp FDI và các ngành như điện tử, cơ khí, nhựa, bao bì, thực phẩm, dệt may."
+    ],
+    [
+      "Có cần bằng đại học để làm vận hành máy không?",
+      "Không bắt buộc với nhiều vị trí vận hành cơ bản. Tuy nhiên, trung cấp/cao đẳng nghề về cơ khí, điện công nghiệp, tự động hóa, CNC hoặc kỹ thuật sản xuất sẽ giúp dễ vào nhà máy tốt và lên kỹ thuật viên nhanh hơn."
+    ],
+    [
+      "Làm vận hành máy có phải làm ca đêm không?",
+      "Có thể có, tùy nhà máy và dây chuyền. Nhiều nhà máy sản xuất theo ca để tối ưu máy móc, nên người theo nghề cần cân nhắc sức khỏe, sinh hoạt và khả năng thích nghi với ca kíp."
+    ],
+    [
+      "AI và robot có làm nghề vận hành máy mất việc không?",
+      "AI, robot và tự động hóa sẽ giảm nhu cầu với các thao tác đơn giản, lặp lại. Nhưng người biết vận hành thiết bị tự động, đọc thông số, xử lý lỗi, phối hợp bảo trì và kiểm soát chất lượng vẫn có cơ hội tốt."
+    ],
+    [
+      "Muốn tăng lương trong nghề này nên học gì?",
+      "Nên học đọc thông số máy, bảo trì cơ bản, an toàn, 5S, TPM, Lean, Excel, báo cáo sản xuất, CNC, robot hoặc dây chuyền tự động. Nếu muốn lên quản lý, cần học điều phối ca, quản lý sản xuất và kỹ năng lãnh đạo nhóm."
+    ],
+    [
+      "Nghề này có phù hợp với nữ không?",
+      "Có, tùy loại máy và môi trường nhà máy. Một số dây chuyền điện tử, thực phẩm, bao bì, kiểm tra chất lượng hoặc vận hành thiết bị nhẹ có nhiều cơ hội cho nữ. Các máy nặng, môi trường nóng, bụi hoặc cần sức khỏe cao sẽ cần cân nhắc kỹ hơn."
+    ],
+    [
+      "Từ vận hành máy có thể chuyển sang CNC không?",
+      "Có. Người đã quen máy móc, thông số, an toàn và quy trình sản xuất có nền tảng tốt để học gia công CNC. Cần bổ sung đọc bản vẽ kỹ thuật, dụng cụ cắt, vật liệu, dung sai và lập trình CNC cơ bản."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Cao đẳng Kỹ nghệ II",
+      "strength": "Phù hợp học các nghề cơ khí, điện công nghiệp, tự động hóa và kỹ thuật sản xuất tại khu vực phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Công nghệ cao Hà Nội",
+      "strength": "Có các chương trình liên quan đến cơ khí, điện, tự động hóa, công nghệ kỹ thuật và kỹ năng nghề công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng nghề Việt Nam – Singapore",
+      "strength": "Gắn với đào tạo nghề công nghiệp, cơ khí, điện, tự động hóa và nhu cầu khu công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Lý Tự Trọng TP.HCM",
+      "strength": "Phù hợp người muốn học nghề kỹ thuật, cơ khí, điện – điện tử, tự động hóa và kỹ thuật ứng dụng.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Cơ điện Hà Nội",
+      "strength": "Mạnh về cơ khí, điện công nghiệp, tự động hóa và các nghề phục vụ sản xuất công nghiệp.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Vận hành máy công nghiệp là nghề thực tế, dễ bắt đầu, có nhu cầu ổn định và phù hợp với người có kỷ luật, thích máy móc, chịu được môi trường nhà xưởng. Tuy nhiên, để có thu nhập tốt và đi xa, người làm nghề cần vượt khỏi thao tác bấm máy, nâng cấp sang đọc thông số, xử lý lỗi, bảo trì cơ bản, kiểm soát chất lượng, dữ liệu sản xuất, tự động hóa, CNC và quản lý vận hành. Trong bối cảnh sản xuất công nghiệp ngày càng số hóa, người biết kết hợp tay nghề, kỷ luật và tư duy cải tiến sẽ có lợi thế rõ rệt."
+}

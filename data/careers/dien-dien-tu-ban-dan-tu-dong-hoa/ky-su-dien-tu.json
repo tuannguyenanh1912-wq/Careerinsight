@@ -1,0 +1,694 @@
+{
+  "context": {
+    "field": "Điện – Điện tử – Bán dẫn – Tự động hóa",
+    "fieldUrl": "/linh-vuc/dien-dien-tu-ban-dan-tu-dong-hoa",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Kỹ sư điện tử",
+  "lead": "Kỹ sư điện tử là nghề phù hợp với người thích mạch điện, linh kiện, thiết bị, đo kiểm và biến ý tưởng kỹ thuật thành sản phẩm vận hành được trong thực tế. Đây là nghề nằm ở trung tâm của các ngành thiết bị điện tử, sản xuất thông minh, IoT, ô tô điện, thiết bị y tế, tự động hóa và chuỗi cung ứng bán dẫn. Để đi xa, kỹ sư điện tử cần vượt khỏi việc lắp ráp hoặc sửa mạch đơn lẻ, phát triển năng lực thiết kế mạch, kiểm thử, xử lý lỗi, tiêu chuẩn chất lượng, sản xuất hàng loạt và phối hợp với phần mềm nhúng, cơ khí, tự động hóa, mua hàng và nhà máy.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích mạch và thiết bị",
+        "ci-good"
+      ],
+      [
+        "Tư duy kỹ thuật",
+        "ci-good"
+      ],
+      [
+        "Kiên nhẫn đo kiểm",
+        "ci-good"
+      ],
+      [
+        "Cần học liên tục",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại chi tiết kỹ thuật",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình"
+      ],
+      [
+        "Sáng tạo kỹ thuật",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu nguyên lý điện tử, linh kiện, mạch tương tự, mạch số và nguồn điện.",
+      "Kiên nhẫn đo kiểm, tìm lỗi, đọc tài liệu kỹ thuật và kiểm chứng giả định bằng số liệu.",
+      "Biết phối hợp với kỹ thuật nhúng, cơ khí, sản xuất, mua hàng và kiểm soát chất lượng.",
+      "Có tư duy sản phẩm: thiết kế không chỉ chạy được mà còn ổn định, dễ sản xuất, dễ bảo trì và đáp ứng tiêu chuẩn."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Kỹ sư điện tử"
+    ],
+    [
+      "Tên quốc tế",
+      "Electronics Engineer"
+    ],
+    [
+      "Lĩnh vực",
+      "Điện – điện tử – bán dẫn – tự động hóa"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, thiết kế mạch, thiết bị, đo kiểm"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–42"
+    ],
+    [
+      "Môi trường",
+      "Phòng nghiên cứu phát triển, phòng kỹ thuật, nhà máy, phòng thí nghiệm, dây chuyền sản xuất"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/tiêu chuẩn",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kỹ thuật nhúng, thiết kế vi mạch, cơ khí, tự động hóa, sản xuất, kiểm thử, mua hàng linh kiện, nhà cung cấp, quản lý chất lượng"
+    ]
+  ],
+  "path": [
+    {
+      "key": "electronics-engineer",
+      "title": "Kỹ sư điện tử",
+      "income": "12–22 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề điện tử, thường tham gia thiết kế mạch đơn giản, đọc sơ đồ nguyên lý, kiểm tra mạch in, đo kiểm tín hiệu, lắp mẫu thử và hỗ trợ xử lý lỗi thiết bị.",
+      "insight": "Đây là giai đoạn xây nền kỹ thuật. Người mới nên ưu tiên hiểu linh kiện, mạch nguồn, mạch tín hiệu, cách đọc tài liệu kỹ thuật và kỹ năng đo kiểm thực tế thay vì chỉ vẽ mạch theo mẫu.",
+      "tasks": [
+        "Đọc sơ đồ nguyên lý và bản vẽ mạch in",
+        "Lắp ráp, đo kiểm và sửa lỗi mẫu mạch",
+        "Hỗ trợ chọn linh kiện và kiểm tra thay thế linh kiện",
+        "Ghi nhận kết quả thử nghiệm và báo cáo lỗi kỹ thuật"
+      ],
+      "skills": [
+        "Nguyên lý điện tử",
+        "Đọc sơ đồ mạch",
+        "Đo kiểm bằng đồng hồ, dao động ký và nguồn phòng thí nghiệm",
+        "Phần mềm thiết kế mạch cơ bản"
+      ],
+      "next": [
+        "Nắm chắc linh kiện điện tử cơ bản, mạch nguồn, mạch tương tự và mạch số",
+        "Đọc hiểu tài liệu kỹ thuật linh kiện bằng tiếng Anh",
+        "Biết thiết kế và kiểm tra mạch in ở mức cơ bản",
+        "Rèn kỹ năng ghi chép đo kiểm, phân tích lỗi và báo cáo rõ ràng"
+      ],
+      "fdi": {
+        "salary": "18–30 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu linh kiện, hướng dẫn kiểm thử, email kỹ thuật và thuật ngữ điện tử cơ bản bằng tiếng Anh.",
+        "skills": "Thiết kế mạch, đo kiểm, đọc tài liệu kỹ thuật, tuân thủ quy trình sản xuất và chất lượng.",
+        "discipline": "Yêu cầu cao về ghi chép kết quả, quy trình kiểm thử, an toàn điện và kiểm soát lỗi."
+      }
+    },
+    {
+      "key": "senior-electronics-engineer",
+      "title": "Kỹ sư điện tử cấp cao",
+      "income": "22–40 triệu/tháng",
+      "desc": "Phụ trách thiết kế mạch phức tạp hơn, xử lý lỗi khó, tối ưu thiết kế, phối hợp với sản xuất và hướng dẫn kỹ sư mới.",
+      "insight": "Đây là bước chuyển từ làm theo yêu cầu sang tự đề xuất phương án kỹ thuật. Kỹ sư cấp cao cần hiểu độ ổn định, nhiễu, nhiệt, nguồn, chi phí linh kiện và khả năng sản xuất hàng loạt.",
+      "tasks": [
+        "Thiết kế và rà soát sơ đồ nguyên lý, mạch in",
+        "Phân tích lỗi phần cứng và đề xuất phương án sửa",
+        "Tối ưu linh kiện, chi phí, độ ổn định và khả năng sản xuất",
+        "Làm việc với nhà cung cấp linh kiện, sản xuất và kiểm thử"
+      ],
+      "skills": [
+        "Thiết kế mạch nâng cao",
+        "Phân tích tín hiệu và nhiễu",
+        "Kiểm thử độ ổn định thiết bị",
+        "Hướng dẫn kỹ thuật cho kỹ sư mới"
+      ],
+      "next": [
+        "Làm chủ ít nhất một nhóm sản phẩm hoặc nền tảng mạch",
+        "Hiểu tiêu chuẩn an toàn điện, tương thích điện từ và kiểm định sản phẩm",
+        "Biết thiết kế để dễ sản xuất, dễ kiểm thử và dễ bảo trì",
+        "Rèn kỹ năng dẫn dắt kỹ thuật và phối hợp liên phòng ban"
+      ],
+      "fdi": {
+        "salary": "35–60 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật chuyên sâu, trao đổi với chuyên gia nước ngoài và viết báo cáo kỹ thuật bằng tiếng Anh.",
+        "skills": "Thiết kế mạch, kiểm thử sản phẩm, phân tích lỗi, tối ưu chi phí linh kiện, phối hợp sản xuất.",
+        "discipline": "Yêu cầu chuẩn hóa thiết kế, lưu vết thay đổi, kiểm soát phiên bản và tuân thủ quy trình phát triển sản phẩm."
+      }
+    },
+    {
+      "key": "electronics-team-leader",
+      "title": "Trưởng nhóm điện tử",
+      "income": "35–65 triệu/tháng",
+      "desc": "Quản lý nhóm kỹ sư điện tử, phân công thiết kế, kiểm tra phương án kỹ thuật, kiểm soát tiến độ phát triển mạch và chất lượng sản phẩm.",
+      "insight": "Trưởng nhóm điện tử cần chuyển từ giỏi cá nhân sang đảm bảo cả nhóm thiết kế đúng, kiểm thử đủ và phối hợp hiệu quả với phần mềm, cơ khí, sản xuất và chất lượng.",
+      "tasks": [
+        "Phân công và kiểm tra công việc của nhóm điện tử",
+        "Rà soát thiết kế mạch, kết quả đo kiểm và hồ sơ kỹ thuật",
+        "Phối hợp với kỹ thuật nhúng, cơ khí, sản xuất và kiểm soát chất lượng",
+        "Theo dõi tiến độ, rủi ro kỹ thuật và lỗi sản phẩm"
+      ],
+      "skills": [
+        "Dẫn dắt nhóm kỹ thuật",
+        "Rà soát thiết kế",
+        "Quản lý lỗi và thay đổi kỹ thuật",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Xây dựng quy trình thiết kế, kiểm thử và phát hành phần cứng",
+        "Biết quản lý rủi ro kỹ thuật, chi phí linh kiện và tiến độ sản phẩm",
+        "Nâng cao năng lực tuyển dụng, đào tạo và đánh giá kỹ sư",
+        "Phát triển tư duy quản lý sản phẩm kỹ thuật"
+      ],
+      "fdi": {
+        "salary": "55–90 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp kỹ thuật, viết tài liệu, làm việc với nhà cung cấp và nhóm quốc tế.",
+        "skills": "Quản lý nhóm, rà soát thiết kế, quản lý lỗi, kiểm soát thay đổi, phối hợp sản xuất.",
+        "discipline": "Áp lực cao về tiến độ, chất lượng thiết kế, lỗi sản phẩm và tuân thủ quy trình phát triển."
+      }
+    },
+    {
+      "key": "electronics-engineering-manager",
+      "title": "Trưởng phòng kỹ thuật điện tử",
+      "income": "55–110 triệu/tháng",
+      "desc": "Quản lý phòng kỹ thuật điện tử, chịu trách nhiệm năng lực thiết kế, tiêu chuẩn kỹ thuật, tiến độ phát triển sản phẩm, phối hợp sản xuất và chất lượng.",
+      "insight": "Ở cấp trưởng phòng, năng lực kỹ thuật vẫn quan trọng nhưng không đủ. Người làm tốt cần quản lý đội ngũ, ngân sách, quy trình, danh mục sản phẩm, nhà cung cấp và tiêu chuẩn chất lượng.",
+      "tasks": [
+        "Quản lý phòng kỹ thuật điện tử",
+        "Xây dựng tiêu chuẩn thiết kế, kiểm thử và tài liệu kỹ thuật",
+        "Kiểm soát tiến độ phát triển sản phẩm và xử lý lỗi lớn",
+        "Làm việc với sản xuất, chất lượng, mua hàng, kinh doanh và ban lãnh đạo"
+      ],
+      "skills": [
+        "Quản lý phòng kỹ thuật",
+        "Quản trị phát triển sản phẩm",
+        "Kiểm soát chất lượng kỹ thuật",
+        "Quản lý ngân sách và nguồn lực"
+      ],
+      "next": [
+        "Xây dựng năng lực nghiên cứu phát triển dài hạn cho doanh nghiệp",
+        "Hiểu chiến lược sản phẩm, chi phí sản xuất và chuỗi cung ứng linh kiện",
+        "Có khả năng ra quyết định giữa hiệu năng, chi phí, tiến độ và rủi ro",
+        "Phát triển năng lực lãnh đạo cấp cao và quản trị đổi mới công nghệ"
+      ],
+      "fdi": {
+        "salary": "90–160 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, nhà cung cấp, khách hàng kỹ thuật và nhóm toàn cầu.",
+        "skills": "Quản trị kỹ thuật, phát triển sản phẩm, tiêu chuẩn chất lượng, quản lý rủi ro, quản lý nhà cung cấp.",
+        "discipline": "Yêu cầu cao về trách nhiệm kỹ thuật, năng suất đội ngũ, chất lượng sản phẩm và chuẩn hóa quy trình."
+      }
+    },
+    {
+      "key": "electronics-technical-director",
+      "title": "Giám đốc kỹ thuật điện tử",
+      "income": "100–250+ triệu/tháng",
+      "desc": "Cấp lãnh đạo kỹ thuật cao, chịu trách nhiệm chiến lược công nghệ điện tử, năng lực nghiên cứu phát triển, nền tảng sản phẩm, chất lượng kỹ thuật và lợi thế cạnh tranh của doanh nghiệp.",
+      "insight": "Ở cấp giám đốc kỹ thuật, điện tử không còn chỉ là thiết kế mạch. Điều quan trọng hơn là định hướng công nghệ, xây dựng đội ngũ, quản trị danh mục sản phẩm, tối ưu chi phí, kiểm soát rủi ro và tạo năng lực kỹ thuật bền vững cho tổ chức.",
+      "tasks": [
+        "Xây dựng chiến lược công nghệ điện tử",
+        "Quản lý danh mục sản phẩm và nền tảng kỹ thuật",
+        "Định hướng nghiên cứu phát triển, tiêu chuẩn thiết kế và chất lượng",
+        "Làm việc với ban lãnh đạo, khách hàng lớn, đối tác công nghệ và nhà cung cấp chiến lược"
+      ],
+      "skills": [
+        "Chiến lược công nghệ",
+        "Lãnh đạo cấp cao",
+        "Quản trị nghiên cứu phát triển",
+        "Ra quyết định kỹ thuật – kinh doanh"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc công nghệ",
+        "Điều hành khối nghiên cứu phát triển hoặc khối sản phẩm",
+        "Tham gia chiến lược sản xuất, tự động hóa hoặc bán dẫn",
+        "Tư vấn công nghệ, đầu tư công nghệ hoặc phát triển doanh nghiệp phần cứng"
+      ],
+      "fdi": {
+        "salary": "160–350+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành để làm việc với tập đoàn, khách hàng quốc tế, đối tác công nghệ và chuỗi cung ứng toàn cầu.",
+        "skills": "Chiến lược công nghệ, quản trị danh mục sản phẩm, quản lý rủi ro, lãnh đạo đội ngũ lớn, quản lý ngân sách nghiên cứu phát triển.",
+        "discipline": "Áp lực rất cao về định hướng công nghệ, chất lượng sản phẩm, năng lực đội ngũ và hiệu quả đầu tư kỹ thuật."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-dien-tu-phan-cung",
+      "title": "Kỹ sư điện tử phần cứng",
+      "short": "Thiết kế, đo kiểm và xử lý lỗi phần cứng điện tử trong thiết bị hoặc sản phẩm.",
+      "subtitle": "Vị trí nền tảng cho người muốn phát triển sâu về mạch và sản phẩm điện tử.",
+      "role": "Phụ trách phần cứng điện tử từ sơ đồ nguyên lý, mạch in, chọn linh kiện đến kiểm thử mẫu và hỗ trợ sản xuất.",
+      "responsibilities": [
+        "Đảm bảo mạch điện tử hoạt động đúng yêu cầu kỹ thuật.",
+        "Kiểm tra độ ổn định, an toàn và khả năng sản xuất của thiết kế.",
+        "Phối hợp với phần mềm nhúng, cơ khí, sản xuất và kiểm soát chất lượng."
+      ],
+      "tasks": [
+        "Thiết kế sơ đồ nguyên lý và phối hợp thiết kế mạch in.",
+        "Chọn linh kiện phù hợp về thông số, giá và khả năng cung ứng.",
+        "Lắp mẫu thử, đo tín hiệu, kiểm tra nguồn và xử lý lỗi.",
+        "Viết tài liệu kỹ thuật, hướng dẫn kiểm thử và báo cáo thay đổi thiết kế."
+      ],
+      "skills": [
+        "Nguyên lý điện tử",
+        "Thiết kế mạch",
+        "Đo kiểm phần cứng",
+        "Đọc tài liệu linh kiện"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng điện tử, điện tử viễn thông, kỹ thuật máy tính, tự động hóa hoặc ngành gần.",
+        "Có dự án thực tế về mạch điện tử, thiết bị, robot, IoT hoặc hệ thống nhúng là lợi thế."
+      ],
+      "day": [
+        "Sáng rà soát yêu cầu kỹ thuật, sơ đồ mạch, lỗi tồn và kế hoạch đo kiểm.",
+        "Trong ngày thiết kế, kiểm tra mạch, đo tín hiệu, làm việc với phần mềm nhúng hoặc sản xuất.",
+        "Cuối ngày ghi nhận kết quả thử nghiệm, cập nhật lỗi và đề xuất bước xử lý tiếp theo."
+      ],
+      "next": "Muốn lên kỹ sư điện tử cấp cao cần làm chủ thiết kế mạch, phân tích lỗi, tiêu chuẩn kiểm thử và khả năng sản xuất hàng loạt."
+    },
+    {
+      "key": "ky-su-mach-dien-tu",
+      "title": "Kỹ sư mạch điện tử",
+      "short": "Chuyên thiết kế sơ đồ nguyên lý, mạch in, mạch nguồn, mạch tín hiệu và kiểm tra độ ổn định của mạch.",
+      "subtitle": "Phù hợp người thích đi sâu vào linh kiện, tín hiệu, nhiễu, nguồn và tối ưu thiết kế.",
+      "role": "Thiết kế và tối ưu mạch điện tử để sản phẩm đạt yêu cầu về chức năng, độ ổn định, chi phí và khả năng sản xuất.",
+      "responsibilities": [
+        "Đảm bảo thiết kế mạch đúng thông số và mục tiêu sản phẩm.",
+        "Giảm lỗi mạch, nhiễu, quá nhiệt, sai linh kiện và rủi ro sản xuất.",
+        "Phối hợp với thiết kế mạch in, phần mềm nhúng và kiểm thử."
+      ],
+      "tasks": [
+        "Thiết kế mạch nguồn, mạch tín hiệu, mạch giao tiếp hoặc mạch điều khiển.",
+        "Rà soát sơ đồ nguyên lý và danh mục linh kiện.",
+        "Đo kiểm tín hiệu, phân tích nhiễu, nhiệt và độ ổn định.",
+        "Sửa lỗi thiết kế, tạo phiên bản mạch mới và cập nhật tài liệu."
+      ],
+      "skills": [
+        "Mạch tương tự",
+        "Mạch số",
+        "Mạch nguồn",
+        "Phân tích tín hiệu"
+      ],
+      "degree": [
+        "Đại học điện tử, điện tử viễn thông, kỹ thuật máy tính, vật lý kỹ thuật hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm thiết kế mạch in, đo kiểm và xử lý lỗi thực tế."
+      ],
+      "day": [
+        "Sáng kiểm tra yêu cầu mạch, tài liệu linh kiện và các lỗi cần xử lý.",
+        "Trong ngày thiết kế, mô phỏng, đo kiểm hoặc rà soát mạch cùng nhóm.",
+        "Cuối ngày cập nhật phiên bản thiết kế, kết quả đo và vấn đề cần kiểm chứng thêm."
+      ],
+      "next": "Có thể phát triển lên chuyên gia thiết kế phần cứng, trưởng nhóm điện tử hoặc chuyển sang kỹ thuật nhúng, thiết kế vi mạch."
+    },
+    {
+      "key": "ky-su-thiet-bi-dien-tu",
+      "title": "Kỹ sư thiết bị điện tử",
+      "short": "Vận hành, bảo trì, cải tiến và xử lý lỗi thiết bị điện tử trong nhà máy, phòng thí nghiệm hoặc hệ thống kỹ thuật.",
+      "subtitle": "Phù hợp người thích thiết bị thực tế, đo kiểm, bảo trì và hỗ trợ sản xuất.",
+      "role": "Đảm bảo thiết bị điện tử, máy kiểm tra, hệ thống điều khiển hoặc thiết bị sản xuất hoạt động ổn định và an toàn.",
+      "responsibilities": [
+        "Giảm thời gian dừng thiết bị và lỗi lặp lại.",
+        "Bảo trì, hiệu chuẩn, kiểm tra và cải tiến thiết bị.",
+        "Hỗ trợ sản xuất, chất lượng và kỹ thuật khi có lỗi thiết bị."
+      ],
+      "tasks": [
+        "Kiểm tra tình trạng thiết bị điện tử và hệ thống điều khiển.",
+        "Xử lý lỗi bo mạch, cảm biến, nguồn, tín hiệu hoặc kết nối.",
+        "Lập kế hoạch bảo trì, hiệu chuẩn và thay thế linh kiện.",
+        "Đề xuất cải tiến để tăng độ ổn định và năng suất thiết bị."
+      ],
+      "skills": [
+        "Đo kiểm thiết bị",
+        "Bảo trì điện tử",
+        "Đọc sơ đồ mạch",
+        "An toàn điện"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học điện tử, điện công nghiệp, tự động hóa, cơ điện tử hoặc ngành kỹ thuật liên quan.",
+        "Ưu tiên người có kinh nghiệm nhà máy, thiết bị đo, dây chuyền điện tử hoặc tự động hóa."
+      ],
+      "day": [
+        "Sáng kiểm tra tình trạng thiết bị, lỗi ca trước và kế hoạch bảo trì.",
+        "Trong ngày xử lý sự cố, thay linh kiện, đo kiểm và hỗ trợ sản xuất.",
+        "Cuối ngày cập nhật nhật ký thiết bị, nguyên nhân lỗi và đề xuất phòng ngừa."
+      ],
+      "next": "Có thể phát triển lên kỹ sư thiết bị cấp cao, kỹ sư tự động hóa, trưởng nhóm bảo trì thiết bị hoặc trưởng phòng kỹ thuật."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Nguyên lý điện tử",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế và đọc mạch điện tử",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Đo kiểm và phân tích lỗi",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế mạch in",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Đọc tài liệu kỹ thuật tiếng Anh",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Altium Designer",
+          "url": ""
+        },
+        {
+          "text": "KiCad",
+          "url": ""
+        },
+        {
+          "text": "OrCAD / Cadence",
+          "url": ""
+        },
+        {
+          "text": "LTspice",
+          "url": ""
+        },
+        {
+          "text": "Proteus",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Thiết bị đo kiểm",
+      "items": [
+        {
+          "text": "Đồng hồ vạn năng",
+          "url": ""
+        },
+        {
+          "text": "Dao động ký",
+          "url": ""
+        },
+        {
+          "text": "Nguồn một chiều phòng thí nghiệm",
+          "url": ""
+        },
+        {
+          "text": "Máy phát tín hiệu",
+          "url": ""
+        },
+        {
+          "text": "Máy phân tích phổ",
+          "url": ""
+        },
+        {
+          "text": "Trạm hàn và thiết bị sửa mạch",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiêu chuẩn thiết kế mạch in IPC",
+          "url": ""
+        },
+        {
+          "text": "An toàn điện",
+          "url": ""
+        },
+        {
+          "text": "Kiểm soát phóng tĩnh điện ESD",
+          "url": ""
+        },
+        {
+          "text": "Tương thích điện từ EMC",
+          "url": ""
+        },
+        {
+          "text": "Kỹ thuật nhúng",
+          "url": ""
+        },
+        {
+          "text": "BIM không liên quan trực tiếp; nên ưu tiên thiết kế mạch, đo kiểm và sản xuất điện tử",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tra cứu tài liệu linh kiện",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ tóm tắt tài liệu kỹ thuật, so sánh linh kiện và gợi ý thông số cần chú ý, nhưng kỹ sư vẫn phải tự kiểm chứng bằng thiết kế và đo kiểm."
+    ],
+    [
+      "Tạo sơ đồ mạch mẫu",
+      "Trung bình",
+      "AI và thư viện thiết kế có thể gợi ý mạch tham khảo, nhưng thiết kế sản phẩm thực tế cần kiểm tra nguồn, nhiễu, nhiệt, an toàn và khả năng sản xuất."
+    ],
+    [
+      "Phân tích lỗi từ dữ liệu đo kiểm",
+      "Trung bình",
+      "AI có thể hỗ trợ nhận diện mẫu lỗi và gợi ý nguyên nhân, nhưng việc đo đúng, hiểu mạch và xác nhận nguyên nhân vẫn cần kỹ sư."
+    ],
+    [
+      "Ra quyết định thiết kế phần cứng",
+      "Thấp – trung bình",
+      "Các quyết định về kiến trúc mạch, linh kiện, chi phí, tiêu chuẩn và độ tin cậy vẫn phụ thuộc nhiều vào kinh nghiệm kỹ thuật và bối cảnh sản phẩm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để tra cứu tài liệu linh kiện, tạo checklist kiểm thử và phân tích dữ liệu đo, nhưng không phụ thuộc mù quáng vào kết quả.",
+      "Nâng cấp từ sửa mạch theo kinh nghiệm sang thiết kế có quy trình, có kiểm thử và có tài liệu rõ ràng.",
+      "Hiểu sản xuất điện tử, kiểm soát tĩnh điện, kiểm thử cuối dây chuyền và lỗi hàng loạt.",
+      "Phát triển năng lực phối hợp với kỹ thuật nhúng, tự động hóa, thiết kế vi mạch và bán dẫn.",
+      "Rèn tiếng Anh kỹ thuật vì phần lớn tài liệu linh kiện, tiêu chuẩn và công cụ chuyên ngành dùng tiếng Anh."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu kỹ sư điện tử vẫn tốt trong chuỗi sản xuất công nghệ",
+      "Việt Nam tiếp tục thu hút sản xuất điện tử, thiết bị thông minh, linh kiện, bảng mạch, thiết bị công nghiệp và các dự án liên quan đến bán dẫn."
+    ],
+    [
+      "Thiết kế và đo kiểm quan trọng hơn lắp ráp đơn thuần",
+      "Các công việc lặp lại trong sản xuất có thể được tự động hóa, nhưng thiết kế, xử lý lỗi, kiểm thử, cải tiến sản phẩm và quản lý chất lượng vẫn cần kỹ sư giỏi."
+    ],
+    [
+      "Bán dẫn, thiết bị thông minh và tự động hóa mở rộng cơ hội",
+      "Kỹ sư điện tử có nền tảng tốt có thể chuyển sang kỹ thuật nhúng, thiết kế vi mạch, kiểm thử bán dẫn, thiết bị tự động hóa hoặc nghiên cứu phát triển sản phẩm."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kỹ thuật nhúng",
+      "url": "/nghe-nghiep/ky-thuat-nhung",
+      "desc": "Phù hợp người muốn kết hợp điện tử phần cứng với lập trình vi điều khiển, cảm biến, kết nối và điều khiển thiết bị."
+    },
+    {
+      "title": "Thiết kế vi mạch",
+      "url": "/nghe-nghiep/thiet-ke-vi-mach",
+      "desc": "Hướng chuyển sâu hơn vào thiết kế chip, logic số, mạch tích hợp và quy trình phát triển sản phẩm bán dẫn."
+    },
+    {
+      "title": "Kỹ thuật bán dẫn",
+      "url": "/nghe-nghiep/ky-thuat-ban-dan",
+      "desc": "Phù hợp người muốn làm trong kiểm thử, đóng gói, thiết bị, quy trình hoặc sản xuất liên quan đến bán dẫn."
+    }
+  ],
+  "market": [
+    [
+      "Bắc Ninh mới",
+      "Rất cao",
+      "Trung tâm mạnh về sản xuất điện tử, linh kiện, bảng mạch, thiết bị thông minh và chuỗi cung ứng công nghệ cao; sau sáp nhập, quy mô công nghiệp vùng Bắc Ninh – Bắc Giang cũ càng đáng chú ý."
+    ],
+    [
+      "Thái Nguyên mới",
+      "Rất cao",
+      "Có cụm sản xuất điện tử lớn, nhu cầu ổn định về kỹ sư thiết bị, kỹ sư điện tử, bảo trì, kiểm thử và cải tiến dây chuyền; sau sáp nhập với Bắc Kạn, vai trò cực công nghiệp phía Bắc tiếp tục được mở rộng."
+    ],
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Sau sáp nhập với Bình Dương và Bà Rịa – Vũng Tàu, khu vực này có lợi thế lớn về sản xuất, khu công nghiệp, nghiên cứu phát triển, logistics, thiết bị công nghiệp và doanh nghiệp công nghệ."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Định hướng công nghệ cao, vi mạch, bán dẫn, phần mềm, nghiên cứu phát triển và đào tạo nhân lực kỹ thuật; phù hợp kỹ sư điện tử muốn chuyển gần hơn sang bán dẫn hoặc thiết kế."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Sau sáp nhập với Bình Phước, khu vực này có nền công nghiệp, logistics và sản xuất mở rộng; phù hợp kỹ sư thiết bị điện tử, tự động hóa, bảo trì và sản xuất công nghiệp."
+    ],
+    [
+      "Hà Nội",
+      "Cao",
+      "Tập trung trường kỹ thuật, viện nghiên cứu, doanh nghiệp công nghệ, thiết kế sản phẩm, thiết bị điện tử, tự động hóa và trung tâm nghiên cứu phát triển."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng rõ khi sản phẩm lỗi, mẫu thử không đạt, dây chuyền dừng hoặc deadline phát hành thiết kế đến gần.",
+        "Sai sót nhỏ trong chọn linh kiện, thiết kế nguồn, nối đất, chống nhiễu hoặc kiểm thử có thể gây lỗi hàng loạt.",
+        "Công việc đòi hỏi kiên nhẫn cao vì nhiều lỗi điện tử không nhìn thấy bằng mắt thường và cần đo kiểm có phương pháp."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Kỹ sư nghiên cứu phát triển thường có lịch ổn định hơn kỹ sư thiết bị nhà máy, nhưng vẫn có giai đoạn cao điểm khi ra mẫu hoặc xử lý lỗi.",
+        "Kỹ sư thiết bị điện tử trong nhà máy có thể làm theo ca, trực sự cố hoặc hỗ trợ sản xuất ngoài giờ.",
+        "Khi lên quản lý kỹ thuật, thời gian linh hoạt hơn nhưng áp lực trách nhiệm về tiến độ, chất lượng và đội ngũ tăng lên."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính, hàn mạch và nhìn thiết bị đo lâu có thể gây mỏi mắt, đau cổ, đau lưng.",
+        "Làm việc với điện, nhiệt, hóa chất hàn và thiết bị đo cần tuân thủ an toàn nghiêm túc.",
+        "Môi trường nhà máy có thể có tiếng ồn, ca kíp và áp lực xử lý sự cố nhanh."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Kỹ sư điện tử giỏi không chỉ làm mạch chạy được mà phải làm mạch ổn định, dễ sản xuất và ít lỗi khi dùng lâu dài.",
+        "Người không đọc tốt tài liệu linh kiện và không biết đo kiểm sẽ rất khó phát triển sâu.",
+        "Thu nhập tăng mạnh khi kỹ sư hiểu cả phần cứng, phần mềm nhúng, sản xuất, kiểm thử và tiêu chuẩn chất lượng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học lý thuyết mạch nhưng ít đo kiểm và ít làm sản phẩm thực tế.",
+    "Thiết kế mạch chạy được một lần nhưng không kiểm tra độ ổn định, nhiễu, nhiệt và sai số linh kiện.",
+    "Không đọc kỹ tài liệu linh kiện, dẫn đến chọn sai thông số hoặc dùng sai điều kiện vận hành.",
+    "Không ghi chép kết quả đo kiểm, phiên bản mạch và nguyên nhân lỗi một cách có hệ thống.",
+    "Bỏ qua an toàn điện, chống tĩnh điện, tiêu chuẩn sản xuất và khả năng thay thế linh kiện."
+  ],
+  "faq": [
+    [
+      "Kỹ sư điện tử có dễ xin việc không?",
+      "Có, nếu có nền tảng mạch, đo kiểm và sản phẩm thực tế. Nhu cầu đến từ nhà máy điện tử, thiết bị công nghiệp, IoT, tự động hóa, thiết bị y tế, ô tô điện, nghiên cứu phát triển và chuỗi cung ứng bán dẫn."
+    ],
+    [
+      "Kỹ sư điện tử khác kỹ thuật nhúng như thế nào?",
+      "Kỹ sư điện tử tập trung nhiều vào phần cứng, mạch, linh kiện, nguồn, tín hiệu và thiết bị. Kỹ thuật nhúng tập trung vào lập trình vi điều khiển, phần mềm điều khiển thiết bị và giao tiếp giữa phần mềm với phần cứng."
+    ],
+    [
+      "Người mới nên học gì để theo nghề kỹ sư điện tử?",
+      "Nên học nguyên lý điện tử, linh kiện, mạch tương tự, mạch số, mạch nguồn, thiết kế mạch in, đo kiểm bằng dao động ký, đọc tài liệu linh kiện và tiếng Anh kỹ thuật."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm điện tử?",
+      "Thông thường cần khoảng 5–8 năm nếu có kinh nghiệm thiết kế sản phẩm, xử lý lỗi khó, kiểm thử, phối hợp sản xuất và hướng dẫn kỹ sư trẻ."
+    ],
+    [
+      "AI có thay thế kỹ sư điện tử không?",
+      "AI sẽ hỗ trợ tra cứu tài liệu, gợi ý mạch, kiểm tra lỗi và phân tích dữ liệu đo. Tuy nhiên, thiết kế phần cứng thực tế, đo kiểm, xử lý lỗi sản phẩm, tiêu chuẩn an toàn và quyết định kỹ thuật vẫn cần kỹ sư có kinh nghiệm."
+    ],
+    [
+      "Kỹ sư điện tử có thể chuyển sang bán dẫn không?",
+      "Có. Nền tảng mạch, tín hiệu, linh kiện và đo kiểm giúp chuyển sang thiết kế vi mạch, kiểm thử bán dẫn, thiết bị bán dẫn hoặc kỹ thuật quy trình, nhưng cần học thêm kiến thức chuyên ngành bán dẫn."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về điện tử, viễn thông, kỹ thuật máy tính, tự động hóa, vật lý kỹ thuật và hệ sinh thái kỹ thuật công nghệ.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng mạnh về điện – điện tử, tự động hóa, kỹ thuật máy tính, cơ điện tử và liên kết doanh nghiệp công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Công nghệ Bưu chính Viễn thông",
+      "strength": "Phù hợp với điện tử viễn thông, kỹ thuật máy tính, hệ thống nhúng, truyền thông và thiết bị kết nối.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp Hà Nội",
+      "strength": "Có thế mạnh thực hành về điện tử, tự động hóa, cơ điện tử, kỹ thuật điện và môi trường gần doanh nghiệp sản xuất.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Phù hợp người muốn học điện tử, cơ điện tử, tự động hóa, kỹ thuật máy tính và ứng dụng thực tế trong sản xuất.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Kỹ sư điện tử là nghề có nền tảng kỹ thuật sâu, nhu cầu ổn định và nhiều hướng phát triển trong bối cảnh Việt Nam mở rộng sản xuất điện tử, thiết bị thông minh, tự động hóa và bán dẫn. Đây không phải nghề chỉ dành cho người giỏi lý thuyết, mà đòi hỏi khả năng thiết kế, đo kiểm, xử lý lỗi, đọc tài liệu kỹ thuật, phối hợp sản xuất và chịu trách nhiệm với chất lượng sản phẩm. Người muốn đi xa cần nâng cấp từ làm mạch chạy được sang làm sản phẩm ổn định, có tiêu chuẩn, có khả năng sản xuất hàng loạt và có giá trị thương mại."
+}

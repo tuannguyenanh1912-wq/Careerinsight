@@ -1,0 +1,676 @@
+{
+  "context": {
+    "field": "Thiết kế – Đa phương tiện – Sáng tạo số",
+    "fieldUrl": "/linh-vuc/thiet-ke-da-phuong-tien-sang-tao-so",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Motion Graphic",
+  "lead": "Motion Graphic là nghề kết hợp thiết kế đồ họa, chuyển động, nhịp điệu, âm thanh và kể chuyện bằng hình ảnh để tạo video truyền thông, quảng cáo, nội dung mạng xã hội, nhận diện thương hiệu động, video giải thích, giao diện chuyển động và sản phẩm sáng tạo số. Nghề này phù hợp với người có gu thẩm mỹ, thích hình ảnh chuyển động, kiên nhẫn với chi tiết và muốn làm việc trong môi trường sáng tạo. Để đi xa, người làm Motion Graphic cần vượt khỏi thao tác phần mềm, phát triển tư duy ý tưởng, bố cục, nhịp dựng, kể chuyện thị giác, phối hợp với marketing, nội dung, quay dựng và thương hiệu.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "7/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực cạnh tranh"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích hình ảnh chuyển động",
+        "ci-good"
+      ],
+      [
+        "Có gu thẩm mỹ",
+        "ci-good"
+      ],
+      [
+        "Kiên nhẫn với chi tiết",
+        "ci-good"
+      ],
+      [
+        "Deadline gấp và sửa nhiều",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại học phần mềm mới",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Sáng tạo thị giác",
+        "Rất cao"
+      ],
+      [
+        "Tư duy nhịp điệu",
+        "Cao"
+      ],
+      [
+        "Kỹ thuật phần mềm",
+        "Cao"
+      ],
+      [
+        "Giao tiếp với khách hàng/đội nhóm",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Có nền tảng thiết kế tốt: bố cục, màu sắc, chữ, nhịp hình và phân cấp thông tin.",
+      "Biết biến ý tưởng trừu tượng thành chuyển động dễ hiểu, có cảm xúc và đúng mục tiêu truyền thông.",
+      "Thành thạo phần mềm dựng chuyển động nhưng không phụ thuộc hoàn toàn vào hiệu ứng có sẵn.",
+      "Chịu được việc sửa nhiều vòng, deadline ngắn và yêu cầu thay đổi từ khách hàng hoặc đội marketing."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Motion Graphic"
+    ],
+    [
+      "Tên quốc tế",
+      "Motion Graphic Designer"
+    ],
+    [
+      "Lĩnh vực",
+      "Thiết kế – đa phương tiện – sáng tạo số"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sáng tạo, hình ảnh chuyển động, video, truyền thông số"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–38"
+    ],
+    [
+      "Môi trường",
+      "Agency, studio, in-house marketing, truyền thông, game, giáo dục trực tuyến, sản xuất nội dung số"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/xu hướng",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Designer, video editor, biên kịch nội dung, marketing, thương hiệu, đạo diễn hình ảnh, người dựng phim, khách hàng, nhà sản xuất nội dung"
+    ]
+  ],
+  "path": [
+    {
+      "key": "motion-designer",
+      "title": "Motion Designer",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề Motion Graphic, thường thực hiện các video ngắn, hoạt ảnh chữ, hiệu ứng chuyển cảnh, nội dung mạng xã hội, video quảng cáo đơn giản hoặc video giải thích theo kịch bản có sẵn.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên học chắc thiết kế đồ họa, bố cục, nhịp dựng và nguyên lý chuyển động thay vì chỉ chạy hiệu ứng có sẵn trong phần mềm.",
+      "tasks": [
+        "Thiết kế chuyển động cho chữ, biểu tượng, hình ảnh và yếu tố đồ họa",
+        "Dựng video ngắn cho mạng xã hội, quảng cáo hoặc truyền thông nội bộ",
+        "Làm theo bảng phân cảnh, kịch bản hoặc yêu cầu của trưởng nhóm",
+        "Xuất file đúng định dạng cho các nền tảng khác nhau"
+      ],
+      "skills": [
+        "After Effects",
+        "Photoshop hoặc Illustrator",
+        "Bố cục hình ảnh",
+        "Nguyên lý chuyển động cơ bản"
+      ],
+      "next": [
+        "Nắm chắc bố cục, màu sắc, chữ và nhịp dựng",
+        "Làm tốt video ngắn cho nhiều định dạng màn hình",
+        "Biết xử lý âm thanh cơ bản và đồng bộ chuyển động theo nhạc",
+        "Xây dựng hồ sơ sản phẩm cá nhân có 5–10 dự án hoàn chỉnh"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Đọc hiểu yêu cầu công việc, phản hồi chỉnh sửa và thuật ngữ phần mềm bằng tiếng Anh là lợi thế.",
+        "skills": "After Effects, Premiere Pro, Illustrator, Photoshop, tư duy thương hiệu và sản xuất nội dung ngắn.",
+        "discipline": "Yêu cầu đúng deadline, đặt tên file rõ ràng, quản lý phiên bản và tuân thủ hướng dẫn thương hiệu."
+      }
+    },
+    {
+      "key": "senior-motion-designer",
+      "title": "Motion Designer cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách các sản phẩm chuyển động phức tạp hơn, có khả năng phát triển phong cách hình ảnh, xử lý cảnh khó, hướng dẫn người mới và phối hợp với nội dung, thương hiệu hoặc marketing.",
+      "insight": "Giai đoạn này quyết định người làm motion có đi xa hay không. Điểm khác biệt nằm ở tư duy ý tưởng, khả năng kể chuyện bằng hình ảnh và chất lượng hoàn thiện, không chỉ ở tốc độ thao tác phần mềm.",
+      "tasks": [
+        "Phát triển hướng chuyển động cho chiến dịch hoặc bộ nhận diện",
+        "Thiết kế video quảng cáo, video giải thích, video thương hiệu hoặc nội dung số phức tạp",
+        "Kiểm soát nhịp, bố cục, âm thanh, chuyển cảnh và độ mượt của sản phẩm",
+        "Hướng dẫn Motion Designer junior hoặc cộng tác viên"
+      ],
+      "skills": [
+        "Kể chuyện thị giác",
+        "Thiết kế chuyển động nâng cao",
+        "Dựng âm thanh và nhịp hình",
+        "Tư duy thương hiệu"
+      ],
+      "next": [
+        "Có khả năng đề xuất ý tưởng thay vì chỉ nhận yêu cầu",
+        "Biết xây dựng hệ thống chuyển động nhất quán cho thương hiệu",
+        "Hiểu mục tiêu truyền thông, hành vi người xem và hiệu quả quảng cáo",
+        "Rèn kỹ năng phản biện thiết kế và trình bày ý tưởng"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần đọc hiểu bản mô tả sáng tạo, trao đổi chỉnh sửa và trình bày ý tưởng cơ bản bằng tiếng Anh.",
+        "skills": "After Effects nâng cao, Cinema 4D hoặc Blender là lợi thế, hiểu quy trình sản xuất sáng tạo quốc tế.",
+        "discipline": "Yêu cầu chất lượng ổn định, quản lý tệp dự án sạch, phản hồi nhanh và làm việc tốt với nhiều bộ phận."
+      }
+    },
+    {
+      "key": "motion-team-lead",
+      "title": "Trưởng nhóm Motion",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm thiết kế chuyển động, phân bổ công việc, kiểm soát chất lượng, định hướng phong cách chuyển động và đảm bảo tiến độ sản xuất cho nhiều dự án.",
+      "insight": "Đây là bước chuyển từ người làm sản phẩm sang người quản lý chất lượng sáng tạo. Trưởng nhóm Motion cần biết giữ chuẩn thẩm mỹ, tiến độ và tinh thần đội nhóm dưới áp lực sửa đổi liên tục.",
+      "tasks": [
+        "Phân công công việc cho Motion Designer và cộng tác viên",
+        "Duyệt chất lượng chuyển động, nhịp dựng, bố cục và âm thanh",
+        "Xây dựng quy trình sản xuất video motion",
+        "Làm việc với nội dung, marketing, thương hiệu, khách hàng hoặc đạo diễn sáng tạo"
+      ],
+      "skills": [
+        "Quản lý nhóm sáng tạo",
+        "Duyệt chất lượng thiết kế",
+        "Lập kế hoạch sản xuất",
+        "Giao tiếp và phản hồi thiết kế"
+      ],
+      "next": [
+        "Biết xây dựng phong cách motion cho thương hiệu hoặc chiến dịch",
+        "Quản lý được nhiều dự án cùng lúc",
+        "Có khả năng đào tạo nhân sự và chuẩn hóa quy trình",
+        "Nâng cấp tư duy chiến dịch, thương hiệu và hiệu quả truyền thông"
+      ],
+      "fdi": {
+        "salary": "50–80 triệu/tháng",
+        "english": "Cần giao tiếp công việc, họp dự án và giải thích định hướng sáng tạo bằng tiếng Anh ở mức khá.",
+        "skills": "Quản lý quy trình sáng tạo, hướng dẫn nhóm, kiểm soát chất lượng, hiểu thương hiệu và đa nền tảng.",
+        "discipline": "Áp lực cao về tiến độ, chất lượng đồng đều, quản lý phản hồi và phối hợp xuyên bộ phận."
+      }
+    },
+    {
+      "key": "motion-director",
+      "title": "Giám đốc Motion",
+      "income": "45–90 triệu/tháng",
+      "desc": "Vai trò quản lý cấp cao phụ trách định hướng chuyển động, phong cách hình ảnh động, quy trình sản xuất, chất lượng sáng tạo và hiệu quả truyền thông của các sản phẩm motion.",
+      "insight": "Ở cấp này, năng lực phần mềm chỉ là nền tảng. Điều quan trọng hơn là khả năng định hướng ngôn ngữ hình ảnh chuyển động, quản lý đội ngũ, làm việc với khách hàng và biến mục tiêu truyền thông thành sản phẩm có tác động.",
+      "tasks": [
+        "Xây dựng định hướng chuyển động cho thương hiệu, chiến dịch hoặc sản phẩm",
+        "Quản lý đội Motion, video, thiết kế và cộng tác viên liên quan",
+        "Duyệt ý tưởng, bảng phân cảnh, phong cách hình ảnh và sản phẩm cuối",
+        "Làm việc với giám đốc sáng tạo, khách hàng, marketing và sản xuất"
+      ],
+      "skills": [
+        "Định hướng sáng tạo chuyển động",
+        "Quản lý sản xuất hình ảnh",
+        "Lãnh đạo đội ngũ sáng tạo",
+        "Trình bày và bảo vệ ý tưởng"
+      ],
+      "next": [
+        "Mở rộng sang chiến lược hình ảnh thương hiệu",
+        "Quản lý ngân sách, nguồn lực và chất lượng sản xuất",
+        "Phát triển năng lực chỉ đạo sáng tạo đa định dạng",
+        "Xây dựng quan hệ với khách hàng, agency, studio và đội sản xuất"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để trình bày ý tưởng, xử lý phản hồi và phối hợp với đội quốc tế.",
+        "skills": "Định hướng sáng tạo, quản lý sản xuất, quản lý thương hiệu hình ảnh, hiểu quảng cáo số và đa nền tảng.",
+        "discipline": "Yêu cầu cao về trách nhiệm sáng tạo, tiêu chuẩn thương hiệu, tiến độ, ngân sách và kết quả truyền thông."
+      }
+    },
+    {
+      "key": "visual-creative-director",
+      "title": "Giám đốc sáng tạo hình ảnh",
+      "income": "70–200+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình sáng tạo hình ảnh, chịu trách nhiệm định hướng thẩm mỹ, hệ thống hình ảnh, ngôn ngữ chuyển động, trải nghiệm thị giác và hiệu quả sáng tạo của thương hiệu hoặc tổ chức.",
+      "insight": "Ở cấp giám đốc sáng tạo hình ảnh, motion chỉ là một phần trong hệ sinh thái thị giác. Thành công phụ thuộc vào năng lực chiến lược, gu thẩm mỹ, hiểu thương hiệu, dẫn dắt đội ngũ và ra quyết định sáng tạo có tác động kinh doanh.",
+      "tasks": [
+        "Xây dựng chiến lược hình ảnh và ngôn ngữ thị giác cho thương hiệu",
+        "Chỉ đạo sáng tạo các sản phẩm video, motion, thiết kế, chiến dịch và nội dung số",
+        "Làm việc với ban lãnh đạo, khách hàng, đội marketing, sản xuất và truyền thông",
+        "Định hình tiêu chuẩn thẩm mỹ, chất lượng và sự khác biệt của thương hiệu"
+      ],
+      "skills": [
+        "Chiến lược sáng tạo",
+        "Chỉ đạo nghệ thuật",
+        "Lãnh đạo cấp cao",
+        "Hiểu thương hiệu và hành vi người xem"
+      ],
+      "next": [
+        "Mở rộng sang giám đốc sáng tạo tổng thể",
+        "Thành lập studio hoặc agency sáng tạo",
+        "Tư vấn thương hiệu hình ảnh cấp cao",
+        "Tham gia chiến lược nội dung, truyền thông và phát triển sản phẩm số"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô tổ chức",
+        "english": "Cần tiếng Anh chuyên nghiệp khi làm việc với tập đoàn, khách hàng quốc tế hoặc đội sáng tạo đa quốc gia.",
+        "skills": "Chiến lược hình ảnh, chỉ đạo nghệ thuật, xây dựng thương hiệu, lãnh đạo sáng tạo và quản lý ngân sách.",
+        "discipline": "Áp lực rất cao về tầm nhìn sáng tạo, hiệu quả thương hiệu, quản trị đội ngũ và trách nhiệm với kết quả kinh doanh."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "motion-designer",
+      "title": "Motion Designer",
+      "short": "Thiết kế chuyển động cho chữ, hình ảnh, biểu tượng, video quảng cáo, video mạng xã hội và nhận diện thương hiệu động.",
+      "subtitle": "Vị trí phổ biến nhất trong nghề Motion Graphic.",
+      "role": "Tạo sản phẩm hình ảnh chuyển động phục vụ truyền thông, quảng cáo, thương hiệu, nội dung số hoặc sản phẩm số.",
+      "responsibilities": [
+        "Đảm bảo sản phẩm chuyển động đúng yêu cầu sáng tạo và đúng định dạng nền tảng.",
+        "Giữ chất lượng bố cục, màu sắc, nhịp hình, âm thanh và thông điệp.",
+        "Phối hợp với thiết kế, nội dung, dựng video, marketing hoặc khách hàng."
+      ],
+      "tasks": [
+        "Thiết kế chuyển động chữ, biểu tượng, hình ảnh và yếu tố đồ họa.",
+        "Dựng video ngắn cho mạng xã hội, quảng cáo hoặc truyền thông thương hiệu.",
+        "Chỉnh sửa theo phản hồi của trưởng nhóm, khách hàng hoặc đội marketing.",
+        "Xuất file theo nhiều tỉ lệ như ngang, dọc, vuông hoặc định dạng quảng cáo."
+      ],
+      "skills": [
+        "After Effects",
+        "Bố cục",
+        "Màu sắc",
+        "Nhịp dựng"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học thiết kế đồ họa, truyền thông đa phương tiện, mỹ thuật ứng dụng, điện ảnh, truyền thông hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có hồ sơ sản phẩm tốt, nền tảng thiết kế và khả năng tự học phần mềm."
+      ],
+      "day": [
+        "Sáng nhận yêu cầu, xem kịch bản, bảng phân cảnh hoặc nội dung cần dựng.",
+        "Trong ngày thiết kế chuyển động, chỉnh nhịp, xử lý âm thanh và xuất bản thử.",
+        "Cuối ngày nhận phản hồi, chỉnh sửa, đặt tên file và bàn giao đúng định dạng."
+      ],
+      "next": "Muốn lên Motion Designer cấp cao cần nâng chất lượng ý tưởng, kể chuyện thị giác, chuyển động mượt và khả năng xử lý nhiều phong cách."
+    },
+    {
+      "key": "thiet-ke-animation",
+      "title": "Thiết kế animation",
+      "short": "Tạo hoạt ảnh nhân vật, biểu tượng, minh họa, cảnh chuyển động hoặc video giải thích.",
+      "subtitle": "Phù hợp người thích hoạt ảnh, kể chuyện và chuyển động có cảm xúc.",
+      "role": "Biến hình minh họa, nhân vật, biểu tượng hoặc nội dung tĩnh thành hoạt ảnh có nhịp, cảm xúc và dễ hiểu.",
+      "responsibilities": [
+        "Đảm bảo hoạt ảnh đúng tính cách nhân vật, đúng nhịp và đúng mục tiêu nội dung.",
+        "Phối hợp với người vẽ minh họa, biên kịch, thiết kế âm thanh và dựng video.",
+        "Giữ sự nhất quán trong phong cách hình ảnh và chuyển động."
+      ],
+      "tasks": [
+        "Tạo chuyển động cho nhân vật, biểu tượng hoặc hình minh họa.",
+        "Làm video giải thích, video giáo dục, hoạt ảnh thương hiệu hoặc nội dung số.",
+        "Chỉnh nhịp chuyển động theo lời thoại, nhạc hoặc hiệu ứng âm thanh.",
+        "Tối ưu file để xuất video hoặc dùng trên nền tảng số."
+      ],
+      "skills": [
+        "Nguyên lý hoạt ảnh",
+        "Diễn xuất chuyển động",
+        "After Effects",
+        "Vẽ hoặc hiểu minh họa"
+      ],
+      "degree": [
+        "Thiết kế đồ họa, hoạt hình, truyền thông đa phương tiện, mỹ thuật ứng dụng hoặc điện ảnh là lợi thế.",
+        "Người tự học vẫn có thể phát triển nếu có sản phẩm hoạt ảnh tốt và hiểu nguyên lý chuyển động."
+      ],
+      "day": [
+        "Sáng xem kịch bản, nhân vật, lời thoại hoặc bảng phân cảnh.",
+        "Trong ngày tạo chuyển động, chỉnh nhịp, thêm hiệu ứng và đồng bộ âm thanh.",
+        "Cuối ngày xem lại độ mượt, cảm xúc và sửa theo phản hồi."
+      ],
+      "next": "Có thể phát triển lên Motion Designer cấp cao, hoạt họa viên 2D/3D hoặc trưởng nhóm Motion."
+    },
+    {
+      "key": "thiet-ke-video-motion",
+      "title": "Thiết kế video motion",
+      "short": "Sản xuất video chuyển động cho quảng cáo, mạng xã hội, thương hiệu, sự kiện, giới thiệu sản phẩm hoặc nội dung số.",
+      "subtitle": "Gần với quay dựng video nhưng thiên về đồ họa chuyển động và thiết kế thị giác.",
+      "role": "Thiết kế, dựng và hoàn thiện các video có yếu tố đồ họa chuyển động phục vụ truyền thông và quảng cáo.",
+      "responsibilities": [
+        "Đảm bảo video truyền tải thông điệp rõ, hấp dẫn và phù hợp nền tảng.",
+        "Kết hợp hình ảnh, chữ, biểu tượng, video quay, âm thanh và hiệu ứng chuyển động.",
+        "Phối hợp với đội nội dung, marketing, quay dựng và thiết kế."
+      ],
+      "tasks": [
+        "Dựng video quảng cáo ngắn, video mạng xã hội hoặc video sản phẩm.",
+        "Thêm chữ chuyển động, hiệu ứng hình ảnh, biểu tượng và chuyển cảnh.",
+        "Cắt nhịp theo âm thanh, lời thoại hoặc thông điệp chính.",
+        "Xuất video đúng tỉ lệ và thông số cho TikTok, YouTube, Facebook, Instagram hoặc website."
+      ],
+      "skills": [
+        "Premiere Pro",
+        "After Effects",
+        "Tư duy video ngắn",
+        "Thiết kế thông tin"
+      ],
+      "degree": [
+        "Truyền thông đa phương tiện, thiết kế đồ họa, dựng phim, marketing sáng tạo hoặc ngành liên quan.",
+        "Ưu tiên người có khả năng kết hợp thiết kế, dựng video và hiểu hành vi người xem trên nền tảng số."
+      ],
+      "day": [
+        "Sáng xem yêu cầu chiến dịch, nội dung, tài nguyên video và định dạng đầu ra.",
+        "Trong ngày dựng video, thiết kế chữ động, thêm hiệu ứng và chỉnh nhạc.",
+        "Cuối ngày xuất bản nháp, nhận phản hồi và tối ưu phiên bản cuối."
+      ],
+      "next": "Có thể phát triển lên Motion Designer cấp cao, trưởng nhóm Motion hoặc chuyển ngang sang quay dựng video."
+    }
+  ],
+  "skills": [
+    {
+      "name": "After Effects",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Bố cục và màu sắc",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Nguyên lý chuyển động",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Kể chuyện thị giác",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Dựng video và xử lý âm thanh",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "After Effects",
+          "url": ""
+        },
+        {
+          "text": "Premiere Pro",
+          "url": ""
+        },
+        {
+          "text": "Illustrator",
+          "url": ""
+        },
+        {
+          "text": "Photoshop",
+          "url": ""
+        },
+        {
+          "text": "Cinema 4D",
+          "url": ""
+        },
+        {
+          "text": "Blender",
+          "url": ""
+        },
+        {
+          "text": "Figma",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ thiết kế đồ họa",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ truyền thông đa phương tiện",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ dựng video",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ thiết kế 3D hoặc hoạt ảnh 3D",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tư duy thương hiệu",
+          "url": ""
+        },
+        {
+          "text": "Thiết kế âm thanh cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh chuyên ngành thiết kế",
+          "url": ""
+        },
+        {
+          "text": "Kịch bản và bảng phân cảnh",
+          "url": ""
+        },
+        {
+          "text": "Trí tuệ nhân tạo tạo sinh",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo ý tưởng hình ảnh ban đầu",
+      "Cao",
+      "Công cụ trí tuệ nhân tạo tạo sinh có thể hỗ trợ gợi ý phong cách, hình ảnh tham khảo, bố cục, bảng màu và ý tưởng cảnh nhanh hơn trước."
+    ],
+    [
+      "Tạo video ngắn hoặc chuyển động mẫu",
+      "Trung bình – cao",
+      "Các công cụ tạo video bằng trí tuệ nhân tạo có thể tạo bản nháp, chuyển cảnh hoặc cảnh minh họa, nhưng vẫn cần người kiểm soát thẩm mỹ, thông điệp và chất lượng."
+    ],
+    [
+      "Dựng phiên bản quảng cáo lặp lại",
+      "Cao",
+      "Những biến thể video có cấu trúc giống nhau, thay chữ, thay hình, đổi tỉ lệ hoặc đổi ngôn ngữ có thể được tự động hóa một phần."
+    ],
+    [
+      "Định hướng sáng tạo và kể chuyện thị giác",
+      "Thấp – trung bình",
+      "Trí tuệ nhân tạo hỗ trợ sản xuất, nhưng chiến lược hình ảnh, gu thẩm mỹ, cảm xúc, tính thương hiệu và quyết định sáng tạo vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ học thao tác phần mềm mà phải nâng nền tảng thiết kế, ý tưởng, nhịp hình, kể chuyện thị giác và tư duy thương hiệu.",
+      "Biết dùng trí tuệ nhân tạo để tạo bản nháp, moodboard, hình ảnh tham khảo, biến thể video và tối ưu quy trình sản xuất.",
+      "Phát triển khả năng chỉ đạo và kiểm soát chất lượng đầu ra thay vì chỉ tự tay làm từng chi tiết.",
+      "Học thêm dựng video, âm thanh, 3D, thiết kế giao diện chuyển động hoặc nội dung quảng cáo để mở rộng năng lực.",
+      "Xây dựng hồ sơ sản phẩm cá nhân có phong cách rõ, không chỉ gồm bài tập phần mềm hoặc hiệu ứng rời rạc."
+    ]
+  },
+  "forecast": [
+    [
+      "Video ngắn tiếp tục kéo nhu cầu motion",
+      "TikTok, YouTube Shorts, Facebook Reels, Instagram Reels, quảng cáo số và thương mại điện tử khiến nhu cầu video ngắn, hình ảnh chuyển động và nội dung bắt mắt tiếp tục lớn."
+    ],
+    [
+      "Cạnh tranh tăng vì công cụ ngày càng dễ dùng",
+      "Người mới có thể tạo sản phẩm nhanh hơn nhờ mẫu có sẵn và trí tuệ nhân tạo, nên thị trường sẽ phân hóa mạnh giữa người chỉ biết công cụ và người có tư duy sáng tạo thật."
+    ],
+    [
+      "Motion kết hợp 3D, thương hiệu và dữ liệu sẽ có giá trị hơn",
+      "Người biết kết hợp thiết kế chuyển động, 3D, video, thương hiệu, quảng cáo và phân tích hiệu quả nội dung sẽ có lợi thế thu nhập tốt hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Quay dựng video",
+      "url": "/nghe-nghiep/quay-dung-video",
+      "desc": "Phù hợp người muốn mở rộng từ đồ họa chuyển động sang quay, dựng, kể chuyện bằng hình ảnh thật và sản xuất nội dung video trọn gói."
+    },
+    {
+      "title": "Thiết kế đa phương tiện",
+      "url": "/nghe-nghiep/thiet-ke-da-phuong-tien",
+      "desc": "Phù hợp người muốn làm rộng hơn ở thiết kế đa phương tiện, kết hợp hình ảnh, video, âm thanh, tương tác, thương hiệu và nội dung số."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Trung tâm lớn về quảng cáo, truyền thông, thương mại điện tử, sản xuất nội dung, game, giải trí, giáo dục trực tuyến và startup số."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều agency, doanh nghiệp công nghệ, giáo dục, truyền thông, cơ quan, thương hiệu lớn và nhu cầu sản xuất nội dung số ổn định."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Thị trường sáng tạo số, du lịch, công nghệ, truyền thông và làm việc từ xa phát triển; phù hợp người làm studio nhỏ hoặc freelance."
+    ],
+    [
+      "Cần Thơ",
+      "Trung bình – cao",
+      "Nhu cầu tăng ở truyền thông địa phương, thương mại điện tử, giáo dục, bất động sản, du lịch và dịch vụ khu vực Tây Nam Bộ."
+    ],
+    [
+      "Hải Phòng",
+      "Trung bình – cao",
+      "Có nhu cầu từ doanh nghiệp sản xuất, logistics, giáo dục, truyền thông địa phương và thương hiệu cần video giới thiệu, tuyển dụng, quảng cáo."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực thường đến từ deadline ngắn, nhiều vòng chỉnh sửa và yêu cầu thay đổi liên tục.",
+        "Dự án quảng cáo, sự kiện, ra mắt sản phẩm hoặc chiến dịch mạng xã hội có thể phải làm gấp ngoài giờ.",
+        "Sản phẩm motion dễ bị đánh giá chủ quan về gu thẩm mỹ, nên cần biết giải thích lựa chọn thiết kế."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Làm in-house thường ổn định hơn agency hoặc studio chạy nhiều dự án khách hàng.",
+        "Freelance có thể chủ động thời gian hơn nhưng thu nhập và khối lượng việc không đều.",
+        "Khi lên trưởng nhóm hoặc giám đốc sáng tạo, thời gian làm trực tiếp giảm nhưng áp lực quản lý, duyệt sản phẩm và chịu trách nhiệm tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau cổ, đau vai gáy và căng thẳng tinh thần.",
+        "Làm đêm để kịp deadline hoặc render file có thể ảnh hưởng giấc ngủ.",
+        "Cần quản lý thời gian, nghỉ mắt, vận động và lưu trữ file khoa học để giảm stress khi sửa nhiều vòng."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Biết phần mềm chỉ giúp vào nghề, còn tăng thu nhập phụ thuộc vào gu thẩm mỹ, ý tưởng và khả năng giải quyết bài toán truyền thông.",
+        "Motion đẹp nhưng không đúng mục tiêu thương hiệu hoặc không giữ chân người xem vẫn có thể bị đánh giá thấp.",
+        "Người biết kết hợp thiết kế, video, âm thanh, 3D và quảng cáo số thường có lợi thế hơn người chỉ làm hiệu ứng đơn lẻ."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học hiệu ứng phần mềm mà bỏ qua bố cục, màu sắc, chữ và nguyên lý chuyển động.",
+    "Làm sản phẩm đẹp mắt nhưng không rõ thông điệp, không phù hợp thương hiệu hoặc sai nền tảng sử dụng.",
+    "Không quản lý file, phiên bản, font chữ, tài nguyên và cấu trúc dự án rõ ràng.",
+    "Lạm dụng mẫu có sẵn hoặc hiệu ứng phổ biến khiến sản phẩm thiếu bản sắc.",
+    "Không cập nhật công cụ mới, trí tuệ nhân tạo, video ngắn, 3D và xu hướng nền tảng số."
+  ],
+  "faq": [
+    [
+      "Motion Graphic có dễ xin việc không?",
+      "Có cơ hội tốt nếu có hồ sơ sản phẩm rõ ràng, biết After Effects, có nền tảng thiết kế và hiểu video ngắn. Tuy nhiên, cạnh tranh cao vì nhiều người học phần mềm nhanh, nên sản phẩm cá nhân và gu thẩm mỹ rất quan trọng."
+    ],
+    [
+      "Motion Graphic có cần biết vẽ không?",
+      "Không bắt buộc phải vẽ giỏi, nhưng biết phác thảo, hiểu hình khối, bố cục, màu sắc và minh họa sẽ là lợi thế lớn. Người không vẽ vẫn có thể làm tốt nếu mạnh về thiết kế, chuyển động và dựng video."
+    ],
+    [
+      "Nên học Motion Graphic từ phần mềm nào?",
+      "Nên bắt đầu với After Effects, sau đó học Premiere Pro, Illustrator, Photoshop. Khi đã vững có thể học thêm Blender, Cinema 4D, Figma, âm thanh và công cụ trí tuệ nhân tạo hỗ trợ sản xuất."
+    ],
+    [
+      "AI có làm nghề Motion Graphic mất việc không?",
+      "AI sẽ thay thế một phần việc tạo bản nháp, biến thể video, hiệu ứng đơn giản và nội dung lặp lại. Nhưng người có tư duy thiết kế, kể chuyện thị giác, hiểu thương hiệu và biết kiểm soát chất lượng vẫn có giá trị cao."
+    ],
+    [
+      "Mất bao lâu để lên Motion Designer cấp cao?",
+      "Thường cần khoảng 3–5 năm nếu làm nhiều dự án thực tế, có hồ sơ sản phẩm tốt, hiểu nhiều phong cách, biết xử lý phản hồi và có khả năng đề xuất ý tưởng thay vì chỉ thao tác phần mềm."
+    ],
+    [
+      "Motion Graphic khác quay dựng video như thế nào?",
+      "Quay dựng video tập trung nhiều vào footage quay thật, cắt dựng, nhịp kể chuyện và hậu kỳ. Motion Graphic tập trung vào đồ họa chuyển động, chữ, biểu tượng, hình minh họa, hiệu ứng và ngôn ngữ thị giác động."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học RMIT Việt Nam",
+      "strength": "Mạnh về thiết kế, truyền thông, sản xuất nội dung số và môi trường học quốc tế.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Mỹ thuật Công nghiệp",
+      "strength": "Có nền tảng tốt về mỹ thuật ứng dụng, thiết kế đồ họa, bố cục, màu sắc và tư duy thị giác.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kiến trúc TP.HCM",
+      "strength": "Phù hợp người muốn học thiết kế, mỹ thuật ứng dụng, truyền thông thị giác và nền tảng sáng tạo hình ảnh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Có môi trường phù hợp với thiết kế số, truyền thông đa phương tiện, công nghệ và sản xuất nội dung sáng tạo.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Văn Lang",
+      "strength": "Có các hướng đào tạo về thiết kế, mỹ thuật ứng dụng, truyền thông đa phương tiện và sáng tạo số.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Motion Graphic là nghề hấp dẫn trong thời đại video ngắn, quảng cáo số và truyền thông đa nền tảng. Nghề này có cơ hội tốt cho người có gu thẩm mỹ, biết kể chuyện bằng hình ảnh chuyển động và chịu khó cập nhật công cụ mới. Tuy nhiên, để đi xa, người làm Motion Graphic cần vượt khỏi thao tác phần mềm, phát triển tư duy thiết kế, nhịp hình, âm thanh, thương hiệu, trí tuệ nhân tạo, 3D và năng lực chỉ đạo sáng tạo."
+}

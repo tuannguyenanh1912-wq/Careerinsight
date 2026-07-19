@@ -1,0 +1,721 @@
+{
+  "context": {
+    "field": "Giáo dục – Đào tạo",
+    "fieldUrl": "/linh-vuc/giao-duc-dao-tao",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Giảng dạy tiếng Anh",
+  "lead": "Nghề giảng dạy tiếng Anh phù hợp với người yêu ngôn ngữ, thích truyền đạt, kiên nhẫn với người học và sẵn sàng cập nhật phương pháp dạy học mới. Đây là nghề có nhu cầu ổn định trong trường phổ thông, trung tâm ngoại ngữ, luyện thi IELTS, dạy trực tuyến, đào tạo doanh nghiệp và các chương trình song ngữ. Tuy nhiên, để đi xa, giáo viên tiếng Anh cần vượt khỏi việc dạy theo giáo trình có sẵn, phát triển năng lực thiết kế bài học, đánh giá năng lực, quản lý lớp học, công nghệ giáo dục, luyện thi chuyên sâu và quản lý học thuật.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Yêu thích tiếng Anh",
+        "ci-good"
+      ],
+      [
+        "Kiên nhẫn với người học",
+        "ci-good"
+      ],
+      [
+        "Giao tiếp tốt",
+        "ci-good"
+      ],
+      [
+        "Áp lực giữ chất lượng lớp học",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại nói trước đám đông",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Ngôn ngữ",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Sáng tạo bài giảng",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Có nền tảng tiếng Anh vững, phát âm rõ và biết giải thích ngôn ngữ theo cách dễ hiểu.",
+      "Biết thiết kế hoạt động học tập thay vì chỉ giảng lý thuyết một chiều.",
+      "Kiên nhẫn, quan sát tốt và biết điều chỉnh cách dạy theo trình độ người học.",
+      "Chủ động cập nhật công nghệ giáo dục, phương pháp kiểm tra đánh giá và xu hướng luyện thi."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Giảng dạy tiếng Anh"
+    ],
+    [
+      "Tên quốc tế",
+      "English Language Teaching"
+    ],
+    [
+      "Lĩnh vực",
+      "Giáo dục – đào tạo"
+    ],
+    [
+      "Nhóm tính chất",
+      "Ngôn ngữ, sư phạm, giao tiếp, đào tạo"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–45"
+    ],
+    [
+      "Môi trường",
+      "Trường học, trung tâm ngoại ngữ, lớp trực tuyến, đào tạo doanh nghiệp"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Học viên, phụ huynh, đồng nghiệp học thuật, quản lý trung tâm, trường học, cộng đồng giáo viên, đơn vị khảo thí và nền tảng dạy học trực tuyến"
+    ]
+  ],
+  "path": [
+    {
+      "key": "english-teacher",
+      "title": "Giáo viên tiếng Anh",
+      "income": "10–20 triệu/tháng",
+      "desc": "Cấp nền tảng trong nghề, phụ trách giảng dạy tiếng Anh theo chương trình, giáo trình hoặc mục tiêu đầu ra của trường học, trung tâm hoặc lớp cá nhân.",
+      "insight": "Đây là giai đoạn xây nền sư phạm. Người mới nên ưu tiên luyện phát âm, quản lý lớp, thiết kế hoạt động học tập, chấm chữa bài và hiểu tâm lý người học thay vì chỉ tập trung nói tiếng Anh thật nhiều.",
+      "tasks": [
+        "Chuẩn bị giáo án và tài liệu bài học",
+        "Giảng dạy các kỹ năng nghe, nói, đọc, viết, từ vựng và ngữ pháp",
+        "Kiểm tra bài tập, chấm bài và phản hồi cho học viên",
+        "Theo dõi tiến bộ của học viên và trao đổi với phụ huynh hoặc quản lý khi cần"
+      ],
+      "skills": [
+        "Năng lực tiếng Anh vững",
+        "Kỹ năng sư phạm",
+        "Quản lý lớp học",
+        "Thiết kế hoạt động học tập"
+      ],
+      "next": [
+        "Chuẩn hóa phát âm và khả năng giải thích ngữ pháp dễ hiểu",
+        "Biết soạn giáo án theo mục tiêu bài học rõ ràng",
+        "Rèn kỹ năng quản lý lớp nhiều độ tuổi và trình độ",
+        "Tích lũy phản hồi học viên để cải thiện phương pháp dạy"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng",
+        "english": "Cần sử dụng tiếng Anh tự nhiên trong lớp, đọc hiểu giáo trình quốc tế và giao tiếp với quản lý hoặc phụ huynh khi cần.",
+        "skills": "Kỹ năng dạy học giao tiếp, quản lý lớp, công nghệ dạy học, đánh giá năng lực người học.",
+        "discipline": "Yêu cầu đúng giờ, chuẩn bị bài kỹ, ghi nhận tiến độ học viên và tuân thủ quy trình học thuật."
+      }
+    },
+    {
+      "key": "senior-english-teacher",
+      "title": "Giáo viên tiếng Anh cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Giáo viên có kinh nghiệm, có thể phụ trách lớp trình độ cao hơn, lớp mục tiêu đặc biệt, lớp luyện thi hoặc hỗ trợ đào tạo giáo viên mới.",
+      "insight": "Đây là bước chuyển từ dạy ổn định sang dạy có kết quả đo lường rõ. Giáo viên cấp cao cần biết chẩn đoán điểm yếu của học viên, cá nhân hóa lộ trình và chứng minh hiệu quả học tập.",
+      "tasks": [
+        "Giảng dạy lớp trình độ trung cấp đến nâng cao",
+        "Thiết kế bài kiểm tra, bài tập và tiêu chí đánh giá",
+        "Hỗ trợ giáo viên mới về phương pháp dạy và quản lý lớp",
+        "Phân tích kết quả học tập để điều chỉnh lộ trình"
+      ],
+      "skills": [
+        "Dạy học theo mục tiêu đầu ra",
+        "Đánh giá năng lực người học",
+        "Chấm chữa bài chuyên sâu",
+        "Tư vấn lộ trình học"
+      ],
+      "next": [
+        "Có năng lực thiết kế chương trình hoặc học liệu",
+        "Biết quan sát lớp và phản hồi chuyên môn cho giáo viên khác",
+        "Hiểu sâu một mảng chuyên môn như thiếu nhi, giao tiếp, học thuật hoặc luyện thi",
+        "Rèn kỹ năng dẫn dắt nhóm chuyên môn nhỏ"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp trong giảng dạy, phản hồi học thuật, viết nhận xét và họp chuyên môn.",
+        "skills": "Thiết kế chương trình, đánh giá học viên, công nghệ giáo dục, đào tạo giáo viên mới.",
+        "discipline": "Yêu cầu chất lượng lớp học ổn định, dữ liệu học viên rõ ràng và tinh thần cải tiến liên tục."
+      }
+    },
+    {
+      "key": "academic-team-leader",
+      "title": "Trưởng nhóm học thuật",
+      "income": "28–50 triệu/tháng",
+      "desc": "Quản lý nhóm giáo viên hoặc một mảng chương trình, chịu trách nhiệm chất lượng giảng dạy, lịch dự giờ, phản hồi chuyên môn và kết quả học tập của nhóm lớp.",
+      "insight": "Trưởng nhóm học thuật không chỉ dạy tốt mà phải giúp người khác dạy tốt. Vai trò này đòi hỏi năng lực huấn luyện giáo viên, chuẩn hóa chất lượng và xử lý vấn đề lớp học.",
+      "tasks": [
+        "Theo dõi chất lượng giảng dạy của nhóm giáo viên",
+        "Dự giờ, góp ý và hỗ trợ cải thiện phương pháp dạy",
+        "Phối hợp xây dựng học liệu, đề kiểm tra và tiêu chuẩn lớp học",
+        "Xử lý phản hồi học viên, phụ huynh hoặc bộ phận vận hành"
+      ],
+      "skills": [
+        "Huấn luyện giáo viên",
+        "Quan sát lớp học",
+        "Quản lý chất lượng học thuật",
+        "Giao tiếp và xử lý phản hồi"
+      ],
+      "next": [
+        "Biết xây dựng quy trình học thuật cho nhiều lớp",
+        "Có năng lực phân tích dữ liệu học tập và tỷ lệ duy trì học viên",
+        "Rèn kỹ năng quản lý xung đột giữa học viên, phụ huynh, giáo viên và vận hành",
+        "Phát triển tư duy quản lý chương trình thay vì chỉ quản lý lớp"
+      ],
+      "fdi": {
+        "salary": "45–75 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp chuyên môn, viết báo cáo học thuật và đào tạo giáo viên.",
+        "skills": "Quản lý nhóm, dự giờ, phản hồi chuyên môn, xây dựng học liệu, phân tích kết quả học viên.",
+        "discipline": "Áp lực cao hơn về chất lượng đồng đều, sự hài lòng của học viên và hiệu quả vận hành lớp học."
+      }
+    },
+    {
+      "key": "academic-manager",
+      "title": "Quản lý học thuật",
+      "income": "40–80 triệu/tháng",
+      "desc": "Quản lý học thuật cấp trung tâm, trường, chi nhánh hoặc chương trình, chịu trách nhiệm chương trình đào tạo, đội ngũ giáo viên, chất lượng học viên và chuẩn đầu ra.",
+      "insight": "Đây là bước chuyển mạnh từ chuyên môn giảng dạy sang quản trị giáo dục. Người làm tốt cần cân bằng chất lượng học thuật, trải nghiệm học viên, chi phí nhân sự và mục tiêu kinh doanh của đơn vị đào tạo.",
+      "tasks": [
+        "Quản lý chương trình, giáo trình và tiêu chuẩn đầu ra",
+        "Tuyển dụng, đào tạo và đánh giá giáo viên",
+        "Theo dõi chất lượng lớp học, kết quả học viên và phản hồi phụ huynh",
+        "Phối hợp với tuyển sinh, chăm sóc học viên và vận hành trung tâm"
+      ],
+      "skills": [
+        "Quản trị chương trình đào tạo",
+        "Quản lý đội ngũ giáo viên",
+        "Phân tích dữ liệu học tập",
+        "Quản lý trải nghiệm học viên"
+      ],
+      "next": [
+        "Nắm vững chiến lược sản phẩm giáo dục và định vị chương trình",
+        "Biết thiết kế hệ thống đánh giá chất lượng giáo viên và học viên",
+        "Có khả năng quản lý ngân sách học thuật và hiệu quả nhân sự",
+        "Phát triển năng lực lãnh đạo liên phòng ban"
+      ],
+      "fdi": {
+        "salary": "70–120 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với chương trình quốc tế, giáo viên nước ngoài, đối tác và báo cáo quản trị.",
+        "skills": "Quản lý học thuật, thiết kế chương trình, quản lý chất lượng, đào tạo giáo viên, quản trị dữ liệu học tập.",
+        "discipline": "Chuẩn mực làm việc cao, yêu cầu minh bạch số liệu, chất lượng ổn định và khả năng phối hợp nhiều bộ phận."
+      }
+    },
+    {
+      "key": "academic-director",
+      "title": "Giám đốc học thuật",
+      "income": "70–180+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình giảng dạy tiếng Anh, chịu trách nhiệm chiến lược học thuật, chất lượng đào tạo, phát triển sản phẩm giáo dục, đội ngũ giáo viên và uy tín chuyên môn của tổ chức.",
+      "insight": "Ở cấp giám đốc học thuật, năng lực dạy giỏi chỉ là nền tảng. Điều quan trọng hơn là tư duy chiến lược, quản trị hệ thống, phát triển chương trình, xây dựng đội ngũ và đảm bảo chất lượng trên quy mô lớn.",
+      "tasks": [
+        "Xây dựng chiến lược học thuật và định hướng chương trình",
+        "Phát triển sản phẩm đào tạo tiếng Anh, luyện thi hoặc chương trình song ngữ",
+        "Quản lý đội ngũ quản lý học thuật, trưởng nhóm và giáo viên",
+        "Đảm bảo chất lượng, chuẩn đầu ra và uy tín chuyên môn của tổ chức"
+      ],
+      "skills": [
+        "Chiến lược học thuật",
+        "Lãnh đạo cấp cao",
+        "Phát triển chương trình đào tạo",
+        "Quản trị chất lượng giáo dục"
+      ],
+      "next": [
+        "Mở rộng sang điều hành doanh nghiệp giáo dục",
+        "Tư vấn chiến lược đào tạo hoặc xây dựng chương trình",
+        "Phát triển hệ thống đào tạo trực tuyến hoặc sản phẩm học tập số",
+        "Tham gia hội đồng chuyên môn, kiểm định hoặc phát triển chính sách đào tạo"
+      ],
+      "fdi": {
+        "salary": "120–250+ triệu/tháng tùy quy mô tổ chức",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp chiến lược, làm việc với ban lãnh đạo, đối tác quốc tế, giáo viên nước ngoài và đơn vị khảo thí.",
+        "skills": "Chiến lược học thuật, quản trị hệ thống giáo dục, phát triển sản phẩm đào tạo, quản lý chất lượng, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao về kết quả đào tạo, uy tín thương hiệu, hiệu quả đội ngũ và trách nhiệm học thuật toàn hệ thống."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "giao-vien-tieng-anh",
+      "title": "Giáo viên tiếng Anh",
+      "short": "Dạy tiếng Anh giao tiếp, tiếng Anh học thuật hoặc tiếng Anh theo chương trình tại trường học, trung tâm và lớp trực tuyến.",
+      "subtitle": "Vị trí cốt lõi và phổ biến nhất trong nghề giảng dạy tiếng Anh.",
+      "role": "Giúp người học phát triển năng lực tiếng Anh thông qua bài giảng, hoạt động lớp học, bài tập, kiểm tra và phản hồi.",
+      "responsibilities": [
+        "Đảm bảo bài học phù hợp với trình độ và mục tiêu của người học.",
+        "Theo dõi tiến bộ học viên và phản hồi kịp thời.",
+        "Duy trì môi trường lớp học tích cực, kỷ luật và khuyến khích giao tiếp."
+      ],
+      "tasks": [
+        "Soạn giáo án và chuẩn bị tài liệu.",
+        "Dạy từ vựng, ngữ pháp, phát âm và bốn kỹ năng.",
+        "Tổ chức hoạt động cặp, nhóm, thuyết trình hoặc trò chơi học tập.",
+        "Chấm bài, nhận xét và trao đổi với phụ huynh hoặc quản lý khi cần."
+      ],
+      "skills": [
+        "Tiếng Anh vững",
+        "Kỹ năng sư phạm",
+        "Quản lý lớp học",
+        "Tạo động lực học tập"
+      ],
+      "degree": [
+        "Ưu tiên tốt nghiệp sư phạm tiếng Anh, ngôn ngữ Anh, biên phiên dịch hoặc ngành gần.",
+        "Ở trường phổ thông công lập cần đáp ứng yêu cầu về trình độ đào tạo, nghiệp vụ sư phạm và chuẩn năng lực theo quy định hiện hành.",
+        "Ở trung tâm ngoại ngữ, ngoài bằng cấp, nhà tuyển dụng thường đánh giá năng lực đứng lớp, phát âm, chứng chỉ ngoại ngữ và kết quả dạy thử."
+      ],
+      "day": [
+        "Trước giờ dạy kiểm tra giáo án, tài liệu, thiết bị và mục tiêu bài học.",
+        "Trong lớp tổ chức hoạt động học, sửa lỗi, quan sát mức độ tham gia của học viên.",
+        "Sau lớp ghi nhận tiến độ, chấm bài, gửi nhận xét và chuẩn bị điều chỉnh cho buổi sau."
+      ],
+      "next": "Muốn lên giáo viên cấp cao cần có kết quả lớp học ổn định, biết chẩn đoán điểm yếu học viên, thiết kế học liệu và hỗ trợ giáo viên mới."
+    },
+    {
+      "key": "tro-giang-tieng-anh",
+      "title": "Trợ giảng tiếng Anh",
+      "short": "Hỗ trợ giáo viên trong lớp, kèm học viên, quản lý hoạt động và theo dõi bài tập.",
+      "subtitle": "Phù hợp sinh viên hoặc người mới muốn bước vào nghề dạy tiếng Anh.",
+      "role": "Hỗ trợ vận hành lớp học, giúp học viên theo kịp bài và học cách đứng lớp từ giáo viên chính.",
+      "responsibilities": [
+        "Hỗ trợ giáo viên chuẩn bị tài liệu và hoạt động lớp học.",
+        "Theo dõi học viên yếu hoặc cần hỗ trợ thêm.",
+        "Ghi nhận tình hình lớp và hỗ trợ giao tiếp với phụ huynh hoặc bộ phận chăm sóc học viên."
+      ],
+      "tasks": [
+        "Chuẩn bị tài liệu, bảng, thiết bị hoặc bài tập.",
+        "Kèm học viên trong hoạt động cá nhân, cặp hoặc nhóm.",
+        "Điểm danh, nhắc bài tập và ghi nhận tiến độ.",
+        "Hỗ trợ sửa lỗi phát âm, từ vựng hoặc ngữ pháp đơn giản."
+      ],
+      "skills": [
+        "Tiếng Anh khá",
+        "Kiên nhẫn",
+        "Giao tiếp với trẻ em hoặc học viên",
+        "Tổ chức lớp học cơ bản"
+      ],
+      "degree": [
+        "Phù hợp sinh viên ngành sư phạm tiếng Anh, ngôn ngữ Anh, giáo dục hoặc người có năng lực tiếng Anh tốt.",
+        "Có chứng chỉ năng lực tiếng Anh hoặc kinh nghiệm làm việc với trẻ em là lợi thế."
+      ],
+      "day": [
+        "Trước lớp hỗ trợ chuẩn bị tài liệu, kiểm tra danh sách và trao đổi với giáo viên chính.",
+        "Trong lớp quan sát học viên, hỗ trợ nhóm yếu và giúp duy trì trật tự.",
+        "Sau lớp tổng hợp nhận xét, nhắc bài tập và báo lại vấn đề cần lưu ý."
+      ],
+      "next": "Muốn lên giáo viên tiếng Anh cần rèn phát âm, phương pháp giảng dạy, soạn giáo án, quản lý lớp và dạy thử nhiều lần."
+    },
+    {
+      "key": "giao-vien-ielts",
+      "title": "Giáo viên IELTS",
+      "short": "Dạy luyện thi IELTS, xây dựng chiến lược làm bài, chấm chữa bài viết và nói theo tiêu chí bài thi.",
+      "subtitle": "Mảng có thu nhập tốt nhưng cạnh tranh cao và đòi hỏi năng lực chuyên môn rõ ràng.",
+      "role": "Giúp học viên đạt mục tiêu điểm IELTS thông qua lộ trình học, chiến lược làm bài, luyện đề, sửa lỗi và phản hồi chi tiết.",
+      "responsibilities": [
+        "Đảm bảo nội dung dạy bám sát cấu trúc và tiêu chí đánh giá của bài thi.",
+        "Chẩn đoán điểm yếu từng kỹ năng và đề xuất lộ trình cải thiện.",
+        "Chấm chữa bài viết, bài nói và theo dõi tiến bộ điểm số."
+      ],
+      "tasks": [
+        "Dạy chiến lược nghe, đọc, viết và nói.",
+        "Chấm bài viết theo tiêu chí nhiệm vụ, mạch lạc, từ vựng và ngữ pháp.",
+        "Sửa lỗi phát âm, độ trôi chảy và cách phát triển ý trong phần nói.",
+        "Thiết kế bài luyện theo mục tiêu điểm số của từng nhóm học viên."
+      ],
+      "skills": [
+        "IELTS chuyên sâu",
+        "Chấm chữa bài viết",
+        "Huấn luyện kỹ năng nói",
+        "Thiết kế lộ trình luyện thi"
+      ],
+      "degree": [
+        "Ưu tiên tốt nghiệp ngành tiếng Anh, sư phạm, ngôn ngữ, giáo dục hoặc có kinh nghiệm luyện thi.",
+        "Thường cần điểm IELTS cao và năng lực sư phạm tốt; nhiều trung tâm yêu cầu chứng chỉ còn hiệu lực hoặc kiểm tra năng lực nội bộ.",
+        "Chứng chỉ đào tạo giáo viên như TESOL, CELTA hoặc chứng chỉ tương đương là lợi thế, không phải lúc nào cũng bắt buộc."
+      ],
+      "day": [
+        "Trước lớp chuẩn bị đề, bài mẫu, lỗi phổ biến và mục tiêu điểm của buổi học.",
+        "Trong lớp hướng dẫn chiến lược, cho học viên luyện tập và sửa lỗi trực tiếp.",
+        "Sau lớp chấm bài, ghi nhận lỗi cá nhân và điều chỉnh lộ trình luyện thi."
+      ],
+      "next": "Có thể phát triển thành giáo viên IELTS cấp cao, trưởng nhóm luyện thi, người thiết kế chương trình hoặc quản lý học thuật."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Năng lực tiếng Anh",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Kỹ năng sư phạm",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý lớp học",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế giáo án và học liệu",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Đánh giá và phản hồi học viên",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ dạy học",
+      "items": [
+        {
+          "text": "Google Classroom",
+          "url": ""
+        },
+        {
+          "text": "Zoom",
+          "url": ""
+        },
+        {
+          "text": "Microsoft Teams",
+          "url": ""
+        },
+        {
+          "text": "Quizizz",
+          "url": ""
+        },
+        {
+          "text": "Kahoot",
+          "url": ""
+        },
+        {
+          "text": "Canva",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và chuẩn năng lực",
+      "items": [
+        {
+          "text": "Khung năng lực ngoại ngữ dùng cho Việt Nam",
+          "url": ""
+        },
+        {
+          "text": "IELTS",
+          "url": ""
+        },
+        {
+          "text": "TESOL",
+          "url": ""
+        },
+        {
+          "text": "CELTA",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ nghiệp vụ sư phạm",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ bồi dưỡng theo yêu cầu vị trí giảng dạy",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Công nghệ giáo dục",
+          "url": ""
+        },
+        {
+          "text": "Thiết kế học liệu số",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo trực tuyến",
+          "url": ""
+        },
+        {
+          "text": "Chấm chữa bài viết học thuật",
+          "url": ""
+        },
+        {
+          "text": "Tư vấn lộ trình học",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Soạn bài tập và ví dụ ngôn ngữ",
+      "Cao",
+      "AI có thể tạo bài tập, câu ví dụ, đoạn đọc, câu hỏi thảo luận và gợi ý hoạt động lớp học rất nhanh."
+    ],
+    [
+      "Chấm lỗi ngữ pháp và từ vựng cơ bản",
+      "Cao",
+      "AI có thể hỗ trợ phát hiện lỗi, gợi ý sửa câu và giải thích ngữ pháp, đặc biệt với bài viết trình độ thấp đến trung cấp."
+    ],
+    [
+      "Cá nhân hóa bài luyện",
+      "Trung bình – cao",
+      "AI có thể tạo bài luyện theo trình độ, chủ đề và điểm yếu của học viên, nhưng vẫn cần giáo viên kiểm duyệt chất lượng."
+    ],
+    [
+      "Truyền cảm hứng, quản lý lớp và phản hồi tinh tế",
+      "Thấp – trung bình",
+      "AI khó thay thế hoàn toàn khả năng quan sát, động viên, xử lý cảm xúc và tương tác thật trong lớp học."
+    ],
+    [
+      "Đào tạo giáo viên và quản lý học thuật",
+      "Thấp",
+      "AI hỗ trợ phân tích dữ liệu và soạn tài liệu, nhưng quyết định chuyên môn, huấn luyện con người và đảm bảo chất lượng vẫn cần quản lý học thuật."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để soạn bài, tạo bài tập, cá nhân hóa lộ trình và tiết kiệm thời gian chuẩn bị lớp.",
+      "Không phụ thuộc hoàn toàn vào AI; giáo viên cần kiểm tra độ chính xác, độ phù hợp văn hóa và mục tiêu học tập.",
+      "Nâng cấp từ người dạy kiến thức sang người huấn luyện kỹ năng, tạo động lực và phản hồi cá nhân hóa.",
+      "Phát triển năng lực chấm chữa bài viết, bài nói, thiết kế hoạt động tương tác và đánh giá đầu ra.",
+      "Xây dựng thương hiệu chuyên môn ở một ngách rõ như thiếu nhi, giao tiếp, phát âm, IELTS, tiếng Anh học thuật hoặc đào tạo doanh nghiệp."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu tiếng Anh vẫn ổn định",
+      "Tiếng Anh tiếp tục là năng lực quan trọng trong học tập, du học, việc làm, công nghệ, dịch vụ, du lịch và hội nhập quốc tế."
+    ],
+    [
+      "Giáo viên dạy theo mẫu sẽ bị cạnh tranh mạnh",
+      "Các bài giảng lặp lại, bài tập cơ bản và sửa lỗi đơn giản ngày càng được hỗ trợ bởi nền tảng học trực tuyến và AI."
+    ],
+    [
+      "Luyện thi và cá nhân hóa lộ trình vẫn có giá trị cao",
+      "Học viên vẫn cần giáo viên giỏi để chẩn đoán điểm yếu, sửa bài, luyện nói, duy trì động lực và tối ưu chiến lược thi."
+    ],
+    [
+      "Quản lý học thuật cần dữ liệu hơn",
+      "Trung tâm và trường học sẽ ngày càng quan tâm đến dữ liệu tiến bộ học viên, chất lượng giáo viên, tỷ lệ duy trì và hiệu quả chương trình."
+    ],
+    [
+      "Chuẩn năng lực và quản lý chứng chỉ chặt chẽ hơn",
+      "Các chương trình, chứng chỉ và kỳ thi ngoại ngữ sẽ chịu yêu cầu minh bạch, chuẩn hóa và cập nhật theo quy định mới."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Biên phiên dịch",
+      "url": "/nghe-nghiep/bien-phien-dich",
+      "desc": "Phù hợp người mạnh về ngôn ngữ, đọc hiểu, viết, chuyển ngữ và muốn chuyển từ giảng dạy sang xử lý nội dung đa ngôn ngữ."
+    },
+    {
+      "title": "Giáo viên phổ thông",
+      "url": "/nghe-nghiep/giao-vien-pho-thong",
+      "desc": "Phù hợp người muốn làm trong hệ thống trường học, có nghiệp vụ sư phạm và gắn bó lâu dài với chương trình giáo dục chính quy."
+    }
+  ],
+  "market": [
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhu cầu lớn từ trường phổ thông, trường song ngữ, trung tâm ngoại ngữ, luyện thi IELTS, du học và lớp học trực tuyến."
+    ],
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Thị trường đào tạo tiếng Anh lớn, đa dạng từ trẻ em, người đi làm, IELTS, doanh nghiệp, trường quốc tế đến giáo dục trực tuyến."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Nhu cầu tốt nhờ du lịch, dịch vụ, công nghệ, giáo dục quốc tế và các chương trình tiếng Anh cho học sinh, sinh viên, người đi làm."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Có nhu cầu từ trường học, trung tâm ngoại ngữ, khu công nghiệp, logistics, dịch vụ cảng biển và các gia đình đầu tư cho ngoại ngữ."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Trung tâm giáo dục lớn của vùng Tây Nam Bộ, có nhu cầu tiếng Anh cho học sinh, sinh viên, du học, việc làm và dịch vụ."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Nhu cầu tăng nhờ khu công nghiệp, FDI, chuyên gia nước ngoài, người lao động cần tiếng Anh và phụ huynh đầu tư cho giáo dục."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Nhu cầu từ khu công nghiệp, đô thị vệ tinh, trường học, trung tâm ngoại ngữ và nhóm người đi làm cần tiếng Anh nghề nghiệp."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Trung bình – cao",
+      "Mạnh về du lịch, dịch vụ, khách sạn, hàng không và nhu cầu tiếng Anh giao tiếp cho người học trẻ và người đi làm."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ chất lượng lớp học, phản hồi phụ huynh, kết quả học viên và lịch dạy ngoài giờ hành chính.",
+        "Giáo viên IELTS hoặc lớp luyện thi chịu áp lực điểm số, tiến độ và kỳ vọng cao của học viên.",
+        "Giáo viên ở trung tâm có thể phải dạy buổi tối, cuối tuần và mùa cao điểm tuyển sinh."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Lịch dạy linh hoạt nhưng thường rơi vào buổi tối hoặc cuối tuần, dễ lệch nhịp sinh hoạt với người làm văn phòng.",
+        "Giáo viên trường phổ thông thường có lịch ổn định hơn nhưng có thêm áp lực hồ sơ, họp, kiểm tra và hoạt động trường.",
+        "Khi lên quản lý học thuật, thời gian dạy giảm nhưng trách nhiệm quản trị, tuyển dụng, xử lý phản hồi và chất lượng tăng lên."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Dạy nhiều giờ dễ gây mỏi giọng, căng thẳng, đau cổ vai gáy và mệt tinh thần.",
+        "Làm việc buổi tối nhiều có thể ảnh hưởng giấc ngủ và thời gian phục hồi.",
+        "Cần rèn kỹ thuật dùng giọng, nghỉ giữa ca, quản lý năng lượng và giới hạn số lớp dạy mỗi tuần."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Giỏi tiếng Anh chưa đủ để dạy tốt; nghề này cần sư phạm, tâm lý người học và khả năng thiết kế trải nghiệm học.",
+        "Giáo viên có thu nhập cao thường có ngách chuyên môn rõ, kết quả học viên tốt và thương hiệu cá nhân hoặc uy tín học thuật.",
+        "Dạy trung tâm có thể thu nhập cao hơn nhưng biến động theo lịch lớp, tuyển sinh và đánh giá của học viên."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Nghĩ rằng giỏi tiếng Anh là tự động dạy giỏi.",
+    "Dạy quá nhiều lý thuyết, ít hoạt động thực hành và phản hồi cá nhân.",
+    "Không chuẩn hóa phát âm, cách giải thích ngữ pháp và quy trình chấm chữa bài.",
+    "Không theo dõi tiến bộ học viên bằng dữ liệu hoặc nhận xét cụ thể.",
+    "Phụ thuộc vào giáo trình có sẵn, không biết điều chỉnh bài học theo trình độ lớp.",
+    "Không cập nhật công nghệ giáo dục, AI và phương pháp dạy học trực tuyến.",
+    "Không xây dựng ngách chuyên môn nên dễ bị cạnh tranh về giá."
+  ],
+  "faq": [
+    [
+      "Nghề giảng dạy tiếng Anh có dễ xin việc không?",
+      "Có. Nhu cầu tuyển giáo viên, trợ giảng và giáo viên luyện thi vẫn ổn định ở trường học, trung tâm ngoại ngữ, lớp trực tuyến và đào tạo doanh nghiệp. Tuy nhiên, vị trí tốt thường yêu cầu năng lực tiếng Anh rõ ràng, kỹ năng sư phạm, dạy thử tốt và thái độ chuyên nghiệp."
+    ],
+    [
+      "Muốn làm giáo viên tiếng Anh cần bằng gì?",
+      "Tùy môi trường. Trường phổ thông thường yêu cầu bằng cấp phù hợp, nghiệp vụ sư phạm và chuẩn năng lực theo quy định. Trung tâm ngoại ngữ linh hoạt hơn nhưng thường đánh giá năng lực tiếng Anh, chứng chỉ, kinh nghiệm đứng lớp và kết quả dạy thử."
+    ],
+    [
+      "Giáo viên IELTS cần IELTS bao nhiêu?",
+      "Không có một mức chung cho mọi nơi, nhưng nhiều trung tâm thường kỳ vọng giáo viên có điểm IELTS cao, đặc biệt ở kỹ năng mình dạy. Ngoài điểm số, khả năng chấm chữa, giải thích tiêu chí, thiết kế lộ trình và truyền đạt mới là yếu tố quyết định."
+    ],
+    [
+      "Người trái ngành có dạy tiếng Anh được không?",
+      "Có thể, nhất là ở trung tâm, lớp cá nhân hoặc trợ giảng, nếu có năng lực tiếng Anh tốt và học thêm nghiệp vụ sư phạm. Để vào trường phổ thông hoặc hệ thống chính quy, cần đáp ứng yêu cầu bằng cấp và quy định tuyển dụng tương ứng."
+    ],
+    [
+      "AI có làm giáo viên tiếng Anh mất việc không?",
+      "AI sẽ thay thế nhiều phần việc lặp lại như tạo bài tập, giải thích lỗi cơ bản và luyện tập cá nhân. Nhưng giáo viên giỏi về tương tác lớp học, sửa bài sâu, luyện nói, tạo động lực, cá nhân hóa và quản lý học thuật vẫn có giá trị cao."
+    ],
+    [
+      "Dạy tiếng Anh online có còn tiềm năng không?",
+      "Có, nhưng cạnh tranh mạnh hơn. Người dạy trực tuyến cần có ngách rõ, học liệu tốt, kỹ năng tương tác qua màn hình, hệ thống theo dõi tiến bộ và khả năng xây dựng niềm tin với học viên."
+    ],
+    [
+      "Mất bao lâu để lên quản lý học thuật?",
+      "Thông thường cần khoảng 5–8 năm nếu giáo viên có kinh nghiệm dạy đa dạng, kết quả lớp học tốt, biết đào tạo giáo viên khác, thiết kế chương trình và xử lý vấn đề học thuật."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Sư phạm Hà Nội",
+      "strength": "Mạnh về đào tạo giáo viên, phương pháp sư phạm, giáo dục học và chuyên ngành tiếng Anh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm TP.HCM",
+      "strength": "Phù hợp người muốn theo giảng dạy tiếng Anh trong trường học, trung tâm và các chương trình đào tạo giáo viên.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Ngoại ngữ – Đại học Quốc gia Hà Nội",
+      "strength": "Mạnh về ngôn ngữ Anh, sư phạm ngoại ngữ, biên phiên dịch và nghiên cứu ngôn ngữ.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Ngoại ngữ – Đại học Đà Nẵng",
+      "strength": "Có nền tảng tốt về ngôn ngữ, sư phạm tiếng Anh và đào tạo ngoại ngữ khu vực miền Trung.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Cần Thơ",
+      "strength": "Phù hợp người học khu vực Tây Nam Bộ muốn theo sư phạm tiếng Anh, ngôn ngữ Anh và giáo dục ngoại ngữ.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Hà Nội",
+      "strength": "Mạnh về ngôn ngữ Anh, môi trường ngoại ngữ và năng lực sử dụng tiếng Anh trong học thuật, dịch thuật, đào tạo.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Giảng dạy tiếng Anh là nghề có nhu cầu ổn định, nhiều hướng phát triển và phù hợp với người yêu ngôn ngữ, thích truyền đạt, kiên nhẫn và có tinh thần học hỏi liên tục. Tuy nhiên, thị trường ngày càng cạnh tranh, đặc biệt khi AI và nền tảng học trực tuyến hỗ trợ mạnh các phần việc cơ bản. Người muốn đi xa cần nâng cấp từ người dạy theo giáo trình sang người thiết kế trải nghiệm học, chẩn đoán năng lực, phản hồi cá nhân hóa, luyện thi chuyên sâu, ứng dụng công nghệ và quản lý học thuật."
+}

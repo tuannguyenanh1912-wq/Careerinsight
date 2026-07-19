@@ -1,0 +1,683 @@
+{
+  "context": {
+    "field": "Marketing – Kinh tế số",
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Thương mại điện tử",
+  "lead": "Nghề thương mại điện tử phù hợp với người thích kinh doanh số, dữ liệu, vận hành gian hàng, khuyến mãi, nội dung bán hàng và tăng trưởng doanh thu trên các nền tảng trực tuyến. Đây là nghề có nhu cầu cao khi doanh nghiệp chuyển mạnh sang bán hàng đa kênh, nhưng cạnh tranh ngày càng khốc liệt. Để đi xa, người làm thương mại điện tử cần vượt khỏi thao tác đăng sản phẩm và xử lý đơn, phát triển năng lực vận hành sàn, tối ưu chuyển đổi, quản lý tồn kho, quảng cáo, nội dung, chăm sóc khách hàng, phân tích dữ liệu và lợi nhuận.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "7/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích kinh doanh số",
+        "ci-good"
+      ],
+      [
+        "Nhanh với dữ liệu",
+        "ci-good"
+      ],
+      [
+        "Thích tối ưu doanh thu",
+        "ci-good"
+      ],
+      [
+        "Áp lực chỉ tiêu cao",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại thay đổi",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình"
+      ],
+      [
+        "Logic số liệu",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu cách vận hành gian hàng, sản phẩm, giá, tồn kho, khuyến mãi và đơn hàng trên sàn.",
+      "Biết đọc dữ liệu để tối ưu lượt xem, tỷ lệ chuyển đổi, doanh thu, chi phí quảng cáo và lợi nhuận.",
+      "Có khả năng phối hợp với marketing, kho vận, chăm sóc khách hàng, thiết kế, nội dung và nhà cung cấp.",
+      "Theo sát thay đổi thuật toán, chính sách sàn, xu hướng livestream, nội dung ngắn và hành vi mua sắm."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Thương mại điện tử"
+    ],
+    [
+      "Tên quốc tế",
+      "E-commerce"
+    ],
+    [
+      "Lĩnh vực",
+      "Marketing – truyền thông – kinh tế số"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kinh doanh số, vận hành, dữ liệu, tăng trưởng"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–38"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, làm việc trực tuyến, đội kinh doanh số, thương hiệu, nhà bán hàng, sàn thương mại điện tử"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật nền tảng/chính sách",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Sàn thương mại điện tử, đối tác quảng cáo, kho vận, nhà cung cấp, đội nội dung, livestream, chăm sóc khách hàng, thanh toán, dữ liệu, thương hiệu"
+    ]
+  ],
+  "path": [
+    {
+      "key": "ecommerce-specialist",
+      "title": "Chuyên viên TMĐT",
+      "income": "9–16 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề thương mại điện tử, thường phụ trách đăng sản phẩm, tối ưu gian hàng, theo dõi đơn hàng, chương trình khuyến mãi và báo cáo cơ bản.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên học cách sàn vận hành, cách sản phẩm được hiển thị, cách đơn hàng đi qua kho vận và cách dữ liệu phản ánh hành vi mua hàng.",
+      "tasks": [
+        "Đăng và tối ưu thông tin sản phẩm",
+        "Theo dõi tồn kho, giá bán, đơn hàng và phản hồi khách hàng",
+        "Thiết lập chương trình khuyến mãi cơ bản",
+        "Lập báo cáo doanh thu, đơn hàng và hiệu quả gian hàng"
+      ],
+      "skills": [
+        "Vận hành sàn",
+        "Excel hoặc Google Sheets",
+        "Viết mô tả sản phẩm",
+        "Theo dõi dữ liệu bán hàng"
+      ],
+      "next": [
+        "Nắm chắc quy trình vận hành gian hàng trên Shopee, TikTok Shop, Lazada hoặc website bán hàng",
+        "Hiểu chỉ số lượt xem, tỷ lệ chuyển đổi, giá trị đơn hàng và tỷ lệ hoàn hủy",
+        "Biết tối ưu tiêu đề, hình ảnh, mô tả, giá và khuyến mãi",
+        "Rèn kỹ năng phối hợp với kho, chăm sóc khách hàng và marketing"
+      ],
+      "fdi": {
+        "salary": "14–25 triệu/tháng",
+        "english": "Đọc hiểu tài liệu nền tảng, báo cáo, email và thuật ngữ thương mại điện tử bằng tiếng Anh là lợi thế.",
+        "skills": "Excel tốt, hiểu vận hành sàn, biết báo cáo dữ liệu, phối hợp với kho vận và chăm sóc khách hàng.",
+        "discipline": "Yêu cầu đúng quy trình, cập nhật số liệu nhanh, phản hồi rõ ràng và tuân thủ chính sách nền tảng."
+      }
+    },
+    {
+      "key": "senior-ecommerce-specialist",
+      "title": "Chuyên viên TMĐT cấp cao",
+      "income": "16–30 triệu/tháng",
+      "desc": "Phụ trách sâu hơn về tăng trưởng gian hàng, tối ưu sản phẩm, chiến dịch khuyến mãi, quảng cáo nội sàn, dữ liệu bán hàng và phối hợp nhiều bộ phận.",
+      "insight": "Đây là bước chuyển từ vận hành theo việc sang tối ưu kết quả. Người làm tốt cần biết vì sao sản phẩm bán được hoặc không bán được, và biết can thiệp vào nội dung, giá, quảng cáo, tồn kho, đánh giá và trải nghiệm mua hàng.",
+      "tasks": [
+        "Tối ưu danh mục sản phẩm và trang gian hàng",
+        "Lập kế hoạch khuyến mãi theo ngày đôi, mùa vụ và chiến dịch sàn",
+        "Theo dõi quảng cáo nội sàn và hiệu quả chuyển đổi",
+        "Phân tích doanh thu, biên lợi nhuận, tồn kho, hoàn hủy và đánh giá khách hàng"
+      ],
+      "skills": [
+        "Phân tích dữ liệu bán hàng",
+        "Tối ưu chuyển đổi",
+        "Quảng cáo nội sàn",
+        "Lập kế hoạch khuyến mãi"
+      ],
+      "next": [
+        "Biết xây kế hoạch tăng trưởng theo tháng và quý",
+        "Hiểu mối liên hệ giữa giá bán, chi phí quảng cáo, phí sàn, khuyến mãi và lợi nhuận",
+        "Có khả năng quản lý nhiều nhóm sản phẩm hoặc nhiều kênh bán",
+        "Bắt đầu rèn kỹ năng hướng dẫn nhân sự junior và làm việc với đối tác sàn"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng",
+        "english": "Cần đọc hiểu báo cáo, tài liệu nền tảng và trao đổi công việc cơ bản bằng tiếng Anh.",
+        "skills": "Phân tích dữ liệu, tối ưu quảng cáo, quản lý danh mục, hiểu tồn kho và báo cáo tăng trưởng.",
+        "discipline": "Yêu cầu quản lý chỉ tiêu chặt, báo cáo định kỳ, kiểm soát chi phí và tuân thủ quy trình phê duyệt."
+      }
+    },
+    {
+      "key": "ecommerce-team-leader",
+      "title": "Trưởng nhóm TMĐT",
+      "income": "25–45 triệu/tháng",
+      "desc": "Quản lý nhóm vận hành thương mại điện tử, chịu trách nhiệm doanh thu, chiến dịch, phân công công việc, phối hợp nội dung, quảng cáo, kho vận và chăm sóc khách hàng.",
+      "insight": "Trưởng nhóm TMĐT phải chuyển từ làm tốt từng gian hàng sang quản lý hệ thống bán hàng. Thành công phụ thuộc vào năng lực lập kế hoạch, kiểm soát chỉ số, đào tạo đội nhóm và xử lý điểm nghẽn vận hành.",
+      "tasks": [
+        "Quản lý đội vận hành gian hàng",
+        "Lập kế hoạch doanh thu, khuyến mãi và chiến dịch theo sàn",
+        "Theo dõi hiệu quả quảng cáo, nội dung, kho vận và chăm sóc khách hàng",
+        "Báo cáo doanh thu, lợi nhuận, tăng trưởng và rủi ro vận hành"
+      ],
+      "skills": [
+        "Quản lý đội nhóm",
+        "Lập kế hoạch tăng trưởng",
+        "Phân tích hiệu quả kênh bán",
+        "Điều phối đa bộ phận"
+      ],
+      "next": [
+        "Có năng lực quản lý nhiều sàn hoặc nhiều thương hiệu",
+        "Biết xây quy trình vận hành gian hàng, xử lý đơn, chăm sóc khách hàng và báo cáo",
+        "Hiểu sâu chi phí sàn, quảng cáo, kho vận, hoàn hủy và biên lợi nhuận",
+        "Rèn kỹ năng làm việc với ban lãnh đạo, đối tác sàn và nhà cung cấp"
+      ],
+      "fdi": {
+        "salary": "40–70 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để họp, báo cáo và trao đổi với đội vùng hoặc đối tác quốc tế.",
+        "skills": "Quản lý tăng trưởng, quản lý danh mục, phân tích lợi nhuận, quảng cáo sàn, phối hợp kho vận và chăm sóc khách hàng.",
+        "discipline": "Áp lực cao về chỉ tiêu doanh thu, độ chính xác báo cáo, tốc độ phản ứng và phối hợp liên phòng ban."
+      }
+    },
+    {
+      "key": "ecommerce-manager",
+      "title": "Trưởng phòng TMĐT",
+      "income": "40–90 triệu/tháng",
+      "desc": "Vị trí quản lý cấp phòng, chịu trách nhiệm chiến lược thương mại điện tử, doanh thu, lợi nhuận, danh mục sản phẩm, ngân sách quảng cáo, đội ngũ và quan hệ với sàn.",
+      "insight": "Ở cấp trưởng phòng, thương mại điện tử không còn là kênh phụ mà là một đơn vị kinh doanh. Người làm tốt cần quản trị doanh thu, lợi nhuận, thương hiệu, dữ liệu, nhân sự và hệ sinh thái vận hành.",
+      "tasks": [
+        "Xây dựng chiến lược bán hàng trên sàn, website và kênh xã hội",
+        "Quản lý ngân sách quảng cáo, khuyến mãi và chi phí vận hành",
+        "Làm việc với sàn, đối tác quảng cáo, kho vận và các phòng ban nội bộ",
+        "Quản lý đội ngũ vận hành, tăng trưởng, nội dung và phân tích dữ liệu"
+      ],
+      "skills": [
+        "Chiến lược thương mại điện tử",
+        "Quản trị lợi nhuận",
+        "Quản lý ngân sách",
+        "Lãnh đạo phòng ban"
+      ],
+      "next": [
+        "Nắm vững chiến lược kinh doanh đa kênh",
+        "Có khả năng quản lý doanh thu, lợi nhuận, thương hiệu và trải nghiệm khách hàng",
+        "Biết xây hệ thống dữ liệu và báo cáo điều hành",
+        "Phát triển tư duy điều hành cấp cao trong kinh tế số"
+      ],
+      "fdi": {
+        "salary": "70–140 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để trình bày kế hoạch, báo cáo kết quả và làm việc với khu vực hoặc tập đoàn.",
+        "skills": "Chiến lược kênh bán, quản trị lợi nhuận, phân tích dữ liệu, quản lý ngân sách, quản lý đội nhóm và đối tác.",
+        "discipline": "Chuẩn mực làm việc cao, chịu áp lực chỉ tiêu, tốc độ tăng trưởng, lợi nhuận và báo cáo theo hệ thống."
+      }
+    },
+    {
+      "key": "ecommerce-director",
+      "title": "Giám đốc thương mại điện tử",
+      "income": "80–250+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình thương mại điện tử, tập trung vào chiến lược tăng trưởng số, doanh thu đa kênh, lợi nhuận, dữ liệu khách hàng, công nghệ bán hàng và năng lực cạnh tranh của doanh nghiệp.",
+      "insight": "Ở cấp giám đốc, năng lực vận hành sàn chỉ là nền tảng. Điều quan trọng hơn là tư duy kinh doanh, chiến lược kênh bán, dữ liệu khách hàng, năng lực xây đội ngũ, quản trị ngân sách và ra quyết định trong môi trường cạnh tranh nhanh.",
+      "tasks": [
+        "Xây dựng chiến lược thương mại điện tử toàn doanh nghiệp",
+        "Quản trị doanh thu, lợi nhuận, ngân sách và tăng trưởng đa kênh",
+        "Làm việc với ban lãnh đạo, đối tác sàn, công nghệ, kho vận và thương hiệu",
+        "Định hướng dữ liệu khách hàng, hệ thống bán hàng và năng lực cạnh tranh số"
+      ],
+      "skills": [
+        "Chiến lược kinh tế số",
+        "Lãnh đạo cấp cao",
+        "Quản trị doanh thu và lợi nhuận",
+        "Ra quyết định dựa trên dữ liệu"
+      ],
+      "next": [
+        "Mở rộng sang giám đốc kinh doanh số",
+        "Tham gia điều hành tăng trưởng toàn doanh nghiệp",
+        "Tư vấn thương mại điện tử hoặc chuyển đổi số bán lẻ",
+        "Phát triển mô hình kinh doanh trực tuyến riêng"
+      ],
+      "fdi": {
+        "salary": "150–350+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, nền tảng quốc tế, đối tác công nghệ và đội khu vực.",
+        "skills": "Chiến lược đa kênh, quản trị lợi nhuận, dữ liệu khách hàng, công nghệ bán hàng, lãnh đạo cấp cao và quản trị thay đổi.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch số liệu, tốc độ ra quyết định, khả năng tăng trưởng bền vững và trách nhiệm với kết quả kinh doanh."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-van-hanh-san",
+      "title": "Chuyên viên vận hành sàn",
+      "short": "Quản lý sản phẩm, chương trình khuyến mãi, đơn hàng, phản hồi khách hàng và dữ liệu gian hàng trên sàn.",
+      "subtitle": "Vị trí nền tảng nhất trong nghề thương mại điện tử.",
+      "role": "Đảm bảo gian hàng trên sàn vận hành đúng, sản phẩm hiển thị tốt, đơn hàng được xử lý ổn định và các chỉ số cơ bản được theo dõi thường xuyên.",
+      "responsibilities": [
+        "Đảm bảo thông tin sản phẩm, giá bán, tồn kho và khuyến mãi được cập nhật chính xác.",
+        "Theo dõi đơn hàng, đánh giá, phản hồi khách hàng và cảnh báo vi phạm chính sách sàn.",
+        "Hỗ trợ tăng doanh thu bằng tối ưu sản phẩm, chương trình khuyến mãi và trải nghiệm mua hàng."
+      ],
+      "tasks": [
+        "Đăng sản phẩm, chỉnh tiêu đề, hình ảnh, mô tả và thuộc tính.",
+        "Thiết lập mã giảm giá, chương trình flash sale, combo hoặc freeship theo chính sách sàn.",
+        "Theo dõi đơn hàng, tỷ lệ hủy, hoàn hàng, đánh giá sao và phản hồi khách.",
+        "Lập báo cáo doanh thu, lượt xem, đơn hàng và sản phẩm bán chạy."
+      ],
+      "skills": [
+        "Vận hành Shopee, TikTok Shop hoặc Lazada",
+        "Excel hoặc Google Sheets",
+        "Viết nội dung sản phẩm",
+        "Chăm sóc khách hàng cơ bản"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học marketing, thương mại điện tử, quản trị kinh doanh, kinh tế số hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có kinh nghiệm bán hàng online, vận hành shop hoặc hiểu nền tảng sàn."
+      ],
+      "day": [
+        "Sáng kiểm tra đơn hàng, tồn kho, tin nhắn, đánh giá và lỗi gian hàng.",
+        "Giữa ngày cập nhật sản phẩm, khuyến mãi, giá bán và xử lý phát sinh với kho hoặc chăm sóc khách hàng.",
+        "Chiều theo dõi doanh thu trong ngày, sản phẩm bán tốt, sản phẩm giảm hiệu quả và lập báo cáo."
+      ],
+      "next": "Muốn lên chuyên viên TMĐT cấp cao cần học phân tích dữ liệu bán hàng, tối ưu chuyển đổi, quảng cáo nội sàn và quản lý lợi nhuận."
+    },
+    {
+      "key": "quan-ly-gian-hang-tmdt",
+      "title": "Quản lý gian hàng TMĐT",
+      "short": "Phụ trách doanh thu, hình ảnh, danh mục sản phẩm, khuyến mãi và hiệu quả vận hành của một hoặc nhiều gian hàng.",
+      "subtitle": "Vai trò quan trọng với thương hiệu, nhà phân phối và nhà bán hàng chuyên nghiệp.",
+      "role": "Quản lý toàn diện gian hàng thương mại điện tử từ sản phẩm, nội dung, khuyến mãi, quảng cáo, tồn kho đến kết quả doanh thu và lợi nhuận.",
+      "responsibilities": [
+        "Đảm bảo gian hàng tăng trưởng doanh thu nhưng vẫn kiểm soát chi phí và lợi nhuận.",
+        "Phối hợp với marketing, thiết kế, kho vận, chăm sóc khách hàng và đối tác sàn.",
+        "Theo dõi sức khỏe gian hàng, chính sách nền tảng và hiệu quả từng nhóm sản phẩm."
+      ],
+      "tasks": [
+        "Lập kế hoạch doanh thu, chiến dịch và lịch khuyến mãi.",
+        "Quản lý danh mục sản phẩm, giá bán, tồn kho và nội dung gian hàng.",
+        "Theo dõi quảng cáo nội sàn, tỷ lệ chuyển đổi và chi phí trên doanh thu.",
+        "Phân tích sản phẩm bán chạy, sản phẩm tồn kho, đánh giá khách hàng và đối thủ."
+      ],
+      "skills": [
+        "Quản lý gian hàng",
+        "Lập kế hoạch bán hàng",
+        "Phân tích dữ liệu",
+        "Tối ưu nội dung và chuyển đổi"
+      ],
+      "degree": [
+        "Đại học marketing, thương mại điện tử, quản trị kinh doanh, kinh tế, truyền thông hoặc ngành liên quan.",
+        "Ưu tiên người từng vận hành sàn, quản lý sản phẩm hoặc có kinh nghiệm bán hàng online."
+      ],
+      "day": [
+        "Sáng kiểm tra doanh thu, đơn hàng, tình trạng sản phẩm, lỗi gian hàng và chỉ số quảng cáo.",
+        "Trong ngày làm việc với nội dung, thiết kế, kho, chăm sóc khách hàng và đối tác sàn để tối ưu hiệu quả.",
+        "Cuối ngày cập nhật báo cáo doanh thu, biên lợi nhuận, tồn kho và kế hoạch cải thiện."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm TMĐT hoặc chuyên viên tăng trưởng sàn nếu mạnh về dữ liệu và tối ưu doanh thu."
+    },
+    {
+      "key": "chuyen-vien-tang-truong-san",
+      "title": "Chuyên viên tăng trưởng sàn",
+      "short": "Tập trung tăng doanh thu, lượt truy cập, tỷ lệ chuyển đổi, hiệu quả quảng cáo và lợi nhuận trên sàn.",
+      "subtitle": "Phù hợp người thích dữ liệu, thử nghiệm, quảng cáo và tăng trưởng nhanh.",
+      "role": "Phân tích dữ liệu và triển khai các hoạt động tăng trưởng để cải thiện doanh thu, hiệu quả quảng cáo, tỷ lệ chuyển đổi và lợi nhuận gian hàng.",
+      "responsibilities": [
+        "Tìm cơ hội tăng trưởng từ dữ liệu sản phẩm, khách hàng, quảng cáo và đối thủ.",
+        "Đề xuất thử nghiệm về giá, nội dung, khuyến mãi, quảng cáo và danh mục sản phẩm.",
+        "Theo dõi hiệu quả theo chỉ số và tối ưu liên tục."
+      ],
+      "tasks": [
+        "Phân tích lượt xem, tỷ lệ bấm, tỷ lệ chuyển đổi và giá trị đơn hàng.",
+        "Tối ưu quảng cáo nội sàn, từ khóa, sản phẩm chủ lực và ngân sách.",
+        "Theo dõi đối thủ, xu hướng ngành hàng và cơ hội chiến dịch.",
+        "Thiết kế thử nghiệm giá bán, combo, voucher, nội dung và trang sản phẩm."
+      ],
+      "skills": [
+        "Phân tích dữ liệu bán hàng",
+        "Tối ưu quảng cáo",
+        "Tư duy thử nghiệm",
+        "Hiểu hành vi mua sắm"
+      ],
+      "degree": [
+        "Đại học marketing, thương mại điện tử, phân tích kinh doanh, quản trị kinh doanh, kinh tế số hoặc ngành liên quan.",
+        "Ưu tiên người có nền tảng quảng cáo số, phân tích dữ liệu hoặc vận hành sàn."
+      ],
+      "day": [
+        "Sáng kiểm tra bảng chỉ số doanh thu, quảng cáo, chuyển đổi và sản phẩm trọng điểm.",
+        "Trong ngày chạy thử nghiệm, điều chỉnh ngân sách, tối ưu từ khóa, giá, voucher và nội dung.",
+        "Cuối ngày tổng hợp kết quả, so sánh với mục tiêu và đề xuất tối ưu tiếp theo."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm TMĐT, quản lý tăng trưởng thương mại điện tử hoặc trưởng phòng TMĐT."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Vận hành sàn thương mại điện tử",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu bán hàng",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Tối ưu chuyển đổi",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Quảng cáo nội sàn",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý lợi nhuận và tồn kho",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Nền tảng và công cụ",
+      "items": [
+        {
+          "text": "Shopee Seller Centre",
+          "url": ""
+        },
+        {
+          "text": "TikTok Shop Seller Center",
+          "url": ""
+        },
+        {
+          "text": "Lazada Seller Center",
+          "url": ""
+        },
+        {
+          "text": "Google Analytics",
+          "url": ""
+        },
+        {
+          "text": "Excel / Google Sheets",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ thương mại điện tử",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quảng cáo sàn",
+          "url": ""
+        },
+        {
+          "text": "Google Analytics",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ marketing số",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Livestream bán hàng",
+          "url": ""
+        },
+        {
+          "text": "Sản xuất nội dung ngắn",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Quản lý kho vận thương mại điện tử",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết mô tả sản phẩm",
+      "Cao",
+      "AI có thể hỗ trợ tạo tiêu đề, mô tả, gợi ý từ khóa, kịch bản livestream và nội dung quảng cáo rất nhanh."
+    ],
+    [
+      "Tạo hình ảnh và nội dung bán hàng",
+      "Cao",
+      "AI hỗ trợ dựng ảnh sản phẩm, nội dung ngắn, ý tưởng khuyến mãi và biến thể quảng cáo, nhưng vẫn cần người kiểm tra thương hiệu và tính đúng sự thật."
+    ],
+    [
+      "Phân tích dữ liệu gian hàng",
+      "Trung bình – cao",
+      "AI có thể phát hiện xu hướng, sản phẩm tăng giảm, bất thường về đơn hàng hoặc quảng cáo, nhưng quyết định tối ưu vẫn cần người hiểu ngành hàng."
+    ],
+    [
+      "Quản lý chiến lược tăng trưởng và lợi nhuận",
+      "Thấp – trung bình",
+      "AI hỗ trợ ra gợi ý, nhưng việc cân bằng doanh thu, lợi nhuận, tồn kho, thương hiệu, ngân sách và cạnh tranh vẫn cần con người chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng AI để tăng tốc viết nội dung sản phẩm, kịch bản livestream, ý tưởng quảng cáo và phân tích dữ liệu, không chỉ làm thủ công.",
+      "Nâng cấp từ vận hành đơn hàng sang quản lý doanh thu, lợi nhuận, chi phí quảng cáo, tồn kho và trải nghiệm khách hàng.",
+      "Hiểu rõ dữ liệu sàn, hành vi mua hàng, tỷ lệ chuyển đổi và hiệu quả từng nhóm sản phẩm.",
+      "Biết phối hợp nội dung ngắn, livestream, quảng cáo nội sàn và chăm sóc khách hàng để tăng trưởng bền vững.",
+      "Theo sát chính sách sàn, quy định thuế, hàng hóa, bảo vệ người tiêu dùng và xu hướng quản lý nền tảng."
+    ]
+  },
+  "forecast": [
+    [
+      "Cạnh tranh trên sàn ngày càng khốc liệt",
+      "Shopee và TikTok Shop tiếp tục giữ vai trò lớn, khiến nhà bán hàng phải chuyên nghiệp hóa vận hành, nội dung, quảng cáo và quản lý lợi nhuận."
+    ],
+    [
+      "Mô hình bán hàng bằng nội dung tăng mạnh",
+      "Video ngắn, livestream, nhà sáng tạo nội dung và tiếp thị liên kết ngày càng ảnh hưởng trực tiếp đến doanh số thương mại điện tử."
+    ],
+    [
+      "Nhà bán nhỏ lẻ yếu vận hành sẽ khó tồn tại",
+      "Chi phí quảng cáo, phí sàn, yêu cầu dịch vụ và cạnh tranh giá khiến người bán cần kiểm soát dữ liệu, tồn kho, lợi nhuận và trải nghiệm khách hàng tốt hơn."
+    ],
+    [
+      "Thương mại điện tử gắn chặt với kho vận và dữ liệu",
+      "Tốc độ giao hàng, tỷ lệ hoàn hủy, tồn kho, đánh giá khách hàng và báo cáo dữ liệu sẽ quyết định năng lực cạnh tranh của gian hàng."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Digital Marketing (Tiếp thị số)",
+      "url": "/nghe-nghiep/digital-marketing",
+      "desc": "Phù hợp người muốn mở rộng sang quảng cáo số, nội dung, dữ liệu khách hàng và tăng trưởng đa kênh."
+    },
+    {
+      "title": "Logistics",
+      "url": "/nghe-nghiep/logistics",
+      "desc": "Gần với thương mại điện tử ở phần kho vận, giao hàng, tồn kho, hoàn hàng và trải nghiệm sau mua."
+    },
+    {
+      "title": "Kinh doanh online",
+      "url": "/nghe-nghiep/kinh-doanh-online",
+      "desc": "Phù hợp người muốn tự vận hành shop, xây thương hiệu riêng hoặc bán hàng đa nền tảng."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Trung tâm thương mại điện tử, bán lẻ, nhãn hàng, kho vận, công ty công nghệ, quảng cáo và nhà bán hàng lớn sau sáp nhập với Bình Dương, Bà Rịa – Vũng Tàu."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều doanh nghiệp bán lẻ, thương hiệu, đại lý phân phối, công ty công nghệ, truyền thông và đội vận hành sàn."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có nhu cầu tăng trong thương mại điện tử, du lịch, dịch vụ, bán lẻ địa phương, nội dung số và vận hành từ xa."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Lợi thế từ công nghiệp, kho vận, sản xuất, phân phối hàng hóa và kết nối vùng sau sáp nhập với Bình Phước."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Có tiềm năng nhờ cảng biển, logistics, thương mại, công nghiệp và vùng tiêu dùng mở rộng sau sáp nhập với Hải Dương."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Trung tâm vùng Tây Nam Bộ sau sáp nhập với Sóc Trăng, Hậu Giang; phù hợp thương mại nông sản, đặc sản, bán lẻ và logistics vùng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng rõ vào các ngày đôi, mùa sale, chiến dịch lớn, thời điểm chạy quảng cáo mạnh hoặc khi gian hàng bị lỗi chính sách.",
+        "Doanh thu, tỷ lệ chuyển đổi, chi phí quảng cáo, tồn kho và đánh giá khách hàng thường được theo dõi hằng ngày.",
+        "Thay đổi thuật toán, phí sàn, chính sách khuyến mãi hoặc đối thủ giảm giá có thể làm kết quả biến động nhanh."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Công việc văn phòng thường linh hoạt hơn bán lẻ truyền thống, nhưng mùa chiến dịch có thể phải theo dõi ngoài giờ.",
+        "Livestream, xử lý khủng hoảng đánh giá, lỗi đơn hàng hoặc ngày sale lớn có thể kéo dài sang buổi tối và cuối tuần.",
+        "Khi lên quản lý, thời gian chủ động hơn nhưng trách nhiệm doanh thu và lợi nhuận cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính nhiều dễ gây mỏi mắt, đau cổ, đau lưng và căng thẳng vì theo dõi chỉ số liên tục.",
+        "Áp lực doanh thu và phản hồi khách hàng có thể gây stress nếu không có quy trình rõ ràng.",
+        "Cần quản lý thời gian, nghỉ mắt, phân quyền và thiết lập cảnh báo dữ liệu hợp lý."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Bán nhiều chưa chắc có lời nếu không kiểm soát phí sàn, khuyến mãi, quảng cáo, hoàn hàng và tồn kho.",
+        "Người chỉ biết đăng sản phẩm sẽ dễ bị thay thế; người hiểu dữ liệu, nội dung, vận hành và lợi nhuận sẽ đi xa hơn.",
+        "Thương mại điện tử không chỉ là marketing, mà là giao điểm của kinh doanh, vận hành, kho vận, dữ liệu và chăm sóc khách hàng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung doanh thu mà không tính lợi nhuận sau phí sàn, quảng cáo, khuyến mãi, vận chuyển và hoàn hàng.",
+    "Đăng sản phẩm sơ sài, hình ảnh yếu, tiêu đề không tối ưu và mô tả không giải quyết được lý do mua hàng.",
+    "Không theo dõi tồn kho, dẫn đến cháy hàng, hủy đơn, giao chậm hoặc tụt điểm gian hàng.",
+    "Phụ thuộc hoàn toàn vào giảm giá mà không xây nội dung, đánh giá, thương hiệu và trải nghiệm khách hàng.",
+    "Không cập nhật chính sách sàn, quy định thuế, hàng cấm, tiêu chuẩn nội dung và bảo vệ người tiêu dùng.",
+    "Không biết đọc dữ liệu nên không phát hiện sản phẩm nào đang lỗ, quảng cáo nào kém hiệu quả hoặc kênh nào đang tăng trưởng."
+  ],
+  "faq": [
+    [
+      "Nghề thương mại điện tử có dễ xin việc không?",
+      "Có. Nhu cầu tuyển dụng ổn định ở nhãn hàng, nhà phân phối, công ty bán lẻ, doanh nghiệp sản xuất, nhà bán hàng lớn, công ty dịch vụ vận hành sàn và các đội kinh doanh online. Tuy nhiên, vị trí tốt yêu cầu kinh nghiệm vận hành thật, dữ liệu, quảng cáo, nội dung và hiểu lợi nhuận."
+    ],
+    [
+      "Thương mại điện tử khác Digital Marketing như thế nào?",
+      "Digital Marketing tập trung vào thu hút khách hàng qua quảng cáo, nội dung, mạng xã hội, tìm kiếm và dữ liệu. Thương mại điện tử tập trung vào bán hàng trực tiếp trên sàn, website hoặc kênh xã hội, bao gồm sản phẩm, giá, tồn kho, đơn hàng, chuyển đổi, đánh giá và lợi nhuận."
+    ],
+    [
+      "Người mới nên bắt đầu từ nền tảng nào?",
+      "Nên bắt đầu từ Shopee hoặc TikTok Shop vì đây là hai kênh có nhu cầu nhân sự và hoạt động bán hàng rất lớn. Sau đó có thể mở rộng sang Lazada, website riêng, tiếp thị liên kết, livestream và bán hàng đa kênh."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm TMĐT?",
+      "Thông thường mất khoảng 3–5 năm nếu có kinh nghiệm vận hành gian hàng, quản lý chiến dịch, đọc dữ liệu, tối ưu quảng cáo, phối hợp kho vận và dẫn dắt nhân sự junior."
+    ],
+    [
+      "AI có làm nghề thương mại điện tử mất việc không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các việc lặp lại như viết mô tả, tạo nội dung mẫu, phân tích dữ liệu cơ bản và chăm sóc khách hàng đơn giản. Nhưng chiến lược tăng trưởng, quản lý lợi nhuận, lựa chọn sản phẩm, xử lý khủng hoảng và phối hợp vận hành vẫn cần con người."
+    ],
+    [
+      "Có cần giỏi tiếng Anh không?",
+      "Không bắt buộc ở vị trí cơ bản, nhưng tiếng Anh là lợi thế khi làm với nền tảng quốc tế, công ty FDI, tài liệu quảng cáo, công cụ phân tích và báo cáo khu vực."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về kinh doanh, marketing, thương mại điện tử, phân tích dữ liệu và kinh tế số.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về thương mại điện tử, quản trị kinh doanh, marketing và kinh tế số.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Thương mại",
+      "strength": "Phù hợp người muốn theo thương mại điện tử, bán lẻ, kinh doanh online và quản trị kênh phân phối.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghệ Thông tin – ĐHQG TP.HCM",
+      "strength": "Phù hợp người muốn kết hợp thương mại điện tử với công nghệ, dữ liệu, sản phẩm số và hệ thống bán hàng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Có môi trường phù hợp với marketing số, thương mại điện tử, kinh doanh số và kỹ năng công nghệ.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Thương mại điện tử là nghề có tốc độ phát triển nhanh, nhu cầu nhân sự cao và cơ hội thu nhập tốt trong nền kinh tế số. Tuy nhiên, cạnh tranh ngày càng khốc liệt khiến người làm nghề không thể chỉ biết đăng sản phẩm hoặc xử lý đơn hàng. Để đi xa, cần nâng cấp lên tư duy kinh doanh đa kênh, dữ liệu, nội dung bán hàng, quảng cáo, kho vận, chăm sóc khách hàng, quản lý lợi nhuận và ứng dụng AI một cách thực tế."
+}

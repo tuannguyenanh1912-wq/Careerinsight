@@ -1,0 +1,685 @@
+{
+  "context": {
+    "field": "Y tế – Dược – Chăm sóc sức khỏe",
+    "fieldUrl": "/linh-vuc/y-te-duoc-cham-soc-suc-khoe",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Kỹ thuật xét nghiệm",
+  "lead": "Kỹ thuật xét nghiệm là nghề phù hợp với người cẩn thận, kỷ luật, thích khoa học y học, có khả năng làm việc chính xác với mẫu bệnh phẩm, thiết bị phân tích và quy trình kiểm soát chất lượng. Đây là nghề giữ vai trò quan trọng trong chẩn đoán, theo dõi điều trị, sàng lọc bệnh, kiểm soát dịch và quản lý sức khỏe cộng đồng. Nhu cầu nghề ổn định tại bệnh viện, phòng khám, trung tâm xét nghiệm, cơ sở y tế dự phòng và doanh nghiệp thiết bị – sinh phẩm xét nghiệm. Để đi xa, người làm xét nghiệm cần vượt khỏi thao tác kỹ thuật đơn thuần, nâng cấp năng lực kiểm soát chất lượng, an toàn sinh học, quản lý phòng xét nghiệm, công nghệ tự động hóa, dữ liệu xét nghiệm và chuẩn chất lượng như ISO 15189.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Thích khoa học y học",
+        "ci-good"
+      ],
+      [
+        "Làm việc theo quy trình",
+        "ci-good"
+      ],
+      [
+        "Có ca trực và áp lực mẫu",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ẩu hoặc sợ bệnh phẩm",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Cao"
+      ],
+      [
+        "Logic khoa học",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình"
+      ],
+      [
+        "Kỷ luật quy trình",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Tuân thủ nghiêm quy trình lấy mẫu, nhận mẫu, xử lý mẫu, vận hành máy và trả kết quả.",
+      "Cẩn thận với từng mã bệnh nhân, ống mẫu, thông số máy, khoảng tham chiếu và kết quả bất thường.",
+      "Hiểu kiểm soát chất lượng nội bộ, ngoại kiểm, an toàn sinh học và phòng ngừa lây nhiễm.",
+      "Chủ động cập nhật kỹ thuật xét nghiệm mới, tự động hóa, phần mềm quản lý phòng xét nghiệm và chuẩn ISO 15189."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Kỹ thuật xét nghiệm"
+    ],
+    [
+      "Tên quốc tế",
+      "Medical Laboratory Technology / Medical Laboratory Science"
+    ],
+    [
+      "Lĩnh vực",
+      "Y tế – dược – chăm sóc sức khỏe"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật y học, phòng xét nghiệm, dữ liệu sinh học, kiểm soát chất lượng"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–42"
+    ],
+    [
+      "Môi trường",
+      "Bệnh viện, phòng khám, trung tâm xét nghiệm, labo, y tế dự phòng, doanh nghiệp thiết bị – sinh phẩm"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Bác sĩ lâm sàng, điều dưỡng, khoa khám bệnh, khoa cấp cứu, kiểm soát nhiễm khuẩn, quản lý chất lượng bệnh viện, nhà cung cấp thiết bị – hóa chất, y tế công cộng"
+    ]
+  ],
+  "path": [
+    {
+      "key": "ky-thuat-vien-xet-nghiem",
+      "title": "Kỹ thuật viên xét nghiệm",
+      "income": "8–14 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, thực hiện tiếp nhận mẫu, xử lý mẫu, vận hành xét nghiệm cơ bản và nhập kết quả theo phân công tại phòng xét nghiệm.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học sự chính xác, an toàn sinh học, nhận diện mẫu, quy trình vận hành máy và cách xử lý kết quả bất thường thay vì chỉ làm thao tác lặp lại.",
+      "tasks": [
+        "Tiếp nhận, kiểm tra và phân loại mẫu bệnh phẩm",
+        "Thực hiện xét nghiệm cơ bản theo quy trình",
+        "Vận hành, vệ sinh và bảo quản thiết bị xét nghiệm",
+        "Nhập kết quả, lưu hồ sơ và báo cáo bất thường cho người phụ trách"
+      ],
+      "skills": [
+        "Lấy mẫu và xử lý mẫu",
+        "An toàn sinh học",
+        "Vận hành thiết bị xét nghiệm",
+        "Cẩn thận với mã bệnh nhân và kết quả"
+      ],
+      "next": [
+        "Nắm chắc quy trình trước xét nghiệm, trong xét nghiệm và sau xét nghiệm",
+        "Hiểu kiểm soát chất lượng nội bộ ở mức cơ bản",
+        "Đọc được kết quả bất thường và biết khi nào cần báo cáo",
+        "Sử dụng thành thạo phần mềm quản lý phòng xét nghiệm nếu đơn vị có áp dụng"
+      ],
+      "fdi": {
+        "salary": "10–18 triệu/tháng",
+        "english": "Đọc hiểu hướng dẫn sử dụng máy, hóa chất, quy trình kỹ thuật và thuật ngữ xét nghiệm cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Tuân thủ quy trình, vận hành máy tự động, nhập liệu chính xác, hiểu an toàn sinh học và kiểm soát chất lượng.",
+        "discipline": "Yêu cầu cao về đúng quy trình, bảo mật thông tin người bệnh, kiểm soát nhiễm khuẩn và lưu vết thao tác."
+      }
+    },
+    {
+      "key": "ky-thuat-vien-cap-cao",
+      "title": "Kỹ thuật viên cấp cao",
+      "income": "14–24 triệu/tháng",
+      "desc": "Vị trí có kinh nghiệm, xử lý được nhiều nhóm xét nghiệm hơn, hỗ trợ đào tạo nhân sự mới, theo dõi chất lượng xét nghiệm và xử lý sự cố kỹ thuật cơ bản.",
+      "insight": "Đây là bước chuyển từ người thao tác sang người kiểm soát quy trình. Kỹ thuật viên cấp cao cần hiểu chất lượng kết quả, sai số, ngoại kiểm, bảo trì thiết bị và phối hợp với lâm sàng.",
+      "tasks": [
+        "Thực hiện các xét nghiệm chuyên sâu hơn theo chuyên môn",
+        "Kiểm tra chất lượng mẫu, hóa chất, thiết bị và kết quả",
+        "Hỗ trợ xử lý sự cố máy hoặc sai lệch kết quả",
+        "Hướng dẫn kỹ thuật viên mới và hỗ trợ ca trực phức tạp"
+      ],
+      "skills": [
+        "Kiểm soát chất lượng xét nghiệm",
+        "Xử lý sự cố thiết bị",
+        "Hiểu sinh hóa, huyết học hoặc chuyên ngành phụ trách",
+        "Đào tạo và kèm cặp nhân sự mới"
+      ],
+      "next": [
+        "Nắm vững kiểm soát chất lượng nội bộ và ngoại kiểm",
+        "Biết phân tích nguyên nhân sai lệch kết quả",
+        "Có khả năng chuẩn hóa quy trình thao tác",
+        "Rèn kỹ năng điều phối ca làm và hỗ trợ nhóm"
+      ],
+      "fdi": {
+        "salary": "18–30 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, hướng dẫn bảo trì, quy trình chất lượng và trao đổi cơ bản với hãng thiết bị.",
+        "skills": "Vận hành máy tự động, kiểm soát chất lượng, xử lý lỗi kỹ thuật, sử dụng phần mềm phòng xét nghiệm.",
+        "discipline": "Áp lực cao hơn về độ chính xác, truy xuất nguồn gốc mẫu, báo cáo sự cố và tuân thủ tiêu chuẩn chất lượng."
+      }
+    },
+    {
+      "key": "truong-nhom-xet-nghiem",
+      "title": "Trưởng nhóm xét nghiệm",
+      "income": "22–35 triệu/tháng",
+      "desc": "Quản lý một nhóm hoặc một mảng xét nghiệm như sinh hóa, huyết học, miễn dịch, vi sinh, lấy mẫu hoặc ca trực; chịu trách nhiệm phân công, chất lượng và tiến độ trả kết quả.",
+      "insight": "Trưởng nhóm xét nghiệm cần kết hợp chuyên môn kỹ thuật với quản lý con người. Điểm khác biệt không còn là làm nhanh, mà là giúp cả nhóm làm đúng, ổn định, an toàn và ít sai sót.",
+      "tasks": [
+        "Phân công nhân sự theo ca và theo khu vực xét nghiệm",
+        "Theo dõi chất lượng kết quả, nội kiểm, ngoại kiểm và sự cố",
+        "Kiểm tra tồn kho hóa chất, vật tư và tình trạng thiết bị",
+        "Phối hợp với bác sĩ, điều dưỡng, quản lý chất lượng và các khoa lâm sàng"
+      ],
+      "skills": [
+        "Quản lý nhóm nhỏ",
+        "Kiểm soát chất lượng",
+        "Tổ chức ca trực",
+        "Giao tiếp với lâm sàng và các bộ phận"
+      ],
+      "next": [
+        "Hiểu hệ thống quản lý chất lượng phòng xét nghiệm",
+        "Biết xây dựng và cập nhật quy trình chuẩn",
+        "Có năng lực quản lý nhân sự, vật tư, thiết bị và báo cáo",
+        "Rèn kỹ năng xử lý khiếu nại, kết quả bất thường và sự cố an toàn"
+      ],
+      "fdi": {
+        "salary": "30–50 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên ngành ở mức đọc hiểu quy trình, tiêu chuẩn, tài liệu máy và trao đổi với hãng thiết bị.",
+        "skills": "Quản lý chất lượng, đánh giá rủi ro, vận hành hệ thống tự động, quản lý ca trực và đào tạo nhân sự.",
+        "discipline": "Yêu cầu cao về giám sát quy trình, kiểm tra hồ sơ, truy xuất dữ liệu và cải tiến liên tục."
+      }
+    },
+    {
+      "key": "truong-khoa-xet-nghiem",
+      "title": "Trưởng khoa xét nghiệm",
+      "income": "35–70 triệu/tháng",
+      "desc": "Người quản lý khoa hoặc phòng xét nghiệm, chịu trách nhiệm về chất lượng chuyên môn, nhân sự, thiết bị, hóa chất, an toàn sinh học, phối hợp lâm sàng và hoạt động cải tiến chất lượng.",
+      "insight": "Trưởng khoa xét nghiệm không chỉ quản lý kỹ thuật mà còn quản lý hệ thống. Vai trò này cần hiểu chất lượng, tài chính vận hành, nhân sự, pháp lý, an toàn, dữ liệu và nhu cầu của bác sĩ lâm sàng.",
+      "tasks": [
+        "Quản lý nhân sự, ca trực và phân khu chuyên môn",
+        "Kiểm soát chất lượng xét nghiệm và an toàn sinh học",
+        "Phối hợp với ban giám đốc, bác sĩ lâm sàng, kiểm soát nhiễm khuẩn và quản lý chất lượng",
+        "Quản lý thiết bị, hóa chất, vật tư, chi phí và chỉ số vận hành phòng xét nghiệm"
+      ],
+      "skills": [
+        "Quản lý khoa xét nghiệm",
+        "Hệ thống quản lý chất lượng",
+        "Quản lý thiết bị và vật tư",
+        "Lãnh đạo chuyên môn"
+      ],
+      "next": [
+        "Nắm vững tiêu chuẩn ISO 15189 và quản lý rủi ro phòng xét nghiệm",
+        "Biết xây dựng chiến lược phát triển dịch vụ xét nghiệm",
+        "Có năng lực quản lý ngân sách, nhân sự và hiệu suất vận hành",
+        "Phát triển tư duy quản trị cấp bệnh viện hoặc hệ thống phòng xét nghiệm"
+      ],
+      "fdi": {
+        "salary": "50–100 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để đọc tiêu chuẩn, báo cáo chất lượng, làm việc với hãng thiết bị và hệ thống y tế quốc tế.",
+        "skills": "Quản lý chất lượng theo ISO 15189, quản trị rủi ro, quản lý dữ liệu, tự động hóa phòng xét nghiệm, lãnh đạo đội ngũ.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm lớn về độ tin cậy kết quả, an toàn người bệnh và hiệu quả vận hành."
+      }
+    },
+    {
+      "key": "giam-doc-ky-thuat-xet-nghiem",
+      "title": "Giám đốc kỹ thuật xét nghiệm",
+      "income": "60–150+ triệu/tháng",
+      "desc": "Cấp quản lý kỹ thuật cao, thường xuất hiện ở hệ thống bệnh viện, chuỗi phòng xét nghiệm, trung tâm xét nghiệm lớn hoặc doanh nghiệp dịch vụ xét nghiệm; chịu trách nhiệm chiến lược kỹ thuật, chất lượng, tiêu chuẩn hóa, công nghệ và hiệu quả toàn hệ thống.",
+      "insight": "Ở cấp giám đốc kỹ thuật xét nghiệm, năng lực thao tác chỉ là nền tảng. Điều quan trọng hơn là xây dựng hệ thống xét nghiệm an toàn, chính xác, chuẩn hóa, có khả năng mở rộng và đáp ứng yêu cầu chuyên môn – pháp lý – kinh doanh.",
+      "tasks": [
+        "Xây dựng chiến lược kỹ thuật và danh mục xét nghiệm",
+        "Chuẩn hóa quy trình, chất lượng và hệ thống dữ liệu xét nghiệm",
+        "Đánh giá, lựa chọn và triển khai công nghệ, thiết bị, hóa chất mới",
+        "Quản lý rủi ro, đào tạo chuyên môn và phối hợp cấp điều hành"
+      ],
+      "skills": [
+        "Chiến lược kỹ thuật xét nghiệm",
+        "Quản trị chất lượng toàn hệ thống",
+        "Tự động hóa và dữ liệu xét nghiệm",
+        "Lãnh đạo cấp cao"
+      ],
+      "next": [
+        "Mở rộng sang quản lý hệ thống y tế hoặc chuỗi phòng xét nghiệm",
+        "Tham gia hội đồng chuyên môn, kiểm định chất lượng hoặc tư vấn kỹ thuật",
+        "Phát triển năng lực quản trị dịch vụ y tế và đổi mới công nghệ",
+        "Kết nối xét nghiệm với y tế công cộng, quản lý bệnh và chăm sóc sức khỏe dự phòng"
+      ],
+      "fdi": {
+        "salary": "100–250+ triệu/tháng tùy quy mô hệ thống",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với đối tác quốc tế, hãng thiết bị, tiêu chuẩn chất lượng và báo cáo cấp điều hành.",
+        "skills": "Quản trị chất lượng, tự động hóa phòng xét nghiệm, quản lý dữ liệu, đánh giá công nghệ, quản trị rủi ro và lãnh đạo hệ thống.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, chuẩn hóa, khả năng chịu trách nhiệm chuyên môn và quản trị rủi ro toàn hệ thống."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-thuat-vien-xet-nghiem",
+      "title": "Kỹ thuật viên xét nghiệm",
+      "short": "Tiếp nhận mẫu, xử lý mẫu, thực hiện xét nghiệm và trả kết quả theo quy trình.",
+      "subtitle": "Vị trí nền tảng trong bệnh viện, phòng khám, trung tâm xét nghiệm và y tế dự phòng.",
+      "role": "Thực hiện các bước kỹ thuật xét nghiệm từ tiếp nhận mẫu đến vận hành thiết bị, kiểm tra kết quả và lưu hồ sơ theo quy định.",
+      "responsibilities": [
+        "Đảm bảo mẫu bệnh phẩm đúng người, đúng mã, đúng loại ống và đúng điều kiện bảo quản.",
+        "Thực hiện xét nghiệm đúng quy trình và đảm bảo an toàn sinh học.",
+        "Phối hợp với bác sĩ, điều dưỡng và bộ phận trả kết quả khi có bất thường."
+      ],
+      "tasks": [
+        "Nhận, kiểm tra và phân loại mẫu bệnh phẩm.",
+        "Chuẩn bị hóa chất, vật tư và thiết bị trước ca làm.",
+        "Thực hiện xét nghiệm theo phân công.",
+        "Nhập kết quả, lưu hồ sơ và báo cáo sự cố nếu có."
+      ],
+      "skills": [
+        "Lấy mẫu và xử lý mẫu",
+        "Vận hành thiết bị",
+        "An toàn sinh học",
+        "Cẩn thận và bảo mật thông tin"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học kỹ thuật xét nghiệm y học, kỹ thuật y học hoặc ngành phù hợp theo quy định tuyển dụng của cơ sở y tế.",
+        "Một số vị trí yêu cầu chứng chỉ hành nghề hoặc giấy phép hành nghề phù hợp với phạm vi công việc."
+      ],
+      "day": [
+        "Đầu ca kiểm tra máy, hóa chất, vật tư, nội kiểm và danh sách mẫu.",
+        "Trong ca tiếp nhận mẫu, chạy xét nghiệm, theo dõi máy và xử lý kết quả bất thường.",
+        "Cuối ca bàn giao mẫu tồn, sự cố, kết quả cần xác minh và tình trạng thiết bị."
+      ],
+      "next": "Muốn lên kỹ thuật viên cấp cao cần làm chắc quy trình, hiểu kiểm soát chất lượng, xử lý sự cố cơ bản và thành thạo nhiều nhóm xét nghiệm hơn."
+    },
+    {
+      "key": "ky-thuat-vien-sinh-hoa",
+      "title": "Kỹ thuật viên sinh hóa",
+      "short": "Thực hiện xét nghiệm sinh hóa máu, nước tiểu và các chỉ số chuyển hóa phục vụ chẩn đoán, theo dõi điều trị.",
+      "subtitle": "Phù hợp người thích số liệu, thiết bị tự động và kiểm soát chất lượng kết quả.",
+      "role": "Vận hành hệ thống xét nghiệm sinh hóa, kiểm soát chất lượng, xử lý mẫu và theo dõi kết quả liên quan đến chức năng gan, thận, đường huyết, mỡ máu, điện giải và nhiều chỉ số khác.",
+      "responsibilities": [
+        "Đảm bảo kết quả sinh hóa chính xác, ổn định và trả đúng thời gian.",
+        "Theo dõi nội kiểm, ngoại kiểm, hóa chất, hiệu chuẩn và tình trạng máy.",
+        "Nhận diện kết quả bất thường, kết quả nguy cấp hoặc mẫu không đạt yêu cầu."
+      ],
+      "tasks": [
+        "Chuẩn bị mẫu huyết thanh, huyết tương hoặc nước tiểu.",
+        "Vận hành máy sinh hóa tự động.",
+        "Thực hiện nội kiểm, hiệu chuẩn và kiểm tra hóa chất.",
+        "Rà soát kết quả bất thường trước khi chuyển xác nhận."
+      ],
+      "skills": [
+        "Sinh hóa lâm sàng",
+        "Kiểm soát chất lượng",
+        "Vận hành máy tự động",
+        "Đọc kết quả bất thường"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học kỹ thuật xét nghiệm y học.",
+        "Ưu tiên người có kinh nghiệm vận hành hệ thống sinh hóa tự động và kiểm soát chất lượng."
+      ],
+      "day": [
+        "Sáng kiểm tra máy, hóa chất, mẫu nội kiểm và hiệu chuẩn nếu cần.",
+        "Trong ngày chạy mẫu, theo dõi cảnh báo máy, kiểm tra kết quả và xử lý mẫu lỗi.",
+        "Cuối ca kiểm tra tồn hóa chất, vệ sinh máy và bàn giao tình trạng thiết bị."
+      ],
+      "next": "Có thể phát triển thành kỹ thuật viên cấp cao, trưởng nhóm sinh hóa, quản lý chất lượng xét nghiệm hoặc chuyên viên ứng dụng thiết bị."
+    },
+    {
+      "key": "ky-thuat-vien-huyet-hoc",
+      "title": "Kỹ thuật viên huyết học",
+      "short": "Thực hiện xét nghiệm công thức máu, đông máu, nhóm máu và các xét nghiệm huyết học liên quan.",
+      "subtitle": "Quan trọng trong cấp cứu, phẫu thuật, truyền máu, theo dõi điều trị và bệnh lý máu.",
+      "role": "Vận hành thiết bị huyết học, kiểm tra mẫu máu, đọc cảnh báo bất thường, hỗ trợ xét nghiệm đông máu, nhóm máu và các kỹ thuật liên quan.",
+      "responsibilities": [
+        "Đảm bảo kết quả huyết học chính xác, đặc biệt với kết quả nguy cấp hoặc mẫu cấp cứu.",
+        "Phát hiện mẫu đông, tan máu, thiếu thể tích hoặc không đạt yêu cầu.",
+        "Phối hợp với bác sĩ khi có kết quả bất thường cần xác minh."
+      ],
+      "tasks": [
+        "Kiểm tra mẫu máu và thông tin bệnh nhân.",
+        "Vận hành máy huyết học và máy đông máu.",
+        "Theo dõi nội kiểm, hóa chất và cảnh báo thiết bị.",
+        "Hỗ trợ soi lam, kiểm tra bất thường hoặc chuyển mẫu cần xác nhận chuyên sâu."
+      ],
+      "skills": [
+        "Huyết học cơ bản",
+        "Đông máu",
+        "Nhận diện mẫu không đạt",
+        "Kiểm soát kết quả nguy cấp"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học kỹ thuật xét nghiệm y học.",
+        "Ưu tiên người có kinh nghiệm huyết học, đông máu, truyền máu hoặc phòng xét nghiệm bệnh viện."
+      ],
+      "day": [
+        "Đầu ca kiểm tra máy, thuốc thử, nội kiểm và mẫu cấp cứu.",
+        "Trong ca chạy mẫu, kiểm tra cảnh báo, xử lý kết quả bất thường và phối hợp với lâm sàng.",
+        "Cuối ca lưu hồ sơ, vệ sinh thiết bị và bàn giao mẫu cần theo dõi."
+      ],
+      "next": "Có thể phát triển thành kỹ thuật viên cấp cao, trưởng nhóm huyết học, phụ trách chất lượng hoặc chuyên sâu truyền máu."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Xử lý mẫu bệnh phẩm",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "An toàn sinh học",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm soát chất lượng xét nghiệm",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Vận hành thiết bị xét nghiệm",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý dữ liệu xét nghiệm",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Thiết bị và hệ thống",
+      "items": [
+        {
+          "text": "Máy sinh hóa tự động",
+          "url": ""
+        },
+        {
+          "text": "Máy huyết học tự động",
+          "url": ""
+        },
+        {
+          "text": "Máy đông máu",
+          "url": ""
+        },
+        {
+          "text": "Kính hiển vi",
+          "url": ""
+        },
+        {
+          "text": "Máy ly tâm",
+          "url": ""
+        },
+        {
+          "text": "Tủ an toàn sinh học",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Phần mềm và chuẩn chất lượng",
+      "items": [
+        {
+          "text": "Phần mềm quản lý phòng xét nghiệm (LIS)",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống thông tin bệnh viện (HIS)",
+          "url": ""
+        },
+        {
+          "text": "ISO 15189",
+          "url": ""
+        },
+        {
+          "text": "Nội kiểm",
+          "url": ""
+        },
+        {
+          "text": "Ngoại kiểm",
+          "url": ""
+        },
+        {
+          "text": "Quy trình thao tác chuẩn",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành xét nghiệm",
+          "url": ""
+        },
+        {
+          "text": "Quản lý chất lượng bệnh viện",
+          "url": ""
+        },
+        {
+          "text": "An toàn sinh học",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu y tế",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Nhập liệu và trả kết quả lặp lại",
+      "Cao",
+      "Phần mềm quản lý phòng xét nghiệm, hệ thống thông tin bệnh viện và tự động hóa có thể giảm nhiều thao tác nhập liệu thủ công."
+    ],
+    [
+      "Vận hành máy xét nghiệm tự động",
+      "Trung bình – cao",
+      "Máy tự động ngày càng xử lý mẫu nhanh hơn, nhưng kỹ thuật viên vẫn cần kiểm soát mẫu, nội kiểm, cảnh báo máy và kết quả bất thường."
+    ],
+    [
+      "Đọc cảnh báo và phát hiện bất thường",
+      "Trung bình",
+      "AI có thể hỗ trợ nhận diện mẫu lỗi, kết quả bất thường và xu hướng sai lệch, nhưng vẫn cần người có chuyên môn xác minh."
+    ],
+    [
+      "Quản lý chất lượng và ra quyết định chuyên môn",
+      "Thấp – trung bình",
+      "AI hỗ trợ phân tích dữ liệu, nhưng quản lý rủi ro, trách nhiệm chất lượng, an toàn người bệnh và quyết định chuyên môn vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học sử dụng phần mềm quản lý phòng xét nghiệm, hệ thống thông tin bệnh viện và thiết bị tự động thay vì chỉ thao tác thủ công.",
+      "Hiểu kiểm soát chất lượng, nội kiểm, ngoại kiểm, sai số và truy xuất nguồn gốc mẫu.",
+      "Biết đọc dữ liệu xét nghiệm, phát hiện xu hướng bất thường và báo cáo rủi ro.",
+      "Cập nhật tiêu chuẩn ISO 15189, an toàn sinh học và quy trình chất lượng.",
+      "Phát triển kỹ năng phối hợp với bác sĩ lâm sàng, quản lý chất lượng và y tế công cộng."
+    ]
+  },
+  "forecast": [
+    [
+      "Phòng xét nghiệm ngày càng tự động hóa",
+      "Các bệnh viện và trung tâm xét nghiệm lớn sẽ tiếp tục đầu tư máy tự động, phần mềm quản lý phòng xét nghiệm và hệ thống kết nối dữ liệu."
+    ],
+    [
+      "Kỹ thuật viên chỉ thao tác lặp lại sẽ giảm lợi thế",
+      "Những việc như nhập liệu, chạy mẫu đơn giản và báo cáo mẫu có thể được phần mềm và máy móc hỗ trợ mạnh hơn."
+    ],
+    [
+      "Năng lực chất lượng và an toàn sinh học tăng giá trị",
+      "Người hiểu kiểm soát chất lượng, ISO 15189, nội kiểm, ngoại kiểm, an toàn sinh học và quản lý dữ liệu sẽ có lợi thế rõ rệt."
+    ],
+    [
+      "Xét nghiệm gắn chặt hơn với y tế dự phòng",
+      "Nhu cầu sàng lọc, theo dõi bệnh mạn tính, xét nghiệm tại tuyến cơ sở và dữ liệu sức khỏe cộng đồng sẽ mở rộng vai trò của nghề."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Y tế công cộng",
+      "url": "/nghe-nghiep/y-te-cong-cong",
+      "desc": "Phù hợp người muốn chuyển từ xét nghiệm cá thể sang phòng bệnh, giám sát dịch tễ, chương trình sức khỏe cộng đồng và quản lý dữ liệu y tế."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Tập trung nhiều bệnh viện tuyến cuối, phòng khám, chuỗi xét nghiệm, cơ sở y tế tư nhân, trường đào tạo y dược và doanh nghiệp thiết bị – sinh phẩm."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Có nhiều bệnh viện trung ương, bệnh viện chuyên khoa, viện nghiên cứu, trường y dược, trung tâm xét nghiệm và cơ quan quản lý y tế."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Là trung tâm y tế khu vực miền Trung, có nhu cầu từ bệnh viện, phòng khám, du lịch y tế, xét nghiệm thường quy và xét nghiệm chuyên sâu."
+    ],
+    [
+      "Cần Thơ mới",
+      "Cao",
+      "Trung tâm y tế vùng Đồng bằng sông Cửu Long, nhu cầu ổn định tại bệnh viện, trung tâm xét nghiệm, y tế dự phòng và phòng khám tư nhân."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Nhu cầu đến từ bệnh viện, khu công nghiệp, khám sức khỏe doanh nghiệp, y tế cảng biển, phòng khám và dịch vụ xét nghiệm."
+    ],
+    [
+      "Đồng Nai mới",
+      "Trung bình – cao",
+      "Nhiều khu công nghiệp, dân số lao động lớn và nhu cầu khám sức khỏe định kỳ, xét nghiệm doanh nghiệp, bệnh viện và phòng khám."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng rõ khi số lượng mẫu lớn, có mẫu cấp cứu, mẫu nguy cơ cao hoặc kết quả bất thường cần xác minh nhanh.",
+        "Sai sót nhỏ về mã bệnh nhân, loại mẫu, thao tác máy hoặc nhập kết quả có thể ảnh hưởng trực tiếp đến chẩn đoán và điều trị.",
+        "Công việc đòi hỏi tập trung cao, tuân thủ quy trình và khả năng làm việc ổn định trong ca trực."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Bệnh viện và trung tâm xét nghiệm lớn có thể có ca trực, trực đêm, cuối tuần hoặc ngày lễ.",
+        "Phòng khám, trung tâm xét nghiệm tư nhân và bộ phận hành chính – chất lượng thường có lịch làm việc ổn định hơn.",
+        "Khi lên quản lý, thời gian trực kỹ thuật có thể giảm nhưng trách nhiệm về chất lượng, nhân sự và sự cố tăng lên."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Có nguy cơ tiếp xúc bệnh phẩm, hóa chất, khí dung và tác nhân sinh học nếu không tuân thủ bảo hộ.",
+        "Đứng lâu, thao tác lặp lại, làm ca và áp lực kết quả có thể gây mệt mỏi thể chất và tinh thần.",
+        "Cần tuân thủ an toàn sinh học, tiêm chủng nghề nghiệp, bảo hộ cá nhân và quản lý căng thẳng."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Kỹ thuật xét nghiệm là nghề ít xuất hiện trước bệnh nhân nhưng ảnh hưởng lớn đến quyết định lâm sàng.",
+        "Người chỉ biết chạy máy nhưng không hiểu chất lượng, sai số và kết quả bất thường sẽ khó phát triển xa.",
+        "Muốn tăng thu nhập và vị trí, cần học quản lý chất lượng, tự động hóa, dữ liệu, tiếng Anh chuyên ngành và quản lý phòng xét nghiệm."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Làm theo thói quen mà không kiểm tra quy trình và điều kiện mẫu.",
+    "Không chú ý mã bệnh nhân, nhãn mẫu, thời gian lấy mẫu và điều kiện bảo quản.",
+    "Chỉ biết vận hành máy nhưng không hiểu kiểm soát chất lượng và sai số xét nghiệm.",
+    "Xem nhẹ an toàn sinh học, bảo hộ cá nhân và xử lý chất thải y tế.",
+    "Không cập nhật phần mềm phòng xét nghiệm, tiêu chuẩn chất lượng và công nghệ tự động hóa."
+  ],
+  "faq": [
+    [
+      "Nghề kỹ thuật xét nghiệm có dễ xin việc không?",
+      "Khá ổn định. Bệnh viện, phòng khám, trung tâm xét nghiệm, y tế dự phòng và doanh nghiệp thiết bị – sinh phẩm đều có nhu cầu. Tuy nhiên, vị trí tốt thường yêu cầu bằng cấp đúng chuyên ngành, kỹ năng thao tác tốt, hiểu kiểm soát chất lượng và có khả năng làm việc theo ca."
+    ],
+    [
+      "Kỹ thuật xét nghiệm có phải tiếp xúc trực tiếp với bệnh nhân nhiều không?",
+      "Tùy vị trí. Một số kỹ thuật viên tham gia lấy mẫu hoặc tiếp nhận mẫu sẽ gặp bệnh nhân nhiều hơn. Người làm trong khu vực phân tích mẫu thường làm việc chủ yếu với bệnh phẩm, thiết bị và dữ liệu xét nghiệm."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm xét nghiệm?",
+      "Thông thường cần khoảng 4–7 năm nếu làm chắc chuyên môn, hiểu kiểm soát chất lượng, xử lý được sự cố, hướng dẫn được nhân sự mới và có năng lực điều phối ca làm."
+    ],
+    [
+      "AI và máy tự động có làm kỹ thuật viên xét nghiệm mất việc không?",
+      "AI và tự động hóa sẽ giảm nhiều việc lặp lại như nhập liệu, chạy mẫu đơn giản và báo cáo mẫu. Nhưng phòng xét nghiệm vẫn cần con người kiểm soát mẫu, chất lượng, an toàn, sự cố, kết quả bất thường và trách nhiệm chuyên môn."
+    ],
+    [
+      "Người học kỹ thuật xét nghiệm có thể chuyển sang y tế công cộng không?",
+      "Có. Nền tảng xét nghiệm giúp hiểu dữ liệu bệnh, sàng lọc, giám sát dịch và sức khỏe cộng đồng. Tuy nhiên, cần học thêm dịch tễ học, thống kê y tế, quản lý chương trình và phân tích dữ liệu."
+    ],
+    [
+      "Nghề này có phù hợp với người hướng nội không?",
+      "Có. Nhiều công việc xét nghiệm phù hợp với người hướng nội, cẩn thận, thích quy trình và số liệu. Tuy nhiên vẫn cần giao tiếp rõ ràng với đồng nghiệp, bác sĩ, điều dưỡng và bộ phận quản lý chất lượng."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Y Hà Nội",
+      "strength": "Có nền tảng mạnh về kỹ thuật y học, xét nghiệm y học, bệnh viện tuyến cuối và môi trường học thuật y khoa.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược TP.HCM",
+      "strength": "Mạnh về đào tạo y dược, kỹ thuật xét nghiệm, thực hành bệnh viện và môi trường y tế lớn tại TP.HCM mở rộng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kỹ thuật Y tế Hải Dương",
+      "strength": "Có thế mạnh về đào tạo kỹ thuật y học, kỹ thuật xét nghiệm và thực hành nghề trong khối y tế.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược Huế",
+      "strength": "Phù hợp người muốn học kỹ thuật xét nghiệm trong hệ thống đào tạo y dược lớn của miền Trung.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược Cần Thơ",
+      "strength": "Phù hợp người muốn phát triển nghề xét nghiệm tại vùng Đồng bằng sông Cửu Long và Cần Thơ mới.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y tế Công cộng",
+      "strength": "Là lựa chọn tốt nếu muốn chuyển hướng từ xét nghiệm sang y tế công cộng, dịch tễ học, quản lý chương trình và dữ liệu sức khỏe.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Kỹ thuật xét nghiệm là nghề ổn định, có ý nghĩa lớn trong hệ thống y tế và phù hợp với người cẩn thận, kỷ luật, thích khoa học y học và làm việc theo quy trình. Tuy nhiên, để phát triển dài hạn, người làm xét nghiệm không nên dừng ở thao tác chạy máy mà cần nâng cấp lên kiểm soát chất lượng, an toàn sinh học, phần mềm quản lý phòng xét nghiệm, tự động hóa, dữ liệu y tế, ISO 15189 và quản lý phòng xét nghiệm. Đây cũng là nền tảng tốt để chuyển sang y tế công cộng nếu muốn mở rộng từ xét nghiệm cá nhân sang phòng bệnh và sức khỏe cộng đồng."
+}

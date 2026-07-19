@@ -1,0 +1,750 @@
+{
+  "context": {
+    "field": "Marketing – Kinh tế số",
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Content Marketing (Tiếp thị nội dung)",
+  "lead": "Content Marketing là nghề phù hợp với người thích viết, quan sát hành vi khách hàng, sáng tạo ý tưởng và biết dùng nội dung để thu hút, thuyết phục, nuôi dưỡng niềm tin và thúc đẩy hành động mua hàng. Đây là nghề có nhu cầu lớn trong thương mại điện tử, giáo dục, bất động sản, tài chính, làm đẹp, công nghệ, du lịch, bán lẻ và kinh tế sáng tạo. Tuy nhiên, để đi xa, người làm Content Marketing cần vượt khỏi việc chỉ viết bài hoặc đăng nội dung, phát triển năng lực chiến lược nội dung, hiểu thương hiệu, SEO, mạng xã hội, quảng cáo, dữ liệu, hành vi khách hàng và biết dùng AI để tăng năng suất mà vẫn giữ được chất lượng tư duy sáng tạo.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "8/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích viết và sáng tạo",
+        "ci-good"
+      ],
+      [
+        "Hiểu tâm lý khách hàng",
+        "ci-good"
+      ],
+      [
+        "Bắt trend tốt",
+        "ci-good"
+      ],
+      [
+        "Deadline nội dung dày",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại sửa bài nhiều lần",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình"
+      ],
+      [
+        "Tư duy ngôn ngữ",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Sáng tạo",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Không chỉ viết hay mà biết nội dung phục vụ mục tiêu kinh doanh nào.",
+      "Hiểu khách hàng, hành trình mua hàng, nỗi đau, mong muốn và rào cản ra quyết định.",
+      "Biết kết hợp nội dung dài, nội dung ngắn, SEO, mạng xã hội, video ngắn, email và quảng cáo.",
+      "Có khả năng chỉnh sửa, tối ưu tiêu đề, cấu trúc, thông điệp và lời kêu gọi hành động.",
+      "Biết dùng AI để hỗ trợ nghiên cứu, phác thảo, biến thể nội dung nhưng không phụ thuộc máy móc."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Content Marketing"
+    ],
+    [
+      "Tên quốc tế",
+      "Content Marketing Specialist"
+    ],
+    [
+      "Lĩnh vực",
+      "Marketing – truyền thông – kinh tế số"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sáng tạo, nội dung, thương hiệu, truyền thông, kinh doanh"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–38"
+    ],
+    [
+      "Môi trường",
+      "Agency, doanh nghiệp, thương mại điện tử, startup, truyền thông, làm việc tự do hoặc sáng tạo cá nhân"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật xu hướng nền tảng",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Marketing, thiết kế, quay dựng, SEO, quảng cáo, thương hiệu, bán hàng, sản phẩm, KOL/KOC, creator, báo chí, đối tác truyền thông"
+    ]
+  ],
+  "path": [
+    {
+      "key": "content-specialist",
+      "title": "Chuyên viên Content",
+      "income": "8–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề Content Marketing, thường phụ trách viết bài, lên nội dung mạng xã hội, nội dung website, kịch bản ngắn, email hoặc nội dung quảng cáo theo kế hoạch.",
+      "insight": "Đây là giai đoạn xây nền. Người mới không nên chỉ tập trung viết nhiều mà cần học cách hiểu khách hàng, mục tiêu nội dung, giọng thương hiệu, cấu trúc bài viết và cách đo hiệu quả nội dung.",
+      "tasks": [
+        "Viết nội dung cho website, mạng xã hội, email hoặc quảng cáo",
+        "Nghiên cứu khách hàng, sản phẩm và đối thủ",
+        "Lên ý tưởng nội dung theo kế hoạch",
+        "Phối hợp với thiết kế, quay dựng hoặc quảng cáo",
+        "Theo dõi hiệu quả cơ bản của nội dung đã đăng"
+      ],
+      "skills": [
+        "Viết nội dung",
+        "Nghiên cứu khách hàng",
+        "Tư duy truyền thông",
+        "Biên tập cơ bản",
+        "Hiểu nền tảng mạng xã hội"
+      ],
+      "next": [
+        "Viết được nhiều định dạng nội dung khác nhau",
+        "Hiểu giọng thương hiệu và chân dung khách hàng",
+        "Biết cách đặt tiêu đề, mở bài, cấu trúc nội dung và lời kêu gọi hành động",
+        "Làm quen với SEO, lịch nội dung, chỉ số tương tác và hiệu quả chuyển đổi",
+        "Rèn khả năng nhận phản hồi và chỉnh sửa nội dung nhanh"
+      ],
+      "fdi": {
+        "salary": "15–30 triệu/tháng",
+        "english": "Đọc hiểu tài liệu thương hiệu, brief nội dung, xu hướng quốc tế và có thể viết hoặc biên tập tiếng Anh cơ bản là lợi thế.",
+        "skills": "Viết nội dung đa kênh, nghiên cứu khách hàng, quản lý lịch nội dung, hiểu SEO cơ bản và dùng công cụ AI hỗ trợ sáng tạo.",
+        "discipline": "Yêu cầu đúng deadline, đúng giọng thương hiệu, quy trình duyệt nội dung rõ ràng và hạn chế lỗi ngôn ngữ."
+      }
+    },
+    {
+      "key": "senior-content-specialist",
+      "title": "Chuyên viên Content cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Vị trí có khả năng xây dựng tuyến nội dung, xử lý chiến dịch phức tạp hơn, định hướng thông điệp, tối ưu hiệu quả và hướng dẫn người mới.",
+      "insight": "Đây là bước chuyển từ người viết nội dung sang người biết thiết kế nội dung theo mục tiêu. Chuyên viên cấp cao cần hiểu thương hiệu, hành trình khách hàng, SEO, chuyển đổi và cách phối hợp đa kênh.",
+      "tasks": [
+        "Xây dựng kế hoạch nội dung theo chiến dịch",
+        "Viết nội dung chủ lực cho website, mạng xã hội, quảng cáo hoặc landing page",
+        "Biên tập và nâng chất lượng nội dung của thành viên khác",
+        "Phân tích hiệu quả nội dung và đề xuất tối ưu",
+        "Phối hợp với SEO, quảng cáo, thiết kế, video và sản phẩm"
+      ],
+      "skills": [
+        "Chiến lược nội dung cơ bản",
+        "Biên tập nâng cao",
+        "SEO nội dung",
+        "Viết nội dung chuyển đổi",
+        "Phân tích hiệu quả nội dung"
+      ],
+      "next": [
+        "Biết lập kế hoạch nội dung theo tháng, quý hoặc chiến dịch",
+        "Hiểu rõ vai trò của từng kênh nội dung trong hành trình khách hàng",
+        "Có khả năng hướng dẫn Content junior",
+        "Biết đọc số liệu để tối ưu tiêu đề, chủ đề, định dạng và thông điệp",
+        "Rèn kỹ năng trình bày ý tưởng với quản lý, khách hàng hoặc đội kinh doanh"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu quốc tế, nghiên cứu thị trường, báo cáo xu hướng và có thể làm nội dung song ngữ là lợi thế lớn.",
+        "skills": "Chiến lược nội dung, SEO, nội dung chuyển đổi, phân tích dữ liệu nội dung, quản lý chiến dịch và biên tập đa định dạng.",
+        "discipline": "Áp lực cao hơn về chất lượng, độ nhất quán thương hiệu, hiệu quả chiến dịch và khả năng phối hợp nhiều bên."
+      }
+    },
+    {
+      "key": "content-team-lead",
+      "title": "Trưởng nhóm Content",
+      "income": "30–60 triệu/tháng",
+      "desc": "Quản lý nhóm nội dung, phân công công việc, kiểm soát chất lượng, xây dựng lịch nội dung và đảm bảo nội dung phục vụ mục tiêu marketing hoặc thương hiệu.",
+      "insight": "Trưởng nhóm Content cần chuyển từ viết giỏi sang dẫn dắt hệ thống nội dung. Vai trò này đòi hỏi năng lực quản lý người viết, định hướng ý tưởng, kiểm soát chất lượng và làm việc với nhiều bộ phận.",
+      "tasks": [
+        "Lập kế hoạch nội dung cho nhóm",
+        "Phân công chủ đề, kênh và định dạng nội dung",
+        "Duyệt nội dung trước khi xuất bản",
+        "Theo dõi hiệu quả nội dung theo chỉ số",
+        "Huấn luyện thành viên về viết, biên tập, SEO và tư duy khách hàng"
+      ],
+      "skills": [
+        "Quản lý nhóm nội dung",
+        "Lập kế hoạch nội dung",
+        "Biên tập và phản hồi",
+        "Tư duy thương hiệu",
+        "Quản lý hiệu suất nội dung"
+      ],
+      "next": [
+        "Biết xây dựng quy trình sản xuất nội dung ổn định",
+        "Có khả năng quản lý lịch nội dung nhiều kênh cùng lúc",
+        "Hiểu cách nội dung phối hợp với quảng cáo, SEO, bán hàng và thương hiệu",
+        "Rèn kỹ năng đào tạo, phản hồi và nâng chất lượng đội nhóm",
+        "Biết trình bày hiệu quả nội dung bằng số liệu và câu chuyện kinh doanh"
+      ],
+      "fdi": {
+        "salary": "50–90 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để đọc xu hướng, trao đổi với nhóm khu vực, làm brief và báo cáo nội dung khi cần.",
+        "skills": "Quản lý nhóm, chiến lược nội dung đa kênh, tối ưu hiệu quả, quản lý lịch biên tập, biên tập cấp cao và phối hợp thương hiệu.",
+        "discipline": "Yêu cầu chuẩn hóa quy trình, kiểm soát chất lượng, đúng deadline và bảo đảm nội dung nhất quán với tiêu chuẩn thương hiệu."
+      }
+    },
+    {
+      "key": "content-manager",
+      "title": "Trưởng phòng nội dung",
+      "income": "50–100 triệu/tháng",
+      "desc": "Vai trò quản lý cấp phòng, chịu trách nhiệm chiến lược nội dung, đội ngũ sản xuất nội dung, thông điệp thương hiệu, hiệu quả nội dung và phối hợp với các kênh marketing khác.",
+      "insight": "Ở cấp trưởng phòng, nội dung không còn là từng bài viết riêng lẻ mà là hệ thống ảnh hưởng đến thương hiệu, tăng trưởng, niềm tin khách hàng và doanh thu. Người làm tốt cần có tư duy chiến lược, dữ liệu, quản trị đội nhóm và hiểu sâu thị trường.",
+      "tasks": [
+        "Xây dựng chiến lược nội dung dài hạn",
+        "Quản lý đội ngũ Content Writer, Creator, Copywriter, SEO Content và Video Content",
+        "Thiết lập giọng thương hiệu và tiêu chuẩn nội dung",
+        "Phối hợp với marketing, kinh doanh, sản phẩm và truyền thông",
+        "Đánh giá hiệu quả nội dung theo mục tiêu thương hiệu và kinh doanh"
+      ],
+      "skills": [
+        "Chiến lược nội dung",
+        "Quản lý phòng ban",
+        "Định vị thương hiệu",
+        "Phân tích dữ liệu marketing",
+        "Quản trị sản xuất nội dung"
+      ],
+      "next": [
+        "Hiểu chiến lược thương hiệu, tăng trưởng và kinh doanh",
+        "Biết xây dựng hệ thống nội dung phục vụ nhiều mục tiêu: nhận diện, niềm tin, chuyển đổi và giữ chân khách hàng",
+        "Có khả năng quản lý ngân sách, nhân sự, đối tác và quy trình sản xuất nội dung",
+        "Làm việc trực tiếp với ban lãnh đạo, khách hàng lớn hoặc đối tác chiến lược",
+        "Phát triển tư duy sáng tạo cấp chiến lược thay vì chỉ điều phối sản xuất"
+      ],
+      "fdi": {
+        "salary": "80–160 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với thương hiệu quốc tế, tài liệu khu vực, đối tác sáng tạo và đội marketing đa quốc gia.",
+        "skills": "Chiến lược nội dung, quản lý thương hiệu, quản lý đội sáng tạo, dữ liệu marketing, tối ưu đa kênh và quản lý ngân sách.",
+        "discipline": "Chuẩn mực cao về tính nhất quán thương hiệu, phê duyệt nội dung, quản trị rủi ro truyền thông và hiệu quả đầu tư nội dung."
+      }
+    },
+    {
+      "key": "creative-content-director",
+      "title": "Giám đốc sáng tạo nội dung",
+      "income": "100–300+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình Content Marketing, chịu trách nhiệm định hướng sáng tạo nội dung, chiến lược thông điệp, hệ sinh thái nội dung, đội ngũ sáng tạo và tác động của nội dung đến thương hiệu, tăng trưởng và cộng đồng khách hàng.",
+      "insight": "Ở cấp giám đốc sáng tạo nội dung, năng lực viết chỉ là nền tảng. Điều quan trọng hơn là tầm nhìn sáng tạo, khả năng xây hệ thống nội dung, dẫn dắt đội ngũ, quản trị thương hiệu, xử lý rủi ro truyền thông và tạo ảnh hưởng trên nhiều nền tảng.",
+      "tasks": [
+        "Xây dựng tầm nhìn sáng tạo nội dung cho thương hiệu",
+        "Định hướng hệ sinh thái nội dung đa kênh",
+        "Quản lý đội ngũ sáng tạo, biên tập, video, social, SEO và đối tác nội dung",
+        "Làm việc với ban lãnh đạo để kết nối nội dung với chiến lược thương hiệu và tăng trưởng",
+        "Định hướng ứng dụng AI, dữ liệu và công nghệ sáng tạo trong sản xuất nội dung"
+      ],
+      "skills": [
+        "Lãnh đạo sáng tạo",
+        "Chiến lược thương hiệu",
+        "Quản trị nội dung đa kênh",
+        "Quản trị rủi ro truyền thông",
+        "Tư duy điều hành"
+      ],
+      "next": [
+        "Mở rộng phạm vi lãnh đạo sang chiến lược thương hiệu, truyền thông và tăng trưởng toàn doanh nghiệp",
+        "Xây dựng hệ thống sáng tạo nội dung có khả năng vận hành bền vững, đo lường được và thích ứng với nền tảng mới",
+        "Phát triển năng lực quản trị danh tiếng, cộng đồng, dữ liệu khách hàng và rủi ro truyền thông",
+        "Tham gia hoạch định chiến lược kinh doanh, sản phẩm và trải nghiệm khách hàng từ góc nhìn nội dung",
+        "Tạo ảnh hưởng ở cấp ban lãnh đạo, hội đồng tư vấn thương hiệu hoặc vai trò điều hành sáng tạo cấp cao"
+      ],
+      "fdi": {
+        "salary": "180–500+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành, có thể trình bày chiến lược nội dung với tập đoàn, đối tác quốc tế, agency khu vực và lãnh đạo nước ngoài.",
+        "skills": "Chiến lược sáng tạo, quản trị thương hiệu, quản lý đội ngũ sáng tạo, dữ liệu nội dung, AI ứng dụng, quản trị rủi ro truyền thông và lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, tốc độ phản ứng, trách nhiệm với hình ảnh thương hiệu, cộng đồng khách hàng và hiệu quả truyền thông."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "content-writer",
+      "title": "Content Writer",
+      "short": "Viết bài website, blog, bài mạng xã hội, email, kịch bản ngắn và nội dung truyền thông theo kế hoạch.",
+      "subtitle": "Vị trí nền tảng phổ biến nhất cho người mới vào nghề Content Marketing.",
+      "role": "Chuyển thông tin về sản phẩm, thương hiệu và khách hàng thành nội dung dễ hiểu, hấp dẫn và phù hợp với từng kênh truyền thông.",
+      "responsibilities": [
+        "Đảm bảo nội dung đúng thông điệp, đúng giọng thương hiệu và đúng mục tiêu kênh.",
+        "Nghiên cứu sản phẩm, khách hàng, đối thủ và xu hướng nội dung.",
+        "Phối hợp với thiết kế, SEO, quảng cáo hoặc social để hoàn thiện nội dung."
+      ],
+      "tasks": [
+        "Viết bài blog, bài mạng xã hội, email hoặc mô tả sản phẩm.",
+        "Tìm ý tưởng, tiêu đề và góc tiếp cận nội dung.",
+        "Chỉnh sửa nội dung theo phản hồi của quản lý hoặc khách hàng.",
+        "Cập nhật lịch nội dung và theo dõi hiệu quả cơ bản."
+      ],
+      "skills": [
+        "Viết tiếng Việt tốt",
+        "Biên tập",
+        "Nghiên cứu thông tin",
+        "Hiểu khách hàng"
+      ],
+      "degree": [
+        "Báo chí, truyền thông, marketing, ngôn ngữ, quan hệ công chúng, kinh tế hoặc ngành liên quan là lợi thế.",
+        "Có thể trái ngành nếu viết tốt, có portfolio và hiểu sản phẩm, khách hàng."
+      ],
+      "day": [
+        "Sáng rà soát brief, lịch đăng và ý tưởng cần triển khai.",
+        "Trong ngày nghiên cứu, viết nháp, chỉnh sửa và phối hợp với thiết kế hoặc SEO.",
+        "Cuối ngày cập nhật tiến độ, lưu phiên bản nội dung và chuẩn bị ý tưởng tiếp theo."
+      ],
+      "next": "Muốn phát triển cần học SEO, viết chuyển đổi, tư duy chiến dịch, phân tích hiệu quả nội dung và khả năng biên tập nâng cao."
+    },
+    {
+      "key": "content-creator",
+      "title": "Content Creator",
+      "short": "Sáng tạo nội dung đa định dạng như video ngắn, hình ảnh, bài đăng, livestream, kịch bản và nội dung cá nhân hóa.",
+      "subtitle": "Phù hợp người thích xuất hiện, bắt trend, kể chuyện và tạo nội dung gần với cộng đồng.",
+      "role": "Tạo nội dung có tính tương tác cao trên mạng xã hội, giúp thương hiệu tiếp cận, kết nối và duy trì sự quan tâm của người xem.",
+      "responsibilities": [
+        "Tạo ý tưởng nội dung phù hợp với nền tảng và người xem.",
+        "Phối hợp quay, dựng, viết kịch bản, đăng tải và tương tác cộng đồng.",
+        "Theo dõi phản hồi, xu hướng và hiệu quả nội dung để điều chỉnh."
+      ],
+      "tasks": [
+        "Lên ý tưởng video ngắn, bài đăng hoặc chuỗi nội dung.",
+        "Viết kịch bản, caption, hook và lời kêu gọi hành động.",
+        "Tham gia quay dựng hoặc tự sản xuất nội dung đơn giản.",
+        "Theo dõi lượt xem, tương tác, lưu, chia sẻ và bình luận."
+      ],
+      "skills": [
+        "Bắt trend",
+        "Kể chuyện ngắn",
+        "Viết kịch bản",
+        "Hiểu nền tảng mạng xã hội"
+      ],
+      "degree": [
+        "Không bắt buộc bằng cấp chuyên ngành nếu có năng lực sáng tạo và sản phẩm thực tế.",
+        "Các ngành truyền thông, marketing, báo chí, thiết kế, nghệ thuật, thương mại điện tử là lợi thế."
+      ],
+      "day": [
+        "Sáng kiểm tra xu hướng, bình luận, số liệu nội dung và kế hoạch quay đăng.",
+        "Trong ngày viết kịch bản, quay, chỉnh sửa, đăng nội dung hoặc phối hợp với team sản xuất.",
+        "Cuối ngày theo dõi phản hồi, lưu ý tưởng mới và cập nhật hiệu quả nội dung."
+      ],
+      "next": "Có thể phát triển thành Content Creator cấp cao, Social Content Lead, Creative Content Lead hoặc tự xây kênh cá nhân."
+    },
+    {
+      "key": "copywriter",
+      "title": "Copywriter",
+      "short": "Viết nội dung thuyết phục cho quảng cáo, landing page, chiến dịch, slogan, email bán hàng và thông điệp thương hiệu.",
+      "subtitle": "Phù hợp người mạnh về ngôn từ, tâm lý khách hàng và viết để tạo hành động.",
+      "role": "Biến insight khách hàng và lợi ích sản phẩm thành thông điệp ngắn gọn, sắc bén, có khả năng thu hút, thuyết phục và chuyển đổi.",
+      "responsibilities": [
+        "Viết thông điệp quảng cáo và bán hàng rõ ràng, đúng insight.",
+        "Tối ưu tiêu đề, lời kêu gọi hành động, mô tả lợi ích và cấu trúc thuyết phục.",
+        "Phối hợp với quảng cáo, thiết kế, thương hiệu và sản phẩm để triển khai chiến dịch."
+      ],
+      "tasks": [
+        "Viết nội dung quảng cáo.",
+        "Viết landing page, email bán hàng hoặc nội dung chiến dịch.",
+        "Tạo nhiều phiên bản tiêu đề, thông điệp và lời kêu gọi hành động.",
+        "Kiểm tra hiệu quả nội dung theo tỷ lệ nhấp, chuyển đổi hoặc phản hồi khách hàng."
+      ],
+      "skills": [
+        "Viết thuyết phục",
+        "Tâm lý khách hàng",
+        "Thông điệp bán hàng",
+        "Tối ưu chuyển đổi"
+      ],
+      "degree": [
+        "Marketing, truyền thông, báo chí, ngôn ngữ, quảng cáo hoặc ngành liên quan là lợi thế.",
+        "Quan trọng nhất là portfolio thể hiện khả năng viết thông điệp chuyển đổi."
+      ],
+      "day": [
+        "Sáng đọc brief, phân tích khách hàng và mục tiêu chuyển đổi.",
+        "Trong ngày viết nhiều phương án headline, nội dung quảng cáo, landing page hoặc email.",
+        "Cuối ngày rà soát kết quả thử nghiệm, phản hồi và tối ưu thông điệp."
+      ],
+      "next": "Có thể phát triển lên Senior Copywriter, Creative Lead, Content Strategist hoặc Giám đốc sáng tạo nội dung."
+    }
+   ],
+  "skills": [
+    {
+      "name": "Viết và biên tập nội dung",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu khách hàng và insight",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Chiến lược nội dung",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "SEO nội dung",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích hiệu quả nội dung",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    },
+    {
+      "name": "Sáng tạo đa định dạng",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ viết và quản lý nội dung",
+      "items": [
+        {
+          "text": "Google Docs",
+          "url": ""
+        },
+        {
+          "text": "Notion",
+          "url": ""
+        },
+        {
+          "text": "Trello",
+          "url": ""
+        },
+        {
+          "text": "Canva",
+          "url": ""
+        },
+        {
+          "text": "CapCut",
+          "url": ""
+        },
+        {
+          "text": "ChatGPT",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Công cụ SEO và đo lường",
+      "items": [
+        {
+          "text": "Google Search Console",
+          "url": ""
+        },
+        {
+          "text": "Google Analytics",
+          "url": ""
+        },
+        {
+          "text": "Ahrefs",
+          "url": ""
+        },
+        {
+          "text": "SEMrush",
+          "url": ""
+        },
+        {
+          "text": "Screaming Frog",
+          "url": ""
+        },
+        {
+          "text": "Looker Studio",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Google Digital Garage",
+          "url": ""
+        },
+        {
+          "text": "HubSpot Content Marketing",
+          "url": ""
+        },
+        {
+          "text": "Meta Blueprint",
+          "url": ""
+        },
+        {
+          "text": "SEO cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh marketing",
+          "url": ""
+        },
+        {
+          "text": "Tư duy dữ liệu nội dung",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết nháp nội dung đơn giản",
+      "Cao",
+      "AI có thể tạo nhanh bản nháp bài viết, caption, email, outline, tiêu đề và nhiều biến thể nội dung theo yêu cầu."
+    ],
+    [
+      "Nghiên cứu ý tưởng và tổng hợp thông tin",
+      "Cao",
+      "AI hỗ trợ tìm góc tiếp cận, phân nhóm ý tưởng, tóm tắt tài liệu và gợi ý cấu trúc nội dung nhanh hơn."
+    ],
+    [
+      "Tối ưu tiêu đề, mô tả và lời kêu gọi hành động",
+      "Trung bình – cao",
+      "AI có thể tạo nhiều phương án để thử nghiệm, nhưng người làm nội dung vẫn cần hiểu khách hàng, thương hiệu và bối cảnh."
+    ],
+    [
+      "Viết nội dung thương hiệu sâu và chiến dịch sáng tạo",
+      "Trung bình",
+      "AI hỗ trợ phác thảo nhưng khó thay thế hoàn toàn tư duy thương hiệu, insight, cảm xúc, văn hóa và khả năng kể chuyện khác biệt."
+    ],
+    [
+      "Lãnh đạo sáng tạo và chiến lược nội dung",
+      "Thấp – trung bình",
+      "AI có thể cung cấp gợi ý, nhưng việc quyết định thông điệp, ưu tiên, rủi ro và hướng sáng tạo vẫn cần con người chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ viết theo yêu cầu mà phải hiểu mục tiêu kinh doanh, khách hàng và hành trình chuyển đổi.",
+      "Dùng AI để tăng tốc nghiên cứu, lên dàn ý, tạo biến thể và kiểm tra lỗi, nhưng luôn biên tập lại bằng tư duy thương hiệu.",
+      "Phát triển năng lực chiến lược nội dung, SEO, social, video ngắn, email và nội dung chuyển đổi.",
+      "Rèn khả năng kể chuyện, hiểu insight, tạo góc nhìn khác biệt và xây dựng giọng thương hiệu.",
+      "Biết đọc dữ liệu nội dung như lượt xem, thời gian đọc, tương tác, tỷ lệ nhấp, chuyển đổi và doanh thu hỗ trợ.",
+      "Xây portfolio nội dung thực tế thay vì chỉ học lý thuyết viết content."
+    ]
+  },
+  "forecast": [
+    [
+      "Nội dung trung bình sẽ bị AI thay thế mạnh",
+      "Các bài viết chung chung, caption đơn giản, mô tả sản phẩm lặp lại và nội dung không có insight sẽ ngày càng dễ bị AI tạo ra nhanh hơn."
+    ],
+    [
+      "Người biết chiến lược nội dung sẽ có giá trị cao hơn",
+      "Doanh nghiệp cần người hiểu khách hàng, thương hiệu, kênh phân phối, dữ liệu và mục tiêu kinh doanh, không chỉ người viết nhiều."
+    ],
+    [
+      "Video ngắn và nội dung cá nhân hóa tiếp tục tăng",
+      "Content Marketing sẽ ngày càng gắn với video ngắn, creator, cộng đồng, livestream, nội dung tương tác và nội dung theo từng nhóm khách hàng."
+    ],
+    [
+      "SEO nội dung thay đổi nhưng không mất vai trò",
+      "Tìm kiếm bằng AI làm thay đổi cách người dùng tìm thông tin, nhưng nội dung có chuyên môn, độ tin cậy, trải nghiệm tốt và thương hiệu rõ vẫn rất quan trọng."
+    ],
+    [
+      "Content và dữ liệu sẽ gần nhau hơn",
+      "Người làm nội dung cần biết đọc số liệu, thử nghiệm tiêu đề, đo chuyển đổi và tối ưu nội dung dựa trên dữ liệu thay vì chỉ dựa vào cảm tính."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "SEO",
+      "url": "/nghe-nghiep/seo",
+      "desc": "Phù hợp người làm Content Marketing muốn đi sâu vào tìm kiếm, từ khóa, cấu trúc website, nội dung dài hạn và tăng trưởng truy cập tự nhiên."
+    },
+    {
+      "title": "Copywriting (Viết nội dung quảng cáo)",
+      "url": "/nghe-nghiep/copywriting",
+      "desc": "Phù hợp người mạnh về ngôn từ thuyết phục, quảng cáo, landing page, email bán hàng và tối ưu chuyển đổi."
+    },
+    {
+      "title": "Digital Marketing (Tiếp thị số)",
+      "url": "/nghe-nghiep/digital-marketing",
+      "desc": "Phù hợp người muốn mở rộng từ nội dung sang quảng cáo, dữ liệu, kênh số, phễu chuyển đổi và tăng trưởng kinh doanh."
+    },
+    {
+      "title": "Sáng tạo nội dung số",
+      "url": "/nghe-nghiep/sang-tao-noi-dung-so",
+      "desc": "Phù hợp người muốn phát triển kênh cá nhân, cộng đồng, nội dung độc lập, thương mại hóa sức ảnh hưởng và sản phẩm số."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Trung tâm lớn về thương mại điện tử, bán lẻ, làm đẹp, giáo dục, công nghệ, bất động sản, agency, creator và kinh tế số sau sắp xếp đơn vị hành chính."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều tập đoàn, startup, cơ quan truyền thông, giáo dục, tài chính, bất động sản, công nghệ và doanh nghiệp cần đội ngũ nội dung chuyên nghiệp."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Có nhu cầu mạnh ở du lịch, dịch vụ, công nghệ, thương mại điện tử, giáo dục, bất động sản nghỉ dưỡng và các nhóm sáng tạo nội dung số."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Nhu cầu tăng trong logistics, công nghiệp, thương mại, dịch vụ, bất động sản, tuyển dụng, truyền thông địa phương và thương hiệu doanh nghiệp."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Thị trường nội dung phát triển trong bán lẻ, giáo dục, nông sản, du lịch, dịch vụ địa phương, thương mại điện tử và truyền thông khu vực."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Trung bình – cao",
+      "Phù hợp với nội dung du lịch, dịch vụ, bất động sản nghỉ dưỡng, F&B, thương hiệu địa phương và truyền thông trải nghiệm."
+    ],
+    [
+      "Làm việc từ xa",
+      "Rất cao",
+      "Content Marketing có nhiều cơ hội làm từ xa, freelance hoặc làm theo dự án nếu có portfolio tốt, kỹ năng viết đa kênh và hiểu công cụ số."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ deadline liên tục, yêu cầu sửa nhiều vòng, thay đổi brief và nhu cầu nội dung mới mỗi ngày.",
+        "Nội dung thường bị đánh giá bằng cảm tính lẫn số liệu, nên người làm cần chịu được phản hồi trái chiều.",
+        "Các chiến dịch lớn, mùa bán hàng, ra mắt sản phẩm hoặc khủng hoảng truyền thông có thể khiến nhịp làm việc tăng mạnh.",
+        "Áp lực lớn nhất không chỉ là viết nhanh mà là viết đúng mục tiêu, đúng khách hàng và tạo hiệu quả thực tế."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nghề này có thể linh hoạt hơn nhiều nghề văn phòng nếu làm theo dự án, làm từ xa hoặc làm freelance.",
+        "Tuy nhiên các vị trí agency, social hoặc creator thường phải phản ứng nhanh với trend, lịch đăng và yêu cầu khách hàng.",
+        "Giai đoạn campaign, ra mắt sản phẩm hoặc xử lý sự kiện truyền thông có thể phải làm ngoài giờ.",
+        "Khi lên quản lý, thời gian viết trực tiếp giảm nhưng áp lực duyệt nội dung, quản lý người và chịu trách nhiệm kết quả tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau cổ, đau lưng và căng thẳng do phải sáng tạo liên tục.",
+        "Áp lực phải luôn có ý tưởng mới có thể gây kiệt sức sáng tạo nếu không biết quản lý năng lượng.",
+        "Người làm social hoặc creator dễ bị cuốn vào mạng xã hội quá nhiều, ảnh hưởng tập trung và giấc ngủ.",
+        "Cần xây hệ thống lưu ý tưởng, nghỉ ngơi, đọc sâu và quan sát đời sống để duy trì chất lượng sáng tạo."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Content Marketing không phải chỉ là viết hay; viết hay nhưng không phục vụ mục tiêu kinh doanh thì vẫn khó tăng thu nhập.",
+        "Người làm nội dung rất dễ bị thay thế nếu chỉ sản xuất bài viết chung chung, không có insight và không biết đo hiệu quả.",
+        "Portfolio thực tế quan trọng hơn chứng chỉ trong nhiều vị trí Content.",
+        "Người hiểu SEO, quảng cáo, dữ liệu, video và thương hiệu thường đi xa hơn người chỉ biết viết bài đăng mạng xã hội."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung viết nhiều mà không hiểu khách hàng, sản phẩm và mục tiêu kinh doanh.",
+    "Viết nội dung chung chung, thiếu insight, thiếu góc nhìn và không có điểm khác biệt.",
+    "Không học SEO, dữ liệu, social, video ngắn và nội dung chuyển đổi.",
+    "Phụ thuộc quá nhiều vào AI khiến nội dung giống nhau, thiếu cảm xúc và sai giọng thương hiệu.",
+    "Không xây portfolio nên khó chứng minh năng lực khi ứng tuyển hoặc nhận dự án.",
+    "Không chịu sửa bài, không biết nhận phản hồi và không học cách biên tập nội dung của chính mình.",
+    "Chỉ chạy theo trend mà không xây được hệ thống nội dung dài hạn cho thương hiệu."
+  ],
+  "faq": [
+    [
+      "Content Marketing có dễ xin việc không?",
+      "Có. Đây là nghề có nhu cầu rộng trong hầu hết doanh nghiệp cần bán hàng, truyền thông hoặc xây thương hiệu. Tuy nhiên, vị trí tốt thường yêu cầu portfolio, khả năng viết đa kênh, hiểu khách hàng, biết SEO hoặc social và có tư duy marketing."
+    ],
+    [
+      "Người trái ngành có học Content Marketing được không?",
+      "Có thể. Người trái ngành nên bắt đầu từ viết tiếng Việt tốt, hiểu khách hàng, học marketing căn bản, SEO cơ bản, mạng xã hội, cách viết nội dung chuyển đổi và xây portfolio thực tế."
+    ],
+    [
+      "AI có làm nghề Content Marketing mất việc không?",
+      "AI sẽ thay thế mạnh các nội dung chung chung, bài viết lặp lại, caption đơn giản và mô tả sản phẩm cơ bản. Nhưng người có insight, tư duy thương hiệu, chiến lược nội dung, khả năng kể chuyện và hiểu dữ liệu vẫn rất cần thiết."
+    ],
+    [
+      "Content Writer khác Copywriter như thế nào?",
+      "Content Writer thường tập trung cung cấp thông tin, xây niềm tin, nuôi dưỡng khách hàng và phát triển nội dung dài hạn. Copywriter tập trung nhiều hơn vào thuyết phục, quảng cáo, bán hàng và thúc đẩy hành động cụ thể."
+    ],
+    [
+      "Content Creator khác Content Marketing như thế nào?",
+      "Content Creator thiên về sáng tạo và sản xuất nội dung trực tiếp, thường gắn với video, mạng xã hội và cá nhân hóa. Content Marketing rộng hơn, bao gồm chiến lược nội dung, kênh phân phối, thương hiệu, SEO, chuyển đổi và đo hiệu quả."
+    ],
+    [
+      "Muốn tăng thu nhập trong nghề Content cần học gì?",
+      "Nên học SEO, copywriting, chiến lược nội dung, dữ liệu marketing, video ngắn, thương hiệu, quản lý chiến dịch và khả năng dùng AI để tăng năng suất nhưng vẫn giữ chất lượng nội dung."
+    ],
+    [
+      "Nghề Content Marketing có phù hợp làm freelance không?",
+      "Có. Đây là một trong những nghề dễ làm freelance nếu có portfolio tốt, hiểu brief, đúng deadline, giao tiếp rõ ràng và có khả năng viết cho nhiều ngành hoặc nhiều định dạng nội dung."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Báo chí và Tuyên truyền",
+      "strength": "Mạnh về báo chí, truyền thông, quan hệ công chúng, tư duy nội dung và nền tảng viết.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Phù hợp người muốn kết hợp marketing, kinh doanh, thương hiệu, dữ liệu và hành vi khách hàng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về marketing, kinh doanh, thương mại, truyền thông số và tư duy thị trường.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn học truyền thông số, marketing, thiết kế nội dung, công nghệ và làm dự án sớm.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Xã hội và Nhân văn",
+      "strength": "Có nền tảng tốt về ngôn ngữ, báo chí, truyền thông, xã hội học, tâm lý và văn hóa.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Content Marketing là nghề có cơ hội rộng trong kinh tế số, phù hợp với người thích viết, sáng tạo, hiểu khách hàng và muốn tạo ảnh hưởng bằng nội dung. Tuy nhiên, nghề này đang thay đổi nhanh vì AI, video ngắn, nền tảng mạng xã hội và yêu cầu đo lường hiệu quả. Người muốn đi xa cần vượt khỏi việc chỉ viết bài, nâng cấp lên chiến lược nội dung, SEO, copywriting, dữ liệu, thương hiệu, video, AI và khả năng biến nội dung thành giá trị kinh doanh thực tế."
+}

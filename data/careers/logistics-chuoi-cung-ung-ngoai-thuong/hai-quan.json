@@ -1,0 +1,678 @@
+{
+  "context": {
+    "field": "Logistics – Chuỗi cung ứng – Ngoại thương",
+    "fieldUrl": "/linh-vuc/logistics-chuoi-cung-ung-ngoai-thuong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Hải quan",
+  "lead": "Nghề hải quan trong doanh nghiệp logistics và ngoại thương phù hợp với người cẩn thận, kỷ luật, thích hồ sơ, chứng từ, quy định pháp lý và quy trình xuất nhập khẩu. Đây là nghề giữ vai trò quan trọng trong việc khai báo, kiểm tra hồ sơ, xử lý thủ tục thông quan, phối hợp với cơ quan hải quan, hãng tàu, cảng, kho, khách hàng và các bộ phận liên quan. Trong bối cảnh hải quan điện tử, hải quan số, cơ chế một cửa quốc gia và dữ liệu thương mại ngày càng phát triển, người làm hải quan muốn đi xa cần vượt khỏi thao tác khai tờ khai, nắm chắc mã HS, trị giá hải quan, xuất xứ hàng hóa, chính sách mặt hàng, thuế, chứng từ, tuân thủ và quản trị rủi ro thông quan.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Cẩn thận với chứng từ",
+        "ci-good"
+      ],
+      [
+        "Thích quy trình rõ ràng",
+        "ci-good"
+      ],
+      [
+        "Hiểu pháp lý – chính sách",
+        "ci-good"
+      ],
+      [
+        "Áp lực thời gian thông quan",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người làm việc tùy hứng",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic hồ sơ",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Khả năng chịu áp lực",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Cẩn thận khi kiểm tra hợp đồng, hóa đơn thương mại, phiếu đóng gói, vận đơn, giấy phép và chứng từ xuất xứ.",
+      "Hiểu quy trình thông quan, mã HS, thuế xuất nhập khẩu, trị giá hải quan và chính sách mặt hàng.",
+      "Biết phối hợp với khách hàng, hãng tàu, kho, cảng, vận tải, kế toán và cơ quan liên quan.",
+      "Cập nhật quy định mới, hệ thống khai báo điện tử và thay đổi về chính sách quản lý hàng hóa."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Hải quan"
+    ],
+    [
+      "Tên quốc tế",
+      "Customs Specialist / Customs Declarant"
+    ],
+    [
+      "Lĩnh vực",
+      "Logistics – chuỗi cung ứng – ngoại thương"
+    ],
+    [
+      "Nhóm tính chất",
+      "Hồ sơ, pháp lý, xuất nhập khẩu, thông quan"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–40"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng logistics, doanh nghiệp xuất nhập khẩu, cảng, sân bay, cửa khẩu, kho ngoại quan"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Cơ quan hải quan, hãng tàu, cảng, kho, vận tải, khách hàng xuất nhập khẩu, bộ phận chứng từ, kế toán, mua hàng, bán hàng quốc tế"
+    ]
+  ],
+  "path": [
+    {
+      "key": "customs-staff",
+      "title": "Nhân viên hải quan",
+      "income": "8–14 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, thường phụ trách chuẩn bị chứng từ, nhập dữ liệu khai báo, theo dõi tờ khai và hỗ trợ xử lý thủ tục thông quan.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học kỹ chứng từ xuất nhập khẩu, quy trình khai báo, mã HS, chính sách mặt hàng và cách phối hợp với các bên thay vì chỉ làm theo hướng dẫn từng bộ hồ sơ.",
+      "tasks": [
+        "Kiểm tra bộ chứng từ xuất nhập khẩu cơ bản",
+        "Nhập thông tin lên phần mềm khai báo hải quan",
+        "Theo dõi trạng thái tờ khai và lịch thông quan",
+        "Hỗ trợ chuẩn bị hồ sơ, giấy phép và chứng từ bổ sung khi cần"
+      ],
+      "skills": [
+        "Chứng từ xuất nhập khẩu",
+        "Khai báo hải quan điện tử",
+        "Excel cơ bản",
+        "Cẩn thận và đúng hạn"
+      ],
+      "next": [
+        "Nắm chắc hợp đồng, hóa đơn thương mại, phiếu đóng gói, vận đơn và chứng từ xuất xứ",
+        "Hiểu mã HS và cách tra cứu chính sách mặt hàng cơ bản",
+        "Biết quy trình khai báo hàng nhập, hàng xuất, hàng kiểm tra thực tế",
+        "Rèn kỹ năng giao tiếp với khách hàng, kho, cảng và bộ phận vận tải"
+      ],
+      "fdi": {
+        "salary": "10–18 triệu/tháng",
+        "english": "Cần đọc hiểu chứng từ xuất nhập khẩu, email và thuật ngữ ngoại thương cơ bản bằng tiếng Anh.",
+        "skills": "Khai báo điện tử, kiểm tra chứng từ, Excel, hiểu quy trình nội bộ và tuân thủ thời hạn.",
+        "discipline": "Yêu cầu cao về tính chính xác, lưu hồ sơ, bảo mật thông tin lô hàng và tuân thủ quy trình."
+      }
+    },
+    {
+      "key": "customs-specialist",
+      "title": "Chuyên viên hải quan",
+      "income": "14–25 triệu/tháng",
+      "desc": "Vị trí nòng cốt xử lý hồ sơ hải quan, khai báo tờ khai, kiểm tra chính sách mặt hàng, làm việc với khách hàng và phối hợp thông quan.",
+      "insight": "Đây là bước chuyển từ nhập liệu hồ sơ sang xử lý nghiệp vụ. Chuyên viên hải quan cần hiểu bản chất hàng hóa, mã HS, trị giá, thuế, xuất xứ và rủi ro hồ sơ để hạn chế sai sót thông quan.",
+      "tasks": [
+        "Khai báo tờ khai hải quan cho hàng xuất nhập khẩu",
+        "Kiểm tra mã HS, thuế suất và chính sách mặt hàng",
+        "Theo dõi phân luồng, kiểm hóa, sửa đổi hoặc hủy tờ khai khi cần",
+        "Làm việc với khách hàng, kho, cảng, hãng tàu và các bộ phận liên quan"
+      ],
+      "skills": [
+        "Mã HS",
+        "Chính sách mặt hàng",
+        "Quy trình thông quan",
+        "Giao tiếp nghiệp vụ"
+      ],
+      "next": [
+        "Hiểu sâu trị giá hải quan, thuế, xuất xứ hàng hóa và giấy phép chuyên ngành",
+        "Xử lý được hồ sơ phức tạp, hàng kiểm tra thực tế hoặc hàng có điều kiện",
+        "Biết giải trình hồ sơ và chuẩn bị chứng từ bổ sung",
+        "Rèn kỹ năng tư vấn cho khách hàng hoặc bộ phận xuất nhập khẩu nội bộ"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng",
+        "english": "Cần đọc hiểu email, hợp đồng, hóa đơn, quy cách hàng hóa và tài liệu kỹ thuật bằng tiếng Anh.",
+        "skills": "Khai báo điện tử, kiểm tra tuân thủ, mã HS, chứng từ xuất xứ, báo cáo nội bộ.",
+        "discipline": "Yêu cầu làm việc chuẩn hóa, đúng quy trình, có bằng chứng hồ sơ và giảm rủi ro tuân thủ."
+      }
+    },
+    {
+      "key": "senior-customs-specialist",
+      "title": "Chuyên viên cấp cao",
+      "income": "25–40 triệu/tháng",
+      "desc": "Phụ trách hồ sơ phức tạp, kiểm soát rủi ro thông quan, tư vấn chính sách mặt hàng, xử lý phát sinh và hướng dẫn nhân sự cấp dưới.",
+      "insight": "Ở cấp này, năng lực quan trọng không chỉ là khai đúng tờ khai mà là biết phòng ngừa rủi ro: sai mã HS, sai trị giá, thiếu giấy phép, sai xuất xứ, chậm thông quan hoặc phát sinh chi phí lưu kho bãi.",
+      "tasks": [
+        "Rà soát hồ sơ hải quan có độ phức tạp cao",
+        "Tư vấn mã HS, thuế, xuất xứ và chính sách mặt hàng",
+        "Xử lý vướng mắc thông quan, kiểm tra sau thông quan hoặc hồ sơ bổ sung",
+        "Hướng dẫn nhân viên mới và kiểm soát chất lượng hồ sơ"
+      ],
+      "skills": [
+        "Tuân thủ hải quan",
+        "Phân tích rủi ro hồ sơ",
+        "Tư vấn nghiệp vụ",
+        "Kiểm tra sau thông quan"
+      ],
+      "next": [
+        "Có khả năng thiết lập quy trình kiểm soát hồ sơ hải quan",
+        "Hiểu quản trị rủi ro tuân thủ trong doanh nghiệp xuất nhập khẩu",
+        "Biết đào tạo đội nhóm và phân công công việc",
+        "Phát triển năng lực làm việc với khách hàng lớn hoặc doanh nghiệp FDI"
+      ],
+      "fdi": {
+        "salary": "35–60 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá tốt để trao đổi với nhà máy, tập đoàn mẹ, nhà cung cấp và đơn vị logistics quốc tế.",
+        "skills": "Tuân thủ hải quan, phân loại hàng hóa, xuất xứ, kiểm soát chứng từ, báo cáo rủi ro.",
+        "discipline": "Áp lực cao về tuân thủ, lưu vết hồ sơ, kiểm tra nội bộ và trách nhiệm khi có sai sót khai báo."
+      }
+    },
+    {
+      "key": "customs-team-leader",
+      "title": "Trưởng nhóm hải quan",
+      "income": "35–60 triệu/tháng",
+      "desc": "Quản lý nhóm khai báo và thủ tục hải quan, phân công hồ sơ, kiểm soát tiến độ thông quan, chất lượng khai báo và xử lý phát sinh.",
+      "insight": "Trưởng nhóm hải quan cần chuyển từ xử lý hồ sơ cá nhân sang quản lý năng lực đội nhóm, phân luồng việc, kiểm soát rủi ro và đảm bảo dịch vụ thông quan ổn định cho nhiều khách hàng hoặc nhiều dòng hàng.",
+      "tasks": [
+        "Phân công và kiểm tra hồ sơ của nhóm",
+        "Theo dõi tiến độ thông quan nhiều lô hàng cùng lúc",
+        "Xử lý hồ sơ khó, khiếu nại, chậm trễ hoặc phát sinh chi phí",
+        "Báo cáo tình trạng thông quan, rủi ro và hiệu suất đội nhóm"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Kiểm soát tiến độ thông quan",
+        "Xử lý phát sinh",
+        "Đào tạo nghiệp vụ"
+      ],
+      "next": [
+        "Xây dựng quy trình khai báo và kiểm soát hồ sơ chuẩn hóa",
+        "Biết đo lường năng suất, tỷ lệ lỗi và nguyên nhân chậm thông quan",
+        "Có khả năng làm việc với khách hàng lớn, nhà máy, cảng và cơ quan liên quan",
+        "Rèn kỹ năng quản lý hiệu suất, dịch vụ và chi phí"
+      ],
+      "fdi": {
+        "salary": "55–90 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, viết báo cáo, trao đổi với quản lý nước ngoài và xử lý vấn đề liên phòng ban.",
+        "skills": "Quản lý tuân thủ, điều phối nhóm, báo cáo hiệu suất, kiểm soát rủi ro và tối ưu quy trình.",
+        "discipline": "Yêu cầu cao về minh bạch, đúng hạn, chuẩn hóa hồ sơ, kiểm soát lỗi và bảo vệ doanh nghiệp trước rủi ro pháp lý."
+      }
+    },
+    {
+      "key": "customs-manager",
+      "title": "Trưởng phòng hải quan",
+      "income": "50–100+ triệu/tháng",
+      "desc": "Cấp quản lý phòng ban, chịu trách nhiệm toàn diện về hoạt động hải quan, tuân thủ xuất nhập khẩu, quy trình thông quan, rủi ro pháp lý, chi phí và hiệu quả dịch vụ.",
+      "insight": "Ở cấp trưởng phòng, năng lực khai báo chỉ là nền tảng. Điều quan trọng hơn là quản trị tuân thủ, thiết kế quy trình, quản lý rủi ro, làm việc với lãnh đạo, khách hàng lớn, nhà máy và các đối tác trong chuỗi cung ứng.",
+      "tasks": [
+        "Quản lý toàn bộ hoạt động hải quan và thông quan",
+        "Xây dựng quy trình kiểm soát tuân thủ xuất nhập khẩu",
+        "Làm việc với ban lãnh đạo, khách hàng lớn, cơ quan liên quan và đối tác logistics",
+        "Quản lý chi phí, chất lượng dịch vụ, rủi ro hồ sơ và hiệu suất phòng ban"
+      ],
+      "skills": [
+        "Quản trị tuân thủ hải quan",
+        "Lãnh đạo phòng ban",
+        "Quản lý rủi ro xuất nhập khẩu",
+        "Tối ưu quy trình thông quan"
+      ],
+      "next": [
+        "Mở rộng sang quản lý xuất nhập khẩu",
+        "Mở rộng sang quản lý logistics",
+        "Phát triển thành quản lý tuân thủ thương mại quốc tế",
+        "Tham gia quản trị chuỗi cung ứng hoặc vận hành khu vực"
+      ],
+      "fdi": {
+        "salary": "80–160+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn mẹ, nhà máy, khách hàng quốc tế, đơn vị vận tải và kiểm toán tuân thủ.",
+        "skills": "Chiến lược tuân thủ, quản lý rủi ro, quản trị đội nhóm, cải tiến quy trình, phân tích dữ liệu thông quan.",
+        "discipline": "Áp lực rất cao về trách nhiệm pháp lý, kiểm tra nội bộ, kiểm tra sau thông quan, chi phí phát sinh và uy tín doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nhan-vien-khai-bao-hai-quan",
+      "title": "Nhân viên khai báo hải quan",
+      "short": "Chuẩn bị chứng từ, nhập dữ liệu tờ khai và theo dõi trạng thái khai báo trên hệ thống.",
+      "subtitle": "Phù hợp người mới bắt đầu trong logistics, xuất nhập khẩu và thủ tục hải quan.",
+      "role": "Hỗ trợ khai báo tờ khai hải quan, kiểm tra chứng từ cơ bản và theo dõi quá trình xử lý hồ sơ.",
+      "responsibilities": [
+        "Đảm bảo thông tin khai báo khớp với chứng từ.",
+        "Theo dõi tờ khai đúng tiến độ.",
+        "Hỗ trợ bổ sung hồ sơ khi có yêu cầu."
+      ],
+      "tasks": [
+        "Kiểm tra hóa đơn thương mại, phiếu đóng gói, vận đơn và hợp đồng.",
+        "Nhập dữ liệu khai báo lên phần mềm.",
+        "Theo dõi phân luồng và trạng thái xử lý tờ khai.",
+        "Lưu trữ hồ sơ hải quan sau thông quan."
+      ],
+      "skills": [
+        "Chứng từ xuất nhập khẩu",
+        "Khai báo điện tử",
+        "Cẩn thận",
+        "Excel cơ bản"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học logistics, ngoại thương, kinh doanh quốc tế, kinh tế, hải quan hoặc ngành liên quan.",
+        "Có thể trái ngành nếu đã học nghiệp vụ xuất nhập khẩu và khai báo hải quan thực tế."
+      ],
+      "day": [
+        "Sáng kiểm tra danh sách lô hàng cần khai báo và bộ chứng từ nhận được.",
+        "Trong ngày nhập tờ khai, kiểm tra phản hồi hệ thống và phối hợp với khách hàng hoặc bộ phận chứng từ.",
+        "Cuối ngày cập nhật trạng thái tờ khai, hồ sơ tồn và kế hoạch thông quan hôm sau."
+      ],
+      "next": "Muốn lên chuyên viên hải quan cần học sâu mã HS, thuế, chính sách mặt hàng, trị giá hải quan và quy trình xử lý phát sinh."
+    },
+    {
+      "key": "chuyen-vien-thu-tuc-hai-quan",
+      "title": "Chuyên viên thủ tục hải quan",
+      "short": "Xử lý hồ sơ thông quan, kiểm tra chính sách mặt hàng, phối hợp chứng từ, cảng, kho và cơ quan liên quan.",
+      "subtitle": "Vị trí nòng cốt trong doanh nghiệp logistics, đại lý hải quan hoặc doanh nghiệp xuất nhập khẩu.",
+      "role": "Đảm bảo hồ sơ hải quan được chuẩn bị đúng, khai báo đúng và xử lý thông quan đúng thời hạn.",
+      "responsibilities": [
+        "Kiểm soát tính đầy đủ và hợp lệ của hồ sơ.",
+        "Tư vấn nghiệp vụ cơ bản cho khách hàng hoặc bộ phận nội bộ.",
+        "Giảm rủi ro chậm thông quan, sai mã HS, sai thuế hoặc thiếu giấy phép."
+      ],
+      "tasks": [
+        "Kiểm tra mã HS, thuế suất và chính sách nhập khẩu hoặc xuất khẩu.",
+        "Chuẩn bị hồ sơ giấy phép, kiểm tra chuyên ngành nếu có.",
+        "Theo dõi kiểm hóa, sửa tờ khai, hủy tờ khai hoặc bổ sung hồ sơ.",
+        "Làm việc với kho, cảng, vận tải, chứng từ và khách hàng."
+      ],
+      "skills": [
+        "Mã HS",
+        "Chính sách mặt hàng",
+        "Quy trình thông quan",
+        "Giao tiếp nghiệp vụ"
+      ],
+      "degree": [
+        "Đại học logistics, ngoại thương, kinh doanh quốc tế, kinh tế đối ngoại, luật thương mại hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm thực tế với hàng nhập khẩu, hàng xuất khẩu hoặc hàng chuyên ngành."
+      ],
+      "day": [
+        "Sáng rà soát lô hàng cần thông quan, chứng từ còn thiếu và rủi ro hồ sơ.",
+        "Trong ngày khai báo, xử lý phản hồi, phối hợp các bên và cập nhật trạng thái thông quan.",
+        "Cuối ngày tổng hợp lô hàng đã thông quan, lô hàng vướng và việc cần xử lý tiếp."
+      ],
+      "next": "Có thể phát triển lên chuyên viên cấp cao nếu xử lý được hồ sơ phức tạp, hàng có điều kiện, trị giá, xuất xứ và rủi ro tuân thủ."
+    },
+    {
+      "key": "chuyen-vien-thong-quan",
+      "title": "Chuyên viên thông quan",
+      "short": "Theo dõi và xử lý toàn bộ quá trình thông quan để hàng hóa được giải phóng đúng tiến độ.",
+      "subtitle": "Phù hợp người chịu áp lực tốt, giao tiếp nhanh và xử lý tình huống tốt.",
+      "role": "Điều phối quá trình thông quan từ hồ sơ, tờ khai, kiểm hóa, thuế, cảng, kho đến giao hàng.",
+      "responsibilities": [
+        "Đảm bảo hàng hóa được thông quan đúng thời hạn.",
+        "Xử lý vướng mắc phát sinh trong quá trình kiểm tra hồ sơ hoặc kiểm tra thực tế.",
+        "Cảnh báo chi phí lưu kho, lưu bãi, chậm giao hàng và rủi ro dịch vụ."
+      ],
+      "tasks": [
+        "Theo dõi lịch tàu, lịch hàng về, thời hạn lưu kho và thời hạn làm thủ tục.",
+        "Phối hợp khai báo, nộp thuế, kiểm hóa và lấy hàng.",
+        "Cập nhật tiến độ thông quan cho khách hàng hoặc bộ phận nội bộ.",
+        "Xử lý phát sinh tại cảng, kho, sân bay hoặc cửa khẩu."
+      ],
+      "skills": [
+        "Điều phối thông quan",
+        "Xử lý tình huống",
+        "Giao tiếp với nhiều bên",
+        "Theo dõi tiến độ"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học logistics, ngoại thương, vận tải, kinh doanh quốc tế hoặc ngành liên quan.",
+        "Kinh nghiệm thực tế tại cảng, sân bay, cửa khẩu hoặc công ty giao nhận là lợi thế."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch hàng đến, tình trạng tờ khai, thuế và kế hoạch lấy hàng.",
+        "Trong ngày theo sát thông quan, kiểm hóa, lệnh giao hàng, kho bãi và vận tải.",
+        "Cuối ngày cập nhật tình trạng lô hàng, chi phí phát sinh và vấn đề cần xử lý."
+      ],
+      "next": "Có thể phát triển lên chuyên viên cấp cao, trưởng nhóm hải quan hoặc chuyển sang điều phối logistics, xuất nhập khẩu."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Chứng từ xuất nhập khẩu",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Mã HS và chính sách mặt hàng",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Khai báo hải quan điện tử",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Tuân thủ hải quan",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp và xử lý phát sinh",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Hệ thống và phần mềm",
+      "items": [
+        {
+          "text": "VNACCS/VCIS",
+          "url": ""
+        },
+        {
+          "text": "Cổng Dịch vụ công trực tuyến Hải quan",
+          "url": ""
+        },
+        {
+          "text": "Cơ chế một cửa quốc gia",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm khai báo hải quan điện tử",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống quản lý vận tải hoặc quản lý kho",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ nghiệp vụ khai hải quan",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ nghiệp vụ đại lý làm thủ tục hải quan",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ xuất nhập khẩu thực tế",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ logistics và quản lý chuỗi cung ứng",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chứng từ ngoại thương",
+          "url": ""
+        },
+        {
+          "text": "Hiểu Incoterms",
+          "url": ""
+        },
+        {
+          "text": "Hiểu thanh toán quốc tế",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng tra cứu văn bản pháp luật",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Nhập liệu tờ khai",
+      "Cao",
+      "Phần mềm và AI có thể hỗ trợ trích xuất thông tin từ hóa đơn, phiếu đóng gói, vận đơn và tự động điền dữ liệu nếu chứng từ chuẩn."
+    ],
+    [
+      "Kiểm tra chứng từ cơ bản",
+      "Trung bình – cao",
+      "AI có thể phát hiện thiếu thông tin, sai định dạng, chênh lệch số lượng, trị giá hoặc dữ liệu không khớp giữa các chứng từ."
+    ],
+    [
+      "Tra cứu mã HS sơ bộ",
+      "Trung bình",
+      "AI có thể gợi ý mã HS dựa trên mô tả hàng hóa, nhưng quyết định cuối cùng vẫn cần người hiểu bản chất hàng, quy định và rủi ro pháp lý."
+    ],
+    [
+      "Xử lý phát sinh thông quan",
+      "Thấp – trung bình",
+      "Các tình huống như kiểm hóa, giấy phép, giải trình, sửa tờ khai, vướng chính sách hoặc làm việc với nhiều bên vẫn cần kinh nghiệm con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Nâng cấp từ nhập liệu tờ khai sang tư duy tuân thủ hải quan, rủi ro hồ sơ và chính sách mặt hàng.",
+      "Biết dùng phần mềm khai báo, hệ thống hải quan điện tử, công cụ tra cứu và AI để kiểm tra chứng từ nhanh hơn.",
+      "Hiểu sâu mã HS, trị giá hải quan, xuất xứ, thuế, giấy phép chuyên ngành và kiểm tra sau thông quan.",
+      "Rèn kỹ năng giải trình, tư vấn khách hàng, phối hợp đa bên và xử lý tình huống khó.",
+      "Học tiếng Anh chứng từ, ngoại thương và logistics để làm việc với doanh nghiệp FDI hoặc chuỗi cung ứng quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "Hải quan số làm giảm việc nhập liệu thủ công",
+      "Tờ khai điện tử, dữ liệu số, dịch vụ công trực tuyến và cơ chế một cửa sẽ tiếp tục giảm nhu cầu với các vị trí chỉ nhập liệu chứng từ."
+    ],
+    [
+      "Nhu cầu nhân sự tuân thủ tăng",
+      "Doanh nghiệp xuất nhập khẩu vẫn cần người hiểu mã HS, thuế, xuất xứ, giấy phép, kiểm tra sau thông quan và rủi ro pháp lý."
+    ],
+    [
+      "Thương mại điện tử xuyên biên giới tạo thêm áp lực mới",
+      "Số lượng lô hàng nhỏ, tốc độ xử lý nhanh và yêu cầu quản lý dữ liệu sẽ khiến nghề hải quan cần thành thạo công nghệ hơn."
+    ],
+    [
+      "Doanh nghiệp FDI cần chuẩn hóa hồ sơ cao hơn",
+      "Các nhà máy và tập đoàn quốc tế yêu cầu hồ sơ hải quan rõ ràng, có lưu vết, kiểm soát nội bộ và báo cáo tuân thủ chặt chẽ."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Xuất nhập khẩu",
+      "url": "/nghe-nghiep/xuat-nhap-khau",
+      "desc": "Gần với hải quan ở phần chứng từ, hợp đồng, thanh toán, vận chuyển quốc tế và phối hợp đơn hàng xuất nhập khẩu."
+    },
+    {
+      "title": "Logistics",
+      "url": "/nghe-nghiep/logistics",
+      "desc": "Phù hợp người muốn mở rộng từ thủ tục hải quan sang vận tải, kho bãi, giao nhận, điều phối và chuỗi cung ứng."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Trung tâm xuất nhập khẩu, cảng biển, logistics, kho bãi, hàng không, sản xuất và thương mại lớn sau sắp xếp địa giới, nhu cầu nhân sự hải quan và thông quan rất cao."
+    ],
+    [
+      "Hải Phòng mới",
+      "Rất cao",
+      "Cửa ngõ cảng biển lớn ở miền Bắc, có lợi thế về cảng, logistics, công nghiệp, xuất nhập khẩu và chuỗi cung ứng khu vực."
+    ],
+    [
+      "Quảng Ninh",
+      "Cao",
+      "Mạnh về cửa khẩu, cảng biển, thương mại biên giới, logistics và luồng hàng xuất nhập khẩu với Trung Quốc."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Tập trung công nghiệp, logistics, kho bãi, sản xuất FDI và kết nối vùng kinh tế phía Nam."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Trung bình – cao",
+      "Có vai trò logistics miền Trung, cảng biển, sân bay, thương mại, du lịch và kết nối hành lang kinh tế Đông – Tây."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Mạnh về sản xuất điện tử, khu công nghiệp, doanh nghiệp FDI và nhu cầu thủ tục hải quan cho hàng linh kiện, máy móc, nguyên phụ liệu."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh khi hàng về cảng, sát giờ cắt máng, cần giao gấp, bị phân luồng kiểm tra hoặc thiếu chứng từ.",
+        "Sai mã HS, sai trị giá, thiếu giấy phép hoặc khai báo không khớp có thể gây chậm thông quan, phát sinh chi phí và rủi ro pháp lý.",
+        "Công việc đòi hỏi phản hồi nhanh, theo dõi nhiều lô hàng cùng lúc và phối hợp nhiều bên."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Công việc văn phòng có thể ổn định hơn nhưng vẫn thường phát sinh ngoài giờ khi hàng về muộn, tàu đổi lịch hoặc khách cần xử lý gấp.",
+        "Vị trí thông quan, hiện trường cảng, sân bay hoặc cửa khẩu có thể phải di chuyển và xử lý việc theo thời gian thực tế của lô hàng.",
+        "Khi lên trưởng nhóm hoặc trưởng phòng, thời gian linh hoạt hơn nhưng trách nhiệm và áp lực xử lý sự cố tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính, kiểm tra chứng từ và theo dõi hệ thống lâu dễ gây mỏi mắt, đau cổ, đau lưng.",
+        "Áp lực deadline, chi phí lưu kho bãi và lỗi hồ sơ có thể gây căng thẳng tinh thần.",
+        "Người làm hiện trường cảng, sân bay, cửa khẩu cần chú ý di chuyển, thời tiết, an toàn và giờ giấc thất thường."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Người chỉ biết nhập tờ khai sẽ khó tăng lương mạnh khi hệ thống và AI ngày càng hỗ trợ tự động hóa.",
+        "Người hiểu mã HS, thuế, xuất xứ, giấy phép, kiểm tra sau thông quan và tuân thủ sẽ có giá trị cao hơn.",
+        "Hải quan là nghề cần bình tĩnh: một lỗi nhỏ trong chứng từ có thể kéo theo nhiều bước xử lý và chi phí phát sinh."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học cách nhập tờ khai mà không hiểu bản chất chứng từ và hàng hóa.",
+    "Không cập nhật quy định mới về chính sách mặt hàng, giấy phép, thuế và xuất xứ.",
+    "Chọn mã HS theo thói quen hoặc theo người khác mà không kiểm tra cơ sở phân loại.",
+    "Không lưu hồ sơ, email, giải trình và chứng từ bổ sung đầy đủ.",
+    "Thiếu kỹ năng giao tiếp với khách hàng, kho, cảng, vận tải và các bộ phận liên quan.",
+    "Không học tiếng Anh chứng từ nên khó xử lý hồ sơ FDI hoặc khách hàng quốc tế."
+  ],
+  "faq": [
+    [
+      "Nghề hải quan trong doanh nghiệp có phải là công chức hải quan không?",
+      "Không nhất thiết. Trong hồ sơ này, nghề hải quan được hiểu là nhân sự làm khai báo, thủ tục và thông quan trong doanh nghiệp logistics, đại lý hải quan hoặc doanh nghiệp xuất nhập khẩu. Công chức hải quan là nhóm làm việc trong cơ quan nhà nước và có cơ chế tuyển dụng riêng."
+    ],
+    [
+      "Nghề hải quan có dễ xin việc không?",
+      "Có nếu người học nắm chứng từ xuất nhập khẩu, khai báo điện tử, mã HS, quy trình thông quan và chịu được áp lực hồ sơ. Các khu vực có cảng, sân bay, cửa khẩu, khu công nghiệp và doanh nghiệp FDI thường có nhu cầu cao."
+    ],
+    [
+      "Người trái ngành có học hải quan được không?",
+      "Có thể. Người trái ngành nên học từ chứng từ xuất nhập khẩu, Incoterms, vận tải quốc tế, khai báo hải quan điện tử, mã HS, thuế và quy trình thông quan thực tế."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm hải quan?",
+      "Thông thường cần khoảng 4–7 năm nếu có kinh nghiệm xử lý nhiều loại hàng, hiểu chính sách mặt hàng, có khả năng kiểm soát hồ sơ, hướng dẫn nhân sự và xử lý phát sinh."
+    ],
+    [
+      "AI có làm nghề hải quan mất việc không?",
+      "AI sẽ ảnh hưởng mạnh đến phần nhập liệu và kiểm tra chứng từ cơ bản. Tuy nhiên, các phần việc liên quan đến phân loại hàng hóa, giải trình, tuân thủ, xử lý phát sinh, kiểm tra sau thông quan và quản lý rủi ro vẫn cần con người có chuyên môn."
+    ],
+    [
+      "Làm hải quan cần tiếng Anh không?",
+      "Cần ở mức đọc hiểu chứng từ ngoại thương. Nếu muốn làm ở doanh nghiệp FDI, logistics quốc tế hoặc lên cấp quản lý, tiếng Anh là lợi thế rất lớn."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Đại học Ngoại thương",
+      "strength": "Mạnh về kinh tế đối ngoại, ngoại thương, logistics, thương mại quốc tế và nghiệp vụ xuất nhập khẩu.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Giao thông Vận tải TP.HCM",
+      "strength": "Phù hợp với logistics, vận tải, cảng biển, giao nhận và chuỗi cung ứng.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Hàng hải Việt Nam",
+      "strength": "Có thế mạnh về hàng hải, logistics, cảng biển, vận tải quốc tế và kinh tế vận tải.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Kinh tế TP.HCM",
+      "strength": "Có nền tảng tốt về kinh doanh quốc tế, logistics, quản trị chuỗi cung ứng và thương mại.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Tài chính",
+      "strength": "Phù hợp người muốn học tài chính, thuế, hải quan, kế toán và chính sách quản lý nhà nước trong lĩnh vực kinh tế.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Hải quan là nghề quan trọng trong logistics, chuỗi cung ứng và ngoại thương, phù hợp với người cẩn thận, kỷ luật, thích hồ sơ, quy định và xử lý quy trình. Nghề này có nhu cầu ổn định tại các trung tâm cảng biển, sân bay, cửa khẩu, khu công nghiệp và doanh nghiệp FDI. Tuy nhiên, để phát triển dài hạn, người làm hải quan cần vượt khỏi việc nhập tờ khai, nâng cấp lên năng lực tuân thủ, mã HS, thuế, xuất xứ, chính sách mặt hàng, kiểm tra sau thông quan, công nghệ hải quan số và giao tiếp đa bên."
+}

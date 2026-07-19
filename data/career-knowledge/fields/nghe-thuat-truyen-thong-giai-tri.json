@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "fieldSlug": "nghe-thuat-truyen-thong-giai-tri",
+  "fieldName": "Nghệ thuật – Truyền thông – Giải trí",
+  "status": "ready",
+  "employerMindset": "Nhà tuyển dụng đánh giá khả năng sáng tạo, kể chuyện, chất lượng tác phẩm và năng lực làm việc theo dự án. Ứng viên mạnh cần chứng minh mức độ hiểu sáng tạo, kể chuyện, sản xuất và chất lượng tác phẩm, giải thích rõ vai trò cá nhân và đưa ra kết quả có thể kiểm chứng. Nhà tuyển dụng thường đánh giá cao người biết liên hệ kiến thức với tình huống thực tế thay vì chỉ liệt kê công cụ hoặc bằng cấp.",
+  "hiringSignals": [
+    "Sáng tạo",
+    "Kể chuyện",
+    "Sản xuất",
+    "Làm việc dự án",
+    "Khả năng giải thích quyết định liên quan đến sáng tạo, kể chuyện, sản xuất và chất lượng tác phẩm",
+    "Kỷ luật theo dõi công việc và cải thiện từ phản hồi"
+  ],
+  "fitSignals": [
+    "Quan tâm đến sáng tạo",
+    "Sẵn sàng phát triển kể chuyện",
+    "Có trách nhiệm với chất lượng đầu ra",
+    "Chủ động học từ phản hồi thực tế",
+    "Có thể duy trì chất lượng trong môi trường thực tế"
+  ],
+  "avoidSignals": [
+    "Chỉ quan tâm chức danh nhưng chưa hiểu công việc",
+    "Không muốn cập nhật kỹ năng",
+    "Ngại nhận phản hồi hoặc chịu trách nhiệm",
+    "Chỉ muốn học lý thuyết mà không thực hành"
+  ],
+  "coreSkills": [
+    {
+      "key": "skill-1",
+      "title": "Sáng tạo",
+      "summary": "Sáng tạo là năng lực thường được dùng để đánh giá mức độ sẵn sàng trong lĩnh vực Nghệ thuật – Truyền thông – Giải trí.",
+      "examples": [
+        "Ví dụ thực tế thể hiện sáng tạo",
+        "Kết quả có thể kiểm chứng liên quan đến sáng tạo",
+        "Ví dụ thực tế có bối cảnh và kết quả",
+        "Đầu ra có thể kiểm chứng"
+      ]
+    },
+    {
+      "key": "skill-2",
+      "title": "Kể chuyện",
+      "summary": "Kể chuyện là năng lực thường được dùng để đánh giá mức độ sẵn sàng trong lĩnh vực Nghệ thuật – Truyền thông – Giải trí.",
+      "examples": [
+        "Ví dụ thực tế thể hiện kể chuyện",
+        "Kết quả có thể kiểm chứng liên quan đến kể chuyện",
+        "Ví dụ thực tế có bối cảnh và kết quả",
+        "Đầu ra có thể kiểm chứng"
+      ]
+    },
+    {
+      "key": "skill-3",
+      "title": "Sản xuất",
+      "summary": "Sản xuất là năng lực thường được dùng để đánh giá mức độ sẵn sàng trong lĩnh vực Nghệ thuật – Truyền thông – Giải trí.",
+      "examples": [
+        "Ví dụ thực tế thể hiện sản xuất",
+        "Kết quả có thể kiểm chứng liên quan đến sản xuất",
+        "Ví dụ thực tế có bối cảnh và kết quả",
+        "Đầu ra có thể kiểm chứng"
+      ]
+    },
+    {
+      "key": "skill-4",
+      "title": "Làm việc dự án",
+      "summary": "Làm việc dự án là năng lực thường được dùng để đánh giá mức độ sẵn sàng trong lĩnh vực Nghệ thuật – Truyền thông – Giải trí.",
+      "examples": [
+        "Ví dụ thực tế thể hiện làm việc dự án",
+        "Kết quả có thể kiểm chứng liên quan đến làm việc dự án",
+        "Ví dụ thực tế có bối cảnh và kết quả",
+        "Đầu ra có thể kiểm chứng"
+      ]
+    }
+  ],
+  "evidencePrinciples": [
+    "Ưu tiên kết quả có thể kiểm chứng thay vì mô tả chung",
+    "Nêu rõ vai trò cá nhân, bối cảnh, hành động và kết quả",
+    "Chọn bằng chứng phù hợp với cấp độ vị trí mục tiêu",
+    "Gắn bằng chứng với yêu cầu xuất hiện lặp lại trong JD",
+    "Phân biệt rõ đóng góp cá nhân và kết quả của cả nhóm",
+    "Ưu tiên bằng chứng như showreel, tác phẩm, dự án và vai trò sáng tạo"
+  ],
+  "interviewThemes": [
+    {
+      "question": "Hãy kể về một tình huống bạn giải quyết vấn đề thực tế.",
+      "employerIntent": "Kiểm tra tư duy, mức độ chủ động và trách nhiệm với kết quả.",
+      "preparationAdvice": "Chuẩn bị câu trả lời theo bối cảnh, hành động, kết quả và bài học."
+    },
+    {
+      "question": "Bạn học kỹ năng mới như thế nào?",
+      "employerIntent": "Đánh giá khả năng tự học và thích nghi.",
+      "preparationAdvice": "Nêu ví dụ cụ thể về cách học, thực hành và áp dụng."
+    },
+    {
+      "question": "Bạn từng nhận phản hồi khó và cải thiện ra sao?",
+      "employerIntent": "Đánh giá khả năng học hỏi, thích nghi và chịu trách nhiệm.",
+      "preparationAdvice": "Chuẩn bị một tình huống có thay đổi hành vi hoặc kết quả sau phản hồi."
+    }
+  ],
+  "commonFailures": [
+    "CV chỉ liệt kê nhiệm vụ mà không nêu kết quả",
+    "Ứng tuyển sai cấp độ so với kinh nghiệm",
+    "Không nghiên cứu JD và doanh nghiệp",
+    "Trả lời phỏng vấn chung chung, thiếu ví dụ",
+    "Không thể hiện mức độ thành thạo công cụ",
+    "Thiếu ví dụ cho kỹ năng cốt lõi"
+  ],
+  "portfolioGuidance": {
+    "priority": "high",
+    "summary": "Portfolio hoặc bằng chứng năng lực nên tập trung vào quy trình, vai trò cá nhân và chất lượng đầu ra. Mỗi sản phẩm nên làm rõ bối cảnh, vai trò, quy trình và kết quả liên quan đến sáng tạo, kể chuyện, sản xuất và chất lượng tác phẩm.",
+    "recommendedContents": [
+      "Bài thực hành hoặc dự án",
+      "Case study có bối cảnh và kết quả",
+      "Sản phẩm hoặc tài liệu minh họa",
+      "Case study có bài học",
+      "Bằng chứng vai trò cá nhân"
+    ]
+  },
+  "certificateGuidance": {
+    "priority": "low",
+    "summary": "Chứng chỉ chỉ có giá trị khi hỗ trợ đúng yêu cầu nghề và đi kèm khả năng áp dụng thực tế. Chỉ nên ưu tiên chứng chỉ xuất hiện thường xuyên trong JD và có thể áp dụng vào công việc."
+  },
+  "englishGuidance": {
+    "priority": "medium",
+    "summary": "Tiếng Anh giúp đọc tài liệu, sử dụng công cụ và mở rộng cơ hội ở doanh nghiệp có yếu tố quốc tế. Nên luyện từ vựng và tình huống giao tiếp thực tế của lĩnh vực."
+  },
+  "networkingGuidance": {
+    "priority": "high",
+    "summary": "Networking nên được dùng để hiểu thị trường và tiếp cận cơ hội phù hợp, không thay thế năng lực thực tế. Nên xây quan hệ bằng cách chia sẻ giá trị và tham gia cộng đồng chuyên môn."
+  },
+  "aiGuidance": {
+    "priority": "high",
+    "impact": "AI đang thay đổi cách thực hiện các nhiệm vụ lặp lại và nâng yêu cầu về tư duy, kiểm tra và ra quyết định.",
+    "preparation": [
+      "Học cách dùng AI để hỗ trợ nghiên cứu và chuẩn bị",
+      "Kiểm tra đầu ra thay vì phụ thuộc hoàn toàn",
+      "Phát triển năng lực khó tự động hóa",
+      "Ghi rõ phần nào do AI hỗ trợ và phần nào do bạn chịu trách nhiệm",
+      "Không đưa dữ liệu nhạy cảm vào công cụ công cộng"
+    ]
+  },
+  "careerSwitchGuidance": [
+    "Xác định kỹ năng có thể chuyển đổi",
+    "Chọn cấp độ thực tế",
+    "Tạo một bằng chứng liên quan trước khi ứng tuyển",
+    "Chuẩn bị câu chuyện chuyển nghề nhất quán",
+    "Đối chiếu kỹ năng chuyển đổi với JD mục tiêu"
+  ],
+  "first90DaysFocus": [
+    "Hiểu quy trình và tiêu chuẩn đầu ra",
+    "Xây quan hệ làm việc với các bên liên quan",
+    "Hoàn thành một đầu việc có kết quả rõ ràng",
+    "Xin phản hồi định kỳ và điều chỉnh cách làm",
+    "Hoàn thành một đầu việc có kết quả đo được"
+  ],
+  "sourceNotes": [
+    "Dữ liệu nghề nghiệp và Job Plan trên CareerInsight.vn",
+    "Mẫu yêu cầu thường gặp trong mô tả công việc theo lĩnh vực",
+    "Khung đánh giá năng lực, bằng chứng và phỏng vấn theo lĩnh vực"
+  ],
+  "reviewedAt": "2026-07-15"
+}

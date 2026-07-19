@@ -1,0 +1,703 @@
+{
+  "context": {
+    "field": "Nghề kỹ thuật – Lao động tay nghề",
+    "fieldUrl": "/linh-vuc/nghe-ky-thuat-lao-dong-tay-nghe",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Điện dân dụng",
+  "lead": "Nghề điện dân dụng phù hợp với người thích kỹ thuật thực hành, cẩn thận, có trách nhiệm với an toàn và muốn một nghề tay nghề có nhu cầu ổn định trong nhà ở, chung cư, cửa hàng, văn phòng, công trình dân dụng và dịch vụ sửa chữa. Đây là nghề có thể bắt đầu từ trung cấp, sơ cấp hoặc học nghề thực tế, nhưng để đi xa người làm điện dân dụng cần vượt khỏi việc lắp đặt đơn lẻ, nắm chắc an toàn điện, đọc bản vẽ, tính tải, tủ điện, thiết bị bảo vệ, hệ thống chiếu sáng, điện nhẹ cơ bản, năng lượng mặt trời dân dụng, bảo trì và quản lý đội thi công.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "2/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích làm kỹ thuật thực tế",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận và kỷ luật",
+        "ci-good"
+      ],
+      [
+        "Chịu khó di chuyển",
+        "ci-good"
+      ],
+      [
+        "Rủi ro an toàn cao",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ẩu hoặc sợ điện",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Logic kỹ thuật",
+        "Cao"
+      ],
+      [
+        "Giao tiếp khách hàng",
+        "Trung bình – cao"
+      ],
+      [
+        "Khéo tay",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Luôn đặt an toàn điện lên trước tốc độ làm việc.",
+      "Biết đọc sơ đồ điện, bản vẽ mặt bằng điện và hiểu nguyên lý thiết bị bảo vệ.",
+      "Có thói quen kiểm tra, đo đạc, thử tải và bàn giao rõ ràng.",
+      "Giao tiếp tốt với chủ nhà, chủ công trình, đội xây dựng, nội thất và nhà cung cấp thiết bị.",
+      "Không ngừng học thiết bị mới như nhà thông minh, điện nhẹ, camera, mạng, năng lượng mặt trời dân dụng và hệ thống sạc xe điện gia đình."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Điện dân dụng"
+    ],
+    [
+      "Tên quốc tế",
+      "Residential Electrician"
+    ],
+    [
+      "Lĩnh vực",
+      "Nghề kỹ thuật – lao động tay nghề"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật thực hành, lắp đặt, sửa chữa, bảo trì"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–45"
+    ],
+    [
+      "Môi trường",
+      "Nhà ở, căn hộ, công trình dân dụng, cửa hàng, văn phòng, công trình cải tạo"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Rủi ro nghề nghiệp",
+      "Điện giật, cháy nổ, té ngã khi làm trên cao, sai tải, sai đấu nối, làm việc trong không gian chật hẹp"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Chủ nhà, chủ đầu tư nhỏ, đội xây dựng, đội nội thất, kỹ sư điện, kỹ sư cơ điện công trình, nhà cung cấp thiết bị điện, đơn vị bảo trì, đơn vị phòng cháy chữa cháy"
+    ]
+  ],
+  "path": [
+    {
+      "key": "residential-electrical-technician",
+      "title": "Kỹ thuật viên điện dân dụng",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, thường phụ trách lắp đặt, sửa chữa, đi dây, lắp ổ cắm, công tắc, đèn, quạt, bình nóng lạnh, thiết bị điện gia dụng và hỗ trợ thi công điện trong nhà ở hoặc công trình dân dụng nhỏ.",
+      "insight": "Đây là giai đoạn xây nền tay nghề. Người mới không nên chỉ học làm nhanh, mà phải hiểu nguyên lý an toàn, cách ngắt điện, đo kiểm, đọc sơ đồ đơn giản và xử lý sự cố đúng quy trình.",
+      "tasks": [
+        "Lắp đặt ổ cắm, công tắc, đèn chiếu sáng, quạt và thiết bị điện dân dụng",
+        "Đi dây, luồn ống, kéo cáp và đấu nối theo hướng dẫn",
+        "Kiểm tra điện áp, thông mạch, rò điện và tải cơ bản",
+        "Sửa chữa sự cố điện đơn giản trong nhà ở, cửa hàng hoặc văn phòng nhỏ"
+      ],
+      "skills": [
+        "Sử dụng đồng hồ đo điện",
+        "Đọc sơ đồ điện cơ bản",
+        "Đấu nối thiết bị dân dụng",
+        "An toàn điện cơ bản"
+      ],
+      "next": [
+        "Nắm chắc nguyên tắc ngắt điện, kiểm tra không điện và làm việc an toàn",
+        "Biết đọc sơ đồ điện dân dụng cơ bản",
+        "Làm được các hạng mục lắp đặt phổ biến trong nhà ở",
+        "Rèn kỹ năng giao tiếp với khách hàng và ghi nhận yêu cầu rõ ràng",
+        "Hiểu vật tư điện cơ bản như dây dẫn, ống luồn, aptomat, cầu dao chống rò và thiết bị bảo vệ"
+      ],
+      "fdi": {
+        "salary": "10–18 triệu/tháng",
+        "english": "Tiếng Anh chưa bắt buộc, nhưng đọc hiểu tên thiết bị, thông số kỹ thuật và hướng dẫn lắp đặt bằng tiếng Anh là lợi thế.",
+        "skills": "Làm việc đúng quy trình, biết đo kiểm, đọc sơ đồ đơn giản, tuân thủ an toàn và có tác phong chuyên nghiệp.",
+        "discipline": "Yêu cầu đúng giờ, đúng quy trình an toàn, ghi nhận công việc rõ ràng và không làm tắt các bước kiểm tra."
+      }
+    },
+    {
+      "key": "senior-residential-electrical-technician",
+      "title": "Kỹ thuật viên cấp cao",
+      "income": "15–25 triệu/tháng",
+      "desc": "Người có tay nghề vững, xử lý được các hạng mục phức tạp hơn như tủ điện dân dụng, phân tải, chiếu sáng nhiều tầng, điện cho căn hộ, nhà phố, biệt thự, cửa hàng và văn phòng nhỏ.",
+      "insight": "Đây là giai đoạn chuyển từ làm theo hướng dẫn sang tự khảo sát, đề xuất phương án và chịu trách nhiệm kỹ thuật cho hạng mục. Thu nhập tăng mạnh khi kỹ thuật viên biết xử lý lỗi khó và làm việc sạch, an toàn, có thẩm mỹ.",
+      "tasks": [
+        "Khảo sát hiện trạng điện và đề xuất phương án thi công",
+        "Lắp đặt, sửa chữa tủ điện dân dụng và thiết bị bảo vệ",
+        "Phân tải cho các khu vực sử dụng điện trong nhà hoặc công trình nhỏ",
+        "Xử lý sự cố chập, rò điện, quá tải, nhảy aptomat và mất pha trong phạm vi dân dụng"
+      ],
+      "skills": [
+        "Đọc bản vẽ điện dân dụng",
+        "Tính tải cơ bản",
+        "Lắp tủ điện dân dụng",
+        "Chẩn đoán sự cố"
+      ],
+      "next": [
+        "Biết lập danh sách vật tư và dự toán cơ bản",
+        "Hiểu nguyên lý thiết bị bảo vệ quá tải, ngắn mạch và chống rò",
+        "Có khả năng hướng dẫn thợ phụ hoặc kỹ thuật viên mới",
+        "Rèn kỹ năng bàn giao, nghiệm thu và giải thích kỹ thuật cho khách hàng",
+        "Bắt đầu học thêm điện nhẹ, nhà thông minh, camera, mạng và năng lượng mặt trời dân dụng"
+      ],
+      "fdi": {
+        "salary": "18–30 triệu/tháng",
+        "english": "Đọc hiểu tài liệu thiết bị, catalogue và thông số kỹ thuật tiếng Anh là lợi thế rõ.",
+        "skills": "Đọc bản vẽ, kiểm tra tải, đo kiểm hệ thống, báo cáo công việc và phối hợp với bộ phận cơ điện hoặc bảo trì.",
+        "discipline": "Yêu cầu cao hơn về hồ sơ, hình ảnh nghiệm thu, checklist an toàn và tiêu chuẩn bàn giao."
+      }
+    },
+    {
+      "key": "residential-electrical-team-leader",
+      "title": "Trưởng nhóm điện dân dụng",
+      "income": "22–40 triệu/tháng",
+      "desc": "Phụ trách nhóm thợ hoặc kỹ thuật viên, điều phối công việc, phân công nhân sự, kiểm tra chất lượng, tiến độ và an toàn cho các hạng mục điện dân dụng.",
+      "insight": "Đây là bước ngoặt từ tay nghề cá nhân sang quản lý đội nhóm. Người làm tốt cần biết tổ chức công việc, kiểm soát vật tư, huấn luyện người mới và chịu trách nhiệm trước khách hàng hoặc quản lý công trình.",
+      "tasks": [
+        "Phân công công việc cho nhóm kỹ thuật viên",
+        "Kiểm tra chất lượng lắp đặt và sửa chữa",
+        "Theo dõi tiến độ, vật tư và nhân lực",
+        "Làm việc với khách hàng, chủ công trình, đội xây dựng và đội nội thất"
+      ],
+      "skills": [
+        "Quản lý nhóm nhỏ",
+        "Kiểm soát chất lượng thi công",
+        "Dự toán vật tư cơ bản",
+        "Giao tiếp và xử lý xung đột"
+      ],
+      "next": [
+        "Biết lập kế hoạch thi công theo ngày, tuần",
+        "Kiểm soát được chi phí vật tư, hao hụt và phát sinh",
+        "Hiểu phối hợp với xây dựng, nội thất, điều hòa, nước, mạng và camera",
+        "Rèn kỹ năng đào tạo thợ mới và kiểm tra tay nghề",
+        "Nắm tiêu chuẩn an toàn điện và quy trình nghiệm thu rõ ràng"
+      ],
+      "fdi": {
+        "salary": "28–45 triệu/tháng",
+        "english": "Có thể cần giao tiếp cơ bản với quản lý nước ngoài hoặc đọc quy trình kỹ thuật bằng tiếng Anh.",
+        "skills": "Quản lý nhóm, checklist nghiệm thu, báo cáo tiến độ, kiểm soát an toàn, đọc bản vẽ và phối hợp công trường.",
+        "discipline": "Chịu áp lực về tiến độ, an toàn, hình ảnh thi công, quy trình bàn giao và phản hồi khách hàng."
+      }
+    },
+    {
+      "key": "residential-electrical-technical-manager",
+      "title": "Quản lý kỹ thuật điện",
+      "income": "35–70 triệu/tháng",
+      "desc": "Vị trí quản lý kỹ thuật, chịu trách nhiệm tiêu chuẩn thi công, quy trình bảo trì, chất lượng đội ngũ, phương án kỹ thuật và hiệu quả vận hành của dịch vụ hoặc bộ phận điện dân dụng.",
+      "insight": "Ở giai đoạn này, tay nghề vẫn quan trọng nhưng không đủ. Người quản lý kỹ thuật cần biết xây quy trình, kiểm soát rủi ro, đào tạo đội ngũ, quản lý chi phí và chuẩn hóa chất lượng dịch vụ.",
+      "tasks": [
+        "Xây dựng quy trình thi công, sửa chữa và bảo trì điện dân dụng",
+        "Kiểm soát chất lượng kỹ thuật của nhiều nhóm thi công",
+        "Đánh giá phương án kỹ thuật, vật tư và thiết bị",
+        "Xử lý sự cố phức tạp và khiếu nại kỹ thuật"
+      ],
+      "skills": [
+        "Quản lý kỹ thuật",
+        "Tiêu chuẩn an toàn điện",
+        "Quản lý chất lượng dịch vụ",
+        "Đào tạo đội ngũ"
+      ],
+      "next": [
+        "Nắm vững quản trị vận hành dịch vụ kỹ thuật",
+        "Biết xây hệ thống checklist, quy trình và tiêu chuẩn bàn giao",
+        "Có khả năng quản lý ngân sách, doanh thu và chi phí đội kỹ thuật",
+        "Phát triển năng lực làm việc với đối tác, nhà cung cấp và khách hàng lớn",
+        "Mở rộng kiến thức sang cơ điện công trình, năng lượng mặt trời dân dụng, nhà thông minh và bảo trì tòa nhà"
+      ],
+      "fdi": {
+        "salary": "50–90 triệu/tháng",
+        "english": "Cần tiếng Anh kỹ thuật ở mức đọc hiểu tài liệu, quy trình, tiêu chuẩn và có thể trao đổi công việc khi cần.",
+        "skills": "Technical Management, Maintenance Planning, Quality Control, Safety Management, vendor management.",
+        "discipline": "Yêu cầu minh bạch, chuẩn hóa quy trình, quản lý rủi ro và chịu trách nhiệm rõ ràng về chất lượng dịch vụ."
+      }
+    },
+    {
+      "key": "residential-electrical-technical-director",
+      "title": "Giám đốc kỹ thuật điện dân dụng",
+      "income": "60–150+ triệu/tháng",
+      "desc": "Cấp quản lý cao, chịu trách nhiệm chiến lược kỹ thuật, chất lượng dịch vụ, tiêu chuẩn an toàn, năng lực đội ngũ, hệ thống vận hành và định hướng phát triển mảng điện dân dụng của doanh nghiệp.",
+      "insight": "Ở cấp giám đốc kỹ thuật, năng lực tay nghề là nền tảng. Điều quan trọng hơn là xây hệ thống, phát triển đội ngũ, quản trị rủi ro, chuẩn hóa chất lượng và tạo lợi thế cạnh tranh cho doanh nghiệp dịch vụ kỹ thuật.",
+      "tasks": [
+        "Xây dựng chiến lược kỹ thuật và tiêu chuẩn dịch vụ",
+        "Quản lý nhiều đội kỹ thuật hoặc nhiều khu vực vận hành",
+        "Kiểm soát rủi ro an toàn, chất lượng và uy tín thương hiệu",
+        "Làm việc với ban lãnh đạo, đối tác, nhà cung cấp và khách hàng lớn"
+      ],
+      "skills": [
+        "Lãnh đạo kỹ thuật",
+        "Quản trị vận hành",
+        "Chiến lược dịch vụ kỹ thuật",
+        "Quản trị rủi ro an toàn"
+      ],
+      "next": [
+        "Mở rộng sang điều hành doanh nghiệp dịch vụ kỹ thuật",
+        "Phát triển chuỗi dịch vụ bảo trì, sửa chữa và lắp đặt điện dân dụng",
+        "Tham gia tư vấn kỹ thuật, đào tạo nghề hoặc kiểm định chất lượng dịch vụ",
+        "Mở rộng sang cơ điện công trình, quản lý tòa nhà hoặc năng lượng dân dụng",
+        "Xây dựng hệ sinh thái đối tác vật tư, thiết bị, nhà thông minh và bảo trì"
+      ],
+      "fdi": {
+        "salary": "90–220+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp nếu làm với tập đoàn, chuỗi bán lẻ, khu căn hộ quốc tế, nhà cung cấp thiết bị hoặc đối tác nước ngoài.",
+        "skills": "Operations Strategy, Safety Governance, Technical Standards, Service Quality, Leadership.",
+        "discipline": "Áp lực rất cao về an toàn, uy tín, tốc độ phản hồi, chất lượng dịch vụ và hiệu quả kinh doanh."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "tho-dien-dan-dung",
+      "title": "Thợ điện dân dụng",
+      "short": "Lắp đặt, sửa chữa và bảo trì hệ thống điện trong nhà ở, căn hộ, cửa hàng và công trình dân dụng nhỏ.",
+      "subtitle": "Phù hợp người muốn học nghề thực tế và có thể đi làm sớm.",
+      "role": "Thực hiện các công việc lắp đặt, sửa chữa, kiểm tra và bảo trì điện dân dụng theo yêu cầu kỹ thuật và an toàn.",
+      "responsibilities": [
+        "Đảm bảo hệ thống điện hoạt động ổn định và an toàn.",
+        "Sửa chữa sự cố điện đúng nguyên nhân, không xử lý tạm bợ gây rủi ro.",
+        "Tư vấn vật tư, thiết bị phù hợp với nhu cầu sử dụng của khách hàng."
+      ],
+      "tasks": [
+        "Lắp công tắc, ổ cắm, đèn, quạt, máy bơm, bình nóng lạnh và thiết bị điện gia dụng.",
+        "Đi dây, luồn ống, kéo cáp và đấu nối mạch điện cơ bản.",
+        "Kiểm tra mất điện, chập điện, rò điện, nhảy aptomat và thiết bị không hoạt động.",
+        "Bảo trì, thay thế vật tư điện hư hỏng hoặc xuống cấp."
+      ],
+      "skills": [
+        "Khéo tay",
+        "Sử dụng đồng hồ đo điện",
+        "Đấu nối điện cơ bản",
+        "An toàn lao động"
+      ],
+      "degree": [
+        "Có thể học sơ cấp nghề, trung cấp nghề điện dân dụng hoặc học việc tại các đội điện.",
+        "Ưu tiên người có chứng chỉ nghề, chứng nhận an toàn lao động hoặc kinh nghiệm thực tế."
+      ],
+      "day": [
+        "Sáng nhận yêu cầu sửa chữa hoặc lịch thi công trong ngày.",
+        "Trong ngày di chuyển đến nhà khách, công trình hoặc cửa hàng để lắp đặt, kiểm tra và sửa chữa.",
+        "Cuối ngày bàn giao, thu dọn khu vực làm việc, ghi nhận vật tư và báo cáo công việc."
+      ],
+      "next": "Muốn tăng thu nhập cần học đọc sơ đồ điện, tính tải, lắp tủ điện, xử lý sự cố khó và giao tiếp khách hàng chuyên nghiệp."
+    },
+    {
+      "key": "ky-thuat-vien-dien-cong-trinh-dan-dung",
+      "title": "Kỹ thuật viên điện công trình dân dụng",
+      "short": "Thi công hệ thống điện cho nhà phố, căn hộ, biệt thự, cửa hàng, văn phòng và công trình dân dụng.",
+      "subtitle": "Vai trò quan trọng trong đội thi công xây dựng, hoàn thiện và nội thất.",
+      "role": "Triển khai hệ thống điện theo bản vẽ, tiến độ và yêu cầu kỹ thuật của công trình dân dụng.",
+      "responsibilities": [
+        "Đảm bảo thi công đúng bản vẽ và đúng trình tự.",
+        "Phối hợp với đội xây dựng, nội thất, điều hòa, nước, mạng và camera.",
+        "Kiểm soát chất lượng đấu nối, đi dây, tủ điện và thiết bị đầu cuối."
+      ],
+      "tasks": [
+        "Đọc bản vẽ mặt bằng điện và sơ đồ cấp điện.",
+        "Định vị ổ cắm, công tắc, đèn, tủ điện và đường ống chờ.",
+        "Thi công dây dẫn, ống luồn, máng cáp và tủ điện dân dụng.",
+        "Kiểm tra, thử tải, nghiệm thu và bàn giao hạng mục điện."
+      ],
+      "skills": [
+        "Đọc bản vẽ điện",
+        "Thi công điện công trình",
+        "Phối hợp công trường",
+        "Kiểm tra và nghiệm thu"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học ngành điện dân dụng, điện công nghiệp, kỹ thuật điện hoặc cơ điện.",
+        "Người học nghề thực tế vẫn có thể làm tốt nếu có tay nghề, kỷ luật và hiểu an toàn."
+      ],
+      "day": [
+        "Sáng kiểm tra bản vẽ, vật tư, nhân lực và khu vực thi công.",
+        "Trong ngày triển khai đi dây, lắp đặt thiết bị, xử lý vướng mắc với các đội khác.",
+        "Chiều kiểm tra khối lượng hoàn thành, chụp ảnh nghiệm thu và cập nhật tiến độ."
+      ],
+      "next": "Có thể phát triển lên kỹ thuật viên cấp cao, trưởng nhóm điện dân dụng hoặc chuyển sang cơ điện công trình."
+    },
+    {
+      "key": "ky-thuat-vien-lap-dat-dien",
+      "title": "Kỹ thuật viên lắp đặt điện",
+      "short": "Lắp đặt thiết bị điện, hệ thống chiếu sáng, tủ điện nhỏ, điện nhẹ và thiết bị thông minh dân dụng.",
+      "subtitle": "Phù hợp với người thích lắp đặt thiết bị, làm dịch vụ và tiếp xúc khách hàng.",
+      "role": "Lắp đặt các hệ thống và thiết bị điện theo yêu cầu của khách hàng, nhà thầu hoặc đơn vị cung cấp thiết bị.",
+      "responsibilities": [
+        "Lắp đặt đúng hướng dẫn kỹ thuật và đúng tiêu chuẩn an toàn.",
+        "Kiểm tra thiết bị sau lắp đặt và hướng dẫn khách hàng sử dụng.",
+        "Phản hồi nhanh khi có lỗi bảo hành hoặc sự cố sau bàn giao."
+      ],
+      "tasks": [
+        "Lắp đặt đèn, quạt, ổ cắm, tủ điện nhỏ, máy bơm, bình nóng lạnh và thiết bị điện gia dụng.",
+        "Lắp đặt hệ thống chiếu sáng trang trí, đèn thông minh, cảm biến và công tắc thông minh.",
+        "Hỗ trợ lắp camera, mạng, chuông cửa, khóa điện tử và thiết bị điện nhẹ cơ bản.",
+        "Kiểm tra vận hành, bàn giao và hướng dẫn sử dụng."
+      ],
+      "skills": [
+        "Lắp đặt thiết bị",
+        "Đọc hướng dẫn kỹ thuật",
+        "Giao tiếp khách hàng",
+        "Xử lý lỗi sau lắp đặt"
+      ],
+      "degree": [
+        "Sơ cấp, trung cấp nghề điện hoặc học việc tại đơn vị lắp đặt.",
+        "Ưu tiên người có kinh nghiệm dịch vụ khách hàng, bảo hành hoặc lắp đặt thiết bị."
+      ],
+      "day": [
+        "Sáng nhận lịch lắp đặt, kiểm tra thiết bị và vật tư cần mang theo.",
+        "Trong ngày đến từng điểm lắp đặt, xử lý phát sinh và kiểm tra vận hành.",
+        "Cuối ngày cập nhật biên bản bàn giao, hình ảnh lắp đặt và lỗi cần bảo hành nếu có."
+      ],
+      "next": "Muốn phát triển cần học thêm đọc bản vẽ, tính tải, tủ điện, điện nhẹ, nhà thông minh và quy trình dịch vụ chuyên nghiệp."
+    }
+  ],
+  "skills": [
+    {
+      "name": "An toàn điện",
+      "level": "98%",
+      "percent": "98%",
+      "url": ""
+    },
+    {
+      "name": "Đấu nối và lắp đặt điện dân dụng",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Đọc sơ đồ điện và bản vẽ điện",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Chẩn đoán và sửa chữa sự cố",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Tính tải và chọn thiết bị bảo vệ",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp khách hàng",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Dụng cụ và thiết bị đo",
+      "items": [
+        {
+          "text": "Đồng hồ vạn năng",
+          "url": ""
+        },
+        {
+          "text": "Bút thử điện",
+          "url": ""
+        },
+        {
+          "text": "Ampe kìm",
+          "url": ""
+        },
+        {
+          "text": "Máy đo cách điện",
+          "url": ""
+        },
+        {
+          "text": "Máy khoan, máy cắt, kìm tuốt dây, kìm bấm cos",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị bảo hộ cá nhân",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Phần mềm và tài liệu kỹ thuật",
+      "items": [
+        {
+          "text": "AutoCAD",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng quản lý công việc bảo trì",
+          "url": ""
+        },
+        {
+          "text": "Catalogue thiết bị điện",
+          "url": ""
+        },
+        {
+          "text": "Sơ đồ điện và bản vẽ mặt bằng điện",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Chứng chỉ nghề điện dân dụng",
+          "url": ""
+        },
+        {
+          "text": "Chứng nhận an toàn lao động",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức phòng cháy chữa cháy cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Điện nhẹ, camera, mạng, nhà thông minh",
+          "url": ""
+        },
+        {
+          "text": "Năng lượng mặt trời dân dụng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tư vấn lỗi điện cơ bản",
+      "Trung bình",
+      "AI có thể hỗ trợ gợi ý nguyên nhân sự cố dựa trên mô tả, nhưng không thể thay thế việc đo kiểm trực tiếp và xử lý an toàn tại hiện trường."
+    ],
+    [
+      "Lập báo giá và danh sách vật tư",
+      "Trung bình",
+      "AI và phần mềm có thể hỗ trợ tạo báo giá, tính vật tư sơ bộ và soạn nội dung tư vấn, nhưng kỹ thuật viên vẫn phải kiểm tra hiện trạng và chọn thiết bị phù hợp."
+    ],
+    [
+      "Đọc tài liệu thiết bị và hướng dẫn lắp đặt",
+      "Trung bình – cao",
+      "AI hỗ trợ dịch tài liệu, tóm tắt thông số và hướng dẫn cấu hình thiết bị mới, đặc biệt với nhà thông minh và thiết bị nhập khẩu."
+    ],
+    [
+      "Lắp đặt, sửa chữa và xử lý sự cố thực tế",
+      "Thấp",
+      "Công việc cần thao tác tay nghề, đo kiểm, đánh giá rủi ro, leo trèo, đấu nối và chịu trách nhiệm an toàn nên khó bị AI thay thế trực tiếp."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để tra cứu tài liệu thiết bị, soạn báo giá, lập checklist an toàn và hướng dẫn khách hàng.",
+      "Nâng cấp tay nghề sang đọc bản vẽ, tính tải, tủ điện, thiết bị bảo vệ và kiểm tra rò điện.",
+      "Mở rộng sang điện nhẹ, mạng, camera, nhà thông minh, khóa điện tử và năng lượng mặt trời dân dụng.",
+      "Biết ghi nhận dữ liệu công việc, hình ảnh trước – sau, biên bản bàn giao và lịch bảo trì.",
+      "Xây dựng uy tín cá nhân bằng an toàn, đúng hẹn, sạch sẽ, minh bạch vật tư và bảo hành rõ ràng."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu sửa chữa và lắp đặt dân dụng vẫn ổn định",
+      "Nhà ở, căn hộ, cửa hàng, văn phòng nhỏ, cải tạo nội thất và bảo trì thiết bị tạo nhu cầu thường xuyên cho thợ điện dân dụng."
+    ],
+    [
+      "Thiết bị thông minh làm thay đổi tay nghề",
+      "Công tắc thông minh, cảm biến, camera, mạng, khóa điện tử, hệ thống chiếu sáng điều khiển từ xa và thiết bị tiết kiệm điện sẽ khiến thợ điện cần học thêm điện nhẹ và cấu hình thiết bị."
+    ],
+    [
+      "An toàn và tiêu chuẩn bàn giao ngày càng quan trọng",
+      "Khách hàng và doanh nghiệp dịch vụ sẽ ưu tiên kỹ thuật viên có quy trình kiểm tra, bảo hộ, biên bản bàn giao và bảo hành rõ ràng."
+    ],
+    [
+      "Người chỉ biết sửa vặt sẽ khó tăng thu nhập mạnh",
+      "Thu nhập dài hạn tốt hơn thuộc về người biết khảo sát, thiết kế giải pháp, tính tải, lắp tủ điện, quản lý nhóm và làm dịch vụ chuyên nghiệp."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kỹ sư điện",
+      "url": "/nghe-nghiep/ky-su-dien",
+      "desc": "Phù hợp người muốn nâng cấp từ tay nghề điện dân dụng lên thiết kế, tính toán, hệ thống điện, bản vẽ và tiêu chuẩn kỹ thuật chuyên sâu hơn."
+    },
+    {
+      "title": "Kỹ sư cơ điện công trình",
+      "url": "/nghe-nghiep/ky-su-co-dien-cong-trinh",
+      "desc": "Phù hợp người muốn mở rộng sang hệ thống điện, nước, điều hòa, thông gió, phòng cháy chữa cháy và quản lý cơ điện trong công trình."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Sau sắp xếp đơn vị hành chính, khu vực TP.HCM mới có nhu cầu lớn từ nhà ở, căn hộ, chung cư, cửa hàng, văn phòng, khu công nghiệp, logistics và dịch vụ bảo trì kỹ thuật."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhu cầu ổn định từ chung cư, nhà phố, văn phòng, cửa hàng, khu đô thị, cải tạo nội thất và bảo trì tòa nhà."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Mạnh về đô thị, cảng biển, công nghiệp, nhà xưởng, dịch vụ kỹ thuật và nhu cầu điện dân dụng quanh các khu dân cư mới."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Nhu cầu đến từ khu công nghiệp, nhà ở công nhân, đô thị vệ tinh, nhà xưởng nhỏ, dịch vụ bảo trì và công trình dân dụng."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Tập trung nhiều khu công nghiệp, nhà ở, dịch vụ phụ trợ và nhu cầu kỹ thuật điện cho dân dụng lẫn công trình nhỏ."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Trung bình – cao",
+      "Có nhu cầu từ nhà ở, khách sạn, căn hộ dịch vụ, du lịch, thương mại, cải tạo nội thất và bảo trì thiết bị."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ sự cố bất ngờ, khách hàng cần xử lý nhanh, công trình gấp tiến độ và rủi ro an toàn.",
+        "Các lỗi như chập điện, rò điện, quá tải hoặc mất điện thường phải xử lý dứt điểm, không thể làm qua loa.",
+        "Mùa nắng nóng, mùa mưa bão, dịp lễ hoặc giai đoạn bàn giao nhà có thể phát sinh nhiều việc."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nếu làm dịch vụ sửa chữa tự do, thời gian có thể linh hoạt nhưng dễ bị gọi ngoài giờ.",
+        "Nếu làm công trình, thời gian phụ thuộc tiến độ thi công, nghiệm thu và bàn giao.",
+        "Khi lên trưởng nhóm hoặc quản lý kỹ thuật, có thể chủ động hơn nhưng trách nhiệm và cuộc gọi xử lý sự cố cũng nhiều hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Rủi ro lớn nhất là điện giật, bỏng điện, cháy nổ và tai nạn khi làm trên cao.",
+        "Công việc có thể phải làm trong trần, hộp kỹ thuật, khu vực nóng, bụi hoặc chật hẹp.",
+        "Cần dùng đồ bảo hộ, kiểm tra nguồn điện, tránh làm việc khi mệt mỏi và không bỏ qua bước đo kiểm."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Thợ điện giỏi không chỉ biết đấu dây mà phải biết giải thích vì sao hệ thống an toàn hoặc không an toàn.",
+        "Uy tín cá nhân quyết định rất lớn đến khách hàng quay lại, giới thiệu và mức thu nhập.",
+        "Làm nhanh nhưng ẩu có thể gây hậu quả nghiêm trọng; nghề này cần kỷ luật hơn là liều lĩnh.",
+        "Người biết thêm điện nhẹ, nhà thông minh, camera, mạng và năng lượng dân dụng thường có nhiều cơ hội hơn thợ chỉ sửa điện cơ bản."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Không ngắt điện, không kiểm tra không điện trước khi thao tác.",
+    "Chọn dây dẫn, aptomat hoặc thiết bị bảo vệ không phù hợp với tải sử dụng.",
+    "Đấu nối tạm bợ, không đánh dấu dây, không bọc cách điện và không kiểm tra sau khi làm.",
+    "Không ghi rõ vật tư, phạm vi bảo hành và chi phí với khách hàng.",
+    "Chỉ học sửa chữa theo kinh nghiệm, không học nguyên lý điện, an toàn, đọc sơ đồ và tính tải.",
+    "Bỏ qua yếu tố thẩm mỹ, vệ sinh công trình và trải nghiệm khách hàng sau khi sửa chữa hoặc lắp đặt."
+  ],
+  "faq": [
+    [
+      "Nghề điện dân dụng có dễ xin việc không?",
+      "Có. Đây là nghề có nhu cầu ổn định vì nhà ở, căn hộ, cửa hàng, văn phòng và công trình dân dụng đều cần lắp đặt, sửa chữa và bảo trì điện. Người có tay nghề tốt, làm việc an toàn và giao tiếp tốt thường không thiếu việc."
+    ],
+    [
+      "Học điện dân dụng mất bao lâu?",
+      "Nếu học nghề cơ bản, có thể mất khoảng 3–12 tháng để làm các việc đơn giản dưới sự hướng dẫn. Để làm độc lập, xử lý lỗi khó, lắp tủ điện và quản lý hạng mục thường cần 2–4 năm thực tế."
+    ],
+    [
+      "Nghề điện dân dụng có nguy hiểm không?",
+      "Có. Đây là nghề có rủi ro điện giật, cháy nổ, bỏng điện và té ngã. Vì vậy người làm nghề phải tuân thủ an toàn, dùng thiết bị đo, bảo hộ cá nhân và không làm tắt quy trình kiểm tra."
+    ],
+    [
+      "Có cần bằng đại học để làm điện dân dụng không?",
+      "Không bắt buộc. Nhiều người bắt đầu từ học nghề, trung cấp, cao đẳng hoặc học việc thực tế. Tuy nhiên, nếu muốn lên quản lý kỹ thuật, kỹ sư điện hoặc cơ điện công trình, nền tảng học thuật và chứng chỉ sẽ rất có lợi."
+    ],
+    [
+      "AI có làm thợ điện dân dụng mất việc không?",
+      "Khó. AI có thể hỗ trợ tra cứu, tư vấn, báo giá và đọc tài liệu thiết bị, nhưng không thể thay thế thao tác lắp đặt, đo kiểm, xử lý sự cố và chịu trách nhiệm an toàn tại hiện trường."
+    ],
+    [
+      "Muốn tăng thu nhập trong nghề điện dân dụng nên học gì?",
+      "Nên học an toàn điện, đọc bản vẽ, tính tải, lắp tủ điện, thiết bị bảo vệ, điện nhẹ, camera, mạng, nhà thông minh, năng lượng mặt trời dân dụng, giao tiếp khách hàng và quản lý đội nhóm."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Cao đẳng Điện lực TP.HCM",
+      "strength": "Phù hợp người muốn học điện, điện dân dụng, điện công nghiệp và vận hành hệ thống điện theo hướng thực hành.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Kỹ nghệ II",
+      "strength": "Có các chương trình đào tạo nghề kỹ thuật, phù hợp người muốn học thực hành và đi làm sớm.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Cơ điện Hà Nội",
+      "strength": "Phù hợp người muốn theo điện dân dụng, điện công nghiệp, cơ điện và kỹ thuật lắp đặt.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng nghề Bách khoa Hà Nội",
+      "strength": "Có nền tảng đào tạo kỹ thuật thực hành, phù hợp với nhóm nghề điện, điện tử và cơ điện.",
+      "url": ""
+    },
+    {
+      "name": "Các trung tâm giáo dục nghề nghiệp tại địa phương",
+      "strength": "Phù hợp người muốn học ngắn hạn, học nghề thực tế, lấy chứng chỉ và đi làm trong khu vực cư trú.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Điện dân dụng là nghề tay nghề có nhu cầu ổn định, dễ bắt đầu và có khả năng tạo thu nhập tốt nếu người làm có kỹ năng thực tế, kỷ luật an toàn và uy tín cá nhân. Để đi xa, người làm nghề cần nâng cấp từ sửa chữa đơn lẻ sang tư duy hệ thống: đọc bản vẽ, tính tải, chọn thiết bị bảo vệ, lắp tủ điện, làm điện nhẹ, nhà thông minh, bảo trì, quản lý đội nhóm và chuẩn hóa chất lượng dịch vụ."
+}

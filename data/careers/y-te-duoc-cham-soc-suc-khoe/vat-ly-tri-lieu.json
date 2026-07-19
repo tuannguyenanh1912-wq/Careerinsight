@@ -1,0 +1,651 @@
+{
+  "context": {
+    "field": "Y tế – Dược – Chăm sóc sức khỏe",
+    "fieldUrl": "/linh-vuc/y-te-duoc-cham-soc-suc-khoe",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Vật lý trị liệu",
+  "lead": "Nghề vật lý trị liệu phù hợp với người kiên nhẫn, thích chăm sóc sức khỏe, có khả năng giao tiếp tốt và muốn hỗ trợ người bệnh phục hồi vận động, giảm đau, cải thiện chức năng sau chấn thương, phẫu thuật, đột quỵ hoặc bệnh mạn tính. Đây là nghề có nhu cầu tăng trong bối cảnh dân số già hóa, bệnh không lây nhiễm, tai nạn thương tích, thể thao, chỉnh hình và chăm sóc dài hạn phát triển. Để đi xa, người làm vật lý trị liệu cần vượt khỏi thao tác kỹ thuật đơn lẻ, phát triển năng lực lượng giá, lập kế hoạch can thiệp, theo dõi tiến triển, phối hợp đa chuyên khoa, giao tiếp với người bệnh và quản lý dịch vụ phục hồi chức năng.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "3/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Kiên nhẫn",
+        "ci-good"
+      ],
+      [
+        "Thích chăm sóc người bệnh",
+        "ci-good"
+      ],
+      [
+        "Giao tiếp tốt",
+        "ci-good"
+      ],
+      [
+        "Cần sức bền thể chất",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại tiếp xúc bệnh nhân",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy y học ứng dụng",
+        "Cao"
+      ],
+      [
+        "Giao tiếp – đồng cảm",
+        "Rất cao"
+      ],
+      [
+        "Sức bền thể chất",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Biết quan sát dáng đi, tầm vận động, sức cơ, đau và khả năng sinh hoạt của người bệnh.",
+      "Kiên nhẫn hướng dẫn người bệnh tập luyện lặp lại đúng kỹ thuật và đúng tiến độ.",
+      "Giao tiếp rõ ràng với người bệnh, gia đình, bác sĩ, điều dưỡng và các bộ phận liên quan.",
+      "Luôn đặt an toàn người bệnh lên trước, đặc biệt với người cao tuổi, sau phẫu thuật, sau đột quỵ hoặc có bệnh nền.",
+      "Có ý thức cập nhật kỹ thuật phục hồi chức năng, vận động trị liệu, điện trị liệu, hoạt động trị liệu và chăm sóc dài hạn."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Vật lý trị liệu"
+    ],
+    [
+      "Tên quốc tế",
+      "Physical Therapy / Physiotherapy"
+    ],
+    [
+      "Lĩnh vực",
+      "Y tế – dược – chăm sóc sức khỏe"
+    ],
+    [
+      "Nhóm tính chất",
+      "Chăm sóc sức khỏe, phục hồi vận động, trị liệu chức năng"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–45"
+    ],
+    [
+      "Môi trường",
+      "Bệnh viện, khoa phục hồi chức năng, phòng khám, trung tâm vật lý trị liệu, viện dưỡng lão, phục hồi chức năng tại nhà, câu lạc bộ thể thao"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Bác sĩ phục hồi chức năng, bác sĩ chấn thương chỉnh hình, thần kinh, cơ xương khớp, điều dưỡng, chuyên viên hoạt động trị liệu, chuyên viên ngôn ngữ trị liệu, cơ sở chăm sóc người cao tuổi, trung tâm thể thao, bảo hiểm y tế"
+    ]
+  ],
+  "path": [
+    {
+      "key": "ky-thuat-vien-vat-ly-tri-lieu",
+      "title": "Kỹ thuật viên vật lý trị liệu",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, trực tiếp hỗ trợ người bệnh tập vận động, thực hiện kỹ thuật vật lý trị liệu theo chỉ định và theo dõi phản ứng trong quá trình điều trị.",
+      "insight": "Đây là giai đoạn xây nền kỹ thuật và thái độ nghề nghiệp. Người mới cần học cách lượng giá cơ bản, hướng dẫn bài tập đúng, theo dõi an toàn và giao tiếp với người bệnh thay vì chỉ thực hiện máy móc theo phiếu chỉ định.",
+      "tasks": [
+        "Hướng dẫn người bệnh tập vận động, kéo giãn, tăng sức cơ và luyện dáng đi",
+        "Thực hiện một số kỹ thuật vật lý trị liệu theo phân công chuyên môn",
+        "Theo dõi đau, mệt, chóng mặt, khó thở hoặc phản ứng bất thường khi tập",
+        "Ghi nhận tiến triển, hỗ trợ hồ sơ và phối hợp với bác sĩ hoặc chuyên viên phụ trách"
+      ],
+      "skills": [
+        "Giải phẫu – sinh lý cơ bản",
+        "Kỹ thuật vận động trị liệu",
+        "Giao tiếp với người bệnh",
+        "Theo dõi an toàn khi tập"
+      ],
+      "next": [
+        "Nắm chắc nguyên tắc an toàn người bệnh",
+        "Làm tốt các kỹ thuật cơ bản về vận động trị liệu, nhiệt trị liệu, điện trị liệu nếu được phân công",
+        "Biết quan sát tầm vận động, sức cơ, dáng đi và mức độ đau",
+        "Rèn kỹ năng giải thích bài tập dễ hiểu cho người bệnh và người nhà"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Đọc hiểu thuật ngữ cơ bản về giải phẫu, phục hồi chức năng, hồ sơ bệnh án và hướng dẫn kỹ thuật bằng tiếng Anh là lợi thế.",
+        "skills": "Kỹ thuật trị liệu chuẩn, giao tiếp tốt, tuân thủ quy trình an toàn, biết ghi chép hồ sơ rõ ràng.",
+        "discipline": "Yêu cầu đúng quy trình, đúng chỉ định, bảo mật thông tin người bệnh và giao tiếp chuyên nghiệp."
+      }
+    },
+    {
+      "key": "chuyen-vien-vat-ly-tri-lieu-cap-cao",
+      "title": "Chuyên viên vật lý trị liệu cấp cao",
+      "income": "15–30 triệu/tháng",
+      "desc": "Vị trí có kinh nghiệm, có thể lượng giá chuyên sâu hơn, lập kế hoạch trị liệu, theo dõi tiến triển và xử lý các ca phục hồi chức năng phức tạp hơn.",
+      "insight": "Đây là bước chuyển từ người thực hiện kỹ thuật sang người xây dựng chương trình trị liệu. Chuyên viên cấp cao cần hiểu mục tiêu điều trị, nguy cơ, khả năng phục hồi và cách cá nhân hóa bài tập cho từng người bệnh.",
+      "tasks": [
+        "Lượng giá chức năng vận động, đau, tầm vận động, sức cơ và khả năng sinh hoạt",
+        "Thiết kế chương trình tập phục hồi theo mục tiêu của từng người bệnh",
+        "Theo dõi tiến triển và điều chỉnh bài tập",
+        "Hướng dẫn kỹ thuật viên mới và phối hợp đa chuyên khoa"
+      ],
+      "skills": [
+        "Lượng giá chức năng",
+        "Lập kế hoạch trị liệu",
+        "Phục hồi sau đột quỵ, chấn thương hoặc phẫu thuật",
+        "Tư vấn người bệnh và gia đình"
+      ],
+      "next": [
+        "Có năng lực xử lý ca khó và giải thích cơ sở chuyên môn của kế hoạch trị liệu",
+        "Biết phối hợp với bác sĩ, điều dưỡng và các chuyên ngành phục hồi khác",
+        "Rèn kỹ năng đào tạo kỹ thuật viên mới",
+        "Bắt đầu học quản lý lịch trị liệu, chất lượng dịch vụ và trải nghiệm người bệnh"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên môn, thang lượng giá và có thể giao tiếp cơ bản với người bệnh nước ngoài hoặc chuyên gia quốc tế.",
+        "skills": "Lượng giá, lập kế hoạch phục hồi, ghi chép hồ sơ theo chuẩn, giao tiếp trị liệu và hướng dẫn bài tập tại nhà.",
+        "discipline": "Yêu cầu cao về bằng chứng chuyên môn, an toàn người bệnh, tính nhất quán trong hồ sơ và quy trình chăm sóc."
+      }
+    },
+    {
+      "key": "truong-nhom-phuc-hoi-chuc-nang",
+      "title": "Trưởng nhóm phục hồi chức năng",
+      "income": "25–45 triệu/tháng",
+      "desc": "Quản lý một nhóm kỹ thuật viên hoặc chuyên viên phục hồi chức năng, phân công ca bệnh, kiểm soát chất lượng trị liệu và hỗ trợ xử lý các trường hợp phức tạp.",
+      "insight": "Trưởng nhóm cần chuyển từ chuyên môn cá nhân sang quản lý chất lượng của cả nhóm. Thành công ở giai đoạn này phụ thuộc vào khả năng đào tạo, kiểm soát quy trình, phân bổ nhân lực và phối hợp với bác sĩ, điều dưỡng, hành chính.",
+      "tasks": [
+        "Phân công người phụ trách ca bệnh và lịch trị liệu",
+        "Kiểm tra chất lượng lượng giá, kế hoạch tập và ghi chép hồ sơ",
+        "Hướng dẫn chuyên môn cho kỹ thuật viên và chuyên viên trẻ",
+        "Theo dõi sự hài lòng, an toàn và kết quả phục hồi của người bệnh"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Đào tạo nội bộ",
+        "Kiểm soát chất lượng trị liệu",
+        "Điều phối lịch và nhân sự"
+      ],
+      "next": [
+        "Xây dựng quy trình trị liệu chuẩn cho các nhóm bệnh thường gặp",
+        "Biết đọc số liệu vận hành như số lượt điều trị, thời gian chờ, tỷ lệ tuân thủ bài tập",
+        "Rèn kỹ năng xử lý khiếu nại và tình huống an toàn người bệnh",
+        "Phát triển tư duy quản lý khoa hoặc trung tâm phục hồi chức năng"
+      ],
+      "fdi": {
+        "salary": "40–70 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc ở mức khá để đọc quy trình, tài liệu đào tạo, trao đổi với chuyên gia hoặc quản lý nước ngoài.",
+        "skills": "Quản lý nhóm trị liệu, kiểm soát chất lượng, xây dựng quy trình, đào tạo nhân sự và báo cáo vận hành.",
+        "discipline": "Áp lực cao về trải nghiệm người bệnh, chất lượng chuyên môn, an toàn và hiệu suất hoạt động."
+      }
+    },
+    {
+      "key": "truong-khoa-phuc-hoi-chuc-nang",
+      "title": "Trưởng khoa phục hồi chức năng",
+      "income": "35–80 triệu/tháng",
+      "desc": "Vị trí quản lý chuyên môn và vận hành khoa phục hồi chức năng, chịu trách nhiệm về chất lượng điều trị, nhân sự, quy trình, thiết bị, phối hợp liên khoa và hiệu quả hoạt động.",
+      "insight": "Ở cấp trưởng khoa, năng lực trị liệu vẫn quan trọng nhưng chưa đủ. Người quản lý cần hiểu tổ chức dịch vụ y tế, chất lượng bệnh viện, an toàn người bệnh, nhân sự, thiết bị, tài chính và phát triển chuyên môn dài hạn.",
+      "tasks": [
+        "Quản lý hoạt động chuyên môn của khoa phục hồi chức năng",
+        "Xây dựng quy trình lượng giá, điều trị, theo dõi và bàn giao người bệnh",
+        "Quản lý nhân sự, lịch làm việc, thiết bị và chỉ tiêu hoạt động",
+        "Phối hợp với các khoa lâm sàng, ban giám đốc và đối tác chuyên môn"
+      ],
+      "skills": [
+        "Quản lý khoa phòng",
+        "Quản lý chất lượng y tế",
+        "Lãnh đạo chuyên môn",
+        "Quản lý thiết bị và vận hành dịch vụ"
+      ],
+      "next": [
+        "Phát triển chiến lược dịch vụ phục hồi chức năng cho bệnh viện hoặc trung tâm",
+        "Xây dựng các chương trình chuyên sâu như phục hồi sau đột quỵ, sau phẫu thuật, cơ xương khớp, nhi khoa, người cao tuổi",
+        "Có năng lực quản trị tài chính, nhân sự và chất lượng bệnh viện",
+        "Mở rộng hợp tác đào tạo, nghiên cứu, chuyển giao kỹ thuật và chăm sóc tại cộng đồng"
+      ],
+      "fdi": {
+        "salary": "60–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để triển khai quy trình, báo cáo, đào tạo, hợp tác chuyên môn và làm việc với hệ thống y tế quốc tế.",
+        "skills": "Quản lý khoa, phát triển dịch vụ, quản lý chất lượng, an toàn người bệnh, đào tạo đội ngũ và vận hành trung tâm.",
+        "discipline": "Chuẩn mực cao về chuyên môn, đạo đức nghề nghiệp, hồ sơ bệnh án, quy trình và trách nhiệm quản lý."
+      }
+    },
+    {
+      "key": "giam-doc-phuc-hoi-chuc-nang",
+      "title": "Giám đốc phục hồi chức năng",
+      "income": "60–180+ triệu/tháng",
+      "desc": "Cấp quản lý cao, chịu trách nhiệm chiến lược phát triển dịch vụ phục hồi chức năng cho bệnh viện, chuỗi phòng khám, trung tâm chăm sóc dài hạn hoặc hệ sinh thái chăm sóc sức khỏe.",
+      "insight": "Ở cấp giám đốc, chuyên môn vật lý trị liệu là nền tảng. Điều quan trọng hơn là năng lực phát triển dịch vụ, quản trị chất lượng, tài chính, nhân sự, thương hiệu, hợp tác y tế và mở rộng mô hình chăm sóc phục hồi chức năng.",
+      "tasks": [
+        "Xây dựng chiến lược phát triển dịch vụ phục hồi chức năng",
+        "Quản lý chất lượng chuyên môn, nhân sự, tài chính và vận hành",
+        "Phát triển các chương trình phục hồi chuyên sâu và chăm sóc dài hạn",
+        "Làm việc với bệnh viện, bảo hiểm, đối tác đào tạo, nhà đầu tư và cơ quan quản lý"
+      ],
+      "skills": [
+        "Chiến lược dịch vụ y tế",
+        "Quản trị vận hành",
+        "Lãnh đạo cấp cao",
+        "Phát triển mô hình phục hồi chức năng"
+      ],
+      "next": [
+        "Điều hành hệ thống trung tâm phục hồi chức năng",
+        "Tham gia quản lý bệnh viện hoặc chuỗi chăm sóc sức khỏe",
+        "Tư vấn phát triển dịch vụ phục hồi chức năng và chăm sóc dài hạn",
+        "Đào tạo, nghiên cứu, chuyển giao mô hình chăm sóc phục hồi chức năng"
+      ],
+      "fdi": {
+        "salary": "100–250+ triệu/tháng tùy quy mô hệ thống",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với chuyên gia quốc tế, đối tác đào tạo, nhà đầu tư, hệ thống quản lý chất lượng và mô hình chăm sóc nước ngoài.",
+        "skills": "Chiến lược dịch vụ, quản trị vận hành y tế, tài chính dịch vụ, quản lý chất lượng, phát triển đội ngũ và hợp tác quốc tế.",
+        "discipline": "Áp lực rất cao về chất lượng chuyên môn, hiệu quả vận hành, uy tín thương hiệu, an toàn người bệnh và trách nhiệm quản trị."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-thuat-vien-vat-ly-tri-lieu",
+      "title": "Kỹ thuật viên vật lý trị liệu",
+      "short": "Hỗ trợ người bệnh tập vận động, giảm đau, phục hồi chức năng và cải thiện khả năng sinh hoạt.",
+      "subtitle": "Vị trí nền tảng trong khoa phục hồi chức năng, phòng khám và trung tâm vật lý trị liệu.",
+      "role": "Thực hiện các kỹ thuật vật lý trị liệu theo chỉ định, hướng dẫn người bệnh tập luyện an toàn và ghi nhận tiến triển trong quá trình phục hồi.",
+      "responsibilities": [
+        "Đảm bảo người bệnh tập đúng kỹ thuật và an toàn.",
+        "Theo dõi phản ứng của người bệnh trong buổi trị liệu.",
+        "Ghi nhận tiến triển và báo lại cho chuyên viên hoặc bác sĩ phụ trách.",
+        "Hướng dẫn người bệnh và gia đình thực hiện bài tập tại nhà khi phù hợp."
+      ],
+      "tasks": [
+        "Chuẩn bị khu vực tập, dụng cụ và thiết bị trị liệu.",
+        "Hướng dẫn bài tập tầm vận động, tăng sức cơ, thăng bằng, dáng đi.",
+        "Hỗ trợ người bệnh di chuyển, đứng dậy, đi lại hoặc tập sinh hoạt cơ bản.",
+        "Thực hiện một số kỹ thuật vật lý trị liệu được phân công theo quy định chuyên môn.",
+        "Ghi chép thông tin buổi tập và báo cáo dấu hiệu bất thường."
+      ],
+      "skills": [
+        "Giải phẫu cơ xương khớp cơ bản",
+        "Vận động trị liệu",
+        "Kỹ năng giao tiếp với người bệnh",
+        "An toàn khi hỗ trợ di chuyển",
+        "Ghi chép hồ sơ rõ ràng"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành kỹ thuật phục hồi chức năng, vật lý trị liệu hoặc ngành y tế liên quan theo yêu cầu tuyển dụng.",
+        "Cần được đào tạo thực hành đúng quy trình, không nên chỉ học kỹ thuật ngắn hạn rồi tự ý điều trị vượt phạm vi chuyên môn."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch người bệnh, chuẩn bị dụng cụ và nhận bàn giao chuyên môn.",
+        "Trong ngày hướng dẫn các buổi tập, theo dõi phản ứng và hỗ trợ người bệnh di chuyển an toàn.",
+        "Cuối ngày cập nhật hồ sơ, báo cáo tiến triển và chuẩn bị kế hoạch cho các buổi tiếp theo."
+      ],
+      "next": "Muốn lên chuyên viên cấp cao cần học sâu lượng giá chức năng, lập kế hoạch trị liệu, xử lý nhóm bệnh thường gặp và giao tiếp tư vấn với người bệnh."
+    },
+    {
+      "key": "chuyen-vien-phuc-hoi-chuc-nang",
+      "title": "Chuyên viên phục hồi chức năng",
+      "short": "Lượng giá chức năng, lập kế hoạch phục hồi, theo dõi tiến triển và phối hợp đa chuyên khoa.",
+      "subtitle": "Vai trò chuyên môn cao hơn, phù hợp người muốn phát triển dài hạn trong phục hồi chức năng.",
+      "role": "Đánh giá tình trạng chức năng của người bệnh, xây dựng chương trình can thiệp và theo dõi kết quả phục hồi theo mục tiêu cá nhân hóa.",
+      "responsibilities": [
+        "Lượng giá mức độ suy giảm chức năng và nhu cầu phục hồi.",
+        "Thiết kế kế hoạch trị liệu phù hợp với từng người bệnh.",
+        "Theo dõi tiến triển, điều chỉnh bài tập và phòng ngừa rủi ro.",
+        "Phối hợp với bác sĩ, điều dưỡng, gia đình và các chuyên ngành phục hồi khác."
+      ],
+      "tasks": [
+        "Đánh giá tầm vận động, sức cơ, đau, thăng bằng, dáng đi và khả năng sinh hoạt.",
+        "Lập mục tiêu ngắn hạn và dài hạn cho người bệnh.",
+        "Hướng dẫn chương trình tập tại phòng trị liệu và tại nhà.",
+        "Tư vấn phòng ngừa tái chấn thương, té ngã hoặc suy giảm chức năng.",
+        "Theo dõi kết quả và cập nhật hồ sơ điều trị."
+      ],
+      "skills": [
+        "Lượng giá chức năng",
+        "Lập kế hoạch phục hồi",
+        "Phục hồi thần kinh, cơ xương khớp hoặc sau phẫu thuật",
+        "Tư vấn sức khỏe",
+        "Làm việc đa chuyên khoa"
+      ],
+      "degree": [
+        "Đại học kỹ thuật phục hồi chức năng hoặc chương trình đào tạo phù hợp theo quy định của cơ sở y tế.",
+        "Các khóa đào tạo chuyên sâu về phục hồi sau đột quỵ, cơ xương khớp, thể thao, nhi khoa hoặc người cao tuổi là lợi thế."
+      ],
+      "day": [
+        "Sáng lượng giá người bệnh mới hoặc kiểm tra tiến triển người bệnh cũ.",
+        "Trong ngày hướng dẫn trị liệu, điều chỉnh chương trình tập và trao đổi với bác sĩ hoặc gia đình.",
+        "Cuối ngày cập nhật hồ sơ, đánh giá mục tiêu và chuẩn bị kế hoạch điều trị tiếp theo."
+      ],
+      "next": "Có thể phát triển lên chuyên viên vật lý trị liệu cấp cao, trưởng nhóm phục hồi chức năng hoặc chuyên sâu theo nhóm bệnh."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Vận động trị liệu",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Lượng giá chức năng",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp với người bệnh",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "An toàn người bệnh",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Lập kế hoạch phục hồi",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Thiết bị và dụng cụ",
+      "items": [
+        {
+          "text": "Giường trị liệu",
+          "url": ""
+        },
+        {
+          "text": "Khung tập đi, gậy, nạng",
+          "url": ""
+        },
+        {
+          "text": "Bóng tập, dây đàn hồi, tạ tay",
+          "url": ""
+        },
+        {
+          "text": "Dụng cụ tập thăng bằng",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị điện trị liệu",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị nhiệt trị liệu và siêu âm trị liệu",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và đào tạo",
+      "items": [
+        {
+          "text": "Cử nhân kỹ thuật phục hồi chức năng",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo phục hồi chức năng thần kinh",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo phục hồi chức năng cơ xương khớp",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo phục hồi chức năng người cao tuổi",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành phục hồi chức năng",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng tư vấn người bệnh và gia đình",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức chăm sóc dài hạn",
+          "url": ""
+        },
+        {
+          "text": "Sử dụng hồ sơ bệnh án điện tử",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Ghi chép và tóm tắt hồ sơ trị liệu",
+      "Trung bình",
+      "AI có thể hỗ trợ soạn ghi chú, tóm tắt tiến triển và chuẩn hóa biểu mẫu, nhưng người làm chuyên môn vẫn phải kiểm tra tính chính xác và bảo mật thông tin người bệnh."
+    ],
+    [
+      "Gợi ý bài tập phục hồi cơ bản",
+      "Trung bình",
+      "Ứng dụng số có thể gợi ý bài tập và nhắc lịch tập tại nhà, nhưng cần chuyên viên đánh giá tình trạng thực tế, chống chỉ định và mức độ an toàn."
+    ],
+    [
+      "Theo dõi tiến triển qua thiết bị đeo hoặc video",
+      "Trung bình",
+      "Công nghệ có thể hỗ trợ đo vận động, bước đi, tần suất tập và cảnh báo nguy cơ, nhưng vẫn cần con người diễn giải và điều chỉnh kế hoạch."
+    ],
+    [
+      "Trị liệu trực tiếp và xử lý tình huống người bệnh",
+      "Thấp",
+      "Việc hỗ trợ vận động, chỉnh tư thế, động viên, xử lý đau, sợ hãi, mệt hoặc nguy cơ té ngã vẫn cần chuyên viên có mặt và chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng hồ sơ bệnh án điện tử, ứng dụng theo dõi bài tập và công cụ đánh giá từ xa một cách an toàn.",
+      "Phát triển năng lực lượng giá, lập kế hoạch cá nhân hóa và theo dõi kết quả thay vì chỉ thực hiện kỹ thuật lặp lại.",
+      "Hiểu dữ liệu sức khỏe cơ bản như mức đau, tầm vận động, sức cơ, khả năng đi lại, nguy cơ té ngã và mức độ độc lập trong sinh hoạt.",
+      "Rèn kỹ năng giao tiếp, động viên, giáo dục sức khỏe và làm việc với gia đình người bệnh.",
+      "Mở rộng chuyên môn sang phục hồi sau đột quỵ, người cao tuổi, cơ xương khớp, thể thao, nhi khoa hoặc chăm sóc dài hạn."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu phục hồi chức năng tăng",
+      "Dân số già hóa, đột quỵ, bệnh không lây nhiễm, tai nạn thương tích, phẫu thuật chỉnh hình và nhu cầu chăm sóc dài hạn khiến phục hồi chức năng ngày càng quan trọng."
+    ],
+    [
+      "Dịch vụ phục hồi tại nhà và chăm sóc dài hạn phát triển",
+      "Người cao tuổi, người sau phẫu thuật, sau đột quỵ hoặc người có bệnh mạn tính cần theo dõi lâu dài, tạo cơ hội cho mô hình phục hồi tại nhà, trung tâm ban ngày và viện dưỡng lão."
+    ],
+    [
+      "Kỹ thuật viên chỉ làm thao tác đơn giản sẽ chịu cạnh tranh",
+      "Các bài tập cơ bản và nhắc lịch có thể được hỗ trợ bởi ứng dụng số, vì vậy người làm nghề cần nâng cấp lên lượng giá, cá nhân hóa điều trị và quản lý kết quả."
+    ],
+    [
+      "Chuẩn hóa chuyên môn và an toàn người bệnh ngày càng quan trọng",
+      "Cơ sở y tế, phòng khám và trung tâm phục hồi chức năng sẽ cần nhân sự có đào tạo chính quy, biết quy trình, hồ sơ và giới hạn phạm vi hành nghề."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Điều dưỡng",
+      "url": "/nghe-nghiep/dieu-duong",
+      "desc": "Phù hợp người muốn mở rộng sang chăm sóc người bệnh toàn diện, theo dõi sức khỏe, hỗ trợ điều trị và làm việc sâu hơn trong hệ thống bệnh viện."
+    },
+    {
+      "title": "Chăm sóc người cao tuổi",
+      "url": "/nghe-nghiep/cham-soc-nguoi-cao-tuoi",
+      "desc": "Gần với vật lý trị liệu ở mảng hỗ trợ vận động, phòng ngừa té ngã, duy trì khả năng sinh hoạt và chăm sóc dài hạn."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Nhu cầu lớn từ bệnh viện, phòng khám, trung tâm phục hồi chức năng, chăm sóc tại nhà, thể thao, chỉnh hình, thẩm mỹ sau phẫu thuật và chăm sóc người cao tuổi."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều bệnh viện tuyến trung ương, trường đào tạo y tế, phòng khám chuyên khoa, trung tâm phục hồi chức năng và nhu cầu chăm sóc sau điều trị."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Có nhu cầu từ bệnh viện, phục hồi sau chấn thương, du lịch nghỉ dưỡng, chăm sóc người cao tuổi và dịch vụ y tế chất lượng cao."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Nhu cầu đến từ đô thị lớn, công nghiệp, tai nạn lao động, bệnh viện đa khoa, phục hồi chức năng và chăm sóc sau phẫu thuật."
+    ],
+    [
+      "Cần Thơ mới",
+      "Cao",
+      "Là trung tâm y tế vùng Đồng bằng sông Cửu Long, có nhu cầu phục hồi chức năng, chăm sóc người cao tuổi và điều trị sau bệnh mạn tính."
+    ],
+    [
+      "Đồng Nai mới",
+      "Trung bình – cao",
+      "Nhu cầu từ khu công nghiệp, bệnh viện, phục hồi sau tai nạn lao động, chấn thương, cơ xương khớp và chăm sóc tại nhà."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ số lượng người bệnh, kỳ vọng hồi phục, nguy cơ té ngã, đau, mệt hoặc phản ứng bất thường trong khi tập.",
+        "Người làm nghề cần kiên nhẫn vì tiến triển phục hồi thường chậm, đặc biệt với người sau đột quỵ, chấn thương nặng hoặc người cao tuổi.",
+        "Công việc đòi hỏi vừa đúng chuyên môn vừa giao tiếp tốt để người bệnh tin tưởng và tuân thủ bài tập."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Làm trong bệnh viện có thể theo ca, theo lịch khoa hoặc lịch điều trị; phòng khám tư thường có giờ ngoài hành chính hoặc cuối tuần.",
+        "Dịch vụ phục hồi tại nhà có thể linh hoạt hơn nhưng phải di chuyển nhiều.",
+        "Khi lên quản lý nhóm hoặc khoa, thời gian làm việc có thể ổn định hơn nhưng trách nhiệm vận hành và xử lý sự cố tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Thường phải đứng lâu, hỗ trợ người bệnh di chuyển, nâng đỡ hoặc chỉnh tư thế nên dễ đau lưng, đau vai, mỏi cổ tay nếu sai tư thế.",
+        "Tiếp xúc nhiều người bệnh đòi hỏi sức bền tinh thần, khả năng kiểm soát cảm xúc và phòng ngừa lây nhiễm.",
+        "Cần học kỹ thuật bảo vệ cơ thể, dùng dụng cụ hỗ trợ, vệ sinh tay, nghỉ ngơi hợp lý và tập luyện duy trì sức khỏe."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Người bệnh không chỉ cần bài tập đúng mà còn cần được động viên, giải thích và theo dõi liên tục.",
+        "Làm vật lý trị liệu tốt đòi hỏi hiểu y học, vận động học, tâm lý người bệnh và kỹ năng giao tiếp chứ không chỉ biết xoa bóp hay dùng máy.",
+        "Thu nhập tăng rõ hơn khi có chuyên môn sâu, thương hiệu cá nhân, khả năng làm việc với ca khó hoặc quản lý dịch vụ."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Nghĩ vật lý trị liệu chỉ là xoa bóp, bấm huyệt hoặc dùng máy mà không học lượng giá và lập kế hoạch phục hồi.",
+    "Hướng dẫn bài tập giống nhau cho mọi người bệnh mà không cá nhân hóa theo tuổi, bệnh nền, mức đau và mục tiêu chức năng.",
+    "Không chú ý nguy cơ té ngã, tụt huyết áp, đau tăng, khó thở hoặc mệt quá mức khi tập.",
+    "Không ghi chép tiến triển, phản ứng và thay đổi trong kế hoạch trị liệu.",
+    "Thiếu giao tiếp với người bệnh và gia đình, khiến người bệnh không hiểu mục tiêu điều trị hoặc không tuân thủ bài tập tại nhà.",
+    "Làm vượt phạm vi chuyên môn, tự ý can thiệp khi chưa đủ đào tạo hoặc không có chỉ định phù hợp."
+  ],
+  "faq": [
+    [
+      "Vật lý trị liệu và phục hồi chức năng có giống nhau không?",
+      "Vật lý trị liệu là một phần quan trọng của phục hồi chức năng, tập trung nhiều vào vận động, giảm đau, cải thiện tầm vận động, sức cơ, thăng bằng và khả năng đi lại. Phục hồi chức năng rộng hơn, có thể bao gồm hoạt động trị liệu, ngôn ngữ trị liệu, dụng cụ trợ giúp, tư vấn tâm lý – xã hội và tái hòa nhập sinh hoạt."
+    ],
+    [
+      "Nghề vật lý trị liệu có dễ xin việc không?",
+      "Nhu cầu đang tăng ở bệnh viện, phòng khám, trung tâm phục hồi chức năng, chăm sóc tại nhà, thể thao, chỉnh hình và chăm sóc người cao tuổi. Tuy nhiên, vị trí tốt thường yêu cầu đào tạo bài bản, kỹ năng thực hành tốt, giao tiếp tốt và tuân thủ an toàn người bệnh."
+    ],
+    [
+      "Người học ngành gì có thể làm vật lý trị liệu?",
+      "Lộ trình phù hợp nhất là kỹ thuật phục hồi chức năng hoặc chương trình đào tạo vật lý trị liệu theo quy định của cơ sở đào tạo và yêu cầu tuyển dụng. Người từ ngành y tế liên quan có thể học bổ sung nhưng cần tôn trọng phạm vi chuyên môn và quy định hành nghề."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm phục hồi chức năng?",
+      "Thông thường cần khoảng 4–7 năm nếu có nền tảng chuyên môn tốt, xử lý được nhiều nhóm bệnh, biết hướng dẫn nhân sự mới, kiểm soát hồ sơ và phối hợp tốt với bác sĩ, điều dưỡng, gia đình người bệnh."
+    ],
+    [
+      "AI có thay thế nghề vật lý trị liệu không?",
+      "AI có thể hỗ trợ ghi chép, gợi ý bài tập, nhắc lịch và theo dõi từ xa. Tuy nhiên, việc lượng giá thực tế, hỗ trợ vận động, điều chỉnh kỹ thuật, động viên người bệnh và xử lý nguy cơ an toàn vẫn cần chuyên viên có chuyên môn."
+    ],
+    [
+      "Làm vật lý trị liệu có cần sức khỏe tốt không?",
+      "Có. Người làm nghề thường phải đứng lâu, hỗ trợ người bệnh di chuyển, hướng dẫn bài tập và làm nhiều ca trong ngày. Cần biết kỹ thuật bảo vệ cơ thể để tránh chấn thương nghề nghiệp."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Y Hà Nội",
+      "strength": "Có đào tạo kỹ thuật phục hồi chức năng, nền tảng y học mạnh và môi trường bệnh viện lớn.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kỹ thuật Y tế Hải Dương",
+      "strength": "Có ngành kỹ thuật phục hồi chức năng, phù hợp người muốn học chuyên sâu theo hướng kỹ thuật y học ứng dụng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược TP.HCM",
+      "strength": "Mạnh về khối ngành sức khỏe, phù hợp người muốn phát triển trong hệ thống bệnh viện và chăm sóc sức khỏe phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Quốc tế Hồng Bàng",
+      "strength": "Có đào tạo khối sức khỏe, phù hợp người quan tâm đến phục hồi chức năng, vật lý trị liệu và môi trường dịch vụ y tế tư nhân.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Y tế Bạch Mai",
+      "strength": "Có lợi thế môi trường bệnh viện, phù hợp người muốn học thực hành y tế và tiếp cận hệ thống lâm sàng.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Vật lý trị liệu là nghề giàu ý nghĩa xã hội, có nhu cầu dài hạn trong bối cảnh dân số già hóa, bệnh mạn tính, đột quỵ, chấn thương và chăm sóc phục hồi sau điều trị ngày càng tăng. Nghề này phù hợp với người kiên nhẫn, có sức bền, giao tiếp tốt và muốn làm việc trực tiếp với người bệnh. Để đi xa, người làm vật lý trị liệu cần nâng cấp từ kỹ thuật viên thực hiện bài tập sang chuyên viên biết lượng giá, lập kế hoạch, cá nhân hóa điều trị, quản lý an toàn, phối hợp đa chuyên khoa và phát triển dịch vụ phục hồi chức năng."
+}

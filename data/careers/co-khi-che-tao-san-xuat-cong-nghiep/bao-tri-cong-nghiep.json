@@ -1,0 +1,695 @@
+{
+  "context": {
+    "field": "Cơ khí – Chế tạo – Sản xuất công nghiệp",
+    "fieldUrl": "/linh-vuc/co-khi-che-tao-san-xuat-cong-nghiep",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Bảo trì công nghiệp",
+  "lead": "Bảo trì công nghiệp là nghề phù hợp với người có tư duy kỹ thuật thực tế, thích xử lý máy móc, hệ thống thiết bị, dây chuyền sản xuất và có khả năng làm việc trong môi trường nhà máy nhiều áp lực. Đây là nghề giữ vai trò quan trọng trong việc đảm bảo thiết bị vận hành ổn định, giảm thời gian dừng máy, duy trì năng suất, kiểm soát chi phí sửa chữa và bảo vệ an toàn sản xuất. Để đi xa, người làm bảo trì cần vượt khỏi sửa chữa khi máy hỏng, phát triển năng lực bảo trì phòng ngừa, bảo trì dự đoán, phân tích nguyên nhân gốc rễ, quản lý phụ tùng, cải tiến độ tin cậy thiết bị và phối hợp chặt chẽ với sản xuất, kỹ thuật, an toàn và nhà cung cấp.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thực tế",
+        "ci-good"
+      ],
+      [
+        "Giỏi xử lý sự cố",
+        "ci-good"
+      ],
+      [
+        "Chịu áp lực nhà máy",
+        "ci-good"
+      ],
+      [
+        "Có thể phải trực ca",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại dầu mỡ, tiếng ồn và ca kíp",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Tư duy kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Khá cao"
+      ],
+      [
+        "Tính kỷ luật",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu nguyên lý hoạt động của máy móc, thiết bị cơ khí, truyền động, thủy lực, khí nén và các hệ thống phụ trợ trong nhà máy.",
+      "Có khả năng chẩn đoán sự cố nhanh, tìm nguyên nhân gốc rễ và đưa ra phương án khắc phục an toàn, hiệu quả.",
+      "Biết lập kế hoạch bảo trì phòng ngừa, theo dõi lịch bảo dưỡng, quản lý phụ tùng và ghi nhận lịch sử thiết bị rõ ràng.",
+      "Giữ kỷ luật an toàn, khóa cô lập năng lượng, làm việc có quy trình và phối hợp tốt với sản xuất khi xử lý dừng máy."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Bảo trì công nghiệp"
+    ],
+    [
+      "Tên quốc tế",
+      "Industrial Maintenance Engineer"
+    ],
+    [
+      "Lĩnh vực",
+      "Cơ khí – chế tạo – sản xuất công nghiệp"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, vận hành thiết bị, sửa chữa, bảo trì, độ tin cậy máy móc"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Nhà máy, xưởng sản xuất, khu công nghiệp, phòng bảo trì, dây chuyền sản xuất"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/thiết bị",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Sản xuất, vận hành, kỹ thuật, an toàn, kho phụ tùng, nhà cung cấp thiết bị, nhà thầu bảo trì, quản lý nhà máy, QAQC, mua hàng"
+    ]
+  ],
+  "path": [
+    {
+      "key": "ky-su-bao-tri",
+      "title": "Kỹ sư bảo trì",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề bảo trì công nghiệp, thường tham gia kiểm tra thiết bị, xử lý sự cố cơ bản, thực hiện bảo dưỡng định kỳ và ghi nhận tình trạng máy móc trong nhà máy.",
+      "insight": "Đây là giai đoạn học máy và học quy trình. Người mới cần hiểu thiết bị vận hành ra sao, lỗi thường gặp là gì, cách ghi nhận lịch sử hỏng hóc và nguyên tắc an toàn trước khi sửa chữa.",
+      "tasks": [
+        "Kiểm tra tình trạng máy móc, thiết bị và hệ thống phụ trợ",
+        "Thực hiện bảo dưỡng định kỳ theo checklist",
+        "Hỗ trợ sửa chữa sự cố cơ khí, thủy lực, khí nén hoặc truyền động",
+        "Ghi nhận lịch sử bảo trì, phụ tùng thay thế và tình trạng thiết bị"
+      ],
+      "skills": [
+        "Đọc bản vẽ cơ khí",
+        "Hiểu nguyên lý máy móc",
+        "Bảo dưỡng định kỳ",
+        "An toàn khi sửa chữa thiết bị"
+      ],
+      "next": [
+        "Nắm chắc cấu tạo và nguyên lý hoạt động của thiết bị chính trong nhà máy",
+        "Biết đọc bản vẽ, catalogue, hướng dẫn vận hành và tài liệu bảo trì",
+        "Thực hiện bảo trì đúng quy trình, an toàn và có ghi nhận đầy đủ",
+        "Rèn khả năng phân biệt lỗi cơ khí, lỗi vận hành và lỗi do điều kiện sản xuất"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Đọc hiểu tài liệu kỹ thuật, catalogue thiết bị, hướng dẫn bảo trì và email công việc bằng tiếng Anh là lợi thế.",
+        "skills": "Excel, CMMS cơ bản, đọc bản vẽ, hiểu thủy lực, khí nén, truyền động, an toàn nhà máy và bảo trì phòng ngừa.",
+        "discipline": "Yêu cầu cao về tuân thủ quy trình, an toàn, báo cáo đúng hạn, ghi nhận lịch sử thiết bị và phối hợp với sản xuất."
+      }
+    },
+    {
+      "key": "ky-su-bao-tri-cap-cao",
+      "title": "Kỹ sư bảo trì cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách xử lý sự cố phức tạp hơn, lập kế hoạch bảo trì, phân tích nguyên nhân hỏng hóc và đề xuất cải tiến để giảm dừng máy, tăng độ tin cậy thiết bị.",
+      "insight": "Đây là bước chuyển từ sửa chữa theo yêu cầu sang chủ động kiểm soát thiết bị. Người làm tốt không chỉ sửa nhanh mà còn giảm khả năng lỗi lặp lại.",
+      "tasks": [
+        "Phân tích nguyên nhân sự cố và đề xuất biện pháp phòng ngừa",
+        "Lập kế hoạch bảo trì định kỳ cho thiết bị quan trọng",
+        "Theo dõi tình trạng máy, thời gian dừng máy và hiệu quả sửa chữa",
+        "Hướng dẫn kỹ thuật viên hoặc kỹ sư mới trong nhóm bảo trì"
+      ],
+      "skills": [
+        "Phân tích lỗi thiết bị",
+        "Bảo trì phòng ngừa",
+        "Quản lý phụ tùng",
+        "Cải tiến độ tin cậy máy móc"
+      ],
+      "next": [
+        "Làm chủ các phương pháp phân tích nguyên nhân gốc rễ như 5 Why, Fishbone hoặc RCA",
+        "Biết đánh giá mức độ ưu tiên thiết bị theo ảnh hưởng đến sản xuất",
+        "Có khả năng lập kế hoạch bảo trì theo tuần, tháng và kỳ dừng máy",
+        "Rèn kỹ năng hướng dẫn đội ngũ, phối hợp với sản xuất và báo cáo cho quản lý"
+      ],
+      "fdi": {
+        "salary": "28–55 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, trao đổi với nhà cung cấp và báo cáo sự cố bằng tiếng Anh ở mức khá.",
+        "skills": "CMMS, RCA, TPM, Lean Maintenance, phân tích downtime, quản lý spare parts, hiểu tiêu chuẩn an toàn và quy trình nhà máy.",
+        "discipline": "Áp lực cao về giảm thời gian dừng máy, phản ứng nhanh, lưu vết sửa chữa và tuân thủ quy định an toàn."
+      }
+    },
+    {
+      "key": "truong-nhom-bao-tri",
+      "title": "Trưởng nhóm bảo trì",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm kỹ sư và kỹ thuật viên bảo trì, phân công ca trực, điều phối sửa chữa, kiểm soát kế hoạch bảo trì và phối hợp với sản xuất để đảm bảo thiết bị hoạt động ổn định.",
+      "insight": "Đây là giai đoạn chuyển từ chuyên môn cá nhân sang quản lý đội bảo trì. Thành công phụ thuộc vào khả năng ưu tiên sự cố, điều phối người, kiểm soát phụ tùng và giữ quan hệ tốt với sản xuất.",
+      "tasks": [
+        "Phân công nhân sự bảo trì theo ca, khu vực hoặc dây chuyền",
+        "Điều phối xử lý sự cố khẩn cấp và theo dõi tiến độ khắc phục",
+        "Rà soát kế hoạch bảo dưỡng, checklist, báo cáo và lịch sử thiết bị",
+        "Phối hợp với sản xuất, an toàn, kho và nhà cung cấp khi dừng máy hoặc thay thế thiết bị"
+      ],
+      "skills": [
+        "Quản lý nhóm kỹ thuật",
+        "Điều phối bảo trì",
+        "Quản lý downtime",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Xây dựng kế hoạch bảo trì có ưu tiên theo mức độ quan trọng của thiết bị",
+        "Quản lý được kỹ năng, ca trực và hiệu suất của đội bảo trì",
+        "Biết kiểm soát ngân sách phụ tùng và chi phí sửa chữa cơ bản",
+        "Phát triển năng lực báo cáo, phân tích dữ liệu bảo trì và cải tiến liên tục"
+      ],
+      "fdi": {
+        "salary": "50–85 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để họp, viết báo cáo, trao đổi với chuyên gia nước ngoài và nhà cung cấp thiết bị.",
+        "skills": "Quản lý đội bảo trì, CMMS, KPI bảo trì, TPM, RCA, lập kế hoạch shutdown, quản lý phụ tùng và an toàn nhà máy.",
+        "discipline": "Yêu cầu cao về phản ứng sự cố, kiểm soát an toàn, tính đúng hạn của kế hoạch bảo trì và chất lượng báo cáo."
+      }
+    },
+    {
+      "key": "truong-phong-bao-tri",
+      "title": "Trưởng phòng bảo trì",
+      "income": "45–90 triệu/tháng",
+      "desc": "Chịu trách nhiệm quản lý toàn bộ hoạt động bảo trì trong nhà máy hoặc cụm dây chuyền, bao gồm kế hoạch, ngân sách, nhân sự, phụ tùng, nhà thầu, an toàn và độ tin cậy thiết bị.",
+      "insight": "Trưởng phòng bảo trì không chỉ giải quyết hỏng máy mà còn phải xây hệ thống để máy ít hỏng hơn, chi phí được kiểm soát hơn và sản xuất ít bị gián đoạn hơn.",
+      "tasks": [
+        "Xây dựng chiến lược bảo trì phòng ngừa, bảo trì dự đoán và cải tiến thiết bị",
+        "Quản lý ngân sách bảo trì, phụ tùng, nhà thầu và kế hoạch dừng máy",
+        "Thiết lập KPI bảo trì như downtime, MTBF, MTTR, chi phí sửa chữa và tỷ lệ hoàn thành PM",
+        "Làm việc với sản xuất, kỹ thuật, tài chính và ban giám đốc về hiệu quả thiết bị"
+      ],
+      "skills": [
+        "Quản lý phòng bảo trì",
+        "Chiến lược bảo trì",
+        "Quản trị chi phí kỹ thuật",
+        "Phân tích hiệu suất thiết bị"
+      ],
+      "next": [
+        "Làm chủ hệ thống quản lý bảo trì bằng dữ liệu và KPI",
+        "Có năng lực lập ngân sách, kiểm soát chi phí và đánh giá hiệu quả đầu tư thiết bị",
+        "Xây dựng văn hóa an toàn, kỷ luật bảo trì và cải tiến liên tục",
+        "Phát triển tư duy quản lý nhà máy, quản trị tài sản và chiến lược vận hành"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để báo cáo cấp quản lý, làm việc với nhà cung cấp quốc tế và tham gia dự án cải tiến thiết bị.",
+        "skills": "Reliability Engineering, Asset Management, TPM, Lean, Six Sigma cơ bản, CMMS nâng cao, quản lý ngân sách và quản trị nhân sự kỹ thuật.",
+        "discipline": "Áp lực cao về uptime, chi phí, an toàn, năng suất, tiêu chuẩn tập đoàn và sự phối hợp với các bộ phận sản xuất."
+      }
+    },
+    {
+      "key": "giam-doc-bao-tri",
+      "title": "Giám đốc bảo trì",
+      "income": "80–200+ triệu/tháng",
+      "desc": "Cấp lãnh đạo cao trong mảng bảo trì công nghiệp, chịu trách nhiệm định hướng chiến lược bảo trì, quản trị tài sản thiết bị, độ tin cậy vận hành, ngân sách lớn và năng lực kỹ thuật của toàn bộ hệ thống nhà máy.",
+      "insight": "Ở cấp giám đốc bảo trì, trọng tâm không còn là xử lý từng lỗi máy mà là xây năng lực vận hành bền vững cho doanh nghiệp: thiết bị đáng tin cậy, chi phí hợp lý, rủi ro được kiểm soát và đội ngũ đủ mạnh.",
+      "tasks": [
+        "Xây dựng chiến lược bảo trì và quản trị tài sản cho toàn nhà máy hoặc nhiều nhà máy",
+        "Phê duyệt ngân sách bảo trì, kế hoạch đầu tư thiết bị và chính sách phụ tùng chiến lược",
+        "Dẫn dắt chương trình TPM, Reliability, bảo trì dự đoán và chuyển đổi số bảo trì",
+        "Làm việc với ban điều hành về năng suất, rủi ro vận hành, an toàn và hiệu quả đầu tư kỹ thuật"
+      ],
+      "skills": [
+        "Chiến lược bảo trì cấp cao",
+        "Quản trị tài sản công nghiệp",
+        "Lãnh đạo đội ngũ kỹ thuật",
+        "Quản trị rủi ro vận hành"
+      ],
+      "next": [
+        "Mở rộng sang Giám đốc kỹ thuật hoặc Giám đốc vận hành nhà máy",
+        "Dẫn dắt chương trình chuyển đổi số bảo trì và quản trị tài sản thiết bị",
+        "Xây dựng hệ thống kế nhiệm, đào tạo kỹ thuật và chuẩn hóa năng lực bảo trì",
+        "Tham gia chiến lược đầu tư thiết bị, mở rộng nhà máy và tối ưu năng suất toàn doanh nghiệp"
+      ],
+      "fdi": {
+        "salary": "150–300+ triệu/tháng tùy quy mô nhà máy và mức độ tự động hóa",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với ban điều hành, tập đoàn, chuyên gia quốc tế và nhà cung cấp thiết bị chiến lược.",
+        "skills": "Asset Management, Reliability Strategy, TPM, Predictive Maintenance, quản lý ngân sách lớn, lãnh đạo đa nhóm và quản trị rủi ro vận hành.",
+        "discipline": "Áp lực rất cao về uptime, an toàn, chi phí, năng suất, tiêu chuẩn tập đoàn và trách nhiệm ra quyết định đầu tư kỹ thuật."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-bao-tri",
+      "title": "Kỹ sư bảo trì",
+      "short": "Lập kế hoạch, kiểm tra, sửa chữa và cải tiến thiết bị để dây chuyền sản xuất vận hành ổn định.",
+      "subtitle": "Vị trí phổ biến cho người có nền tảng cơ khí, điện công nghiệp, tự động hóa hoặc kỹ thuật nhà máy.",
+      "role": "Đảm bảo máy móc và hệ thống thiết bị trong nhà máy hoạt động an toàn, ổn định, giảm sự cố và hỗ trợ sản xuất đạt kế hoạch.",
+      "responsibilities": [
+        "Theo dõi tình trạng thiết bị và thực hiện bảo trì theo kế hoạch.",
+        "Chẩn đoán, xử lý sự cố và phối hợp với sản xuất để giảm thời gian dừng máy.",
+        "Ghi nhận lịch sử bảo trì, phân tích lỗi lặp lại và đề xuất cải tiến."
+      ],
+      "tasks": [
+        "Kiểm tra máy móc theo checklist định kỳ.",
+        "Sửa chữa hoặc thay thế chi tiết cơ khí, bạc đạn, dây đai, bơm, van, xi lanh, cơ cấu truyền động.",
+        "Lập phiếu bảo trì, cập nhật lịch sử thiết bị và đề xuất vật tư thay thế.",
+        "Phối hợp với sản xuất khi cần dừng máy, chạy thử và nghiệm thu sau sửa chữa."
+      ],
+      "skills": [
+        "Chẩn đoán sự cố",
+        "Bảo trì phòng ngừa",
+        "Đọc bản vẽ và tài liệu kỹ thuật",
+        "An toàn thiết bị"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành cơ khí, cơ điện tử, điện công nghiệp, tự động hóa, kỹ thuật bảo trì hoặc ngành kỹ thuật liên quan.",
+        "Người mới nên có thực tập nhà máy, kinh nghiệm xưởng hoặc hiểu cơ bản về máy móc, truyền động, thủy lực và khí nén."
+      ],
+      "day": [
+        "Sáng kiểm tra tình trạng thiết bị, lịch bảo trì và các lỗi tồn từ ca trước.",
+        "Trong ngày xử lý sự cố, thực hiện bảo dưỡng, hỗ trợ sản xuất và ghi nhận thông tin thiết bị.",
+        "Cuối ngày cập nhật báo cáo, vật tư đã dùng, nguyên nhân lỗi và kế hoạch theo dõi tiếp theo."
+      ],
+      "next": "Muốn lên kỹ sư bảo trì cấp cao cần giỏi phân tích nguyên nhân gốc rễ, lập kế hoạch bảo trì, giảm lỗi lặp lại và làm việc tốt với sản xuất."
+    },
+    {
+      "key": "ky-thuat-vien-bao-tri",
+      "title": "Kỹ thuật viên bảo trì",
+      "short": "Trực tiếp kiểm tra, bảo dưỡng, sửa chữa máy móc và hỗ trợ vận hành thiết bị trong nhà máy.",
+      "subtitle": "Vai trò thực hành nhiều, phù hợp người thích thao tác kỹ thuật và xử lý vấn đề tại hiện trường.",
+      "role": "Thực hiện các công việc bảo trì thực tế theo hướng dẫn của kỹ sư, trưởng nhóm hoặc quy trình nhà máy nhằm giữ thiết bị hoạt động an toàn và ổn định.",
+      "responsibilities": [
+        "Thực hiện bảo dưỡng định kỳ theo checklist và kế hoạch được phân công.",
+        "Hỗ trợ sửa chữa sự cố máy móc, thay thế linh kiện và chạy thử thiết bị.",
+        "Tuân thủ an toàn, vệ sinh công nghiệp và ghi nhận tình trạng thiết bị sau khi làm việc."
+      ],
+      "tasks": [
+        "Bôi trơn, căn chỉnh, siết chặt, vệ sinh và kiểm tra các chi tiết máy.",
+        "Thay bạc đạn, dây curoa, phớt, van, ống khí, chi tiết hao mòn hoặc bộ phận cơ khí đơn giản.",
+        "Hỗ trợ tháo lắp, cân chỉnh, chạy thử và bàn giao máy cho sản xuất.",
+        "Báo cáo bất thường, nguy cơ hỏng hóc và nhu cầu vật tư cho kỹ sư phụ trách."
+      ],
+      "skills": [
+        "Thao tác cơ khí",
+        "Sử dụng dụng cụ bảo trì",
+        "Đọc checklist kỹ thuật",
+        "Tuân thủ an toàn"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đào tạo nghề về cơ khí, điện công nghiệp, cơ điện, hàn, gia công cơ khí hoặc bảo trì thiết bị.",
+        "Kinh nghiệm thực hành xưởng, nhà máy hoặc sửa chữa máy móc là lợi thế lớn."
+      ],
+      "day": [
+        "Nhận ca, kiểm tra phân công và chuẩn bị dụng cụ, vật tư, bảo hộ.",
+        "Thực hiện kiểm tra, bảo dưỡng, sửa chữa tại dây chuyền hoặc khu vực phụ trách.",
+        "Bàn giao tình trạng thiết bị, ghi nhận lỗi và vệ sinh khu vực làm việc sau khi hoàn tất."
+      ],
+      "next": "Có thể phát triển lên kỹ sư bảo trì nếu bổ sung kiến thức phân tích lỗi, đọc bản vẽ, lập báo cáo kỹ thuật và hiểu hệ thống thiết bị ở mức sâu hơn."
+    },
+    {
+      "key": "ky-su-bao-tri-thiet-bi",
+      "title": "Kỹ sư bảo trì thiết bị",
+      "short": "Chuyên trách một nhóm thiết bị, dây chuyền hoặc hệ thống máy móc quan trọng trong nhà máy.",
+      "subtitle": "Vai trò yêu cầu hiểu sâu thiết bị, lịch sử hỏng hóc, phụ tùng và điều kiện vận hành thực tế.",
+      "role": "Quản lý tình trạng, hiệu suất và kế hoạch bảo trì của các thiết bị được giao, đảm bảo thiết bị đạt yêu cầu vận hành, an toàn và độ tin cậy.",
+      "responsibilities": [
+        "Theo dõi lịch sử hỏng hóc, phụ tùng, thông số vận hành và độ tin cậy của thiết bị.",
+        "Lập kế hoạch bảo trì, đại tu, thay thế linh kiện và cải tiến cho thiết bị phụ trách.",
+        "Làm việc với nhà cung cấp, nhà thầu hoặc chuyên gia khi cần sửa chữa, nâng cấp hoặc hiệu chuẩn thiết bị."
+      ],
+      "tasks": [
+        "Phân tích dữ liệu dừng máy, tần suất hỏng và chi phí sửa chữa của thiết bị.",
+        "Tối ưu checklist bảo trì, chu kỳ thay thế và danh mục phụ tùng quan trọng.",
+        "Giám sát sửa chữa lớn, lắp đặt mới, chạy thử và bàn giao thiết bị.",
+        "Đề xuất cải tiến nhằm tăng tuổi thọ, giảm rung, giảm mài mòn hoặc giảm lỗi vận hành."
+      ],
+      "skills": [
+        "Quản lý thiết bị",
+        "Phân tích downtime",
+        "Làm việc với nhà cung cấp",
+        "Cải tiến độ tin cậy"
+      ],
+      "degree": [
+        "Đại học ngành cơ khí, cơ điện tử, kỹ thuật máy, kỹ thuật công nghiệp, điện công nghiệp hoặc ngành kỹ thuật liên quan.",
+        "Một số nhà máy yêu cầu hiểu thiết bị chuyên ngành như máy CNC, băng tải, lò hơi, máy nén khí, robot, dây chuyền đóng gói hoặc thiết bị sản xuất đặc thù."
+      ],
+      "day": [
+        "Kiểm tra tình trạng thiết bị trọng yếu, dữ liệu dừng máy và các cảnh báo bất thường.",
+        "Phối hợp xử lý lỗi, cập nhật kế hoạch bảo trì và làm việc với sản xuất về lịch dừng máy.",
+        "Rà soát phụ tùng, báo cáo hiệu suất thiết bị và đề xuất cải tiến hoặc thay thế."
+      ],
+      "next": "Có thể phát triển lên kỹ sư bảo trì cấp cao, trưởng nhóm bảo trì hoặc chuyên gia độ tin cậy thiết bị."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Chẩn đoán và xử lý sự cố thiết bị",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Bảo trì phòng ngừa và bảo trì dự đoán",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Đọc bản vẽ, catalogue và tài liệu kỹ thuật",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Thủy lực, khí nén, truyền động và cơ cấu máy",
+      "level": "86%",
+      "percent": "86%",
+      "url": ""
+    },
+    {
+      "name": "An toàn nhà máy và khóa cô lập năng lượng",
+      "level": "84%",
+      "percent": "84%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "AutoCAD",
+          "url": ""
+        },
+        {
+          "text": "CMMS",
+          "url": ""
+        },
+        {
+          "text": "ERP hoặc phần mềm quản lý vật tư",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm theo dõi OEE và downtime",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm phân tích rung động hoặc tình trạng thiết bị",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "An toàn lao động trong nhà máy",
+          "url": ""
+        },
+        {
+          "text": "Khóa cô lập năng lượng LOTO",
+          "url": ""
+        },
+        {
+          "text": "TPM",
+          "url": ""
+        },
+        {
+          "text": "Lean Manufacturing",
+          "url": ""
+        },
+        {
+          "text": "Bảo trì dự đoán",
+          "url": ""
+        },
+        {
+          "text": "Phân tích rung động hoặc cân bằng động",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh kỹ thuật",
+          "url": ""
+        },
+        {
+          "text": "Hiểu điện công nghiệp và PLC cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Hiểu ISO, 5S, Kaizen và quản lý chất lượng",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng phân tích dữ liệu bảo trì",
+          "url": ""
+        },
+        {
+          "text": "Kinh nghiệm làm việc với nhà cung cấp thiết bị",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Lập báo cáo bảo trì và tổng hợp lịch sử thiết bị",
+      "Trung bình",
+      "AI có thể hỗ trợ tổng hợp phiếu bảo trì, lịch sử hỏng hóc, phụ tùng thay thế và tạo báo cáo mẫu, nhưng dữ liệu hiện trường vẫn cần người kiểm tra và xác nhận."
+    ],
+    [
+      "Phân tích dữ liệu downtime và lỗi lặp lại",
+      "Trung bình – cao",
+      "Công cụ phân tích dữ liệu có thể giúp phát hiện xu hướng lỗi, thiết bị hay hỏng và thời điểm bảo trì phù hợp, nhưng vẫn cần kỹ sư hiểu ngữ cảnh nhà máy để quyết định."
+    ],
+    [
+      "Bảo trì dự đoán bằng cảm biến",
+      "Trung bình",
+      "Cảm biến rung, nhiệt, âm thanh và dòng điện có thể cảnh báo bất thường sớm, nhưng việc xác định nguyên nhân và xử lý an toàn vẫn cần đội bảo trì."
+    ],
+    [
+      "Sửa chữa thiết bị tại hiện trường",
+      "Thấp",
+      "Tháo lắp, căn chỉnh, kiểm tra an toàn, chạy thử và xử lý điều kiện thực tế trong nhà máy vẫn phụ thuộc nhiều vào con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học sử dụng CMMS, phần mềm quản lý downtime, dashboard OEE và công cụ phân tích dữ liệu bảo trì.",
+      "Nâng cấp từ sửa chữa phản ứng sang bảo trì phòng ngừa, bảo trì dự đoán và quản lý độ tin cậy thiết bị.",
+      "Hiểu cảm biến, dữ liệu vận hành, IoT công nghiệp và các chỉ báo bất thường như rung, nhiệt, áp suất, dòng điện.",
+      "Rèn kỹ năng phân tích nguyên nhân gốc rễ, lập kế hoạch dừng máy và quản lý phụ tùng chiến lược.",
+      "Phát triển tiếng Anh kỹ thuật để đọc tài liệu thiết bị, làm việc với chuyên gia nước ngoài và tham gia dự án FDI."
+    ]
+  },
+  "forecast": [
+    [
+      "Bảo trì công nghiệp sẽ chuyển mạnh sang bảo trì dựa trên dữ liệu",
+      "Nhà máy ngày càng dùng CMMS, cảm biến, dashboard downtime, OEE và cảnh báo sớm để quản lý thiết bị thay vì chỉ sửa khi máy hỏng."
+    ],
+    [
+      "Nhu cầu nhân sự bảo trì vẫn ổn định",
+      "Sản xuất công nghiệp, khu công nghiệp, logistics, thực phẩm, điện tử, cơ khí, nhựa, dệt may và FDI đều cần đội bảo trì để đảm bảo vận hành liên tục."
+    ],
+    [
+      "Người biết cả cơ khí, điện và tự động hóa sẽ có lợi thế",
+      "Thiết bị hiện đại thường tích hợp cơ khí, điện, khí nén, thủy lực, cảm biến và PLC nên nhân sự đa kỹ năng dễ phát triển hơn."
+    ],
+    [
+      "Vai trò quản lý độ tin cậy thiết bị sẽ tăng giá trị",
+      "Doanh nghiệp không chỉ cần sửa máy nhanh mà cần giảm lỗi lặp lại, tối ưu chi phí vòng đời thiết bị và tăng hiệu suất tài sản."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kỹ sư cơ khí",
+      "url": "/nghe-nghiep/ky-su-co-khi",
+      "desc": "Phù hợp người muốn mở rộng từ bảo trì sang thiết kế, cải tiến, tính toán, lựa chọn thiết bị và giải quyết vấn đề cơ khí ở phạm vi rộng hơn."
+    },
+    {
+      "title": "Kỹ thuật chế tạo máy",
+      "url": "/nghe-nghiep/ky-thuat-che-tao-may",
+      "desc": "Gần với bảo trì ở kiến thức máy móc, cơ cấu, gia công và lắp ráp, phù hợp người muốn chuyển sang chế tạo, cải tiến hoặc sản xuất thiết bị."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhu cầu lớn từ nhà máy sản xuất, khu công nghiệp, cơ khí, nhựa, thực phẩm, điện tử, bao bì, logistics và các doanh nghiệp FDI."
+    ],
+    [
+      "Bình Dương mới",
+      "Rất cao",
+      "Tập trung nhiều khu công nghiệp, nhà máy FDI, sản xuất cơ khí, gỗ, điện tử, hàng tiêu dùng và chế biến cần đội bảo trì mạnh."
+    ],
+    [
+      "Đồng Nai mới",
+      "Rất cao",
+      "Mạnh về công nghiệp, logistics, cơ khí, sản xuất hàng tiêu dùng, phụ trợ ô tô và các nhà máy quy mô lớn."
+    ],
+    [
+      "Hà Nội",
+      "Cao",
+      "Có nhu cầu ở các khu công nghiệp phía Bắc, nhà máy cơ khí, điện tử, thực phẩm, dược, bao bì và thiết bị công nghiệp."
+    ],
+    [
+      "Bắc Ninh – Bắc Giang",
+      "Cao",
+      "Nhiều nhà máy điện tử, linh kiện, sản xuất công nghiệp và chuỗi cung ứng FDI cần bảo trì thiết bị và dây chuyền tự động hóa."
+    ],
+    [
+      "Hải Phòng",
+      "Cao",
+      "Nhu cầu từ cảng, logistics, ô tô, cơ khí, nhà máy công nghiệp, khu kinh tế và các dự án sản xuất lớn."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực lớn nhất là thời gian dừng máy vì mỗi phút thiết bị ngừng hoạt động có thể ảnh hưởng trực tiếp đến sản lượng và chi phí.",
+        "Bảo trì thường phải xử lý sự cố trong điều kiện gấp, nhiều bộ phận chờ kết quả và đôi khi thiếu phụ tùng phù hợp.",
+        "Vị trí quản lý bảo trì chịu áp lực cân bằng giữa uptime, an toàn, ngân sách, nhân sự và kế hoạch sản xuất."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Một số nhà máy làm giờ hành chính, nhưng nhiều nơi có ca kíp, trực sự cố hoặc gọi ngoài giờ khi thiết bị quan trọng gặp vấn đề.",
+        "Giai đoạn bảo dưỡng lớn, shutdown, lắp đặt thiết bị mới hoặc chạy thử dây chuyền có thể phải làm thêm giờ hoặc cuối tuần.",
+        "Khi lên quản lý, ít trực tiếp sửa máy hơn nhưng phải chịu trách nhiệm khi có sự cố lớn hoặc dừng máy kéo dài."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Môi trường nhà máy có thể có tiếng ồn, dầu mỡ, nhiệt, bụi, rung, thiết bị nặng và rủi ro an toàn nếu không tuân thủ quy trình.",
+        "Công việc có thể phải đứng lâu, leo trèo, thao tác trong không gian hẹp hoặc xử lý thiết bị trong thời gian gấp.",
+        "Cần duy trì thói quen sử dụng bảo hộ, khóa cô lập năng lượng, làm việc theo checklist và quản lý sức khỏe khi làm ca."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Bảo trì giỏi không chỉ là sửa máy nhanh mà là làm cho máy ít hỏng hơn, lỗi không lặp lại và sản xuất yên tâm vận hành.",
+        "Người làm bảo trì thường bị chú ý khi có sự cố, nhưng ít được nhìn thấy khi hệ thống vận hành ổn định nhờ bảo trì tốt.",
+        "Muốn lên cao phải biết dữ liệu, chi phí, phụ tùng, an toàn, quản lý đội ngũ và giao tiếp với sản xuất chứ không chỉ giỏi kỹ thuật."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ sửa khi máy hỏng mà không ghi nhận nguyên nhân, lịch sử thiết bị và biện pháp phòng ngừa.",
+    "Bỏ qua an toàn, không khóa cô lập năng lượng hoặc thao tác khi thiết bị chưa được kiểm soát rủi ro.",
+    "Không cập nhật checklist, kế hoạch bảo trì và danh mục phụ tùng theo tình trạng thực tế của thiết bị.",
+    "Đổ lỗi cho vận hành hoặc sản xuất mà không phân tích nguyên nhân gốc rễ một cách khách quan.",
+    "Thiếu kỹ năng báo cáo, lưu hồ sơ và phân tích dữ liệu nên khó chứng minh hiệu quả bảo trì.",
+    "Không học thêm điện, tự động hóa, cảm biến và phần mềm quản lý bảo trì trong khi thiết bị ngày càng tích hợp nhiều công nghệ."
+  ],
+  "faq": [
+    [
+      "Bảo trì công nghiệp có dễ xin việc không?",
+      "Có. Đây là nghề có nhu cầu ổn định vì hầu hết nhà máy, dây chuyền sản xuất, kho tự động, khu công nghiệp và doanh nghiệp FDI đều cần nhân sự bảo trì để đảm bảo thiết bị vận hành liên tục."
+    ],
+    [
+      "Bảo trì công nghiệp khác kỹ sư cơ khí như thế nào?",
+      "Kỹ sư cơ khí là nhóm nghề rộng, có thể làm thiết kế, chế tạo, sản xuất, bảo trì hoặc kỹ thuật. Bảo trì công nghiệp tập trung vào vận hành ổn định, sửa chữa, bảo dưỡng, phân tích lỗi và nâng cao độ tin cậy thiết bị trong nhà máy."
+    ],
+    [
+      "Làm bảo trì công nghiệp có phải trực ca không?",
+      "Có thể có. Tùy nhà máy, vị trí bảo trì có thể làm giờ hành chính, ca kíp, trực sự cố hoặc tham gia bảo dưỡng ngoài giờ khi cần dừng máy."
+    ],
+    [
+      "Nghề bảo trì công nghiệp cần học ngành gì?",
+      "Các ngành phù hợp gồm cơ khí, cơ điện tử, điện công nghiệp, tự động hóa, kỹ thuật máy, kỹ thuật bảo trì, kỹ thuật công nghiệp hoặc các chương trình đào tạo nghề liên quan đến thiết bị nhà máy."
+    ],
+    [
+      "Muốn lên trưởng phòng bảo trì cần bao lâu?",
+      "Thông thường cần khoảng 7–12 năm tùy quy mô nhà máy, năng lực kỹ thuật, khả năng quản lý đội nhóm, kinh nghiệm lập kế hoạch bảo trì, quản lý ngân sách và phối hợp với sản xuất."
+    ],
+    [
+      "AI có thay thế nghề bảo trì công nghiệp không?",
+      "Khó thay thế hoàn toàn. AI, cảm biến và phần mềm có thể hỗ trợ cảnh báo, phân tích dữ liệu và lập báo cáo, nhưng việc kiểm tra, sửa chữa, chạy thử, đánh giá an toàn và ra quyết định tại hiện trường vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về cơ khí, cơ điện tử, kỹ thuật máy, tự động hóa và nền tảng kỹ thuật công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng kỹ thuật mạnh, phù hợp với cơ khí, cơ điện tử, chế tạo, tự động hóa và bảo trì nhà máy.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Phù hợp người muốn học cơ khí, cơ điện tử, điện công nghiệp, tự động hóa và kỹ thuật ứng dụng thực tế.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp TP.HCM",
+      "strength": "Có thế mạnh về kỹ thuật công nghiệp, cơ khí, điện, tự động hóa và đào tạo gắn với nhu cầu nhà máy.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp Hà Nội",
+      "strength": "Phù hợp với cơ khí, cơ điện tử, công nghệ kỹ thuật, bảo trì thiết bị và môi trường sản xuất công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Cao đẳng Kỹ thuật Cao Thắng",
+      "strength": "Mạnh về đào tạo thực hành cơ khí, điện, cơ điện tử và kỹ thuật viên cho nhà máy, xưởng sản xuất.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Bảo trì công nghiệp là nghề có nhu cầu bền vững trong sản xuất hiện đại, đặc biệt tại các nhà máy, khu công nghiệp và doanh nghiệp FDI. Nghề này phù hợp với người thực tế, có nền tảng kỹ thuật, chịu được áp lực sự cố và làm việc có kỷ luật an toàn. Để đi xa, người làm bảo trì cần nâng cấp từ sửa chữa phản ứng sang quản lý độ tin cậy thiết bị, bảo trì phòng ngừa, bảo trì dự đoán, phân tích dữ liệu, quản lý phụ tùng, kiểm soát chi phí và lãnh đạo đội ngũ kỹ thuật."
+}

@@ -1,0 +1,691 @@
+{
+  "context": {
+    "field": "Nông nghiệp – Thực phẩm – Môi trường",
+    "fieldUrl": "/linh-vuc/nong-nghiep-thuc-pham-moi-truong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Chăn nuôi",
+  "lead": "Nghề chăn nuôi phù hợp với người yêu động vật, chịu được môi trường trang trại, có tư duy kỹ thuật và muốn làm trong chuỗi sản xuất thực phẩm thiết yếu. Đây là nghề có nhu cầu ổn định nhờ nhu cầu thịt, trứng, sữa và thực phẩm an toàn, nhưng để đi xa người làm chăn nuôi cần vượt khỏi kinh nghiệm truyền thống, nắm vững dinh dưỡng, giống, an toàn sinh học, quản lý dịch bệnh, phúc lợi vật nuôi, dữ liệu trang trại và vận hành theo quy mô công nghiệp.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Yêu động vật",
+        "ci-good"
+      ],
+      [
+        "Chịu được môi trường trang trại",
+        "ci-good"
+      ],
+      [
+        "Thích kỹ thuật nông nghiệp",
+        "ci-good"
+      ],
+      [
+        "Áp lực dịch bệnh và sản lượng",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại mùi, bẩn hoặc ca kíp",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình"
+      ],
+      [
+        "Tư duy kỹ thuật",
+        "Cao"
+      ],
+      [
+        "Quan sát chi tiết",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp quản lý đội nhóm",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Quan sát tốt biểu hiện sức khỏe, ăn uống, tăng trưởng và hành vi của vật nuôi.",
+      "Tuân thủ nghiêm an toàn sinh học, vệ sinh chuồng trại và quy trình phòng bệnh.",
+      "Hiểu dinh dưỡng, giống, môi trường nuôi, lịch tiêm phòng và chỉ số sản xuất.",
+      "Biết dùng dữ liệu trang trại để giảm hao hụt, tối ưu thức ăn và nâng năng suất."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Chăn nuôi"
+    ],
+    [
+      "Tên quốc tế",
+      "Animal Husbandry / Livestock Production"
+    ],
+    [
+      "Lĩnh vực",
+      "Nông nghiệp – thực phẩm – môi trường"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật nông nghiệp, trang trại, sinh học ứng dụng, vận hành sản xuất"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–45"
+    ],
+    [
+      "Môi trường",
+      "Trang trại, nhà máy thức ăn chăn nuôi, doanh nghiệp giống, vùng nguyên liệu, phòng kỹ thuật"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Bác sĩ thú y, nhà cung cấp con giống, nhà máy thức ăn, phòng kiểm nghiệm, cơ quan thú y, kỹ thuật viên trang trại, đơn vị giết mổ, doanh nghiệp thực phẩm, hợp tác xã"
+    ]
+  ],
+  "path": [
+    {
+      "key": "livestock-technician",
+      "title": "Kỹ thuật viên chăn nuôi",
+      "income": "8–14 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề chăn nuôi, trực tiếp chăm sóc vật nuôi, theo dõi sức khỏe, vệ sinh chuồng trại, cho ăn, ghi nhận số liệu và hỗ trợ kỹ sư hoặc quản lý trang trại.",
+      "insight": "Đây là giai đoạn xây nền thực tế. Người mới cần học cách quan sát đàn vật nuôi, tuân thủ quy trình, ghi chép chính xác và hiểu vì sao mỗi thao tác trong trang trại ảnh hưởng đến năng suất và dịch bệnh.",
+      "tasks": [
+        "Theo dõi tình trạng ăn uống, tăng trưởng và biểu hiện sức khỏe của vật nuôi",
+        "Thực hiện vệ sinh, sát trùng và chăm sóc theo quy trình",
+        "Ghi chép số liệu đàn, thức ăn, thuốc, hao hụt và sản lượng",
+        "Hỗ trợ tiêm phòng, phân đàn, phối giống hoặc xử lý tình huống cơ bản"
+      ],
+      "skills": [
+        "Chăm sóc vật nuôi",
+        "Quan sát sức khỏe đàn",
+        "Ghi chép số liệu trang trại",
+        "Tuân thủ an toàn sinh học"
+      ],
+      "next": [
+        "Nắm chắc quy trình chăm sóc theo từng loài vật nuôi",
+        "Hiểu dấu hiệu bệnh thường gặp và biết báo cáo kịp thời",
+        "Ghi chép số liệu chính xác, đầy đủ và đúng ca",
+        "Rèn tính kỷ luật, vệ sinh, an toàn sinh học và trách nhiệm với đàn nuôi"
+      ],
+      "fdi": {
+        "salary": "10–18 triệu/tháng",
+        "english": "Tiếng Anh không bắt buộc ở giai đoạn đầu, nhưng biết thuật ngữ cơ bản về thức ăn, thuốc, giống và thiết bị là lợi thế.",
+        "skills": "Tuân thủ quy trình, ghi chép số liệu, vận hành thiết bị cơ bản, hiểu an toàn sinh học và phúc lợi vật nuôi.",
+        "discipline": "Yêu cầu đúng giờ, đúng quy trình, báo cáo rõ ràng và kỷ luật vệ sinh nghiêm ngặt hơn trang trại nhỏ."
+      }
+    },
+    {
+      "key": "livestock-engineer",
+      "title": "Kỹ sư chăn nuôi",
+      "income": "12–25 triệu/tháng",
+      "desc": "Vị trí chuyên môn phụ trách kỹ thuật chăm sóc, dinh dưỡng, giống, phòng bệnh, theo dõi chỉ số sản xuất và hướng dẫn kỹ thuật viên tại trang trại hoặc vùng nuôi.",
+      "insight": "Đây là bước chuyển từ làm theo quy trình sang hiểu và cải thiện quy trình. Kỹ sư chăn nuôi cần biết phân tích số liệu đàn, tối ưu khẩu phần, phối hợp thú y và giảm rủi ro dịch bệnh.",
+      "tasks": [
+        "Xây dựng và giám sát quy trình chăm sóc đàn vật nuôi",
+        "Theo dõi tăng trọng, tỷ lệ sống, tỷ lệ đẻ, năng suất sữa hoặc hiệu quả chuyển hóa thức ăn",
+        "Phối hợp thú y trong phòng bệnh, tiêm phòng và xử lý dịch bệnh",
+        "Đào tạo kỹ thuật viên và báo cáo tình hình sản xuất"
+      ],
+      "skills": [
+        "Dinh dưỡng vật nuôi",
+        "Giống và sinh sản",
+        "Quản lý sức khỏe đàn",
+        "Phân tích số liệu sản xuất"
+      ],
+      "next": [
+        "Hiểu sâu chỉ số năng suất của từng mô hình nuôi",
+        "Biết tối ưu thức ăn, môi trường chuồng trại và quy trình chăm sóc",
+        "Có khả năng hướng dẫn kỹ thuật viên và xử lý sai lệch vận hành",
+        "Nắm chắc an toàn sinh học, phòng bệnh và kiểm soát hao hụt"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng",
+        "english": "Đọc hiểu tài liệu kỹ thuật, nhãn sản phẩm, hướng dẫn thiết bị và báo cáo bằng tiếng Anh là lợi thế lớn.",
+        "skills": "Quản lý đàn, phân tích dữ liệu trang trại, quy trình an toàn sinh học, phần mềm quản lý trang trại và kỹ thuật dinh dưỡng.",
+        "discipline": "Yêu cầu báo cáo chỉ số rõ ràng, quyết định dựa trên dữ liệu và tuân thủ quy trình kiểm soát dịch bệnh."
+      }
+    },
+    {
+      "key": "senior-livestock-engineer",
+      "title": "Kỹ sư chăn nuôi cấp cao",
+      "income": "25–45 triệu/tháng",
+      "desc": "Phụ trách kỹ thuật ở quy mô lớn hơn, theo dõi nhiều khu nuôi hoặc nhiều trang trại, phân tích năng suất, chuẩn hóa quy trình và hỗ trợ xử lý các vấn đề kỹ thuật phức tạp.",
+      "insight": "Kỹ sư cấp cao cần chuyển từ giỏi chuyên môn sang giỏi hệ thống. Người làm tốt vị trí này biết chuẩn hóa quy trình, đào tạo đội ngũ, kiểm soát rủi ro và cải thiện hiệu quả sản xuất theo dữ liệu.",
+      "tasks": [
+        "Kiểm soát chỉ số sản xuất của nhiều đàn hoặc nhiều khu nuôi",
+        "Phân tích nguyên nhân hao hụt, bệnh, chậm tăng trưởng hoặc giảm năng suất",
+        "Cải tiến quy trình chăm sóc, dinh dưỡng, vệ sinh và an toàn sinh học",
+        "Đào tạo kỹ thuật viên, hỗ trợ quản lý trang trại và làm việc với nhà cung cấp"
+      ],
+      "skills": [
+        "Phân tích năng suất đàn",
+        "Quản lý rủi ro dịch bệnh",
+        "Chuẩn hóa quy trình trang trại",
+        "Đào tạo đội kỹ thuật"
+      ],
+      "next": [
+        "Biết xây dựng quy trình vận hành chuẩn cho trang trại",
+        "Có năng lực phân tích chi phí thức ăn, thuốc, hao hụt và năng suất",
+        "Rèn kỹ năng quản lý đội nhóm và ca vận hành",
+        "Hiểu kinh tế trang trại, kế hoạch sản xuất và kiểm soát chi phí"
+      ],
+      "fdi": {
+        "salary": "35–60 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật và có thể trao đổi với chuyên gia, nhà cung cấp hoặc quản lý nước ngoài ở mức khá.",
+        "skills": "Quản lý dữ liệu trang trại, an toàn sinh học nâng cao, cải tiến năng suất, đào tạo nhân sự và kiểm soát chi phí sản xuất.",
+        "discipline": "Áp lực cao về chỉ số sản xuất, tỷ lệ hao hụt, kiểm soát dịch bệnh và chuẩn hóa quy trình."
+      }
+    },
+    {
+      "key": "farm-manager",
+      "title": "Quản lý trang trại",
+      "income": "35–70 triệu/tháng",
+      "desc": "Vị trí quản lý chịu trách nhiệm vận hành trang trại, bao gồm sản lượng, chi phí, nhân sự, an toàn sinh học, vật tư, môi trường, hồ sơ và phối hợp tiêu thụ.",
+      "insight": "Quản lý trang trại không chỉ giỏi kỹ thuật mà phải biết vận hành như một đơn vị sản xuất. Thành công phụ thuộc vào quản lý con người, dữ liệu, chi phí, rủi ro dịch bệnh và kỷ luật quy trình.",
+      "tasks": [
+        "Điều hành hoạt động hằng ngày của trang trại",
+        "Quản lý nhân sự, ca làm, vật tư, thức ăn, thuốc và thiết bị",
+        "Theo dõi sản lượng, chi phí, hao hụt, môi trường và an toàn sinh học",
+        "Làm việc với thú y, nhà cung cấp, bộ phận thu mua, giết mổ hoặc kinh doanh"
+      ],
+      "skills": [
+        "Quản lý vận hành trang trại",
+        "Quản lý nhân sự",
+        "Kiểm soát chi phí",
+        "Ra quyết định dựa trên số liệu"
+      ],
+      "next": [
+        "Nắm vững kế hoạch sản xuất và ngân sách trang trại",
+        "Biết quản trị rủi ro dịch bệnh, môi trường và an toàn thực phẩm",
+        "Phát triển năng lực lãnh đạo đội ngũ nhiều ca, nhiều khu",
+        "Hiểu chuỗi cung ứng từ giống, thức ăn, nuôi, giết mổ đến tiêu thụ"
+      ],
+      "fdi": {
+        "salary": "55–100 triệu/tháng",
+        "english": "Tiếng Anh làm việc là lợi thế lớn khi quản lý trang trại theo chuẩn quốc tế, làm với chuyên gia hoặc hệ thống báo cáo tập đoàn.",
+        "skills": "Quản lý vận hành, kiểm soát chi phí, quản lý nhân sự, an toàn sinh học, phần mềm trang trại và báo cáo quản trị.",
+        "discipline": "Yêu cầu cao về chỉ số sản xuất, vệ sinh, phúc lợi vật nuôi, hồ sơ truy xuất và trách nhiệm môi trường."
+      }
+    },
+    {
+      "key": "livestock-operations-director",
+      "title": "Giám đốc vận hành chăn nuôi",
+      "income": "70–200+ triệu/tháng",
+      "desc": "Cấp quản lý cao phụ trách vận hành nhiều trang trại hoặc toàn bộ khối chăn nuôi, tập trung vào chiến lược sản xuất, năng suất, chi phí, an toàn sinh học, nhân sự và hiệu quả chuỗi cung ứng.",
+      "insight": "Ở cấp giám đốc vận hành, chuyên môn chăn nuôi là nền tảng. Điều quan trọng hơn là năng lực xây hệ thống, quản trị rủi ro, chuẩn hóa vận hành, tối ưu chi phí và phối hợp toàn chuỗi từ giống, thức ăn, thú y, môi trường đến tiêu thụ.",
+      "tasks": [
+        "Xây dựng chiến lược vận hành chăn nuôi",
+        "Quản lý nhiều trang trại, nhiều vùng nuôi hoặc nhiều dòng sản phẩm",
+        "Kiểm soát năng suất, chi phí, an toàn sinh học, môi trường và chất lượng đầu ra",
+        "Làm việc với ban lãnh đạo, tài chính, chuỗi cung ứng, thú y, nhà máy thức ăn và thị trường tiêu thụ"
+      ],
+      "skills": [
+        "Chiến lược vận hành chăn nuôi",
+        "Quản trị đa trang trại",
+        "Quản trị rủi ro dịch bệnh",
+        "Lãnh đạo cấp cao"
+      ],
+      "next": [
+        "Mở rộng sang giám đốc nông nghiệp hoặc giám đốc chuỗi cung ứng thực phẩm",
+        "Tham gia điều hành doanh nghiệp chăn nuôi, thức ăn, giống hoặc thực phẩm",
+        "Tư vấn vận hành trang trại quy mô lớn",
+        "Đầu tư hoặc phát triển mô hình nông nghiệp công nghệ cao"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp khi làm việc với tập đoàn, chuyên gia quốc tế, nhà cung cấp giống, thiết bị, thức ăn hoặc hệ thống báo cáo vùng.",
+        "skills": "Quản trị vận hành, kiểm soát tài chính sản xuất, an toàn sinh học cấp hệ thống, chuyển đổi số trang trại, lãnh đạo đa địa điểm.",
+        "discipline": "Áp lực rất cao về dịch bệnh, sản lượng, chi phí, môi trường, an toàn thực phẩm và trách nhiệm với chuỗi cung ứng."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-chan-nuoi",
+      "title": "Kỹ sư chăn nuôi",
+      "short": "Quản lý kỹ thuật chăm sóc, dinh dưỡng, giống, sức khỏe đàn và chỉ số sản xuất.",
+      "subtitle": "Vị trí chuyên môn cốt lõi trong trang trại và doanh nghiệp chăn nuôi.",
+      "role": "Xây dựng, triển khai và giám sát quy trình kỹ thuật nhằm đảm bảo vật nuôi khỏe mạnh, tăng trưởng tốt, năng suất ổn định và chi phí hợp lý.",
+      "responsibilities": [
+        "Đảm bảo quy trình chăm sóc, dinh dưỡng và an toàn sinh học được thực hiện đúng.",
+        "Theo dõi các chỉ số sản xuất như tăng trọng, tỷ lệ sống, tỷ lệ đẻ, sản lượng sữa hoặc hiệu quả thức ăn.",
+        "Phối hợp với thú y, quản lý trang trại và kỹ thuật viên để xử lý vấn đề phát sinh."
+      ],
+      "tasks": [
+        "Kiểm tra tình trạng đàn vật nuôi trong ngày.",
+        "Theo dõi khẩu phần, nước uống, môi trường chuồng trại và lịch tiêm phòng.",
+        "Phân tích số liệu sản xuất, phát hiện bất thường và đề xuất điều chỉnh.",
+        "Đào tạo kỹ thuật viên về quy trình chăm sóc, vệ sinh và ghi chép."
+      ],
+      "skills": [
+        "Dinh dưỡng vật nuôi",
+        "Quản lý đàn",
+        "An toàn sinh học",
+        "Phân tích số liệu trang trại"
+      ],
+      "degree": [
+        "Đại học ngành chăn nuôi, khoa học vật nuôi, thú y, nông nghiệp hoặc ngành liên quan.",
+        "Ưu tiên người có thực tập hoặc kinh nghiệm tại trang trại heo, gia cầm, bò sữa, bò thịt hoặc thủy cầm."
+      ],
+      "day": [
+        "Sáng kiểm tra sức khỏe đàn, môi trường chuồng trại, thức ăn và số liệu ca trước.",
+        "Trong ngày theo dõi khu nuôi, xử lý bất thường, hướng dẫn kỹ thuật viên và phối hợp thú y.",
+        "Cuối ngày cập nhật báo cáo đàn, hao hụt, thức ăn, thuốc, sản lượng và đề xuất điều chỉnh."
+      ],
+      "next": "Muốn lên kỹ sư cấp cao cần hiểu sâu dữ liệu sản xuất, chi phí thức ăn, phòng bệnh, quy trình chuẩn và kỹ năng đào tạo đội ngũ."
+    },
+    {
+      "key": "quan-ly-trang-trai-chan-nuoi",
+      "title": "Quản lý trang trại chăn nuôi",
+      "short": "Điều hành trang trại, quản lý nhân sự, sản lượng, chi phí, an toàn sinh học và vận hành hằng ngày.",
+      "subtitle": "Phù hợp người vừa có nền tảng kỹ thuật vừa có khả năng quản lý con người.",
+      "role": "Chịu trách nhiệm vận hành trang trại đạt mục tiêu sản xuất, kiểm soát chi phí, giảm rủi ro dịch bệnh và đảm bảo tuân thủ quy trình.",
+      "responsibilities": [
+        "Đảm bảo trang trại đạt mục tiêu sản lượng, chất lượng và chi phí.",
+        "Quản lý kỹ thuật viên, công nhân, ca làm, vật tư, thức ăn, thuốc và thiết bị.",
+        "Kiểm soát an toàn sinh học, môi trường, hồ sơ truy xuất và phúc lợi vật nuôi."
+      ],
+      "tasks": [
+        "Lập kế hoạch sản xuất và phân công ca làm.",
+        "Kiểm tra báo cáo đàn, tồn kho thức ăn, thuốc, vật tư và thiết bị.",
+        "Xử lý sự cố về dịch bệnh, môi trường, nhân sự hoặc sản lượng.",
+        "Báo cáo chỉ số vận hành cho doanh nghiệp hoặc chủ trang trại."
+      ],
+      "skills": [
+        "Quản lý vận hành",
+        "Quản lý nhân sự trang trại",
+        "Kiểm soát chi phí",
+        "Ra quyết định trong tình huống khẩn cấp"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành chăn nuôi, thú y, nông nghiệp, quản lý nông trại hoặc ngành liên quan.",
+        "Có kinh nghiệm thực tế nhiều năm tại trang trại là yêu cầu quan trọng hơn bằng cấp đơn thuần."
+      ],
+      "day": [
+        "Sáng họp nhanh với các ca, kiểm tra chỉ số đàn, vật tư và vấn đề khẩn cấp.",
+        "Trong ngày đi kiểm tra khu nuôi, xử lý phát sinh, làm việc với kỹ sư, thú y, kho và nhà cung cấp.",
+        "Cuối ngày rà soát sản lượng, hao hụt, chi phí, việc tồn và kế hoạch ngày tiếp theo."
+      ],
+      "next": "Có thể phát triển lên giám đốc vận hành chăn nuôi nếu quản lý tốt nhiều khu nuôi, nhiều trang trại, ngân sách và rủi ro hệ thống."
+    },
+    {
+      "key": "ky-thuat-vien-chan-nuoi",
+      "title": "Kỹ thuật viên chăn nuôi",
+      "short": "Chăm sóc vật nuôi, theo dõi sức khỏe đàn, vệ sinh chuồng trại và ghi nhận số liệu sản xuất.",
+      "subtitle": "Vị trí phù hợp người mới bắt đầu, học thực tế nhanh và chịu được môi trường trang trại.",
+      "role": "Thực hiện các công việc chăm sóc, vệ sinh, cho ăn, theo dõi đàn và báo cáo tình trạng vật nuôi theo quy trình.",
+      "responsibilities": [
+        "Đảm bảo vật nuôi được chăm sóc đúng quy trình.",
+        "Phát hiện sớm dấu hiệu bất thường và báo cáo kịp thời.",
+        "Ghi chép đầy đủ số liệu về đàn, thức ăn, thuốc, hao hụt và sản lượng."
+      ],
+      "tasks": [
+        "Cho ăn, kiểm tra nước uống và môi trường chuồng trại.",
+        "Vệ sinh, sát trùng và thực hiện quy trình an toàn sinh học.",
+        "Theo dõi sức khỏe, hành vi, tăng trưởng hoặc năng suất của vật nuôi.",
+        "Hỗ trợ kỹ sư hoặc thú y trong tiêm phòng, điều trị và phân đàn."
+      ],
+      "skills": [
+        "Chăm sóc vật nuôi",
+        "Quan sát chi tiết",
+        "Kỷ luật quy trình",
+        "Ghi chép số liệu"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học ngành chăn nuôi, thú y, nông nghiệp.",
+        "Có thể học nghề từ thực tế nếu có sức khỏe, kỷ luật và được đào tạo quy trình đầy đủ."
+      ],
+      "day": [
+        "Sáng kiểm tra đàn, thức ăn, nước uống, nhiệt độ, độ ẩm và vệ sinh chuồng.",
+        "Trong ngày thực hiện chăm sóc, ghi chép, vệ sinh và báo cáo bất thường.",
+        "Cuối ca bàn giao số liệu, tình trạng đàn và các việc cần theo dõi cho ca sau."
+      ],
+      "next": "Muốn lên kỹ sư chăn nuôi cần học thêm dinh dưỡng, giống, bệnh học cơ bản, an toàn sinh học và phân tích số liệu sản xuất."
+    }
+  ],
+  "skills": [
+    {
+      "name": "An toàn sinh học",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Dinh dưỡng vật nuôi",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý sức khỏe đàn",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Ghi chép và phân tích số liệu trang trại",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý vận hành trang trại",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ và thiết bị",
+      "items": [
+        {
+          "text": "Phần mềm quản lý trang trại",
+          "url": ""
+        },
+        {
+          "text": "Cảm biến nhiệt độ, độ ẩm, thông gió",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống cho ăn và uống tự động",
+          "url": ""
+        },
+        {
+          "text": "Cân điện tử và thiết bị theo dõi tăng trưởng",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị sát trùng và kiểm soát ra vào",
+          "url": ""
+        },
+        {
+          "text": "Bảng tính Excel",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và đào tạo",
+      "items": [
+        {
+          "text": "An toàn sinh học trong chăn nuôi",
+          "url": ""
+        },
+        {
+          "text": "Kỹ thuật chăn nuôi heo",
+          "url": ""
+        },
+        {
+          "text": "Kỹ thuật chăn nuôi gia cầm",
+          "url": ""
+        },
+        {
+          "text": "Kỹ thuật chăn nuôi bò sữa hoặc bò thịt",
+          "url": ""
+        },
+        {
+          "text": "Quản lý trang trại",
+          "url": ""
+        },
+        {
+          "text": "An toàn thực phẩm và truy xuất nguồn gốc",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh kỹ thuật chăn nuôi",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu trang trại",
+          "url": ""
+        },
+        {
+          "text": "Hiểu chuỗi cung ứng thực phẩm",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức môi trường và xử lý chất thải",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Ghi chép và tổng hợp số liệu đàn",
+      "Cao",
+      "Phần mềm trang trại, cảm biến và AI có thể hỗ trợ nhập liệu, cảnh báo bất thường, tổng hợp báo cáo và theo dõi chỉ số sản xuất nhanh hơn."
+    ],
+    [
+      "Theo dõi môi trường chuồng trại",
+      "Trung bình – cao",
+      "Cảm biến nhiệt độ, độ ẩm, khí độc, thông gió và hệ thống cảnh báo có thể tự động hóa nhiều phần việc giám sát môi trường."
+    ],
+    [
+      "Phát hiện sớm bất thường sức khỏe đàn",
+      "Trung bình",
+      "Camera, cảm biến và phân tích dữ liệu có thể hỗ trợ phát hiện giảm ăn, giảm vận động hoặc bất thường, nhưng vẫn cần người kiểm tra thực tế."
+    ],
+    [
+      "Quản lý dịch bệnh và quyết định kỹ thuật",
+      "Thấp – trung bình",
+      "AI hỗ trợ phân tích dữ liệu và gợi ý cảnh báo, nhưng quyết định phòng bệnh, điều trị, cách ly và xử lý đàn vẫn cần chuyên môn con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng phần mềm quản lý trang trại và đọc báo cáo dữ liệu thay vì chỉ dựa vào kinh nghiệm cảm tính.",
+      "Nắm chắc an toàn sinh học, phòng bệnh, vệ sinh và kiểm soát ra vào vì đây là năng lực khó thay thế.",
+      "Hiểu dinh dưỡng, giống, môi trường và chi phí thức ăn để tối ưu hiệu quả sản xuất.",
+      "Biết phân tích chỉ số như tỷ lệ sống, tăng trọng, sản lượng, tiêu tốn thức ăn, tỷ lệ đẻ, sản lượng sữa và chi phí/kg sản phẩm.",
+      "Phát triển năng lực quản lý nhân sự, ca vận hành và xử lý khủng hoảng dịch bệnh."
+    ]
+  },
+  "forecast": [
+    [
+      "Chăn nuôi nhỏ lẻ chịu áp lực chuyển đổi",
+      "Yêu cầu về an toàn sinh học, môi trường, truy xuất nguồn gốc và chi phí đầu vào khiến mô hình chăn nuôi tự phát ngày càng khó cạnh tranh."
+    ],
+    [
+      "Trang trại quy mô lớn và chuỗi khép kín tăng nhu cầu nhân sự kỹ thuật",
+      "Doanh nghiệp chăn nuôi, thức ăn, giống, giết mổ và thực phẩm cần kỹ sư, kỹ thuật viên và quản lý trang trại có khả năng vận hành theo quy trình."
+    ],
+    [
+      "An toàn sinh học và dữ liệu trang trại trở thành kỹ năng quyết định",
+      "Người biết kiểm soát dịch bệnh, dùng dữ liệu để tối ưu thức ăn, năng suất và chi phí sẽ có lợi thế thu nhập rõ rệt."
+    ],
+    [
+      "Áp lực môi trường và phúc lợi vật nuôi tăng",
+      "Các trang trại phải chú ý hơn đến xử lý chất thải, mùi, nước thải, khí thải, điều kiện nuôi và trách nhiệm với cộng đồng."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Thú y",
+      "url": "/nghe-nghiep/thu-y",
+      "desc": "Gần với chăn nuôi ở phần sức khỏe đàn, phòng bệnh, điều trị, tiêm phòng và quản lý dịch bệnh."
+    },
+    {
+      "title": "Nông nghiệp công nghệ cao",
+      "url": "/nghe-nghiep/nong-nghiep-cong-nghe-cao",
+      "desc": "Phù hợp người muốn kết hợp chăn nuôi với cảm biến, dữ liệu, tự động hóa, trang trại thông minh và sản xuất bền vững."
+    }
+  ],
+  "market": [
+    [
+      "Thành phố Hồ Chí Minh mở rộng",
+      "Rất cao",
+      "Sau sắp xếp đơn vị hành chính, khu vực Thành phố Hồ Chí Minh mở rộng có lợi thế lớn về tiêu thụ thực phẩm, logistics, chế biến, trang trại vệ tinh và chuỗi cung ứng từ vùng Đông Nam Bộ."
+    ],
+    [
+      "Đồng Nai mới",
+      "Rất cao",
+      "Là vùng mạnh về chăn nuôi công nghiệp, trang trại quy mô lớn, thức ăn chăn nuôi, giết mổ, chế biến và cung ứng cho thị trường phía Nam."
+    ],
+    [
+      "Tây Ninh mới",
+      "Cao",
+      "Có nhiều dư địa phát triển chăn nuôi gia súc, gia cầm, trang trại quy mô vừa và lớn, kết nối tốt với thị trường Thành phố Hồ Chí Minh mở rộng."
+    ],
+    [
+      "Cần Thơ mới",
+      "Cao",
+      "Vùng trung tâm Đồng bằng sông Cửu Long sau sáp nhập, có nhu cầu nhân lực cho chăn nuôi gia cầm, heo, vịt, chuỗi thực phẩm và nông nghiệp công nghệ cao."
+    ],
+    [
+      "Ninh Bình mới",
+      "Cao",
+      "Khu vực hợp nhất từ các địa phương có nền sản xuất nông nghiệp mạnh, phù hợp chăn nuôi heo, gia cầm, bò sữa, chế biến và cung ứng cho miền Bắc."
+    ],
+    [
+      "Hà Nội",
+      "Trung bình – cao",
+      "Nhu cầu lớn ở quản lý chuỗi cung ứng, kỹ thuật vùng nuôi, an toàn thực phẩm, doanh nghiệp giống, thức ăn và trang trại vệ tinh."
+    ],
+    [
+      "Lâm Đồng mới",
+      "Trung bình – cao",
+      "Có điều kiện phát triển bò sữa, chăn nuôi gắn với nông nghiệp công nghệ cao, môi trường khí hậu đặc thù và chuỗi thực phẩm sạch."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh khi có dịch bệnh, thay đổi thời tiết, vật nuôi giảm ăn, giảm sản lượng hoặc tỷ lệ hao hụt tăng.",
+        "Trang trại hoạt động liên tục nên nhiều vị trí phải làm theo ca, trực cuối tuần hoặc xử lý sự cố ngoài giờ.",
+        "Sai sót trong an toàn sinh học, vệ sinh, thức ăn hoặc tiêm phòng có thể gây thiệt hại lớn cho cả đàn."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Kỹ thuật viên và kỹ sư làm tại trang trại xa trung tâm có thể phải ở nội trú hoặc xa gia đình theo ca.",
+        "Quản lý trang trại có quyền chủ động hơn nhưng trách nhiệm cao, thường phải xử lý việc khẩn cấp khi có sự cố.",
+        "Doanh nghiệp lớn có quy trình rõ hơn, nhưng tiêu chuẩn sản lượng, vệ sinh và báo cáo cũng cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Môi trường trang trại có mùi, bụi, tiếng ồn, độ ẩm, hóa chất sát trùng và nguy cơ lây nhiễm nếu không bảo hộ đúng.",
+        "Công việc cần di chuyển nhiều trong khu nuôi, đứng lâu, làm ca và đôi khi xử lý vật nuôi nặng.",
+        "Cần tuân thủ bảo hộ lao động, vệ sinh cá nhân, tiêm phòng cần thiết và quy định cách ly sau khi vào khu nuôi."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Người làm chăn nuôi giỏi không chỉ yêu động vật mà phải rất kỷ luật, sạch sẽ và chịu được áp lực số liệu.",
+        "Chi phí thức ăn thường là yếu tố quyết định lợi nhuận, nên kỹ thuật chăn nuôi phải hiểu cả kinh tế sản xuất.",
+        "Một quản lý trang trại tốt cần giỏi con người không kém gì giỏi kỹ thuật, vì quy trình chỉ hiệu quả khi đội ngũ làm đúng mỗi ngày."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Xem nhẹ an toàn sinh học, vệ sinh, sát trùng và kiểm soát người ra vào.",
+    "Chỉ làm theo kinh nghiệm mà không ghi chép, đo lường và phân tích số liệu đàn.",
+    "Không phối hợp chặt với thú y khi có dấu hiệu bệnh hoặc hao hụt bất thường.",
+    "Không hiểu chi phí thức ăn, thuốc, con giống và hao hụt nên khó cải thiện lợi nhuận.",
+    "Ngại học công nghệ, phần mềm trang trại, cảm biến và phương pháp quản lý hiện đại.",
+    "Không quan tâm đến môi trường, xử lý chất thải và quan hệ với cộng đồng xung quanh."
+  ],
+  "faq": [
+    [
+      "Nghề chăn nuôi có dễ xin việc không?",
+      "Có. Do nhu cầu thực phẩm thiết yếu, trang trại, doanh nghiệp giống, thức ăn chăn nuôi, thú y và chuỗi thực phẩm đều cần nhân sự kỹ thuật. Tuy nhiên, vị trí tốt thường yêu cầu chịu được môi trường trang trại, biết an toàn sinh học, có kinh nghiệm thực tế và dùng được dữ liệu sản xuất."
+    ],
+    [
+      "Nghề chăn nuôi có vất vả không?",
+      "Có. Công việc có thể phải làm ở trang trại xa trung tâm, theo ca, tiếp xúc mùi, bụi, tiếng ồn và xử lý sự cố dịch bệnh. Bù lại, người có chuyên môn tốt và lên quản lý trang trại có thu nhập khá và lộ trình rõ."
+    ],
+    [
+      "Học chăn nuôi có cần học thú y không?",
+      "Không nhất thiết phải học sâu như bác sĩ thú y, nhưng cần hiểu bệnh thường gặp, lịch tiêm phòng, dấu hiệu bất thường, quy trình cách ly và phối hợp với thú y để phòng bệnh cho đàn."
+    ],
+    [
+      "AI có thay thế nghề chăn nuôi không?",
+      "AI khó thay thế hoàn toàn vì trang trại cần con người quan sát thực tế, xử lý tình huống, chăm sóc đàn và ra quyết định khi có rủi ro. Tuy nhiên, AI và cảm biến sẽ thay thế nhiều việc ghi chép, cảnh báo và tổng hợp báo cáo đơn giản."
+    ],
+    [
+      "Người mới nên bắt đầu từ đâu?",
+      "Nên bắt đầu từ kỹ thuật viên chăn nuôi, học quy trình chăm sóc, an toàn sinh học, ghi chép số liệu, quan sát đàn và kiến thức cơ bản về dinh dưỡng, giống, môi trường, phòng bệnh."
+    ],
+    [
+      "Muốn lên quản lý trang trại cần bao lâu?",
+      "Thông thường cần khoảng 5–8 năm nếu có kinh nghiệm thực tế, hiểu nhiều khâu vận hành, quản lý được đội nhóm, biết phân tích số liệu và kiểm soát tốt dịch bệnh, chi phí, sản lượng."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Nông nghiệp Việt Nam",
+      "strength": "Mạnh về chăn nuôi, thú y, nông nghiệp, công nghệ sinh học và quản lý sản xuất nông nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Nông Lâm TP.HCM",
+      "strength": "Có thế mạnh về chăn nuôi, thú y, nông học, công nghệ thực phẩm và nguồn nhân lực cho khu vực phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Cần Thơ",
+      "strength": "Phù hợp người muốn theo nông nghiệp, chăn nuôi, thú y và phát triển nông nghiệp tại Đồng bằng sông Cửu Long.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Nông Lâm – Đại học Thái Nguyên",
+      "strength": "Có nền tảng đào tạo nông nghiệp, chăn nuôi, thú y và phát triển vùng trung du, miền núi phía Bắc.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Tây Nguyên",
+      "strength": "Phù hợp người quan tâm đến chăn nuôi, thú y, nông nghiệp và phát triển trang trại tại khu vực Tây Nguyên.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Chăn nuôi là nghề thiết yếu, có nhu cầu ổn định và ngày càng chuyển từ mô hình kinh nghiệm sang mô hình kỹ thuật, dữ liệu và an toàn sinh học. Người theo nghề này có thể bắt đầu từ kỹ thuật viên, phát triển lên kỹ sư, quản lý trang trại và giám đốc vận hành nếu biết kết hợp chuyên môn vật nuôi, quản lý dịch bệnh, chi phí, nhân sự, môi trường và công nghệ trang trại. Đây là nghề không hào nhoáng nhưng rất thực tế, có vai trò quan trọng trong an ninh thực phẩm và chuỗi nông nghiệp bền vững."
+}

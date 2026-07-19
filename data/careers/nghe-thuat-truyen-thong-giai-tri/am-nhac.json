@@ -1,0 +1,673 @@
+{
+  "context": {
+    "field": "Nghệ thuật – Truyền thông – Giải trí",
+    "fieldUrl": "/linh-vuc/nghe-thuat-truyen-thong-giai-tri",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Âm nhạc",
+  "lead": "Nghề âm nhạc phù hợp với người có năng khiếu nghệ thuật, cảm thụ âm thanh tốt, kỷ luật luyện tập cao và sẵn sàng xây dựng thương hiệu cá nhân trong thời gian dài. Đây là lĩnh vực có nhiều con đường phát triển như ca sĩ, nhạc công, nhà sản xuất âm nhạc, biểu diễn sân khấu, sáng tác, thu âm, sản xuất nội dung số và quản lý sản xuất. Thị trường âm nhạc hiện đại không chỉ cần tài năng biểu diễn mà còn cần hiểu bản quyền, nền tảng số, truyền thông, dữ liệu khán giả, công nghệ thu âm và khả năng hợp tác với ê-kíp.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "5/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "7/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "10/10",
+      "label": "Áp lực cạnh tranh"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Có năng khiếu âm nhạc",
+        "ci-good"
+      ],
+      [
+        "Kỷ luật luyện tập",
+        "ci-good"
+      ],
+      [
+        "Thích biểu đạt cảm xúc",
+        "ci-good"
+      ],
+      [
+        "Thu nhập giai đoạn đầu bấp bênh",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại xuất hiện hoặc ngại bị đánh giá",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Cảm thụ nghệ thuật",
+        "Rất cao"
+      ],
+      [
+        "Kỷ luật cá nhân",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp và kết nối",
+        "Cao"
+      ],
+      [
+        "Tư duy kinh doanh cá nhân",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Có khả năng luyện tập đều đặn trong nhiều năm, không chỉ dựa vào cảm hứng.",
+      "Biết xây dựng phong cách âm nhạc riêng thay vì chạy theo xu hướng ngắn hạn.",
+      "Hiểu sân khấu, phòng thu, truyền thông số, bản quyền và hành vi khán giả.",
+      "Có khả năng làm việc với ê-kíp gồm nhạc sĩ, nhà sản xuất, kỹ thuật âm thanh, đạo diễn, quản lý nghệ sĩ và nhãn hàng."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Âm nhạc"
+    ],
+    [
+      "Tên quốc tế",
+      "Music Artist / Music Production"
+    ],
+    [
+      "Lĩnh vực",
+      "Nghệ thuật – giải trí – biểu diễn"
+    ],
+    [
+      "Nhóm tính chất",
+      "Nghệ thuật, biểu diễn, sáng tạo, sản xuất nội dung"
+    ],
+    [
+      "Thời gian ổn định",
+      "5–8 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "18–40"
+    ],
+    [
+      "Môi trường",
+      "Sân khấu, phòng thu, trường quay, sự kiện, nền tảng số, công ty giải trí"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật xu hướng/công nghệ",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Nhạc sĩ, nhà sản xuất âm nhạc, phòng thu, nhạc công, đạo diễn, biên đạo, quản lý nghệ sĩ, đơn vị tổ chức sự kiện, nhãn hàng, nền tảng số, báo chí và cộng đồng người hâm mộ"
+    ]
+  ],
+  "path": [
+    {
+      "key": "music-artist",
+      "title": "Nghệ sĩ âm nhạc",
+      "income": "5–20 triệu/tháng, có thể cao hơn nếu có show, dạy nhạc hoặc sản phẩm số",
+      "desc": "Cấp khởi đầu trong nghề âm nhạc, thường tập trung vào luyện giọng, luyện nhạc cụ, biểu diễn nhỏ, thu âm thử nghiệm, đăng sản phẩm lên nền tảng số và xây dựng tệp khán giả đầu tiên.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần rèn kỹ thuật âm nhạc, phong cách cá nhân, tác phong sân khấu và hiểu cách thị trường vận hành. Thu nhập có thể chưa ổn định nên cần kết hợp biểu diễn, dạy nhạc, làm phòng thu hoặc sản xuất nội dung.",
+      "tasks": [
+        "Luyện thanh, luyện nhạc cụ hoặc luyện kỹ năng biểu diễn hằng ngày",
+        "Tham gia biểu diễn nhỏ, phòng trà, sự kiện, ban nhạc hoặc dự án độc lập",
+        "Thu âm bản demo, phát hành sản phẩm đầu tiên hoặc xây dựng kênh cá nhân",
+        "Kết nối với nhạc sĩ, nhà sản xuất, phòng thu và cộng đồng âm nhạc"
+      ],
+      "skills": [
+        "Kỹ thuật thanh nhạc hoặc nhạc cụ",
+        "Cảm âm và nhịp",
+        "Biểu diễn sân khấu",
+        "Tự quảng bá trên nền tảng số"
+      ],
+      "next": [
+        "Xây dựng phong cách âm nhạc rõ ràng",
+        "Có sản phẩm đủ tốt để giới thiệu năng lực",
+        "Hiểu quy trình thu âm, phối khí, phát hành và truyền thông cơ bản",
+        "Tạo được tệp khán giả ban đầu hoặc quan hệ nghề nghiệp đáng tin cậy"
+      ],
+      "fdi": {
+        "salary": "Thu nhập biến động theo dự án; biểu diễn quốc tế, khách sạn, du thuyền, sự kiện thương hiệu hoặc phòng thu có thể từ 15–50+ triệu/tháng",
+        "english": "Tiếng Anh là lợi thế khi hát nhạc quốc tế, làm việc với khách nước ngoài, đọc hợp đồng, trao đổi trong phòng thu hoặc tham gia dự án khu vực.",
+        "skills": "Biểu diễn chuyên nghiệp, đọc bản nhạc, làm việc đúng giờ, giao tiếp tốt và thích nghi với nhiều dòng nhạc.",
+        "discipline": "Yêu cầu cao về tác phong, lịch tập, giữ hình ảnh, đúng cam kết và tuân thủ hợp đồng biểu diễn."
+      }
+    },
+    {
+      "key": "senior-music-artist",
+      "title": "Nghệ sĩ cấp cao",
+      "income": "20–80+ triệu/tháng tùy tệp khán giả, lịch diễn, sản phẩm, hợp đồng quảng cáo và bản quyền",
+      "desc": "Nghệ sĩ đã có năng lực biểu diễn hoặc sản xuất ổn định, có sản phẩm được nhận diện, tệp khán giả riêng và khả năng tham gia dự án chuyên nghiệp.",
+      "insight": "Giai đoạn này cần chuyển từ người có năng khiếu sang người có thương hiệu nghề nghiệp. Thành công không chỉ đến từ giọng hát hay hoặc chơi nhạc tốt mà còn từ bản sắc, độ tin cậy, khả năng hợp tác và quản lý hình ảnh.",
+      "tasks": [
+        "Phát hành sản phẩm âm nhạc có kế hoạch",
+        "Biểu diễn tại sự kiện, sân khấu, phòng trà, lễ hội hoặc chương trình truyền hình",
+        "Làm việc với nhà sản xuất, nhạc sĩ, truyền thông và quản lý nghệ sĩ",
+        "Phát triển hình ảnh cá nhân, cộng đồng người hâm mộ và nguồn thu từ nhiều kênh"
+      ],
+      "skills": [
+        "Biểu diễn chuyên nghiệp",
+        "Xây dựng thương hiệu cá nhân",
+        "Làm việc với ê-kíp",
+        "Hiểu bản quyền và phát hành số"
+      ],
+      "next": [
+        "Có danh mục sản phẩm âm nhạc rõ ràng",
+        "Biết quản lý lịch diễn, hình ảnh và quan hệ công chúng",
+        "Hiểu nguồn thu từ biểu diễn, bản quyền, quảng cáo, nền tảng số và dạy học",
+        "Bắt đầu tham gia định hướng sản xuất, chọn bài, phối khí hoặc quản lý ê-kíp nhỏ"
+      ],
+      "fdi": {
+        "salary": "30–120+ triệu/tháng tùy dự án, thị trường, dòng nhạc và khả năng làm việc quốc tế",
+        "english": "Cần tiếng Anh khá nếu làm việc với phòng thu quốc tế, nhãn hàng nước ngoài, festival, khách sạn cao cấp hoặc thị trường khu vực.",
+        "skills": "Biểu diễn ổn định, kỷ luật nghệ sĩ, tư duy thị trường, hiểu nền tảng số và khả năng làm việc đa văn hóa.",
+        "discipline": "Áp lực lớn về hình ảnh, hợp đồng, truyền thông, lịch diễn và chất lượng sản phẩm."
+      }
+    },
+    {
+      "key": "music-production-manager",
+      "title": "Quản lý sản xuất âm nhạc",
+      "income": "30–100+ triệu/tháng tùy quy mô dự án, phòng thu, công ty giải trí hoặc nghệ sĩ phụ trách",
+      "desc": "Vai trò điều phối quá trình sản xuất âm nhạc từ ý tưởng, chọn bài, thu âm, phối khí, hậu kỳ âm thanh, lịch làm việc, ngân sách đến bàn giao sản phẩm.",
+      "insight": "Đây là bước chuyển từ nghệ sĩ cá nhân sang người quản lý quy trình sản xuất. Người làm tốt cần hiểu âm nhạc, kỹ thuật phòng thu, ngân sách, nhân sự sáng tạo và deadline phát hành.",
+      "tasks": [
+        "Lập kế hoạch sản xuất ca khúc, album, chương trình hoặc dự án âm nhạc",
+        "Điều phối ca sĩ, nhạc sĩ, nhà sản xuất, nhạc công, kỹ thuật thu âm và hậu kỳ",
+        "Theo dõi ngân sách, tiến độ, hợp đồng và chất lượng sản phẩm",
+        "Phối hợp với truyền thông, phát hành, hình ảnh và quản lý nghệ sĩ"
+      ],
+      "skills": [
+        "Quản lý dự án âm nhạc",
+        "Hiểu quy trình thu âm và hậu kỳ âm thanh",
+        "Điều phối ê-kíp sáng tạo",
+        "Kiểm soát ngân sách sản xuất"
+      ],
+      "next": [
+        "Nắm vững quy trình sản xuất từ ý tưởng đến phát hành",
+        "Biết kiểm soát chất lượng âm thanh, hình ảnh và trải nghiệm khán giả",
+        "Có khả năng làm việc với nhiều nghệ sĩ và nhà cung cấp cùng lúc",
+        "Phát triển năng lực định hướng âm nhạc và chiến lược sản phẩm"
+      ],
+      "fdi": {
+        "salary": "60–180+ triệu/tháng trong công ty giải trí, dự án quốc tế, chương trình lớn hoặc thương hiệu lớn",
+        "english": "Cần tiếng Anh làm việc nếu phối hợp với chuyên gia âm thanh, nhà sản xuất nước ngoài, nền tảng phát hành quốc tế hoặc đối tác khu vực.",
+        "skills": "Quản lý lịch sản xuất, ngân sách, phòng thu, hợp đồng, bản quyền, phát hành số và quản lý rủi ro.",
+        "discipline": "Yêu cầu cao về kiểm soát tiến độ, chi phí, chất lượng, quyền sử dụng tác phẩm và bảo mật sản phẩm trước phát hành."
+      }
+    },
+    {
+      "key": "music-director",
+      "title": "Giám đốc âm nhạc",
+      "income": "50–200+ triệu/tháng tùy chương trình, nghệ sĩ, thương hiệu, nhà hát, sự kiện hoặc dự án truyền hình",
+      "desc": "Người chịu trách nhiệm định hướng âm nhạc cho chương trình, nghệ sĩ, album, liveshow, sân khấu, phim, game, quảng cáo hoặc dự án giải trí.",
+      "insight": "Giám đốc âm nhạc không chỉ giỏi chuyên môn mà phải có gu thẩm mỹ, khả năng lựa chọn chất liệu âm nhạc, làm việc với nhiều nghệ sĩ và giữ bản sắc cho toàn bộ dự án.",
+      "tasks": [
+        "Xây dựng định hướng âm nhạc cho dự án",
+        "Chọn bài, phối khí, phân bổ tiết mục và kiểm soát chất lượng nghệ thuật",
+        "Làm việc với ca sĩ, nhạc công, nhà sản xuất, đạo diễn, biên đạo và kỹ thuật âm thanh",
+        "Quản lý buổi tập, tổng duyệt và biểu diễn chính thức"
+      ],
+      "skills": [
+        "Tư duy âm nhạc tổng thể",
+        "Phối khí và dàn dựng âm nhạc",
+        "Lãnh đạo ê-kíp nghệ thuật",
+        "Cảm nhận thị trường và khán giả"
+      ],
+      "next": [
+        "Mở rộng năng lực định hướng nghệ thuật ở quy mô lớn",
+        "Làm việc được với chương trình truyền hình, lễ hội, sân khấu lớn hoặc dự án đa phương tiện",
+        "Có khả năng bảo vệ quan điểm nghệ thuật trước nhà sản xuất, đạo diễn và nhà tài trợ",
+        "Phát triển năng lực quản trị sản xuất và chiến lược nội dung âm nhạc"
+      ],
+      "fdi": {
+        "salary": "100–300+ triệu/tháng tùy quy mô dự án và uy tín cá nhân",
+        "english": "Tiếng Anh chuyên nghiệp là lợi thế lớn khi làm việc với festival, ê-kíp quốc tế, bản quyền ca khúc, nhà sản xuất nước ngoài hoặc dự án khu vực.",
+        "skills": "Dàn dựng âm nhạc, phối hợp sân khấu, quản lý ban nhạc, làm việc với đạo diễn và kiểm soát chất lượng biểu diễn.",
+        "discipline": "Áp lực rất cao về chất lượng nghệ thuật, tiến độ tổng duyệt, xử lý sự cố và uy tín nghề nghiệp."
+      }
+    },
+    {
+      "key": "music-production-director",
+      "title": "Giám đốc sản xuất âm nhạc",
+      "income": "80–300+ triệu/tháng, có thể cao hơn nếu sở hữu công ty, phòng thu, bản quyền hoặc dự án lớn",
+      "desc": "Cấp cao trong lộ trình âm nhạc, chịu trách nhiệm chiến lược sản xuất, danh mục nghệ sĩ, ngân sách, bản quyền, đội ngũ sáng tạo, phát hành và hiệu quả thương mại của sản phẩm âm nhạc.",
+      "insight": "Ở cấp này, năng lực âm nhạc chỉ là nền tảng. Điều quan trọng hơn là quản trị danh mục sản phẩm, đầu tư sáng tạo, bản quyền, doanh thu, thương hiệu nghệ sĩ và khả năng dẫn dắt thị trường.",
+      "tasks": [
+        "Xây dựng chiến lược sản xuất âm nhạc cho nghệ sĩ, công ty hoặc dự án",
+        "Quản lý ngân sách, phòng thu, nhân sự sáng tạo, lịch phát hành và bản quyền",
+        "Làm việc với nền tảng số, nhãn hàng, đơn vị truyền thông và đối tác phân phối",
+        "Ra quyết định về đầu tư sản phẩm, hình ảnh nghệ sĩ, hợp tác và khai thác thương mại"
+      ],
+      "skills": [
+        "Chiến lược sản xuất âm nhạc",
+        "Quản trị bản quyền và doanh thu",
+        "Lãnh đạo cấp cao",
+        "Phát triển nghệ sĩ và sản phẩm"
+      ],
+      "next": [
+        "Điều hành công ty giải trí hoặc hãng sản xuất âm nhạc",
+        "Đầu tư vào bản quyền, phòng thu, đào tạo nghệ sĩ hoặc nền tảng nội dung",
+        "Tham gia cố vấn nghệ thuật, giám khảo, sản xuất chương trình lớn",
+        "Mở rộng sang phim, game, quảng cáo, truyền hình, sự kiện và giải trí đa phương tiện"
+      ],
+      "fdi": {
+        "salary": "150–500+ triệu/tháng tùy quy mô công ty, dự án, bản quyền và thị trường",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với đối tác quốc tế, nền tảng phát hành, hợp đồng bản quyền và hợp tác khu vực.",
+        "skills": "Chiến lược nội dung, bản quyền âm nhạc, phát hành số, quản trị tài năng, tài chính sản xuất và đàm phán thương mại.",
+        "discipline": "Yêu cầu cao về tính chuyên nghiệp, bảo mật, quản trị rủi ro pháp lý, hiệu quả đầu tư và uy tín thương hiệu."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ca-si",
+      "title": "Ca sĩ",
+      "short": "Biểu diễn giọng hát, thu âm sản phẩm, xây dựng hình ảnh cá nhân và kết nối với khán giả.",
+      "subtitle": "Phù hợp người có giọng hát, cảm xúc âm nhạc, khả năng sân khấu và chịu được áp lực công chúng.",
+      "role": "Trình bày ca khúc trong phòng thu, sân khấu, chương trình, sự kiện hoặc nền tảng số; đồng thời xây dựng phong cách và cộng đồng khán giả riêng.",
+      "responsibilities": [
+        "Đảm bảo chất lượng giọng hát, biểu cảm và phong độ biểu diễn.",
+        "Luyện tập, thu âm, quay hình, biểu diễn và tham gia hoạt động truyền thông.",
+        "Giữ hình ảnh cá nhân, tác phong nghề nghiệp và tuân thủ cam kết với ê-kíp, khán giả, nhãn hàng hoặc đơn vị tổ chức."
+      ],
+      "tasks": [
+        "Luyện thanh, luyện bài và chuẩn bị tiết mục.",
+        "Thu âm, quay video, biểu diễn sân khấu hoặc phát trực tiếp.",
+        "Làm việc với nhạc sĩ, nhà sản xuất, stylist, đạo diễn và quản lý.",
+        "Tương tác với khán giả trên mạng xã hội và nền tảng âm nhạc."
+      ],
+      "skills": [
+        "Thanh nhạc",
+        "Biểu diễn sân khấu",
+        "Cảm xúc âm nhạc",
+        "Xây dựng hình ảnh cá nhân"
+      ],
+      "degree": [
+        "Có thể học tại nhạc viện, trường nghệ thuật, khoa thanh nhạc hoặc học với giảng viên cá nhân.",
+        "Bằng cấp là lợi thế, nhưng năng lực biểu diễn, sản phẩm thực tế và tệp khán giả thường quan trọng hơn."
+      ],
+      "day": [
+        "Sáng luyện thanh, luyện thể lực, học bài hoặc làm việc với ê-kíp.",
+        "Trong ngày thu âm, tập vũ đạo, chụp hình, quay nội dung hoặc họp sản phẩm.",
+        "Tối biểu diễn, phát trực tiếp, tham gia sự kiện hoặc tương tác với khán giả."
+      ],
+      "next": "Muốn phát triển cần có sản phẩm riêng, phong cách rõ ràng, khả năng biểu diễn ổn định và hiểu truyền thông số."
+    },
+    {
+      "key": "nha-san-xuat-am-nhac",
+      "title": "Nhà sản xuất âm nhạc",
+      "short": "Tạo bản phối, định hình âm thanh, làm việc với ca sĩ và hoàn thiện sản phẩm âm nhạc.",
+      "subtitle": "Phù hợp người có tư duy âm thanh, kỹ thuật phòng thu và khả năng biến ý tưởng thành sản phẩm hoàn chỉnh.",
+      "role": "Định hướng âm thanh cho ca khúc hoặc dự án, phối khí, thu âm, chỉnh sửa, làm việc với nghệ sĩ và bàn giao sản phẩm đạt chuẩn phát hành.",
+      "responsibilities": [
+        "Đảm bảo sản phẩm âm nhạc có chất lượng âm thanh, cảm xúc và phong cách phù hợp.",
+        "Phối hợp với ca sĩ, nhạc sĩ, nhạc công, kỹ thuật thu âm và đơn vị phát hành.",
+        "Quản lý file dự án, bản thu, phiên bản chỉnh sửa và tiêu chuẩn bàn giao."
+      ],
+      "tasks": [
+        "Lên ý tưởng âm thanh và bản phối.",
+        "Lập nhịp, thu âm, chỉnh sửa giọng hát hoặc nhạc cụ.",
+        "Phối khí, xử lý âm thanh và chuẩn bị bản hoàn thiện.",
+        "Trao đổi với nghệ sĩ để chỉnh sửa theo định hướng sản phẩm."
+      ],
+      "skills": [
+        "Phối khí",
+        "Thu âm",
+        "Xử lý âm thanh",
+        "Cảm nhận thị trường âm nhạc"
+      ],
+      "degree": [
+        "Có thể học âm nhạc, kỹ thuật âm thanh, sản xuất âm nhạc hoặc tự học qua dự án thực tế.",
+        "Danh mục sản phẩm đã phát hành thường có giá trị lớn hơn bằng cấp trong tuyển chọn dự án."
+      ],
+      "day": [
+        "Sáng nghe bản nháp, chọn âm thanh, chỉnh dự án hoặc trao đổi với nghệ sĩ.",
+        "Trong ngày thu âm, phối khí, chỉnh sửa bản phối hoặc làm việc với kỹ thuật hậu kỳ.",
+        "Tối kiểm tra phiên bản mới, gửi bản thử và nhận phản hồi."
+      ],
+      "next": "Có thể phát triển thành quản lý sản xuất âm nhạc, giám đốc âm nhạc hoặc mở phòng thu riêng."
+    },
+    {
+      "key": "nhac-cong",
+      "title": "Nhạc công",
+      "short": "Biểu diễn nhạc cụ trong ban nhạc, phòng thu, sân khấu, sự kiện, nhà hát hoặc dự án thu âm.",
+      "subtitle": "Phù hợp người có kỹ thuật nhạc cụ tốt, kỷ luật luyện tập và khả năng phối hợp tập thể.",
+      "role": "Chơi nhạc cụ trong biểu diễn hoặc thu âm, đảm bảo đúng hòa âm, nhịp, sắc thái và yêu cầu của giám đốc âm nhạc hoặc nhà sản xuất.",
+      "responsibilities": [
+        "Duy trì kỹ thuật nhạc cụ, cảm âm, nhịp và phong độ biểu diễn.",
+        "Tập luyện với ban nhạc, nghệ sĩ hoặc ê-kíp chương trình.",
+        "Tuân thủ lịch tập, tổng duyệt, biểu diễn và yêu cầu chuyên môn."
+      ],
+      "tasks": [
+        "Luyện nhạc cụ và đọc bản nhạc.",
+        "Tập ban nhạc, thu âm hoặc biểu diễn sân khấu.",
+        "Chỉnh âm thanh nhạc cụ và phối hợp với kỹ thuật âm thanh.",
+        "Ứng biến, đệm hát hoặc chơi theo yêu cầu tiết mục."
+      ],
+      "skills": [
+        "Kỹ thuật nhạc cụ",
+        "Cảm âm và tiết tấu",
+        "Đọc bản nhạc",
+        "Phối hợp ban nhạc"
+      ],
+      "degree": [
+        "Có thể học tại nhạc viện, trường nghệ thuật, trung tâm âm nhạc hoặc học thầy riêng.",
+        "Với nhạc công chuyên nghiệp, năng lực biểu diễn thực tế và khả năng làm việc đúng tác phong rất quan trọng."
+      ],
+      "day": [
+        "Sáng luyện kỹ thuật cá nhân, đọc bài hoặc chuẩn bị tiết mục.",
+        "Trong ngày tập với ban nhạc, thu âm, dạy nhạc hoặc chạy chương trình.",
+        "Tối biểu diễn tại sân khấu, phòng trà, sự kiện, nhà hàng, khách sạn hoặc chương trình."
+      ],
+      "next": "Có thể phát triển thành nhạc công phòng thu, trưởng ban nhạc, giám đốc âm nhạc hoặc nhà sản xuất âm nhạc nếu học thêm phối khí và công nghệ âm thanh."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Cảm âm và nhịp",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Kỹ thuật biểu diễn",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Sáng tạo âm nhạc",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Làm việc với ê-kíp",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu nền tảng số và bản quyền",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm và thiết bị",
+      "items": [
+        {
+          "text": "Logic Pro",
+          "url": ""
+        },
+        {
+          "text": "Ableton Live",
+          "url": ""
+        },
+        {
+          "text": "FL Studio",
+          "url": ""
+        },
+        {
+          "text": "Cubase",
+          "url": ""
+        },
+        {
+          "text": "Pro Tools",
+          "url": ""
+        },
+        {
+          "text": "Micro thu âm, tai nghe kiểm âm, loa kiểm âm, sound card",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và đào tạo",
+      "items": [
+        {
+          "text": "Đào tạo thanh nhạc",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo nhạc cụ",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo sản xuất âm nhạc",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo kỹ thuật âm thanh",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh âm nhạc",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức bản quyền",
+          "url": ""
+        },
+        {
+          "text": "Truyền thông cá nhân",
+          "url": ""
+        },
+        {
+          "text": "Dữ liệu nền tảng số",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo bản nhạc nền hoặc bản nháp ý tưởng",
+      "Cao",
+      "AI có thể tạo giai điệu, hòa âm, nhạc nền, lời nháp hoặc bản phối thử rất nhanh, làm giảm lợi thế của những công việc chỉ sản xuất theo mẫu đơn giản."
+    ],
+    [
+      "Chỉnh giọng, tách stem và xử lý âm thanh cơ bản",
+      "Cao",
+      "Công cụ AI có thể hỗ trợ chỉnh giọng, tách nhạc cụ, làm sạch âm thanh, tạo bản demo và tăng tốc hậu kỳ."
+    ],
+    [
+      "Biểu diễn trực tiếp và xây dựng cảm xúc với khán giả",
+      "Thấp – trung bình",
+      "AI có thể tạo sản phẩm số, nhưng trải nghiệm sân khấu, cảm xúc thật, cá tính nghệ sĩ và cộng đồng người hâm mộ vẫn phụ thuộc mạnh vào con người."
+    ],
+    [
+      "Định hướng nghệ thuật và quản lý sản xuất",
+      "Trung bình",
+      "AI hỗ trợ phân tích xu hướng, dữ liệu người nghe và thử nghiệm ý tưởng, nhưng quyết định thẩm mỹ, bản sắc và chiến lược sản phẩm vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Xây dựng bản sắc nghệ sĩ rõ ràng thay vì chỉ hát hay, chơi nhạc tốt hoặc làm beat theo xu hướng.",
+      "Học cách dùng AI như công cụ hỗ trợ sáng tác, phối khí, luyện tập, phân tích khán giả và sản xuất bản nháp.",
+      "Hiểu bản quyền, quyền liên quan, sử dụng giọng hát, dữ liệu huấn luyện AI và rủi ro pháp lý trong âm nhạc số.",
+      "Phát triển năng lực biểu diễn trực tiếp, kể chuyện, xây cộng đồng và kết nối cảm xúc với khán giả.",
+      "Biết đọc dữ liệu nền tảng số để chọn thời điểm phát hành, định dạng nội dung và chiến lược truyền thông."
+    ]
+  },
+  "forecast": [
+    [
+      "Phát trực tuyến tiếp tục là trục chính của thị trường",
+      "Doanh thu âm nhạc toàn cầu tiếp tục tăng nhờ nền tảng số và thuê bao trả phí; nghệ sĩ Việt cần hiểu cách phát hành, tối ưu hồ sơ nghệ sĩ, dữ liệu người nghe và lịch ra sản phẩm."
+    ],
+    [
+      "Bảng xếp hạng chính thức giúp thị trường minh bạch hơn",
+      "Việc có bảng xếp hạng âm nhạc chính thức cho Việt Nam trong khu vực Đông Nam Á tạo thêm cơ sở đo lường thành tích, nhưng cũng làm cạnh tranh dữ liệu nghe nhạc rõ ràng hơn."
+    ],
+    [
+      "AI làm tăng tốc sản xuất nhưng cũng tăng rủi ro bản quyền",
+      "AI giúp tạo ý tưởng và giảm chi phí sản xuất, đồng thời đặt ra vấn đề về quyền tác giả, giọng hát, dữ liệu huấn luyện và tính thật của nghệ sĩ."
+    ],
+    [
+      "Biểu diễn, cộng đồng người hâm mộ và thương hiệu cá nhân ngày càng quan trọng",
+      "Nguồn thu không chỉ đến từ phát hành ca khúc mà còn từ biểu diễn, quảng cáo, nội dung ngắn, dạy học, bản quyền, cộng đồng người hâm mộ và hợp tác thương hiệu."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Producer",
+      "url": "/nghe-nghiep/producer",
+      "desc": "Phù hợp người muốn chuyển sâu sang sản xuất âm nhạc, phối khí, thu âm, định hình âm thanh và hoàn thiện sản phẩm cho nghệ sĩ hoặc thương hiệu."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Trung tâm lớn của showbiz, công ty giải trí, phòng thu, sự kiện, quảng cáo, chương trình truyền hình, nền tảng số và cộng đồng nghệ sĩ trẻ."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Mạnh về đào tạo nghệ thuật, nhạc viện, nhà hát, truyền hình, sự kiện, phòng thu, nghệ sĩ độc lập và thị trường biểu diễn phía Bắc."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có nhu cầu từ du lịch, khách sạn, sự kiện, biểu diễn, nhà hàng, festival, nội dung số và thị trường giải trí miền Trung."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Trung bình – cao",
+      "Nhu cầu gắn với du lịch biển, khách sạn, resort, sự kiện, biểu diễn và giải trí phục vụ khách du lịch."
+    ],
+    [
+      "Quảng Ninh",
+      "Trung bình – cao",
+      "Có lợi thế từ du lịch, sự kiện, sân khấu, khách sạn, khu vui chơi và các chương trình văn hóa – giải trí."
+    ],
+    [
+      "Cần Thơ",
+      "Trung bình – cao",
+      "Trung tâm vùng Tây Nam Bộ, có nhu cầu biểu diễn, sự kiện, phòng thu, truyền thông địa phương và dòng nhạc mang màu sắc vùng miền."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ cạnh tranh cao, lịch diễn thất thường, phản ứng công chúng, bình luận mạng xã hội và yêu cầu liên tục có sản phẩm mới.",
+        "Nghệ sĩ biểu diễn phải giữ phong độ giọng hát, sức khỏe, hình ảnh và cảm xúc ngay cả khi lịch làm việc dày.",
+        "Nhà sản xuất âm nhạc và quản lý sản xuất chịu áp lực deadline phát hành, chỉnh sửa nhiều vòng, ngân sách và kỳ vọng của nghệ sĩ hoặc nhãn hàng."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Lịch làm việc thường lệch giờ hành chính, nhiều buổi diễn, thu âm, quay hình hoặc sự kiện diễn ra vào tối, cuối tuần và ngày lễ.",
+        "Người mới có thể phải nhận nhiều dự án nhỏ, dạy nhạc hoặc biểu diễn ngoài giờ để duy trì thu nhập.",
+        "Khi có vị trí ổn định hoặc ê-kíp quản lý tốt, nghệ sĩ có thể chủ động hơn nhưng trách nhiệm thương hiệu cá nhân vẫn rất lớn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ca sĩ dễ gặp vấn đề về thanh quản, giấc ngủ, tâm lý và thể lực nếu luyện tập hoặc biểu diễn quá tải.",
+        "Nhạc công có nguy cơ chấn thương lặp lại ở tay, vai, lưng, cổ hoặc thính lực nếu luyện tập và biểu diễn cường độ cao.",
+        "Người làm phòng thu dễ ngồi lâu, thức khuya, căng thẳng tai và mệt mỏi tinh thần trong giai đoạn hoàn thiện sản phẩm."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Tài năng chỉ là điều kiện ban đầu; người đi xa thường có kỷ luật, chiến lược hình ảnh, quan hệ nghề nghiệp và khả năng kinh doanh bản thân.",
+        "Thu nhập nghề âm nhạc rất phân hóa: một số người có thu nhập rất cao, nhưng nhiều người phải kết hợp dạy học, biểu diễn nhỏ, làm phòng thu hoặc sản xuất nội dung.",
+        "Không hiểu bản quyền, hợp đồng và phân chia doanh thu có thể khiến nghệ sĩ mất quyền lợi lâu dài dù sản phẩm thành công."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung vào tài năng mà bỏ qua kỷ luật luyện tập, sức khỏe và tác phong chuyên nghiệp.",
+    "Chạy theo xu hướng ngắn hạn khiến hình ảnh và phong cách âm nhạc thiếu bản sắc.",
+    "Không học bản quyền, hợp đồng biểu diễn, hợp đồng sản xuất và quyền khai thác sản phẩm.",
+    "Phụ thuộc hoàn toàn vào mạng xã hội mà không xây sản phẩm âm nhạc đủ bền.",
+    "Dùng AI, beat, sample hoặc giọng hát mô phỏng mà không kiểm tra quyền sử dụng và rủi ro pháp lý.",
+    "Không quản lý tài chính cá nhân trong giai đoạn thu nhập thất thường."
+  ],
+  "faq": [
+    [
+      "Nghề âm nhạc có cần bằng cấp không?",
+      "Không phải lúc nào cũng bắt buộc. Bằng cấp từ nhạc viện hoặc trường nghệ thuật là lợi thế, đặc biệt với giảng dạy, nhạc công chuyên nghiệp, nhà hát hoặc môi trường chính quy. Tuy nhiên, thị trường biểu diễn và sản xuất âm nhạc đánh giá rất mạnh qua năng lực thực tế, sản phẩm, phong cách và uy tín."
+    ],
+    [
+      "Nghề âm nhạc có dễ kiếm tiền không?",
+      "Không dễ trong giai đoạn đầu. Thu nhập thường bấp bênh và phụ thuộc vào biểu diễn, dạy học, phòng thu, nền tảng số, quảng cáo, bản quyền và quan hệ dự án. Khi có thương hiệu cá nhân, sản phẩm tốt và tệp khán giả ổn định, thu nhập có thể tăng rất mạnh."
+    ],
+    [
+      "Người mới nên bắt đầu từ ca sĩ, nhạc công hay sản xuất âm nhạc?",
+      "Nếu mạnh về giọng hát và sân khấu, có thể bắt đầu từ ca sĩ. Nếu mạnh về nhạc cụ và kỷ luật luyện tập, nhạc công là hướng tốt. Nếu thích âm thanh, phối khí, công nghệ và làm việc hậu trường, nên theo sản xuất âm nhạc."
+    ],
+    [
+      "AI có làm nghề âm nhạc mất việc không?",
+      "AI sẽ ảnh hưởng mạnh đến các phần việc tạo nhạc nền đơn giản, bản nháp, chỉnh âm và sản xuất theo mẫu. Nhưng nghệ sĩ có bản sắc, khả năng biểu diễn thật, cộng đồng khán giả, tư duy nghệ thuật và hiểu bản quyền vẫn có lợi thế lớn."
+    ],
+    [
+      "Muốn đi xa trong âm nhạc cần học gì ngoài chuyên môn?",
+      "Cần học bản quyền, hợp đồng, truyền thông cá nhân, dữ liệu nền tảng số, kỹ năng làm việc với ê-kíp, quản lý tài chính cá nhân và cách xây dựng thương hiệu nghệ sĩ."
+    ],
+    [
+      "Producer có khác nhà sản xuất âm nhạc không?",
+      "Trong cách dùng phổ biến hiện nay, Producer thường được hiểu là người sản xuất âm nhạc, tạo bản phối, định hình âm thanh và hoàn thiện sản phẩm. Từ này được giữ bằng tiếng Anh vì rất phổ biến trong ngành và thường xuất hiện như tên vai trò độc lập."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Âm nhạc Quốc gia Việt Nam",
+      "strength": "Mạnh về đào tạo âm nhạc chuyên nghiệp, thanh nhạc, nhạc cụ, sáng tác, chỉ huy và lý luận âm nhạc.",
+      "url": ""
+    },
+    {
+      "name": "Nhạc viện TP.HCM",
+      "strength": "Phù hợp người muốn theo thanh nhạc, nhạc cụ, sáng tác, biểu diễn và đào tạo âm nhạc chuyên sâu tại phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Âm nhạc Huế",
+      "strength": "Có nền tảng đào tạo âm nhạc chuyên nghiệp, phù hợp với khu vực miền Trung và các hướng biểu diễn, sư phạm, nhạc cụ.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Sân khấu – Điện ảnh TP.HCM",
+      "strength": "Phù hợp người muốn kết hợp âm nhạc với biểu diễn, sân khấu, truyền hình, đạo diễn, sản xuất chương trình và nghệ thuật biểu diễn.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Văn hóa Nghệ thuật Quân đội",
+      "strength": "Có thế mạnh về biểu diễn nghệ thuật, thanh nhạc, nhạc cụ và môi trường rèn luyện kỷ luật chuyên nghiệp.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Âm nhạc là nghề có sức hút lớn nhưng cạnh tranh rất cao, thu nhập phân hóa mạnh và đòi hỏi kỷ luật dài hạn. Người đi xa không chỉ có năng khiếu mà còn phải có bản sắc nghệ thuật, năng lực biểu diễn hoặc sản xuất, hiểu bản quyền, biết dùng công nghệ, xây dựng cộng đồng khán giả và làm việc chuyên nghiệp với ê-kíp. Trong bối cảnh phát trực tuyến, bảng xếp hạng chính thức, AI và nội dung số phát triển nhanh, lợi thế thuộc về những nghệ sĩ biết kết hợp tài năng, dữ liệu, công nghệ và thương hiệu cá nhân."
+}

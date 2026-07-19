@@ -1,0 +1,658 @@
+{
+  "context": {
+    "field": "Y tế – Dược – Chăm sóc sức khỏe",
+    "fieldUrl": "/linh-vuc/y-te-duoc-cham-soc-suc-khoe",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Nha khoa",
+  "lead": "Nha khoa là nghề phù hợp với người có nền tảng khoa học sức khỏe, khéo tay, cẩn thận, giao tiếp tốt và muốn làm công việc vừa điều trị vừa chăm sóc thẩm mỹ nụ cười. Đây là nhóm nghề có nhu cầu ổn định tại bệnh viện, phòng khám răng hàm mặt, chuỗi nha khoa và các cơ sở chăm sóc sức khỏe tư nhân. Để đi xa, người làm nha khoa cần vượt khỏi kỹ năng điều trị cơ bản, phát triển năng lực chẩn đoán, lập kế hoạch điều trị, chỉnh nha, phục hình, cấy ghép, quản lý đội ngũ, kiểm soát vô khuẩn, trải nghiệm người bệnh và vận hành phòng khám.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Khéo tay",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Giao tiếp tốt",
+        "ci-good"
+      ],
+      [
+        "Áp lực trách nhiệm y khoa",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người sợ máu hoặc ngại thao tác trong miệng",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Tư duy khoa học",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Độ khéo léo thủ công",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Có nền tảng chuyên môn răng hàm mặt vững, biết đặt an toàn người bệnh lên trước doanh thu.",
+      "Khéo tay, kiên nhẫn và kiểm soát tốt các thao tác nhỏ trong khoang miệng.",
+      "Giao tiếp rõ ràng, biết giải thích kế hoạch điều trị, chi phí, rủi ro và chăm sóc sau điều trị.",
+      "Luôn cập nhật kiến thức, vật liệu, thiết bị, kiểm soát nhiễm khuẩn và quy định hành nghề."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Nha khoa"
+    ],
+    [
+      "Tên quốc tế",
+      "Dentistry"
+    ],
+    [
+      "Lĩnh vực",
+      "Y tế – dược – chăm sóc sức khỏe"
+    ],
+    [
+      "Nhóm tính chất",
+      "Khám chữa bệnh, thủ thuật, chăm sóc sức khỏe răng miệng"
+    ],
+    [
+      "Thời gian ổn định",
+      "5–8 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "28–50"
+    ],
+    [
+      "Môi trường",
+      "Bệnh viện răng hàm mặt, khoa răng hàm mặt, phòng khám nha khoa, chuỗi nha khoa"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Bác sĩ răng hàm mặt, phụ tá nha khoa, kỹ thuật viên labo, chuyên viên chẩn đoán hình ảnh, nhà cung cấp vật liệu – thiết bị nha khoa, quản lý phòng khám, bảo hiểm, kiểm soát nhiễm khuẩn"
+    ]
+  ],
+  "path": [
+    {
+      "key": "bac-si-nha-khoa",
+      "title": "Bác sĩ nha khoa",
+      "income": "18–40 triệu/tháng",
+      "desc": "Cấp khởi đầu sau đào tạo và thực hành, phụ trách khám, tư vấn, điều trị cơ bản và theo dõi sức khỏe răng miệng cho người bệnh trong phạm vi chuyên môn được phép.",
+      "insight": "Đây là giai đoạn xây nền chuyên môn và đạo đức nghề. Người mới cần ưu tiên chẩn đoán đúng, kiểm soát vô khuẩn, thao tác chắc, tư vấn trung thực và theo dõi kết quả điều trị thay vì chạy theo kỹ thuật phức tạp quá sớm.",
+      "tasks": [
+        "Khám răng miệng, khai thác bệnh sử và lập hồ sơ người bệnh",
+        "Tư vấn kế hoạch điều trị, chi phí, thời gian và rủi ro",
+        "Thực hiện điều trị cơ bản như trám răng, lấy cao răng, nhổ răng đơn giản, điều trị tủy cơ bản trong phạm vi được phân công",
+        "Theo dõi sau điều trị và hướng dẫn chăm sóc răng miệng"
+      ],
+      "skills": [
+        "Khám và chẩn đoán răng hàm mặt",
+        "Thao tác thủ thuật cơ bản",
+        "Kiểm soát vô khuẩn",
+        "Giao tiếp với người bệnh"
+      ],
+      "next": [
+        "Nắm chắc quy trình khám, chẩn đoán, chỉ định phim và lập kế hoạch điều trị",
+        "Rèn thao tác thủ thuật an toàn, chính xác và có kiểm soát",
+        "Hiểu vật liệu nha khoa, kiểm soát nhiễm khuẩn và xử trí tai biến cơ bản",
+        "Tích lũy ca điều trị thực tế dưới sự giám sát chuyên môn phù hợp"
+      ],
+      "fdi": {
+        "salary": "25–55 triệu/tháng",
+        "english": "Tiếng Anh chuyên ngành giúp đọc tài liệu, trao đổi với người bệnh nước ngoài và cập nhật kỹ thuật mới; không bắt buộc ở mọi nơi nhưng là lợi thế lớn.",
+        "skills": "Giao tiếp người bệnh, kiểm soát vô khuẩn, chẩn đoán hình ảnh nha khoa, sử dụng phần mềm quản lý phòng khám và thiết bị số.",
+        "discipline": "Yêu cầu cao về hồ sơ bệnh án, quy trình vô khuẩn, đồng thuận điều trị, bảo mật thông tin và chuẩn dịch vụ."
+      }
+    },
+    {
+      "key": "bac-si-nha-khoa-cap-cao",
+      "title": "Bác sĩ nha khoa cấp cao",
+      "income": "35–80 triệu/tháng",
+      "desc": "Bác sĩ có kinh nghiệm xử lý nhiều nhóm ca hơn, có thể phụ trách điều trị phức tạp hơn, hướng dẫn bác sĩ trẻ và phối hợp với phụ tá, kỹ thuật viên, chuyên viên chỉnh nha hoặc phục hình.",
+      "insight": "Đây là bước chuyển từ làm tốt ca đơn lẻ sang xây dựng uy tín chuyên môn. Bác sĩ cấp cao cần biết lập kế hoạch điều trị toàn diện, kiểm soát rủi ro, xử lý khiếu nại chuyên môn và duy trì kết quả lâu dài cho người bệnh.",
+      "tasks": [
+        "Lập kế hoạch điều trị cho ca trung bình đến phức tạp",
+        "Thực hiện hoặc phối hợp điều trị phục hình, nha chu, nội nha, tiểu phẫu, chỉnh nha hoặc cấy ghép theo năng lực chuyên môn",
+        "Hướng dẫn bác sĩ trẻ, phụ tá và kiểm tra hồ sơ chuyên môn",
+        "Đánh giá kết quả điều trị, tái khám và xử lý biến chứng"
+      ],
+      "skills": [
+        "Lập kế hoạch điều trị toàn diện",
+        "Chẩn đoán hình ảnh nha khoa",
+        "Xử trí ca khó",
+        "Tư vấn chuyên sâu"
+      ],
+      "next": [
+        "Phát triển một hoặc hai mảng chuyên sâu như chỉnh nha, phục hình, nội nha, nha chu, cấy ghép hoặc nha khoa trẻ em",
+        "Biết chuẩn hóa quy trình điều trị và đào tạo phụ tá, bác sĩ mới",
+        "Rèn kỹ năng giải thích kế hoạch điều trị có bằng chứng và hình ảnh minh họa",
+        "Xây dựng uy tín cá nhân dựa trên kết quả điều trị an toàn và bền vững"
+      ],
+      "fdi": {
+        "salary": "50–100 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên môn, hướng dẫn thiết bị, nghiên cứu và có thể tư vấn người bệnh nước ngoài ở mức khá.",
+        "skills": "Máy quét trong miệng, phim cắt lớp chùm tia hình nón, thiết kế nụ cười số, phần mềm lập kế hoạch chỉnh nha hoặc phục hình là lợi thế.",
+        "discipline": "Yêu cầu cao về tiêu chuẩn điều trị, kiểm soát chất lượng, hồ sơ hình ảnh trước – sau và quản lý rủi ro y khoa."
+      }
+    },
+    {
+      "key": "truong-nhom-nha-khoa",
+      "title": "Trưởng nhóm nha khoa",
+      "income": "50–100 triệu/tháng",
+      "desc": "Vai trò quản lý nhóm chuyên môn tại phòng khám hoặc chuỗi nha khoa, vừa tham gia điều trị vừa điều phối bác sĩ, phụ tá, lịch hẹn, quy trình và chất lượng ca điều trị.",
+      "insight": "Ở cấp trưởng nhóm, chuyên môn giỏi chưa đủ. Người làm tốt cần biết phân công ca, chuẩn hóa quy trình, đào tạo đội ngũ, kiểm soát trải nghiệm người bệnh và giữ đạo đức chuyên môn trong môi trường có áp lực doanh thu.",
+      "tasks": [
+        "Phân công bác sĩ, phụ tá và điều phối lịch điều trị",
+        "Kiểm tra kế hoạch điều trị, hồ sơ, phim chụp và hình ảnh ca bệnh",
+        "Hỗ trợ xử lý ca khó, ca khiếu nại hoặc ca cần hội chẩn",
+        "Đào tạo nội bộ về quy trình chuyên môn, vô khuẩn và giao tiếp người bệnh"
+      ],
+      "skills": [
+        "Quản lý nhóm chuyên môn",
+        "Đào tạo bác sĩ và phụ tá",
+        "Kiểm soát chất lượng điều trị",
+        "Xử lý khiếu nại chuyên môn"
+      ],
+      "next": [
+        "Xây dựng bộ quy trình chuyên môn cho từng nhóm dịch vụ",
+        "Biết đọc dữ liệu vận hành như tỷ lệ tái khám, tỷ lệ hoàn tất điều trị, phản hồi người bệnh và biến chứng",
+        "Rèn kỹ năng quản lý mâu thuẫn giữa chuyên môn, dịch vụ và doanh thu",
+        "Phát triển tư duy quản trị phòng khám thay vì chỉ điều trị cá nhân"
+      ],
+      "fdi": {
+        "salary": "80–140 triệu/tháng",
+        "english": "Tiếng Anh tốt giúp làm việc với hệ thống đào tạo, chuyên gia quốc tế, người bệnh nước ngoài và tài liệu chuyển giao kỹ thuật.",
+        "skills": "Quản trị chất lượng lâm sàng, quản lý lịch điều trị, đào tạo đội ngũ, kiểm soát nhiễm khuẩn, phân tích dữ liệu vận hành.",
+        "discipline": "Áp lực cao về chuẩn hóa chất lượng, an toàn người bệnh, trải nghiệm dịch vụ và hiệu suất đội ngũ."
+      }
+    },
+    {
+      "key": "giam-doc-chuyen-mon-nha-khoa",
+      "title": "Giám đốc chuyên môn nha khoa",
+      "income": "80–180 triệu/tháng",
+      "desc": "Người chịu trách nhiệm cao về chuyên môn, quy trình điều trị, kiểm soát chất lượng, đào tạo đội ngũ và an toàn người bệnh trong phòng khám hoặc hệ thống nha khoa.",
+      "insight": "Đây là vị trí cần cân bằng giữa y đức, chuyên môn, pháp lý và vận hành. Giám đốc chuyên môn không chỉ giỏi điều trị mà còn phải xây dựng hệ thống giúp nhiều bác sĩ điều trị đúng, an toàn và nhất quán.",
+      "tasks": [
+        "Xây dựng và cập nhật quy trình chuyên môn nha khoa",
+        "Phê duyệt hoặc hội chẩn ca phức tạp, ca rủi ro cao",
+        "Giám sát hồ sơ bệnh án, đồng thuận điều trị và kiểm soát nhiễm khuẩn",
+        "Đào tạo, đánh giá năng lực và phân quyền chuyên môn cho đội ngũ"
+      ],
+      "skills": [
+        "Quản trị chuyên môn",
+        "Kiểm soát rủi ro y khoa",
+        "Đào tạo lâm sàng",
+        "Tuân thủ pháp lý y tế"
+      ],
+      "next": [
+        "Nắm chắc quy định hành nghề, giấy phép hoạt động và phạm vi chuyên môn",
+        "Xây dựng hệ thống kiểm soát chất lượng điều trị dựa trên hồ sơ, hình ảnh và kết quả theo dõi",
+        "Có năng lực làm việc với cơ quan quản lý, bảo hiểm, pháp chế và ban điều hành",
+        "Phát triển tư duy quản trị hệ thống nha khoa đa cơ sở"
+      ],
+      "fdi": {
+        "salary": "120–250 triệu/tháng tùy quy mô hệ thống",
+        "english": "Cần tiếng Anh chuyên nghiệp nếu làm trong hệ thống quốc tế, có bác sĩ nước ngoài, thiết bị nhập khẩu hoặc người bệnh quốc tế.",
+        "skills": "Quản trị chuyên môn, kiểm định chất lượng, tiêu chuẩn vô khuẩn, đào tạo lâm sàng, quản lý rủi ro và hồ sơ pháp lý.",
+        "discipline": "Chịu trách nhiệm lớn về an toàn người bệnh, tuân thủ quy định, danh tiếng chuyên môn và rủi ro pháp lý."
+      }
+    },
+    {
+      "key": "giam-doc-phong-kham-nha-khoa",
+      "title": "Giám đốc phòng khám nha khoa",
+      "income": "100–300+ triệu/tháng",
+      "desc": "Cấp quản lý cao nhất trong lộ trình phòng khám, chịu trách nhiệm toàn diện về chuyên môn, vận hành, nhân sự, tài chính, trải nghiệm người bệnh, pháp lý và tăng trưởng bền vững.",
+      "insight": "Ở cấp giám đốc phòng khám, năng lực điều trị chỉ là nền tảng. Điều quan trọng hơn là quản trị mô hình dịch vụ y tế an toàn, minh bạch, có đạo đức, có lợi nhuận và duy trì được niềm tin người bệnh.",
+      "tasks": [
+        "Điều hành hoạt động phòng khám hoặc chuỗi nha khoa",
+        "Quản lý doanh thu, chi phí, nhân sự, lịch điều trị và chất lượng dịch vụ",
+        "Xây dựng chiến lược chuyên môn, dịch vụ, thương hiệu và trải nghiệm người bệnh",
+        "Kiểm soát pháp lý, giấy phép, kiểm soát nhiễm khuẩn, rủi ro chuyên môn và khiếu nại"
+      ],
+      "skills": [
+        "Quản trị phòng khám",
+        "Tài chính y tế",
+        "Lãnh đạo đội ngũ",
+        "Chiến lược dịch vụ nha khoa"
+      ],
+      "next": [
+        "Phát triển chuỗi phòng khám hoặc trung tâm chuyên sâu",
+        "Tham gia đầu tư, nhượng quyền hoặc tư vấn vận hành nha khoa",
+        "Xây dựng học viện đào tạo nội bộ hoặc trung tâm chuyển giao kỹ thuật",
+        "Mở rộng sang quản trị hệ sinh thái chăm sóc sức khỏe răng miệng"
+      ],
+      "fdi": {
+        "salary": "150–500+ triệu/tháng tùy quy mô, cổ phần và hiệu quả kinh doanh",
+        "english": "Tiếng Anh chuyên nghiệp là lợi thế lớn khi làm việc với đối tác quốc tế, nhà cung cấp thiết bị, chuyên gia đào tạo hoặc người bệnh nước ngoài.",
+        "skills": "Quản trị vận hành, quản trị tài chính, pháp lý y tế, quản trị thương hiệu, kiểm soát chất lượng và quản lý trải nghiệm người bệnh.",
+        "discipline": "Áp lực rất cao, phải cân bằng giữa y đức, chất lượng điều trị, tăng trưởng doanh thu, pháp lý và danh tiếng."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "bac-si-nha-khoa",
+      "title": "Bác sĩ nha khoa",
+      "short": "Khám, chẩn đoán, tư vấn và điều trị các vấn đề răng miệng cho người bệnh.",
+      "subtitle": "Vị trí trung tâm trong phòng khám nha khoa và khoa răng hàm mặt.",
+      "role": "Thực hiện khám, lập kế hoạch điều trị, điều trị nha khoa trong phạm vi chuyên môn và theo dõi kết quả cho người bệnh.",
+      "responsibilities": [
+        "Đảm bảo chẩn đoán và điều trị đúng phạm vi chuyên môn.",
+        "Giải thích rõ kế hoạch điều trị, chi phí, lợi ích và rủi ro.",
+        "Tuân thủ kiểm soát nhiễm khuẩn, hồ sơ bệnh án và quy định hành nghề."
+      ],
+      "tasks": [
+        "Khám răng miệng, đọc phim và đánh giá tình trạng người bệnh.",
+        "Tư vấn phương án điều trị phù hợp.",
+        "Thực hiện thủ thuật nha khoa trong phạm vi được phân công.",
+        "Theo dõi tái khám, biến chứng và hướng dẫn chăm sóc sau điều trị."
+      ],
+      "skills": [
+        "Chẩn đoán răng hàm mặt",
+        "Thao tác lâm sàng",
+        "Tư vấn người bệnh",
+        "Kiểm soát vô khuẩn"
+      ],
+      "degree": [
+        "Cần bằng bác sĩ răng hàm mặt hoặc văn bằng chuyên môn phù hợp theo quy định hiện hành.",
+        "Muốn hành nghề độc lập cần đáp ứng điều kiện về thực hành, giấy phép hành nghề và phạm vi hành nghề theo quy định của pháp luật."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch hẹn, hồ sơ, phim chụp và kế hoạch điều trị.",
+        "Trong ngày khám, tư vấn, thực hiện thủ thuật và phối hợp phụ tá.",
+        "Cuối ngày cập nhật hồ sơ, dặn dò tái khám và rà soát ca cần theo dõi."
+      ],
+      "next": "Muốn phát triển cần chọn mảng chuyên sâu, tích lũy ca thực tế, học quản lý rủi ro và nâng cao kỹ năng giao tiếp người bệnh."
+    },
+    {
+      "key": "phu-ta-nha-khoa",
+      "title": "Phụ tá nha khoa",
+      "short": "Hỗ trợ bác sĩ trong điều trị, chuẩn bị dụng cụ, kiểm soát vô khuẩn và chăm sóc người bệnh.",
+      "subtitle": "Vai trò không thể thiếu để phòng khám vận hành an toàn và hiệu quả.",
+      "role": "Chuẩn bị ghế, dụng cụ, vật liệu, hỗ trợ bác sĩ trong quá trình điều trị và hướng dẫn người bệnh trước – sau thủ thuật.",
+      "responsibilities": [
+        "Đảm bảo dụng cụ, vật liệu và khu vực điều trị sẵn sàng, sạch và đúng quy trình.",
+        "Hỗ trợ bác sĩ thao tác thuận lợi, an toàn và đúng nhịp điều trị.",
+        "Theo dõi cảm giác người bệnh, hướng dẫn chăm sóc và nhắc lịch tái khám."
+      ],
+      "tasks": [
+        "Chuẩn bị ghế nha, dụng cụ và vật liệu trước ca điều trị.",
+        "Hút nước bọt, chuyển dụng cụ, trộn vật liệu và hỗ trợ thao tác cho bác sĩ.",
+        "Vệ sinh, khử khuẩn, tiệt khuẩn dụng cụ theo quy trình.",
+        "Ghi nhận thông tin cơ bản và hướng dẫn người bệnh sau điều trị."
+      ],
+      "skills": [
+        "Kiểm soát vô khuẩn",
+        "Hỗ trợ thủ thuật nha khoa",
+        "Quan sát và phản ứng nhanh",
+        "Giao tiếp nhẹ nhàng"
+      ],
+      "degree": [
+        "Ưu tiên điều dưỡng, y sĩ, kỹ thuật viên hoặc người đã học nghiệp vụ phụ tá nha khoa.",
+        "Một số phòng khám có đào tạo nội bộ nhưng vẫn cần tuân thủ quy trình y tế, vô khuẩn và phạm vi công việc được phép."
+      ],
+      "day": [
+        "Sáng kiểm tra ghế, máy, dụng cụ, vật liệu và lịch điều trị.",
+        "Trong ngày hỗ trợ bác sĩ, chăm sóc người bệnh và xử lý dụng cụ sau mỗi ca.",
+        "Cuối ngày vệ sinh khu điều trị, kiểm kê vật tư và chuẩn bị cho ngày hôm sau."
+      ],
+      "next": "Có thể phát triển thành phụ tá trưởng, điều phối lâm sàng, quản lý vô khuẩn hoặc học tiếp để chuyển sang nhóm nghề y tế chuyên môn cao hơn."
+    },
+    {
+      "key": "chuyen-vien-chinh-nha",
+      "title": "Chuyên viên chỉnh nha",
+      "short": "Hỗ trợ hoặc phụ trách mảng chỉnh nha theo năng lực chuyên môn, từ tư vấn, lấy dấu, theo dõi khay niềng đến phối hợp kế hoạch điều trị.",
+      "subtitle": "Mảng có nhu cầu cao do xu hướng cải thiện khớp cắn và thẩm mỹ nụ cười.",
+      "role": "Tham gia quy trình chỉnh nha, hỗ trợ đánh giá ca, tư vấn lộ trình, theo dõi tiến triển và phối hợp với bác sĩ phụ trách chuyên môn.",
+      "responsibilities": [
+        "Đảm bảo người bệnh hiểu đúng thời gian, chi phí, cam kết và giới hạn của chỉnh nha.",
+        "Theo dõi tiến trình điều trị, tuân thủ lịch tái khám và ghi nhận bất thường.",
+        "Phối hợp với bác sĩ, phụ tá, labo và bộ phận chăm sóc khách hàng."
+      ],
+      "tasks": [
+        "Hỗ trợ chụp hình, lấy dấu, quét trong miệng và thu thập dữ liệu ban đầu.",
+        "Theo dõi lịch tái khám, thay khay hoặc điều chỉnh khí cụ theo chỉ định.",
+        "Giải thích hướng dẫn vệ sinh, ăn uống và chăm sóc khi chỉnh nha.",
+        "Cập nhật hồ sơ tiến triển và báo bác sĩ khi có dấu hiệu bất thường."
+      ],
+      "skills": [
+        "Hiểu nền tảng chỉnh nha",
+        "Theo dõi ca điều trị dài hạn",
+        "Giao tiếp và hướng dẫn người bệnh",
+        "Sử dụng thiết bị số trong nha khoa"
+      ],
+      "degree": [
+        "Nếu trực tiếp chẩn đoán và điều trị chỉnh nha cần bác sĩ răng hàm mặt có đào tạo, năng lực và phạm vi hành nghề phù hợp.",
+        "Nếu ở vai trò hỗ trợ chỉnh nha cần được đào tạo quy trình, kiểm soát vô khuẩn và làm việc dưới sự phân công chuyên môn phù hợp."
+      ],
+      "day": [
+        "Sáng kiểm tra danh sách ca chỉnh nha, hồ sơ, hình ảnh và khí cụ cần chuẩn bị.",
+        "Trong ngày hỗ trợ bác sĩ, theo dõi tái khám, ghi nhận tiến triển và hướng dẫn người bệnh.",
+        "Cuối ngày cập nhật hồ sơ, nhắc lịch và báo cáo các ca cần bác sĩ kiểm tra kỹ."
+      ],
+      "next": "Có thể phát triển thành bác sĩ chỉnh nha chuyên sâu, điều phối chỉnh nha hoặc quản lý nhóm chỉnh nha nếu có nền tảng chuyên môn phù hợp."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Chẩn đoán và lập kế hoạch điều trị",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Thao tác lâm sàng nha khoa",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm soát vô khuẩn",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp và tư vấn người bệnh",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý hồ sơ và theo dõi sau điều trị",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Thiết bị và phần mềm",
+      "items": [
+        {
+          "text": "Ghế máy nha khoa",
+          "url": ""
+        },
+        {
+          "text": "Máy chụp phim răng",
+          "url": ""
+        },
+        {
+          "text": "Máy chụp cắt lớp chùm tia hình nón (CBCT)",
+          "url": ""
+        },
+        {
+          "text": "Máy quét trong miệng",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý phòng khám",
+          "url": ""
+        },
+        {
+          "text": "Công nghệ thiết kế và chế tác phục hình bằng máy tính (CAD/CAM)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và điều kiện hành nghề",
+      "items": [
+        {
+          "text": "Giấy phép hành nghề khám bệnh, chữa bệnh",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo liên tục về răng hàm mặt",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo kiểm soát nhiễm khuẩn",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo chuyên sâu chỉnh nha, phục hình, nội nha, nha chu hoặc cấy ghép",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành nha khoa",
+          "url": ""
+        },
+        {
+          "text": "Chụp ảnh nha khoa",
+          "url": ""
+        },
+        {
+          "text": "Thiết kế nụ cười số",
+          "url": ""
+        },
+        {
+          "text": "Quản trị phòng khám nha khoa",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Đọc phim và hỗ trợ chẩn đoán",
+      "Trung bình",
+      "Trí tuệ nhân tạo có thể hỗ trợ phát hiện sâu răng, tổn thương quanh chóp, tiêu xương hoặc bất thường trên hình ảnh, nhưng quyết định chẩn đoán và điều trị vẫn thuộc trách nhiệm bác sĩ."
+    ],
+    [
+      "Lập kế hoạch chỉnh nha và phục hình số",
+      "Trung bình",
+      "Phần mềm có thể mô phỏng dịch chuyển răng, thiết kế khay hoặc phục hình, nhưng cần bác sĩ đánh giá khớp cắn, nha chu, thẩm mỹ, rủi ro và khả năng tuân thủ của người bệnh."
+    ],
+    [
+      "Tư vấn, nhắc lịch và chăm sóc sau điều trị",
+      "Trung bình – cao",
+      "Hệ thống tự động có thể nhắc lịch, gửi hướng dẫn chăm sóc và trả lời câu hỏi cơ bản, nhưng không thay thế được đánh giá lâm sàng khi có đau, sưng, chảy máu hoặc biến chứng."
+    ],
+    [
+      "Thao tác điều trị trong miệng",
+      "Thấp",
+      "Các thủ thuật nha khoa đòi hỏi thao tác trực tiếp, cảm nhận mô, kiểm soát đau, xử lý tình huống và trách nhiệm y khoa nên khó bị thay thế hoàn toàn."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học sử dụng thiết bị số như máy quét trong miệng, phim cắt lớp chùm tia hình nón, phần mềm lập kế hoạch điều trị và thiết kế nụ cười số.",
+      "Nâng cấp năng lực từ điều trị cơ bản sang chẩn đoán toàn diện, lập kế hoạch điều trị, kiểm soát rủi ro và theo dõi kết quả dài hạn.",
+      "Biết giải thích dữ liệu hình ảnh, mô phỏng và phương án điều trị cho người bệnh bằng ngôn ngữ dễ hiểu.",
+      "Tuân thủ kiểm soát vô khuẩn, hồ sơ bệnh án, đồng thuận điều trị và cập nhật kiến thức y khoa liên tục.",
+      "Phát triển kỹ năng quản lý trải nghiệm người bệnh, giao tiếp y khoa và đạo đức nghề nghiệp để không bị biến thành người bán dịch vụ nha khoa đơn thuần."
+    ]
+  },
+  "forecast": [
+    [
+      "Nha khoa số phát triển mạnh",
+      "Máy quét trong miệng, thiết kế nụ cười số, phục hình bằng máy tính, phim cắt lớp chùm tia hình nón và phần mềm quản lý điều trị sẽ ngày càng phổ biến ở phòng khám hiện đại."
+    ],
+    [
+      "Chỉnh nha và nha khoa thẩm mỹ tiếp tục có nhu cầu",
+      "Nhu cầu cải thiện nụ cười, khớp cắn, phục hình, tẩy trắng, mặt dán sứ và chỉnh nha trong suốt tăng, nhưng cũng kéo theo yêu cầu cao hơn về đạo đức tư vấn và kiểm soát chỉ định."
+    ],
+    [
+      "Tuân thủ pháp lý và chất lượng dịch vụ trở thành lợi thế",
+      "Người bệnh ngày càng quan tâm đến giấy phép, tay nghề, vô khuẩn, minh bạch chi phí, bảo hành và xử lý biến chứng; phòng khám làm chuyên môn kém sẽ chịu rủi ro uy tín lớn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Dinh dưỡng",
+      "url": "/nghe-nghiep/dinh-duong",
+      "desc": "Phù hợp người muốn chuyển sang chăm sóc sức khỏe dự phòng, tư vấn lối sống, dinh dưỡng lâm sàng hoặc phối hợp chăm sóc người bệnh có vấn đề răng miệng, chuyển hóa và sức khỏe tổng thể."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Thị trường lớn về phòng khám tư nhân, chuỗi nha khoa, nha khoa thẩm mỹ, chỉnh nha, cấy ghép, người bệnh quốc tế và nhu cầu dịch vụ chất lượng cao."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhu cầu lớn từ bệnh viện, phòng khám chuyên khoa, chuỗi nha khoa, nhóm khách hàng gia đình, trẻ em, chỉnh nha và thẩm mỹ nụ cười."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Có tiềm năng từ đô thị, du lịch, dịch vụ chăm sóc sức khỏe, người nước ngoài sinh sống và nhu cầu nha khoa thẩm mỹ."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Khu vực công nghiệp, cảng biển, đô thị hóa và thu nhập tăng tạo nhu cầu về nha khoa tổng quát, chỉnh nha và phục hình."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Trung tâm dịch vụ y tế vùng Tây Nam Bộ, có nhu cầu tăng ở nha khoa tổng quát, nha khoa trẻ em, chỉnh nha và phục hình."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ trách nhiệm y khoa, kỳ vọng thẩm mỹ, đau đớn của người bệnh, biến chứng và khiếu nại dịch vụ.",
+        "Bác sĩ có thể phải làm việc theo lịch hẹn dày, cuối tuần hoặc buổi tối, đặc biệt ở phòng khám tư nhân.",
+        "Các ca chỉnh nha, phục hình, cấy ghép hoặc điều trị kéo dài đòi hỏi theo dõi nhiều tháng đến nhiều năm."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Bệnh viện hoặc phòng khám có lịch ổn định thường cân bằng hơn, nhưng thu nhập có thể tăng chậm hơn.",
+        "Phòng khám tư nhân và chuỗi nha khoa thường linh hoạt nhưng dễ làm ngoài giờ, cuối tuần hoặc theo lịch người bệnh.",
+        "Khi lên quản lý chuyên môn hoặc giám đốc phòng khám, quyền chủ động tăng nhưng trách nhiệm vận hành và pháp lý cũng lớn hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Tư thế làm việc lâu dễ gây đau cổ, vai, lưng, cổ tay và mỏi mắt.",
+        "Môi trường nha khoa có nguy cơ tiếp xúc máu, dịch tiết, khí dung và hóa chất nếu kiểm soát vô khuẩn không tốt.",
+        "Cần chú ý tư thế công thái học, kính bảo hộ, khẩu trang, tiêm chủng, nghỉ ngơi và kiểm soát căng thẳng."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Nha khoa không chỉ là làm răng đẹp; đây là nghề y có trách nhiệm chẩn đoán, điều trị và theo dõi an toàn người bệnh.",
+        "Người giỏi chuyên môn nhưng tư vấn kém dễ mất niềm tin người bệnh; người bán quá mức lại dễ gặp rủi ro đạo đức và pháp lý.",
+        "Mở phòng khám không chỉ cần tay nghề mà còn cần quản trị nhân sự, tài chính, pháp lý, vô khuẩn, dịch vụ và thương hiệu."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chạy theo dịch vụ thẩm mỹ hoặc doanh thu mà tư vấn vượt quá chỉ định chuyên môn.",
+    "Không cập nhật kiến thức, vật liệu, thiết bị và quy trình kiểm soát nhiễm khuẩn.",
+    "Thiếu hồ sơ bệnh án, hình ảnh trước – sau, giấy đồng thuận và hướng dẫn sau điều trị.",
+    "Không rèn giao tiếp y khoa, khiến người bệnh không hiểu rõ rủi ro, thời gian và giới hạn điều trị.",
+    "Muốn mở phòng khám quá sớm khi chưa đủ năng lực chuyên môn, quản trị, pháp lý và tài chính."
+  ],
+  "faq": [
+    [
+      "Nghề nha khoa có dễ xin việc không?",
+      "Có nhu cầu ổn định, đặc biệt tại thành phố lớn, chuỗi nha khoa, phòng khám tư nhân và khoa răng hàm mặt. Tuy nhiên, vị trí tốt thường yêu cầu bằng cấp phù hợp, giấy phép hành nghề nếu trực tiếp khám chữa bệnh, kỹ năng lâm sàng, giao tiếp và khả năng tuân thủ quy trình."
+    ],
+    [
+      "Học nha khoa mất bao lâu?",
+      "Bác sĩ răng hàm mặt thường cần chương trình đào tạo đại học dài hạn trong khối sức khỏe, sau đó còn cần thời gian thực hành, cấp giấy phép hành nghề và đào tạo liên tục. Nếu đi theo vai trò phụ tá nha khoa, thời gian đào tạo ngắn hơn nhưng phạm vi công việc cũng khác."
+    ],
+    [
+      "Phụ tá nha khoa có phải bác sĩ không?",
+      "Không. Phụ tá nha khoa là người hỗ trợ bác sĩ chuẩn bị dụng cụ, kiểm soát vô khuẩn, hỗ trợ thủ thuật và chăm sóc người bệnh. Phụ tá không thay thế bác sĩ trong chẩn đoán, chỉ định hoặc điều trị ngoài phạm vi được phép."
+    ],
+    [
+      "Chuyên viên chỉnh nha có nhất thiết là bác sĩ không?",
+      "Nếu trực tiếp chẩn đoán, lập kế hoạch và điều trị chỉnh nha thì cần bác sĩ răng hàm mặt có năng lực và phạm vi hành nghề phù hợp. Nếu chỉ hỗ trợ quy trình chỉnh nha, người đó cần được đào tạo và làm việc dưới sự phân công chuyên môn phù hợp."
+    ],
+    [
+      "AI có làm nghề nha khoa mất việc không?",
+      "Khó thay thế hoàn toàn. Trí tuệ nhân tạo có thể hỗ trợ đọc phim, lập kế hoạch, nhắc lịch và mô phỏng điều trị, nhưng thao tác trong miệng, chẩn đoán cuối cùng, xử lý biến chứng, giao tiếp và trách nhiệm y khoa vẫn cần con người."
+    ],
+    [
+      "Muốn mở phòng khám nha khoa cần gì?",
+      "Cần đáp ứng điều kiện pháp lý về giấy phép hoạt động, người chịu trách nhiệm chuyên môn, cơ sở vật chất, trang thiết bị, kiểm soát nhiễm khuẩn, hồ sơ, nhân sự và phạm vi kỹ thuật được phê duyệt. Người muốn mở phòng khám nên kiểm tra quy định hiện hành tại cơ quan y tế địa phương."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Y Dược TP.HCM",
+      "strength": "Một trong những cơ sở đào tạo mạnh về răng hàm mặt, y khoa và thực hành lâm sàng tại khu vực phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Y Hà Nội",
+      "strength": "Có nền tảng đào tạo y khoa lâu đời, phù hợp người muốn theo bác sĩ răng hàm mặt và phát triển chuyên môn sâu.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược, Đại học Quốc gia Hà Nội",
+      "strength": "Phù hợp người muốn theo khối sức khỏe, y khoa và răng hàm mặt trong môi trường đại học đa ngành.",
+      "url": ""
+    },
+    {
+      "name": "Khoa Y – Đại học Quốc gia TP.HCM",
+      "strength": "Có định hướng đào tạo khối sức khỏe hiện đại, phù hợp người quan tâm y khoa, răng hàm mặt và chăm sóc sức khỏe.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Nha khoa là nghề có độ ổn định cao, thu nhập dài hạn tốt và nhiều hướng phát triển trong chăm sóc sức khỏe răng miệng, chỉnh nha, phục hình, thẩm mỹ và quản trị phòng khám. Tuy nhiên, đây không chỉ là nghề dịch vụ mà là nghề y có trách nhiệm chuyên môn, pháp lý và đạo đức rất lớn. Người muốn đi xa cần xây nền lâm sàng chắc, tuân thủ giấy phép và phạm vi hành nghề, cập nhật công nghệ nha khoa số, rèn giao tiếp y khoa, kiểm soát vô khuẩn và phát triển tư duy quản trị phòng khám bền vững."
+}

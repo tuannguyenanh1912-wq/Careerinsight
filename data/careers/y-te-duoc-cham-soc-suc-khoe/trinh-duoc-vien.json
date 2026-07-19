@@ -1,0 +1,683 @@
+{
+  "context": {
+    "field": "Y tế – Dược – Chăm sóc sức khỏe",
+    "fieldUrl": "/linh-vuc/y-te-duoc-cham-soc-suc-khoe",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Trình dược viên",
+  "lead": "Trình dược viên là nghề phù hợp với người có nền tảng dược hoặc y tế, giao tiếp tốt, chịu được áp lực doanh số và muốn làm việc ở điểm giao giữa chuyên môn thuốc, thị trường và kinh doanh. Nghề này không chỉ là bán hàng dược phẩm mà còn bao gồm giới thiệu thông tin thuốc đúng quy định, xây dựng quan hệ với nhà thuốc, phòng khám, bệnh viện, bác sĩ, dược sĩ và hệ thống phân phối. Để đi xa, người làm trình dược cần vượt khỏi cách bán hàng ngắn hạn, phát triển năng lực tư vấn chuyên môn, quản lý địa bàn, phân tích dữ liệu bán hàng, tuân thủ pháp lý, quản lý đội nhóm và chiến lược kinh doanh dược.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Giao tiếp tốt",
+        "ci-good"
+      ],
+      [
+        "Thích kinh doanh",
+        "ci-good"
+      ],
+      [
+        "Có nền tảng dược",
+        "ci-good"
+      ],
+      [
+        "Áp lực doanh số",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại di chuyển",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Kiến thức dược",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Kỷ luật tuân thủ",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu sản phẩm, hoạt chất, chỉ định, chống chỉ định, tác dụng phụ và điểm khác biệt của thuốc hoặc sản phẩm chăm sóc sức khỏe.",
+      "Giao tiếp thuyết phục nhưng vẫn tuân thủ quy định về thông tin thuốc, quảng cáo, khuyến mại và đạo đức nghề nghiệp.",
+      "Biết quản lý địa bàn, tuyến bán hàng, lịch ghé thăm khách hàng và dữ liệu doanh số.",
+      "Chịu được áp lực chỉ tiêu, cạnh tranh thị trường, từ chối của khách hàng và thay đổi chính sách kênh phân phối."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Trình dược viên"
+    ],
+    [
+      "Tên quốc tế",
+      "Medical Representative / Pharmaceutical Sales Representative"
+    ],
+    [
+      "Lĩnh vực",
+      "Y tế – dược – chăm sóc sức khỏe"
+    ],
+    [
+      "Nhóm tính chất",
+      "Dược, kinh doanh, tư vấn sản phẩm, phát triển thị trường"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "23–40"
+    ],
+    [
+      "Môi trường",
+      "Nhà thuốc, phòng khám, bệnh viện, công ty dược, địa bàn kinh doanh"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Dược sĩ nhà thuốc, bác sĩ, phòng khám, bệnh viện, đại lý phân phối, quản lý kênh, bộ phận tiếp thị, bộ phận pháp chế – tuân thủ, nhà phân phối"
+    ]
+  ],
+  "path": [
+    {
+      "key": "medical-representative",
+      "title": "Trình dược viên",
+      "income": "8–18 triệu/tháng gồm lương cứng và thưởng",
+      "desc": "Cấp khởi đầu trong nghề, phụ trách giới thiệu sản phẩm, chăm sóc khách hàng, đi tuyến, ghi nhận đơn hàng hoặc hỗ trợ tăng độ phủ sản phẩm trong địa bàn được giao.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học sản phẩm, quy định giới thiệu thuốc, kỹ năng đi tuyến, cách mở khách hàng và quản lý dữ liệu bán hàng thay vì chỉ chạy doanh số ngắn hạn.",
+      "tasks": [
+        "Giới thiệu sản phẩm theo đúng tài liệu được phê duyệt",
+        "Ghé thăm nhà thuốc, phòng khám hoặc cơ sở y tế theo kế hoạch",
+        "Theo dõi đơn hàng, tồn kho, độ phủ và phản hồi của khách hàng",
+        "Báo cáo hoạt động thị trường, đối thủ và doanh số"
+      ],
+      "skills": [
+        "Kiến thức dược cơ bản",
+        "Giao tiếp bán hàng",
+        "Quản lý tuyến",
+        "Kỷ luật báo cáo"
+      ],
+      "next": [
+        "Nắm chắc danh mục sản phẩm và thông điệp giới thiệu được phép sử dụng",
+        "Biết phân loại khách hàng theo tiềm năng và tần suất chăm sóc",
+        "Đạt chỉ tiêu doanh số ổn định trong nhiều tháng",
+        "Tuân thủ quy định về thông tin thuốc, quà tặng, khuyến mại và báo cáo phản ứng có hại của thuốc nếu phát sinh"
+      ],
+      "fdi": {
+        "salary": "15–30 triệu/tháng gồm lương cứng và thưởng, tùy sản phẩm và địa bàn",
+        "english": "Đọc hiểu tài liệu sản phẩm, hướng dẫn sử dụng, nghiên cứu lâm sàng tóm tắt và email nội bộ bằng tiếng Anh là lợi thế.",
+        "skills": "Quản lý địa bàn, sử dụng hệ thống quản lý khách hàng, phân tích doanh số, tuân thủ quy trình và trình bày sản phẩm chuyên nghiệp.",
+        "discipline": "Yêu cầu cao về đạo đức nghề nghiệp, báo cáo đúng thực tế, không dùng lợi ích vật chất để tác động đến kê đơn hoặc mua bán thuốc."
+      }
+    },
+    {
+      "key": "senior-medical-representative",
+      "title": "Trình dược viên cấp cao",
+      "income": "15–30 triệu/tháng gồm lương cứng và thưởng",
+      "desc": "Phụ trách địa bàn quan trọng hơn, sản phẩm có yêu cầu chuyên môn cao hơn hoặc nhóm khách hàng lớn hơn; thường hỗ trợ huấn luyện người mới và xử lý khách hàng khó.",
+      "insight": "Ở cấp này, năng lực không chỉ nằm ở việc bán được hàng mà còn ở khả năng giữ khách hàng, mở địa bàn, phân tích nguyên nhân tăng giảm doanh số và phối hợp với tiếp thị sản phẩm.",
+      "tasks": [
+        "Quản lý nhóm khách hàng trọng điểm trong địa bàn",
+        "Phân tích doanh số, tồn kho, độ phủ và xu hướng đặt hàng",
+        "Hỗ trợ huấn luyện trình dược viên mới",
+        "Tổ chức hoạt động giới thiệu sản phẩm hoặc cập nhật thông tin sản phẩm đúng quy định"
+      ],
+      "skills": [
+        "Tư vấn sản phẩm nâng cao",
+        "Phân tích doanh số",
+        "Chăm sóc khách hàng trọng điểm",
+        "Huấn luyện cơ bản"
+      ],
+      "next": [
+        "Có doanh số ổn định và chất lượng khách hàng tốt",
+        "Biết lập kế hoạch địa bàn theo tuần, tháng, quý",
+        "Có khả năng huấn luyện người mới về sản phẩm, tuyến và quy trình",
+        "Hiểu rõ khác biệt giữa kênh ETC, OTC và sản phẩm chăm sóc sức khỏe"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng gồm lương cứng, thưởng và phụ cấp",
+        "english": "Cần đọc hiểu tài liệu sản phẩm, báo cáo thị trường và có thể trình bày ngắn bằng tiếng Anh trong nội bộ là lợi thế.",
+        "skills": "Phân tích dữ liệu bán hàng, quản lý khách hàng trọng điểm, tuân thủ quy trình giới thiệu thuốc và sử dụng công cụ quản lý khách hàng.",
+        "discipline": "Bị đánh giá chặt về doanh số, chất lượng ghé thăm, bằng chứng hoạt động và tuân thủ."
+      }
+    },
+    {
+      "key": "pharma-sales-team-leader",
+      "title": "Trưởng nhóm kinh doanh dược",
+      "income": "25–50 triệu/tháng gồm lương cứng, thưởng nhóm và phụ cấp",
+      "desc": "Quản lý một nhóm trình dược viên, chịu trách nhiệm chỉ tiêu doanh số, độ phủ, chất lượng hoạt động thị trường và phát triển năng lực đội nhóm.",
+      "insight": "Đây là bước ngoặt từ bán hàng cá nhân sang quản lý con người. Người làm tốt cần biết tuyển, kèm cặp, đặt mục tiêu, kiểm tra tuyến và xử lý vấn đề đạo đức – tuân thủ trong đội nhóm.",
+      "tasks": [
+        "Quản lý chỉ tiêu doanh số của nhóm",
+        "Theo dõi kế hoạch đi tuyến và chất lượng chăm sóc khách hàng",
+        "Huấn luyện kỹ năng sản phẩm, bán hàng và xử lý phản đối",
+        "Báo cáo thị trường, đối thủ, tồn kho và rủi ro địa bàn"
+      ],
+      "skills": [
+        "Quản lý đội nhóm bán hàng",
+        "Huấn luyện trình dược viên",
+        "Phân tích địa bàn",
+        "Giám sát tuân thủ"
+      ],
+      "next": [
+        "Quản lý được nhiều nhân sự và địa bàn khác nhau",
+        "Biết đọc dữ liệu doanh số, độ phủ, tần suất ghé thăm và hiệu quả từng khách hàng",
+        "Có khả năng xử lý xung đột trong đội nhóm và với nhà phân phối",
+        "Rèn kỹ năng lập kế hoạch vùng và phối hợp với bộ phận tiếp thị, sản phẩm, phân phối"
+      ],
+      "fdi": {
+        "salary": "40–75 triệu/tháng tùy quy mô đội nhóm và sản phẩm",
+        "english": "Cần tiếng Anh làm việc ở mức đọc báo cáo, tham gia họp nội bộ và tiếp nhận tài liệu huấn luyện sản phẩm.",
+        "skills": "Quản lý hiệu suất đội bán hàng, huấn luyện, phân tích dữ liệu, quản lý khách hàng trọng điểm, kiểm soát tuân thủ.",
+        "discipline": "Áp lực cao về chỉ tiêu nhóm, chất lượng báo cáo, minh bạch hoạt động và hành vi bán hàng đúng quy định."
+      }
+    },
+    {
+      "key": "regional-sales-manager",
+      "title": "Quản lý vùng",
+      "income": "45–90 triệu/tháng gồm lương, thưởng và phụ cấp",
+      "desc": "Quản lý nhiều tỉnh/thành hoặc nhiều nhóm kinh doanh, chịu trách nhiệm doanh số vùng, độ phủ sản phẩm, chiến lược địa bàn, nhà phân phối và phát triển đội ngũ.",
+      "insight": "Ở cấp quản lý vùng, người làm không thể chỉ dựa vào quan hệ cá nhân. Cần biết thiết kế chiến lược vùng, phân bổ nguồn lực, kiểm soát kênh phân phối và đọc dữ liệu thị trường.",
+      "tasks": [
+        "Xây dựng kế hoạch kinh doanh vùng",
+        "Quản lý trưởng nhóm và trình dược viên trong vùng",
+        "Theo dõi doanh số, độ phủ, tồn kho, công nợ và hoạt động cạnh tranh",
+        "Làm việc với nhà phân phối, khách hàng lớn và bộ phận tiếp thị"
+      ],
+      "skills": [
+        "Chiến lược vùng",
+        "Quản lý nhiều đội nhóm",
+        "Phân tích dữ liệu thị trường",
+        "Quản lý nhà phân phối"
+      ],
+      "next": [
+        "Nắm vững chiến lược kênh ETC, OTC hoặc kênh chăm sóc sức khỏe",
+        "Có khả năng quản trị ngân sách khuyến mại, hoạt động thị trường và hiệu quả đầu tư bán hàng",
+        "Biết xây dựng đội ngũ kế thừa",
+        "Phát triển tư duy quản trị kinh doanh cấp quốc gia"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng tùy doanh nghiệp, sản phẩm và vùng phụ trách",
+        "english": "Cần tiếng Anh làm việc tốt để họp, đọc báo cáo, trình bày kế hoạch và phối hợp với lãnh đạo hoặc bộ phận khu vực.",
+        "skills": "Quản lý vùng, lập kế hoạch kinh doanh, dự báo doanh số, quản lý ngân sách, quản lý nhà phân phối, lãnh đạo đội ngũ.",
+        "discipline": "Chuẩn mực cao về tuân thủ, minh bạch chi phí, quản trị rủi ro và trách nhiệm với kết quả vùng."
+      }
+    },
+    {
+      "key": "pharma-sales-director",
+      "title": "Giám đốc kinh doanh dược",
+      "income": "80–250+ triệu/tháng tùy quy mô doanh nghiệp",
+      "desc": "Cấp cao trong lộ trình kinh doanh dược, chịu trách nhiệm chiến lược doanh số, kênh phân phối, đội ngũ bán hàng, ngân sách, quan hệ khách hàng lớn và tăng trưởng thị trường.",
+      "insight": "Ở cấp giám đốc kinh doanh dược, năng lực bán hàng cá nhân chỉ là nền tảng. Điều quan trọng hơn là chiến lược thị trường, quản trị con người, kiểm soát tuân thủ, dự báo doanh số và phối hợp với tiếp thị, sản phẩm, tài chính, pháp chế.",
+      "tasks": [
+        "Xây dựng chiến lược kinh doanh dược toàn quốc hoặc theo khối",
+        "Quản lý đội ngũ bán hàng, quản lý vùng và trưởng nhóm",
+        "Quản trị doanh số, ngân sách, lợi nhuận, kênh phân phối và khách hàng chiến lược",
+        "Làm việc với ban lãnh đạo, đối tác phân phối, bộ phận tiếp thị, sản phẩm và tuân thủ"
+      ],
+      "skills": [
+        "Chiến lược kinh doanh dược",
+        "Lãnh đạo cấp cao",
+        "Quản trị kênh phân phối",
+        "Quản trị doanh số và tuân thủ"
+      ],
+      "next": [
+        "Mở rộng sang giám đốc thương mại ngành dược",
+        "Điều hành công ty phân phối dược hoặc chăm sóc sức khỏe",
+        "Phát triển sang chiến lược sản phẩm, tiếp thị dược hoặc phát triển thị trường",
+        "Tham gia quản trị cấp cao trong doanh nghiệp dược, thiết bị y tế hoặc chăm sóc sức khỏe"
+      ],
+      "fdi": {
+        "salary": "150–350+ triệu/tháng tùy quy mô, danh mục sản phẩm và phạm vi quản lý",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, đối tác quốc tế, báo cáo cấp vùng và đàm phán chiến lược.",
+        "skills": "Chiến lược kinh doanh, quản trị danh mục sản phẩm, quản trị kênh, phân tích thị trường, lãnh đạo cấp cao, quản trị tuân thủ.",
+        "discipline": "Áp lực rất cao về tăng trưởng, lợi nhuận, tuân thủ pháp lý, danh tiếng thương hiệu và chất lượng đội ngũ."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "trinh-duoc-vien-etc",
+      "title": "Trình dược viên ETC",
+      "short": "Làm việc với kênh bệnh viện, phòng khám, bác sĩ, dược sĩ bệnh viện và các cơ sở khám chữa bệnh.",
+      "subtitle": "Phù hợp người có nền tảng chuyên môn tốt, giao tiếp chuyên nghiệp và hiểu quy định giới thiệu thuốc.",
+      "role": "Cung cấp thông tin sản phẩm theo tài liệu được phê duyệt, xây dựng quan hệ chuyên môn với cơ sở y tế và hỗ trợ tăng độ nhận biết sản phẩm trong kênh điều trị.",
+      "responsibilities": [
+        "Đảm bảo thông tin thuốc được giới thiệu đúng nội dung được phép.",
+        "Xây dựng quan hệ chuyên nghiệp với bác sĩ, dược sĩ và cơ sở y tế.",
+        "Theo dõi phản hồi về hiệu quả, an toàn, tồn kho và nhu cầu sử dụng sản phẩm."
+      ],
+      "tasks": [
+        "Gặp gỡ bác sĩ, dược sĩ hoặc người hành nghề y dược theo lịch phù hợp.",
+        "Giới thiệu thông tin sản phẩm, chỉ định, liều dùng, an toàn và điểm khác biệt theo tài liệu hợp lệ.",
+        "Cập nhật tình hình sử dụng sản phẩm, đối thủ và rào cản tại cơ sở y tế.",
+        "Báo cáo phản ứng có hại của thuốc hoặc vấn đề chất lượng nếu được ghi nhận."
+      ],
+      "skills": [
+        "Kiến thức dược lâm sàng cơ bản",
+        "Trình bày sản phẩm",
+        "Giao tiếp chuyên nghiệp",
+        "Tuân thủ quy định thông tin thuốc"
+      ],
+      "degree": [
+        "Ưu tiên tốt nghiệp dược, y, điều dưỡng, xét nghiệm, công nghệ sinh học hoặc ngành sức khỏe liên quan.",
+        "Một số doanh nghiệp có thể nhận ứng viên trái ngành nếu sản phẩm không phải thuốc kê đơn, nhưng nền tảng dược vẫn là lợi thế lớn."
+      ],
+      "day": [
+        "Sáng chuẩn bị tuyến gặp khách hàng, tài liệu, thông điệp sản phẩm và mục tiêu ghé thăm.",
+        "Trong ngày gặp khách hàng tại bệnh viện, phòng khám hoặc cơ sở y tế theo quy định của từng nơi.",
+        "Cuối ngày cập nhật kết quả ghé thăm, phản hồi thị trường, cơ hội bán hàng và vấn đề cần hỗ trợ."
+      ],
+      "next": "Muốn phát triển cần nâng cao kiến thức sản phẩm, kỹ năng trình bày khoa học, quản lý khách hàng trọng điểm và tuân thủ nghiêm quy định giới thiệu thuốc."
+    },
+    {
+      "key": "trinh-duoc-vien-otc",
+      "title": "Trình dược viên OTC",
+      "short": "Làm việc với nhà thuốc, chuỗi nhà thuốc, đại lý và kênh bán lẻ dược phẩm hoặc sản phẩm chăm sóc sức khỏe.",
+      "subtitle": "Phù hợp người năng động, chịu khó đi tuyến, giỏi chăm sóc khách hàng và xử lý doanh số.",
+      "role": "Phát triển độ phủ sản phẩm tại nhà thuốc, chăm sóc khách hàng bán lẻ, theo dõi đơn hàng, trưng bày, tồn kho và hoạt động cạnh tranh.",
+      "responsibilities": [
+        "Tăng độ phủ và doanh số sản phẩm tại nhà thuốc hoặc chuỗi bán lẻ.",
+        "Đảm bảo khách hàng hiểu đúng thông tin sản phẩm và chính sách bán hàng.",
+        "Theo dõi tồn kho, trưng bày, đơn hàng, công nợ và phản hồi thị trường."
+      ],
+      "tasks": [
+        "Ghé thăm nhà thuốc theo tuyến.",
+        "Giới thiệu sản phẩm và chính sách bán hàng phù hợp.",
+        "Theo dõi đơn hàng, tồn kho, trưng bày và chương trình hỗ trợ bán hàng.",
+        "Cập nhật thông tin đối thủ, giá bán, phản hồi của dược sĩ và người mua."
+      ],
+      "skills": [
+        "Bán hàng tuyến",
+        "Chăm sóc nhà thuốc",
+        "Thương lượng đơn hàng",
+        "Quản lý tồn kho và trưng bày"
+      ],
+      "degree": [
+        "Ưu tiên dược sĩ trung cấp, cao đẳng, đại học hoặc ngành kinh tế có kinh nghiệm bán hàng dược.",
+        "Người trái ngành có thể bắt đầu nếu học kỹ sản phẩm, quy định bán hàng và kỹ năng chăm sóc nhà thuốc."
+      ],
+      "day": [
+        "Sáng kiểm tra tuyến, danh sách nhà thuốc, mục tiêu đơn hàng và chương trình bán hàng.",
+        "Trong ngày ghé thăm khách hàng, giới thiệu sản phẩm, ghi nhận đơn hàng và xử lý tồn kho.",
+        "Cuối ngày cập nhật doanh số, phản hồi, công nợ, hàng cần bổ sung và kế hoạch ngày tiếp theo."
+      ],
+      "next": "Muốn lên cấp cao cần đạt doanh số ổn định, mở được khách hàng mới, quản lý tuyến tốt và hiểu chuỗi nhà thuốc, đại lý, nhà phân phối."
+    },
+    {
+      "key": "chuyen-vien-san-pham-duoc",
+      "title": "Chuyên viên sản phẩm dược",
+      "short": "Hỗ trợ kiến thức sản phẩm, tài liệu giới thiệu, đào tạo đội bán hàng và phối hợp tiếp thị sản phẩm.",
+      "subtitle": "Phù hợp người có nền tảng dược tốt, thích phân tích sản phẩm và làm việc giữa chuyên môn với kinh doanh.",
+      "role": "Phát triển hiểu biết sản phẩm, chuẩn bị nội dung đào tạo, hỗ trợ đội bán hàng và phối hợp triển khai chiến lược sản phẩm.",
+      "responsibilities": [
+        "Đảm bảo đội bán hàng hiểu đúng sản phẩm, thông điệp và đối tượng khách hàng.",
+        "Hỗ trợ chuẩn bị tài liệu sản phẩm theo định hướng chuyên môn và tuân thủ.",
+        "Theo dõi phản hồi thị trường để đề xuất cải thiện cách truyền thông sản phẩm."
+      ],
+      "tasks": [
+        "Nghiên cứu hoạt chất, công dụng, chỉ định, bằng chứng và đối thủ.",
+        "Chuẩn bị nội dung đào tạo sản phẩm cho trình dược viên.",
+        "Hỗ trợ giải đáp câu hỏi chuyên môn từ đội bán hàng.",
+        "Phối hợp với bộ phận tiếp thị, pháp chế và kinh doanh khi triển khai sản phẩm."
+      ],
+      "skills": [
+        "Kiến thức dược",
+        "Phân tích sản phẩm",
+        "Đào tạo nội bộ",
+        "Viết nội dung chuyên môn dễ hiểu"
+      ],
+      "degree": [
+        "Ưu tiên dược sĩ đại học, dược lâm sàng, y sinh hoặc ngành sức khỏe liên quan.",
+        "Có kinh nghiệm trình dược viên ETC, tiếp thị dược hoặc đào tạo sản phẩm là lợi thế."
+      ],
+      "day": [
+        "Sáng đọc tài liệu sản phẩm, nghiên cứu đối thủ hoặc cập nhật câu hỏi từ đội bán hàng.",
+        "Trong ngày chuẩn bị tài liệu, đào tạo, phối hợp với tiếp thị và hỗ trợ nhóm kinh doanh.",
+        "Cuối ngày tổng hợp phản hồi thị trường và cập nhật nội dung cần điều chỉnh."
+      ],
+      "next": "Có thể phát triển sang quản lý sản phẩm dược, tiếp thị dược, đào tạo bán hàng hoặc quản lý kinh doanh dược."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Kiến thức dược và sản phẩm",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp và thuyết phục",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý địa bàn và tuyến bán hàng",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Tuân thủ quy định thông tin thuốc",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích doanh số và thị trường",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ làm việc",
+      "items": [
+        {
+          "text": "Excel hoặc Google Sheets",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng quản lý tuyến bán hàng",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống báo cáo doanh số",
+          "url": ""
+        },
+        {
+          "text": "Zalo, email và công cụ họp trực tuyến",
+          "url": ""
+        },
+        {
+          "text": "Tài liệu sản phẩm đã được phê duyệt",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ / điều kiện lợi thế",
+      "items": [
+        {
+          "text": "Bằng trung cấp, cao đẳng hoặc đại học dược",
+          "url": ""
+        },
+        {
+          "text": "Thẻ người giới thiệu thuốc theo quy định",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo thực hành tốt phân phối thuốc",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo cảnh giác dược cơ bản",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành dược",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng trình bày khoa học",
+          "url": ""
+        },
+        {
+          "text": "Hiểu kênh nhà thuốc và bệnh viện",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng phân tích dữ liệu bán hàng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Soạn báo cáo bán hàng cơ bản",
+      "Cao",
+      "AI có thể hỗ trợ tóm tắt hoạt động, tạo báo cáo, phân loại phản hồi khách hàng và gợi ý kế hoạch chăm sóc."
+    ],
+    [
+      "Phân tích dữ liệu doanh số",
+      "Trung bình – cao",
+      "AI có thể phát hiện xu hướng tăng giảm, nhóm khách hàng tiềm năng và bất thường trong doanh số hoặc tồn kho."
+    ],
+    [
+      "Tạo nội dung đào tạo sản phẩm cơ bản",
+      "Trung bình",
+      "AI có thể hỗ trợ soạn dàn ý, câu hỏi luyện tập và bản tóm tắt sản phẩm, nhưng nội dung dược phải được chuyên môn và pháp chế kiểm tra."
+    ],
+    [
+      "Xây dựng quan hệ và thuyết phục khách hàng",
+      "Thấp",
+      "Niềm tin, đạo đức nghề nghiệp, giao tiếp trực tiếp và hiểu bối cảnh khách hàng vẫn là năng lực khó thay thế."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng công cụ quản lý khách hàng, báo cáo số và phân tích doanh số thay vì chỉ đi tuyến theo kinh nghiệm.",
+      "Nâng cấp kiến thức sản phẩm, bệnh học cơ bản, cảnh giác dược và quy định thông tin thuốc.",
+      "Biết dùng AI để chuẩn bị kế hoạch ghé thăm, tóm tắt phản hồi, luyện trình bày sản phẩm nhưng không tự ý tạo thông tin thuốc ngoài tài liệu được phép.",
+      "Phát triển kỹ năng bán hàng có đạo đức, xây dựng quan hệ dài hạn và xử lý phản đối dựa trên dữ liệu.",
+      "Rèn tiếng Anh chuyên ngành để đọc tài liệu sản phẩm, nghiên cứu, hướng dẫn sử dụng và làm việc trong doanh nghiệp dược quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "Kênh nhà thuốc chuỗi tiếp tục chuyên nghiệp hóa",
+      "Các chuỗi nhà thuốc, hệ thống phân phối và nền tảng số khiến trình dược viên OTC phải làm việc có dữ liệu, quy trình và chỉ tiêu rõ ràng hơn."
+    ],
+    [
+      "Kênh bệnh viện siết chặt tuân thủ",
+      "Trình dược viên ETC cần hiểu rõ quy định về người giới thiệu thuốc, tài liệu được phép sử dụng, nội quy cơ sở khám chữa bệnh và đạo đức nghề nghiệp."
+    ],
+    [
+      "Năng lực dữ liệu quyết định thu nhập",
+      "Người biết phân tích địa bàn, doanh số, tồn kho, độ phủ, tần suất ghé thăm và hiệu quả khách hàng sẽ có lợi thế hơn người chỉ dựa vào quan hệ cá nhân."
+    ],
+    [
+      "Sản phẩm chăm sóc sức khỏe cạnh tranh mạnh",
+      "Dược phẩm, thực phẩm bảo vệ sức khỏe, thiết bị y tế cơ bản và sản phẩm chăm sóc cá nhân tạo nhiều cơ hội nhưng cũng làm áp lực cạnh tranh tăng."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Dược sĩ",
+      "url": "/nghe-nghiep/duoc-si",
+      "desc": "Phù hợp người muốn quay về chuyên môn dược, làm tại nhà thuốc, bệnh viện, sản xuất, kiểm nghiệm, dược lâm sàng hoặc quản lý chuyên môn."
+    },
+    {
+      "title": "Bán hàng doanh nghiệp (B2B Sales)",
+      "url": "/nghe-nghiep/ban-hang-doanh-nghiep-b2b",
+      "desc": "Phù hợp người mạnh về bán hàng doanh nghiệp, quản lý khách hàng, đàm phán, phát triển thị trường và chăm sóc khách hàng lớn."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Thị trường lớn nhất phía Nam sau sắp xếp hành chính, tập trung bệnh viện, phòng khám, chuỗi nhà thuốc, doanh nghiệp dược, nhà phân phối và nhu cầu chăm sóc sức khỏe cao."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Trung tâm y tế, bệnh viện, trường đào tạo y dược, công ty dược, cơ quan quản lý và thị trường ETC lớn ở miền Bắc."
+    ],
+    [
+      "TP. Cần Thơ mới",
+      "Cao",
+      "Trung tâm y tế và phân phối của khu vực Tây Nam Bộ, phù hợp trình dược viên OTC, ETC và quản lý địa bàn vùng đồng bằng sông Cửu Long."
+    ],
+    [
+      "TP. Đà Nẵng mới",
+      "Cao",
+      "Cửa ngõ y tế, du lịch, dịch vụ và phân phối miền Trung, có nhu cầu ở bệnh viện, phòng khám, nhà thuốc và sản phẩm chăm sóc sức khỏe."
+    ],
+    [
+      "TP. Hải Phòng mới",
+      "Cao",
+      "Thị trường đô thị, công nghiệp, cảng biển và dịch vụ phía Bắc, phù hợp phát triển kênh nhà thuốc, bệnh viện và phân phối vùng duyên hải."
+    ],
+    [
+      "Đồng Nai mới",
+      "Trung bình – cao",
+      "Khu vực công nghiệp, dân cư đông và nhu cầu chăm sóc sức khỏe tăng, phù hợp phát triển kênh OTC, phòng khám và nhà thuốc."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực lớn nhất đến từ doanh số, chỉ tiêu độ phủ, tần suất ghé thăm, mở khách hàng mới và cạnh tranh từ nhiều nhãn hàng.",
+        "Kênh ETC có áp lực tuân thủ cao, cần làm việc chuyên nghiệp với cơ sở y tế và không được cung cấp thông tin ngoài phạm vi được phép.",
+        "Kênh OTC thường áp lực về đơn hàng, tồn kho, trưng bày, chính sách bán hàng, công nợ và duy trì quan hệ với nhà thuốc."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Công việc có thể linh hoạt hơn văn phòng nhưng thường phải di chuyển nhiều trong ngày.",
+        "Giai đoạn chạy chỉ tiêu cuối tháng, cuối quý hoặc ra mắt sản phẩm mới có thể phải làm ngoài giờ.",
+        "Khi lên quản lý vùng hoặc giám đốc kinh doanh, tần suất công tác, họp và trách nhiệm doanh số tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Di chuyển nhiều dễ gây mệt mỏi, rối loạn giờ ăn, căng thẳng và nguy cơ tai nạn giao thông nếu không quản lý lịch trình tốt.",
+        "Áp lực doanh số kéo dài có thể ảnh hưởng tinh thần và giấc ngủ.",
+        "Cần duy trì sức khỏe, hình ảnh chuyên nghiệp, quản lý năng lượng và giữ kỷ luật cá nhân."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Trình dược viên không bền nếu chỉ dựa vào quan hệ hoặc khuyến mại; muốn đi xa phải có chuyên môn, dữ liệu và tuân thủ.",
+        "Người giỏi sản phẩm nhưng yếu bán hàng sẽ khó đạt chỉ tiêu; người giỏi bán hàng nhưng thiếu đạo đức nghề nghiệp dễ gặp rủi ro lớn.",
+        "Thu nhập có thể tốt nhưng biến động theo chính sách thưởng, địa bàn, sản phẩm, mùa vụ và sức cạnh tranh của công ty."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học kịch bản bán hàng mà không hiểu hoạt chất, chỉ định, an toàn và điểm khác biệt sản phẩm.",
+    "Cung cấp thông tin thuốc ngoài tài liệu được phê duyệt hoặc nói quá công dụng sản phẩm.",
+    "Chạy theo doanh số ngắn hạn mà bỏ qua tuân thủ, đạo đức nghề nghiệp và quan hệ dài hạn.",
+    "Không ghi chép dữ liệu khách hàng, lịch ghé thăm, tồn kho, phản hồi và hoạt động đối thủ.",
+    "Không phân biệt rõ cách làm việc giữa kênh ETC, OTC và sản phẩm chăm sóc sức khỏe.",
+    "Không học kỹ năng phân tích doanh số, quản lý địa bàn và công cụ quản lý khách hàng."
+  ],
+  "faq": [
+    [
+      "Trình dược viên có bắt buộc học dược không?",
+      "Không phải mọi vị trí đều tuyệt đối bắt buộc, nhưng nền tảng dược là lợi thế rất lớn, đặc biệt với thuốc kê đơn, kênh bệnh viện và sản phẩm cần giải thích chuyên môn. Một số vị trí OTC hoặc sản phẩm chăm sóc sức khỏe có thể tuyển người trái ngành nếu có kỹ năng bán hàng và được đào tạo sản phẩm."
+    ],
+    [
+      "Trình dược viên ETC và OTC khác nhau thế nào?",
+      "ETC thường làm với bệnh viện, phòng khám, bác sĩ, dược sĩ và môi trường chuyên môn cao hơn. OTC làm nhiều với nhà thuốc, chuỗi nhà thuốc, đại lý và kênh bán lẻ, áp lực mạnh về đơn hàng, độ phủ, trưng bày và tồn kho."
+    ],
+    [
+      "Nghề trình dược viên có dễ xin việc không?",
+      "Có nhu cầu tuyển dụng khá ổn định vì thị trường dược, nhà thuốc, phòng khám và sản phẩm chăm sóc sức khỏe phát triển. Tuy nhiên, vị trí tốt yêu cầu kiến thức sản phẩm, kỹ năng bán hàng, đạo đức nghề nghiệp, khả năng đi tuyến và chịu áp lực doanh số."
+    ],
+    [
+      "Mất bao lâu để lên quản lý vùng?",
+      "Thông thường cần khoảng 5–8 năm nếu có kết quả doanh số tốt, biết quản lý đội nhóm, hiểu địa bàn, phân tích dữ liệu, kiểm soát tuân thủ và có năng lực huấn luyện trưởng nhóm."
+    ],
+    [
+      "AI có thay thế trình dược viên không?",
+      "AI sẽ hỗ trợ mạnh báo cáo, phân tích khách hàng, lập kế hoạch tuyến và đào tạo nội bộ. Nhưng việc xây dựng niềm tin, giao tiếp chuyên môn, xử lý phản đối, hiểu bối cảnh khách hàng và quản lý quan hệ vẫn cần con người."
+    ],
+    [
+      "Nghề này có rủi ro pháp lý không?",
+      "Có nếu người làm cung cấp thông tin sai, dùng lợi ích vật chất để tác động đến kê đơn hoặc mua bán thuốc, không tuân thủ nội quy cơ sở y tế hoặc không báo cáo vấn đề an toàn thuốc theo quy định nội bộ. Vì vậy tuân thủ là năng lực sống còn."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Dược Hà Nội",
+      "strength": "Mạnh về đào tạo dược, phù hợp người muốn theo trình dược viên ETC, chuyên viên sản phẩm dược, dược sĩ hoặc quản lý ngành dược.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược TP.HCM",
+      "strength": "Có nền tảng mạnh về y dược, phù hợp với các hướng dược lâm sàng, trình dược viên, sản phẩm dược và chăm sóc sức khỏe.",
+      "url": ""
+    },
+    {
+      "name": "Khoa Y – Đại học Quốc gia TP.HCM",
+      "strength": "Phù hợp người muốn học nền tảng y dược trong môi trường liên ngành, có lợi thế khi phát triển sang sản phẩm, nghiên cứu hoặc kinh doanh y tế.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược Cần Thơ",
+      "strength": "Phù hợp người muốn làm việc trong thị trường dược và chăm sóc sức khỏe khu vực Tây Nam Bộ.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược Huế",
+      "strength": "Có nền tảng y dược lâu đời, phù hợp người muốn phát triển trong thị trường miền Trung và các hệ thống y tế – dược.",
+      "url": ""
+    },
+    {
+      "name": "Cao đẳng Y Dược Sài Gòn",
+      "strength": "Phù hợp người muốn bắt đầu từ dược sĩ cao đẳng, nhà thuốc, OTC hoặc trình dược viên cơ bản.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Trình dược viên là nghề có cơ hội việc làm ổn định, thu nhập có thể tốt và lộ trình thăng tiến rõ trong ngành dược – chăm sóc sức khỏe. Tuy nhiên, đây không phải nghề chỉ cần nói chuyện giỏi hay chạy doanh số. Người muốn đi xa cần có kiến thức dược, kỹ năng bán hàng có đạo đức, quản lý địa bàn, phân tích dữ liệu, tuân thủ pháp lý và năng lực lãnh đạo đội nhóm. Trong bối cảnh thị trường dược chuyên nghiệp hóa và số hóa mạnh hơn, trình dược viên biết kết hợp chuyên môn, dữ liệu, công nghệ và quan hệ khách hàng dài hạn sẽ có lợi thế rõ rệt."
+}

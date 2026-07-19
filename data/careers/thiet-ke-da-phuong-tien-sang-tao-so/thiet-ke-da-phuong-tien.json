@@ -1,0 +1,673 @@
+{
+  "context": {
+    "field": "Thiết kế – Đa phương tiện – Sáng tạo số",
+    "fieldUrl": "/linh-vuc/thiet-ke-da-phuong-tien-sang-tao-so",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Thiết kế đa phương tiện",
+  "lead": "Thiết kế đa phương tiện là nghề kết hợp hình ảnh, chữ, chuyển động, âm thanh, tương tác và công nghệ để tạo nội dung truyền thông số cho thương hiệu, sản phẩm, nền tảng học tập, mạng xã hội, website, ứng dụng và chiến dịch quảng cáo. Nghề này phù hợp với người có gu thẩm mỹ, tư duy kể chuyện bằng hình ảnh, khả năng học công cụ mới và thích làm việc trong môi trường sáng tạo số. Để đi xa, người làm thiết kế đa phương tiện cần vượt khỏi việc làm đẹp từng ấn phẩm, phát triển năng lực xây dựng ý tưởng, thiết kế hệ thống hình ảnh, hiểu người dùng, phối hợp sản xuất nội dung và ứng dụng AI một cách có kiểm soát.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "8/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực cạnh tranh"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích sáng tạo hình ảnh",
+        "ci-good"
+      ],
+      [
+        "Có gu thẩm mỹ",
+        "ci-good"
+      ],
+      [
+        "Học công cụ nhanh",
+        "ci-good"
+      ],
+      [
+        "Dễ bị áp lực sửa nhiều vòng",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ghét thay đổi xu hướng",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Tư duy hình ảnh",
+        "Rất cao"
+      ],
+      [
+        "Sáng tạo",
+        "Rất cao"
+      ],
+      [
+        "Logic bố cục",
+        "Cao"
+      ],
+      [
+        "Giao tiếp với khách hàng/đội nhóm",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Có khả năng biến thông điệp trừu tượng thành hình ảnh, chuyển động hoặc trải nghiệm dễ hiểu.",
+      "Biết cân bằng giữa thẩm mỹ cá nhân, mục tiêu thương hiệu và hiệu quả truyền thông.",
+      "Không ngại nhận phản hồi, chỉnh sửa nhiều vòng và bảo vệ ý tưởng bằng lập luận rõ ràng.",
+      "Liên tục cập nhật xu hướng thiết kế, video ngắn, giao diện số, công cụ AI và hành vi người dùng."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Thiết kế đa phương tiện"
+    ],
+    [
+      "Tên quốc tế",
+      "Multimedia Design / Multimedia Designer"
+    ],
+    [
+      "Lĩnh vực",
+      "Thiết kế – đa phương tiện – sáng tạo số"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sáng tạo, hình ảnh, chuyển động, truyền thông số"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–38"
+    ],
+    [
+      "Môi trường",
+      "Công ty truyền thông, agency, phòng marketing, studio, công ty công nghệ, giáo dục số, thương mại điện tử"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/xu hướng",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Marketing, nội dung, quay dựng, lập trình giao diện, quản lý thương hiệu, sản xuất video, khách hàng, nhà in, studio, đội sản phẩm số"
+    ]
+  ],
+  "path": [
+    {
+      "key": "multimedia-designer",
+      "title": "Nhà thiết kế đa phương tiện",
+      "income": "9–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, thường thực hiện ấn phẩm truyền thông số, banner, hình ảnh mạng xã hội, video ngắn, trình chiếu, nội dung tương tác hoặc bộ nhận diện cơ bản.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học bố cục, màu sắc, chữ, hình ảnh, quy trình nhận brief và hoàn thiện sản phẩm đúng hạn thay vì chỉ chạy theo hiệu ứng đẹp.",
+      "tasks": [
+        "Thiết kế ấn phẩm truyền thông số",
+        "Chỉnh sửa hình ảnh, video ngắn và chuyển động đơn giản",
+        "Dàn trang nội dung cho mạng xã hội, website hoặc bài trình chiếu",
+        "Phối hợp với nội dung, marketing và quay dựng để hoàn thiện sản phẩm"
+      ],
+      "skills": [
+        "Bố cục thị giác",
+        "Màu sắc và chữ",
+        "Photoshop / Illustrator",
+        "Cảm nhận thương hiệu cơ bản"
+      ],
+      "next": [
+        "Xây dựng hồ sơ năng lực cá nhân có dự án thật",
+        "Nắm chắc nguyên lý bố cục, phân cấp thị giác và màu sắc",
+        "Làm được nhiều định dạng: ảnh tĩnh, video ngắn, trình chiếu, nội dung mạng xã hội",
+        "Học quy trình nhận yêu cầu, phản hồi, sửa file và bàn giao đúng chuẩn"
+      ],
+      "fdi": {
+        "salary": "14–25 triệu/tháng",
+        "english": "Đọc hiểu yêu cầu thiết kế, phản hồi chỉnh sửa và tài liệu thương hiệu bằng tiếng Anh là lợi thế.",
+        "skills": "Sử dụng tốt bộ công cụ Adobe, Figma hoặc Canva chuyên nghiệp; biết quản lý file, phiên bản và quy chuẩn thương hiệu.",
+        "discipline": "Yêu cầu đúng hạn, thống nhất hệ thống thiết kế, lưu trữ file rõ ràng và tuân thủ quy trình duyệt nội dung."
+      }
+    },
+    {
+      "key": "senior-multimedia-designer",
+      "title": "Nhà thiết kế đa phương tiện cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Thiết kế các sản phẩm truyền thông số phức tạp hơn, chịu trách nhiệm cao hơn về ý tưởng, phong cách hình ảnh, tính nhất quán thương hiệu và chất lượng đầu ra.",
+      "insight": "Đây là bước chuyển từ người làm theo yêu cầu sang người giải quyết bài toán truyền thông bằng thiết kế. Người làm tốt cần biết đặt câu hỏi, đề xuất hướng hình ảnh và hướng dẫn designer junior.",
+      "tasks": [
+        "Xây dựng hướng hình ảnh cho chiến dịch",
+        "Thiết kế bộ ấn phẩm đa định dạng",
+        "Tạo chuyển động, video ngắn hoặc nội dung tương tác ở mức khá",
+        "Rà soát chất lượng thiết kế của thành viên ít kinh nghiệm hơn"
+      ],
+      "skills": [
+        "Tư duy ý tưởng",
+        "Thiết kế hệ thống hình ảnh",
+        "Chuyển động cơ bản",
+        "Phản biện thiết kế"
+      ],
+      "next": [
+        "Biết xây dựng phong cách hình ảnh theo mục tiêu thương hiệu",
+        "Có khả năng trình bày và bảo vệ ý tưởng trước nhóm hoặc khách hàng",
+        "Hiểu số liệu hiệu quả nội dung số ở mức cơ bản",
+        "Rèn kỹ năng hướng dẫn, góp ý và kiểm soát chất lượng thiết kế"
+      ],
+      "fdi": {
+        "salary": "28–55 triệu/tháng",
+        "english": "Cần đọc brief, trình bày ý tưởng và trao đổi chỉnh sửa bằng tiếng Anh ở mức khá.",
+        "skills": "Thiết kế chiến dịch, quản lý hệ thống hình ảnh, After Effects cơ bản, Figma, quy chuẩn thương hiệu và tư duy trải nghiệm người dùng.",
+        "discipline": "Yêu cầu cao về tính nhất quán, quản lý thời gian, kiểm soát chất lượng và phối hợp đa phòng ban."
+      }
+    },
+    {
+      "key": "multimedia-team-leader",
+      "title": "Trưởng nhóm đa phương tiện",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm thiết kế đa phương tiện, phân công công việc, kiểm soát chất lượng, định hướng ý tưởng và phối hợp với marketing, nội dung, sản phẩm hoặc khách hàng.",
+      "insight": "Ở cấp này, năng lực cá nhân chưa đủ. Trưởng nhóm cần biết biến yêu cầu kinh doanh thành kế hoạch sáng tạo, phân bổ nguồn lực và giúp cả nhóm tạo ra sản phẩm đồng nhất.",
+      "tasks": [
+        "Phân công và theo dõi tiến độ thiết kế",
+        "Duyệt ý tưởng, bố cục, phong cách và chất lượng sản phẩm",
+        "Làm việc với marketing, nội dung, sản phẩm và khách hàng",
+        "Xây dựng quy trình lưu trữ, đặt tên file, phản hồi và bàn giao"
+      ],
+      "skills": [
+        "Quản lý nhóm sáng tạo",
+        "Định hướng mỹ thuật",
+        "Lập kế hoạch sản xuất nội dung",
+        "Giao tiếp và phản hồi thiết kế"
+      ],
+      "next": [
+        "Xây dựng quy trình sáng tạo rõ ràng cho nhóm",
+        "Biết quản lý nhiều dự án thiết kế cùng lúc",
+        "Hiểu ngân sách, thời gian sản xuất và ưu tiên kinh doanh",
+        "Phát triển năng lực lãnh đạo, đào tạo và đánh giá nhân sự sáng tạo"
+      ],
+      "fdi": {
+        "salary": "50–85 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, phản hồi thiết kế, trình bày định hướng và phối hợp với nhóm khu vực hoặc khách hàng quốc tế.",
+        "skills": "Quản lý nhóm, định hướng hình ảnh, quy chuẩn thương hiệu, quy trình sản xuất nội dung số, công cụ cộng tác và quản lý tài nguyên thiết kế.",
+        "discipline": "Áp lực cao về tiến độ, chất lượng đồng nhất, giao tiếp đa bên và năng lực dẫn dắt đội ngũ."
+      }
+    },
+    {
+      "key": "multimedia-director",
+      "title": "Giám đốc đa phương tiện",
+      "income": "50–100 triệu/tháng",
+      "desc": "Vai trò quản lý cấp cao, chịu trách nhiệm về chiến lược nội dung hình ảnh, hệ thống sản xuất đa phương tiện, chất lượng sáng tạo và hiệu quả truyền thông trên nhiều kênh.",
+      "insight": "Giám đốc đa phương tiện không chỉ duyệt thiết kế mà phải xây dựng năng lực sản xuất sáng tạo cho tổ chức. Người làm tốt cần hiểu thương hiệu, nền tảng số, ngân sách, công nghệ và quản lý đội ngũ đa kỹ năng.",
+      "tasks": [
+        "Xây dựng chiến lược hình ảnh và nội dung đa phương tiện",
+        "Quản lý đội thiết kế, quay dựng, chuyển động và nội dung số",
+        "Kiểm soát chất lượng sáng tạo trên nhiều kênh",
+        "Làm việc với ban lãnh đạo, marketing, sản phẩm, đối tác và khách hàng lớn"
+      ],
+      "skills": [
+        "Chiến lược sáng tạo số",
+        "Quản trị sản xuất đa phương tiện",
+        "Quản lý ngân sách sáng tạo",
+        "Lãnh đạo đa chuyên môn"
+      ],
+      "next": [
+        "Mở rộng năng lực quản trị thương hiệu và trải nghiệm người dùng",
+        "Biết xây dựng hệ thống sản xuất nội dung quy mô lớn",
+        "Ứng dụng AI, dữ liệu và tự động hóa vào quy trình sáng tạo",
+        "Phát triển năng lực điều hành sáng tạo cấp tổ chức"
+      ],
+      "fdi": {
+        "salary": "80–160 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để trình bày chiến lược, làm việc với lãnh đạo khu vực, đối tác quốc tế và quản lý đội ngũ đa quốc gia.",
+        "skills": "Chiến lược thương hiệu số, quản trị sản xuất nội dung, quản lý tài nguyên sáng tạo, dữ liệu hiệu quả truyền thông và lãnh đạo đội ngũ.",
+        "discipline": "Yêu cầu cao về định hướng dài hạn, chất lượng đầu ra, hiệu quả ngân sách và khả năng kết nối sáng tạo với mục tiêu kinh doanh."
+      }
+    },
+    {
+      "key": "multimedia-creative-director",
+      "title": "Giám đốc sáng tạo đa phương tiện",
+      "income": "80–200+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình, chịu trách nhiệm về tầm nhìn sáng tạo, ý tưởng lớn, ngôn ngữ hình ảnh, trải nghiệm truyền thông và dấu ấn sáng tạo của thương hiệu hoặc tổ chức.",
+      "insight": "Ở cấp giám đốc sáng tạo đa phương tiện, kỹ năng công cụ chỉ là nền tảng. Điều quan trọng hơn là tư duy chiến lược, năng lực kể chuyện, hiểu văn hóa, thị trường, công nghệ và khả năng dẫn dắt đội ngũ tạo ra sản phẩm có ảnh hưởng.",
+      "tasks": [
+        "Xây dựng tầm nhìn sáng tạo cho thương hiệu hoặc chiến dịch lớn",
+        "Dẫn dắt định hướng hình ảnh, chuyển động, âm thanh và trải nghiệm số",
+        "Làm việc với lãnh đạo, khách hàng lớn, đối tác sản xuất và đội ngũ sáng tạo",
+        "Quyết định chuẩn sáng tạo, phong cách và thông điệp cốt lõi"
+      ],
+      "skills": [
+        "Tư duy sáng tạo chiến lược",
+        "Kể chuyện bằng hình ảnh",
+        "Lãnh đạo sáng tạo cấp cao",
+        "Hiểu văn hóa, thương hiệu và công nghệ"
+      ],
+      "next": [
+        "Trở thành giám đốc sáng tạo cấp tập đoàn hoặc agency lớn",
+        "Mở studio sáng tạo hoặc công ty sản xuất nội dung",
+        "Tư vấn chiến lược thương hiệu và sáng tạo số",
+        "Mở rộng sang quản trị thương hiệu, sản phẩm số hoặc truyền thông tích hợp"
+      ],
+      "fdi": {
+        "salary": "150–350+ triệu/tháng tùy quy mô tổ chức và thị trường",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức trình bày, phản biện, đàm phán và dẫn dắt ý tưởng với khách hàng hoặc lãnh đạo quốc tế.",
+        "skills": "Chiến lược sáng tạo, định hướng thương hiệu, sản xuất đa phương tiện, trải nghiệm số, quản trị đội ngũ sáng tạo và ứng dụng công nghệ mới.",
+        "discipline": "Áp lực rất cao về dấu ấn sáng tạo, hiệu quả kinh doanh, uy tín thương hiệu và năng lực dẫn dắt nhiều nhóm chuyên môn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nha-thiet-ke-multimedia",
+      "title": "Nhà thiết kế đa phương tiện",
+      "short": "Thiết kế hình ảnh, chuyển động, video ngắn và nội dung số cho thương hiệu, chiến dịch hoặc sản phẩm.",
+      "subtitle": "Vị trí nền tảng, phù hợp người muốn làm sáng tạo đa định dạng.",
+      "role": "Chuyển yêu cầu truyền thông thành sản phẩm hình ảnh, video, chuyển động hoặc nội dung số có tính thẩm mỹ và đúng mục tiêu.",
+      "responsibilities": [
+        "Đảm bảo sản phẩm thiết kế đúng nhận diện, đúng thông điệp và đúng định dạng kênh.",
+        "Phối hợp với nội dung, marketing, quay dựng hoặc sản phẩm để hoàn thiện đầu ra.",
+        "Quản lý file thiết kế, phiên bản chỉnh sửa và tài nguyên hình ảnh."
+      ],
+      "tasks": [
+        "Thiết kế banner, poster số, hình ảnh mạng xã hội và nội dung quảng cáo.",
+        "Chỉnh sửa ảnh, cắt ghép hình, tạo bố cục và xử lý chữ.",
+        "Dựng video ngắn hoặc tạo chuyển động đơn giản.",
+        "Xuất file theo đúng kích thước, định dạng và yêu cầu nền tảng."
+      ],
+      "skills": [
+        "Bố cục",
+        "Màu sắc",
+        "Chữ trong thiết kế",
+        "Sử dụng công cụ thiết kế"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành thiết kế đồ họa, truyền thông đa phương tiện, mỹ thuật ứng dụng, công nghệ truyền thông hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có hồ sơ năng lực tốt, tư duy thẩm mỹ và kỹ năng công cụ vững."
+      ],
+      "day": [
+        "Sáng nhận yêu cầu, đọc nội dung, kiểm tra kích thước và mục tiêu thiết kế.",
+        "Trong ngày lên bố cục, xử lý hình ảnh, chỉnh sửa theo phản hồi và phối hợp với các bộ phận.",
+        "Cuối ngày xuất file, lưu phiên bản và cập nhật trạng thái công việc."
+      ],
+      "next": "Muốn lên cấp cao cần có hồ sơ năng lực đa dạng, biết tư duy ý tưởng, thiết kế theo hệ thống và hiểu hiệu quả truyền thông."
+    },
+    {
+      "key": "thiet-ke-tuong-tac",
+      "title": "Thiết kế tương tác",
+      "short": "Thiết kế trải nghiệm tương tác cho website, ứng dụng, bài trình chiếu, nội dung học tập, sự kiện số hoặc chiến dịch truyền thông.",
+      "subtitle": "Phù hợp người thích kết hợp thẩm mỹ, hành vi người dùng và công nghệ.",
+      "role": "Tạo ra các giao diện hoặc nội dung có yếu tố tương tác, giúp người xem dễ hiểu, dễ thao tác và có trải nghiệm tốt hơn.",
+      "responsibilities": [
+        "Đảm bảo sản phẩm tương tác dễ dùng, rõ luồng và phù hợp mục tiêu truyền thông.",
+        "Phối hợp với lập trình, nội dung, sản phẩm hoặc marketing.",
+        "Kiểm tra bố cục, trạng thái tương tác và khả năng hiển thị trên nhiều thiết bị."
+      ],
+      "tasks": [
+        "Thiết kế giao diện tương tác cho website, trang đích hoặc ứng dụng đơn giản.",
+        "Làm nguyên mẫu tương tác bằng Figma hoặc công cụ tương đương.",
+        "Thiết kế bài trình chiếu, tài liệu học tập số hoặc trải nghiệm sự kiện.",
+        "Kiểm tra luồng người dùng, nút bấm, chuyển cảnh và phản hồi thị giác."
+      ],
+      "skills": [
+        "Tư duy trải nghiệm người dùng",
+        "Figma",
+        "Bố cục giao diện",
+        "Tư duy luồng tương tác"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành thiết kế, truyền thông đa phương tiện, công nghệ thông tin ứng dụng, mỹ thuật số hoặc ngành liên quan.",
+        "Có thể chuyển từ thiết kế đồ họa, giao diện người dùng hoặc nội dung số nếu bổ sung tư duy tương tác."
+      ],
+      "day": [
+        "Sáng đọc yêu cầu, xác định người dùng, mục tiêu và luồng tương tác.",
+        "Trong ngày thiết kế khung giao diện, trạng thái tương tác và nguyên mẫu.",
+        "Chiều kiểm tra với nội dung, lập trình hoặc quản lý dự án để chỉnh sửa."
+      ],
+      "next": "Có thể phát triển sang thiết kế trải nghiệm người dùng, thiết kế sản phẩm số, trưởng nhóm đa phương tiện hoặc thiết kế tương tác cấp cao."
+    },
+    {
+      "key": "thiet-ke-truyen-thong-so",
+      "title": "Thiết kế truyền thông số",
+      "short": "Thiết kế hình ảnh và nội dung thị giác cho chiến dịch quảng cáo, mạng xã hội, thương mại điện tử và nền tảng số.",
+      "subtitle": "Vai trò gần với marketing, đòi hỏi tốc độ, tính linh hoạt và hiểu hành vi người xem.",
+      "role": "Tạo ấn phẩm truyền thông số giúp thương hiệu thu hút chú ý, truyền tải thông điệp và hỗ trợ mục tiêu marketing.",
+      "responsibilities": [
+        "Đảm bảo thiết kế phù hợp nhận diện thương hiệu và mục tiêu chiến dịch.",
+        "Tối ưu định dạng cho từng nền tảng số.",
+        "Phối hợp với nội dung, quảng cáo, thương mại điện tử và quản lý thương hiệu."
+      ],
+      "tasks": [
+        "Thiết kế hình ảnh mạng xã hội, banner quảng cáo và nội dung bán hàng.",
+        "Biến nội dung chữ thành bố cục dễ đọc, dễ nhớ và dễ chia sẻ.",
+        "Tạo biến thể thiết kế cho nhiều kích thước và kênh khác nhau.",
+        "Theo dõi phản hồi hiệu quả để điều chỉnh phong cách thiết kế."
+      ],
+      "skills": [
+        "Thiết kế mạng xã hội",
+        "Hiểu thương hiệu",
+        "Tốc độ xử lý thiết kế",
+        "Tư duy truyền thông"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học thiết kế, truyền thông, marketing, mỹ thuật ứng dụng hoặc ngành liên quan.",
+        "Hồ sơ năng lực thực tế và khả năng bắt xu hướng thường quan trọng hơn bằng cấp."
+      ],
+      "day": [
+        "Sáng nhận lịch nội dung, thông điệp, định dạng và ưu tiên chiến dịch.",
+        "Trong ngày thiết kế, chỉnh sửa, xuất file và tạo nhiều phiên bản cho các kênh.",
+        "Cuối ngày cập nhật file, phản hồi và chuẩn bị tài nguyên cho nội dung tiếp theo."
+      ],
+      "next": "Có thể phát triển lên thiết kế đa phương tiện cấp cao, trưởng nhóm sáng tạo, thiết kế thương hiệu số hoặc chuyển ngang sang motion graphic."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Bố cục thị giác",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Màu sắc và chữ trong thiết kế",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế truyền thông số",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Chuyển động và video ngắn",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    },
+    {
+      "name": "Tư duy ý tưởng và kể chuyện hình ảnh",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Photoshop",
+          "url": ""
+        },
+        {
+          "text": "Illustrator",
+          "url": ""
+        },
+        {
+          "text": "After Effects",
+          "url": ""
+        },
+        {
+          "text": "Premiere Pro",
+          "url": ""
+        },
+        {
+          "text": "Figma",
+          "url": ""
+        },
+        {
+          "text": "Canva",
+          "url": ""
+        },
+        {
+          "text": "Blender",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ thiết kế đồ họa hoặc truyền thông đa phương tiện",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ Adobe",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ thiết kế trải nghiệm người dùng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ dựng phim hoặc thiết kế chuyển động",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Hồ sơ năng lực cá nhân",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh chuyên ngành thiết kế",
+          "url": ""
+        },
+        {
+          "text": "Tư duy thương hiệu",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng AI trong quy trình sáng tạo",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo ý tưởng hình ảnh ban đầu",
+      "Cao",
+      "AI có thể gợi ý phong cách, bố cục, hình minh họa và nhiều phương án nhanh, nhưng vẫn cần con người chọn lọc theo thương hiệu và mục tiêu truyền thông."
+    ],
+    [
+      "Chỉnh sửa ảnh, tách nền, mở rộng khung hình",
+      "Cao",
+      "Các công cụ AI đã hỗ trợ mạnh những thao tác kỹ thuật lặp lại, giúp giảm thời gian sản xuất."
+    ],
+    [
+      "Thiết kế ấn phẩm mẫu cho mạng xã hội",
+      "Trung bình – cao",
+      "AI và công cụ mẫu có thể tạo bản nháp nhanh, nhưng thiết kế tốt vẫn cần gu thẩm mỹ, hiểu thương hiệu và xử lý chi tiết."
+    ],
+    [
+      "Xây dựng ý tưởng lớn và định hướng sáng tạo",
+      "Thấp – trung bình",
+      "AI hỗ trợ tham khảo và mở rộng ý tưởng, nhưng quyết định sáng tạo, câu chuyện thương hiệu và cảm xúc văn hóa vẫn cần con người dẫn dắt."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để nghiên cứu hình ảnh, tạo bản nháp, mở rộng ý tưởng và tăng tốc sản xuất thay vì chỉ làm thủ công.",
+      "Tập trung vào năng lực khó thay thế: gu thẩm mỹ, ý tưởng, kể chuyện, tư duy thương hiệu và hiểu người xem.",
+      "Xây dựng hồ sơ năng lực có dự án thật, thể hiện quá trình tư duy chứ không chỉ hình ảnh cuối cùng.",
+      "Nâng cấp kỹ năng video ngắn, chuyển động, tương tác và thiết kế cho nhiều nền tảng số.",
+      "Biết phản biện thiết kế, giải thích lựa chọn và làm việc với marketing, sản phẩm, khách hàng."
+    ]
+  },
+  "forecast": [
+    [
+      "Thiết kế mẫu và thao tác kỹ thuật sẽ bị tự động hóa nhiều hơn",
+      "Các công việc chỉ dựa vào chỉnh sửa ảnh, thay chữ, đổi kích thước hoặc làm theo mẫu sẽ chịu áp lực lớn từ AI và thư viện mẫu."
+    ],
+    [
+      "Nhu cầu nội dung số tiếp tục cao",
+      "Doanh nghiệp vẫn cần hình ảnh, video ngắn, trang đích, nội dung mạng xã hội, bài trình chiếu, tài liệu số và trải nghiệm tương tác để cạnh tranh trên môi trường số."
+    ],
+    [
+      "Nhà thiết kế đa kỹ năng có lợi thế rõ rệt",
+      "Người kết hợp thiết kế, chuyển động, video, tương tác, thương hiệu và AI sẽ có cơ hội tốt hơn người chỉ làm một loại ấn phẩm cố định."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Thiết kế đồ họa",
+      "url": "/nghe-nghiep/thiet-ke-do-hoa",
+      "desc": "Gần với thiết kế đa phương tiện ở nền tảng bố cục, màu sắc, chữ, nhận diện thương hiệu và ấn phẩm truyền thông."
+    },
+    {
+      "title": "Motion Graphic",
+      "url": "/nghe-nghiep/motion-graphic",
+      "desc": "Phù hợp người muốn đi sâu vào thiết kế chuyển động, video quảng cáo, intro, hiệu ứng chữ và nội dung động."
+    },
+    {
+      "title": "Quay dựng video",
+      "url": "/nghe-nghiep/quay-dung-video",
+      "desc": "Phù hợp người thích sản xuất hình ảnh thực tế, dựng video, kể chuyện bằng khung hình và âm thanh."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Sau sắp xếp đơn vị hành chính, TP.HCM mở rộng là thị trường lớn cho agency, thương mại điện tử, công nghệ, giáo dục số, bất động sản, bán lẻ, giải trí, truyền thông và sản xuất nội dung."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều doanh nghiệp, cơ quan, trường đào tạo, công ty công nghệ, truyền thông, thương mại điện tử, tổ chức giáo dục và thương hiệu lớn."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Có tiềm năng ở du lịch, dịch vụ, giáo dục, công nghệ, truyền thông địa phương, thương hiệu vùng và sản xuất nội dung số."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Nhu cầu tăng từ thương mại, logistics, công nghiệp, giáo dục, dịch vụ, truyền thông doanh nghiệp và thương hiệu địa phương."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Là trung tâm vùng Tây Nam Bộ sau sắp xếp, có nhu cầu thiết kế truyền thông số cho giáo dục, bán lẻ, dịch vụ, du lịch, nông nghiệp và thương mại địa phương."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ deadline gấp, sửa nhiều vòng, yêu cầu thay đổi liên tục và kỳ vọng thẩm mỹ khác nhau giữa các bên.",
+        "Dự án chiến dịch, sự kiện, ra mắt sản phẩm hoặc mùa bán hàng có thể phải làm ngoài giờ.",
+        "Người làm nghề dễ mệt mỏi nếu không biết quản lý thời gian, phản hồi và phạm vi chỉnh sửa."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Làm trong doanh nghiệp ổn định thường cân bằng hơn làm agency hoặc freelancer nhận nhiều dự án cùng lúc.",
+        "Giai đoạn cao điểm truyền thông, ra mắt chiến dịch hoặc sản xuất video có thể phải xử lý việc buổi tối/cuối tuần.",
+        "Khi lên quản lý, thời gian làm công cụ giảm nhưng áp lực duyệt chất lượng, họp và chịu trách nhiệm tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau cổ, đau vai gáy và căng thẳng tinh thần.",
+        "Áp lực sáng tạo liên tục có thể gây bí ý tưởng hoặc kiệt sức sáng tạo.",
+        "Cần chủ động nghỉ mắt, vận động, quản lý giấc ngủ và xây dựng thư viện tham khảo lành mạnh."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Gu thẩm mỹ tốt chưa đủ; người làm nghề cần hiểu mục tiêu kinh doanh và hành vi người xem.",
+        "Thiết kế đẹp nhưng không đúng thông điệp, sai định dạng hoặc không hiệu quả trên nền tảng số vẫn có thể bị đánh giá thấp.",
+        "Người biết trình bày, bảo vệ ý tưởng và phối hợp tốt thường tiến nhanh hơn người chỉ giỏi công cụ."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học công cụ mà không học bố cục, màu sắc, chữ và tư duy hình ảnh.",
+    "Lạm dụng hiệu ứng, hình mẫu hoặc AI khiến sản phẩm thiếu bản sắc thương hiệu.",
+    "Không xây dựng hồ sơ năng lực cá nhân có dự án thật và quy trình tư duy rõ ràng.",
+    "Không quản lý file, phiên bản, kích thước và định dạng bàn giao cẩn thận.",
+    "Không cập nhật xu hướng video ngắn, thiết kế tương tác, nền tảng số và hành vi người dùng."
+  ],
+  "faq": [
+    [
+      "Multimedia Design nên gọi tiếng Việt là gì?",
+      "Có thể gọi là thiết kế đa phương tiện. Tên quốc tế Multimedia Design vẫn nên giữ trong phần tên quốc tế hoặc khi cần tương thích với tuyển dụng, chương trình đào tạo và thuật ngữ ngành."
+    ],
+    [
+      "Nghề thiết kế đa phương tiện có dễ xin việc không?",
+      "Có cơ hội tốt nếu có hồ sơ năng lực rõ ràng, biết nhiều định dạng nội dung số và sử dụng công cụ tốt. Tuy nhiên, cạnh tranh cao vì nhiều người học thiết kế, công cụ AI và mẫu có sẵn làm giảm lợi thế của người chỉ làm thao tác cơ bản."
+    ],
+    [
+      "Người trái ngành có học thiết kế đa phương tiện được không?",
+      "Có thể. Người trái ngành nên bắt đầu từ bố cục, màu sắc, chữ, Photoshop hoặc Illustrator, sau đó học thêm video ngắn, Figma, chuyển động cơ bản và xây dựng hồ sơ năng lực bằng dự án thực tế."
+    ],
+    [
+      "AI có làm nghề thiết kế đa phương tiện mất việc không?",
+      "AI sẽ thay thế nhiều thao tác kỹ thuật và bản nháp đơn giản. Nhưng người có gu thẩm mỹ, hiểu thương hiệu, biết kể chuyện, biết dùng AI và giải quyết bài toán truyền thông vẫn có giá trị cao."
+    ],
+    [
+      "Nên chọn thiết kế đa phương tiện hay thiết kế đồ họa?",
+      "Thiết kế đồ họa tập trung nhiều vào hình ảnh tĩnh, nhận diện và ấn phẩm. Thiết kế đa phương tiện rộng hơn, bao gồm hình ảnh, chuyển động, video, tương tác và nội dung số. Người muốn linh hoạt nhiều định dạng nên chọn thiết kế đa phương tiện."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học FPT",
+      "strength": "Có các chương trình liên quan đến thiết kế mỹ thuật số, truyền thông đa phương tiện, công nghệ và môi trường thực hành dự án.",
+      "url": ""
+    },
+    {
+      "name": "Đại học RMIT Việt Nam",
+      "strength": "Mạnh về truyền thông, thiết kế, sáng tạo số, tư duy quốc tế và môi trường học bằng tiếng Anh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Mỹ thuật Công nghiệp",
+      "strength": "Có nền tảng tốt về mỹ thuật ứng dụng, thiết kế đồ họa, bố cục, màu sắc và tư duy tạo hình.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kiến trúc TP.HCM",
+      "strength": "Phù hợp người muốn học nền tảng thiết kế, mỹ thuật ứng dụng, đồ họa, không gian và tư duy thị giác.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Công nghệ Bưu chính Viễn thông",
+      "strength": "Có các hướng học liên quan đến truyền thông đa phương tiện, công nghệ truyền thông và sản phẩm số.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Thiết kế đa phương tiện là nghề giàu cơ hội trong kỷ nguyên sáng tạo số, phù hợp với người có gu thẩm mỹ, tư duy hình ảnh, khả năng học nhanh và thích làm việc với nhiều định dạng nội dung. Tuy nhiên, đây cũng là nghề chịu cạnh tranh mạnh và bị AI ảnh hưởng rõ rệt ở các phần việc kỹ thuật lặp lại. Muốn đi xa, người làm nghề cần phát triển từ kỹ năng công cụ sang tư duy ý tưởng, kể chuyện bằng hình ảnh, thương hiệu, chuyển động, tương tác, quản lý sáng tạo và khả năng ứng dụng AI một cách có chọn lọc."
+}

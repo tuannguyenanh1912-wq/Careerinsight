@@ -1,0 +1,665 @@
+{
+  "context": {
+    "field": "Bất động sản – Quản lý tài sản",
+    "fieldUrl": "/linh-vuc/bat-dong-san-quan-ly-tai-san",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Đầu tư & phát triển dự án bất động sản",
+  "lead": "Đầu tư & phát triển dự án bất động sản là nghề phù hợp với người có tư duy phân tích, hiểu pháp lý, tài chính, quy hoạch, thị trường và khả năng phối hợp nhiều bên. Đây là nhóm nghề tham gia từ giai đoạn tìm kiếm quỹ đất, đánh giá cơ hội đầu tư, pháp lý dự án, nghiên cứu thị trường, lập phương án phát triển đến hỗ trợ triển khai dự án. Để đi xa, người làm nghề cần vượt khỏi vai trò xử lý hồ sơ đơn lẻ, phát triển năng lực tổng hợp về pháp lý, tài chính dự án, quy hoạch, đàm phán, quản trị rủi ro và chiến lược phát triển bất động sản.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích phân tích dự án",
+        "ci-good"
+      ],
+      [
+        "Hiểu pháp lý và tài chính",
+        "ci-good"
+      ],
+      [
+        "Tư duy chiến lược",
+        "ci-good"
+      ],
+      [
+        "Chu kỳ thị trường biến động",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại hồ sơ pháp lý phức tạp",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic tài chính",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Tư duy pháp lý",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu quy trình pháp lý dự án bất động sản, đất đai, quy hoạch, đầu tư và xây dựng.",
+      "Biết phân tích hiệu quả dự án, dòng tiền, chi phí đất, chi phí phát triển và khả năng bán hàng.",
+      "Có khả năng phối hợp với cơ quan nhà nước, tư vấn, pháp chế, tài chính, thiết kế, xây dựng và kinh doanh.",
+      "Nhạy với thị trường, biết đánh giá vị trí, sản phẩm, rủi ro pháp lý và thời điểm đầu tư."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Đầu tư & phát triển dự án bất động sản"
+    ],
+    [
+      "Tên quốc tế",
+      "Real Estate Investment & Project Development"
+    ],
+    [
+      "Lĩnh vực",
+      "Bất động sản – quản lý tài sản"
+    ],
+    [
+      "Nhóm tính chất",
+      "Đầu tư, pháp lý, tài chính, quy hoạch, phát triển dự án"
+    ],
+    [
+      "Thời gian ổn định",
+      "4–7 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "28–45"
+    ],
+    [
+      "Môi trường",
+      "Chủ đầu tư, công ty phát triển bất động sản, quỹ đầu tư, tư vấn dự án"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Cơ quan quản lý nhà nước, tư vấn pháp lý, tư vấn quy hoạch, ngân hàng, quỹ đầu tư, môi giới quỹ đất, nhà thầu, đơn vị thiết kế, đơn vị nghiên cứu thị trường"
+    ]
+  ],
+  "path": [
+    {
+      "key": "project-development-executive",
+      "title": "Chuyên viên phát triển dự án",
+      "income": "15–25 triệu/tháng",
+      "desc": "Cấp khởi đầu trong mảng phát triển dự án, hỗ trợ tìm kiếm thông tin quỹ đất, nghiên cứu pháp lý, tổng hợp dữ liệu thị trường và chuẩn bị hồ sơ dự án.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần hiểu quy trình hình thành một dự án bất động sản từ đất đai, quy hoạch, pháp lý đầu tư, thiết kế, tài chính đến khả năng kinh doanh.",
+      "tasks": [
+        "Thu thập thông tin quỹ đất và dự án tiềm năng",
+        "Hỗ trợ kiểm tra pháp lý sơ bộ",
+        "Tổng hợp dữ liệu thị trường và quy hoạch",
+        "Chuẩn bị hồ sơ, báo cáo và tài liệu dự án"
+      ],
+      "skills": [
+        "Nghiên cứu thị trường",
+        "Đọc hồ sơ pháp lý",
+        "Excel",
+        "Tổng hợp báo cáo"
+      ],
+      "next": [
+        "Hiểu quy trình pháp lý dự án bất động sản cơ bản",
+        "Biết đọc bản đồ quy hoạch, thông tin đất đai và hồ sơ dự án",
+        "Rèn kỹ năng phân tích vị trí, sản phẩm và thị trường",
+        "Làm quen với mô hình tài chính dự án đơn giản"
+      ],
+      "fdi": {
+        "salary": "25–40 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu dự án, báo cáo thị trường, email và thuật ngữ đầu tư bất động sản bằng tiếng Anh.",
+        "skills": "Nghiên cứu thị trường, phân tích tài chính cơ bản, pháp lý dự án, Excel tốt, trình bày báo cáo rõ ràng.",
+        "discipline": "Yêu cầu cao về tính chính xác của dữ liệu, lưu trữ hồ sơ và quy trình phê duyệt nội bộ."
+      }
+    },
+    {
+      "key": "senior-project-development-executive",
+      "title": "Chuyên viên cao cấp",
+      "income": "25–45 triệu/tháng",
+      "desc": "Phụ trách sâu hơn các đầu việc về pháp lý, đầu tư, phân tích dự án, làm việc với tư vấn và phối hợp nhiều phòng ban trong quá trình phát triển dự án.",
+      "insight": "Đây là giai đoạn chuyển từ hỗ trợ sang tự chủ đầu việc. Người làm tốt cần biết đánh giá rủi ro pháp lý, hiệu quả đầu tư và tính khả thi triển khai của dự án.",
+      "tasks": [
+        "Phân tích tính khả thi của dự án",
+        "Theo dõi tiến độ pháp lý và hồ sơ đầu tư",
+        "Làm việc với tư vấn quy hoạch, pháp lý, tài chính",
+        "Chuẩn bị báo cáo đề xuất đầu tư hoặc phát triển dự án"
+      ],
+      "skills": [
+        "Phân tích dự án",
+        "Pháp lý bất động sản",
+        "Tài chính dự án",
+        "Làm việc đa phòng ban"
+      ],
+      "next": [
+        "Hiểu sâu hơn về đất đai, quy hoạch, đầu tư, xây dựng và kinh doanh bất động sản",
+        "Biết xây dựng bảng phân tích hiệu quả dự án",
+        "Có khả năng nhận diện rủi ro pháp lý và rủi ro thị trường",
+        "Rèn kỹ năng điều phối nhóm nhỏ và quản lý tiến độ hồ sơ"
+      ],
+      "fdi": {
+        "salary": "40–70 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để đọc báo cáo, chuẩn bị tài liệu và trao đổi với đối tác hoặc nhà đầu tư nước ngoài.",
+        "skills": "Phân tích tài chính dự án, pháp lý đầu tư, nghiên cứu thị trường, quản lý hồ sơ và báo cáo đầu tư.",
+        "discipline": "Yêu cầu minh bạch dữ liệu, lập luận chặt chẽ và khả năng giải trình rủi ro."
+      }
+    },
+    {
+      "key": "project-development-team-leader",
+      "title": "Trưởng nhóm phát triển dự án",
+      "income": "40–70 triệu/tháng",
+      "desc": "Quản lý nhóm phát triển dự án, điều phối các đầu việc pháp lý, đầu tư, quy hoạch, nghiên cứu thị trường và chuẩn bị phương án phát triển.",
+      "insight": "Trưởng nhóm phát triển dự án cần chuyển từ xử lý hồ sơ sang quản lý tiến độ, rủi ro và chất lượng đề xuất đầu tư. Đây là bước quan trọng để lên cấp trưởng phòng.",
+      "tasks": [
+        "Phân công và kiểm soát công việc của nhóm",
+        "Rà soát pháp lý, quy hoạch và hiệu quả đầu tư",
+        "Làm việc với tư vấn, cơ quan liên quan và các phòng ban nội bộ",
+        "Báo cáo tiến độ, rủi ro và phương án phát triển dự án"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Điều phối dự án",
+        "Phân tích rủi ro",
+        "Trình bày phương án đầu tư"
+      ],
+      "next": [
+        "Có khả năng quản lý nhiều dự án hoặc nhiều quỹ đất cùng lúc",
+        "Hiểu chiến lược sản phẩm, giá bán, chi phí và dòng tiền",
+        "Biết làm việc với lãnh đạo cấp cao và đối tác bên ngoài",
+        "Rèn kỹ năng đàm phán, quản trị rủi ro và ra quyết định"
+      ],
+      "fdi": {
+        "salary": "70–110 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày báo cáo và trao đổi với nhà đầu tư hoặc tư vấn quốc tế.",
+        "skills": "Quản lý phát triển dự án, phân tích đầu tư, quản trị rủi ro pháp lý, điều phối đa bên.",
+        "discipline": "Áp lực cao về tiến độ hồ sơ, chất lượng phân tích và trách nhiệm đề xuất đầu tư."
+      }
+    },
+    {
+      "key": "project-development-manager",
+      "title": "Trưởng phòng phát triển dự án",
+      "income": "60–120 triệu/tháng",
+      "desc": "Chịu trách nhiệm quản lý phòng phát triển dự án, từ tìm kiếm cơ hội đầu tư, kiểm tra pháp lý, phân tích hiệu quả đến điều phối phát triển dự án.",
+      "insight": "Ở cấp trưởng phòng, người làm nghề cần nhìn dự án như một bài toán tổng hợp giữa pháp lý, tài chính, quy hoạch, sản phẩm, thị trường và năng lực triển khai.",
+      "tasks": [
+        "Xây dựng kế hoạch phát triển dự án",
+        "Quản lý danh mục quỹ đất và cơ hội đầu tư",
+        "Kiểm soát pháp lý, tài chính, quy hoạch và tiến độ dự án",
+        "Tham mưu chiến lược phát triển dự án cho ban lãnh đạo"
+      ],
+      "skills": [
+        "Quản lý phòng ban",
+        "Chiến lược phát triển dự án",
+        "Tài chính bất động sản",
+        "Đàm phán và quản trị rủi ro"
+      ],
+      "next": [
+        "Có năng lực xây dựng danh mục dự án dài hạn",
+        "Hiểu sâu chiến lược đầu tư và phát triển sản phẩm",
+        "Làm việc hiệu quả với cơ quan quản lý, nhà đầu tư, ngân hàng và tư vấn",
+        "Phát triển tư duy điều hành cấp cao"
+      ],
+      "fdi": {
+        "salary": "100–180 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với nhà đầu tư, quỹ, tư vấn quốc tế và lãnh đạo tập đoàn.",
+        "skills": "Chiến lược đầu tư, quản lý danh mục dự án, phân tích tài chính, pháp lý dự án, đàm phán.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm lớn về rủi ro pháp lý, hiệu quả đầu tư và tiến độ phát triển."
+      }
+    },
+    {
+      "key": "project-development-director",
+      "title": "Giám đốc phát triển dự án",
+      "income": "120–300+ triệu/tháng",
+      "desc": "Cấp cao trong mảng đầu tư và phát triển dự án, chịu trách nhiệm chiến lược phát triển quỹ đất, danh mục dự án, hiệu quả đầu tư, pháp lý trọng yếu và quan hệ đối tác.",
+      "insight": "Ở cấp giám đốc, năng lực chuyên môn chỉ là nền tảng. Điều quan trọng hơn là khả năng ra quyết định đầu tư, quản trị rủi ro lớn, xây dựng quan hệ chiến lược và tạo giá trị dài hạn cho doanh nghiệp.",
+      "tasks": [
+        "Xây dựng chiến lược phát triển quỹ đất và danh mục dự án",
+        "Thẩm định cơ hội đầu tư và đề xuất quyết định lớn",
+        "Làm việc với lãnh đạo, đối tác, nhà đầu tư, ngân hàng và cơ quan liên quan",
+        "Quản trị rủi ro pháp lý, tài chính, thị trường và triển khai dự án"
+      ],
+      "skills": [
+        "Chiến lược đầu tư bất động sản",
+        "Lãnh đạo cấp cao",
+        "Quản trị danh mục dự án",
+        "Đàm phán chiến lược"
+      ],
+      "next": [
+        "Giám đốc đầu tư",
+        "Giám đốc phát triển kinh doanh bất động sản",
+        "Tổng giám đốc công ty phát triển dự án",
+        "Tham gia đầu tư hoặc tư vấn phát triển dự án cấp cao"
+      ],
+      "fdi": {
+        "salary": "200–500+ triệu/tháng tùy quy mô doanh nghiệp và dự án",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành, làm việc với quỹ đầu tư, đối tác quốc tế, tư vấn và ngân hàng.",
+        "skills": "Chiến lược đầu tư, quản trị vốn, quản trị rủi ro, phát triển quỹ đất, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, tốc độ ra quyết định, khả năng chịu trách nhiệm và quản trị rủi ro lớn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-phat-trien-du-an",
+      "title": "Chuyên viên phát triển dự án",
+      "short": "Theo dõi, tổng hợp và điều phối các đầu việc liên quan đến phát triển dự án bất động sản.",
+      "subtitle": "Vị trí nền tảng để hiểu toàn bộ vòng đời dự án.",
+      "role": "Hỗ trợ quá trình tìm kiếm, phân tích, chuẩn bị hồ sơ, theo dõi pháp lý và điều phối phát triển dự án.",
+      "responsibilities": [
+        "Đảm bảo thông tin dự án được tổng hợp rõ ràng và cập nhật.",
+        "Theo dõi tiến độ các đầu việc pháp lý, quy hoạch, thiết kế và đầu tư.",
+        "Phối hợp với các phòng ban và đơn vị tư vấn để chuẩn bị hồ sơ dự án."
+      ],
+      "tasks": [
+        "Thu thập thông tin quỹ đất, quy hoạch và thị trường.",
+        "Chuẩn bị báo cáo phân tích sơ bộ dự án.",
+        "Theo dõi hồ sơ và tiến độ làm việc với tư vấn.",
+        "Hỗ trợ điều phối các phòng ban liên quan."
+      ],
+      "skills": [
+        "Tổng hợp thông tin",
+        "Nghiên cứu thị trường",
+        "Đọc quy hoạch",
+        "Quản lý hồ sơ"
+      ],
+      "degree": [
+        "Đại học bất động sản, kinh tế, tài chính, luật, xây dựng, quy hoạch, kiến trúc hoặc quản lý dự án.",
+        "Ưu tiên người có hiểu biết về pháp lý đất đai, quy hoạch và tài chính dự án."
+      ],
+      "day": [
+        "Sáng rà soát tiến độ hồ sơ, thông tin quy hoạch và các đầu việc đang mở.",
+        "Trong ngày làm việc với tư vấn, phòng pháp lý, tài chính, thiết kế hoặc kinh doanh.",
+        "Cuối ngày cập nhật báo cáo, việc tồn và rủi ro cần xử lý."
+      ],
+      "next": "Muốn phát triển cần học sâu pháp lý dự án, tài chính dự án, quy hoạch, thị trường và kỹ năng điều phối."
+    },
+    {
+      "key": "chuyen-vien-phap-ly-du-an",
+      "title": "Chuyên viên pháp lý dự án",
+      "short": "Theo dõi hồ sơ pháp lý, thủ tục đất đai, quy hoạch, đầu tư, xây dựng và các bước phê duyệt dự án.",
+      "subtitle": "Vai trò rất quan trọng trong việc giảm rủi ro và bảo vệ tính khả thi của dự án.",
+      "role": "Phụ trách hoặc hỗ trợ xử lý các hồ sơ pháp lý cần thiết để dự án được chấp thuận, triển khai và kinh doanh đúng quy định.",
+      "responsibilities": [
+        "Đảm bảo hồ sơ pháp lý dự án được theo dõi đầy đủ và đúng tiến độ.",
+        "Cảnh báo rủi ro pháp lý liên quan đến đất đai, quy hoạch, đầu tư và xây dựng.",
+        "Phối hợp với cơ quan quản lý, tư vấn pháp lý và các phòng ban nội bộ."
+      ],
+      "tasks": [
+        "Rà soát hồ sơ đất đai và pháp lý dự án.",
+        "Theo dõi thủ tục quy hoạch, đầu tư, xây dựng và kinh doanh bất động sản.",
+        "Chuẩn bị công văn, hồ sơ, tài liệu và báo cáo pháp lý.",
+        "Cập nhật quy định pháp luật ảnh hưởng đến dự án."
+      ],
+      "skills": [
+        "Pháp luật đất đai",
+        "Pháp lý dự án",
+        "Quản lý hồ sơ",
+        "Làm việc với cơ quan nhà nước"
+      ],
+      "degree": [
+        "Đại học luật, bất động sản, quản lý đất đai, quy hoạch, xây dựng hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm xử lý hồ sơ pháp lý dự án bất động sản."
+      ],
+      "day": [
+        "Sáng kiểm tra tình trạng hồ sơ, công văn và các mốc pháp lý cần xử lý.",
+        "Trong ngày làm việc với tư vấn, cơ quan liên quan và các phòng ban nội bộ.",
+        "Cuối ngày cập nhật tiến độ pháp lý, hồ sơ thiếu và rủi ro phát sinh."
+      ],
+      "next": "Có thể phát triển thành chuyên viên cao cấp, trưởng nhóm pháp lý dự án hoặc chuyển ngang sang pháp chế doanh nghiệp."
+    },
+    {
+      "key": "chuyen-vien-dau-tu-du-an",
+      "title": "Chuyên viên đầu tư dự án",
+      "short": "Phân tích cơ hội đầu tư, hiệu quả tài chính, thị trường, pháp lý và rủi ro của dự án bất động sản.",
+      "subtitle": "Phù hợp người mạnh về phân tích, tài chính, thị trường và tư duy đầu tư.",
+      "role": "Đánh giá cơ hội đầu tư bất động sản, lập báo cáo phân tích hiệu quả, rủi ro và đề xuất phương án đầu tư.",
+      "responsibilities": [
+        "Đảm bảo cơ hội đầu tư được phân tích đầy đủ về pháp lý, tài chính, thị trường và tính khả thi.",
+        "Hỗ trợ lãnh đạo ra quyết định đầu tư.",
+        "Theo dõi biến động thị trường, chi phí, giá bán và khả năng triển khai dự án."
+      ],
+      "tasks": [
+        "Phân tích vị trí, thị trường và sản phẩm.",
+        "Lập mô hình tài chính dự án.",
+        "Tính toán doanh thu, chi phí, lợi nhuận và dòng tiền.",
+        "Chuẩn bị báo cáo đề xuất đầu tư."
+      ],
+      "skills": [
+        "Phân tích tài chính",
+        "Nghiên cứu thị trường",
+        "Excel nâng cao",
+        "Tư duy đầu tư"
+      ],
+      "degree": [
+        "Đại học tài chính, kinh tế, bất động sản, xây dựng, quản trị kinh doanh hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm phân tích dự án, tài chính doanh nghiệp hoặc thẩm định giá."
+      ],
+      "day": [
+        "Sáng cập nhật dữ liệu thị trường, pháp lý và chi phí đầu vào.",
+        "Trong ngày phân tích mô hình tài chính, so sánh kịch bản và làm việc với các phòng ban liên quan.",
+        "Cuối ngày hoàn thiện báo cáo đầu tư, giả định tài chính và khuyến nghị."
+      ],
+      "next": "Có thể phát triển lên chuyên viên cao cấp, trưởng nhóm phát triển dự án, tài chính doanh nghiệp hoặc đầu tư bất động sản."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Pháp lý dự án bất động sản",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích tài chính dự án",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Nghiên cứu thị trường bất động sản",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Đọc quy hoạch và hồ sơ đất đai",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Đàm phán và điều phối đa bên",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "PowerPoint",
+          "url": ""
+        },
+        {
+          "text": "Bản đồ quy hoạch",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống thông tin đất đai",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý dự án",
+          "url": ""
+        },
+        {
+          "text": "Công cụ nghiên cứu thị trường",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ môi giới bất động sản",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ định giá bất động sản",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý dự án",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ đấu thầu",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh bất động sản",
+          "url": ""
+        },
+        {
+          "text": "Tài chính doanh nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Luật đất đai và luật kinh doanh bất động sản",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tổng hợp dữ liệu thị trường",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ thu thập, tóm tắt và so sánh dữ liệu thị trường, nhưng vẫn cần người kiểm tra nguồn và bối cảnh địa phương."
+    ],
+    [
+      "Lập báo cáo phân tích sơ bộ",
+      "Trung bình",
+      "AI có thể hỗ trợ tạo khung báo cáo, bảng so sánh và kịch bản phân tích, nhưng giả định đầu tư vẫn cần chuyên gia kiểm tra."
+    ],
+    [
+      "Phân tích tài chính dự án",
+      "Trung bình",
+      "AI và bảng tính có thể hỗ trợ mô phỏng kịch bản, nhưng quyết định đầu tư cần hiểu pháp lý, thị trường, chi phí và rủi ro."
+    ],
+    [
+      "Đàm phán, pháp lý và ra quyết định đầu tư",
+      "Thấp",
+      "Các quyết định về quỹ đất, pháp lý, đối tác, giá mua và chiến lược phát triển vẫn cần con người chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học phân tích dữ liệu thị trường, mô hình tài chính và công cụ tự động hóa báo cáo.",
+      "Không chỉ tổng hợp hồ sơ mà phải hiểu bản chất pháp lý, quy hoạch, đầu tư và tài chính dự án.",
+      "Biết kiểm tra độ tin cậy của dữ liệu do AI hoặc công cụ số tạo ra.",
+      "Phát triển năng lực đàm phán, quản trị rủi ro và làm việc với cơ quan, đối tác, nhà đầu tư.",
+      "Nâng cấp tiếng Anh chuyên ngành để làm việc với quỹ đầu tư, tư vấn và đối tác quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "Pháp lý và quy hoạch ngày càng quyết định giá trị dự án",
+      "Dự án có pháp lý rõ, quy hoạch phù hợp và tiến độ phê duyệt tốt sẽ có lợi thế lớn hơn trong thị trường bất động sản."
+    ],
+    [
+      "Người chỉ làm hồ sơ hành chính sẽ giảm lợi thế",
+      "Các công việc tổng hợp văn bản, tạo báo cáo và thu thập dữ liệu có thể được hỗ trợ bởi công nghệ, nhưng phân tích rủi ro và ra quyết định vẫn cần chuyên môn."
+    ],
+    [
+      "Tư duy tài chính và đầu tư ngày càng quan trọng",
+      "Người hiểu dòng tiền, chi phí vốn, giá đất, biên lợi nhuận, thời điểm thị trường và chiến lược sản phẩm sẽ có cơ hội thăng tiến tốt hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Tài chính doanh nghiệp",
+      "url": "/nghe-nghiep/tai-chinh-doanh-nghiep",
+      "desc": "Phù hợp người mạnh về phân tích tài chính, dòng tiền, hiệu quả đầu tư và cấu trúc vốn."
+    },
+    {
+      "title": "Pháp chế doanh nghiệp",
+      "url": "/nghe-nghiep/phap-che-doanh-nghiep",
+      "desc": "Phù hợp người mạnh về pháp lý dự án, hợp đồng, đất đai, đầu tư và kiểm soát rủi ro pháp lý."
+    },
+    {
+      "title": "Thẩm định giá",
+      "url": "/nghe-nghiep/tham-dinh-gia",
+      "desc": "Phù hợp người có nền tảng về giá trị tài sản, thị trường, pháp lý, dòng tiền và phân tích bất động sản."
+    },
+    {
+      "title": "Quy hoạch đô thị",
+      "url": "/nghe-nghiep/quy-hoach-do-thi",
+      "desc": "Phù hợp người quan tâm đến không gian đô thị, quy hoạch sử dụng đất, hạ tầng và định hướng phát triển khu vực."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhu cầu lớn từ dự án nhà ở, khu đô thị, thương mại dịch vụ, hạ tầng, tái phát triển quỹ đất và bất động sản công nghiệp."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều chủ đầu tư, cơ quan quản lý, dự án đô thị, văn phòng, nhà ở và phát triển vùng ven."
+    ],
+    [
+      "Bình Dương mới",
+      "Cao",
+      "Mạnh về bất động sản công nghiệp, đô thị vệ tinh, logistics, nhà ở chuyên gia và hạ tầng kết nối."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Có nhiều cơ hội từ hạ tầng, sân bay, khu công nghiệp, đô thị mới và phát triển quỹ đất dài hạn."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có nhu cầu trong mảng đô thị, du lịch, nghỉ dưỡng, thương mại dịch vụ và tái cấu trúc dự án."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao vì dự án bất động sản liên quan đến vốn lớn, pháp lý phức tạp và nhiều bên liên quan.",
+        "Một sai sót trong đánh giá pháp lý, quy hoạch hoặc hiệu quả tài chính có thể gây thiệt hại lớn.",
+        "Công việc thường bị ảnh hưởng bởi chính sách, thị trường, tiến độ phê duyệt và khả năng huy động vốn."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Giai đoạn khảo sát, đàm phán, làm hồ sơ hoặc chuẩn bị báo cáo đầu tư có thể bận đột xuất.",
+        "So với nghề bán hàng bất động sản, công việc ổn định giờ hành chính hơn nhưng áp lực trí óc và trách nhiệm cao.",
+        "Khi lên cấp quản lý, thời gian chủ động hơn nhưng phải xử lý nhiều quyết định lớn và quan hệ bên ngoài."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Áp lực pháp lý, tài chính và tiến độ có thể gây căng thẳng kéo dài.",
+        "Làm việc nhiều với hồ sơ, bảng tính và báo cáo dễ gây mỏi mắt, đau cổ vai gáy.",
+        "Di chuyển khảo sát dự án, họp với đối tác hoặc cơ quan liên quan có thể làm lịch làm việc thiếu ổn định."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Đây không phải nghề chỉ đi xem đất hay làm hồ sơ; người giỏi phải hiểu cả pháp lý, tài chính, thị trường và chiến lược.",
+        "Dự án bất động sản có thể mất nhiều năm nên người làm nghề cần kiên nhẫn và chịu được độ trễ kết quả.",
+        "Quan hệ tốt giúp công việc thuận lợi hơn, nhưng năng lực phân tích và kiểm soát rủi ro mới quyết định khả năng đi xa."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ nhìn vị trí đẹp mà bỏ qua pháp lý, quy hoạch và khả năng triển khai.",
+    "Không hiểu mô hình tài chính dự án và dòng tiền phát triển bất động sản.",
+    "Không cập nhật luật đất đai, luật kinh doanh bất động sản, quy hoạch và chính sách đầu tư.",
+    "Đánh giá thị trường theo cảm tính thay vì dữ liệu và kịch bản.",
+    "Thiếu kỹ năng phối hợp với pháp chế, tài chính, thiết kế, xây dựng, kinh doanh và cơ quan liên quan."
+  ],
+  "faq": [
+    [
+      "Nghề phát triển dự án bất động sản có dễ xin việc không?",
+      "Không quá dễ cho người mới hoàn toàn, vì nghề đòi hỏi hiểu biết tổng hợp về pháp lý, tài chính, quy hoạch và thị trường. Tuy nhiên, người có nền tảng luật, tài chính, xây dựng, quy hoạch hoặc bất động sản có nhiều cơ hội phát triển."
+    ],
+    [
+      "Nghề này khác môi giới bất động sản như thế nào?",
+      "Môi giới tập trung vào bán hoặc kết nối giao dịch. Phát triển dự án tập trung vào tạo ra dự án: tìm quỹ đất, kiểm tra pháp lý, phân tích đầu tư, làm quy hoạch, hồ sơ và phương án phát triển."
+    ],
+    [
+      "Người mới nên học gì để theo nghề này?",
+      "Nên học pháp lý đất đai, quy hoạch, tài chính dự án, nghiên cứu thị trường, Excel, đọc bản đồ quy hoạch, quy trình đầu tư xây dựng và kỹ năng làm báo cáo đầu tư."
+    ],
+    [
+      "Mất bao lâu để lên trưởng phòng phát triển dự án?",
+      "Thông thường cần khoảng 7–10 năm, tùy quy mô doanh nghiệp, số dự án đã tham gia và năng lực xử lý pháp lý, đầu tư, điều phối và quản lý rủi ro."
+    ],
+    [
+      "AI có thay thế nghề phát triển dự án bất động sản không?",
+      "AI có thể hỗ trợ thu thập dữ liệu, lập báo cáo, phân tích sơ bộ và mô phỏng tài chính. Tuy nhiên, việc đánh giá pháp lý, đàm phán, ra quyết định đầu tư và quản trị rủi ro dự án vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Phù hợp với nền tảng kinh tế, đầu tư, tài chính, bất động sản và quản trị kinh doanh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về tài chính, kinh tế, đầu tư, bất động sản và phân tích thị trường.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Luật TP.HCM",
+      "strength": "Phù hợp người muốn theo pháp lý dự án, đất đai, đầu tư và pháp chế bất động sản.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kiến trúc TP.HCM",
+      "strength": "Có nền tảng tốt về quy hoạch, kiến trúc, đô thị, xây dựng và phát triển dự án.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Đầu tư & phát triển dự án bất động sản là nghề có tiềm năng thu nhập cao nhưng đòi hỏi năng lực tổng hợp và khả năng chịu áp lực lớn. Người thành công không chỉ hiểu thị trường mà còn phải hiểu pháp lý, quy hoạch, tài chính, sản phẩm, tiến độ và rủi ro triển khai. Đây là con đường phù hợp với người muốn tham gia vào phần lõi tạo giá trị của ngành bất động sản, từ quỹ đất ban đầu đến dự án có thể triển khai và kinh doanh."
+}

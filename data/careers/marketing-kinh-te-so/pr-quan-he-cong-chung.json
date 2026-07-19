@@ -1,0 +1,695 @@
+{
+  "context": {
+    "field": "Marketing – Kinh tế số",
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "PR – Quan hệ công chúng",
+  "lead": "PR – Quan hệ công chúng phù hợp với người giao tiếp tốt, nhạy cảm với dư luận, viết chắc, biết xây dựng quan hệ và xử lý thông tin trong môi trường nhiều áp lực. Đây là nghề giữ vai trò bảo vệ uy tín, hình ảnh và niềm tin của tổ chức trước báo chí, khách hàng, cộng đồng, đối tác, nhân viên và các bên liên quan. Để đi xa, người làm PR cần vượt khỏi việc gửi thông cáo báo chí hoặc tổ chức họp báo, phát triển năng lực chiến lược truyền thông, quản trị danh tiếng, xử lý khủng hoảng, hiểu dữ liệu truyền thông và phối hợp chặt với thương hiệu, nội dung, pháp chế, nhân sự và lãnh đạo.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Giao tiếp tốt",
+        "ci-good"
+      ],
+      [
+        "Viết chắc",
+        "ci-good"
+      ],
+      [
+        "Nhạy cảm với dư luận",
+        "ci-good"
+      ],
+      [
+        "Áp lực khủng hoảng cao",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại va chạm",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Tư duy ngôn ngữ",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Tư duy chiến lược",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Viết rõ, đúng sắc thái, biết chọn thông điệp phù hợp với từng nhóm công chúng.",
+      "Giữ bình tĩnh khi xảy ra khủng hoảng, tin đồn, phản ứng tiêu cực hoặc áp lực từ báo chí và mạng xã hội.",
+      "Xây dựng được quan hệ tin cậy với báo chí, đối tác, nội bộ và các bên liên quan.",
+      "Hiểu thương hiệu, pháp lý truyền thông, dữ liệu dư luận và tác động kinh doanh của mỗi thông điệp."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "PR – Quan hệ công chúng"
+    ],
+    [
+      "Tên quốc tế",
+      "Public Relations"
+    ],
+    [
+      "Lĩnh vực",
+      "Marketing – truyền thông – kinh tế số"
+    ],
+    [
+      "Nhóm tính chất",
+      "Truyền thông, danh tiếng, quan hệ báo chí, xử lý khủng hoảng"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–42"
+    ],
+    [
+      "Môi trường",
+      "Doanh nghiệp, tập đoàn, công ty truyền thông, cơ quan báo chí, tổ chức xã hội, công ty công nghệ, thương mại điện tử"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – rất cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Báo chí, người ảnh hưởng, cộng đồng ngành, lãnh đạo doanh nghiệp, pháp chế, nhân sự, chăm sóc khách hàng, marketing, đối tác truyền thông, cơ quan quản lý liên quan"
+    ]
+  ],
+  "path": [
+    {
+      "key": "pr-specialist",
+      "title": "Chuyên viên PR",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề PR, thường phụ trách viết thông cáo báo chí, bài PR, quản lý danh sách báo chí, theo dõi truyền thông và hỗ trợ các hoạt động truyền thông đối ngoại.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên viết tốt, hiểu quy trình làm việc với báo chí, biết theo dõi dư luận và nắm cách một thông điệp có thể ảnh hưởng đến hình ảnh tổ chức.",
+      "tasks": [
+        "Viết thông cáo báo chí, bài PR, nội dung giới thiệu doanh nghiệp hoặc sản phẩm",
+        "Theo dõi tin tức, mạng xã hội và phản hồi của công chúng",
+        "Hỗ trợ tổ chức họp báo, sự kiện truyền thông và hoạt động quan hệ báo chí",
+        "Cập nhật danh sách báo chí, đối tác truyền thông và báo cáo kết quả truyền thông"
+      ],
+      "skills": [
+        "Viết tiếng Việt tốt",
+        "Hiểu cơ bản về báo chí và truyền thông",
+        "Theo dõi dư luận",
+        "Giao tiếp chuyên nghiệp"
+      ],
+      "next": [
+        "Viết được thông cáo báo chí và bài PR có cấu trúc rõ",
+        "Hiểu cách nhà báo, biên tập viên và kênh truyền thông lựa chọn thông tin",
+        "Biết lập báo cáo truyền thông cơ bản",
+        "Rèn kỹ năng phản hồi email, gọi điện và phối hợp nội bộ"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Cần đọc hiểu email, thông cáo báo chí, tài liệu thương hiệu và thuật ngữ truyền thông bằng tiếng Anh; viết tiếng Anh là lợi thế.",
+        "skills": "Viết nội dung truyền thông, theo dõi truyền thông, tổ chức sự kiện, quản lý danh sách báo chí và báo cáo truyền thông.",
+        "discipline": "Yêu cầu đúng quy trình phê duyệt, bảo mật thông tin, thống nhất thông điệp và báo cáo rõ ràng."
+      }
+    },
+    {
+      "key": "senior-pr-specialist",
+      "title": "Chuyên viên PR cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách các chiến dịch truyền thông, quan hệ báo chí, truyền thông đối ngoại, nội dung PR quan trọng và tham gia xử lý các tình huống nhạy cảm.",
+      "insight": "Đây là bước chuyển từ người thực thi sang người biết lên kế hoạch, đánh giá rủi ro và bảo vệ thông điệp. Chuyên viên cấp cao cần hiểu thương hiệu, ngành, báo chí và dư luận mạng xã hội.",
+      "tasks": [
+        "Lập kế hoạch truyền thông cho chiến dịch hoặc sự kiện",
+        "Xây dựng thông điệp chính và tài liệu hỏi đáp truyền thông",
+        "Làm việc trực tiếp với báo chí, đối tác truyền thông và người ảnh hưởng",
+        "Theo dõi rủi ro dư luận và đề xuất phương án phản hồi"
+      ],
+      "skills": [
+        "Lập kế hoạch truyền thông",
+        "Quan hệ báo chí",
+        "Quản trị thông điệp",
+        "Phân tích rủi ro truyền thông"
+      ],
+      "next": [
+        "Có khả năng tự quản lý một chiến dịch PR nhỏ hoặc vừa",
+        "Biết đánh giá rủi ro trước khi phát hành thông tin",
+        "Hiểu truyền thông đối ngoại, truyền thông nội bộ và chăm sóc danh tiếng thương hiệu",
+        "Rèn kỹ năng hướng dẫn nhân sự mới và phối hợp nhiều phòng ban"
+      ],
+      "fdi": {
+        "salary": "28–55 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để viết, đọc duyệt tài liệu, trao đổi với khu vực hoặc tập đoàn mẹ.",
+        "skills": "Kế hoạch truyền thông, quan hệ báo chí, theo dõi danh tiếng, xử lý vấn đề truyền thông, báo cáo hiệu quả.",
+        "discipline": "Yêu cầu chuẩn hóa quy trình phát ngôn, phê duyệt nội dung, quản lý rủi ro và bảo mật dữ liệu."
+      }
+    },
+    {
+      "key": "pr-team-leader",
+      "title": "Trưởng nhóm PR",
+      "income": "30–50 triệu/tháng",
+      "desc": "Quản lý nhóm PR, phân công công việc, kiểm soát chất lượng nội dung, điều phối chiến dịch truyền thông và hỗ trợ xử lý khủng hoảng.",
+      "insight": "Trưởng nhóm PR cần chuyển từ làm tốt cá nhân sang quản lý chất lượng đầu ra của cả nhóm. Đây là giai đoạn phải biết ưu tiên, kiểm soát rủi ro và giữ nhịp phối hợp giữa lãnh đạo, marketing, pháp chế và báo chí.",
+      "tasks": [
+        "Quản lý kế hoạch truyền thông theo tháng, quý hoặc chiến dịch",
+        "Duyệt nội dung PR, thông cáo báo chí, kịch bản trả lời và tài liệu truyền thông",
+        "Điều phối nhóm PR, nội dung, sự kiện và đối tác truyền thông",
+        "Theo dõi rủi ro truyền thông và báo cáo cho quản lý cấp cao"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Biên tập và duyệt thông điệp",
+        "Điều phối chiến dịch",
+        "Xử lý vấn đề truyền thông"
+      ],
+      "next": [
+        "Biết xây dựng quy trình truyền thông và ma trận phê duyệt nội dung",
+        "Có năng lực huấn luyện người phát ngôn hoặc lãnh đạo khi tiếp xúc báo chí",
+        "Hiểu đo lường hiệu quả truyền thông và sức khỏe thương hiệu",
+        "Rèn kỹ năng quản trị khủng hoảng và làm việc với lãnh đạo cấp cao"
+      ],
+      "fdi": {
+        "salary": "45–80 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày kế hoạch, viết báo cáo và xử lý tài liệu truyền thông của tập đoàn.",
+        "skills": "Quản lý chiến dịch, truyền thông doanh nghiệp, quản trị danh tiếng, xử lý khủng hoảng, phân tích dữ liệu truyền thông.",
+        "discipline": "Áp lực cao về tính nhất quán thông điệp, tốc độ phản hồi, kiểm soát rủi ro và chuẩn mực phát ngôn."
+      }
+    },
+    {
+      "key": "communications-manager",
+      "title": "Trưởng phòng truyền thông",
+      "income": "45–90 triệu/tháng",
+      "desc": "Quản lý toàn bộ hoạt động truyền thông của doanh nghiệp hoặc tổ chức, bao gồm PR, truyền thông đối ngoại, truyền thông nội bộ, xử lý khủng hoảng, quản trị danh tiếng và phối hợp thương hiệu.",
+      "insight": "Ở cấp trưởng phòng, PR không còn là hoạt động đơn lẻ mà là một phần của chiến lược danh tiếng. Người làm tốt cần hiểu kinh doanh, thương hiệu, pháp lý, văn hóa tổ chức và kỳ vọng của nhiều nhóm công chúng.",
+      "tasks": [
+        "Xây dựng chiến lược truyền thông năm",
+        "Quản lý quan hệ báo chí, truyền thông đối ngoại và truyền thông nội bộ",
+        "Lãnh đạo xử lý khủng hoảng truyền thông",
+        "Tư vấn thông điệp cho ban lãnh đạo và các phòng ban"
+      ],
+      "skills": [
+        "Chiến lược truyền thông",
+        "Quản trị danh tiếng",
+        "Lãnh đạo phòng ban",
+        "Tư vấn truyền thông cho lãnh đạo"
+      ],
+      "next": [
+        "Nắm vững chiến lược thương hiệu và truyền thông doanh nghiệp",
+        "Có khả năng làm việc trực tiếp với tổng giám đốc, pháp chế, nhân sự, marketing và đối tác bên ngoài",
+        "Biết quản trị ngân sách truyền thông và hiệu quả đầu tư",
+        "Phát triển tư duy quản trị danh tiếng cấp tổ chức"
+      ],
+      "fdi": {
+        "salary": "70–140 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với khu vực, tập đoàn mẹ, báo chí quốc tế hoặc đối tác nước ngoài.",
+        "skills": "Chiến lược truyền thông, quản trị khủng hoảng, quan hệ báo chí, truyền thông nội bộ, quản lý ngân sách và lãnh đạo đội nhóm.",
+        "discipline": "Chuẩn mực làm việc cao, yêu cầu bảo mật thông tin, quy trình phê duyệt nghiêm ngặt và trách nhiệm lớn với danh tiếng doanh nghiệp."
+      }
+    },
+    {
+      "key": "communications-director",
+      "title": "Giám đốc truyền thông",
+      "income": "80–250+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình PR – truyền thông, chịu trách nhiệm định hướng danh tiếng, niềm tin công chúng, chiến lược truyền thông, xử lý khủng hoảng và vai trò tiếng nói của tổ chức trước thị trường.",
+      "insight": "Ở cấp giám đốc truyền thông, năng lực viết và quan hệ báo chí chỉ là nền tảng. Điều quan trọng hơn là tư duy chiến lược, quản trị rủi ro, hiểu kinh doanh, cố vấn lãnh đạo và bảo vệ uy tín dài hạn của tổ chức.",
+      "tasks": [
+        "Xây dựng chiến lược danh tiếng và truyền thông cấp tổ chức",
+        "Cố vấn truyền thông cho ban lãnh đạo",
+        "Chỉ đạo xử lý khủng hoảng và các vấn đề nhạy cảm",
+        "Quản lý đội ngũ, ngân sách, đối tác truyền thông và quan hệ công chúng cấp cao"
+      ],
+      "skills": [
+        "Lãnh đạo truyền thông cấp cao",
+        "Quản trị danh tiếng",
+        "Quản trị khủng hoảng",
+        "Cố vấn chiến lược cho lãnh đạo"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc thương hiệu",
+        "Tham gia ban điều hành doanh nghiệp",
+        "Tư vấn chiến lược truyền thông và khủng hoảng cấp cao",
+        "Phát triển năng lực quản trị niềm tin, văn hóa tổ chức và quan hệ với các bên liên quan"
+      ],
+      "fdi": {
+        "salary": "150–400+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, truyền thông quốc tế, lãnh đạo khu vực và các bên liên quan cấp cao.",
+        "skills": "Chiến lược danh tiếng, quản trị khủng hoảng, lãnh đạo cấp cao, quan hệ công chúng, quản trị bên liên quan.",
+        "discipline": "Áp lực rất cao, yêu cầu bảo mật, tốc độ ra quyết định, khả năng chịu trách nhiệm và giữ vững uy tín tổ chức."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-pr",
+      "title": "Chuyên viên PR",
+      "short": "Viết nội dung PR, làm việc với báo chí, theo dõi truyền thông và hỗ trợ xây dựng hình ảnh tổ chức.",
+      "subtitle": "Phù hợp người mới vào nghề có khả năng viết, giao tiếp và theo dõi thông tin tốt.",
+      "role": "Triển khai các hoạt động quan hệ công chúng, hỗ trợ truyền thông đối ngoại và duy trì hình ảnh tích cực của doanh nghiệp hoặc tổ chức.",
+      "responsibilities": [
+        "Đảm bảo thông điệp truyền thông rõ ràng, đúng định hướng và đúng đối tượng.",
+        "Duy trì quan hệ làm việc với báo chí, đối tác truyền thông và các phòng ban nội bộ.",
+        "Theo dõi thông tin trên báo chí, mạng xã hội và các kênh công khai để phát hiện vấn đề sớm."
+      ],
+      "tasks": [
+        "Viết thông cáo báo chí, bài PR, thư mời, nội dung giới thiệu sự kiện hoặc sản phẩm.",
+        "Cập nhật danh sách báo chí, người ảnh hưởng và đối tác truyền thông.",
+        "Theo dõi tin tức liên quan đến doanh nghiệp, lãnh đạo, sản phẩm và ngành.",
+        "Tổng hợp báo cáo truyền thông sau chiến dịch hoặc sự kiện."
+      ],
+      "skills": [
+        "Viết tiếng Việt tốt",
+        "Giao tiếp chuyên nghiệp",
+        "Theo dõi truyền thông",
+        "Tổ chức công việc"
+      ],
+      "degree": [
+        "Đại học báo chí, truyền thông, quan hệ công chúng, marketing, ngôn ngữ, kinh tế hoặc ngành xã hội liên quan.",
+        "Có thể trái ngành nếu viết tốt, hiểu truyền thông và có kinh nghiệm thực tập hoặc làm nội dung."
+      ],
+      "day": [
+        "Sáng kiểm tra tin tức, mạng xã hội và các đầu việc truyền thông trong ngày.",
+        "Giữa ngày viết, chỉnh sửa nội dung, liên hệ báo chí hoặc phối hợp với các phòng ban.",
+        "Cuối ngày cập nhật báo cáo, danh sách phản hồi và việc cần theo dõi tiếp."
+      ],
+      "next": "Muốn lên chuyên viên PR cấp cao cần viết chắc hơn, hiểu chiến lược truyền thông, biết làm việc độc lập với báo chí và đánh giá rủi ro thông điệp."
+    },
+    {
+      "key": "chuyen-vien-truyen-thong-doi-ngoai",
+      "title": "Chuyên viên truyền thông đối ngoại",
+      "short": "Quản lý thông tin ra bên ngoài, làm việc với báo chí, đối tác, cộng đồng và các bên liên quan.",
+      "subtitle": "Quan trọng với doanh nghiệp lớn, tổ chức tài chính, công nghệ, bất động sản, giáo dục, y tế và hàng tiêu dùng.",
+      "role": "Xây dựng và kiểm soát hình ảnh tổ chức trước công chúng bên ngoài thông qua báo chí, sự kiện, đối tác, cộng đồng và các kênh truyền thông chính thức.",
+      "responsibilities": [
+        "Đảm bảo thông tin đối ngoại nhất quán, chính xác và phù hợp định vị thương hiệu.",
+        "Phối hợp với lãnh đạo, pháp chế, marketing và chăm sóc khách hàng khi phát hành thông tin.",
+        "Xây dựng quan hệ với các nhóm công chúng quan trọng bên ngoài tổ chức."
+      ],
+      "tasks": [
+        "Soạn thông điệp đối ngoại, bài phát biểu, thông cáo và tài liệu hỏi đáp.",
+        "Phối hợp tổ chức họp báo, tọa đàm, tài trợ, hoạt động cộng đồng hoặc sự kiện đối ngoại.",
+        "Làm việc với báo chí, đối tác, người ảnh hưởng và tổ chức liên quan.",
+        "Theo dõi phản ứng công chúng và đề xuất điều chỉnh thông điệp."
+      ],
+      "skills": [
+        "Truyền thông đối ngoại",
+        "Quan hệ báo chí",
+        "Quản trị thông điệp",
+        "Hiểu thương hiệu"
+      ],
+      "degree": [
+        "Đại học truyền thông, báo chí, quan hệ công chúng, marketing, quan hệ quốc tế, kinh tế hoặc ngành liên quan.",
+        "Tiếng Anh tốt là lợi thế lớn trong doanh nghiệp FDI, công nghệ, tài chính hoặc tổ chức quốc tế."
+      ],
+      "day": [
+        "Sáng rà soát lịch phát hành thông tin, tin tức liên quan và yêu cầu từ các bên.",
+        "Trong ngày soạn tài liệu, họp với phòng ban, làm việc với báo chí hoặc đối tác.",
+        "Cuối ngày kiểm tra phản hồi công chúng và cập nhật báo cáo cho quản lý."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm PR, trưởng phòng truyền thông hoặc chuyên sâu vào truyền thông doanh nghiệp."
+    },
+    {
+      "key": "chuyen-vien-xu-ly-khung-hoang",
+      "title": "Chuyên viên xử lý khủng hoảng",
+      "short": "Theo dõi rủi ro dư luận, chuẩn bị phương án phản hồi và hỗ trợ xử lý khủng hoảng truyền thông.",
+      "subtitle": "Áp lực cao, phù hợp người bình tĩnh, nhạy bén và có tư duy rủi ro.",
+      "role": "Phát hiện, đánh giá và hỗ trợ xử lý các tình huống có thể ảnh hưởng đến uy tín tổ chức trên báo chí, mạng xã hội, cộng đồng hoặc nội bộ.",
+      "responsibilities": [
+        "Phát hiện tín hiệu rủi ro sớm từ truyền thông và mạng xã hội.",
+        "Chuẩn bị thông điệp, tài liệu hỏi đáp và phương án phản hồi.",
+        "Phối hợp với lãnh đạo, pháp chế, chăm sóc khách hàng, nhân sự và các bộ phận liên quan."
+      ],
+      "tasks": [
+        "Theo dõi từ khóa, tin tiêu cực, phản hồi khách hàng và chủ đề nhạy cảm.",
+        "Phân loại mức độ rủi ro và đề xuất hướng xử lý.",
+        "Soạn kịch bản phản hồi, thông cáo, câu trả lời báo chí hoặc nội dung xin lỗi khi cần.",
+        "Tổng hợp diễn biến khủng hoảng và báo cáo sau xử lý."
+      ],
+      "skills": [
+        "Theo dõi dư luận",
+        "Viết thông điệp nhạy cảm",
+        "Tư duy rủi ro",
+        "Giữ bình tĩnh dưới áp lực"
+      ],
+      "degree": [
+        "Đại học báo chí, truyền thông, quan hệ công chúng, marketing, luật, xã hội học hoặc ngành liên quan.",
+        "Ưu tiên người từng làm PR, chăm sóc khách hàng, truyền thông xã hội hoặc môi trường có áp lực cao."
+      ],
+      "day": [
+        "Sáng kiểm tra báo chí, mạng xã hội, phản hồi khách hàng và các chủ đề nhạy cảm.",
+        "Trong ngày đánh giá rủi ro, họp với bộ phận liên quan và soạn phương án phản hồi.",
+        "Khi có khủng hoảng, phải theo dõi liên tục, cập nhật diễn biến và điều chỉnh thông điệp nhanh."
+      ],
+      "next": "Có thể phát triển thành chuyên gia quản trị khủng hoảng, trưởng nhóm PR hoặc trưởng phòng truyền thông."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Viết và biên tập tiếng Việt",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Quản trị thông điệp",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Quan hệ báo chí",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Xử lý khủng hoảng truyền thông",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu truyền thông",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ làm việc",
+      "items": [
+        {
+          "text": "Google Workspace",
+          "url": ""
+        },
+        {
+          "text": "Microsoft Office",
+          "url": ""
+        },
+        {
+          "text": "Canva",
+          "url": ""
+        },
+        {
+          "text": "Notion",
+          "url": ""
+        },
+        {
+          "text": "Trello",
+          "url": ""
+        },
+        {
+          "text": "Slack",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Công cụ theo dõi truyền thông",
+      "items": [
+        {
+          "text": "Google Alerts",
+          "url": ""
+        },
+        {
+          "text": "Buzzmetrics",
+          "url": ""
+        },
+        {
+          "text": "YouNet Media",
+          "url": ""
+        },
+        {
+          "text": "Reputa",
+          "url": ""
+        },
+        {
+          "text": "Kompa",
+          "url": ""
+        },
+        {
+          "text": "Meta Business Suite",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Truyền thông khủng hoảng",
+          "url": ""
+        },
+        {
+          "text": "Truyền thông doanh nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Quan hệ báo chí",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh truyền thông",
+          "url": ""
+        },
+        {
+          "text": "Pháp lý truyền thông cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Đo lường hiệu quả truyền thông",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết bản nháp thông cáo, bài PR và nội dung truyền thông",
+      "Cao",
+      "AI có thể hỗ trợ tạo bản nháp nhanh, gợi ý tiêu đề, cấu trúc nội dung và nhiều phiên bản thông điệp khác nhau."
+    ],
+    [
+      "Theo dõi và tóm tắt tin tức",
+      "Trung bình – cao",
+      "AI và công cụ theo dõi truyền thông có thể hỗ trợ gom tin, phân loại sắc thái và phát hiện chủ đề đang nổi."
+    ],
+    [
+      "Lập báo cáo truyền thông cơ bản",
+      "Trung bình",
+      "AI có thể hỗ trợ tổng hợp số liệu, tạo bảng và rút ý chính, nhưng vẫn cần người hiểu bối cảnh để đánh giá tác động thật."
+    ],
+    [
+      "Xử lý khủng hoảng và cố vấn lãnh đạo",
+      "Thấp – trung bình",
+      "AI có thể hỗ trợ chuẩn bị phương án, nhưng quyết định cuối cùng cần con người hiểu pháp lý, đạo đức, dư luận và rủi ro kinh doanh."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng AI để tăng tốc viết nháp, tổng hợp tin và chuẩn bị nhiều phương án thông điệp, nhưng không phụ thuộc máy móc vào nội dung nhạy cảm.",
+      "Nâng cấp từ viết nội dung sang quản trị thông điệp, quản trị danh tiếng và xử lý khủng hoảng.",
+      "Hiểu dữ liệu truyền thông, sắc thái dư luận, đo lường hiệu quả và tác động đến thương hiệu.",
+      "Rèn năng lực làm việc với lãnh đạo, pháp chế, nhân sự, chăm sóc khách hàng và các bên liên quan khi có vấn đề.",
+      "Phát triển tiếng Anh truyền thông để làm việc với doanh nghiệp FDI, tập đoàn đa quốc gia hoặc truyền thông quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "PR ngày càng gắn với dữ liệu và mạng xã hội",
+      "Người làm PR không chỉ làm báo chí truyền thống mà phải hiểu dư luận số, cộng đồng trực tuyến, người ảnh hưởng, phản hồi khách hàng và dữ liệu cảm xúc thương hiệu."
+    ],
+    [
+      "Nhu cầu xử lý khủng hoảng tăng",
+      "Tốc độ lan truyền thông tin khiến doanh nghiệp cần người biết phát hiện rủi ro sớm, phản hồi đúng lúc và phối hợp nhiều bộ phận để bảo vệ uy tín."
+    ],
+    [
+      "Nội dung PR cơ bản dễ bị tự động hóa",
+      "Các việc viết bản nháp, tóm tắt tin và lập báo cáo mẫu sẽ được AI hỗ trợ mạnh; giá trị cao hơn nằm ở chiến lược, phán đoán, quan hệ và trách nhiệm thông điệp."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Branding (Xây dựng thương hiệu)",
+      "url": "/nghe-nghiep/branding",
+      "desc": "Phù hợp người muốn chuyển từ quản lý danh tiếng sang xây dựng định vị, bản sắc và tài sản thương hiệu."
+    },
+    {
+      "title": "Content Marketing (Tiếp thị nội dung)",
+      "url": "/nghe-nghiep/content-marketing",
+      "desc": "Gần với PR ở kỹ năng viết, kể chuyện thương hiệu và xây dựng nội dung cho nhiều nhóm khách hàng."
+    },
+    {
+      "title": "Tổ chức sự kiện",
+      "url": "/nghe-nghiep/to-chuc-su-kien",
+      "desc": "Phù hợp người thích điều phối, làm việc với đối tác, báo chí, khách mời và trải nghiệm thương hiệu thực tế."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Trung tâm lớn của doanh nghiệp, thương mại, tài chính, công nghệ, bất động sản, bán lẻ, giải trí và truyền thông; nhu cầu PR, truyền thông đối ngoại và xử lý khủng hoảng rất mạnh."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều tập đoàn, cơ quan, tổ chức, báo chí, giáo dục, tài chính, công nghệ và đơn vị truyền thông; phù hợp cả PR doanh nghiệp và truyền thông chính sách."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Sau sáp nhập, thị trường mở rộng hơn về du lịch, dịch vụ, bất động sản, sự kiện, công nghệ và truyền thông vùng miền."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Trung tâm vùng Đồng bằng sông Cửu Long, có nhu cầu truyền thông trong nông nghiệp, thực phẩm, giáo dục, bán lẻ, du lịch và tổ chức sự kiện."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Nhu cầu tăng từ logistics, cảng biển, công nghiệp, bất động sản, dịch vụ và doanh nghiệp FDI cần truyền thông doanh nghiệp."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Trung bình – cao",
+      "Mạnh về công nghiệp, điện tử, FDI và chuỗi cung ứng; phù hợp PR doanh nghiệp, truyền thông nội bộ, truyền thông tuyển dụng và quan hệ cộng đồng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh khi có khủng hoảng, tin tiêu cực, phản hồi khách hàng lan rộng hoặc sự kiện lớn.",
+        "Công việc đòi hỏi phản hồi nhanh, viết chính xác và phối hợp nhiều bên trong thời gian ngắn.",
+        "Sai một câu chữ hoặc phát ngôn không phù hợp có thể làm khủng hoảng nghiêm trọng hơn."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Ngày bình thường có thể tương đối linh hoạt, nhưng khi có khủng hoảng hoặc sự kiện phải làm ngoài giờ.",
+        "Người làm PR trong ngành tài chính, y tế, giáo dục, bất động sản, công nghệ hoặc tiêu dùng thường phải theo dõi dư luận liên tục hơn.",
+        "Càng lên cấp quản lý, ít làm việc nhỏ hơn nhưng áp lực trách nhiệm và thời gian xử lý vấn đề tăng cao."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Áp lực thông tin, mạng xã hội và khủng hoảng kéo dài có thể gây căng thẳng tinh thần.",
+        "Lịch sự kiện, họp báo, đi công tác và làm việc ngoài giờ có thể ảnh hưởng giấc ngủ.",
+        "Cần rèn khả năng tách cảm xúc cá nhân khỏi phản ứng dư luận và duy trì kỷ luật nghỉ ngơi."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "PR không phải chỉ là quan hệ báo chí hay viết bài khen thương hiệu.",
+        "Người làm PR thường phải xử lý những thông tin nhạy cảm, áp lực nội bộ và kỳ vọng rất khác nhau từ lãnh đạo, khách hàng, báo chí và công chúng.",
+        "Muốn đi xa cần có bản lĩnh, đạo đức nghề nghiệp, hiểu pháp lý và dám nói trước rủi ro, không chỉ làm đẹp thông điệp."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Nghĩ PR chỉ là gửi thông cáo báo chí hoặc đăng bài truyền thông.",
+    "Viết nhiều nhưng không hiểu chiến lược thương hiệu, bối cảnh công chúng và rủi ro thông điệp.",
+    "Không kiểm chứng thông tin trước khi phát hành.",
+    "Phản hồi khủng hoảng quá chậm, quá cảm tính hoặc thiếu phối hợp với pháp chế và lãnh đạo.",
+    "Không theo dõi dữ liệu truyền thông, mạng xã hội và phản hồi thật của khách hàng.",
+    "Không xây dựng quan hệ báo chí và đối tác truyền thông một cách dài hạn, chuyên nghiệp."
+  ],
+  "faq": [
+    [
+      "Nghề PR có dễ xin việc không?",
+      "Có, đặc biệt tại doanh nghiệp lớn, công ty truyền thông, tập đoàn tiêu dùng, công nghệ, tài chính, giáo dục, bất động sản và tổ chức có nhu cầu quản trị danh tiếng. Tuy nhiên, vị trí tốt thường yêu cầu viết tốt, giao tiếp tốt, hiểu truyền thông số và xử lý áp lực."
+    ],
+    [
+      "PR khác Marketing như thế nào?",
+      "Marketing thường tập trung vào thị trường, khách hàng, doanh số và tăng trưởng. PR tập trung vào uy tín, niềm tin, quan hệ công chúng, báo chí, danh tiếng và cách tổ chức được nhìn nhận. Hai mảng liên quan chặt chẽ nhưng mục tiêu không hoàn toàn giống nhau."
+    ],
+    [
+      "Người hướng nội có làm PR được không?",
+      "Có thể, nếu viết tốt, quan sát tốt, biết chuẩn bị kỹ và giao tiếp chuyên nghiệp. Tuy nhiên, nghề này vẫn cần làm việc với nhiều người, tham gia sự kiện, liên hệ báo chí và xử lý tình huống áp lực."
+    ],
+    [
+      "Mất bao lâu để lên trưởng phòng truyền thông?",
+      "Thông thường cần khoảng 6–10 năm, tùy quy mô doanh nghiệp, chất lượng dự án, năng lực quản lý, kinh nghiệm khủng hoảng và khả năng làm việc với lãnh đạo."
+    ],
+    [
+      "AI có làm nghề PR mất việc không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các phần việc viết nháp, tóm tắt tin và báo cáo mẫu. Nhưng quản trị danh tiếng, xử lý khủng hoảng, quan hệ báo chí, phán đoán thông điệp và cố vấn lãnh đạo vẫn cần con người."
+    ],
+    [
+      "Người trái ngành có thể chuyển sang PR không?",
+      "Có thể. Người học báo chí, ngôn ngữ, kinh tế, luật, xã hội học, marketing hoặc nhân sự đều có thể chuyển sang PR nếu viết tốt, hiểu công chúng, giao tiếp chuyên nghiệp và chịu được áp lực thông tin."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Báo chí và Tuyên truyền",
+      "strength": "Mạnh về báo chí, truyền thông, quan hệ công chúng, truyền thông chính sách và kỹ năng viết.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Xã hội và Nhân văn – ĐHQG Hà Nội",
+      "strength": "Phù hợp người muốn học báo chí, truyền thông, xã hội học, quan hệ công chúng và nghiên cứu công chúng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Xã hội và Nhân văn – ĐHQG TP.HCM",
+      "strength": "Có nền tảng tốt về báo chí, truyền thông, ngôn ngữ, xã hội học và tư duy công chúng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Phù hợp người muốn kết hợp truyền thông, marketing, quản trị thương hiệu và kinh doanh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Văn Lang",
+      "strength": "Có các chương trình liên quan đến truyền thông, quan hệ công chúng, marketing và tổ chức sự kiện.",
+      "url": ""
+    }
+  ],
+  "conclusion": "PR – Quan hệ công chúng là nghề phù hợp với người viết tốt, giao tiếp tốt, nhạy cảm với dư luận và có bản lĩnh xử lý áp lực. Nghề này có nhiều cơ hội trong doanh nghiệp, truyền thông, công nghệ, tài chính, giáo dục, bất động sản, hàng tiêu dùng và tổ chức xã hội. Tuy nhiên, để đi xa, người làm PR cần vượt khỏi việc viết bài và gửi thông cáo, nâng cấp lên chiến lược truyền thông, quản trị danh tiếng, xử lý khủng hoảng, dữ liệu truyền thông, tiếng Anh và năng lực cố vấn cho lãnh đạo."
+}

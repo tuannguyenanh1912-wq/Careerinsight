@@ -1,0 +1,655 @@
+{
+  "context": {
+    "field": "Y tế – Dược – Chăm sóc sức khỏe",
+    "fieldUrl": "/linh-vuc/y-te-duoc-cham-soc-suc-khoe",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Chăm sóc người cao tuổi",
+  "lead": "Nghề chăm sóc người cao tuổi phù hợp với người kiên nhẫn, nhân ái, có khả năng quan sát, giao tiếp nhẹ nhàng và chịu được áp lực cảm xúc trong công việc chăm sóc. Đây là nghề có nhu cầu tăng mạnh khi Việt Nam bước vào giai đoạn già hóa dân số nhanh, số người cao tuổi ngày càng nhiều, gia đình đô thị nhỏ hơn và nhu cầu chăm sóc dài hạn, chăm sóc tại nhà, chăm sóc phục hồi, hỗ trợ sinh hoạt, đồng hành tinh thần ngày càng rõ. Để đi xa, người làm nghề cần vượt khỏi việc chăm sóc sinh hoạt cơ bản, phát triển năng lực theo dõi sức khỏe, sơ cứu, giao tiếp với gia đình, điều phối ca chăm sóc, quản lý đội ngũ và vận hành dịch vụ chăm sóc an toàn, có đạo đức.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "2/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Kiên nhẫn",
+        "ci-good"
+      ],
+      [
+        "Biết lắng nghe",
+        "ci-good"
+      ],
+      [
+        "Thích chăm sóc con người",
+        "ci-good"
+      ],
+      [
+        "Áp lực cảm xúc cao",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người nóng tính",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình"
+      ],
+      [
+        "Tinh thần phục vụ",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Sức bền thể chất",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Kiên nhẫn, tôn trọng người cao tuổi và giữ thái độ bình tĩnh trong tình huống khó.",
+      "Quan sát tốt các thay đổi về ăn uống, giấc ngủ, vận động, tâm trạng và dấu hiệu sức khỏe bất thường.",
+      "Biết chăm sóc sinh hoạt hằng ngày nhưng vẫn giữ phẩm giá, sự riêng tư và quyền tự chủ của người được chăm sóc.",
+      "Giao tiếp rõ ràng với gia đình, điều dưỡng, bác sĩ, trung tâm chăm sóc và các bên liên quan."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Chăm sóc người cao tuổi"
+    ],
+    [
+      "Tên quốc tế",
+      "Elderly Care / Geriatric Care"
+    ],
+    [
+      "Lĩnh vực",
+      "Y tế – dược – chăm sóc sức khỏe"
+    ],
+    [
+      "Nhóm tính chất",
+      "Chăm sóc con người, hỗ trợ sinh hoạt, theo dõi sức khỏe, đồng hành tinh thần"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "23–50"
+    ],
+    [
+      "Môi trường",
+      "Gia đình, viện dưỡng lão, trung tâm chăm sóc, bệnh viện, cơ sở phục hồi chức năng, dịch vụ chăm sóc tại nhà"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Gia đình người cao tuổi, điều dưỡng, bác sĩ, kỹ thuật viên vật lý trị liệu, nhân viên công tác xã hội, trung tâm chăm sóc, bệnh viện, đơn vị cung cấp thiết bị hỗ trợ"
+    ]
+  ],
+  "path": [
+    {
+      "key": "caregiver",
+      "title": "Nhân viên chăm sóc",
+      "income": "7–12 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề chăm sóc người cao tuổi, thường hỗ trợ ăn uống, vệ sinh cá nhân, di chuyển, nhắc thuốc theo hướng dẫn, trò chuyện và theo dõi sinh hoạt hằng ngày.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học chăm sóc an toàn, giao tiếp tôn trọng, vệ sinh, phòng té ngã, quan sát dấu hiệu bất thường và báo cáo đúng người phụ trách thay vì chỉ làm việc nhà hoặc trông nom đơn giản.",
+      "tasks": [
+        "Hỗ trợ ăn uống, vệ sinh cá nhân, thay đồ và sinh hoạt hằng ngày",
+        "Hỗ trợ di chuyển an toàn, phòng té ngã và sắp xếp môi trường sống gọn gàng",
+        "Nhắc lịch uống thuốc theo hướng dẫn của gia đình hoặc nhân viên y tế",
+        "Theo dõi ăn ngủ, tâm trạng, vận động và báo cáo dấu hiệu bất thường"
+      ],
+      "skills": [
+        "Giao tiếp nhẹ nhàng",
+        "Chăm sóc sinh hoạt cơ bản",
+        "Quan sát sức khỏe",
+        "Kiên nhẫn và cẩn thận"
+      ],
+      "next": [
+        "Nắm chắc nguyên tắc vệ sinh, phòng té ngã và hỗ trợ di chuyển an toàn",
+        "Biết đo các chỉ số cơ bản nếu được đào tạo như nhiệt độ, huyết áp, mạch",
+        "Ghi chép tình trạng hằng ngày rõ ràng và trung thực",
+        "Rèn kỹ năng xử lý tình huống khó như người cao tuổi quên, cáu gắt, mất ngủ hoặc không hợp tác"
+      ],
+      "fdi": {
+        "salary": "10–18 triệu/tháng",
+        "english": "Tiếng Anh giao tiếp cơ bản là lợi thế nếu làm tại trung tâm có người nước ngoài hoặc gia đình quốc tế.",
+        "skills": "Chăm sóc sinh hoạt, sơ cứu cơ bản, ghi chép tình trạng, tuân thủ quy trình vệ sinh và an toàn.",
+        "discipline": "Yêu cầu đúng giờ, bảo mật thông tin gia đình, báo cáo rõ ràng và tuân thủ quy trình chăm sóc."
+      }
+    },
+    {
+      "key": "senior-care-specialist",
+      "title": "Chuyên viên chăm sóc cấp cao",
+      "income": "12–20 triệu/tháng",
+      "desc": "Người chăm sóc có kinh nghiệm, xử lý được các ca khó hơn như người cao tuổi hạn chế vận động, sa sút trí nhớ nhẹ, sau nằm viện, sau tai biến hoặc cần theo dõi sinh hoạt kỹ hơn.",
+      "insight": "Đây là bước chuyển từ chăm sóc theo hướng dẫn sang chăm sóc có kế hoạch. Người làm tốt cần biết quan sát nguy cơ, ghi chép có hệ thống và phối hợp với gia đình, điều dưỡng, vật lý trị liệu hoặc bác sĩ.",
+      "tasks": [
+        "Lập kế hoạch chăm sóc hằng ngày theo tình trạng của từng người",
+        "Theo dõi thay đổi về ăn uống, giấc ngủ, vận động, tinh thần và dấu hiệu bất thường",
+        "Hỗ trợ bài tập vận động nhẹ theo hướng dẫn chuyên môn",
+        "Hướng dẫn nhân viên mới hoặc người nhà cách chăm sóc an toàn"
+      ],
+      "skills": [
+        "Theo dõi tình trạng người cao tuổi",
+        "Sơ cứu cơ bản",
+        "Chăm sóc người hạn chế vận động",
+        "Giao tiếp với gia đình"
+      ],
+      "next": [
+        "Hiểu các vấn đề thường gặp ở người cao tuổi như té ngã, suy giảm trí nhớ, loét do nằm lâu, suy dinh dưỡng, mất ngủ",
+        "Biết phối hợp với điều dưỡng, vật lý trị liệu và bác sĩ khi có thay đổi bất thường",
+        "Có khả năng hướng dẫn nhân viên mới và kiểm tra chất lượng chăm sóc",
+        "Rèn kỹ năng lập kế hoạch chăm sóc cá nhân hóa"
+      ],
+      "fdi": {
+        "salary": "18–30 triệu/tháng",
+        "english": "Tiếng Anh giao tiếp và thuật ngữ chăm sóc sức khỏe cơ bản giúp tăng cơ hội trong môi trường quốc tế.",
+        "skills": "Chăm sóc dài hạn, ghi chép hồ sơ, sơ cứu, hỗ trợ phục hồi sinh hoạt, chăm sóc người sa sút trí nhớ nhẹ.",
+        "discipline": "Yêu cầu cao về tính đúng quy trình, tôn trọng quyền riêng tư, báo cáo đầy đủ và phối hợp đa chuyên môn."
+      }
+    },
+    {
+      "key": "care-team-leader",
+      "title": "Trưởng nhóm chăm sóc",
+      "income": "18–30 triệu/tháng",
+      "desc": "Quản lý một nhóm nhân viên chăm sóc, phân ca, theo dõi chất lượng chăm sóc, xử lý phản hồi của gia đình và hỗ trợ các ca khó.",
+      "insight": "Trưởng nhóm chăm sóc cần chuyển từ chăm sóc trực tiếp sang quản lý con người và chất lượng dịch vụ. Thành công phụ thuộc vào khả năng huấn luyện, điều phối, kiểm tra, xử lý sự cố và giữ sự tin cậy với gia đình.",
+      "tasks": [
+        "Phân ca và điều phối nhân viên chăm sóc",
+        "Kiểm tra chất lượng chăm sóc tại nhà hoặc tại trung tâm",
+        "Xử lý phản hồi, khiếu nại và tình huống phát sinh",
+        "Đào tạo nhân viên mới về quy trình, thái độ và kỹ năng chăm sóc"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Điều phối ca chăm sóc",
+        "Huấn luyện nhân viên",
+        "Xử lý phản hồi gia đình"
+      ],
+      "next": [
+        "Xây dựng được quy trình chăm sóc, checklist và tiêu chuẩn báo cáo",
+        "Biết đánh giá năng lực nhân viên và sắp xếp người phù hợp với từng ca",
+        "Nắm được nguyên tắc an toàn, bảo mật thông tin và đạo đức nghề chăm sóc",
+        "Rèn kỹ năng quản lý chất lượng dịch vụ và xử lý khủng hoảng"
+      ],
+      "fdi": {
+        "salary": "28–45 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc nếu quản lý nhóm trong trung tâm có tiêu chuẩn quốc tế hoặc khách hàng nước ngoài.",
+        "skills": "Quản lý ca, đào tạo nhân viên, kiểm soát chất lượng, ghi chép hồ sơ, giao tiếp dịch vụ.",
+        "discipline": "Áp lực cao về lịch trực, thay ca, chất lượng chăm sóc, phản hồi khách hàng và an toàn người cao tuổi."
+      }
+    },
+    {
+      "key": "care-center-manager",
+      "title": "Quản lý trung tâm chăm sóc",
+      "income": "30–60 triệu/tháng",
+      "desc": "Quản lý hoạt động của trung tâm chăm sóc người cao tuổi hoặc đơn vị chăm sóc tại nhà, bao gồm nhân sự, chất lượng dịch vụ, quy trình vận hành, chăm sóc khách hàng và phối hợp chuyên môn.",
+      "insight": "Ở cấp này, người làm nghề cần hiểu cả chăm sóc, vận hành, nhân sự, tài chính cơ bản và tiêu chuẩn an toàn. Đây là bước chuyển từ quản lý nhóm sang quản lý một đơn vị dịch vụ chăm sóc.",
+      "tasks": [
+        "Quản lý vận hành trung tâm hoặc đội chăm sóc tại nhà",
+        "Xây dựng quy trình chăm sóc, quy trình tiếp nhận và đánh giá nhu cầu",
+        "Quản lý nhân sự, lịch làm việc, đào tạo và chất lượng dịch vụ",
+        "Làm việc với gia đình, bệnh viện, đối tác chuyên môn và cơ quan liên quan"
+      ],
+      "skills": [
+        "Quản lý vận hành",
+        "Quản lý chất lượng chăm sóc",
+        "Dịch vụ khách hàng",
+        "Quản lý nhân sự"
+      ],
+      "next": [
+        "Hiểu mô hình kinh doanh dịch vụ chăm sóc người cao tuổi",
+        "Biết quản lý chi phí, công suất phòng, nhân sự và mức độ hài lòng của gia đình",
+        "Xây dựng hệ thống đào tạo, giám sát và báo cáo chất lượng",
+        "Phát triển năng lực quản trị rủi ro, pháp lý cơ bản và an toàn vận hành"
+      ],
+      "fdi": {
+        "salary": "45–80 triệu/tháng",
+        "english": "Cần tiếng Anh khá nếu làm trong mô hình chăm sóc theo tiêu chuẩn quốc tế, có chuyên gia nước ngoài hoặc khách hàng quốc tế.",
+        "skills": "Quản lý vận hành, quản lý chất lượng, tiêu chuẩn chăm sóc, đào tạo nhân sự, quản lý rủi ro.",
+        "discipline": "Yêu cầu cao về minh bạch, chuẩn hóa quy trình, bảo mật thông tin, an toàn và trách nhiệm dịch vụ."
+      }
+    },
+    {
+      "key": "elderly-care-operations-director",
+      "title": "Giám đốc vận hành chăm sóc người cao tuổi",
+      "income": "50–120+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong lĩnh vực chăm sóc người cao tuổi, chịu trách nhiệm chiến lược vận hành, chất lượng dịch vụ, mở rộng hệ thống, quản trị nhân sự, tài chính và trải nghiệm khách hàng.",
+      "insight": "Ở cấp giám đốc vận hành, kinh nghiệm chăm sóc là nền tảng. Điều quan trọng hơn là năng lực xây dựng hệ thống dịch vụ an toàn, nhân văn, có quy trình, có đội ngũ và có khả năng mở rộng bền vững.",
+      "tasks": [
+        "Xây dựng chiến lược vận hành hệ thống chăm sóc người cao tuổi",
+        "Quản lý chất lượng dịch vụ, nhân sự, tài chính và rủi ro",
+        "Phát triển mô hình chăm sóc tại nhà, bán trú, lưu trú hoặc phục hồi chức năng",
+        "Làm việc với nhà đầu tư, bệnh viện, đối tác y tế, bảo hiểm và cơ quan quản lý"
+      ],
+      "skills": [
+        "Chiến lược vận hành",
+        "Quản trị dịch vụ chăm sóc",
+        "Lãnh đạo cấp cao",
+        "Quản trị rủi ro và chất lượng"
+      ],
+      "next": [
+        "Mở rộng sang quản lý chuỗi trung tâm chăm sóc",
+        "Phát triển mô hình chăm sóc dài hạn tại nhà hoặc tại cơ sở",
+        "Tư vấn vận hành dịch vụ chăm sóc người cao tuổi",
+        "Tham gia đầu tư, phát triển sản phẩm hoặc nền tảng chăm sóc sức khỏe người cao tuổi"
+      ],
+      "fdi": {
+        "salary": "80–180+ triệu/tháng tùy quy mô tổ chức",
+        "english": "Cần tiếng Anh chuyên nghiệp nếu làm với nhà đầu tư, đối tác, mô hình quản lý hoặc tiêu chuẩn chăm sóc quốc tế.",
+        "skills": "Chiến lược vận hành, quản lý chất lượng, phát triển dịch vụ, quản trị nhân sự, quản trị tài chính, quản trị rủi ro.",
+        "discipline": "Áp lực rất cao vì liên quan đến an toàn, uy tín thương hiệu, trải nghiệm gia đình, đạo đức nghề nghiệp và trách nhiệm vận hành toàn hệ thống."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nhan-vien-cham-soc-nguoi-cao-tuoi",
+      "title": "Nhân viên chăm sóc người cao tuổi",
+      "short": "Hỗ trợ sinh hoạt, vệ sinh cá nhân, ăn uống, di chuyển, trò chuyện và theo dõi tình trạng hằng ngày của người cao tuổi.",
+      "subtitle": "Vị trí nền tảng, có nhu cầu cao tại gia đình, trung tâm chăm sóc và dịch vụ chăm sóc tại nhà.",
+      "role": "Đồng hành và hỗ trợ người cao tuổi trong các hoạt động sinh hoạt hằng ngày, giúp họ an toàn, sạch sẽ, thoải mái và được tôn trọng.",
+      "responsibilities": [
+        "Đảm bảo người cao tuổi được chăm sóc sinh hoạt an toàn, sạch sẽ và đúng lịch.",
+        "Quan sát thay đổi về sức khỏe, tinh thần, ăn uống, giấc ngủ và báo cáo khi cần.",
+        "Giữ thái độ tôn trọng, bảo mật thông tin và không xâm phạm quyền riêng tư của người được chăm sóc."
+      ],
+      "tasks": [
+        "Hỗ trợ ăn uống, tắm rửa, thay đồ và vệ sinh cá nhân.",
+        "Hỗ trợ đi lại, thay đổi tư thế, phòng té ngã và phòng loét do nằm lâu.",
+        "Nhắc uống thuốc theo hướng dẫn, không tự ý kê thuốc hoặc thay đổi thuốc.",
+        "Trò chuyện, đọc sách, cùng vận động nhẹ hoặc tham gia hoạt động tinh thần phù hợp.",
+        "Ghi chép tình trạng hằng ngày và báo cáo cho gia đình hoặc người phụ trách."
+      ],
+      "skills": [
+        "Kiên nhẫn",
+        "Chăm sóc sinh hoạt",
+        "Quan sát dấu hiệu bất thường",
+        "Sơ cứu cơ bản",
+        "Giao tiếp với người cao tuổi"
+      ],
+      "degree": [
+        "Tốt nghiệp trung học phổ thông trở lên có thể bắt đầu nếu được đào tạo nghiệp vụ chăm sóc.",
+        "Lợi thế nếu có chứng chỉ sơ cấp chăm sóc người cao tuổi, điều dưỡng cơ bản, sơ cứu hoặc chăm sóc tại nhà.",
+        "Không thay thế vai trò của điều dưỡng hoặc bác sĩ trong các công việc chuyên môn y tế."
+      ],
+      "day": [
+        "Sáng hỗ trợ vệ sinh cá nhân, ăn sáng, uống thuốc theo hướng dẫn và vận động nhẹ.",
+        "Giữa ngày theo dõi ăn uống, nghỉ ngơi, trò chuyện và hỗ trợ sinh hoạt.",
+        "Chiều tối hỗ trợ vệ sinh, ăn tối, chuẩn bị giấc ngủ và cập nhật tình trạng trong ngày."
+      ],
+      "next": "Muốn lên chuyên viên chăm sóc cấp cao cần học thêm sơ cứu, chăm sóc người hạn chế vận động, phòng té ngã, chăm sóc người sa sút trí nhớ nhẹ và ghi chép hồ sơ chăm sóc."
+    },
+    {
+      "key": "dieu-phoi-cham-soc-nguoi-cao-tuoi",
+      "title": "Điều phối chăm sóc người cao tuổi",
+      "short": "Tiếp nhận nhu cầu, sắp xếp nhân viên chăm sóc, theo dõi lịch ca, xử lý phản hồi và đảm bảo dịch vụ chăm sóc diễn ra ổn định.",
+      "subtitle": "Vai trò kết nối giữa gia đình, người cao tuổi, nhân viên chăm sóc và đơn vị cung cấp dịch vụ.",
+      "role": "Điều phối lịch chăm sóc, phân nhân sự phù hợp, theo dõi chất lượng dịch vụ và xử lý các tình huống phát sinh trong quá trình chăm sóc.",
+      "responsibilities": [
+        "Đảm bảo đúng người, đúng ca, đúng nhu cầu chăm sóc.",
+        "Theo dõi chất lượng dịch vụ và phản hồi của gia đình.",
+        "Hỗ trợ nhân viên chăm sóc xử lý lịch làm, thay ca, báo cáo và tình huống phát sinh."
+      ],
+      "tasks": [
+        "Tiếp nhận thông tin về tình trạng người cao tuổi và nhu cầu của gia đình.",
+        "Sắp xếp nhân viên chăm sóc phù hợp theo kỹ năng, giới tính, khoảng cách và lịch làm.",
+        "Theo dõi chấm công, lịch ca, thay ca và báo cáo chăm sóc.",
+        "Gọi điện hoặc nhắn tin cập nhật với gia đình theo quy trình.",
+        "Ghi nhận phản hồi, xử lý khiếu nại ban đầu và chuyển cấp khi cần."
+      ],
+      "skills": [
+        "Điều phối lịch làm",
+        "Giao tiếp dịch vụ",
+        "Xử lý tình huống",
+        "Quản lý hồ sơ",
+        "Hiểu cơ bản về chăm sóc người cao tuổi"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành điều dưỡng, công tác xã hội, y tế công cộng, quản trị dịch vụ, quản trị nhân sự hoặc ngành liên quan là lợi thế.",
+        "Có thể phát triển từ nhân viên chăm sóc có kinh nghiệm và giao tiếp tốt.",
+        "Cần hiểu giới hạn chuyên môn, không đưa ra chỉ định y tế nếu không có thẩm quyền."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch ca, nhân sự, yêu cầu mới và các trường hợp cần theo dõi.",
+        "Trong ngày điều phối thay ca, nhận phản hồi, cập nhật hồ sơ và hỗ trợ nhân viên chăm sóc.",
+        "Cuối ngày tổng hợp báo cáo, việc phát sinh và kế hoạch ca tiếp theo."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm chăm sóc, quản lý trung tâm chăm sóc hoặc quản lý vận hành dịch vụ chăm sóc tại nhà."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Chăm sóc sinh hoạt hằng ngày",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp với người cao tuổi và gia đình",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Quan sát dấu hiệu sức khỏe bất thường",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Sơ cứu và phòng té ngã",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Ghi chép hồ sơ chăm sóc",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ hỗ trợ chăm sóc",
+      "items": [
+        {
+          "text": "Máy đo huyết áp",
+          "url": ""
+        },
+        {
+          "text": "Nhiệt kế",
+          "url": ""
+        },
+        {
+          "text": "Máy đo đường huyết theo hướng dẫn",
+          "url": ""
+        },
+        {
+          "text": "Xe lăn",
+          "url": ""
+        },
+        {
+          "text": "Khung tập đi",
+          "url": ""
+        },
+        {
+          "text": "Chuông gọi hỗ trợ",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ / đào tạo",
+      "items": [
+        {
+          "text": "Chứng chỉ sơ cấp chăm sóc người cao tuổi",
+          "url": ""
+        },
+        {
+          "text": "Sơ cứu cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Chăm sóc người bệnh tại nhà",
+          "url": ""
+        },
+        {
+          "text": "Chăm sóc người sa sút trí nhớ cơ bản",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Kỹ năng giao tiếp với gia đình",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức dinh dưỡng người cao tuổi cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng quản lý lịch chăm sóc",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Nhắc lịch uống thuốc và lịch sinh hoạt",
+      "Trung bình",
+      "Ứng dụng, thiết bị nhắc lịch và hệ thống nhà thông minh có thể hỗ trợ nhắc việc, nhưng vẫn cần người chăm sóc xác nhận tình trạng thực tế."
+    ],
+    [
+      "Theo dõi chỉ số cơ bản",
+      "Trung bình",
+      "Thiết bị đeo, máy đo và phần mềm có thể ghi nhận dữ liệu, nhưng người chăm sóc cần quan sát bối cảnh, báo cáo đúng và không tự chẩn đoán."
+    ],
+    [
+      "Trò chuyện, đồng hành tinh thần",
+      "Thấp – trung bình",
+      "Công nghệ có thể hỗ trợ giải trí hoặc nhắc nhớ, nhưng sự hiện diện, cảm xúc và tương tác người thật vẫn rất quan trọng."
+    ],
+    [
+      "Chăm sóc thân thể và xử lý tình huống tại chỗ",
+      "Thấp",
+      "Các việc như hỗ trợ tắm rửa, ăn uống, di chuyển, phòng té ngã, trấn an và xử lý khẩn cấp vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách sử dụng thiết bị theo dõi sức khỏe cơ bản, ứng dụng quản lý lịch chăm sóc và hồ sơ chăm sóc số.",
+      "Nâng cấp từ chăm sóc sinh hoạt sang chăm sóc có kế hoạch, có ghi chép và phối hợp với nhân viên y tế.",
+      "Phát triển kỹ năng giao tiếp cảm xúc, xử lý hành vi khó và hỗ trợ tinh thần cho người cao tuổi.",
+      "Hiểu rõ giới hạn chuyên môn: biết khi nào cần báo gia đình, điều dưỡng, bác sĩ hoặc gọi cấp cứu.",
+      "Rèn đạo đức nghề nghiệp, bảo mật thông tin, tôn trọng quyền riêng tư và phòng ngừa lạm dụng người cao tuổi."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu chăm sóc dài hạn tăng mạnh",
+      "Việt Nam già hóa nhanh, gia đình nhỏ hơn và nhiều người trẻ làm việc xa nhà khiến nhu cầu chăm sóc tại nhà, trung tâm ban ngày và cơ sở lưu trú tăng rõ."
+    ],
+    [
+      "Dịch vụ chăm sóc sẽ chuyên nghiệp hóa",
+      "Thị trường sẽ cần người chăm sóc được đào tạo bài bản, có kỹ năng sơ cứu, ghi chép, giao tiếp dịch vụ và hiểu tiêu chuẩn an toàn."
+    ],
+    [
+      "Công nghệ hỗ trợ nhưng không thay thế hoàn toàn",
+      "Thiết bị theo dõi, ứng dụng nhắc lịch và hồ sơ điện tử giúp tăng hiệu quả, nhưng chăm sóc thân thể, trấn an tinh thần và xử lý tình huống vẫn cần con người."
+    ],
+    [
+      "Nhu cầu điều phối và quản lý vận hành tăng",
+      "Khi dịch vụ chăm sóc tại nhà và trung tâm chăm sóc mở rộng, vai trò điều phối ca, kiểm soát chất lượng và quản lý đội ngũ sẽ quan trọng hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Điều dưỡng",
+      "url": "/nghe-nghiep/dieu-duong",
+      "desc": "Phù hợp người muốn phát triển sâu hơn sang chăm sóc y tế, theo dõi người bệnh, kỹ thuật điều dưỡng và làm việc trong bệnh viện hoặc cơ sở y tế."
+    },
+    {
+      "title": "Vật lý trị liệu",
+      "url": "/nghe-nghiep/vat-ly-tri-lieu",
+      "desc": "Phù hợp người muốn chuyên sâu về phục hồi vận động, hỗ trợ người sau tai biến, sau phẫu thuật hoặc người cao tuổi suy giảm khả năng vận động."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Nhu cầu lớn từ đô thị hóa, dân số đông, mức chi trả dịch vụ cao hơn, nhiều bệnh viện, trung tâm chăm sóc, dịch vụ chăm sóc tại nhà và nhóm gia đình bận rộn."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều bệnh viện, cơ sở y tế, trung tâm chăm sóc, gia đình có nhu cầu chăm sóc tại nhà và dịch vụ điều phối chăm sóc."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Có tiềm năng ở chăm sóc người cao tuổi đô thị, người nghỉ dưỡng dài hạn, dịch vụ phục hồi và chăm sóc tại nhà."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Nhu cầu tăng nhờ quy mô dân số lớn sau sáp nhập, đô thị công nghiệp, gia đình trẻ bận rộn và mạng lưới y tế phát triển."
+    ],
+    [
+      "Cần Thơ mới",
+      "Cao",
+      "Là trung tâm vùng Tây Nam Bộ sau sắp xếp, có nhu cầu chăm sóc người cao tuổi tại nhà, phục hồi chức năng và dịch vụ hỗ trợ gia đình."
+    ],
+    [
+      "Đồng Nai mới",
+      "Trung bình – cao",
+      "Khu vực công nghiệp, dân cư đông và nhiều gia đình lao động xa nhà tạo nhu cầu chăm sóc tại nhà và dịch vụ điều phối chăm sóc."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Trung bình – cao",
+      "Có tiềm năng phát triển dịch vụ chăm sóc kết hợp nghỉ dưỡng, phục hồi sức khỏe và chăm sóc dài hạn cho người cao tuổi."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ trách nhiệm an toàn, nguy cơ té ngã, thay đổi sức khỏe đột ngột và phản hồi của gia đình.",
+        "Công việc đòi hỏi kiên nhẫn vì người cao tuổi có thể mất ngủ, đau mạn tính, suy giảm trí nhớ, cáu gắt hoặc không hợp tác.",
+        "Nhân viên chăm sóc tại nhà có thể phải làm theo ca dài, trực đêm hoặc thay đổi lịch đột xuất."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Ca chăm sóc tại nhà có thể linh hoạt nhưng cũng dễ rơi vào ca đêm, cuối tuần hoặc ngày lễ.",
+        "Làm tại trung tâm chăm sóc thường có lịch ca rõ hơn nhưng vẫn cần trực theo phân công.",
+        "Khi lên điều phối hoặc quản lý, thời gian chủ động hơn nhưng áp lực xử lý sự cố và nhân sự tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Công việc có thể mỏi lưng, đau vai gáy nếu thường xuyên hỗ trợ di chuyển, xoay trở hoặc nâng đỡ người cao tuổi sai tư thế.",
+        "Áp lực cảm xúc kéo dài có thể gây căng thẳng, kiệt sức chăm sóc hoặc giảm kiên nhẫn.",
+        "Cần học kỹ thuật hỗ trợ di chuyển an toàn, giữ ranh giới nghề nghiệp và nghỉ ngơi hợp lý."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Chăm sóc người cao tuổi không chỉ là giúp ăn uống, tắm rửa hay trông nom, mà là công việc cần đạo đức, quan sát và trách nhiệm cao.",
+        "Người chăm sóc giỏi thường được gia đình tin tưởng lâu dài và có cơ hội tăng thu nhập tốt hơn.",
+        "Muốn đi xa phải học ghi chép hồ sơ, sơ cứu, giao tiếp với gia đình, điều phối ca và quản lý chất lượng dịch vụ."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Xem chăm sóc người cao tuổi chỉ là giúp việc hoặc trông nom đơn giản.",
+    "Không ghi chép tình trạng ăn uống, giấc ngủ, thuốc, vận động và dấu hiệu bất thường.",
+    "Tự ý cho uống thuốc, thay đổi thuốc hoặc xử lý vấn đề y tế vượt quá chuyên môn.",
+    "Thiếu kiên nhẫn, nói lớn tiếng, làm thay mọi việc khiến người cao tuổi mất tự chủ.",
+    "Không chú ý phòng té ngã, phòng loét, vệ sinh tay và an toàn khi hỗ trợ di chuyển.",
+    "Không giữ ranh giới nghề nghiệp, bảo mật thông tin và tôn trọng quyền riêng tư của gia đình."
+  ],
+  "faq": [
+    [
+      "Nghề chăm sóc người cao tuổi có dễ xin việc không?",
+      "Có. Nhu cầu đang tăng do dân số già hóa, gia đình đô thị bận rộn và nhu cầu chăm sóc tại nhà, trung tâm chăm sóc, bệnh viện, cơ sở phục hồi ngày càng rõ. Tuy nhiên, vị trí tốt thường yêu cầu kỹ năng chăm sóc, thái độ tốt, sơ cứu cơ bản và khả năng giao tiếp với gia đình."
+    ],
+    [
+      "Nghề này có cần bằng điều dưỡng không?",
+      "Không phải mọi vị trí chăm sóc sinh hoạt đều cần bằng điều dưỡng. Tuy nhiên, nếu làm các kỹ thuật y tế, theo dõi chuyên môn hoặc chăm sóc bệnh lý phức tạp thì cần nhân sự có chuyên môn phù hợp. Người chăm sóc cần hiểu rõ giới hạn công việc và không tự ý xử lý y tế vượt thẩm quyền."
+    ],
+    [
+      "Thu nhập nghề chăm sóc người cao tuổi có cao không?",
+      "Thu nhập khởi điểm thường chưa quá cao, nhưng có thể tăng nếu làm ca đặc biệt, chăm sóc tại nhà, có kỹ năng chăm sóc người hạn chế vận động, sa sút trí nhớ, sau nằm viện, biết sơ cứu, có tiếng Anh hoặc lên vai trò điều phối, trưởng nhóm, quản lý trung tâm."
+    ],
+    [
+      "AI có thay thế nghề chăm sóc người cao tuổi không?",
+      "Khó thay thế hoàn toàn. Công nghệ có thể hỗ trợ nhắc lịch, theo dõi chỉ số, gọi khẩn cấp và quản lý hồ sơ, nhưng chăm sóc thân thể, đồng hành cảm xúc, quan sát bối cảnh và xử lý tình huống tại chỗ vẫn cần con người."
+    ],
+    [
+      "Người mới nên học gì để theo nghề này?",
+      "Nên học chăm sóc sinh hoạt cơ bản, vệ sinh, hỗ trợ di chuyển an toàn, phòng té ngã, sơ cứu cơ bản, giao tiếp với người cao tuổi, ghi chép hồ sơ chăm sóc và hiểu các vấn đề thường gặp như mất ngủ, suy giảm trí nhớ, suy dinh dưỡng, đau mạn tính."
+    ],
+    [
+      "Nghề này có phù hợp với nam giới không?",
+      "Có. Nam giới có lợi thế trong các ca cần hỗ trợ di chuyển, nâng đỡ, chăm sóc người cao tuổi thể trạng lớn hoặc trực ca đêm. Tuy nhiên, yếu tố quyết định vẫn là thái độ, kỹ năng và trách nhiệm."
+    ],
+    [
+      "Có thể đi nước ngoài từ nghề chăm sóc người cao tuổi không?",
+      "Có thể, nhưng phụ thuộc vào yêu cầu của từng quốc gia, chương trình tuyển dụng, chứng chỉ, ngoại ngữ và tiêu chuẩn chăm sóc. Người muốn đi xa nên học ngoại ngữ, sơ cứu, chăm sóc người cao tuổi chuyên sâu và tuân thủ quy trình chăm sóc."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Các trường cao đẳng, trung cấp y tế địa phương",
+      "strength": "Phù hợp người muốn học điều dưỡng cơ bản, chăm sóc người bệnh, sơ cứu và kỹ năng chăm sóc sức khỏe ban đầu.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Điều dưỡng Nam Định",
+      "strength": "Có thế mạnh về đào tạo điều dưỡng, phù hợp người muốn phát triển từ chăm sóc người cao tuổi sang điều dưỡng chuyên nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược TP.HCM",
+      "strength": "Môi trường đào tạo y dược lớn, phù hợp người muốn theo hướng chăm sóc sức khỏe, điều dưỡng và các ngành hỗ trợ y tế.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Hà Nội",
+      "strength": "Có nền tảng y khoa mạnh, phù hợp người muốn học tiếp các hướng chăm sóc sức khỏe, lão khoa, y tế công cộng hoặc điều dưỡng.",
+      "url": ""
+    },
+    {
+      "name": "Các trung tâm đào tạo sơ cấp chăm sóc người cao tuổi",
+      "strength": "Phù hợp người muốn học nhanh kỹ năng thực hành chăm sóc sinh hoạt, chăm sóc tại nhà, sơ cứu và giao tiếp với người cao tuổi.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Chăm sóc người cao tuổi là nghề có ý nghĩa xã hội lớn, nhu cầu dài hạn cao và ngày càng cần được chuyên nghiệp hóa tại Việt Nam. Đây không chỉ là công việc hỗ trợ sinh hoạt mà còn là nghề đòi hỏi kỹ năng quan sát, giao tiếp, sơ cứu, đạo đức, bảo mật và phối hợp với gia đình, điều dưỡng, bác sĩ, vật lý trị liệu. Người muốn đi xa cần nâng cấp từ chăm sóc cơ bản lên chăm sóc có kế hoạch, ghi chép hồ sơ, điều phối ca, quản lý chất lượng và vận hành dịch vụ chăm sóc an toàn, nhân văn."
+}

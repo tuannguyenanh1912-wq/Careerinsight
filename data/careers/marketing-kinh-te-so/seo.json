@@ -1,0 +1,738 @@
+{
+  "context": {
+    "field": "Marketing – Kinh tế số",
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "SEO",
+  "lead": "SEO là nghề phù hợp với người thích phân tích, nội dung, dữ liệu, hành vi tìm kiếm và tăng trưởng dài hạn từ kênh tìm kiếm tự nhiên. Đây là nghề quan trọng trong marketing số vì giúp doanh nghiệp có khách hàng bền vững từ Google, YouTube, sàn thương mại điện tử, nền tảng nội dung và các công cụ tìm kiếm có AI. Tuy nhiên, SEO hiện nay không còn là việc nhồi từ khóa hay xây liên kết máy móc. Người làm SEO cần hiểu chiến lược nội dung, kỹ thuật website, trải nghiệm người dùng, dữ liệu tìm kiếm, thương hiệu, AI Search và cách tạo nội dung thật sự hữu ích cho người đọc.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "8/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích phân tích",
+        "ci-good"
+      ],
+      [
+        "Hiểu nội dung",
+        "ci-good"
+      ],
+      [
+        "Kiên trì dài hạn",
+        "ci-good"
+      ],
+      [
+        "Thuật toán thay đổi liên tục",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người muốn kết quả tức thì",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic dữ liệu",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy nội dung",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu người dùng tìm gì, vì sao tìm và nội dung nào thật sự giải quyết được nhu cầu đó.",
+      "Biết kết hợp nội dung, kỹ thuật website, dữ liệu tìm kiếm và mục tiêu kinh doanh.",
+      "Không chạy theo mẹo ngắn hạn mà biết xây nền tảng nội dung, thương hiệu và độ tin cậy dài hạn.",
+      "Theo dõi được thứ hạng, lưu lượng truy cập, tỷ lệ chuyển đổi và tác động đến doanh thu.",
+      "Biết thích nghi với AI Search, AI Overviews, thay đổi thuật toán và hành vi tìm kiếm mới."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "SEO"
+    ],
+    [
+      "Tên quốc tế",
+      "Search Engine Optimization Specialist"
+    ],
+    [
+      "Lĩnh vực",
+      "Marketing – truyền thông – kinh tế số"
+    ],
+    [
+      "Nhóm tính chất",
+      "Nội dung, dữ liệu, kỹ thuật website, tăng trưởng tự nhiên"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "23–40"
+    ],
+    [
+      "Môi trường",
+      "Agency, doanh nghiệp thương mại điện tử, công ty công nghệ, truyền thông, giáo dục, tài chính, y tế, bất động sản, làm việc từ xa"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật thuật toán và công nghệ",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Content, kỹ thuật website, thiết kế, quảng cáo, sản phẩm, thương mại điện tử, phân tích dữ liệu, PR, thương hiệu và kinh doanh"
+    ]
+  ],
+  "path": [
+    {
+      "key": "seo",
+      "title": "SEO",
+      "income": "10–20 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề SEO, thường phụ trách nghiên cứu từ khóa, tối ưu bài viết, theo dõi thứ hạng, kiểm tra lỗi cơ bản và hỗ trợ triển khai kế hoạch nội dung.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên hiểu cách công cụ tìm kiếm thu thập, lập chỉ mục và xếp hạng nội dung; đồng thời học cách viết nội dung hữu ích thay vì chỉ tối ưu máy móc theo từ khóa.",
+      "tasks": [
+        "Nghiên cứu từ khóa và nhóm chủ đề nội dung",
+        "Tối ưu tiêu đề, mô tả, cấu trúc bài viết và liên kết nội bộ",
+        "Theo dõi thứ hạng, lượt hiển thị và lượt nhấp",
+        "Kiểm tra lỗi SEO cơ bản trên website",
+        "Phối hợp với content để cải thiện nội dung cũ và triển khai nội dung mới"
+      ],
+      "skills": [
+        "Nghiên cứu từ khóa",
+        "SEO On-page",
+        "Google Search Console",
+        "Google Analytics",
+        "Tư duy nội dung"
+      ],
+      "next": [
+        "Nắm chắc cách nghiên cứu từ khóa theo ý định tìm kiếm",
+        "Hiểu cấu trúc website, liên kết nội bộ và tối ưu nội dung cơ bản",
+        "Biết đọc dữ liệu trong Google Search Console và Google Analytics",
+        "Có khả năng phát hiện nội dung kém hiệu quả và đề xuất cải thiện",
+        "Hiểu SEO không chỉ là tăng traffic mà phải gắn với khách hàng tiềm năng, doanh thu hoặc mục tiêu thương hiệu"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng",
+        "english": "Đọc hiểu tài liệu SEO, báo cáo, thuật ngữ công cụ và hướng dẫn chính thức của Google bằng tiếng Anh là lợi thế lớn.",
+        "skills": "Nghiên cứu từ khóa, SEO On-page, Google Search Console, Google Analytics, Screaming Frog, Ahrefs hoặc Semrush.",
+        "discipline": "Yêu cầu báo cáo rõ ràng, theo dõi số liệu thường xuyên, tuân thủ nguyên tắc nội dung và tránh các thủ thuật rủi ro."
+      }
+    },
+    {
+      "key": "senior-seo",
+      "title": "SEO cấp cao",
+      "income": "20–40 triệu/tháng",
+      "desc": "Vị trí có khả năng xây dựng chiến lược SEO cho nhóm từ khóa, nhóm sản phẩm hoặc một website; biết phân tích dữ liệu, tối ưu kỹ thuật và phối hợp nhiều bộ phận.",
+      "insight": "SEO cấp cao cần chuyển từ làm checklist sang tư duy hệ thống. Người làm tốt phải biết vì sao traffic tăng giảm, nội dung nào tạo chuyển đổi và vấn đề kỹ thuật nào đang cản trở tăng trưởng.",
+      "tasks": [
+        "Xây dựng kế hoạch SEO theo chủ đề, sản phẩm hoặc phễu khách hàng",
+        "Phân tích dữ liệu tìm kiếm, traffic, chuyển đổi và hành vi người dùng",
+        "Kiểm tra SEO kỹ thuật ở mức nâng cao hơn",
+        "Lập kế hoạch cải thiện nội dung cũ và mở rộng cụm nội dung mới",
+        "Hướng dẫn SEO junior hoặc cộng tác viên nội dung"
+      ],
+      "skills": [
+        "Chiến lược SEO",
+        "SEO kỹ thuật",
+        "Phân tích dữ liệu tìm kiếm",
+        "Tối ưu chuyển đổi",
+        "Kể chuyện bằng dữ liệu"
+      ],
+      "next": [
+        "Biết thiết kế chiến lược SEO theo cụm chủ đề và hành trình khách hàng",
+        "Hiểu sâu lỗi kỹ thuật ảnh hưởng đến thu thập dữ liệu, lập chỉ mục và trải nghiệm trang",
+        "Có khả năng đánh giá chất lượng nội dung theo nhu cầu người dùng",
+        "Biết làm việc với kỹ thuật, content, thiết kế và quảng cáo",
+        "Rèn kỹ năng hướng dẫn người khác và trình bày kết quả SEO với quản lý"
+      ],
+      "fdi": {
+        "salary": "35–70 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên sâu, báo cáo thị trường và trao đổi với nhóm marketing hoặc kỹ thuật bằng tiếng Anh.",
+        "skills": "SEO kỹ thuật, chiến lược nội dung, phân tích dữ liệu, tối ưu tỷ lệ chuyển đổi, Ahrefs, Semrush, Screaming Frog, Looker Studio.",
+        "discipline": "Áp lực cao hơn về tăng trưởng traffic chất lượng, chất lượng nội dung, tốc độ triển khai và khả năng giải thích biến động từ thuật toán."
+      }
+    },
+    {
+      "key": "seo-team-lead",
+      "title": "Trưởng nhóm SEO",
+      "income": "35–70 triệu/tháng",
+      "desc": "Quản lý nhóm SEO, phân công công việc, xây dựng kế hoạch tăng trưởng tìm kiếm, kiểm soát chất lượng nội dung, kỹ thuật và hiệu quả SEO theo mục tiêu kinh doanh.",
+      "insight": "Trưởng nhóm SEO cần chuyển từ chuyên viên giỏi sang người điều phối hệ thống. Vai trò này đòi hỏi khả năng ưu tiên việc quan trọng, quản lý nhóm, kiểm soát tiến độ và kết nối SEO với doanh thu hoặc khách hàng tiềm năng.",
+      "tasks": [
+        "Xây dựng kế hoạch SEO theo quý hoặc theo chiến dịch",
+        "Phân công công việc cho SEO Executive, content, kỹ thuật và cộng tác viên",
+        "Kiểm soát chất lượng nội dung, liên kết nội bộ và tối ưu kỹ thuật",
+        "Theo dõi KPI SEO và báo cáo kết quả cho quản lý",
+        "Đánh giá rủi ro khi website bị giảm thứ hạng hoặc traffic"
+      ],
+      "skills": [
+        "Quản lý nhóm SEO",
+        "Lập kế hoạch tăng trưởng tự nhiên",
+        "Quản lý nội dung",
+        "Phân tích nguyên nhân traffic biến động",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Biết xây dựng quy trình SEO cho đội nhóm",
+        "Có khả năng quản lý ngân sách nội dung, công cụ và nguồn lực SEO",
+        "Hiểu mối liên hệ giữa SEO, thương hiệu, chuyển đổi và doanh thu",
+        "Rèn kỹ năng quản lý hiệu suất, đào tạo thành viên và phối hợp với phòng marketing",
+        "Biết quản trị rủi ro khi thuật toán thay đổi hoặc website bị lỗi kỹ thuật nghiêm trọng"
+      ],
+      "fdi": {
+        "salary": "60–110 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, báo cáo, đọc tài liệu cập nhật và phối hợp với nhóm quốc tế.",
+        "skills": "Quản lý nhóm, chiến lược SEO đa thị trường, báo cáo tăng trưởng, quản trị nội dung, SEO kỹ thuật và phân tích dữ liệu.",
+        "discipline": "Yêu cầu chuẩn hóa quy trình, báo cáo minh bạch, quản lý rủi ro và chịu trách nhiệm với chỉ tiêu tăng trưởng tự nhiên."
+      }
+    },
+    {
+      "key": "seo-manager",
+      "title": "Trưởng phòng SEO",
+      "income": "60–130 triệu/tháng",
+      "desc": "Vai trò quản lý cấp phòng, chịu trách nhiệm chiến lược SEO tổng thể, đội ngũ, ngân sách, quy trình, phối hợp đa phòng ban và đóng góp của SEO vào tăng trưởng doanh nghiệp.",
+      "insight": "Ở cấp trưởng phòng, SEO không còn là một kênh kỹ thuật riêng lẻ. Người làm tốt cần kết nối SEO với nội dung, thương hiệu, sản phẩm, dữ liệu, quảng cáo, PR và mục tiêu kinh doanh.",
+      "tasks": [
+        "Xây dựng chiến lược SEO toàn website hoặc đa website",
+        "Quản lý đội SEO, ngân sách công cụ, nội dung và đối tác",
+        "Phối hợp với content, kỹ thuật, sản phẩm, thương hiệu và quảng cáo",
+        "Thiết lập hệ thống KPI SEO gắn với doanh thu, khách hàng tiềm năng hoặc tăng trưởng thương hiệu",
+        "Làm việc với lãnh đạo để định hướng kênh tìm kiếm tự nhiên"
+      ],
+      "skills": [
+        "Chiến lược SEO cấp phòng",
+        "Quản lý ngân sách",
+        "Quản lý con người",
+        "Phân tích tăng trưởng",
+        "Tư duy kinh doanh"
+      ],
+      "next": [
+        "Hiểu chiến lược tăng trưởng tổng thể của doanh nghiệp",
+        "Biết kết hợp SEO với nội dung, thương hiệu, quảng cáo và sản phẩm",
+        "Có khả năng quản trị đội ngũ, ngân sách, hệ thống báo cáo và rủi ro kênh tìm kiếm",
+        "Phát triển năng lực ra quyết định dựa trên dữ liệu tăng trưởng",
+        "Rèn năng lực làm việc với ban lãnh đạo, tài chính và các bộ phận doanh thu"
+      ],
+      "fdi": {
+        "salary": "100–200 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để quản lý chiến lược SEO đa thị trường, báo cáo lãnh đạo nước ngoài và làm việc với đối tác quốc tế.",
+        "skills": "Chiến lược SEO quốc tế, quản lý đội ngũ, quản trị ngân sách, phân tích dữ liệu, tăng trưởng tự nhiên, quản lý nội dung và rủi ro thuật toán.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm với tăng trưởng tự nhiên, hiệu quả ngân sách, chất lượng nội dung và năng lực đội ngũ."
+      }
+    },
+    {
+      "key": "search-growth-director",
+      "title": "Giám đốc tăng trưởng tìm kiếm",
+      "income": "120–350+ triệu/tháng",
+      "desc": "Cấp lãnh đạo cao trong mảng tìm kiếm, chịu trách nhiệm chiến lược tăng trưởng từ SEO, tìm kiếm có AI, nội dung, thương hiệu, dữ liệu, chuyển đổi và khả năng hiện diện của doanh nghiệp trên các nền tảng tìm kiếm.",
+      "insight": "Ở cấp giám đốc tăng trưởng tìm kiếm, SEO chỉ là nền tảng. Điều quan trọng hơn là xây hệ sinh thái hiện diện tìm kiếm, tạo nhu cầu, đo lường tác động kinh doanh và dẫn dắt doanh nghiệp thích nghi với AI Search.",
+      "tasks": [
+        "Xây dựng chiến lược tăng trưởng tìm kiếm dài hạn",
+        "Quản lý SEO, nội dung, dữ liệu tìm kiếm và phối hợp với quảng cáo, sản phẩm, thương hiệu",
+        "Định hướng hiện diện của doanh nghiệp trên Google, YouTube, nền tảng nội dung và tìm kiếm có AI",
+        "Thiết lập hệ thống đo lường tác động của tìm kiếm đến doanh thu, khách hàng và thương hiệu",
+        "Làm việc với ban lãnh đạo để biến tìm kiếm thành lợi thế cạnh tranh"
+      ],
+      "skills": [
+        "Chiến lược tăng trưởng tìm kiếm",
+        "Lãnh đạo cấp cao",
+        "Quản trị dữ liệu marketing",
+        "Tư duy thương hiệu",
+        "Quản trị thay đổi"
+      ],
+      "next": [
+        "Mở rộng phạm vi lãnh đạo sang chiến lược tăng trưởng số toàn doanh nghiệp",
+        "Xây dựng hệ thống hiện diện thương hiệu trên tìm kiếm truyền thống, tìm kiếm có AI và các nền tảng nội dung lớn",
+        "Tham gia hoạch định chiến lược khách hàng, sản phẩm, nội dung và doanh thu dựa trên dữ liệu tìm kiếm",
+        "Phát triển năng lực điều hành cấp cao để làm việc với ban lãnh đạo, tài chính, sản phẩm và công nghệ",
+        "Dẫn dắt chuyển đổi từ SEO truyền thống sang chiến lược tìm kiếm, nội dung và AI Search bền vững"
+      ],
+      "fdi": {
+        "salary": "200–600+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành, có thể trình bày chiến lược tăng trưởng tìm kiếm với tập đoàn, thị trường khu vực và đối tác quốc tế.",
+        "skills": "Chiến lược tìm kiếm, tăng trưởng tự nhiên, AI Search, quản trị thương hiệu, dữ liệu marketing, lãnh đạo tổ chức và quản trị rủi ro.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch số liệu, khả năng thích nghi với thay đổi thuật toán và trách nhiệm với tăng trưởng dài hạn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "seo-executive",
+      "title": "SEO Executive",
+      "short": "Triển khai các công việc SEO hằng ngày như nghiên cứu từ khóa, tối ưu bài viết, theo dõi thứ hạng và cập nhật báo cáo.",
+      "subtitle": "Vị trí phổ biến cho người mới bắt đầu nghề SEO.",
+      "role": "Hỗ trợ triển khai kế hoạch SEO theo hướng dẫn của SEO Specialist, trưởng nhóm hoặc trưởng phòng marketing.",
+      "responsibilities": [
+        "Đảm bảo các bài viết và trang đích được tối ưu cơ bản.",
+        "Theo dõi thứ hạng, lượt hiển thị, lượt nhấp và lỗi SEO cơ bản.",
+        "Phối hợp với content để cải thiện nội dung và liên kết nội bộ."
+      ],
+      "tasks": [
+        "Nghiên cứu từ khóa theo chủ đề được giao.",
+        "Tối ưu tiêu đề, mô tả, heading và liên kết nội bộ.",
+        "Cập nhật báo cáo thứ hạng và traffic.",
+        "Kiểm tra lỗi cơ bản trong Google Search Console."
+      ],
+      "skills": [
+        "Nghiên cứu từ khóa",
+        "SEO On-page",
+        "Google Search Console",
+        "Excel hoặc Google Sheets"
+      ],
+      "degree": [
+        "Marketing, truyền thông, thương mại điện tử, quản trị kinh doanh, công nghệ thông tin hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có khả năng viết, phân tích dữ liệu và học công cụ SEO."
+      ],
+      "day": [
+        "Sáng kiểm tra thứ hạng, lỗi website và danh sách việc cần tối ưu.",
+        "Trong ngày nghiên cứu từ khóa, tối ưu bài viết, cập nhật liên kết nội bộ và phối hợp với content.",
+        "Cuối ngày cập nhật báo cáo, ghi nhận thay đổi và gửi tiến độ cho người phụ trách."
+      ],
+      "next": "Muốn lên SEO Specialist cần hiểu sâu ý định tìm kiếm, chất lượng nội dung, SEO kỹ thuật cơ bản và cách đọc dữ liệu hiệu quả."
+    },
+    {
+      "key": "seo-specialist",
+      "title": "SEO Specialist",
+      "short": "Phụ trách chiến lược SEO cho nhóm chủ đề, sản phẩm hoặc website, từ nghiên cứu từ khóa đến tối ưu nội dung và phân tích hiệu quả.",
+      "subtitle": "Vị trí trung tâm trong đội SEO.",
+      "role": "Xây dựng và triển khai kế hoạch SEO có mục tiêu rõ ràng, theo dõi hiệu quả và đề xuất cải thiện dựa trên dữ liệu.",
+      "responsibilities": [
+        "Đảm bảo website tăng trưởng traffic chất lượng và đúng nhóm khách hàng.",
+        "Thiết kế cụm nội dung, liên kết nội bộ và kế hoạch tối ưu trang.",
+        "Phân tích nguyên nhân tăng giảm thứ hạng, traffic và chuyển đổi."
+      ],
+      "tasks": [
+        "Lập kế hoạch từ khóa và nội dung theo tháng hoặc quý.",
+        "Phân tích đối thủ SEO.",
+        "Tối ưu trang đích, bài viết và cấu trúc nội dung.",
+        "Báo cáo hiệu quả SEO và đề xuất hành động."
+      ],
+      "skills": [
+        "Chiến lược từ khóa",
+        "SEO On-page",
+        "Phân tích đối thủ",
+        "Google Analytics",
+        "Kể chuyện bằng dữ liệu"
+      ],
+      "degree": [
+        "Marketing, thương mại điện tử, truyền thông, kinh tế, công nghệ thông tin hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm triển khai SEO thực tế trên website có dữ liệu thật."
+      ],
+      "day": [
+        "Sáng kiểm tra dữ liệu Search Console, Analytics và biến động thứ hạng.",
+        "Trong ngày phân tích cơ hội từ khóa, làm việc với content, kiểm tra trang đích và theo dõi tác động tối ưu.",
+        "Cuối ngày cập nhật báo cáo, ghi chú giả thuyết và chuẩn bị việc ưu tiên tiếp theo."
+      ],
+      "next": "Có thể phát triển lên SEO cấp cao, trưởng nhóm SEO hoặc chuyên sâu theo hướng SEO kỹ thuật, SEO nội dung, SEO thương mại điện tử."
+    },
+    {
+      "key": "technical-seo-specialist",
+      "title": "SEO Technical",
+      "short": "Tập trung vào yếu tố kỹ thuật ảnh hưởng đến khả năng thu thập dữ liệu, lập chỉ mục, tốc độ, cấu trúc website và trải nghiệm tìm kiếm.",
+      "subtitle": "Phù hợp người thích kỹ thuật website, dữ liệu và xử lý lỗi hệ thống.",
+      "role": "Phân tích và cải thiện nền tảng kỹ thuật của website để công cụ tìm kiếm hiểu, thu thập và xếp hạng nội dung tốt hơn.",
+      "responsibilities": [
+        "Phát hiện lỗi thu thập dữ liệu, lập chỉ mục, chuyển hướng, sitemap và cấu trúc URL.",
+        "Phối hợp với lập trình viên để xử lý lỗi kỹ thuật ảnh hưởng đến SEO.",
+        "Theo dõi tốc độ trang, dữ liệu có cấu trúc và các vấn đề kỹ thuật quan trọng."
+      ],
+      "tasks": [
+        "Quét website bằng công cụ SEO kỹ thuật.",
+        "Kiểm tra robots.txt, sitemap, canonical, redirect và lỗi 404.",
+        "Đánh giá tốc độ trang và trải nghiệm người dùng.",
+        "Đề xuất xử lý lỗi kỹ thuật cho đội phát triển website."
+      ],
+      "skills": [
+        "SEO kỹ thuật",
+        "HTML/CSS cơ bản",
+        "Screaming Frog",
+        "Google Search Console",
+        "Dữ liệu có cấu trúc"
+      ],
+      "degree": [
+        "Công nghệ thông tin, hệ thống thông tin, marketing số hoặc ngành liên quan.",
+        "Có thể xuất phát từ SEO hoặc lập trình web nếu hiểu nguyên lý hoạt động của website."
+      ],
+      "day": [
+        "Sáng kiểm tra lỗi thu thập dữ liệu, lập chỉ mục và tốc độ trang.",
+        "Trong ngày quét website, phân tích lỗi kỹ thuật, viết yêu cầu xử lý cho đội lập trình.",
+        "Cuối ngày kiểm tra lại lỗi đã sửa và cập nhật danh sách rủi ro kỹ thuật."
+      ],
+      "next": "Có thể phát triển thành SEO Technical cấp cao, trưởng nhóm SEO, chuyên gia tối ưu website hoặc quản lý SEO kỹ thuật."
+    }
+    ],
+  "skills": [
+    {
+      "name": "Nghiên cứu từ khóa",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "SEO On-page",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "SEO kỹ thuật",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu SEO",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Chiến lược nội dung",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Tối ưu chuyển đổi",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ SEO và phân tích",
+      "items": [
+        {
+          "text": "Google Search Console",
+          "url": ""
+        },
+        {
+          "text": "Google Analytics",
+          "url": ""
+        },
+        {
+          "text": "Looker Studio",
+          "url": ""
+        },
+        {
+          "text": "Ahrefs",
+          "url": ""
+        },
+        {
+          "text": "Semrush",
+          "url": ""
+        },
+        {
+          "text": "Screaming Frog",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Công cụ nội dung và kỹ thuật",
+      "items": [
+        {
+          "text": "Google Keyword Planner",
+          "url": ""
+        },
+        {
+          "text": "PageSpeed Insights",
+          "url": ""
+        },
+        {
+          "text": "Google Trends",
+          "url": ""
+        },
+        {
+          "text": "WordPress",
+          "url": ""
+        },
+        {
+          "text": "Schema Markup Validator",
+          "url": ""
+        },
+        {
+          "text": "Excel / Google Sheets",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Google Analytics Certification",
+          "url": ""
+        },
+        {
+          "text": "Google Search Central",
+          "url": ""
+        },
+        {
+          "text": "HubSpot SEO Certification",
+          "url": ""
+        },
+        {
+          "text": "Semrush SEO Certification",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh SEO và marketing số",
+          "url": ""
+        },
+        {
+          "text": "Tư duy AI Search",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết nháp nội dung SEO",
+      "Cao",
+      "AI có thể tạo dàn ý, bản nháp, tiêu đề, mô tả và gợi ý cấu trúc nội dung nhanh hơn nhiều so với làm thủ công."
+    ],
+    [
+      "Nghiên cứu từ khóa cơ bản",
+      "Trung bình – cao",
+      "AI có thể gợi ý nhóm từ khóa và ý định tìm kiếm, nhưng vẫn cần người kiểm tra dữ liệu thật, độ cạnh tranh và giá trị kinh doanh."
+    ],
+    [
+      "Tối ưu On-page cơ bản",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ viết lại tiêu đề, mô tả, heading và đoạn mô tả, nhưng chất lượng phụ thuộc vào chiến lược và hiểu biết người dùng."
+    ],
+    [
+      "Phân tích dữ liệu SEO",
+      "Trung bình",
+      "AI có thể hỗ trợ tóm tắt dữ liệu và gợi ý giả thuyết, nhưng người làm SEO vẫn phải kiểm chứng nguyên nhân bằng dữ liệu thực tế."
+    ],
+    [
+      "Chiến lược SEO và tăng trưởng tìm kiếm",
+      "Thấp – trung bình",
+      "AI hỗ trợ phân tích và gợi ý, nhưng chiến lược vẫn cần con người hiểu thị trường, thương hiệu, sản phẩm, cạnh tranh và mục tiêu kinh doanh."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ viết nội dung SEO mà phải hiểu chiến lược tìm kiếm, ý định người dùng và giá trị kinh doanh của nội dung.",
+      "Biết dùng AI để tăng tốc nghiên cứu, lập dàn ý, kiểm tra nội dung và phân tích dữ liệu, nhưng không phụ thuộc hoàn toàn vào nội dung do AI tạo.",
+      "Tập trung vào nội dung độc đáo, có kinh nghiệm thực tế, có chiều sâu và khó bị sao chép hàng loạt.",
+      "Hiểu AI Overviews, AI Mode và cách công cụ tìm kiếm trình bày câu trả lời trực tiếp cho người dùng.",
+      "Rèn kỹ năng phân tích dữ liệu, tối ưu chuyển đổi, xây dựng thương hiệu và phối hợp với kỹ thuật website.",
+      "Biết đo lường không chỉ traffic mà cả lượt hiển thị, lượt nhấp, khách hàng tiềm năng, doanh thu và hiện diện trong kết quả tìm kiếm có AI."
+    ]
+  },
+  "forecast": [
+    [
+      "SEO truyền thống sẽ khó hơn",
+      "Những cách làm dựa vào nội dung mỏng, sao chép, nhồi từ khóa hoặc tối ưu máy móc sẽ ngày càng kém hiệu quả."
+    ],
+    [
+      "AI Search làm thay đổi cách đo hiệu quả SEO",
+      "Người làm SEO cần quan tâm thêm đến hiện diện trong kết quả tìm kiếm có AI, truy vấn dài, câu hỏi hội thoại và khả năng được trích dẫn như nguồn đáng tin cậy."
+    ],
+    [
+      "SEO gắn với thương hiệu và chuyên môn sẽ có giá trị cao hơn",
+      "Website có nội dung thật, chuyên môn rõ, trải nghiệm tốt và thương hiệu đáng tin sẽ có lợi thế hơn nội dung sản xuất hàng loạt."
+    ],
+    [
+      "SEO sẽ gần hơn với tăng trưởng kinh doanh",
+      "Doanh nghiệp sẽ yêu cầu SEO chứng minh tác động đến khách hàng tiềm năng, doanh thu, chi phí thu hút khách hàng và giá trị vòng đời khách hàng."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Content Marketing (Tiếp thị nội dung)",
+      "url": "/nghe-nghiep/content-marketing",
+      "desc": "Phù hợp người mạnh về nội dung, chiến lược chủ đề, kể chuyện thương hiệu và xây dựng tài sản nội dung dài hạn."
+    },
+    {
+      "title": "Digital Marketing (Tiếp thị số)",
+      "url": "/nghe-nghiep/digital-marketing",
+      "desc": "Phù hợp người muốn mở rộng từ SEO sang quảng cáo, mạng xã hội, email, dữ liệu, phễu chuyển đổi và chiến lược marketing số tổng thể."
+    },
+    {
+      "title": "Performance Marketing (Tiếp thị hiệu suất)",
+      "url": "/nghe-nghiep/performance-marketing",
+      "desc": "Phù hợp người thích dữ liệu, tối ưu chuyển đổi, quảng cáo trả phí, chi phí thu hút khách hàng và tăng trưởng đo lường được."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Sau sáp nhập với Bình Dương và Bà Rịa - Vũng Tàu, khu vực này tập trung mạnh thương mại điện tử, bất động sản, logistics, du lịch, công nghiệp, bán lẻ và dịch vụ số nên nhu cầu SEO rất lớn."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều doanh nghiệp giáo dục, tài chính, công nghệ, y tế, thương mại, truyền thông, bất động sản và cơ quan lớn cần phát triển kênh tìm kiếm."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Sau sáp nhập với Quảng Nam, khu vực này có nhu cầu từ du lịch, bất động sản, giáo dục, dịch vụ, công nghệ và thương mại địa phương."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Sau sáp nhập với Sóc Trăng và Hậu Giang, nhu cầu SEO tăng trong giáo dục, y tế, nông nghiệp, logistics, du lịch, bán lẻ và dịch vụ địa phương."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Sau sáp nhập với Hải Dương, khu vực này có nhu cầu SEO trong logistics, công nghiệp, bất động sản, thương mại, dịch vụ và tuyển dụng."
+    ],
+    [
+      "Làm việc từ xa",
+      "Rất cao",
+      "SEO là nghề có khả năng làm từ xa tốt, đặc biệt với người biết tiếng Anh, có kỹ năng báo cáo, quản lý dự án và hiểu SEO quốc tế."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực lớn đến từ biến động thuật toán, giảm traffic đột ngột, cạnh tranh từ đối thủ và kỳ vọng tăng trưởng liên tục.",
+        "SEO thường cần thời gian dài để có kết quả, nên người làm nghề phải chịu áp lực giải thích tiến độ với quản lý hoặc khách hàng.",
+        "Các dự án thương mại điện tử, tài chính, y tế, bất động sản và giáo dục thường có mức cạnh tranh cao, đòi hỏi SEO bài bản hơn.",
+        "Áp lực tăng khi website bị lỗi kỹ thuật, mất index, tụt thứ hạng hoặc nội dung không tạo chuyển đổi."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "SEO thường có khả năng cân bằng tốt hơn các vị trí chạy quảng cáo theo ngân sách hằng ngày, nếu quy trình làm việc rõ ràng.",
+        "Giai đoạn audit website, ra mắt dự án mới, cập nhật thuật toán hoặc xử lý khủng hoảng traffic có thể phải làm thêm giờ.",
+        "Làm agency có thể áp lực hơn vì phải quản lý nhiều khách hàng, nhiều ngành và nhiều báo cáo cùng lúc.",
+        "Làm in-house thường có cơ hội hiểu sâu sản phẩm hơn, nhưng áp lực tăng trưởng dài hạn và kết quả kinh doanh cũng rõ hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu, đọc dữ liệu và kiểm tra nội dung nhiều dễ gây mỏi mắt, đau cổ, đau lưng.",
+        "Biến động thứ hạng và traffic có thể gây căng thẳng tinh thần, đặc biệt với website phụ thuộc nhiều vào SEO.",
+        "Cần xây thói quen theo dõi dữ liệu định kỳ, tránh kiểm tra thứ hạng quá mức gây áp lực không cần thiết.",
+        "Người làm SEO nên cân bằng giữa phân tích số liệu, sáng tạo nội dung và nghỉ ngơi để tránh kiệt sức."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "SEO không miễn phí; chi phí nằm ở nội dung, kỹ thuật, công cụ, nhân sự, thời gian và cơ hội bị chậm tăng trưởng.",
+        "Traffic cao chưa chắc tốt nếu không đúng khách hàng, không tạo chuyển đổi hoặc không phục vụ mục tiêu kinh doanh.",
+        "Người chỉ biết mẹo SEO thường dễ bị tụt lại khi thuật toán và AI Search thay đổi.",
+        "SEO giỏi phải hiểu cả nội dung, kỹ thuật, dữ liệu, thương hiệu và cách doanh nghiệp kiếm tiền."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung vào từ khóa mà không hiểu ý định tìm kiếm của người dùng.",
+    "Sản xuất nhiều nội dung mỏng, trùng lặp, thiếu trải nghiệm thực tế hoặc không có giá trị khác biệt.",
+    "Không kiểm tra lỗi kỹ thuật như index, canonical, redirect, tốc độ trang và cấu trúc website.",
+    "Chỉ báo cáo traffic mà không đo khách hàng tiềm năng, doanh thu, chuyển đổi hoặc giá trị kinh doanh.",
+    "Phụ thuộc quá nhiều vào AI để viết nội dung mà không biên tập, kiểm chứng và bổ sung chuyên môn thực tế.",
+    "Không cập nhật thay đổi từ Google, AI Search và hành vi tìm kiếm mới.",
+    "Làm SEO tách rời content, kỹ thuật, sản phẩm, thương hiệu và quảng cáo."
+  ],
+  "faq": [
+    [
+      "SEO có còn đáng học trong thời AI không?",
+      "Có. SEO vẫn quan trọng, nhưng cách làm thay đổi mạnh. Người làm SEO cần hiểu AI Search, nội dung hữu ích, dữ liệu, thương hiệu và tối ưu hiện diện tìm kiếm thay vì chỉ tối ưu từ khóa."
+    ],
+    [
+      "Người mới nên bắt đầu học SEO từ đâu?",
+      "Nên bắt đầu từ nghiên cứu từ khóa, ý định tìm kiếm, SEO On-page, Google Search Console, Google Analytics, cách viết nội dung hữu ích và kiến thức kỹ thuật website cơ bản."
+    ],
+    [
+      "SEO có cần biết lập trình không?",
+      "Không bắt buộc phải lập trình giỏi, nhưng nên hiểu HTML cơ bản, cấu trúc website, tốc độ trang, dữ liệu có cấu trúc, index, sitemap, redirect và cách trao đổi với lập trình viên."
+    ],
+    [
+      "AI có làm SEO mất việc không?",
+      "AI sẽ thay thế nhiều phần việc lặp lại như viết nháp, gợi ý tiêu đề, dàn ý và phân nhóm từ khóa cơ bản. Nhưng chiến lược, hiểu người dùng, nội dung có chiều sâu, kỹ thuật website và tăng trưởng kinh doanh vẫn cần con người."
+    ],
+    [
+      "SEO mất bao lâu để có kết quả?",
+      "Thường cần vài tháng để thấy tín hiệu rõ, tùy độ cạnh tranh, chất lượng website, nội dung, kỹ thuật và thương hiệu. SEO là kênh dài hạn, không phù hợp với kỳ vọng kết quả tức thì."
+    ],
+    [
+      "SEO khác Performance Marketing như thế nào?",
+      "SEO tập trung tăng trưởng tự nhiên dài hạn từ tìm kiếm, còn Performance Marketing thường dùng quảng cáo trả phí để tạo kết quả nhanh và đo trực tiếp theo chi phí. Hai kênh nên phối hợp thay vì tách rời."
+    ],
+    [
+      "Làm SEO agency hay in-house tốt hơn?",
+      "Agency giúp học nhanh nhiều ngành, nhiều dự án và nhiều tình huống. In-house giúp hiểu sâu sản phẩm, dữ liệu và tăng trưởng dài hạn. Người mới có thể học tốt ở cả hai môi trường nếu có người hướng dẫn và dự án thật."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Phù hợp người muốn học nền tảng marketing, kinh tế, kinh doanh, thương mại điện tử và phân tích thị trường.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về marketing, kinh doanh số, thương mại điện tử, phân tích dữ liệu và quản trị doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn học marketing số, công nghệ, tiếng Anh và làm dự án thực tế sớm.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Báo chí và Tuyên truyền",
+      "strength": "Có nền tảng tốt về truyền thông, nội dung, báo chí, thương hiệu và tư duy công chúng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Thương mại",
+      "strength": "Phù hợp người muốn theo marketing, thương mại điện tử, bán lẻ, kinh doanh số và hành vi khách hàng.",
+      "url": ""
+    }
+  ],
+  "conclusion": "SEO là nghề có giá trị dài hạn trong marketing số, nhưng đang thay đổi mạnh bởi AI, thuật toán tìm kiếm và hành vi người dùng mới. Người muốn đi xa không nên chỉ học mẹo tối ưu từ khóa, mà cần phát triển năng lực chiến lược nội dung, SEO kỹ thuật, phân tích dữ liệu, tối ưu chuyển đổi, hiểu thương hiệu và thích nghi với tìm kiếm có AI. SEO giỏi trong giai đoạn mới là người biết biến nhu cầu tìm kiếm thành tài sản nội dung, khách hàng và tăng trưởng bền vững cho doanh nghiệp."
+}

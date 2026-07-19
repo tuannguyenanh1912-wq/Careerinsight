@@ -1,0 +1,686 @@
+{
+  "context": {
+    "field": "Nghệ thuật – Truyền thông – Giải trí",
+    "fieldUrl": "/linh-vuc/nghe-thuat-truyen-thong-giai-tri",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Sản xuất nội dung",
+  "lead": "Sản xuất nội dung là nghề phù hợp với người có khả năng quan sát xã hội, kể chuyện, biên tập ý tưởng, hiểu nền tảng số và biết biến thông tin thành nội dung có giá trị cho khán giả. Đây là nghề phát triển mạnh cùng video ngắn, mạng xã hội, thương mại điện tử, truyền thông thương hiệu, podcast, bản tin số, cộng đồng trực tuyến và nền kinh tế nhà sáng tạo. Tuy nhiên, để đi xa người làm nội dung cần vượt khỏi việc chỉ viết bài hoặc đăng video, phát triển năng lực chiến lược nội dung, nghiên cứu khán giả, sản xuất đa định dạng, quản lý đội nhóm, dữ liệu hiệu suất, bản quyền, đạo đức nội dung và năng lực xây dựng tài sản truyền thông dài hạn.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "8/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực cạnh tranh"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích sáng tạo",
+        "ci-good"
+      ],
+      [
+        "Hiểu hành vi khán giả",
+        "ci-good"
+      ],
+      [
+        "Bắt xu hướng tốt",
+        "ci-good"
+      ],
+      [
+        "Áp lực thuật toán cao",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại bị góp ý công khai",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình"
+      ],
+      [
+        "Tư duy ngôn ngữ",
+        "Rất cao"
+      ],
+      [
+        "Tư duy hình ảnh",
+        "Cao"
+      ],
+      [
+        "Dữ liệu hiệu suất",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Có khả năng biến một chủ đề bình thường thành nội dung dễ hiểu, đáng xem và có góc nhìn riêng.",
+      "Biết nghiên cứu khán giả, nền tảng, xu hướng, từ khóa, vấn đề xã hội và nhu cầu thông tin.",
+      "Không chỉ sáng tạo cảm tính mà biết đo hiệu quả qua lượt xem, thời lượng xem, tỷ lệ giữ chân, bình luận, chia sẻ, chuyển đổi và mức độ gắn bó cộng đồng.",
+      "Chịu được áp lực sản xuất liên tục, bị so sánh, bị góp ý, thay đổi thuật toán và vòng đời nội dung ngắn."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Sản xuất nội dung"
+    ],
+    [
+      "Tên quốc tế",
+      "Content Production / Content Creator"
+    ],
+    [
+      "Lĩnh vực",
+      "Nghệ thuật – giải trí – biểu diễn"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sáng tạo, truyền thông, biên tập, nền tảng số"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–40"
+    ],
+    [
+      "Môi trường",
+      "Công ty truyền thông, báo chí, giải trí, thương hiệu, nền tảng số, studio, agency, làm tự do hoặc xây kênh cá nhân"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Biên tập viên, quay dựng, thiết kế, nhà sáng tạo, chuyên gia chủ đề, nhãn hàng, nền tảng số, cộng đồng người xem, đối tác quảng cáo, pháp lý bản quyền"
+    ]
+  ],
+  "path": [
+    {
+      "key": "content-specialist",
+      "title": "Chuyên viên nội dung",
+      "income": "9–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề sản xuất nội dung, thường phụ trách viết bài, lên ý tưởng, biên tập nội dung ngắn, đăng tải trên nền tảng số và hỗ trợ sản xuất hình ảnh hoặc video.",
+      "insight": "Đây là giai đoạn xây nền. Người mới không nên chỉ học viết hay bắt xu hướng, mà cần hiểu khán giả, mục tiêu nội dung, lịch đăng, giọng thương hiệu, quy trình biên tập và cách đo hiệu quả cơ bản.",
+      "tasks": [
+        "Nghiên cứu chủ đề, xu hướng và nhu cầu khán giả",
+        "Viết bài, kịch bản ngắn, mô tả video, tiêu đề và nội dung mạng xã hội",
+        "Phối hợp với thiết kế, quay dựng hoặc người dẫn để sản xuất nội dung",
+        "Đăng tải, kiểm tra lỗi và theo dõi hiệu quả cơ bản"
+      ],
+      "skills": [
+        "Viết và biên tập",
+        "Tư duy kể chuyện",
+        "Nghiên cứu thông tin",
+        "Hiểu nền tảng mạng xã hội"
+      ],
+      "next": [
+        "Viết rõ ràng, đúng giọng kênh và ít lỗi",
+        "Biết xây dàn ý, tiêu đề, mở bài, lời dẫn và lời kêu gọi hành động",
+        "Hiểu các chỉ số cơ bản như lượt xem, tương tác, thời lượng xem và tỷ lệ giữ chân",
+        "Làm được nhiều định dạng như bài viết, ảnh, video ngắn, bản tin hoặc kịch bản"
+      ],
+      "fdi": {
+        "salary": "15–30 triệu/tháng",
+        "english": "Đọc hiểu tài liệu, xu hướng, báo cáo nền tảng và tham khảo nội dung quốc tế bằng tiếng Anh là lợi thế.",
+        "skills": "Viết đa nền tảng, biên tập video cơ bản, quản lý lịch nội dung, hiểu thương hiệu và dữ liệu hiệu suất.",
+        "discipline": "Yêu cầu đúng hạn, đúng giọng thương hiệu, tuân thủ quy trình phê duyệt, bản quyền và tiêu chuẩn nội dung."
+      }
+    },
+    {
+      "key": "senior-content-specialist",
+      "title": "Chuyên viên nội dung cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách các tuyến nội dung quan trọng, có khả năng xây series, định hình giọng kênh, hướng dẫn người mới và tối ưu hiệu quả nội dung theo mục tiêu.",
+      "insight": "Đây là bước chuyển từ người làm nội dung theo yêu cầu sang người sở hữu tuyến nội dung. Người làm tốt cần có góc nhìn riêng, biết phân tích khán giả và hiểu vì sao một nội dung thành công hoặc thất bại.",
+      "tasks": [
+        "Xây dựng ý tưởng, chuyên mục, series hoặc chiến dịch nội dung",
+        "Biên tập nội dung của cộng tác viên hoặc nhân sự mới",
+        "Phân tích hiệu quả nội dung và đề xuất tối ưu",
+        "Phối hợp với sản xuất, thiết kế, thương hiệu, truyền thông hoặc kinh doanh"
+      ],
+      "skills": [
+        "Chiến lược nội dung cơ bản",
+        "Biên tập nâng cao",
+        "Phân tích khán giả",
+        "Tối ưu nội dung theo nền tảng"
+      ],
+      "next": [
+        "Có khả năng quản lý lịch nội dung theo tuần/tháng",
+        "Biết xây khung nội dung cho từng nhóm khán giả",
+        "Hiểu sự khác nhau giữa nội dung giải trí, giáo dục, thương hiệu, bán hàng và cộng đồng",
+        "Rèn kỹ năng phản hồi, hướng dẫn và kiểm soát chất lượng nội dung"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu ngành, xu hướng quốc tế và có thể viết hoặc biên tập nội dung song ngữ nếu cần.",
+        "skills": "Nghiên cứu khán giả, lập kế hoạch nội dung, tối ưu nội dung ngắn, quản lý cộng tác viên, phân tích dữ liệu.",
+        "discipline": "Yêu cầu cao về nhất quán thương hiệu, bản quyền, kiểm chứng thông tin và phối hợp nhiều bộ phận."
+      }
+    },
+    {
+      "key": "content-team-leader",
+      "title": "Trưởng nhóm nội dung",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm sản xuất nội dung, phân công nhân sự, kiểm soát chất lượng, xây lịch nội dung và chịu trách nhiệm kết quả của kênh hoặc chiến dịch.",
+      "insight": "Trưởng nhóm nội dung cần chuyển từ làm tốt cá nhân sang xây hệ thống sản xuất. Thành công phụ thuộc vào khả năng biến ý tưởng thành quy trình, đào tạo đội ngũ và giữ chất lượng ổn định trong áp lực sản lượng.",
+      "tasks": [
+        "Xây dựng kế hoạch nội dung cho kênh, chiến dịch hoặc thương hiệu",
+        "Phân công biên tập viên, người viết, thiết kế, quay dựng và cộng tác viên",
+        "Duyệt nội dung, kiểm tra thông tin, giọng điệu, hình ảnh và lịch đăng",
+        "Theo dõi hiệu quả, báo cáo kết quả và đề xuất cải tiến"
+      ],
+      "skills": [
+        "Quản lý đội nhóm",
+        "Lập kế hoạch nội dung",
+        "Kiểm soát chất lượng biên tập",
+        "Đọc dữ liệu hiệu suất"
+      ],
+      "next": [
+        "Xây được quy trình sản xuất nội dung ổn định",
+        "Biết quản lý ngân sách nhỏ, cộng tác viên và lịch xuất bản",
+        "Có năng lực làm việc với nhãn hàng, đối tác, lãnh đạo hoặc bộ phận kinh doanh",
+        "Phát triển tư duy chiến lược nội dung và quản trị tài sản truyền thông"
+      ],
+      "fdi": {
+        "salary": "50–85 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để nghiên cứu xu hướng, họp với đối tác, đọc báo cáo nền tảng và quản lý nội dung đa thị trường.",
+        "skills": "Quản lý sản xuất nội dung, chiến lược kênh, phân tích dữ liệu, quản lý cộng đồng, điều phối đội sáng tạo.",
+        "discipline": "Áp lực cao về hiệu quả kênh, tốc độ phản ứng, tuân thủ thương hiệu, kiểm chứng thông tin và quy trình phê duyệt."
+      }
+    },
+    {
+      "key": "content-manager",
+      "title": "Trưởng phòng nội dung",
+      "income": "45–90 triệu/tháng",
+      "desc": "Quản lý toàn bộ hoạt động nội dung của phòng hoặc đơn vị, chịu trách nhiệm chiến lược nội dung, đội ngũ, ngân sách, tiêu chuẩn biên tập, hiệu quả kênh và phối hợp với truyền thông, kinh doanh, sản phẩm hoặc đối tác.",
+      "insight": "Ở cấp này, nội dung không còn là từng bài viết hay video riêng lẻ. Trưởng phòng nội dung phải nhìn nội dung như tài sản chiến lược: xây niềm tin, tăng nhận diện, tạo cộng đồng, hỗ trợ doanh thu và bảo vệ uy tín thương hiệu.",
+      "tasks": [
+        "Xây dựng chiến lược nội dung theo quý/năm",
+        "Quản lý đội ngũ biên tập, sáng tạo, sản xuất, cộng đồng và cộng tác viên",
+        "Kiểm soát ngân sách, lịch xuất bản, tiêu chuẩn nội dung và rủi ro truyền thông",
+        "Báo cáo hiệu quả với ban lãnh đạo và phối hợp với các phòng ban liên quan"
+      ],
+      "skills": [
+        "Chiến lược nội dung",
+        "Quản trị phòng ban",
+        "Quản lý ngân sách sản xuất",
+        "Quản trị rủi ro nội dung"
+      ],
+      "next": [
+        "Nắm vững chiến lược thương hiệu, truyền thông và kinh doanh",
+        "Biết xây hệ sinh thái kênh nội dung thay vì phụ thuộc một nền tảng",
+        "Có khả năng quản lý khủng hoảng, bản quyền, đạo đức nội dung và kiểm chứng thông tin",
+        "Phát triển tư duy lãnh đạo sáng tạo cấp cao"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với lãnh đạo vùng, đối tác quốc tế, nền tảng số và đội ngũ đa quốc gia.",
+        "skills": "Chiến lược nội dung đa kênh, quản lý thương hiệu, dữ liệu khán giả, quản trị cộng đồng, lãnh đạo sáng tạo.",
+        "discipline": "Chuẩn mực cao về trách nhiệm nội dung, bản quyền, an toàn thương hiệu, ngân sách và hiệu quả kinh doanh."
+      }
+    },
+    {
+      "key": "content-director",
+      "title": "Giám đốc nội dung",
+      "income": "70–200+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình nội dung, chịu trách nhiệm định hướng toàn bộ chiến lược nội dung, hệ sinh thái truyền thông, tài sản sáng tạo, đội ngũ, tiêu chuẩn biên tập, cộng đồng và tác động thương hiệu.",
+      "insight": "Ở cấp giám đốc nội dung, năng lực viết hay sản xuất chỉ là nền tảng. Điều quan trọng hơn là tầm nhìn nội dung, năng lực xây hệ sinh thái kênh, hiểu kinh doanh, văn hóa, dữ liệu, pháp lý, công nghệ và khả năng dẫn dắt đội ngũ sáng tạo trong môi trường biến động.",
+      "tasks": [
+        "Định hình tầm nhìn và chiến lược nội dung dài hạn",
+        "Quản lý hệ sinh thái kênh, đội ngũ, ngân sách và đối tác nội dung",
+        "Ra quyết định về định vị biên tập, chủ đề lớn, cộng đồng, bản quyền và rủi ro thương hiệu",
+        "Làm việc với ban lãnh đạo, đối tác chiến lược, nền tảng số và các đơn vị kinh doanh"
+      ],
+      "skills": [
+        "Lãnh đạo sáng tạo",
+        "Chiến lược truyền thông nội dung",
+        "Quản trị tài sản truyền thông",
+        "Ra quyết định cấp cao"
+      ],
+      "next": [
+        "Mở rộng sang giám đốc truyền thông, giám đốc thương hiệu hoặc giám đốc sáng tạo",
+        "Xây công ty nội dung, studio, mạng lưới nhà sáng tạo hoặc sản phẩm truyền thông riêng",
+        "Tham gia chiến lược kinh doanh, cộng đồng, giáo dục, giải trí hoặc truyền thông xã hội",
+        "Phát triển năng lực quản trị danh tiếng, ảnh hưởng xã hội và tài sản trí tuệ"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô doanh nghiệp, nền tảng hoặc tập đoàn truyền thông",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức chiến lược để làm việc với thị trường quốc tế, đối tác nền tảng, đội ngũ khu vực và lãnh đạo cấp cao.",
+        "skills": "Chiến lược nội dung toàn diện, lãnh đạo sáng tạo, quản trị dữ liệu khán giả, bản quyền, thương mại hóa nội dung, quản trị rủi ro.",
+        "discipline": "Áp lực rất cao, yêu cầu tầm nhìn, trách nhiệm xã hội, an toàn thương hiệu, khả năng đổi mới và tác động dài hạn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "content-creator",
+      "title": "Content Creator",
+      "short": "Tạo nội dung cho mạng xã hội, video ngắn, kênh cá nhân, thương hiệu hoặc cộng đồng số.",
+      "subtitle": "Giữ tên tiếng Anh vì đây là cách gọi phổ biến trong ngành sáng tạo nội dung số.",
+      "role": "Tạo ý tưởng, sản xuất, xuất bản và tối ưu nội dung nhằm thu hút khán giả, xây dựng cộng đồng hoặc hỗ trợ mục tiêu truyền thông – kinh doanh.",
+      "responsibilities": [
+        "Tạo nội dung đều đặn, có phong cách riêng và phù hợp với khán giả mục tiêu.",
+        "Theo dõi xu hướng, phản hồi cộng đồng và chỉ số hiệu quả để cải thiện nội dung.",
+        "Đảm bảo nội dung không vi phạm bản quyền, chính sách nền tảng và tiêu chuẩn thương hiệu."
+      ],
+      "tasks": [
+        "Lên ý tưởng video, bài đăng, ảnh, kịch bản hoặc nội dung tương tác.",
+        "Tự quay, ghi âm, viết lời, biên tập hoặc phối hợp với đội sản xuất.",
+        "Đăng nội dung, theo dõi bình luận, trả lời cộng đồng và tối ưu tiêu đề/mô tả.",
+        "Phân tích lượt xem, tỷ lệ giữ chân, chia sẻ, lưu nội dung và tăng trưởng người theo dõi."
+      ],
+      "skills": [
+        "Kể chuyện",
+        "Xuất hiện trước ống kính hoặc xây nhân vật nội dung",
+        "Biên tập video ngắn",
+        "Hiểu thuật toán nền tảng"
+      ],
+      "degree": [
+        "Không bắt buộc đúng ngành nếu có năng lực sáng tạo, kênh cá nhân hoặc sản phẩm nội dung thực tế.",
+        "Các ngành truyền thông, báo chí, marketing, thiết kế, điện ảnh, ngôn ngữ, du lịch, giáo dục hoặc chuyên môn ngách đều có lợi thế tùy định hướng nội dung."
+      ],
+      "day": [
+        "Sáng kiểm tra xu hướng, bình luận, dữ liệu kênh và lên ý tưởng mới.",
+        "Trong ngày viết kịch bản, quay, chụp, dựng, đăng hoặc phối hợp sản xuất.",
+        "Tối theo dõi phản hồi, tương tác với cộng đồng và ghi chú ý tưởng cho nội dung tiếp theo."
+      ],
+      "next": "Muốn phát triển bền vững cần xây định vị rõ, lịch sản xuất ổn định, cộng đồng trung thành, hiểu bản quyền và có mô hình kiếm tiền đa dạng."
+    },
+    {
+      "key": "bien-tap-noi-dung",
+      "title": "Biên tập nội dung",
+      "short": "Biên tập bài viết, kịch bản, video, tiêu đề, hình ảnh và đảm bảo chất lượng thông tin trước khi xuất bản.",
+      "subtitle": "Phù hợp người cẩn thận, có gu ngôn ngữ, tư duy cấu trúc và trách nhiệm với thông tin.",
+      "role": "Chỉnh sửa, kiểm tra, tổ chức và nâng cấp nội dung để đảm bảo rõ ràng, chính xác, hấp dẫn và phù hợp với giọng kênh hoặc tiêu chuẩn biên tập.",
+      "responsibilities": [
+        "Đảm bảo nội dung chính xác, dễ hiểu, nhất quán và đúng định hướng.",
+        "Kiểm tra lỗi ngôn ngữ, logic, nguồn tin, hình ảnh, bản quyền và rủi ro truyền thông.",
+        "Phối hợp với người viết, thiết kế, quay dựng, chuyên gia chủ đề và quản lý nội dung."
+      ],
+      "tasks": [
+        "Biên tập bài viết, kịch bản video, lời dẫn, tiêu đề và mô tả.",
+        "Kiểm tra nguồn thông tin, số liệu, tên riêng, bối cảnh và tính nhạy cảm.",
+        "Gợi ý cấu trúc nội dung, cách mở đầu, nhịp kể và thông điệp chính.",
+        "Duyệt nội dung trước khi đăng hoặc gửi cho cấp quản lý phê duyệt."
+      ],
+      "skills": [
+        "Ngôn ngữ tiếng Việt",
+        "Kiểm chứng thông tin",
+        "Biên tập cấu trúc",
+        "Nhận diện rủi ro nội dung"
+      ],
+      "degree": [
+        "Đại học báo chí, truyền thông, ngôn ngữ, văn học, marketing, xã hội học hoặc ngành liên quan là lợi thế.",
+        "Có thể trái ngành nếu có khả năng viết, đọc rộng, tư duy phản biện và sản phẩm biên tập thực tế."
+      ],
+      "day": [
+        "Sáng rà soát kế hoạch xuất bản và danh sách nội dung cần biên tập.",
+        "Trong ngày chỉnh sửa bản thảo, kiểm tra nguồn, trao đổi với người viết hoặc đội sản xuất.",
+        "Cuối ngày duyệt nội dung, ghi chú lỗi thường gặp và cập nhật tiêu chuẩn biên tập."
+      ],
+      "next": "Có thể phát triển lên chuyên viên nội dung cấp cao, trưởng nhóm nội dung, biên tập viên trưởng hoặc chiến lược nội dung."
+    },
+    {
+      "key": "phat-trien-noi-dung-so",
+      "title": "Phát triển nội dung số",
+      "short": "Xây dựng tuyến nội dung, lịch xuất bản, định dạng, cộng đồng và tăng trưởng kênh trên nền tảng số.",
+      "subtitle": "Vai trò kết hợp sáng tạo, dữ liệu, nền tảng và tư duy phát triển kênh.",
+      "role": "Phát triển nội dung theo hướng tăng trưởng dài hạn, tối ưu kênh, mở rộng khán giả và biến nội dung thành tài sản truyền thông.",
+      "responsibilities": [
+        "Xây dựng kế hoạch nội dung phù hợp với mục tiêu kênh hoặc thương hiệu.",
+        "Theo dõi dữ liệu tăng trưởng, hành vi khán giả và hiệu quả từng định dạng.",
+        "Đề xuất ý tưởng mới, chuyên mục, series, cộng đồng hoặc mô hình thương mại hóa."
+      ],
+      "tasks": [
+        "Nghiên cứu khán giả, đối thủ, xu hướng và từ khóa nội dung.",
+        "Xây lịch nội dung theo tuần, tháng hoặc chiến dịch.",
+        "Thử nghiệm định dạng mới như video ngắn, bản tin, podcast, livestream, nội dung cộng đồng.",
+        "Phân tích dữ liệu kênh và đề xuất tối ưu nội dung."
+      ],
+      "skills": [
+        "Chiến lược kênh",
+        "Dữ liệu nội dung",
+        "Tối ưu nền tảng",
+        "Quản lý lịch xuất bản"
+      ],
+      "degree": [
+        "Đại học truyền thông, marketing, báo chí, kinh doanh, dữ liệu, thiết kế hoặc ngành liên quan là lợi thế.",
+        "Kinh nghiệm quản lý kênh, cộng đồng, mạng xã hội hoặc dự án nội dung thực tế quan trọng hơn bằng cấp."
+      ],
+      "day": [
+        "Sáng kiểm tra chỉ số kênh, xu hướng và nội dung đang hoạt động tốt.",
+        "Trong ngày lên kế hoạch, làm việc với đội sáng tạo, thử nghiệm định dạng và tối ưu lịch đăng.",
+        "Cuối ngày cập nhật báo cáo, bài học từ dữ liệu và ý tưởng cải tiến cho chu kỳ tiếp theo."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm nội dung, trưởng phòng nội dung, quản lý cộng đồng hoặc chiến lược nội dung số."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Viết và biên tập tiếng Việt",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Tư duy kể chuyện",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu nền tảng số",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu nội dung",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý sản xuất nội dung",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ sản xuất",
+      "items": [
+        {
+          "text": "CapCut",
+          "url": ""
+        },
+        {
+          "text": "Canva",
+          "url": ""
+        },
+        {
+          "text": "Adobe Premiere Pro",
+          "url": ""
+        },
+        {
+          "text": "Adobe Photoshop",
+          "url": ""
+        },
+        {
+          "text": "Notion",
+          "url": ""
+        },
+        {
+          "text": "Google Docs",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Công cụ phân tích và quản lý kênh",
+      "items": [
+        {
+          "text": "YouTube Studio",
+          "url": ""
+        },
+        {
+          "text": "TikTok Analytics",
+          "url": ""
+        },
+        {
+          "text": "Meta Business Suite",
+          "url": ""
+        },
+        {
+          "text": "Google Trends",
+          "url": ""
+        },
+        {
+          "text": "Google Analytics",
+          "url": ""
+        },
+        {
+          "text": "Công cụ quản lý lịch nội dung",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh đọc hiểu xu hướng quốc tế",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức bản quyền nội dung",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng phỏng vấn",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng xây cộng đồng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết nháp nội dung cơ bản",
+      "Cao",
+      "AI có thể tạo dàn ý, tiêu đề, mô tả, bản nháp bài viết, kịch bản ngắn và gợi ý ý tưởng rất nhanh, làm giảm lợi thế của người chỉ viết nội dung chung chung."
+    ],
+    [
+      "Tóm tắt, chuyển định dạng và tái sử dụng nội dung",
+      "Cao",
+      "AI có thể biến một bài dài thành nhiều bài ngắn, chuyển video thành bài viết, tạo tiêu đề, mô tả, phụ đề và lịch đăng mẫu."
+    ],
+    [
+      "Sáng tạo ý tưởng, góc nhìn và xây cộng đồng",
+      "Trung bình",
+      "AI hỗ trợ gợi ý nhưng khó thay thế trải nghiệm cá nhân, gu thẩm mỹ, sự nhạy cảm văn hóa, quan sát xã hội và kết nối thật với cộng đồng."
+    ],
+    [
+      "Chiến lược nội dung, kiểm chứng thông tin và trách nhiệm biên tập",
+      "Thấp – trung bình",
+      "AI có thể hỗ trợ phân tích, nhưng quyết định nội dung, rủi ro thương hiệu, đạo đức, bản quyền và tác động xã hội vẫn cần con người chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không cạnh tranh với AI ở việc viết nháp chung chung; hãy cạnh tranh bằng góc nhìn, trải nghiệm, chuyên môn, gu biên tập và hiểu khán giả.",
+      "Biết dùng AI để nghiên cứu, tạo dàn ý, dựng lịch nội dung, tái sử dụng nội dung và kiểm tra ý tưởng nhanh hơn.",
+      "Nâng cấp năng lực kiểm chứng thông tin, bản quyền, đạo đức nội dung và đánh giá rủi ro truyền thông.",
+      "Phát triển kỹ năng sản xuất đa định dạng: bài viết, video ngắn, video dài, podcast, bản tin, livestream, cộng đồng.",
+      "Xây năng lực dữ liệu nội dung: đọc chỉ số, thử nghiệm, tối ưu tỷ lệ giữ chân, tăng trưởng cộng đồng và giá trị dài hạn của kênh."
+    ]
+  },
+  "forecast": [
+    [
+      "Video ngắn và nội dung di động tiếp tục chiếm ưu thế",
+      "Thói quen tiêu thụ nội dung trên điện thoại, video ngắn, livestream và nội dung giải trí – giáo dục ngắn sẽ tiếp tục tạo nhu cầu lớn cho người sản xuất nội dung đa định dạng."
+    ],
+    [
+      "AI làm thị trường nội dung đông và ồn hơn",
+      "Rào cản tạo nội dung giảm mạnh khiến số lượng nội dung tăng nhanh. Người có chất lượng biên tập, góc nhìn riêng, dữ liệu và uy tín cá nhân sẽ nổi bật hơn."
+    ],
+    [
+      "Nội dung gắn với thương mại và cộng đồng tăng giá trị",
+      "Nội dung không chỉ để xem mà còn để bán hàng, xây cộng đồng, giáo dục thị trường, chăm sóc khách hàng và phát triển tài sản truyền thông riêng."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Content Marketing (Tiếp thị nội dung)",
+      "url": "/nghe-nghiep/content-marketing",
+      "desc": "Phù hợp người muốn chuyển từ sản xuất nội dung sang nội dung phục vụ thương hiệu, tăng trưởng, bán hàng, truyền thông và hành trình khách hàng."
+    },
+    {
+      "title": "Sáng tạo nội dung số",
+      "url": "/nghe-nghiep/sang-tao-noi-dung-so",
+      "desc": "Phù hợp người muốn xây kênh cá nhân, cộng đồng, sản phẩm số, hợp tác thương hiệu và mô hình kiếm tiền từ tài sản nội dung."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Trung tâm lớn về truyền thông, giải trí, quảng cáo, thương mại điện tử, nhãn hàng, agency, studio, nhà sáng tạo và nền tảng số; nhu cầu sản xuất nội dung rất mạnh."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung báo chí, truyền thông, cơ quan, doanh nghiệp, giáo dục, công nghệ, thương hiệu và nhiều đội nội dung chuyên nghiệp."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Sau sáp nhập với Quảng Nam, khu vực Đà Nẵng mới có lợi thế du lịch, công nghệ, giáo dục, sự kiện và nội dung địa phương hóa."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Trung bình – cao",
+      "Khu vực Nha Trang – Cam Ranh có tiềm năng nội dung du lịch, nghỉ dưỡng, ẩm thực, khách sạn, sự kiện và thương mại địa phương."
+    ],
+    [
+      "An Giang mới",
+      "Trung bình – cao",
+      "Khu vực bao gồm Phú Quốc sau sáp nhập Kiên Giang vào An Giang, phù hợp nội dung du lịch đảo, trải nghiệm, khách sạn, ẩm thực và dịch vụ."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Có lợi thế công nghiệp, cảng biển, du lịch Cát Bà, dịch vụ và thương mại; nhu cầu nội dung địa phương và truyền thông doanh nghiệp tăng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ lịch đăng liên tục, deadline chiến dịch, thay đổi thuật toán, phản hồi công khai và yêu cầu tạo ý tưởng mới liên tục.",
+        "Nội dung có thể thành công hoặc thất bại rất nhanh, khiến người làm dễ bị cuốn vào so sánh lượt xem và tương tác.",
+        "Các nội dung liên quan đến xã hội, sức khỏe, tài chính, giáo dục, trẻ em, chính trị, văn hóa hoặc thương hiệu cần kiểm chứng kỹ và tránh rủi ro truyền thông."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Làm tại công ty thường có khung giờ ổn định hơn, nhưng mùa chiến dịch, sự kiện hoặc sản xuất video có thể phải làm ngoài giờ.",
+        "Làm tự do hoặc xây kênh cá nhân có quyền chủ động cao hơn nhưng dễ làm việc không giới hạn thời gian.",
+        "Người lên quản lý nội dung có thể ít trực tiếp sản xuất hơn nhưng chịu áp lực kết quả, ngân sách, đội ngũ và rủi ro thương hiệu lớn hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính, quay dựng, dùng điện thoại nhiều dễ gây mỏi mắt, đau cổ, mất ngủ và quá tải thông tin.",
+        "Áp lực sáng tạo liên tục có thể gây cạn ý tưởng, lo âu hiệu suất và phụ thuộc vào phản hồi mạng xã hội.",
+        "Cần thiết lập lịch nghỉ, giới hạn thời gian online, quy trình lưu ý tưởng và thói quen vận động để tránh kiệt sức."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Nghề nội dung không chỉ là sáng tạo; phần lớn thời gian là nghiên cứu, sửa, thử nghiệm, đo số liệu và làm lại.",
+        "Người viết hay chưa chắc đi xa nếu không hiểu nền tảng, khán giả, dữ liệu, thương hiệu và mô hình kiếm tiền.",
+        "Nội dung tốt cần gu, nhưng nội dung bền vững cần hệ thống sản xuất, tiêu chuẩn biên tập và chiến lược kênh."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ chạy theo xu hướng mà không xây định vị nội dung dài hạn.",
+    "Dùng AI để tạo nội dung hàng loạt nhưng không kiểm chứng thông tin, giọng điệu và bản quyền.",
+    "Không đọc dữ liệu nên không biết vì sao nội dung thành công hoặc thất bại.",
+    "Không lưu trữ ý tưởng, tài sản hình ảnh, kịch bản và bài học sau mỗi chiến dịch.",
+    "Không hiểu sự khác nhau giữa nội dung giải trí, nội dung thương hiệu, nội dung bán hàng, nội dung giáo dục và nội dung cộng đồng."
+  ],
+  "faq": [
+    [
+      "Nghề sản xuất nội dung có dễ xin việc không?",
+      "Có, vì hầu hết doanh nghiệp, kênh truyền thông, thương hiệu, nền tảng và nhà sáng tạo đều cần nội dung. Tuy nhiên, cạnh tranh cao; ứng viên có sản phẩm thực tế, khả năng viết tốt, biết video ngắn, hiểu nền tảng và đọc dữ liệu sẽ có lợi thế."
+    ],
+    [
+      "Content Creator có bắt buộc phải lộ mặt không?",
+      "Không. Có nhiều mô hình sáng tạo nội dung không cần lộ mặt như biên tập kịch bản, nội dung kiến thức, nội dung hoạt hình, nội dung giọng đọc, bản tin, cộng đồng hoặc sản xuất cho thương hiệu. Tuy nhiên, lộ mặt có thể giúp xây niềm tin nhanh hơn ở một số lĩnh vực."
+    ],
+    [
+      "AI có làm nghề nội dung mất việc không?",
+      "AI sẽ thay thế nhiều phần việc viết nháp, tổng hợp, chuyển định dạng và nội dung chung chung. Nhưng người có góc nhìn, chuyên môn, gu biên tập, khả năng kể chuyện, kiểm chứng thông tin và xây cộng đồng vẫn có giá trị cao."
+    ],
+    [
+      "Người trái ngành có làm sản xuất nội dung được không?",
+      "Có. Nhiều người làm nội dung giỏi đến từ giáo dục, tài chính, du lịch, công nghệ, nghệ thuật, y tế, thể thao hoặc các ngành chuyên môn khác. Lợi thế của người trái ngành là có kiến thức ngách nếu biết chuyển hóa thành nội dung dễ hiểu."
+    ],
+    [
+      "Muốn lên trưởng nhóm nội dung cần gì?",
+      "Cần biết lập kế hoạch nội dung, quản lý lịch xuất bản, duyệt chất lượng, hướng dẫn người mới, đọc dữ liệu, phối hợp với thiết kế/quay dựng/marketing và chịu trách nhiệm kết quả của kênh hoặc chiến dịch."
+    ],
+    [
+      "Làm nội dung có thu nhập cao không?",
+      "Có thể cao nếu phát triển lên chiến lược nội dung, quản lý đội ngũ, xây kênh cá nhân, làm nội dung cho thương hiệu lớn, thương mại hóa cộng đồng hoặc sở hữu sản phẩm truyền thông riêng. Người chỉ làm nội dung lặp lại thường khó tăng thu nhập mạnh."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Báo chí và Tuyên truyền",
+      "strength": "Mạnh về báo chí, truyền thông, biên tập, quan hệ công chúng và tư duy nội dung xã hội.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Xã hội và Nhân văn TP.HCM",
+      "strength": "Phù hợp người muốn xây nền tảng ngôn ngữ, báo chí, truyền thông, văn hóa, xã hội và nghiên cứu khán giả.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Xã hội và Nhân văn – Đại học Quốc gia Hà Nội",
+      "strength": "Có thế mạnh về báo chí, truyền thông, ngôn ngữ, xã hội học và nền tảng học thuật cho nội dung chuyên sâu.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sân khấu – Điện ảnh TP.HCM",
+      "strength": "Phù hợp người muốn phát triển nội dung hình ảnh, video, kịch bản, diễn xuất, sản xuất và kể chuyện bằng hình ảnh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Văn Lang",
+      "strength": "Có các hướng đào tạo liên quan đến truyền thông, quan hệ công chúng, thiết kế, mỹ thuật ứng dụng và sản xuất sáng tạo.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn kết hợp truyền thông, thiết kế, công nghệ, nội dung số và tư duy sản phẩm.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Sản xuất nội dung là nghề có cơ hội lớn trong thời đại truyền thông số, video ngắn, thương mại xã hội và nền kinh tế nhà sáng tạo. Tuy nhiên, đây cũng là nghề cạnh tranh cao và chịu ảnh hưởng mạnh từ AI. Người muốn đi xa cần vượt khỏi việc chỉ viết bài hoặc đăng video, nâng cấp lên chiến lược nội dung, sản xuất đa định dạng, dữ liệu hiệu suất, quản lý cộng đồng, bản quyền, đạo đức nội dung và khả năng xây tài sản truyền thông dài hạn."
+}

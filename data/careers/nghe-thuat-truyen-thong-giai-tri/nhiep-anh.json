@@ -1,0 +1,677 @@
+{
+  "context": {
+    "field": "Nghệ thuật – Truyền thông – Giải trí",
+    "fieldUrl": "/linh-vuc/nghe-thuat-truyen-thong-giai-tri",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Nhiếp ảnh",
+  "lead": "Nghề nhiếp ảnh phù hợp với người có mắt thẩm mỹ, thích kể chuyện bằng hình ảnh, kiên nhẫn với chi tiết và sẵn sàng làm việc theo dự án, sự kiện hoặc yêu cầu thương mại. Đây là nghề có cơ hội rộng trong sự kiện, quảng cáo, thương mại điện tử, thời trang, ẩm thực, bất động sản, du lịch, truyền thông xã hội và studio cá nhân. Tuy nhiên, để đi xa, nhiếp ảnh gia cần vượt khỏi việc chỉ biết bấm máy, phát triển năng lực ánh sáng, hậu kỳ, định hướng hình ảnh, quản lý khách hàng, xây dựng phong cách riêng và làm việc trong hệ sinh thái nội dung số.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "6/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "7/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực cạnh tranh"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích hình ảnh",
+        "ci-good"
+      ],
+      [
+        "Gu thẩm mỹ tốt",
+        "ci-good"
+      ],
+      [
+        "Kiên nhẫn với chi tiết",
+        "ci-good"
+      ],
+      [
+        "Thu nhập theo dự án",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại di chuyển và làm cuối tuần",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Sáng tạo",
+        "Rất cao"
+      ],
+      [
+        "Kỹ thuật thiết bị",
+        "Cao"
+      ],
+      [
+        "Giao tiếp khách hàng",
+        "Cao"
+      ],
+      [
+        "Ổn định giờ giấc",
+        "Thấp – trung bình"
+      ]
+    ],
+    "success_traits": [
+      "Có mắt quan sát tốt, biết chọn khoảnh khắc, bố cục, ánh sáng và cảm xúc.",
+      "Không chỉ chụp đẹp mà còn hiểu mục tiêu sử dụng ảnh: bán hàng, truyền thông, lưu niệm, nhận diện thương hiệu hoặc kể chuyện.",
+      "Biết làm việc với khách hàng, người mẫu, ê-kíp, địa điểm, lịch trình và yêu cầu bàn giao.",
+      "Có khả năng hậu kỳ ảnh, quản lý dữ liệu, xây dựng phong cách riêng và cập nhật công nghệ hình ảnh mới."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Nhiếp ảnh"
+    ],
+    [
+      "Tên quốc tế",
+      "Photographer"
+    ],
+    [
+      "Lĩnh vực",
+      "Nghệ thuật – giải trí – biểu diễn"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sáng tạo, hình ảnh, kỹ thuật, dịch vụ khách hàng"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–6 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–40"
+    ],
+    [
+      "Môi trường",
+      "Sự kiện, studio, địa điểm chụp, doanh nghiệp, truyền thông, làm việc tự do"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/xu hướng",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Khách hàng, thương hiệu, người mẫu, chuyên viên trang điểm, stylist, đơn vị tổ chức sự kiện, nhà hàng, khách sạn, agency, nhà sản xuất nội dung, đội quay dựng"
+    ]
+  ],
+  "path": [
+    {
+      "key": "photographer",
+      "title": "Nhiếp ảnh gia",
+      "income": "8–18 triệu/tháng nếu làm cố định; 1–5 triệu/buổi hoặc cao hơn nếu làm tự do theo dự án",
+      "desc": "Cấp khởi đầu trong nghề, thường nhận chụp sự kiện nhỏ, chân dung, sản phẩm cơ bản, ảnh studio hoặc hỗ trợ các nhiếp ảnh gia có kinh nghiệm.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên hiểu ánh sáng, bố cục, thiết bị, quy trình làm việc với khách hàng và hậu kỳ cơ bản thay vì chỉ chạy theo máy ảnh đắt tiền.",
+      "tasks": [
+        "Chụp ảnh theo yêu cầu của khách hàng hoặc trưởng nhóm",
+        "Chuẩn bị máy ảnh, ống kính, đèn, phông nền và phụ kiện",
+        "Chọn lọc, chỉnh sửa và bàn giao ảnh cơ bản",
+        "Hỗ trợ bố trí bối cảnh, hướng dẫn dáng chụp và lưu trữ dữ liệu ảnh"
+      ],
+      "skills": [
+        "Bố cục ảnh",
+        "Ánh sáng cơ bản",
+        "Sử dụng máy ảnh",
+        "Chỉnh ảnh cơ bản"
+      ],
+      "next": [
+        "Nắm chắc phơi sáng, tiêu cự, khẩu độ, tốc độ, ISO và cân bằng trắng",
+        "Biết dùng ánh sáng tự nhiên và đèn cơ bản",
+        "Xây dựng bộ ảnh mẫu đủ tốt để giới thiệu năng lực",
+        "Rèn kỹ năng giao tiếp, nhận yêu cầu và bàn giao đúng hẹn"
+      ],
+      "fdi": {
+        "salary": "12–25 triệu/tháng hoặc tính theo dự án tùy lĩnh vực",
+        "english": "Đọc hiểu yêu cầu chụp, trao đổi lịch trình và phản hồi khách hàng bằng tiếng Anh là lợi thế, đặc biệt trong khách sạn, du lịch, thương mại điện tử và thương hiệu quốc tế.",
+        "skills": "Chụp sản phẩm, sự kiện, chân dung doanh nghiệp, quản lý file, chỉnh ảnh bằng Lightroom và Photoshop.",
+        "discipline": "Yêu cầu đúng giờ, đúng nhận diện thương hiệu, bảo mật hình ảnh và quy trình bàn giao rõ ràng."
+      }
+    },
+    {
+      "key": "senior-photographer",
+      "title": "Nhiếp ảnh gia cấp cao",
+      "income": "18–35 triệu/tháng nếu làm cố định; 5–20+ triệu/dự án tùy quy mô và thương hiệu cá nhân",
+      "desc": "Nhiếp ảnh gia có kinh nghiệm, có phong cách rõ hơn, xử lý được nhiều bối cảnh chụp, yêu cầu phức tạp và có khả năng dẫn dắt một buổi chụp độc lập.",
+      "insight": "Đây là bước chuyển từ người chụp theo yêu cầu sang người giải quyết vấn đề hình ảnh. Người làm tốt cần biết tư vấn concept, ánh sáng, bối cảnh, hậu kỳ và mục tiêu sử dụng ảnh.",
+      "tasks": [
+        "Lên ý tưởng hình ảnh cho buổi chụp",
+        "Chụp các dự án sự kiện, thương mại hoặc studio có yêu cầu cao",
+        "Điều phối trợ lý, người mẫu, trang điểm, phục trang hoặc bối cảnh",
+        "Kiểm soát chất lượng hậu kỳ và phong cách hình ảnh"
+      ],
+      "skills": [
+        "Ánh sáng nâng cao",
+        "Định hướng phong cách ảnh",
+        "Hậu kỳ chuyên sâu",
+        "Làm việc với khách hàng"
+      ],
+      "next": [
+        "Xây dựng phong cách hình ảnh có thể nhận diện",
+        "Biết báo giá, lập phạm vi công việc và quản lý kỳ vọng khách hàng",
+        "Có khả năng hướng dẫn nhiếp ảnh gia junior hoặc trợ lý",
+        "Hiểu cách ảnh phục vụ truyền thông, bán hàng và thương hiệu"
+      ],
+      "fdi": {
+        "salary": "25–50 triệu/tháng hoặc thu nhập dự án cao hơn nếu có thương hiệu cá nhân mạnh",
+        "english": "Cần giao tiếp công việc với khách hàng, quản lý thương hiệu hoặc ê-kíp nước ngoài ở mức khá.",
+        "skills": "Chụp thương mại, ánh sáng studio, xử lý màu, quy trình bàn giao ảnh, phối hợp với đội nội dung và thiết kế.",
+        "discipline": "Yêu cầu cao về nhất quán hình ảnh, quản lý dữ liệu, bản quyền và deadline."
+      }
+    },
+    {
+      "key": "visual-team-lead",
+      "title": "Trưởng nhóm hình ảnh",
+      "income": "30–60 triệu/tháng; có thể cao hơn nếu quản lý nhiều dự án thương mại",
+      "desc": "Quản lý nhóm nhiếp ảnh, trợ lý, hậu kỳ hoặc phối hợp với đội nội dung để đảm bảo chất lượng hình ảnh của nhiều dự án.",
+      "insight": "Trưởng nhóm hình ảnh không chỉ chụp tốt mà còn phải tổ chức quy trình, phân công nhân sự, kiểm tra chất lượng và giữ sự nhất quán về phong cách hình ảnh.",
+      "tasks": [
+        "Lập kế hoạch chụp và phân công nhân sự",
+        "Kiểm duyệt ảnh trước khi bàn giao",
+        "Xây dựng quy trình lưu trữ, chỉnh sửa và bàn giao ảnh",
+        "Phối hợp với bộ phận nội dung, thiết kế, marketing và khách hàng"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Kiểm duyệt hình ảnh",
+        "Quy trình sản xuất ảnh",
+        "Giao tiếp đa bộ phận"
+      ],
+      "next": [
+        "Biết xây dựng tiêu chuẩn hình ảnh cho thương hiệu hoặc dự án",
+        "Có khả năng quản lý ngân sách sản xuất ảnh",
+        "Hiểu phối hợp giữa ảnh, video, thiết kế và truyền thông",
+        "Rèn năng lực trình bày ý tưởng với khách hàng hoặc lãnh đạo"
+      ],
+      "fdi": {
+        "salary": "45–80 triệu/tháng tùy ngành và quy mô đội hình ảnh",
+        "english": "Cần tiếng Anh làm việc tốt để đọc tài liệu nhận diện thương hiệu, họp dự án và phản hồi với khách hàng quốc tế.",
+        "skills": "Quản lý sản xuất hình ảnh, kiểm soát chất lượng, định hướng màu sắc, quy trình hậu kỳ và quản lý tài sản hình ảnh.",
+        "discipline": "Yêu cầu chuẩn hóa quy trình, nhất quán thương hiệu, bảo mật dữ liệu và quản lý bản quyền."
+      }
+    },
+    {
+      "key": "visual-director",
+      "title": "Giám đốc hình ảnh",
+      "income": "50–100+ triệu/tháng tùy doanh nghiệp, agency hoặc quy mô dự án",
+      "desc": "Vai trò quản lý cấp cao chịu trách nhiệm định hướng hình ảnh cho thương hiệu, chiến dịch, ấn phẩm, bộ ảnh thương mại hoặc hệ thống nội dung thị giác.",
+      "insight": "Ở cấp giám đốc hình ảnh, kỹ năng chụp chỉ là nền tảng. Điều quan trọng hơn là tư duy thương hiệu, chiến lược hình ảnh, quản lý ê-kíp và khả năng biến mục tiêu kinh doanh thành ngôn ngữ thị giác.",
+      "tasks": [
+        "Xây dựng định hướng hình ảnh cho thương hiệu hoặc chiến dịch",
+        "Duyệt concept, bố cục, màu sắc, ánh sáng và phong cách ảnh",
+        "Quản lý đội nhiếp ảnh, hậu kỳ, thiết kế và sản xuất",
+        "Làm việc với khách hàng, agency, thương hiệu hoặc ban lãnh đạo"
+      ],
+      "skills": [
+        "Chiến lược hình ảnh",
+        "Quản lý sáng tạo",
+        "Hiểu thương hiệu",
+        "Lãnh đạo ê-kíp"
+      ],
+      "next": [
+        "Phát triển tư duy sáng tạo cấp chiến dịch",
+        "Hiểu sâu về thương hiệu, khách hàng và hành vi người xem",
+        "Có năng lực quản lý nhiều dự án hình ảnh cùng lúc",
+        "Mở rộng sang vai trò giám đốc sáng tạo hoặc cố vấn hình ảnh thương hiệu"
+      ],
+      "fdi": {
+        "salary": "80–160+ triệu/tháng tùy quy mô thương hiệu hoặc agency",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với khách hàng, thương hiệu, tài liệu định hướng và đội ngũ quốc tế.",
+        "skills": "Định hướng hình ảnh thương hiệu, quản lý sản xuất, chiến lược nội dung thị giác, kiểm soát chất lượng sáng tạo.",
+        "discipline": "Áp lực cao về hiệu quả chiến dịch, tính nhất quán thương hiệu, ngân sách và chất lượng đầu ra."
+      }
+    },
+    {
+      "key": "creative-visual-director",
+      "title": "Giám đốc sáng tạo hình ảnh",
+      "income": "80–200+ triệu/tháng hoặc theo dự án lớn, tùy thương hiệu cá nhân và quy mô khách hàng",
+      "desc": "Cấp cao nhất trong lộ trình nhiếp ảnh định hướng thương mại và sáng tạo, chịu trách nhiệm xây dựng tầm nhìn hình ảnh cho thương hiệu, chiến dịch, ấn phẩm hoặc hệ sinh thái nội dung.",
+      "insight": "Ở cấp này, nhiếp ảnh không còn là công việc chụp ảnh đơn lẻ mà trở thành năng lực dẫn dắt ngôn ngữ hình ảnh, cảm xúc, câu chuyện thương hiệu và trải nghiệm thị giác trên nhiều nền tảng.",
+      "tasks": [
+        "Xây dựng tầm nhìn sáng tạo hình ảnh",
+        "Dẫn dắt ý tưởng cho chiến dịch, bộ ảnh, video ngắn hoặc nội dung đa nền tảng",
+        "Phối hợp với lãnh đạo thương hiệu, marketing, sản xuất, thiết kế và truyền thông",
+        "Quản lý tiêu chuẩn sáng tạo, ngân sách, nhân sự và đối tác hình ảnh"
+      ],
+      "skills": [
+        "Tư duy sáng tạo cấp cao",
+        "Chiến lược thương hiệu",
+        "Kể chuyện bằng hình ảnh",
+        "Lãnh đạo sáng tạo"
+      ],
+      "next": [
+        "Mở rộng sang giám đốc sáng tạo thương hiệu",
+        "Xây dựng studio hoặc công ty sản xuất hình ảnh riêng",
+        "Tư vấn hình ảnh cho thương hiệu, nghệ sĩ hoặc doanh nghiệp",
+        "Phát triển hệ sinh thái nội dung ảnh, video, đào tạo và bản quyền hình ảnh"
+      ],
+      "fdi": {
+        "salary": "150–300+ triệu/tháng hoặc theo hợp đồng tư vấn/dự án",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với thương hiệu, agency, nhà sản xuất và đối tác quốc tế.",
+        "skills": "Chiến lược sáng tạo, định hướng hình ảnh, quản lý thương hiệu, sản xuất nội dung đa nền tảng, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao về ý tưởng, hiệu quả thương hiệu, ngân sách, uy tín cá nhân và trách nhiệm sáng tạo."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nhiep-anh-gia-su-kien",
+      "title": "Nhiếp ảnh gia sự kiện",
+      "short": "Ghi lại khoảnh khắc, không khí, nhân vật và diễn biến trong sự kiện, hội nghị, cưới hỏi, ra mắt sản phẩm hoặc hoạt động thương hiệu.",
+      "subtitle": "Phù hợp người phản xạ nhanh, giao tiếp tốt và chịu được lịch làm việc cuối tuần, buổi tối.",
+      "role": "Ghi nhận hình ảnh sự kiện một cách đầy đủ, đúng khoảnh khắc, đúng yêu cầu truyền thông hoặc lưu niệm của khách hàng.",
+      "responsibilities": [
+        "Đảm bảo ảnh sự kiện đủ khoảnh khắc quan trọng, nhân vật chính và không khí tổng thể.",
+        "Chụp đúng lịch trình, đúng khu vực và đúng yêu cầu bàn giao.",
+        "Phối hợp với ban tổ chức, đội quay phim, truyền thông và khách mời."
+      ],
+      "tasks": [
+        "Trao đổi lịch trình và danh sách khoảnh khắc cần chụp.",
+        "Chuẩn bị máy ảnh, thẻ nhớ, pin, đèn và phương án dự phòng.",
+        "Chụp toàn cảnh, cận cảnh, khách mời, sân khấu, hoạt động và hậu trường.",
+        "Chọn lọc, chỉnh màu và bàn giao ảnh đúng thời hạn."
+      ],
+      "skills": [
+        "Bắt khoảnh khắc",
+        "Chụp trong điều kiện ánh sáng thay đổi",
+        "Giao tiếp tại sự kiện",
+        "Xử lý ảnh nhanh"
+      ],
+      "degree": [
+        "Không bắt buộc bằng đại học nếu có năng lực và bộ ảnh mẫu tốt.",
+        "Có thể học từ các ngành nhiếp ảnh, truyền thông, mỹ thuật, báo chí, thiết kế hoặc tự học qua thực hành."
+      ],
+      "day": [
+        "Trước sự kiện kiểm tra lịch trình, địa điểm, ánh sáng và danh sách khoảnh khắc cần chụp.",
+        "Trong sự kiện di chuyển liên tục để ghi lại khoảnh khắc, nhân vật và không khí.",
+        "Sau sự kiện sao lưu dữ liệu, lọc ảnh, chỉnh màu và bàn giao theo gói dịch vụ."
+      ],
+      "next": "Muốn phát triển cần xây dựng phong cách ảnh sự kiện rõ, tốc độ bàn giao nhanh, kỹ năng giao tiếp tốt và khả năng xử lý sự cố thiết bị."
+    },
+    {
+      "key": "nhiep-anh-gia-thuong-mai",
+      "title": "Nhiếp ảnh gia thương mại",
+      "short": "Chụp ảnh phục vụ bán hàng, quảng cáo, thương hiệu, sản phẩm, thời trang, ẩm thực, bất động sản hoặc truyền thông doanh nghiệp.",
+      "subtitle": "Thu nhập tốt nếu hiểu thương hiệu, ánh sáng, bố cục và mục tiêu kinh doanh của ảnh.",
+      "role": "Tạo ra hình ảnh có khả năng truyền tải giá trị sản phẩm, dịch vụ hoặc thương hiệu để phục vụ marketing, bán hàng và truyền thông.",
+      "responsibilities": [
+        "Đảm bảo ảnh đúng yêu cầu thương hiệu và mục tiêu sử dụng.",
+        "Làm việc với khách hàng, stylist, thiết kế, marketing hoặc agency để thống nhất concept.",
+        "Kiểm soát ánh sáng, bố cục, màu sắc, hậu kỳ và định dạng bàn giao."
+      ],
+      "tasks": [
+        "Nhận yêu cầu chụp và phân tích mục tiêu hình ảnh.",
+        "Lên ý tưởng, bố trí ánh sáng, phông nền, đạo cụ và bố cục.",
+        "Chụp sản phẩm, người mẫu, không gian hoặc hình ảnh thương hiệu.",
+        "Chỉnh sửa ảnh, xuất nhiều kích thước và bàn giao theo kênh sử dụng."
+      ],
+      "skills": [
+        "Ánh sáng thương mại",
+        "Chụp sản phẩm",
+        "Hiểu thương hiệu",
+        "Hậu kỳ ảnh"
+      ],
+      "degree": [
+        "Không bắt buộc bằng cấp nếu có bộ ảnh thương mại thuyết phục.",
+        "Lợi thế nếu học truyền thông, thiết kế, mỹ thuật, marketing, nhiếp ảnh hoặc thương mại điện tử."
+      ],
+      "day": [
+        "Sáng trao đổi yêu cầu, chuẩn bị bối cảnh, ánh sáng và đạo cụ.",
+        "Trong buổi chụp kiểm soát bố cục, chi tiết sản phẩm, màu sắc và thông điệp hình ảnh.",
+        "Sau buổi chụp chọn ảnh, chỉnh sửa, xuất file và bàn giao theo định dạng khách hàng cần."
+      ],
+      "next": "Có thể phát triển thành nhiếp ảnh gia cấp cao, trưởng nhóm hình ảnh hoặc giám đốc hình ảnh cho thương hiệu."
+    },
+    {
+      "key": "nhiep-anh-gia-studio",
+      "title": "Nhiếp ảnh gia studio",
+      "short": "Chụp chân dung, gia đình, thời trang, sản phẩm hoặc bộ ảnh cá nhân trong môi trường ánh sáng và bối cảnh được kiểm soát.",
+      "subtitle": "Phù hợp người thích kiểm soát ánh sáng, bố cục, tạo dáng và trải nghiệm khách hàng.",
+      "role": "Tạo ra bộ ảnh chất lượng trong không gian studio, đảm bảo ánh sáng, dáng chụp, cảm xúc và hậu kỳ phù hợp với nhu cầu khách hàng.",
+      "responsibilities": [
+        "Đảm bảo buổi chụp diễn ra trôi chảy và khách hàng cảm thấy thoải mái.",
+        "Kiểm soát ánh sáng, phông nền, đạo cụ, tạo dáng và chất lượng ảnh.",
+        "Phối hợp với trang điểm, làm tóc, stylist và hậu kỳ."
+      ],
+      "tasks": [
+        "Tư vấn concept, trang phục, phông nền và phong cách ảnh.",
+        "Thiết lập đèn, máy ảnh, phông nền và đạo cụ.",
+        "Hướng dẫn dáng chụp, biểu cảm và tương tác với khách hàng.",
+        "Chọn ảnh, chỉnh da, chỉnh màu và bàn giao sản phẩm."
+      ],
+      "skills": [
+        "Ánh sáng studio",
+        "Tạo dáng",
+        "Giao tiếp với khách hàng",
+        "Chỉnh ảnh chân dung"
+      ],
+      "degree": [
+        "Không bắt buộc bằng đại học; năng lực thể hiện qua bộ ảnh mẫu, trải nghiệm khách hàng và chất lượng hậu kỳ.",
+        "Có thể học từ nhiếp ảnh, mỹ thuật, thiết kế, truyền thông hoặc các khóa nghề chuyên sâu."
+      ],
+      "day": [
+        "Sáng chuẩn bị phòng chụp, thiết bị, lịch khách và concept.",
+        "Trong ngày chụp theo lịch hẹn, hướng dẫn dáng và kiểm tra ảnh ngay tại buổi chụp.",
+        "Cuối ngày chọn ảnh, sao lưu dữ liệu, chỉnh sửa và cập nhật tiến độ bàn giao."
+      ],
+      "next": "Có thể phát triển thành chủ studio, trưởng nhóm hình ảnh hoặc chuyên gia chụp chân dung, thời trang, sản phẩm."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Bố cục và ánh sáng",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Sử dụng máy ảnh và thiết bị",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Hậu kỳ ảnh",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp khách hàng",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Xây dựng phong cách hình ảnh",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Thiết bị",
+      "items": [
+        {
+          "text": "Máy ảnh",
+          "url": ""
+        },
+        {
+          "text": "Ống kính",
+          "url": ""
+        },
+        {
+          "text": "Đèn flash",
+          "url": ""
+        },
+        {
+          "text": "Đèn studio",
+          "url": ""
+        },
+        {
+          "text": "Chân máy",
+          "url": ""
+        },
+        {
+          "text": "Thẻ nhớ và ổ cứng sao lưu",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Adobe Lightroom",
+          "url": ""
+        },
+        {
+          "text": "Adobe Photoshop",
+          "url": ""
+        },
+        {
+          "text": "Capture One",
+          "url": ""
+        },
+        {
+          "text": "Canva",
+          "url": ""
+        },
+        {
+          "text": "Công cụ lưu trữ đám mây",
+          "url": ""
+        },
+        {
+          "text": "Công cụ tạo ảnh AI",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Quay video cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Dựng video ngắn",
+          "url": ""
+        },
+        {
+          "text": "Hiểu thương hiệu cá nhân",
+          "url": ""
+        },
+        {
+          "text": "Marketing nội dung",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Chỉnh màu và làm sạch ảnh cơ bản",
+      "Cao",
+      "Công cụ AI có thể hỗ trợ chỉnh màu, xóa vật thể, làm mịn da, tăng độ nét và xử lý ảnh hàng loạt nhanh hơn trước."
+    ],
+    [
+      "Tạo ảnh minh họa hoặc ảnh ý tưởng",
+      "Cao",
+      "AI có thể tạo hình ảnh theo mô tả, phù hợp cho ý tưởng, bản nháp hoặc nội dung minh họa, làm tăng cạnh tranh với ảnh stock và ảnh đơn giản."
+    ],
+    [
+      "Chụp sự kiện và bắt khoảnh khắc thật",
+      "Thấp – trung bình",
+      "AI khó thay thế hoàn toàn việc có mặt tại sự kiện thật, tương tác với con người thật và ghi lại khoảnh khắc không lặp lại."
+    ],
+    [
+      "Định hướng hình ảnh thương hiệu",
+      "Thấp – trung bình",
+      "AI hỗ trợ gợi ý phong cách và biến thể hình ảnh, nhưng chiến lược hình ảnh, cảm xúc thương hiệu và quyết định sáng tạo vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI như công cụ hỗ trợ ý tưởng, chỉnh ảnh, tạo bản nháp và tăng tốc hậu kỳ thay vì xem AI là đối thủ tuyệt đối.",
+      "Tập trung vào những giá trị AI khó thay thế: khoảnh khắc thật, cảm xúc thật, giao tiếp khách hàng, chỉ đạo buổi chụp và phong cách cá nhân.",
+      "Xây dựng bộ ảnh mẫu có câu chuyện, phong cách và nhóm khách hàng rõ ràng.",
+      "Học thêm quay video, dựng video ngắn và sản xuất nội dung để tăng cơ hội trong thị trường truyền thông số.",
+      "Hiểu bản quyền hình ảnh, quyền sử dụng ảnh, bảo mật dữ liệu và thỏa thuận bàn giao trong bối cảnh ảnh AI phát triển nhanh."
+    ]
+  },
+  "forecast": [
+    [
+      "Ảnh đơn giản và ảnh minh họa bị cạnh tranh mạnh",
+      "AI, kho ảnh sẵn có và công cụ chỉnh ảnh tự động sẽ làm giảm nhu cầu với các dịch vụ ảnh quá đơn giản, thiếu phong cách hoặc không có giá trị thực tế tại hiện trường."
+    ],
+    [
+      "Nhiếp ảnh thương mại vẫn có nhu cầu nếu gắn với thương hiệu",
+      "Doanh nghiệp vẫn cần hình ảnh thật về sản phẩm, con người, không gian, sự kiện và trải nghiệm khách hàng để xây dựng niềm tin."
+    ],
+    [
+      "Nhiếp ảnh gia cần trở thành người sản xuất nội dung hình ảnh",
+      "Thị trường ngày càng ưu tiên người biết kết hợp ảnh, video ngắn, ý tưởng nội dung, hậu kỳ nhanh và hiểu nền tảng số."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Quay dựng video",
+      "url": "/nghe-nghiep/quay-dung-video",
+      "desc": "Gần với nhiếp ảnh ở bố cục, ánh sáng và kể chuyện hình ảnh; phù hợp người muốn mở rộng sang video ngắn, sự kiện, quảng cáo hoặc nội dung số."
+    },
+    {
+      "title": "Sản xuất nội dung",
+      "url": "/nghe-nghiep/san-xuat-noi-dung",
+      "desc": "Phù hợp người muốn kết hợp hình ảnh, ý tưởng, kịch bản, mạng xã hội và truyền thông thương hiệu."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Thị trường lớn cho nhiếp ảnh thương mại, sự kiện, thời trang, ẩm thực, bất động sản, thương mại điện tử, truyền thông xã hội và studio cá nhân."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhu cầu mạnh từ sự kiện, báo chí, truyền thông doanh nghiệp, giáo dục, nghệ thuật, studio, thương hiệu và cơ quan tổ chức."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Có nhu cầu tốt ở du lịch, khách sạn, nhà hàng, bất động sản nghỉ dưỡng, sự kiện, cưới hỏi và nội dung quảng bá điểm đến."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Cơ hội đến từ doanh nghiệp, cảng biển, công nghiệp, bất động sản, sự kiện, thương mại dịch vụ và các dự án truyền thông địa phương."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Nhu cầu phát triển ở sự kiện, du lịch, ẩm thực, thương mại địa phương, giáo dục, cưới hỏi và truyền thông khu vực Tây Nam Bộ."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ deadline bàn giao ảnh, yêu cầu cảm xúc, thời tiết, ánh sáng, thiết bị và kỳ vọng của khách hàng.",
+        "Nhiếp ảnh sự kiện thường không có cơ hội chụp lại khoảnh khắc quan trọng nên đòi hỏi sự tập trung cao.",
+        "Nhiếp ảnh thương mại và studio chịu áp lực về chất lượng hình ảnh, chỉnh sửa chi tiết và sự hài lòng của khách hàng."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nghề này thường làm cuối tuần, buổi tối hoặc theo lịch sự kiện, nên thời gian cá nhân có thể không ổn định.",
+        "Người làm tự do có quyền chủ động hơn nhưng phải tự tìm khách, chăm sóc khách hàng và quản lý tài chính.",
+        "Khi lên quản lý hình ảnh hoặc giám đốc sáng tạo, thời gian chụp trực tiếp giảm nhưng áp lực ý tưởng, khách hàng và đội nhóm tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Di chuyển nhiều, mang thiết bị nặng, đứng lâu và làm việc ngoài trời có thể gây mỏi lưng, đau vai, đau cổ và mất sức.",
+        "Hậu kỳ ảnh nhiều giờ trước màn hình dễ gây mỏi mắt, đau cổ tay và căng thẳng tinh thần.",
+        "Cần chú ý tư thế làm việc, sao lưu dữ liệu, nghỉ mắt, bảo vệ thiết bị và giữ sức trong mùa cao điểm."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Máy ảnh tốt không tự tạo ra sự nghiệp; phong cách, trải nghiệm khách hàng và khả năng bán dịch vụ mới quyết định thu nhập.",
+        "Nhiều người chụp đẹp nhưng không đi xa vì yếu ở báo giá, hợp đồng, giao tiếp, lưu trữ file và quản lý kỳ vọng khách hàng.",
+        "AI làm tăng áp lực cạnh tranh, nhưng cũng giúp nhiếp ảnh gia giỏi tăng tốc hậu kỳ và mở rộng dịch vụ nếu biết sử dụng đúng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chạy theo thiết bị đắt tiền nhưng chưa nắm chắc ánh sáng, bố cục và câu chuyện hình ảnh.",
+    "Không xây dựng bộ ảnh mẫu rõ nhóm khách hàng mục tiêu.",
+    "Báo giá mơ hồ, không ghi rõ phạm vi chụp, số ảnh chỉnh sửa, thời hạn bàn giao và quyền sử dụng ảnh.",
+    "Không sao lưu dữ liệu nhiều lớp, dẫn đến rủi ro mất ảnh hoặc chậm bàn giao.",
+    "Chỉnh ảnh quá đà, chạy theo xu hướng ngắn hạn và thiếu phong cách nhận diện riêng.",
+    "Không học video, nội dung số và AI nên bị thu hẹp cơ hội trong thị trường truyền thông mới."
+  ],
+  "faq": [
+    [
+      "Nghề nhiếp ảnh có cần bằng đại học không?",
+      "Không bắt buộc. Nghề này đánh giá mạnh qua năng lực thực tế, bộ ảnh mẫu, phong cách, trải nghiệm khách hàng và khả năng bàn giao. Tuy nhiên, học truyền thông, mỹ thuật, thiết kế, báo chí hoặc nhiếp ảnh có thể giúp xây nền tốt hơn."
+    ],
+    [
+      "Người mới nên bắt đầu từ đâu?",
+      "Nên bắt đầu từ kiến thức phơi sáng, bố cục, ánh sáng, sử dụng máy ảnh, chỉnh ảnh cơ bản và xây bộ ảnh mẫu. Sau đó có thể nhận chụp sự kiện nhỏ, chân dung, sản phẩm đơn giản hoặc làm trợ lý cho nhiếp ảnh gia có kinh nghiệm."
+    ],
+    [
+      "Nhiếp ảnh có thu nhập ổn định không?",
+      "Thu nhập có thể không ổn định ở giai đoạn đầu, đặc biệt nếu làm tự do. Khi có nhóm khách hàng rõ, phong cách riêng, quy trình tốt và khả năng bán dịch vụ, thu nhập có thể tăng mạnh theo dự án."
+    ],
+    [
+      "AI có làm nghề nhiếp ảnh mất việc không?",
+      "AI ảnh hưởng mạnh đến chỉnh ảnh, ảnh minh họa và ảnh đơn giản. Tuy nhiên, chụp sự kiện thật, chân dung cảm xúc, ảnh thương mại theo bối cảnh thật, làm việc với khách hàng và định hướng hình ảnh thương hiệu vẫn cần con người."
+    ],
+    [
+      "Nhiếp ảnh gia nên chọn máy ảnh nào để bắt đầu?",
+      "Không nên bắt đầu bằng câu hỏi máy nào đắt nhất. Người mới nên chọn thiết bị phù hợp ngân sách, dễ học, có ống kính đáp ứng nhu cầu chụp chính và dành thời gian nhiều hơn cho ánh sáng, bố cục, thực hành và hậu kỳ."
+    ],
+    [
+      "Nên chuyên môn hóa hay chụp nhiều thể loại?",
+      "Giai đoạn đầu có thể thử nhiều thể loại để hiểu điểm mạnh. Khi muốn tăng giá trị, nên chọn một số hướng rõ như sự kiện, thương mại, studio, cưới, sản phẩm, ẩm thực, thời trang hoặc bất động sản."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Sân khấu – Điện ảnh Hà Nội",
+      "strength": "Phù hợp người muốn học nền tảng hình ảnh, nhiếp ảnh, điện ảnh, bố cục, ánh sáng và tư duy thị giác.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sân khấu – Điện ảnh TP.HCM",
+      "strength": "Có môi trường gần với điện ảnh, truyền hình, nhiếp ảnh, sản xuất hình ảnh và hoạt động sáng tạo tại phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Mỹ thuật Công nghiệp",
+      "strength": "Mạnh về mỹ thuật ứng dụng, bố cục, màu sắc, thiết kế và tư duy thẩm mỹ hỗ trợ tốt cho nhiếp ảnh thương mại.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Văn Lang",
+      "strength": "Có các hướng đào tạo liên quan đến thiết kế, truyền thông, mỹ thuật ứng dụng và sáng tạo hình ảnh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học RMIT Việt Nam",
+      "strength": "Phù hợp người muốn học truyền thông, thiết kế, sản xuất nội dung và môi trường làm việc quốc tế.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Nhiếp ảnh là nghề giàu tính sáng tạo, có cơ hội tốt trong truyền thông, thương mại, sự kiện, studio và nội dung số, nhưng không còn là nghề chỉ cần biết chụp ảnh đẹp. Người muốn đi xa cần có phong cách riêng, kỹ năng ánh sáng, hậu kỳ, giao tiếp khách hàng, tư duy thương hiệu, hiểu bản quyền và biết tận dụng AI, video, mạng xã hội để mở rộng giá trị nghề nghiệp."
+}

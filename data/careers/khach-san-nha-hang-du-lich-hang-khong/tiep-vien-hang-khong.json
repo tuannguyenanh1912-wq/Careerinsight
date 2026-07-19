@@ -1,0 +1,666 @@
+{
+  "context": {
+    "field": "Khách sạn – Nhà hàng – Du lịch – Hàng không",
+    "fieldUrl": "/linh-vuc/khach-san-nha-hang-du-lich-hang-khong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Tiếp viên hàng không",
+  "lead": "Nghề tiếp viên hàng không phù hợp với người có ngoại hình chỉn chu, sức khỏe tốt, giao tiếp tốt, yêu thích dịch vụ khách hàng và chịu được lịch làm việc thay đổi liên tục. Đây không chỉ là nghề phục vụ hành khách trên máy bay mà còn là nghề đảm bảo an toàn khoang khách, xử lý tình huống khẩn cấp, chăm sóc trải nghiệm chuyến bay và đại diện hình ảnh hãng hàng không. Để đi xa, tiếp viên cần vượt khỏi hình ảnh hào nhoáng bên ngoài, phát triển kỷ luật an toàn, ngoại ngữ, kỹ năng xử lý khủng hoảng, năng lực dẫn dắt tổ bay và quản lý chất lượng dịch vụ bay.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "3/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực tuyển chọn"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Giao tiếp tốt",
+        "ci-good"
+      ],
+      [
+        "Ngoại hình chỉn chu",
+        "ci-good"
+      ],
+      [
+        "Sức khỏe tốt",
+        "ci-good"
+      ],
+      [
+        "Lịch bay thất thường",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại áp lực dịch vụ",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Kỷ luật an toàn",
+        "Rất cao"
+      ],
+      [
+        "Ngoại ngữ",
+        "Cao"
+      ],
+      [
+        "Sức bền thể chất",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Giữ được thái độ bình tĩnh, lịch sự và chuyên nghiệp trong mọi tình huống.",
+      "Tuân thủ nghiêm quy trình an toàn, an ninh và tiêu chuẩn phục vụ của hãng.",
+      "Có sức khỏe tốt, khả năng thích nghi với múi giờ, lịch bay sớm, bay đêm và thời gian nghỉ không cố định.",
+      "Giao tiếp rõ ràng, biết lắng nghe, xử lý hành khách khó tính và phối hợp tốt với tổ bay."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Tiếp viên hàng không"
+    ],
+    [
+      "Tên quốc tế",
+      "Flight Attendant / Cabin Crew"
+    ],
+    [
+      "Lĩnh vực",
+      "Khách sạn – nhà hàng – du lịch – hàng không"
+    ],
+    [
+      "Nhóm tính chất",
+      "Dịch vụ, an toàn bay, giao tiếp, di chuyển"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "20–35"
+    ],
+    [
+      "Môi trường",
+      "Trên máy bay, sân bay, khách sạn lưu trú, lịch bay thay đổi"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật quy định an toàn/an ninh",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Tổ bay, phi công, điều phối bay, đào tạo tiếp viên, dịch vụ mặt đất, chăm sóc khách hàng, quản lý khai thác bay"
+    ]
+  ],
+  "path": [
+    {
+      "key": "flight-attendant",
+      "title": "Tiếp viên hàng không",
+      "income": "18–35 triệu/tháng",
+      "desc": "Cấp khởi đầu sau khi trúng tuyển và hoàn thành huấn luyện, trực tiếp thực hiện nhiệm vụ an toàn, phục vụ hành khách và phối hợp trong tổ bay.",
+      "insight": "Đây là giai đoạn làm quen với nghề thật sự. Người mới cần hiểu rằng nhiệm vụ an toàn là ưu tiên số một, còn phục vụ hành khách là phần thể hiện ra bên ngoài. Khả năng tuân thủ quy trình, giữ hình ảnh và chịu lịch bay là nền tảng để đi xa.",
+      "tasks": [
+        "Kiểm tra thiết bị an toàn và chuẩn bị khoang khách trước chuyến bay",
+        "Hướng dẫn an toàn bay cho hành khách",
+        "Phục vụ đồ ăn, thức uống và hỗ trợ hành khách trong chuyến bay",
+        "Xử lý tình huống phát sinh như hành khách khó chịu, sức khỏe bất thường hoặc thay đổi khai thác"
+      ],
+      "skills": [
+        "Giao tiếp dịch vụ",
+        "Tiếng Anh giao tiếp",
+        "Tuân thủ quy trình an toàn",
+        "Xử lý tình huống"
+      ],
+      "next": [
+        "Nắm chắc quy trình an toàn, an ninh và phục vụ trên từng loại chuyến bay",
+        "Giữ hình ảnh, tác phong và kỷ luật giờ giấc ổn định",
+        "Rèn tiếng Anh và thêm ngoại ngữ thứ hai nếu có định hướng bay quốc tế",
+        "Học cách xử lý hành khách khó tính, trẻ em, người cao tuổi và tình huống y tế cơ bản"
+      ],
+      "fdi": {
+        "salary": "30–60 triệu/tháng tùy hãng, đường bay và phụ cấp",
+        "english": "Cần tiếng Anh làm việc tốt; ngoại ngữ thứ hai như Trung, Hàn, Nhật, Pháp hoặc Đức là lợi thế lớn.",
+        "skills": "Dịch vụ khách hàng, an toàn khoang khách, giao tiếp đa văn hóa, xử lý tình huống và kỷ luật ngoại hình.",
+        "discipline": "Yêu cầu rất cao về đúng giờ, tác phong, quy trình an toàn, hình ảnh cá nhân và tiêu chuẩn phục vụ quốc tế."
+      }
+    },
+    {
+      "key": "senior-flight-attendant",
+      "title": "Tiếp viên cấp cao",
+      "income": "28–50 triệu/tháng",
+      "desc": "Tiếp viên có kinh nghiệm, thường đảm nhận trách nhiệm cao hơn trong khoang khách, hỗ trợ tiếp viên mới và xử lý các tình huống dịch vụ phức tạp hơn.",
+      "insight": "Đây là giai đoạn chuyển từ làm tốt nhiệm vụ cá nhân sang hỗ trợ chất lượng chung của tổ bay. Người làm tốt cần ổn định phong độ, biết hướng dẫn người mới và xử lý tình huống tinh tế.",
+      "tasks": [
+        "Thực hiện nhiệm vụ phục vụ ở tiêu chuẩn cao hơn",
+        "Hỗ trợ tiếp viên mới trong chuyến bay",
+        "Xử lý khiếu nại hoặc tình huống hành khách phức tạp",
+        "Đảm bảo khu vực phụ trách đạt tiêu chuẩn an toàn và dịch vụ"
+      ],
+      "skills": [
+        "Dịch vụ khách hàng nâng cao",
+        "Giao tiếp đa văn hóa",
+        "Hướng dẫn đồng nghiệp mới",
+        "Kiểm soát cảm xúc"
+      ],
+      "next": [
+        "Có hồ sơ bay ổn định, ít lỗi kỷ luật và phản hồi tốt từ khách hàng",
+        "Nắm chắc quy trình trong các tình huống bất thường",
+        "Rèn năng lực phối hợp và hỗ trợ trưởng chuyến",
+        "Phát triển phong thái lãnh đạo mềm trong tổ bay"
+      ],
+      "fdi": {
+        "salary": "45–80 triệu/tháng tùy hãng và mạng bay",
+        "english": "Cần giao tiếp tự tin với hành khách quốc tế và phối hợp tốt với tổ bay đa quốc tịch.",
+        "skills": "Dịch vụ hạng cao, xử lý khiếu nại, huấn luyện tại chỗ, tiêu chuẩn an toàn và văn hóa dịch vụ.",
+        "discipline": "Áp lực duy trì hình ảnh và chất lượng phục vụ cao, đặc biệt trên đường bay quốc tế hoặc khoang dịch vụ cao cấp."
+      }
+    },
+    {
+      "key": "chief-flight-attendant",
+      "title": "Tiếp viên trưởng",
+      "income": "40–70 triệu/tháng",
+      "desc": "Người điều phối tổ tiếp viên trong chuyến bay, chịu trách nhiệm chính về chất lượng phục vụ, tuân thủ quy trình khoang khách và báo cáo sau chuyến bay.",
+      "insight": "Tiếp viên trưởng là bước ngoặt từ người phục vụ giỏi sang người dẫn dắt tổ bay. Vai trò này cần khả năng phân công, kiểm soát chất lượng, ra quyết định nhanh và giữ sự bình tĩnh khi có sự cố.",
+      "tasks": [
+        "Phân công nhiệm vụ cho tiếp viên trong tổ bay",
+        "Kiểm tra chuẩn bị khoang khách và tiêu chuẩn phục vụ",
+        "Phối hợp với cơ trưởng, mặt đất và các bộ phận liên quan",
+        "Xử lý sự cố, khiếu nại và lập báo cáo sau chuyến bay"
+      ],
+      "skills": [
+        "Lãnh đạo tổ bay",
+        "Ra quyết định nhanh",
+        "Quản lý chất lượng phục vụ",
+        "Báo cáo và phối hợp liên bộ phận"
+      ],
+      "next": [
+        "Nắm vững quản lý tổ bay và đánh giá chất lượng chuyến bay",
+        "Có khả năng đào tạo, kèm cặp và phản hồi cho tiếp viên khác",
+        "Hiểu sâu quy trình an toàn, dịch vụ và xử lý khẩn nguy",
+        "Rèn kỹ năng quản lý xung đột và giao tiếp với nhiều cấp vận hành"
+      ],
+      "fdi": {
+        "salary": "65–110 triệu/tháng tùy hãng, đội bay và đường bay",
+        "english": "Cần tiếng Anh làm việc tốt ở cấp điều phối, báo cáo, họp vận hành và xử lý tình huống với hành khách quốc tế.",
+        "skills": "Quản lý tổ bay, tiêu chuẩn dịch vụ cao cấp, an toàn khoang khách, đào tạo tại chỗ và quản lý khủng hoảng.",
+        "discipline": "Chịu trách nhiệm cao về chất lượng tổ bay, tuân thủ quy trình và hình ảnh hãng trên từng chuyến bay."
+      }
+    },
+    {
+      "key": "cabin-crew-supervisor",
+      "title": "Giám sát tiếp viên",
+      "income": "55–100 triệu/tháng",
+      "desc": "Vai trò giám sát chất lượng đội ngũ tiếp viên, đánh giá tiêu chuẩn phục vụ, hỗ trợ đào tạo, xử lý phản hồi và tham gia cải tiến quy trình dịch vụ bay.",
+      "insight": "Ở cấp này, người làm nghề bắt đầu rời dần hoạt động bay thường xuyên để chuyển sang quản lý chất lượng, con người và tiêu chuẩn dịch vụ. Thành công phụ thuộc vào khả năng nhìn hệ thống, không chỉ kinh nghiệm cá nhân trên chuyến bay.",
+      "tasks": [
+        "Giám sát chất lượng phục vụ của tiếp viên",
+        "Đánh giá tác phong, quy trình và phản hồi khách hàng",
+        "Hỗ trợ đào tạo, kiểm tra định kỳ và cải tiến tiêu chuẩn",
+        "Phối hợp với bộ phận khai thác, đào tạo và chăm sóc khách hàng"
+      ],
+      "skills": [
+        "Giám sát chất lượng dịch vụ",
+        "Đào tạo và phản hồi",
+        "Phân tích phản hồi khách hàng",
+        "Quản lý tiêu chuẩn vận hành"
+      ],
+      "next": [
+        "Hiểu hệ thống quản lý dịch vụ bay của hãng",
+        "Biết xây dựng tiêu chuẩn, biểu mẫu đánh giá và quy trình cải tiến",
+        "Rèn kỹ năng quản lý nhân sự dịch vụ",
+        "Phát triển tư duy vận hành, dữ liệu chất lượng và trải nghiệm khách hàng"
+      ],
+      "fdi": {
+        "salary": "90–150 triệu/tháng tùy hãng và phạm vi quản lý",
+        "english": "Cần tiếng Anh chuyên nghiệp để viết báo cáo, làm việc với quản lý quốc tế và cập nhật tiêu chuẩn dịch vụ.",
+        "skills": "Quản lý chất lượng dịch vụ, huấn luyện, đánh giá năng lực, phân tích dữ liệu khách hàng và cải tiến quy trình.",
+        "discipline": "Yêu cầu cao về công bằng đánh giá, bảo mật thông tin, chuẩn hóa quy trình và khả năng xử lý vấn đề nhạy cảm."
+      }
+    },
+    {
+      "key": "inflight-service-manager",
+      "title": "Quản lý dịch vụ bay",
+      "income": "80–180+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong mảng tiếp viên và dịch vụ trên không, chịu trách nhiệm về tiêu chuẩn phục vụ, chất lượng đội ngũ, trải nghiệm hành khách, đào tạo, quy trình và hiệu quả vận hành dịch vụ bay.",
+      "insight": "Ở cấp quản lý dịch vụ bay, kinh nghiệm làm tiếp viên là nền tảng. Điều quan trọng hơn là năng lực quản trị con người, tiêu chuẩn dịch vụ, chi phí vận hành, dữ liệu khách hàng và chiến lược trải nghiệm bay.",
+      "tasks": [
+        "Xây dựng và cải tiến tiêu chuẩn dịch vụ bay",
+        "Quản lý chất lượng đội ngũ tiếp viên và trưởng chuyến",
+        "Phối hợp với khai thác bay, đào tạo, thương mại và chăm sóc khách hàng",
+        "Theo dõi chỉ số hài lòng khách hàng, khiếu nại, lỗi dịch vụ và hiệu quả cải tiến"
+      ],
+      "skills": [
+        "Quản trị dịch vụ bay",
+        "Lãnh đạo cấp phòng ban",
+        "Quản lý trải nghiệm khách hàng",
+        "Phân tích dữ liệu chất lượng dịch vụ"
+      ],
+      "next": [
+        "Mở rộng sang quản lý trải nghiệm khách hàng toàn hãng",
+        "Điều hành khối dịch vụ hàng không",
+        "Quản lý đào tạo tiếp viên hoặc tiêu chuẩn vận hành",
+        "Tư vấn dịch vụ hàng không, khách sạn cao cấp hoặc du lịch cao cấp"
+      ],
+      "fdi": {
+        "salary": "150–300+ triệu/tháng tùy hãng, thị trường và quy mô đội bay",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp quản lý, có thể làm việc với lãnh đạo khu vực, đối tác quốc tế và đơn vị đánh giá chất lượng.",
+        "skills": "Chiến lược dịch vụ bay, quản lý đội ngũ lớn, tiêu chuẩn quốc tế, dữ liệu khách hàng, quản trị thay đổi và ngân sách vận hành.",
+        "discipline": "Áp lực rất cao về chất lượng thương hiệu, an toàn dịch vụ, chi phí, nhân sự và trải nghiệm hành khách."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "tiep-vien-khoang-pho-thong",
+      "title": "Tiếp viên khoang phổ thông",
+      "short": "Phục vụ số lượng hành khách lớn, đảm bảo an toàn, trật tự và trải nghiệm cơ bản trên chuyến bay.",
+      "subtitle": "Vị trí phổ biến nhất, là nền tảng để bắt đầu nghề tiếp viên hàng không.",
+      "role": "Chăm sóc hành khách khoang phổ thông, hướng dẫn an toàn bay, phục vụ theo tiêu chuẩn hãng và xử lý các nhu cầu phổ biến trong chuyến bay.",
+      "responsibilities": [
+        "Đảm bảo hành khách tuân thủ quy định an toàn trong suốt chuyến bay.",
+        "Phục vụ đồ ăn, thức uống và hỗ trợ nhu cầu cơ bản của hành khách.",
+        "Quan sát khoang khách, phát hiện rủi ro và báo cáo kịp thời cho tiếp viên trưởng."
+      ],
+      "tasks": [
+        "Kiểm tra khoang khách, ghế ngồi, dây an toàn và thiết bị trước chuyến bay.",
+        "Chào đón, hướng dẫn chỗ ngồi và hỗ trợ hành lý xách tay đúng quy định.",
+        "Thực hiện hướng dẫn an toàn bay và phục vụ trong chuyến bay.",
+        "Hỗ trợ hành khách đặc biệt như trẻ em, người cao tuổi, người cần trợ giúp."
+      ],
+      "skills": [
+        "Giao tiếp thân thiện",
+        "Quan sát nhanh",
+        "Tiếng Anh giao tiếp",
+        "Chịu áp lực phục vụ số lượng lớn"
+      ],
+      "degree": [
+        "Tốt nghiệp trung học phổ thông trở lên; cao đẳng hoặc đại học là lợi thế.",
+        "Ưu tiên ngành du lịch, khách sạn, ngoại ngữ, dịch vụ khách hàng, hàng không hoặc quản trị kinh doanh.",
+        "Cần đạt tiêu chuẩn sức khỏe, ngoại hình, chiều cao, tầm với tay và ngoại ngữ theo yêu cầu từng hãng."
+      ],
+      "day": [
+        "Trước chuyến bay tham gia họp tổ bay, kiểm tra nhiệm vụ và thiết bị an toàn.",
+        "Trong chuyến bay phục vụ hành khách, quan sát khoang khách và xử lý nhu cầu phát sinh.",
+        "Sau chuyến bay dọn kiểm tra khoang, báo cáo vấn đề và chuẩn bị cho chặng tiếp theo nếu có."
+      ],
+      "next": "Muốn lên tiếp viên cấp cao cần bay ổn định, ít lỗi quy trình, phản hồi dịch vụ tốt, tiếng Anh khá và có khả năng hỗ trợ đồng nghiệp mới."
+    },
+    {
+      "key": "tiep-vien-khoang-thuong-gia",
+      "title": "Tiếp viên khoang thương gia",
+      "short": "Phục vụ hành khách cao cấp với tiêu chuẩn cá nhân hóa, tinh tế và yêu cầu dịch vụ khắt khe hơn.",
+      "subtitle": "Phù hợp người có phong thái chỉn chu, giao tiếp tinh tế và khả năng đọc nhu cầu khách hàng.",
+      "role": "Chăm sóc hành khách khoang thương gia, đảm bảo trải nghiệm cao cấp, riêng tư, chính xác và nhất quán theo tiêu chuẩn hãng.",
+      "responsibilities": [
+        "Đảm bảo dịch vụ khoang thương gia đúng tiêu chuẩn và mang tính cá nhân hóa.",
+        "Xử lý yêu cầu đặc biệt của khách hàng cao cấp một cách kín đáo, nhanh và chuyên nghiệp.",
+        "Phối hợp với tiếp viên trưởng để duy trì hình ảnh dịch vụ cao cấp của hãng."
+      ],
+      "tasks": [
+        "Chuẩn bị khu vực ghế, suất ăn, đồ uống và vật phẩm phục vụ khoang thương gia.",
+        "Chào đón khách hàng cao cấp, ghi nhận nhu cầu và hỗ trợ cá nhân hóa.",
+        "Phục vụ bữa ăn, đồ uống và tiện ích theo trình tự tiêu chuẩn.",
+        "Xử lý phàn nàn hoặc yêu cầu nhạy cảm với thái độ điềm tĩnh."
+      ],
+      "skills": [
+        "Dịch vụ cao cấp",
+        "Giao tiếp tinh tế",
+        "Tiếng Anh tốt",
+        "Quan sát và cá nhân hóa trải nghiệm"
+      ],
+      "degree": [
+        "Tốt nghiệp trung học phổ thông trở lên; cao đẳng, đại học hoặc kinh nghiệm dịch vụ cao cấp là lợi thế.",
+        "Ưu tiên nền tảng khách sạn cao cấp, nhà hàng cao cấp, du lịch, ngoại ngữ hoặc chăm sóc khách hàng.",
+        "Cần đạt tiêu chuẩn hình ảnh, tác phong và ngoại ngữ cao hơn mức cơ bản."
+      ],
+      "day": [
+        "Trước chuyến bay kiểm tra danh sách khách, suất ăn đặc biệt và tiêu chuẩn phục vụ khoang.",
+        "Trong chuyến bay phục vụ theo nhịp độ tinh tế, quan sát nhu cầu và giảm tối đa phiền hà cho khách.",
+        "Sau chuyến bay ghi nhận phản hồi, vấn đề dịch vụ và điểm cần cải thiện."
+      ],
+      "next": "Có thể phát triển thành tiếp viên cấp cao, tiếp viên trưởng hoặc chuyển sang chăm sóc khách hàng cao cấp."
+    },
+    {
+      "key": "tiep-vien-truong",
+      "title": "Tiếp viên trưởng",
+      "short": "Điều phối tổ tiếp viên, kiểm soát an toàn khoang khách, chất lượng phục vụ và báo cáo sau chuyến bay.",
+      "subtitle": "Vai trò lãnh đạo trực tiếp trong tổ bay.",
+      "role": "Lãnh đạo tổ tiếp viên trên chuyến bay, phân công nhiệm vụ, xử lý tình huống và chịu trách nhiệm về chất lượng phục vụ khoang khách.",
+      "responsibilities": [
+        "Đảm bảo tổ tiếp viên tuân thủ quy trình an toàn, an ninh và dịch vụ.",
+        "Phối hợp với cơ trưởng, mặt đất và các bộ phận vận hành khi có phát sinh.",
+        "Đánh giá tình trạng chuyến bay, xử lý khiếu nại và lập báo cáo sau chuyến."
+      ],
+      "tasks": [
+        "Chủ trì họp tổ tiếp viên trước chuyến bay.",
+        "Phân công vị trí, nhiệm vụ và kiểm tra tiêu chuẩn chuẩn bị.",
+        "Theo dõi chất lượng phục vụ trong chuyến bay.",
+        "Xử lý tình huống bất thường, khiếu nại hoặc rủi ro an toàn khoang khách."
+      ],
+      "skills": [
+        "Lãnh đạo tổ bay",
+        "Ra quyết định",
+        "Quản lý xung đột",
+        "Báo cáo và đánh giá chất lượng"
+      ],
+      "degree": [
+        "Thường yêu cầu kinh nghiệm bay thực tế nhiều năm và hoàn thành các khóa huấn luyện, đánh giá nội bộ của hãng.",
+        "Ngoại ngữ, hồ sơ kỷ luật tốt, năng lực phục vụ và năng lực dẫn dắt là yếu tố quan trọng hơn bằng cấp ban đầu."
+      ],
+      "day": [
+        "Trước chuyến bay họp tổ bay, phân công nhiệm vụ và kiểm tra điều kiện khai thác.",
+        "Trong chuyến bay theo dõi an toàn, dịch vụ, phối hợp với buồng lái và xử lý phát sinh.",
+        "Sau chuyến bay hoàn tất báo cáo, phản hồi chất lượng và ghi nhận vấn đề vận hành."
+      ],
+      "next": "Có thể phát triển lên giám sát tiếp viên, đào tạo tiếp viên hoặc quản lý dịch vụ bay."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tiếng Anh giao tiếp",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Dịch vụ khách hàng",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "An toàn khoang khách",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Xử lý tình huống",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý hình ảnh cá nhân",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ và hệ thống",
+      "items": [
+        {
+          "text": "Hệ thống lịch bay của hãng",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị an toàn khoang khách",
+          "url": ""
+        },
+        {
+          "text": "Bộ đàm hoặc hệ thống liên lạc nội bộ trên tàu bay",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị bán hàng trên chuyến bay",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng báo cáo sau chuyến bay",
+          "url": ""
+        },
+        {
+          "text": "Tài liệu quy trình khai thác khoang khách",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và điều kiện",
+      "items": [
+        {
+          "text": "Chứng nhận huấn luyện an toàn khoang khách theo quy định hãng và nhà chức trách",
+          "url": ""
+        },
+        {
+          "text": "Kiểm tra sức khỏe hàng không",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ tiếng Anh như TOEIC hoặc IELTS",
+          "url": ""
+        },
+        {
+          "text": "Ngoại ngữ thứ hai",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Kinh nghiệm khách sạn hoặc nhà hàng cao cấp",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng sơ cứu cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Giao tiếp đa văn hóa",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng xử lý khủng hoảng dịch vụ",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Trả lời câu hỏi thông tin chuyến bay",
+      "Trung bình – cao",
+      "Trợ lý số, ứng dụng hãng và hệ thống chăm sóc khách hàng có thể hỗ trợ hành khách về hành lý, cửa ra tàu bay, giờ bay và quy định cơ bản."
+    ],
+    [
+      "Cá nhân hóa dịch vụ khách hàng",
+      "Trung bình",
+      "Dữ liệu khách hàng có thể giúp gợi ý nhu cầu, suất ăn, ưu tiên và lịch sử phản hồi, nhưng tiếp viên vẫn cần giao tiếp tinh tế và xử lý thực tế."
+    ],
+    [
+      "Báo cáo sau chuyến bay",
+      "Trung bình",
+      "Công cụ số có thể hỗ trợ nhập báo cáo, tổng hợp phản hồi và phân loại sự cố, nhưng vẫn cần con người xác nhận bối cảnh và trách nhiệm."
+    ],
+    [
+      "An toàn khoang khách và xử lý khẩn nguy",
+      "Thấp",
+      "AI không thể thay thế vai trò con người trong sơ tán, trấn an hành khách, sơ cứu, xử lý cháy khói hoặc phối hợp tổ bay trong tình huống khẩn cấp."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Nâng cấp năng lực từ phục vụ cơ bản sang an toàn, xử lý tình huống và dịch vụ cá nhân hóa.",
+      "Rèn ngoại ngữ thực dụng, đặc biệt là tiếng Anh nghe nói và ngoại ngữ thứ hai theo thị trường bay.",
+      "Học cách dùng hệ thống số của hãng, báo cáo dữ liệu chất lượng và phản hồi khách hàng.",
+      "Phát triển kỹ năng quản lý cảm xúc, xử lý khủng hoảng, sơ cứu và chăm sóc hành khách đặc biệt.",
+      "Chuẩn bị lộ trình sau bay như đào tạo tiếp viên, giám sát dịch vụ, chăm sóc khách hàng, khách sạn hoặc quản lý trải nghiệm khách hàng."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu tiếp viên phục hồi cùng tăng trưởng hàng không",
+      "Thị trường hàng không Việt Nam đã phục hồi mạnh sau giai đoạn khó khăn, đặc biệt nhờ khách quốc tế, du lịch và mở rộng đội bay. Nhu cầu tiếp viên có xu hướng tăng nhưng vẫn cạnh tranh cao vì tiêu chuẩn tuyển chọn nghiêm ngặt."
+    ],
+    [
+      "Tiêu chuẩn dịch vụ và an toàn ngày càng cao",
+      "Hãng hàng không không chỉ tuyển người có ngoại hình và ngoại ngữ, mà còn coi trọng kỷ luật, sức khỏe, khả năng xử lý tình huống, dịch vụ đa văn hóa và hồ sơ tuân thủ."
+    ],
+    [
+      "Tiếp viên cần chuẩn bị nghề thứ hai từ sớm",
+      "Do đặc thù sức khỏe, lịch bay và độ tuổi phát triển mạnh, người làm tiếp viên nên chuẩn bị năng lực chuyển sang đào tạo, giám sát, khách sạn, chăm sóc khách hàng hoặc quản lý dịch vụ."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Quản trị khách sạn",
+      "url": "/nghe-nghiep/quan-tri-khach-san",
+      "desc": "Phù hợp với tiếp viên có kinh nghiệm dịch vụ cao cấp, ngoại ngữ, tác phong chuyên nghiệp và khả năng chăm sóc khách quốc tế."
+    },
+    {
+      "title": "Chăm sóc khách hàng",
+      "url": "/nghe-nghiep/cham-soc-khach-hang",
+      "desc": "Gần với tiếp viên ở năng lực giao tiếp, xử lý khiếu nại, giữ hình ảnh thương hiệu và phục vụ khách hàng trong tình huống áp lực."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Trung tâm hàng không lớn phía Nam với sân bay Tân Sơn Nhất, nhiều đường bay quốc tế, hãng bay, dịch vụ mặt đất, du lịch và khách sạn cao cấp."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Trung tâm hàng không lớn phía Bắc với sân bay Nội Bài, nhiều hãng bay, cơ quan quản lý, trung tâm đào tạo và mạng bay quốc tế."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Điểm đến du lịch – hàng không quan trọng miền Trung, mạnh về khách quốc tế, nghỉ dưỡng, khách sạn và dịch vụ sân bay."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Cao",
+      "Khu vực du lịch biển quốc tế với sân bay Cam Ranh, nhu cầu lớn về hàng không, khách sạn, nghỉ dưỡng và dịch vụ khách quốc tế."
+    ],
+    [
+      "Kiên Giang mới",
+      "Trung bình – cao",
+      "Gắn với Phú Quốc, du lịch nghỉ dưỡng và đường bay quốc tế; phù hợp với người muốn phát triển trong hệ sinh thái hàng không – du lịch."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ lịch bay thay đổi, bay sớm, bay đêm, lệch múi giờ và yêu cầu luôn giữ hình ảnh chuyên nghiệp.",
+        "Tiếp viên phải xử lý nhiều kiểu hành khách, từ khách khó tính, trẻ em, người cao tuổi đến tình huống sức khỏe hoặc an toàn.",
+        "Sai sót trong quy trình an toàn, thái độ phục vụ hoặc kỷ luật giờ giấc có thể ảnh hưởng lớn đến đánh giá nghề nghiệp."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Lịch làm việc không cố định, có thể bay cuối tuần, ngày lễ, Tết hoặc nghỉ xa nhà nhiều ngày.",
+        "Người mới thường khó chủ động lịch cá nhân, càng lên cấp cao khả năng chủ động có thể tốt hơn nhưng trách nhiệm cũng lớn hơn.",
+        "Nghề phù hợp với người có gia đình hiểu và chấp nhận đặc thù di chuyển, lịch nghỉ lệch và thay đổi kế hoạch đột xuất."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Bay nhiều có thể gây mệt mỏi, khô da, rối loạn giấc ngủ, đau chân, đau lưng và ảnh hưởng nhịp sinh học.",
+        "Áp lực giữ ngoại hình, cân nặng, tác phong và sức khỏe đạt chuẩn có thể tạo căng thẳng dài hạn.",
+        "Cần chủ động ngủ bù, uống nước, tập luyện, chăm sóc da, kiểm tra sức khỏe và quản lý năng lượng."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Nghề tiếp viên không chỉ đẹp và được đi nhiều; phần lớn thời gian là kỷ luật, phục vụ, chịu áp lực và xử lý tình huống.",
+        "Ngoại hình giúp qua vòng đầu, nhưng sự bền nghề phụ thuộc vào sức khỏe, thái độ, ngoại ngữ, kỷ luật và khả năng phục vụ.",
+        "Người không chuẩn bị lộ trình sau bay có thể gặp khó khi muốn chuyển nghề sau nhiều năm làm việc theo lịch bay."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung vào ngoại hình mà xem nhẹ tiếng Anh, sức khỏe và kỷ luật an toàn.",
+    "Nghĩ tiếp viên hàng không chỉ là phục vụ đồ ăn, thức uống mà không hiểu vai trò an toàn khoang khách.",
+    "Không chuẩn bị tâm lý cho lịch bay thất thường, xa nhà và áp lực dịch vụ.",
+    "Thiếu kỹ năng kiểm soát cảm xúc khi gặp hành khách khó tính hoặc tình huống căng thẳng.",
+    "Không xây dựng lộ trình dài hạn sau khi không còn muốn bay thường xuyên."
+  ],
+  "faq": [
+    [
+      "Nghề tiếp viên hàng không có khó trúng tuyển không?",
+      "Khó và cạnh tranh cao. Ứng viên thường phải đáp ứng yêu cầu về độ tuổi, chiều cao, tầm với tay, ngoại hình, sức khỏe, tiếng Anh, kỹ năng giao tiếp và phong thái dịch vụ. Mỗi hãng có tiêu chuẩn riêng và có thể thay đổi theo từng đợt tuyển."
+    ],
+    [
+      "Tiếp viên hàng không có bắt buộc phải giỏi tiếng Anh không?",
+      "Có. Tiếng Anh là yêu cầu rất quan trọng vì tiếp viên phải giao tiếp với hành khách quốc tế, hiểu quy trình, xử lý tình huống và phối hợp trong môi trường hàng không. Ngoại ngữ thứ hai là lợi thế lớn."
+    ],
+    [
+      "Làm tiếp viên hàng không có được đi nhiều nơi không?",
+      "Có, nhưng không nên chỉ nhìn vào khía cạnh du lịch. Lịch bay có thể dày, thời gian nghỉ tại điểm đến ngắn, lệch múi giờ và phải luôn đảm bảo sức khỏe, hình ảnh, đúng giờ."
+    ],
+    [
+      "Tiếp viên hàng không có thể làm nghề đến bao nhiêu tuổi?",
+      "Tùy hãng, sức khỏe, tiêu chuẩn khai thác và định hướng cá nhân. Nhiều người bay trong giai đoạn trẻ, sau đó chuyển sang tiếp viên trưởng, giám sát, đào tạo, chăm sóc khách hàng, khách sạn hoặc quản lý dịch vụ."
+    ],
+    [
+      "AI có thay thế tiếp viên hàng không không?",
+      "Khó thay thế hoàn toàn. AI có thể hỗ trợ thông tin, báo cáo và cá nhân hóa dịch vụ, nhưng an toàn khoang khách, sơ cứu, sơ tán, trấn an hành khách và xử lý khẩn nguy vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Hàng không Việt Nam",
+      "strength": "Phù hợp người muốn học nền tảng hàng không, quản trị dịch vụ hàng không, khai thác vận tải hàng không và môi trường sân bay.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về quản trị kinh doanh, du lịch, dịch vụ và quản lý, phù hợp định hướng quản lý dịch vụ về sau.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Thương mại",
+      "strength": "Phù hợp người muốn theo dịch vụ, du lịch, khách sạn, thương mại và chăm sóc khách hàng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Văn Lang",
+      "strength": "Có các hướng đào tạo về du lịch, khách sạn, truyền thông và dịch vụ, phù hợp người muốn phát triển trong ngành dịch vụ.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Hoa Sen",
+      "strength": "Có thế mạnh về du lịch, khách sạn, ngoại ngữ và môi trường dịch vụ quốc tế.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Tiếp viên hàng không là nghề có sức hút lớn nhờ môi trường quốc tế, thu nhập khá, cơ hội di chuyển và hình ảnh chuyên nghiệp. Tuy nhiên, đây cũng là nghề có tiêu chuẩn tuyển chọn khắt khe, áp lực cao và đòi hỏi sức khỏe, ngoại ngữ, kỷ luật an toàn, khả năng phục vụ và kiểm soát cảm xúc rất tốt. Người muốn đi xa nên phát triển từ tiếp viên phục vụ tốt thành người quản lý an toàn, chất lượng dịch vụ, trải nghiệm khách hàng và đội ngũ tiếp viên."
+}

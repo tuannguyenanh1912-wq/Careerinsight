@@ -1,0 +1,669 @@
+{
+  "context": {
+    "field": "Bán hàng – Phát triển kinh doanh – Dịch vụ khách hàng",
+    "fieldUrl": "/linh-vuc/ban-hang-phat-trien-kinh-doanh-dich-vu-khach-hang",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Account Management (Quản lý khách hàng)",
+  "lead": "Account Management là nghề quản lý, duy trì và phát triển doanh thu từ khách hàng hiện hữu, đặc biệt trong môi trường doanh nghiệp với doanh nghiệp. Nghề này phù hợp với người giao tiếp tốt, biết giữ quan hệ, hiểu nhu cầu kinh doanh của khách hàng và có khả năng phối hợp nội bộ để giải quyết vấn đề. Để đi xa, người làm Account Management cần vượt khỏi vai trò chăm sóc khách hàng thông thường, phát triển năng lực quản lý danh mục khách hàng, tăng trưởng doanh thu, thương lượng hợp đồng, giữ chân khách hàng lớn và xây dựng quan hệ đối tác dài hạn.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Giao tiếp tốt",
+        "ci-good"
+      ],
+      [
+        "Thích làm việc với khách hàng",
+        "ci-good"
+      ],
+      [
+        "Tư duy kinh doanh",
+        "ci-good"
+      ],
+      [
+        "Áp lực chỉ tiêu doanh thu",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại thương lượng",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Tư duy quan hệ",
+        "Rất cao"
+      ],
+      [
+        "Logic kinh doanh",
+        "Cao"
+      ],
+      [
+        "Sáng tạo",
+        "Trung bình"
+      ]
+    ],
+    "success_traits": [
+      "Biết xây dựng lòng tin với khách hàng qua sự nhất quán, đúng hẹn và giải quyết vấn đề thực tế.",
+      "Hiểu sản phẩm, dịch vụ, quy trình vận hành và bối cảnh kinh doanh của khách hàng.",
+      "Có khả năng phối hợp nội bộ với bán hàng, vận hành, kỹ thuật, tài chính, pháp lý và chăm sóc khách hàng.",
+      "Biết phát hiện cơ hội tăng doanh thu, gia hạn hợp đồng, bán thêm và bán chéo mà không làm khách hàng khó chịu."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Account Management"
+    ],
+    [
+      "Tên tiếng Việt",
+      "Quản lý khách hàng"
+    ],
+    [
+      "Tên quốc tế",
+      "Account Management / Account Manager"
+    ],
+    [
+      "Lĩnh vực",
+      "Bán hàng – phát triển kinh doanh – dịch vụ khách hàng"
+    ],
+    [
+      "Nhóm tính chất",
+      "Quan hệ khách hàng, doanh thu, dịch vụ, thương lượng"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–40"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, gặp khách hàng, họp trực tuyến, đi công tác khi cần"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật thị trường/sản phẩm",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Khách hàng, đối tác, đội bán hàng, chăm sóc khách hàng, vận hành, kỹ thuật, marketing, tài chính, pháp chế, ban lãnh đạo khách hàng"
+    ]
+  ],
+  "path": [
+    {
+      "key": "account-management-specialist",
+      "title": "Chuyên viên quản lý khách hàng",
+      "income": "10–18 triệu/tháng + thưởng",
+      "desc": "Cấp khởi đầu trong nghề quản lý khách hàng, thường phụ trách một nhóm khách hàng hiện hữu, theo dõi nhu cầu, xử lý yêu cầu, hỗ trợ gia hạn và duy trì mức độ hài lòng.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần hiểu sản phẩm, quy trình nội bộ, cách giao tiếp với khách hàng và cách xử lý vấn đề đúng hẹn thay vì chỉ phản hồi yêu cầu một cách thụ động.",
+      "tasks": [
+        "Theo dõi danh sách khách hàng được phân công",
+        "Tiếp nhận và xử lý yêu cầu của khách hàng",
+        "Cập nhật tình trạng hợp đồng, đơn hàng, thanh toán hoặc dịch vụ",
+        "Phối hợp với các bộ phận nội bộ để giải quyết vấn đề"
+      ],
+      "skills": [
+        "Giao tiếp khách hàng",
+        "Quản lý thông tin khách hàng",
+        "Hiểu sản phẩm/dịch vụ",
+        "Theo dõi công việc và cam kết"
+      ],
+      "next": [
+        "Nắm rõ sản phẩm, quy trình bán hàng và quy trình phục vụ khách hàng",
+        "Biết ghi nhận lịch sử làm việc với khách hàng trên hệ thống quản lý quan hệ khách hàng",
+        "Xử lý được khiếu nại cơ bản và tình huống phát sinh",
+        "Rèn kỹ năng phát hiện cơ hội gia hạn, bán thêm và bán chéo"
+      ],
+      "fdi": {
+        "salary": "15–30 triệu/tháng + thưởng",
+        "english": "Cần đọc hiểu email, hợp đồng, tài liệu sản phẩm và trao đổi công việc cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Sử dụng hệ thống quản lý quan hệ khách hàng, báo cáo khách hàng, theo dõi chỉ tiêu, phối hợp đa bộ phận.",
+        "discipline": "Yêu cầu cao về phản hồi đúng hạn, cập nhật dữ liệu đầy đủ, giữ cam kết và tuân thủ quy trình phục vụ khách hàng."
+      }
+    },
+    {
+      "key": "senior-account-management-specialist",
+      "title": "Chuyên viên cấp cao",
+      "income": "18–35 triệu/tháng + thưởng",
+      "desc": "Phụ trách nhóm khách hàng có giá trị cao hơn, xử lý yêu cầu phức tạp, tham gia đàm phán gia hạn, mở rộng hợp đồng và bảo vệ doanh thu hiện hữu.",
+      "insight": "Đây là bước chuyển từ chăm sóc khách hàng sang quản lý doanh thu từ khách hàng. Người làm tốt cần hiểu nhu cầu kinh doanh, ngân sách, người ra quyết định và rủi ro rời bỏ của từng khách hàng.",
+      "tasks": [
+        "Quản lý danh mục khách hàng có giá trị cao",
+        "Theo dõi mức độ hài lòng và rủi ro mất khách",
+        "Đề xuất phương án gia hạn, bán thêm hoặc bán chéo",
+        "Làm việc với khách hàng về hợp đồng, giá, phạm vi dịch vụ và vấn đề phát sinh"
+      ],
+      "skills": [
+        "Quản lý danh mục khách hàng",
+        "Thương lượng",
+        "Phân tích nhu cầu khách hàng",
+        "Báo cáo doanh thu và rủi ro"
+      ],
+      "next": [
+        "Biết xây dựng kế hoạch phát triển từng khách hàng quan trọng",
+        "Hiểu chỉ tiêu doanh thu, tỷ lệ giữ chân và giá trị vòng đời khách hàng",
+        "Có khả năng phối hợp nội bộ để xử lý vấn đề phức tạp",
+        "Rèn kỹ năng trình bày giải pháp và thương lượng với nhiều cấp khách hàng"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng + thưởng",
+        "english": "Cần giao tiếp, họp, viết email và trình bày báo cáo khách hàng bằng tiếng Anh ở mức khá.",
+        "skills": "Quản lý quan hệ khách hàng lớn, phân tích dữ liệu sử dụng dịch vụ, lập kế hoạch tài khoản, dự báo doanh thu.",
+        "discipline": "Áp lực cao hơn về chỉ tiêu giữ chân khách hàng, tăng trưởng doanh thu, độ chính xác dữ liệu và báo cáo định kỳ."
+      }
+    },
+    {
+      "key": "account-management-team-leader",
+      "title": "Trưởng nhóm quản lý khách hàng",
+      "income": "30–55 triệu/tháng + thưởng",
+      "desc": "Quản lý nhóm chuyên viên quản lý khách hàng, phân bổ danh mục khách hàng, theo dõi chỉ tiêu giữ chân, doanh thu mở rộng và chất lượng phục vụ.",
+      "insight": "Trưởng nhóm cần chuyển từ làm tốt khách hàng của mình sang giúp cả nhóm vận hành hiệu quả. Vai trò này đòi hỏi năng lực huấn luyện, kiểm soát quy trình, phân tích dữ liệu khách hàng và xử lý các tình huống leo thang.",
+      "tasks": [
+        "Quản lý hiệu suất của nhóm quản lý khách hàng",
+        "Theo dõi tỷ lệ giữ chân, gia hạn, bán thêm và bán chéo",
+        "Hỗ trợ xử lý khách hàng khó hoặc rủi ro cao",
+        "Huấn luyện kỹ năng giao tiếp, thương lượng và quản lý tài khoản cho nhân viên"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Phân tích dữ liệu khách hàng",
+        "Huấn luyện nhân viên",
+        "Xử lý tình huống leo thang"
+      ],
+      "next": [
+        "Biết thiết kế quy trình quản lý khách hàng và tiêu chuẩn chăm sóc",
+        "Có khả năng dự báo doanh thu từ danh mục khách hàng",
+        "Hiểu cách phối hợp giữa bán hàng mới, chăm sóc khách hàng và vận hành",
+        "Rèn năng lực quản lý ngân sách, chính sách giá và ưu tiên nguồn lực"
+      ],
+      "fdi": {
+        "salary": "50–85 triệu/tháng + thưởng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, báo cáo và phối hợp với quản lý khu vực hoặc khách hàng quốc tế.",
+        "skills": "Lãnh đạo nhóm, quản lý dữ liệu khách hàng, dự báo doanh thu, quản lý quy trình, xử lý khủng hoảng khách hàng.",
+        "discipline": "Yêu cầu minh bạch chỉ tiêu, báo cáo đều đặn, phản hồi nhanh và quản lý rủi ro mất khách."
+      }
+    },
+    {
+      "key": "customer-account-manager",
+      "title": "Trưởng phòng khách hàng",
+      "income": "45–90 triệu/tháng + thưởng",
+      "desc": "Quản lý toàn bộ hoạt động quản lý khách hàng của một phòng, chịu trách nhiệm về giữ chân khách hàng, tăng trưởng doanh thu từ khách hàng hiện hữu, chất lượng quan hệ và phối hợp vận hành.",
+      "insight": "Ở cấp trưởng phòng, trọng tâm không còn là xử lý từng khách hàng mà là xây hệ thống giữ chân và phát triển khách hàng. Người làm tốt phải kết nối chiến lược doanh thu, trải nghiệm khách hàng, vận hành và chính sách thương mại.",
+      "tasks": [
+        "Xây dựng chiến lược quản lý và phát triển khách hàng",
+        "Quản lý chỉ tiêu doanh thu từ khách hàng hiện hữu",
+        "Thiết lập quy trình chăm sóc, gia hạn và xử lý khiếu nại",
+        "Làm việc với ban lãnh đạo và các phòng ban để cải thiện trải nghiệm khách hàng"
+      ],
+      "skills": [
+        "Chiến lược khách hàng",
+        "Quản trị doanh thu",
+        "Lãnh đạo phòng ban",
+        "Quản lý trải nghiệm khách hàng"
+      ],
+      "next": [
+        "Nắm vững chiến lược tăng trưởng từ khách hàng hiện hữu",
+        "Có khả năng xây dựng chính sách giá, ưu đãi, gia hạn và phân tầng khách hàng",
+        "Biết quản trị xung đột giữa lợi ích khách hàng và lợi nhuận doanh nghiệp",
+        "Phát triển tư duy điều hành cấp cao và quản lý khách hàng chiến lược"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng + thưởng tùy ngành",
+        "english": "Cần tiếng Anh chuyên nghiệp để trình bày chiến lược, báo cáo doanh thu, làm việc với khách hàng hoặc lãnh đạo nước ngoài.",
+        "skills": "Chiến lược giữ chân khách hàng, tăng trưởng doanh thu, quản trị trải nghiệm, phân tích dữ liệu, quản lý đội ngũ.",
+        "discipline": "Áp lực cao về tăng trưởng, giữ chân khách hàng, chất lượng dịch vụ, quy trình và phối hợp liên phòng ban."
+      }
+    },
+    {
+      "key": "strategic-account-director",
+      "title": "Giám đốc khách hàng chiến lược",
+      "income": "80–250+ triệu/tháng + thưởng",
+      "desc": "Cấp cao trong lộ trình quản lý khách hàng, phụ trách các khách hàng hoặc đối tác có giá trị chiến lược, ảnh hưởng lớn đến doanh thu, danh tiếng và định hướng tăng trưởng của doanh nghiệp.",
+      "insight": "Ở cấp giám đốc khách hàng chiến lược, năng lực chăm sóc khách hàng chỉ là nền tảng. Điều quan trọng hơn là xây dựng quan hệ cấp lãnh đạo, mở rộng hợp tác, bảo vệ doanh thu lớn, thương lượng dài hạn và tạo giá trị chiến lược cho cả hai bên.",
+      "tasks": [
+        "Quản lý quan hệ với khách hàng hoặc đối tác chiến lược",
+        "Xây dựng kế hoạch tăng trưởng dài hạn cho từng tài khoản lớn",
+        "Đàm phán hợp đồng, điều kiện thương mại và mô hình hợp tác",
+        "Làm việc với ban lãnh đạo nội bộ và lãnh đạo phía khách hàng"
+      ],
+      "skills": [
+        "Quản lý khách hàng chiến lược",
+        "Đàm phán cấp cao",
+        "Tư duy kinh doanh",
+        "Lãnh đạo và ảnh hưởng tổ chức"
+      ],
+      "next": [
+        "Mở rộng sang giám đốc kinh doanh",
+        "Phát triển lên giám đốc doanh thu",
+        "Chuyển sang điều hành phát triển đối tác chiến lược",
+        "Tham gia hoạch định chiến lược tăng trưởng cấp doanh nghiệp"
+      ],
+      "fdi": {
+        "salary": "150–350+ triệu/tháng tùy ngành, quy mô khách hàng và cơ cấu thưởng",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp đàm phán, trình bày chiến lược, làm việc với lãnh đạo khu vực và khách hàng đa quốc gia.",
+        "skills": "Quản lý tài khoản chiến lược, đàm phán hợp đồng lớn, quản trị quan hệ cấp lãnh đạo, hoạch định tăng trưởng, quản trị rủi ro thương mại.",
+        "discipline": "Áp lực rất cao về doanh thu lớn, quan hệ cấp cao, cam kết dịch vụ, rủi ro mất khách và trách nhiệm với tăng trưởng dài hạn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-quan-ly-khach-hang",
+      "title": "Chuyên viên quản lý khách hàng",
+      "short": "Quản lý nhóm khách hàng hiện hữu, theo dõi nhu cầu, xử lý yêu cầu và hỗ trợ gia hạn dịch vụ.",
+      "subtitle": "Phù hợp người mới vào nghề có giao tiếp tốt và thích làm việc với khách hàng.",
+      "role": "Duy trì quan hệ với khách hàng, đảm bảo khách hàng được hỗ trợ đúng hạn và phát hiện cơ hội tăng trưởng doanh thu từ khách hàng hiện hữu.",
+      "responsibilities": [
+        "Đảm bảo khách hàng được phản hồi đúng hạn và đúng thông tin.",
+        "Theo dõi tình trạng sử dụng sản phẩm, dịch vụ hoặc hợp đồng.",
+        "Phối hợp nội bộ để xử lý vấn đề, khiếu nại hoặc yêu cầu phát sinh."
+      ],
+      "tasks": [
+        "Gọi điện, gửi email hoặc họp trực tuyến với khách hàng.",
+        "Cập nhật thông tin khách hàng trên hệ thống quản lý quan hệ khách hàng.",
+        "Theo dõi hợp đồng, đơn hàng, lịch gia hạn hoặc yêu cầu hỗ trợ.",
+        "Báo cáo tình trạng khách hàng cho quản lý trực tiếp."
+      ],
+      "skills": [
+        "Giao tiếp rõ ràng",
+        "Theo dõi công việc",
+        "Hiểu sản phẩm",
+        "Xử lý tình huống"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng các ngành quản trị kinh doanh, marketing, thương mại, kinh tế, ngoại ngữ hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có kỹ năng giao tiếp, tinh thần dịch vụ và khả năng học sản phẩm nhanh."
+      ],
+      "day": [
+        "Sáng kiểm tra danh sách khách hàng cần phản hồi, hợp đồng sắp đến hạn và yêu cầu tồn.",
+        "Trong ngày trao đổi với khách hàng, phối hợp nội bộ và cập nhật tình trạng xử lý.",
+        "Cuối ngày rà soát việc đã cam kết, cập nhật hệ thống và chuẩn bị lịch làm việc tiếp theo."
+      ],
+      "next": "Muốn lên chuyên viên cấp cao cần hiểu sâu sản phẩm, biết phân tích nhu cầu khách hàng, phát hiện cơ hội gia hạn, bán thêm và xử lý tình huống phức tạp."
+    },
+    {
+      "key": "quan-ly-khach-hang-lon",
+      "title": "Quản lý khách hàng lớn",
+      "short": "Phụ trách khách hàng có doanh thu cao, nhiều người ra quyết định và yêu cầu phối hợp phức tạp.",
+      "subtitle": "Vai trò quan trọng trong bảo vệ doanh thu và mở rộng hợp tác với khách hàng lớn.",
+      "role": "Quản lý quan hệ, doanh thu, hợp đồng, rủi ro và kế hoạch phát triển đối với các khách hàng lớn.",
+      "responsibilities": [
+        "Duy trì quan hệ với nhiều cấp trong tổ chức khách hàng.",
+        "Bảo vệ doanh thu hiện hữu và phát hiện cơ hội mở rộng.",
+        "Cảnh báo sớm rủi ro mất khách, giảm doanh thu hoặc xung đột dịch vụ."
+      ],
+      "tasks": [
+        "Xây dựng kế hoạch phát triển từng khách hàng lớn.",
+        "Tổ chức họp định kỳ để cập nhật kết quả và nhu cầu.",
+        "Đàm phán gia hạn, phạm vi dịch vụ, giá hoặc điều kiện thương mại.",
+        "Phối hợp với vận hành, kỹ thuật, tài chính và pháp lý để xử lý vấn đề."
+      ],
+      "skills": [
+        "Quản lý khách hàng lớn",
+        "Đàm phán",
+        "Phân tích doanh thu",
+        "Quản lý rủi ro mất khách"
+      ],
+      "degree": [
+        "Đại học quản trị kinh doanh, kinh tế, thương mại, marketing, ngoại thương hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm bán hàng doanh nghiệp, dịch vụ khách hàng hoặc quản lý dự án."
+      ],
+      "day": [
+        "Sáng xem lại tình trạng doanh thu, vấn đề mở và lịch làm việc với khách hàng lớn.",
+        "Trong ngày họp với khách hàng, xử lý yêu cầu, theo dõi cơ hội gia hạn hoặc mở rộng.",
+        "Cuối ngày cập nhật kế hoạch tài khoản, rủi ro, cơ hội và hành động tiếp theo."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm quản lý khách hàng, trưởng phòng khách hàng hoặc quản lý đối tác chiến lược."
+    },
+    {
+      "key": "quan-ly-doi-tac-chien-luoc",
+      "title": "Quản lý đối tác chiến lược",
+      "short": "Xây dựng và phát triển quan hệ dài hạn với các đối tác có ảnh hưởng lớn đến tăng trưởng doanh nghiệp.",
+      "subtitle": "Phù hợp người có tư duy hợp tác, đàm phán tốt và hiểu lợi ích hai bên.",
+      "role": "Quản lý quan hệ hợp tác chiến lược, điều phối nguồn lực và phát triển cơ hội kinh doanh thông qua đối tác.",
+      "responsibilities": [
+        "Duy trì quan hệ với các đối tác quan trọng.",
+        "Xây dựng kế hoạch hợp tác, chỉ tiêu và cơ chế phối hợp.",
+        "Đảm bảo lợi ích thương mại, chất lượng thực thi và cam kết giữa hai bên."
+      ],
+      "tasks": [
+        "Làm việc với đối tác về kế hoạch hợp tác.",
+        "Theo dõi doanh thu, chỉ tiêu, cam kết và vấn đề phát sinh.",
+        "Phối hợp nội bộ để triển khai chương trình chung.",
+        "Đàm phán điều kiện hợp tác, hợp đồng hoặc chính sách thương mại."
+      ],
+      "skills": [
+        "Quản lý quan hệ đối tác",
+        "Tư duy hợp tác dài hạn",
+        "Đàm phán",
+        "Điều phối liên phòng ban"
+      ],
+      "degree": [
+        "Đại học quản trị kinh doanh, kinh tế, thương mại, marketing, ngoại thương hoặc ngành phù hợp với lĩnh vực kinh doanh.",
+        "Ưu tiên người có kinh nghiệm bán hàng doanh nghiệp, phát triển kinh doanh hoặc quản lý khách hàng lớn."
+      ],
+      "day": [
+        "Sáng kiểm tra tiến độ chương trình hợp tác, doanh thu và vấn đề tồn với đối tác.",
+        "Trong ngày họp với đối tác, làm việc với bộ phận nội bộ và xử lý điểm nghẽn.",
+        "Cuối ngày cập nhật cam kết, rủi ro và kế hoạch hành động tiếp theo."
+      ],
+      "next": "Có thể phát triển lên giám đốc khách hàng chiến lược, giám đốc phát triển đối tác hoặc giám đốc phát triển kinh doanh."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Giao tiếp khách hàng",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý quan hệ khách hàng",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Đàm phán thương mại",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích nhu cầu và doanh thu",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Phối hợp liên phòng ban",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "HubSpot",
+          "url": ""
+        },
+        {
+          "text": "Salesforce",
+          "url": ""
+        },
+        {
+          "text": "Zoho CRM",
+          "url": ""
+        },
+        {
+          "text": "Microsoft Dynamics 365",
+          "url": ""
+        },
+        {
+          "text": "Excel / Google Sheets",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ bán hàng doanh nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý quan hệ khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ đàm phán thương mại",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý trải nghiệm khách hàng",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh thương mại",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Hiểu hợp đồng và điều khoản dịch vụ",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Soạn email, tóm tắt cuộc họp và nhắc việc",
+      "Cao",
+      "AI có thể hỗ trợ viết email, tóm tắt trao đổi, tạo nội dung theo dõi sau cuộc họp và nhắc các cam kết với khách hàng."
+    ],
+    [
+      "Cập nhật dữ liệu khách hàng và báo cáo cơ bản",
+      "Trung bình – cao",
+      "Hệ thống quản lý quan hệ khách hàng và AI có thể tự động hóa một phần nhập liệu, phân loại cơ hội, nhắc lịch gia hạn và tạo báo cáo mẫu."
+    ],
+    [
+      "Phân tích rủi ro mất khách và cơ hội bán thêm",
+      "Trung bình",
+      "AI có thể phát hiện dấu hiệu giảm sử dụng, giảm tương tác hoặc cơ hội mở rộng, nhưng cần con người đánh giá bối cảnh và quyết định cách tiếp cận."
+    ],
+    [
+      "Xây dựng quan hệ, đàm phán và xử lý khủng hoảng khách hàng",
+      "Thấp",
+      "Những phần việc liên quan đến lòng tin, quan hệ cấp cao, cảm xúc, thương lượng và trách nhiệm thương mại vẫn phụ thuộc nhiều vào con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Biết dùng hệ thống quản lý quan hệ khách hàng và công cụ AI để ghi nhận lịch sử, nhắc việc, tóm tắt cuộc họp và theo dõi cam kết.",
+      "Nâng cấp từ phản hồi yêu cầu sang tư vấn giải pháp, quản lý doanh thu và phát triển tài khoản.",
+      "Học phân tích dữ liệu khách hàng để nhận diện rủi ro mất khách, cơ hội gia hạn, bán thêm và bán chéo.",
+      "Phát triển kỹ năng đàm phán, xử lý xung đột và xây dựng quan hệ cấp quản lý.",
+      "Hiểu ngành của khách hàng để trở thành người tư vấn kinh doanh, không chỉ là đầu mối chăm sóc."
+    ]
+  },
+  "forecast": [
+    [
+      "Quản lý khách hàng ngày càng dựa vào dữ liệu",
+      "Doanh nghiệp sẽ dùng hệ thống quản lý quan hệ khách hàng, tự động hóa và AI để theo dõi tương tác, mức độ hài lòng, lịch gia hạn và cơ hội doanh thu."
+    ],
+    [
+      "Công việc phản hồi đơn giản sẽ bị tự động hóa",
+      "Các phần việc như nhắc lịch, gửi email mẫu, cập nhật tình trạng và báo cáo cơ bản sẽ được phần mềm hỗ trợ mạnh hơn."
+    ],
+    [
+      "Người giỏi quan hệ và tăng trưởng doanh thu vẫn có giá trị cao",
+      "Khách hàng lớn, hợp đồng dài hạn, đàm phán phức tạp và hợp tác chiến lược vẫn cần người có năng lực xây dựng lòng tin và xử lý tình huống thực tế."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Bán hàng doanh nghiệp (B2B Sales)",
+      "url": "/nghe-nghiep/ban-hang-doanh-nghiep-b2b",
+      "desc": "Phù hợp người muốn chuyển mạnh sang tìm kiếm khách hàng mới, chốt hợp đồng và chịu chỉ tiêu doanh thu trực tiếp."
+    },
+    {
+      "title": "Customer Success (Thành công khách hàng)",
+      "url": "/nghe-nghiep/customer-success",
+      "desc": "Gần với quản lý khách hàng, nhưng tập trung hơn vào việc giúp khách hàng sử dụng sản phẩm hiệu quả, giữ chân và mở rộng giá trị."
+    },
+    {
+      "title": "Business Development (Phát triển kinh doanh)",
+      "url": "/nghe-nghiep/business-development",
+      "desc": "Phù hợp người muốn mở rộng sang phát triển thị trường, đối tác, kênh doanh thu mới và cơ hội tăng trưởng dài hạn."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Trung tâm lớn về công nghệ, tài chính, thương mại, dịch vụ, bán lẻ, logistics và doanh nghiệp B2B; nhu cầu cao với quản lý khách hàng, khách hàng lớn và đối tác chiến lược."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều tập đoàn, doanh nghiệp công nghệ, tài chính, giáo dục, dịch vụ chuyên nghiệp và khách hàng tổ chức; phù hợp các vị trí quản lý khách hàng doanh nghiệp."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Phát triển mạnh về công nghệ, du lịch, dịch vụ, giáo dục, bất động sản và trung tâm vận hành; có nhu cầu tốt ở các vị trí quản lý khách hàng và đối tác."
+    ],
+    [
+      "Hải Phòng",
+      "Cao",
+      "Sau sắp xếp đơn vị hành chính cấp tỉnh năm 2025, Hải Phòng là thị trường lớn hơn, mạnh về cảng biển, logistics, công nghiệp, thương mại và dịch vụ doanh nghiệp."
+    ],
+    [
+      "Đồng Nai",
+      "Cao",
+      "Thị trường công nghiệp, logistics, sản xuất, khu công nghiệp và chuỗi cung ứng tạo nhu cầu cao cho quản lý khách hàng doanh nghiệp, đối tác và khách hàng lớn."
+    ],
+    [
+      "Cần Thơ",
+      "Trung bình – cao",
+      "Trung tâm vùng Đồng bằng sông Cửu Long, phù hợp các lĩnh vực dịch vụ, phân phối, giáo dục, tài chính, nông nghiệp công nghệ và khách hàng doanh nghiệp địa phương."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ chỉ tiêu giữ chân khách hàng, tăng doanh thu, gia hạn hợp đồng và xử lý khiếu nại.",
+        "Khách hàng lớn thường có nhiều người ra quyết định, nhiều yêu cầu và quy trình phê duyệt phức tạp.",
+        "Người làm nghề phải cân bằng giữa lợi ích khách hàng và giới hạn nguồn lực, chi phí, chính sách của doanh nghiệp."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "So với bán hàng đi thị trường liên tục, quản lý khách hàng có thể ổn định hơn nếu danh mục khách hàng và quy trình rõ.",
+        "Giai đoạn gia hạn hợp đồng, xử lý khủng hoảng dịch vụ hoặc gặp khách hàng lớn có thể phải làm ngoài giờ.",
+        "Vị trí càng cao càng nhiều cuộc họp, đi công tác, tiếp khách và trách nhiệm với doanh thu lớn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Áp lực giao tiếp liên tục và xử lý phàn nàn có thể gây mệt mỏi tinh thần.",
+        "Ngồi họp, gọi điện, dùng máy tính nhiều dễ gây căng mắt, đau cổ vai gáy và stress.",
+        "Cần biết quản lý cảm xúc, thiết lập ranh giới công việc và ưu tiên khách hàng theo mức độ quan trọng."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Quản lý khách hàng không chỉ là chăm sóc khách hàng; đây là vai trò giữ doanh thu và phát triển giá trị khách hàng.",
+        "Người chỉ phản hồi yêu cầu sẽ khó tăng lương mạnh; người biết phát hiện cơ hội kinh doanh và bảo vệ doanh thu sẽ đi xa hơn.",
+        "Khả năng phối hợp nội bộ đôi khi quan trọng không kém khả năng nói chuyện với khách hàng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ chăm sóc thụ động, không chủ động phát hiện rủi ro mất khách hoặc cơ hội tăng doanh thu.",
+    "Không cập nhật dữ liệu khách hàng đầy đủ trên hệ thống quản lý quan hệ khách hàng.",
+    "Hứa với khách hàng quá mức nhưng không kiểm tra khả năng thực thi của nội bộ.",
+    "Không hiểu sản phẩm, hợp đồng, quy trình vận hành và giới hạn dịch vụ.",
+    "Chỉ giữ quan hệ với một đầu mối khách hàng, không xây dựng quan hệ với nhiều cấp ra quyết định."
+  ],
+  "faq": [
+    [
+      "Account Management là gì?",
+      "Account Management là công việc quản lý và phát triển quan hệ với khách hàng hiện hữu. Mục tiêu chính là giữ chân khách hàng, duy trì doanh thu, gia hạn hợp đồng, bán thêm, bán chéo và đảm bảo khách hàng nhận được giá trị từ sản phẩm hoặc dịch vụ."
+    ],
+    [
+      "Account Management khác Sales như thế nào?",
+      "Sales thường tập trung nhiều vào tìm kiếm khách hàng mới và chốt hợp đồng ban đầu. Account Management tập trung vào khách hàng đã có, duy trì quan hệ, xử lý vấn đề, gia hạn và mở rộng doanh thu từ khách hàng hiện hữu."
+    ],
+    [
+      "Nghề này có cần tiếng Anh không?",
+      "Không phải vị trí nào cũng bắt buộc, nhưng tiếng Anh là lợi thế lớn trong công ty công nghệ, dịch vụ chuyên nghiệp, logistics, tài chính, phần mềm, thương mại quốc tế và doanh nghiệp FDI."
+    ],
+    [
+      "Người hướng nội có làm Account Management được không?",
+      "Có thể, nếu giao tiếp rõ ràng, biết lắng nghe, theo dõi công việc tốt và xây dựng lòng tin bằng sự nhất quán. Tuy nhiên, người quá ngại giao tiếp, ngại thương lượng hoặc sợ xử lý xung đột sẽ khó phù hợp."
+    ],
+    [
+      "AI có thay thế Account Management không?",
+      "AI sẽ hỗ trợ mạnh các phần việc như soạn email, tóm tắt họp, nhắc việc, báo cáo và phân tích dữ liệu khách hàng. Tuy nhiên, xây dựng lòng tin, đàm phán, xử lý khủng hoảng và quan hệ chiến lược vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về quản trị kinh doanh, marketing, thương mại, bán hàng và kinh tế ứng dụng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về quản trị kinh doanh, marketing, thương mại, kinh tế và quản lý.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Ngoại thương",
+      "strength": "Phù hợp người muốn theo khách hàng doanh nghiệp, thương mại quốc tế, đối tác chiến lược và môi trường FDI.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Thương mại",
+      "strength": "Mạnh về thương mại, quản trị kinh doanh, marketing, bán hàng và dịch vụ khách hàng.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Account Management là nghề phù hợp với người thích làm việc với khách hàng, có tư duy kinh doanh và muốn phát triển trong môi trường bán hàng doanh nghiệp, dịch vụ, công nghệ, tài chính, logistics hoặc thương mại. Đây không chỉ là công việc chăm sóc khách hàng mà là vai trò quản lý doanh thu, giữ chân khách hàng và phát triển quan hệ dài hạn. Để đi xa, người làm nghề cần nâng cấp năng lực từ phản hồi yêu cầu sang quản lý tài khoản, phân tích dữ liệu khách hàng, đàm phán, phối hợp nội bộ và xây dựng quan hệ chiến lược."
+}

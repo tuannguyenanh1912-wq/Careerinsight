@@ -1,0 +1,679 @@
+{
+  "context": {
+    "field": "Logistics – Chuỗi cung ứng – Ngoại thương",
+    "fieldUrl": "/linh-vuc/logistics-chuoi-cung-ung-ngoai-thuong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Xuất nhập khẩu",
+  "lead": "Nghề xuất nhập khẩu phù hợp với người cẩn thận, thích quy trình, chứng từ, ngoại thương và làm việc với nhiều bên như khách hàng, hãng tàu, forwarder, kho, cảng, hải quan và nhà cung cấp quốc tế. Đây là nghề có nhu cầu ổn định nhờ hoạt động thương mại quốc tế, sản xuất, logistics và chuỗi cung ứng. Tuy nhiên, để đi xa, người làm xuất nhập khẩu cần vượt khỏi việc làm chứng từ đơn thuần, hiểu hợp đồng ngoại thương, Incoterms, mã HS, thuế, hải quan, vận tải quốc tế, chi phí logistics và quản trị rủi ro giao hàng.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Cẩn thận với chứng từ",
+        "ci-good"
+      ],
+      [
+        "Thích ngoại thương",
+        "ci-good"
+      ],
+      [
+        "Giao tiếp nhiều bên",
+        "ci-good"
+      ],
+      [
+        "Áp lực deadline giao hàng",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại quy định và giấy tờ",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Logic quy trình",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Ngoại ngữ",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Cẩn thận với hợp đồng, hóa đơn, vận đơn, tờ khai, C/O và thời hạn giao hàng.",
+      "Hiểu quy trình xuất khẩu, nhập khẩu, thông quan, vận tải quốc tế và chi phí logistics.",
+      "Biết phối hợp với sales, mua hàng, kế toán, kho, forwarder, hãng tàu, khách hàng và hải quan.",
+      "Chủ động cập nhật quy định hải quan, chính sách thuế, mã HS, kiểm tra chuyên ngành và điều kiện giao hàng."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Xuất nhập khẩu"
+    ],
+    [
+      "Tên quốc tế",
+      "Import Export Specialist"
+    ],
+    [
+      "Lĩnh vực",
+      "Logistics – chuỗi cung ứng – ngoại thương"
+    ],
+    [
+      "Nhóm tính chất",
+      "Chứng từ, quy trình, giao nhận, thương mại quốc tế"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–40"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, kho, cảng, sân bay, khu công nghiệp, doanh nghiệp xuất nhập khẩu"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Hải quan, forwarder, hãng tàu, hãng bay, kho, cảng, ngân hàng, bảo hiểm, nhà cung cấp, khách hàng quốc tế, bộ phận mua hàng, kế toán và logistics nội bộ"
+    ]
+  ],
+  "path": [
+    {
+      "key": "import-export-staff",
+      "title": "Nhân viên xuất nhập khẩu",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề xuất nhập khẩu, thường phụ trách chuẩn bị chứng từ, theo dõi lô hàng, phối hợp với forwarder, kho, cảng và các bộ phận nội bộ.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần hiểu đầy đủ quy trình xuất nhập khẩu, các loại chứng từ, điều kiện giao hàng và cách một lô hàng di chuyển từ nhà cung cấp đến khách hàng hoặc kho doanh nghiệp.",
+      "tasks": [
+        "Chuẩn bị và kiểm tra chứng từ xuất nhập khẩu",
+        "Theo dõi lịch tàu, lịch bay và tiến độ giao hàng",
+        "Phối hợp với forwarder, kho, cảng và bộ phận nội bộ",
+        "Lưu trữ hồ sơ lô hàng và cập nhật tình trạng giao nhận"
+      ],
+      "skills": [
+        "Chứng từ xuất nhập khẩu",
+        "Excel cơ bản",
+        "Tiếng Anh thương mại cơ bản",
+        "Hiểu quy trình giao nhận"
+      ],
+      "next": [
+        "Nắm chắc bộ chứng từ xuất khẩu và nhập khẩu",
+        "Hiểu Incoterms, mã HS, vận đơn, hóa đơn thương mại và phiếu đóng gói",
+        "Biết theo dõi lô hàng và xử lý sai lệch chứng từ cơ bản",
+        "Rèn kỹ năng giao tiếp với forwarder, kho, cảng và khách hàng"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Cần đọc hiểu email, hợp đồng, hóa đơn, phiếu đóng gói, vận đơn và thuật ngữ ngoại thương bằng tiếng Anh.",
+        "skills": "Excel tốt, giao tiếp email rõ ràng, hiểu quy trình xuất nhập khẩu, biết hệ thống ERP là lợi thế.",
+        "discipline": "Yêu cầu đúng hạn, chính xác, lưu hồ sơ đầy đủ và tuân thủ quy trình nội bộ cao."
+      }
+    },
+    {
+      "key": "import-export-specialist",
+      "title": "Chuyên viên xuất nhập khẩu",
+      "income": "15–25 triệu/tháng",
+      "desc": "Vị trí có khả năng xử lý độc lập nhiều loại lô hàng, kiểm tra chứng từ, làm việc với forwarder, theo dõi thông quan, kiểm soát chi phí và xử lý phát sinh.",
+      "insight": "Đây là bước chuyển từ làm theo hướng dẫn sang tự quản lý lô hàng. Người làm tốt cần hiểu không chỉ chứng từ mà còn chi phí, thời gian, rủi ro, quy định hải quan và trách nhiệm của các bên.",
+      "tasks": [
+        "Quản lý lô hàng xuất khẩu hoặc nhập khẩu từ đầu đến cuối",
+        "Kiểm tra hợp đồng, hóa đơn, phiếu đóng gói, vận đơn và C/O",
+        "Làm việc với forwarder, hãng tàu, kho, cảng, hải quan và khách hàng",
+        "Theo dõi chi phí logistics, thời gian giao hàng và các phát sinh"
+      ],
+      "skills": [
+        "Incoterms",
+        "Mã HS và chính sách mặt hàng",
+        "Quy trình thông quan",
+        "Xử lý phát sinh lô hàng"
+      ],
+      "next": [
+        "Hiểu sâu quy trình thông quan và kiểm tra chuyên ngành",
+        "Biết kiểm soát chi phí vận tải, lưu kho, lưu bãi và phụ phí",
+        "Có khả năng xử lý lô hàng khó hoặc phát sinh chứng từ",
+        "Rèn kỹ năng phối hợp đa bộ phận và báo cáo cho quản lý"
+      ],
+      "fdi": {
+        "salary": "20–40 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt, có thể trao đổi với nhà cung cấp, khách hàng, forwarder và tập đoàn mẹ.",
+        "skills": "Hệ thống ERP, quản lý đơn hàng, kiểm soát chứng từ, hiểu Incoterms, mã HS, C/O và quy định hải quan.",
+        "discipline": "Tuân thủ tiêu chuẩn báo cáo, quy trình kiểm soát nội bộ, thời hạn giao hàng và yêu cầu tuân thủ thương mại."
+      }
+    },
+    {
+      "key": "senior-import-export-specialist",
+      "title": "Chuyên viên cấp cao",
+      "income": "25–40 triệu/tháng",
+      "desc": "Phụ trách các lô hàng phức tạp, nhóm khách hàng hoặc thị trường quan trọng, đồng thời hỗ trợ kiểm soát quy trình, chi phí, rủi ro và hướng dẫn nhân sự mới.",
+      "insight": "Ở cấp này, năng lực quan trọng không chỉ là làm nhanh chứng từ mà là phòng ngừa rủi ro: sai mã HS, sai điều kiện giao hàng, chậm thông quan, thiếu giấy phép, phát sinh phí hoặc tranh chấp giao nhận.",
+      "tasks": [
+        "Xử lý lô hàng phức tạp hoặc có yêu cầu đặc biệt",
+        "Rà soát rủi ro chứng từ, mã HS, thuế và điều kiện giao hàng",
+        "Hỗ trợ tối ưu chi phí logistics và thời gian giao hàng",
+        "Đào tạo, hướng dẫn nhân viên mới và chuẩn hóa quy trình"
+      ],
+      "skills": [
+        "Kiểm soát rủi ro xuất nhập khẩu",
+        "Quản lý chi phí logistics",
+        "Tiếng Anh thương mại",
+        "Đào tạo và hướng dẫn nghiệp vụ"
+      ],
+      "next": [
+        "Có khả năng chuẩn hóa quy trình xuất nhập khẩu",
+        "Biết làm việc với các tình huống kiểm tra sau thông quan hoặc truy vấn hồ sơ",
+        "Hiểu sâu chi phí logistics, dòng hàng và năng lực nhà cung cấp dịch vụ",
+        "Rèn kỹ năng quản lý nhóm nhỏ và phân công công việc"
+      ],
+      "fdi": {
+        "salary": "35–60 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc thành thạo để họp, viết báo cáo, xử lý vấn đề và làm việc với đối tác quốc tế.",
+        "skills": "Quản lý tuân thủ thương mại, ERP, báo cáo dữ liệu, tối ưu chi phí logistics, quản lý nhà cung cấp dịch vụ.",
+        "discipline": "Áp lực cao về tính chính xác, thời hạn giao hàng, tuân thủ hải quan và trách nhiệm giải trình."
+      }
+    },
+    {
+      "key": "import-export-team-leader",
+      "title": "Trưởng nhóm xuất nhập khẩu",
+      "income": "35–60 triệu/tháng",
+      "desc": "Quản lý nhóm nhân sự xuất nhập khẩu, phân công xử lý lô hàng, kiểm soát hồ sơ, theo dõi tiến độ, chi phí và rủi ro vận hành.",
+      "insight": "Trưởng nhóm cần chuyển từ xử lý lô hàng cá nhân sang quản lý hệ thống công việc. Người làm tốt phải biết phân quyền, kiểm tra chéo, xây quy trình và phối hợp với mua hàng, bán hàng, kế toán, kho và logistics.",
+      "tasks": [
+        "Phân công và kiểm soát công việc của nhóm xuất nhập khẩu",
+        "Rà soát chứng từ, tiến độ, chi phí và rủi ro lô hàng",
+        "Làm việc với forwarder, hãng tàu, hải quan và các bộ phận nội bộ",
+        "Xây dựng quy trình, biểu mẫu và báo cáo vận hành"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Kiểm soát quy trình",
+        "Báo cáo vận hành",
+        "Đàm phán với nhà cung cấp dịch vụ"
+      ],
+      "next": [
+        "Biết quản lý nhiều luồng hàng và nhiều thị trường",
+        "Có năng lực xây quy trình kiểm soát chứng từ và chi phí",
+        "Hiểu quản trị rủi ro hải quan, thuế và tuân thủ thương mại",
+        "Phát triển tư duy quản lý phòng ban và tối ưu chuỗi cung ứng"
+      ],
+      "fdi": {
+        "salary": "50–85 triệu/tháng",
+        "english": "Cần tiếng Anh tốt để điều phối với tập đoàn, khách hàng quốc tế, nhà cung cấp nước ngoài và đơn vị logistics toàn cầu.",
+        "skills": "Quản lý nhóm, quản trị tuân thủ, phân tích dữ liệu xuất nhập khẩu, ERP, quản lý nhà cung cấp dịch vụ.",
+        "discipline": "Yêu cầu cao về kiểm soát nội bộ, minh bạch chi phí, tiêu chuẩn chứng từ và hiệu quả vận hành."
+      }
+    },
+    {
+      "key": "import-export-manager",
+      "title": "Trưởng phòng xuất nhập khẩu",
+      "income": "50–120+ triệu/tháng",
+      "desc": "Quản lý toàn bộ hoạt động xuất nhập khẩu của doanh nghiệp, chịu trách nhiệm về quy trình, nhân sự, chi phí, tuân thủ hải quan, tiến độ giao hàng và phối hợp chuỗi cung ứng quốc tế.",
+      "insight": "Ở cấp trưởng phòng, xuất nhập khẩu không còn là nghiệp vụ chứng từ đơn lẻ mà là năng lực quản trị thương mại quốc tế, tuân thủ, chi phí logistics, dòng hàng và rủi ro vận hành.",
+      "tasks": [
+        "Quản lý phòng xuất nhập khẩu và hệ thống quy trình",
+        "Kiểm soát chi phí, tiến độ giao hàng và chất lượng dịch vụ logistics",
+        "Làm việc với hải quan, forwarder, hãng tàu, khách hàng, nhà cung cấp và ban lãnh đạo",
+        "Xây dựng chiến lược tối ưu xuất nhập khẩu, tuân thủ và quản trị rủi ro"
+      ],
+      "skills": [
+        "Quản trị xuất nhập khẩu",
+        "Tuân thủ hải quan và thương mại",
+        "Quản lý chi phí logistics",
+        "Lãnh đạo phòng ban"
+      ],
+      "next": [
+        "Giám đốc logistics",
+        "Giám đốc chuỗi cung ứng",
+        "Quản lý thương mại quốc tế",
+        "Tư vấn xuất nhập khẩu, logistics hoặc tuân thủ hải quan"
+      ],
+      "fdi": {
+        "salary": "90–180+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, khách hàng quốc tế, nhà cung cấp, hãng tàu, forwarder và đơn vị tư vấn.",
+        "skills": "Chiến lược xuất nhập khẩu, quản trị tuân thủ, tối ưu chi phí logistics, quản lý rủi ro, lãnh đạo và phân tích dữ liệu.",
+        "discipline": "Áp lực rất cao về giao hàng đúng hạn, tuân thủ pháp luật, kiểm soát chi phí, minh bạch hồ sơ và trách nhiệm với chuỗi cung ứng."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nhan-vien-chung-tu",
+      "title": "Nhân viên chứng từ",
+      "short": "Chuẩn bị, kiểm tra và lưu trữ bộ chứng từ xuất nhập khẩu.",
+      "subtitle": "Phù hợp người cẩn thận, thích quy trình, giấy tờ và làm việc văn phòng.",
+      "role": "Xử lý chứng từ cho các lô hàng xuất khẩu, nhập khẩu, đảm bảo hồ sơ đúng, đủ, khớp thông tin và đáp ứng thời hạn giao nhận.",
+      "responsibilities": [
+        "Đảm bảo chứng từ xuất nhập khẩu chính xác và đầy đủ.",
+        "Phối hợp với khách hàng, nhà cung cấp, forwarder, ngân hàng và bộ phận nội bộ.",
+        "Giảm rủi ro sai chứng từ, chậm thông quan, phát sinh phí hoặc tranh chấp thanh toán."
+      ],
+      "tasks": [
+        "Kiểm tra hợp đồng, hóa đơn thương mại và phiếu đóng gói.",
+        "Theo dõi vận đơn, C/O, chứng từ bảo hiểm và các giấy phép liên quan.",
+        "Gửi, nhận, đối chiếu và lưu trữ chứng từ.",
+        "Cập nhật tình trạng chứng từ cho các bên liên quan."
+      ],
+      "skills": [
+        "Chứng từ xuất nhập khẩu",
+        "Tiếng Anh thương mại",
+        "Excel",
+        "Cẩn thận và kiểm tra chi tiết"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành ngoại thương, kinh doanh quốc tế, logistics, kinh tế, quản trị kinh doanh hoặc ngành liên quan.",
+        "Người trái ngành có thể bắt đầu nếu học nghiệp vụ chứng từ, Incoterms và quy trình xuất nhập khẩu thực tế."
+      ],
+      "day": [
+        "Sáng kiểm tra email, tình trạng chứng từ và các lô hàng cần xử lý.",
+        "Trong ngày đối chiếu hóa đơn, phiếu đóng gói, vận đơn, C/O và phản hồi các bên.",
+        "Cuối ngày cập nhật file theo dõi, lưu hồ sơ và nhắc các chứng từ còn thiếu."
+      ],
+      "next": "Muốn phát triển cần học thêm mã HS, quy trình thông quan, Incoterms, thanh toán quốc tế và xử lý phát sinh lô hàng."
+    },
+    {
+      "key": "nhan-vien-hien-truong",
+      "title": "Nhân viên hiện trường",
+      "short": "Đi cảng, kho, sân bay hoặc cửa khẩu để xử lý giao nhận, kiểm hóa, lấy lệnh và hỗ trợ thông quan.",
+      "subtitle": "Phù hợp người năng động, chịu di chuyển và xử lý tình huống nhanh.",
+      "role": "Thực hiện các công việc hiện trường liên quan đến giao nhận hàng hóa, chứng từ, kiểm hóa, lấy hàng, giao hàng và phối hợp thông quan.",
+      "responsibilities": [
+        "Đảm bảo hàng hóa được xử lý đúng thời gian tại cảng, kho, sân bay hoặc cửa khẩu.",
+        "Phối hợp với hải quan, cảng, kho, tài xế, forwarder và bộ phận chứng từ.",
+        "Xử lý nhanh các phát sinh thực tế như thiếu chứng từ, kiểm hóa, sai thông tin hoặc chậm lấy hàng."
+      ],
+      "tasks": [
+        "Lấy lệnh giao hàng, nộp chứng từ và làm thủ tục tại cảng hoặc kho.",
+        "Theo dõi kiểm hóa, kiểm tra hàng và phối hợp với hải quan.",
+        "Sắp xếp xe, nhận hàng, giao hàng và xác nhận chứng từ giao nhận.",
+        "Báo cáo tình trạng hiện trường cho bộ phận chứng từ hoặc điều phối."
+      ],
+      "skills": [
+        "Giao nhận hiện trường",
+        "Hiểu quy trình cảng, kho, sân bay",
+        "Xử lý tình huống",
+        "Giao tiếp với nhiều bên"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học ngành logistics, ngoại thương, vận tải, kinh tế hoặc ngành liên quan.",
+        "Có thể bắt đầu từ thực tập hoặc phụ hiện trường nếu chịu khó học quy trình thực tế."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch hàng, địa điểm xử lý và bộ chứng từ cần mang theo.",
+        "Trong ngày di chuyển giữa cảng, kho, sân bay hoặc chi cục hải quan để xử lý công việc.",
+        "Cuối ngày cập nhật tình trạng hàng, chứng từ, chi phí phát sinh và việc cần theo dõi tiếp."
+      ],
+      "next": "Có thể phát triển lên chuyên viên xuất nhập khẩu, điều phối logistics hoặc chuyên viên hiện trường cấp cao."
+    },
+    {
+      "key": "chuyen-vien-xuat-nhap-khau",
+      "title": "Chuyên viên xuất nhập khẩu",
+      "short": "Quản lý lô hàng xuất nhập khẩu từ chứng từ, vận chuyển, thông quan đến giao nhận và chi phí.",
+      "subtitle": "Vị trí trung tâm trước khi lên chuyên viên cấp cao hoặc trưởng nhóm.",
+      "role": "Điều phối toàn bộ quá trình xuất khẩu hoặc nhập khẩu, đảm bảo hàng đi đúng lịch, chứng từ đúng, thông quan thuận lợi và chi phí được kiểm soát.",
+      "responsibilities": [
+        "Đảm bảo lô hàng xuất nhập khẩu được xử lý đúng tiến độ.",
+        "Kiểm soát chứng từ, chi phí, rủi ro hải quan và phát sinh giao nhận.",
+        "Phối hợp với nhiều bộ phận và đối tác trong chuỗi cung ứng."
+      ],
+      "tasks": [
+        "Lập kế hoạch giao hàng và theo dõi tiến độ lô hàng.",
+        "Kiểm tra chứng từ, mã HS, C/O, thuế và điều kiện giao hàng.",
+        "Làm việc với forwarder, hãng tàu, khách hàng, nhà cung cấp và hải quan.",
+        "Tổng hợp chi phí, báo cáo lô hàng và xử lý phát sinh."
+      ],
+      "skills": [
+        "Quản lý lô hàng",
+        "Incoterms",
+        "Mã HS và chính sách hàng hóa",
+        "Tiếng Anh thương mại"
+      ],
+      "degree": [
+        "Đại học ngoại thương, kinh doanh quốc tế, logistics, chuỗi cung ứng, kinh tế quốc tế hoặc ngành liên quan là lợi thế.",
+        "Cần kinh nghiệm thực tế về chứng từ, giao nhận, thông quan và vận tải quốc tế."
+      ],
+      "day": [
+        "Sáng rà soát lịch hàng, chứng từ, tờ khai và các lô cần ưu tiên.",
+        "Trong ngày làm việc với forwarder, hãng tàu, kho, hải quan, khách hàng và bộ phận nội bộ.",
+        "Cuối ngày cập nhật tiến độ, chi phí, rủi ro và báo cáo cho quản lý."
+      ],
+      "next": "Muốn lên chuyên viên cấp cao cần hiểu sâu tuân thủ hải quan, chi phí logistics, thị trường vận tải và quản lý rủi ro."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Chứng từ xuất nhập khẩu",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Incoterms",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Mã HS, thuế và chính sách mặt hàng",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Tiếng Anh thương mại",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Điều phối lô hàng và xử lý phát sinh",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm và hệ thống",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "VNACCS/VCIS",
+          "url": ""
+        },
+        {
+          "text": "Cổng thông tin một cửa quốc gia",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống ERP",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý vận tải",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý kho",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Kiến thức và chứng chỉ",
+      "items": [
+        {
+          "text": "Nghiệp vụ khai báo hải quan",
+          "url": ""
+        },
+        {
+          "text": "Nghiệp vụ xuất nhập khẩu thực tế",
+          "url": ""
+        },
+        {
+          "text": "Thanh toán quốc tế",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ logistics và chuỗi cung ứng",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh thương mại",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Trung thương mại",
+          "url": ""
+        },
+        {
+          "text": "Phân tích chi phí logistics",
+          "url": ""
+        },
+        {
+          "text": "Hiểu thương mại điện tử xuyên biên giới",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Soạn email và nhắc việc chứng từ",
+      "Cao",
+      "AI có thể hỗ trợ viết email, tóm tắt tình trạng lô hàng, nhắc chứng từ còn thiếu và tạo nội dung trao đổi với đối tác."
+    ],
+    [
+      "Kiểm tra lỗi chứng từ cơ bản",
+      "Trung bình – cao",
+      "AI và phần mềm có thể hỗ trợ phát hiện sai lệch giữa hóa đơn, phiếu đóng gói, vận đơn và dữ liệu lô hàng nếu thông tin được chuẩn hóa."
+    ],
+    [
+      "Theo dõi lịch hàng và báo cáo tiến độ",
+      "Trung bình",
+      "Hệ thống quản lý logistics có thể tự động cập nhật trạng thái, nhưng vẫn cần người kiểm tra, xử lý ngoại lệ và thông báo đúng bối cảnh."
+    ],
+    [
+      "Xử lý thông quan, mã HS và rủi ro chính sách",
+      "Thấp – trung bình",
+      "AI có thể hỗ trợ tra cứu và gợi ý, nhưng quyết định cuối cùng cần người hiểu pháp luật, hàng hóa, hồ sơ và trách nhiệm doanh nghiệp."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Nâng cấp từ làm chứng từ thủ công sang kiểm soát quy trình, dữ liệu, chi phí và rủi ro xuất nhập khẩu.",
+      "Biết sử dụng hệ thống khai báo hải quan, cổng một cửa quốc gia, ERP và phần mềm quản lý logistics.",
+      "Hiểu bản chất mã HS, thuế, C/O, Incoterms, thanh toán quốc tế và chính sách mặt hàng thay vì chỉ sao chép hồ sơ cũ.",
+      "Rèn kỹ năng phân tích chi phí vận tải, phụ phí, lưu kho, lưu bãi và hiệu quả giao hàng.",
+      "Phát triển tiếng Anh hoặc tiếng Trung để làm việc với nhà cung cấp, khách hàng, hãng tàu và doanh nghiệp FDI."
+    ]
+  },
+  "forecast": [
+    [
+      "Chứng từ ngày càng số hóa",
+      "Hải quan số, cổng một cửa quốc gia, hóa đơn điện tử, quản lý dữ liệu và phần mềm logistics sẽ làm giảm nhiều việc nhập liệu thủ công."
+    ],
+    [
+      "Người chỉ làm chứng từ lặp lại sẽ giảm lợi thế",
+      "Các công việc như điền mẫu, kiểm tra thông tin cơ bản và báo cáo đơn giản sẽ được phần mềm và AI hỗ trợ mạnh hơn."
+    ],
+    [
+      "Năng lực tuân thủ và xử lý rủi ro tăng giá trị",
+      "Doanh nghiệp vẫn cần người hiểu quy định, mã HS, thuế, chính sách mặt hàng, giao nhận quốc tế và có khả năng xử lý phát sinh thực tế."
+    ],
+    [
+      "Thương mại điện tử xuyên biên giới tạo thêm nhu cầu",
+      "Sự phát triển của bán hàng quốc tế, kho ngoại quan, chuyển phát nhanh và đơn hàng nhỏ làm tăng nhu cầu nhân sự hiểu xuất nhập khẩu linh hoạt."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Logistics",
+      "url": "/nghe-nghiep/logistics",
+      "desc": "Phù hợp người muốn mở rộng từ chứng từ xuất nhập khẩu sang vận tải, kho bãi, điều phối, giao nhận và tối ưu dòng hàng."
+    },
+    {
+      "title": "Ngoại thương",
+      "url": "/nghe-nghiep/ngoai-thuong",
+      "desc": "Phù hợp người muốn đi sâu vào hợp đồng quốc tế, mua bán hàng hóa, thị trường xuất khẩu, thanh toán và quan hệ đối tác nước ngoài."
+    },
+    {
+      "title": "Hải quan",
+      "url": "/nghe-nghiep/hai-quan",
+      "desc": "Phù hợp người mạnh về quy định, mã HS, thuế, chính sách mặt hàng, kiểm tra chuyên ngành và tuân thủ pháp luật."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Trung tâm lớn về xuất nhập khẩu, cảng biển, hàng không, kho bãi, thương mại quốc tế, khu công nghiệp và doanh nghiệp FDI."
+    ],
+    [
+      "Hải Phòng mới",
+      "Rất cao",
+      "Mạnh về cảng biển, vận tải quốc tế, khu công nghiệp, sản xuất xuất khẩu và dịch vụ logistics miền Bắc."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Nhiều khu công nghiệp, sản xuất, logistics, kết nối vùng Đông Nam Bộ và nhu cầu nhân sự xuất nhập khẩu trong doanh nghiệp FDI."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Tập trung sản xuất điện tử, công nghiệp hỗ trợ, xuất nhập khẩu linh kiện và chuỗi cung ứng cho doanh nghiệp FDI."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Trung bình – cao",
+      "Có vai trò kết nối miền Trung với cảng biển, logistics, thương mại, du lịch, công nghiệp và dịch vụ xuất nhập khẩu."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Có tiềm năng về xuất khẩu nông thủy sản, logistics vùng Đồng bằng sông Cửu Long, kho lạnh và vận tải thủy."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao khi sát lịch tàu, lịch bay, thông quan, giao hàng hoặc khi chứng từ có sai lệch.",
+        "Một lỗi nhỏ trong mã hàng, số lượng, điều kiện giao hàng, vận đơn hoặc C/O có thể gây chậm hàng, phát sinh phí hoặc ảnh hưởng thanh toán.",
+        "Công việc đòi hỏi phản hồi nhanh vì liên quan đến nhiều múi giờ, nhiều đối tác và nhiều khâu trong chuỗi giao nhận."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nhân viên chứng từ thường có giờ làm ổn định hơn nhân viên hiện trường, nhưng vẫn có giai đoạn cao điểm theo lịch hàng.",
+        "Nhân viên hiện trường có thể phải đi sớm, về muộn hoặc xử lý việc tại cảng, kho, sân bay ngoài giờ hành chính.",
+        "Khi lên trưởng nhóm hoặc trưởng phòng, áp lực trách nhiệm tăng nhưng có quyền chủ động cao hơn trong quy trình và phân công."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm chứng từ nhiều dễ gây mỏi mắt, đau cổ, đau lưng và căng thẳng vì deadline.",
+        "Nhân viên hiện trường chịu thêm yếu tố di chuyển, thời tiết, chờ đợi tại cảng, kho hoặc sân bay.",
+        "Cần quản lý thời gian, kiểm tra công việc theo checklist và tránh làm việc quá tải trong mùa cao điểm."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Xuất nhập khẩu không chỉ là làm chứng từ mà là quản lý rủi ro của cả lô hàng.",
+        "Người giỏi thường hiểu cả chứng từ, thông quan, vận tải, chi phí, thanh toán và giao tiếp quốc tế.",
+        "Nếu chỉ biết làm theo mẫu cũ mà không hiểu mã HS, Incoterms, C/O và chính sách mặt hàng thì rất khó tăng lương mạnh."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học lý thuyết ngoại thương nhưng không hiểu quy trình lô hàng thực tế.",
+    "Làm chứng từ theo mẫu cũ mà không kiểm tra bản chất thông tin.",
+    "Không cập nhật Incoterms, mã HS, thuế, C/O và chính sách mặt hàng.",
+    "Giao tiếp thiếu rõ ràng với forwarder, khách hàng, nhà cung cấp và bộ phận nội bộ.",
+    "Không lưu vết email, chứng từ, chi phí và các thay đổi trong quá trình xử lý lô hàng.",
+    "Không học hệ thống khai báo hải quan, ERP và công cụ quản lý logistics."
+  ],
+  "faq": [
+    [
+      "Nghề xuất nhập khẩu có dễ xin việc không?",
+      "Có. Doanh nghiệp sản xuất, thương mại, logistics, forwarder, FDI và thương mại điện tử xuyên biên giới đều cần nhân sự xuất nhập khẩu. Tuy nhiên, vị trí tốt thường yêu cầu tiếng Anh, chứng từ, Incoterms, mã HS, thông quan và kinh nghiệm xử lý lô hàng."
+    ],
+    [
+      "Người mới nên bắt đầu từ nhân viên chứng từ hay hiện trường?",
+      "Nếu cẩn thận, thích văn phòng và giấy tờ, nên bắt đầu từ chứng từ. Nếu năng động, chịu di chuyển và muốn hiểu thực tế giao nhận, có thể bắt đầu từ hiện trường. Hai hướng này đều có thể phát triển lên chuyên viên xuất nhập khẩu."
+    ],
+    [
+      "Xuất nhập khẩu có cần giỏi tiếng Anh không?",
+      "Có. Ít nhất cần đọc hiểu email, hợp đồng, hóa đơn, vận đơn, phiếu đóng gói và các thuật ngữ ngoại thương. Muốn vào doanh nghiệp FDI hoặc lên quản lý thì tiếng Anh làm việc là lợi thế rất lớn."
+    ],
+    [
+      "Mất bao lâu để lên trưởng phòng xuất nhập khẩu?",
+      "Thông thường cần khoảng 7–10 năm, tùy quy mô doanh nghiệp, kinh nghiệm xử lý nhiều loại hàng, năng lực quản lý nhóm, tuân thủ hải quan, kiểm soát chi phí và ngoại ngữ."
+    ],
+    [
+      "AI có làm nghề xuất nhập khẩu mất việc không?",
+      "AI sẽ thay thế hoặc hỗ trợ nhiều phần việc lặp lại như soạn email, nhập liệu, kiểm tra lỗi chứng từ cơ bản và tạo báo cáo. Nhưng xử lý rủi ro hải quan, mã HS, phát sinh giao hàng, đàm phán và chịu trách nhiệm tuân thủ vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Đại học Ngoại thương",
+      "strength": "Mạnh về ngoại thương, kinh doanh quốc tế, thương mại quốc tế, logistics và tiếng Anh thương mại.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp người muốn học logistics, kinh doanh quốc tế, chuỗi cung ứng và quản trị doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Giao thông Vận tải TP.HCM",
+      "strength": "Có thế mạnh về logistics, vận tải, cảng biển, chuỗi cung ứng và khai thác vận tải.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Hàng hải Việt Nam",
+      "strength": "Mạnh về vận tải biển, logistics, cảng biển, hàng hải và nghiệp vụ xuất nhập khẩu liên quan.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng tốt về kinh tế quốc tế, kinh doanh quốc tế, quản trị chuỗi cung ứng và thương mại.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Xuất nhập khẩu là nghề có nhu cầu ổn định trong bối cảnh Việt Nam gắn mạnh với thương mại quốc tế, sản xuất, logistics và chuỗi cung ứng toàn cầu. Đây là nghề phù hợp với người cẩn thận, có ngoại ngữ, thích quy trình và biết phối hợp nhiều bên. Để đi xa, người làm xuất nhập khẩu cần nâng cấp từ xử lý chứng từ sang quản trị lô hàng, tuân thủ hải quan, chi phí logistics, dữ liệu, hệ thống số và rủi ro thương mại quốc tế."
+}

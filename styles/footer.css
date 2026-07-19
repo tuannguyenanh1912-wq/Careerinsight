@@ -1,0 +1,123 @@
+.ci-footer{
+  margin-top:70px;
+  border-top:1px solid var(--ci-border);
+  background:linear-gradient(135deg,#fff,#fff8fb 60%,#fff);
+}
+
+.ci-footer-inner{
+  max-width:var(--ci-container);
+  margin:0 auto;
+  padding:48px 20px 28px;
+  display:grid;
+  grid-template-columns:1.4fr 1fr 1fr 1fr;
+  gap:34px;
+}
+
+.ci-footer-brand strong{
+  display:block;
+  color:var(--ci-primary-dark);
+  font-size:24px;
+  font-weight:900;
+  margin-bottom:12px;
+}
+
+.ci-footer-brand p{
+  color:var(--ci-muted);
+  line-height:1.75;
+  margin:0 0 10px;
+}
+
+.ci-footer-email,
+.ci-footer-domain{
+  color:var(--ci-primary-dark)!important;
+  font-weight:600;
+}
+
+.ci-footer-col h4{
+  margin:0 0 14px;
+  color:var(--ci-black);
+  font-size:16px;
+  font-weight:900;
+}
+
+.ci-footer-col a{
+  display:block;
+  color:var(--ci-muted);
+  padding:7px 0;
+  font-size:14px;
+  font-weight:600;
+  transition:.18s ease;
+}
+
+.ci-footer-col a:hover{
+  color:var(--ci-primary-dark);
+  transform:translateX(3px);
+}
+
+.ci-footer-disclaimer{
+  max-width:var(--ci-container);
+  margin:0 auto;
+  padding:18px 20px;
+  border-top:1px solid var(--ci-line);
+  color:#7c8698;
+  font-size:13px;
+  line-height:1.7;
+}
+
+.ci-footer-bottom{
+  max-width:var(--ci-container);
+  margin:0 auto;
+  padding:18px 20px 26px;
+  border-top:1px solid var(--ci-line);
+  color:#94a3b8;
+  font-size:13px;
+}
+
+@media(max-width:1050px){
+  .ci-nav,
+  .ci-header-cta{
+    display:none;
+  }
+
+  .ci-mobile-toggle{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+  }
+
+  .ci-header.is-open .ci-mobile-menu{
+    max-width:var(--ci-container);
+    margin:0 auto;
+    padding:0 20px 18px;
+    display:grid;
+    gap:8px;
+  }
+
+  .ci-mobile-menu a{
+    display:block;
+    padding:13px 14px;
+    border:1px solid var(--ci-border);
+    border-radius:16px;
+    background:#fff;
+    color:var(--ci-black);
+    font-weight:800;
+  }
+
+  .ci-footer-inner{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .ci-footer-brand{
+    grid-column:1 / -1;
+  }
+}
+
+@media(max-width:640px){
+  .ci-brand-sub{
+    display:none;
+  }
+
+  .ci-footer-inner{
+    grid-template-columns:1fr;
+  }
+}

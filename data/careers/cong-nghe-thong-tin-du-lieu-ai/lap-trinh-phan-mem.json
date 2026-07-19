@@ -1,0 +1,794 @@
+{
+  "context": {
+    "field": "Công nghệ thông tin – Dữ liệu – AI",
+    "fieldUrl": "/linh-vuc/cong-nghe-thong-tin-du-lieu-ai",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Lập trình phần mềm",
+  "lead": "Lập trình phần mềm là nghề phù hợp với người có tư duy logic, thích giải quyết vấn đề, kiên trì học công nghệ mới và muốn xây dựng sản phẩm số. Đây là một trong những nghề có nhu cầu cao trong kỷ nguyên số, nhưng cạnh tranh ngày càng mạnh do AI, công cụ tự động hóa và yêu cầu chất lượng sản phẩm cao hơn. Để đi xa, lập trình viên cần vượt khỏi việc chỉ viết mã, phát triển năng lực thiết kế hệ thống, hiểu sản phẩm, làm việc nhóm, tối ưu hiệu năng, bảo mật và tư duy kỹ thuật dài hạn.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "7/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Tư duy logic",
+        "ci-good"
+      ],
+      [
+        "Thích giải quyết vấn đề",
+        "ci-good"
+      ],
+      [
+        "Kiên trì tự học",
+        "ci-good"
+      ],
+      [
+        "Cạnh tranh cao",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại học liên tục",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Không chỉ biết viết mã mà hiểu cách sản phẩm vận hành trong thực tế.",
+      "Có khả năng đọc tài liệu, tự học công nghệ mới và cập nhật xu hướng kỹ thuật.",
+      "Biết phân tích lỗi, tối ưu hiệu năng, bảo mật và thiết kế hệ thống bền vững.",
+      "Làm việc tốt với thiết kế, kiểm thử, phân tích nghiệp vụ, sản phẩm và vận hành."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Lập trình phần mềm"
+    ],
+    [
+      "Tên quốc tế",
+      "Software Developer / Software Engineer"
+    ],
+    [
+      "Lĩnh vực",
+      "Công nghệ thông tin – dữ liệu – AI"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, logic, sản phẩm số, giải quyết vấn đề"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–40"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, làm việc từ xa, công ty công nghệ, doanh nghiệp chuyển đổi số"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Lập trình viên, kiểm thử phần mềm, phân tích nghiệp vụ, thiết kế sản phẩm, quản lý sản phẩm, DevOps, kiến trúc sư phần mềm, khách hàng nội bộ"
+    ]
+  ],
+  "path": [
+    {
+      "key": "software-developer",
+      "title": "Lập trình viên",
+      "income": "12–25 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề lập trình, thường phụ trách xây dựng tính năng, sửa lỗi, viết mã theo yêu cầu và học quy trình phát triển phần mềm trong doanh nghiệp.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên hiểu thuật toán cơ bản, cấu trúc dữ liệu, quy trình làm sản phẩm, cách đọc mã của người khác và cách viết mã dễ bảo trì.",
+      "tasks": [
+        "Viết mã cho các tính năng được giao",
+        "Sửa lỗi phần mềm",
+        "Viết kiểm thử cơ bản cho mã nguồn",
+        "Phối hợp với nhóm kỹ thuật, kiểm thử và sản phẩm"
+      ],
+      "skills": [
+        "Ngôn ngữ lập trình nền tảng",
+        "Cấu trúc dữ liệu và thuật toán cơ bản",
+        "Git",
+        "Tư duy giải quyết vấn đề"
+      ],
+      "next": [
+        "Nắm chắc một ngôn ngữ lập trình chính",
+        "Hiểu cơ sở dữ liệu, giao diện lập trình ứng dụng và quy trình triển khai cơ bản",
+        "Viết mã rõ ràng, dễ đọc và ít lỗi",
+        "Rèn kỹ năng tự tìm lỗi, đọc tài liệu và hỏi đúng vấn đề"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng",
+        "english": "Đọc hiểu tài liệu kỹ thuật, mô tả yêu cầu, lỗi phần mềm và trao đổi công việc cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Git, kiểm thử cơ bản, lập trình hướng đối tượng, cơ sở dữ liệu, giao diện lập trình ứng dụng và quy trình phát triển phần mềm.",
+        "discipline": "Yêu cầu đúng quy trình, cập nhật tiến độ rõ ràng, viết mã có kiểm soát và phối hợp tốt với nhóm quốc tế."
+      }
+    },
+    {
+      "key": "senior-software-developer",
+      "title": "Lập trình viên cấp cao",
+      "income": "30–60 triệu/tháng",
+      "desc": "Vị trí có khả năng xử lý tính năng phức tạp, thiết kế giải pháp kỹ thuật, hướng dẫn lập trình viên mới và chịu trách nhiệm chất lượng mã trong một phần hệ thống.",
+      "insight": "Đây là bước chuyển từ người làm theo yêu cầu sang người có khả năng thiết kế giải pháp. Lập trình viên cấp cao cần biết cân bằng giữa tốc độ, chất lượng, bảo trì và rủi ro kỹ thuật.",
+      "tasks": [
+        "Thiết kế giải pháp kỹ thuật cho tính năng phức tạp",
+        "Rà soát mã nguồn của thành viên khác",
+        "Tối ưu hiệu năng và độ ổn định hệ thống",
+        "Hướng dẫn lập trình viên mới"
+      ],
+      "skills": [
+        "Thiết kế hệ thống cơ bản",
+        "Kiểm thử tự động",
+        "Tối ưu hiệu năng",
+        "Rà soát mã nguồn"
+      ],
+      "next": [
+        "Hiểu sâu kiến trúc phần mềm và mô hình triển khai",
+        "Có khả năng phân tích đánh đổi kỹ thuật",
+        "Biết hướng dẫn người khác mà không làm thay",
+        "Rèn kỹ năng giao tiếp kỹ thuật với sản phẩm, kiểm thử và vận hành"
+      ],
+      "fdi": {
+        "salary": "45–90 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên sâu, viết tài liệu kỹ thuật và trao đổi trực tiếp với nhóm quốc tế.",
+        "skills": "Thiết kế hệ thống, kiểm thử tự động, bảo mật cơ bản, tối ưu hiệu năng, điện toán đám mây và giao tiếp kỹ thuật.",
+        "discipline": "Yêu cầu cao về chất lượng mã, trách nhiệm với hệ thống, quy trình phát hành và khả năng phối hợp đa quốc gia."
+      }
+    },
+    {
+      "key": "technical-team-lead",
+      "title": "Trưởng nhóm kỹ thuật",
+      "income": "50–90 triệu/tháng",
+      "desc": "Quản lý kỹ thuật của một nhóm nhỏ, chịu trách nhiệm phân rã công việc, định hướng giải pháp, kiểm soát chất lượng mã và hỗ trợ thành viên phát triển.",
+      "insight": "Đây là bước ngoặt từ cá nhân giỏi kỹ thuật sang người dẫn dắt nhóm. Thành công không chỉ đến từ viết mã giỏi mà còn từ khả năng ra quyết định, giao tiếp và nâng năng lực cả đội.",
+      "tasks": [
+        "Phân chia công việc kỹ thuật cho nhóm",
+        "Định hướng kiến trúc và tiêu chuẩn mã nguồn",
+        "Theo dõi tiến độ kỹ thuật",
+        "Huấn luyện và hỗ trợ thành viên trong nhóm"
+      ],
+      "skills": [
+        "Lãnh đạo kỹ thuật",
+        "Thiết kế hệ thống",
+        "Quản lý chất lượng mã",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Biết quản lý năng lực và hiệu suất của nhóm",
+        "Hiểu kế hoạch sản phẩm và ưu tiên kinh doanh",
+        "Có khả năng xử lý nợ kỹ thuật và rủi ro hệ thống",
+        "Rèn kỹ năng lập kế hoạch kỹ thuật theo quý hoặc theo dự án"
+      ],
+      "fdi": {
+        "salary": "80–130 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày giải pháp, viết tài liệu và phối hợp với nhóm sản phẩm hoặc kỹ thuật quốc tế.",
+        "skills": "Lãnh đạo kỹ thuật, kiến trúc phần mềm, quản lý phát hành, quản lý nợ kỹ thuật và huấn luyện đội nhóm.",
+        "discipline": "Áp lực cao về tiến độ, chất lượng, phối hợp nhóm và trách nhiệm với quyết định kỹ thuật."
+      }
+    },
+    {
+      "key": "engineering-manager",
+      "title": "Quản lý kỹ thuật",
+      "income": "80–150 triệu/tháng",
+      "desc": "Vai trò quản lý cấp trung, chịu trách nhiệm vận hành đội kỹ thuật, tuyển dụng, phát triển nhân sự, chất lượng sản phẩm, tiến độ và phối hợp với các bộ phận kinh doanh.",
+      "insight": "Ở cấp quản lý kỹ thuật, năng lực viết mã không còn là trung tâm duy nhất. Điều quan trọng hơn là xây đội, giữ chất lượng kỹ thuật, phối hợp sản phẩm và đảm bảo hệ thống phục vụ mục tiêu kinh doanh.",
+      "tasks": [
+        "Quản lý nhiều nhóm hoặc một nhóm kỹ thuật lớn",
+        "Tuyển dụng và phát triển nhân sự kỹ thuật",
+        "Lập kế hoạch kỹ thuật theo mục tiêu sản phẩm",
+        "Phối hợp với sản phẩm, kinh doanh, dữ liệu và vận hành"
+      ],
+      "skills": [
+        "Quản lý con người",
+        "Chiến lược kỹ thuật",
+        "Quản lý tiến độ",
+        "Ra quyết định dựa trên dữ liệu"
+      ],
+      "next": [
+        "Có khả năng xây dựng cơ cấu đội kỹ thuật",
+        "Hiểu tài chính sản phẩm và ưu tiên kinh doanh",
+        "Biết quản trị rủi ro hệ thống, bảo mật và vận hành",
+        "Phát triển năng lực lãnh đạo cấp cao"
+      ],
+      "fdi": {
+        "salary": "120–220 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để quản lý nhóm quốc tế, báo cáo cấp vùng và làm việc với lãnh đạo nước ngoài.",
+        "skills": "Quản lý đội kỹ thuật, chiến lược sản phẩm – kỹ thuật, vận hành hệ thống, tuyển dụng, đánh giá hiệu suất và quản trị rủi ro.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm về con người, chất lượng, tiến độ, ngân sách và độ ổn định sản phẩm."
+      }
+    },
+    {
+      "key": "chief-technology-officer",
+      "title": "Giám đốc công nghệ",
+      "income": "150–500+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình kỹ thuật, chịu trách nhiệm chiến lược công nghệ, kiến trúc hệ thống, đội ngũ kỹ thuật, bảo mật, dữ liệu, hạ tầng và khả năng đổi mới của doanh nghiệp.",
+      "insight": "Ở cấp giám đốc công nghệ, lập trình chỉ là nền tảng. Điều quan trọng hơn là tầm nhìn công nghệ, năng lực xây tổ chức, ra quyết định đầu tư, quản trị rủi ro và kết nối công nghệ với chiến lược kinh doanh.",
+      "tasks": [
+        "Xây dựng chiến lược công nghệ dài hạn",
+        "Quản lý đội ngũ kỹ thuật, dữ liệu, hạ tầng và bảo mật",
+        "Ra quyết định về kiến trúc, nền tảng và đầu tư công nghệ",
+        "Làm việc với ban lãnh đạo, nhà đầu tư, đối tác và khách hàng lớn"
+      ],
+      "skills": [
+        "Chiến lược công nghệ",
+        "Lãnh đạo cấp cao",
+        "Quản trị rủi ro công nghệ",
+        "Tư duy kinh doanh"
+      ],
+      "next": [
+        "Tổng giám đốc công ty công nghệ",
+        "Cố vấn công nghệ cấp cao",
+        "Nhà sáng lập sản phẩm công nghệ",
+        "Thành viên ban điều hành hoặc hội đồng quản trị"
+      ],
+      "fdi": {
+        "salary": "250–800+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành, có thể trình bày chiến lược công nghệ với tập đoàn, nhà đầu tư và đối tác quốc tế.",
+        "skills": "Chiến lược công nghệ, kiến trúc hệ thống lớn, bảo mật, dữ liệu, AI, quản trị tổ chức kỹ thuật và ra quyết định đầu tư.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, tốc độ ra quyết định, trách nhiệm với sản phẩm, dữ liệu, bảo mật và tăng trưởng doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+  {
+    "key": "lap-trinh-vien-backend",
+    "title": "Lập trình viên Backend",
+    "short": "Phát triển hệ thống xử lý dữ liệu, nghiệp vụ, cơ sở dữ liệu và giao diện lập trình ứng dụng phía máy chủ.",
+    "subtitle": "Một trong những vị trí cốt lõi của nghề lập trình phần mềm.",
+    "role": "Xây dựng các chức năng xử lý nghiệp vụ, lưu trữ dữ liệu, bảo mật và kết nối giữa hệ thống với ứng dụng hoặc website.",
+    "responsibilities": [
+      "Đảm bảo hệ thống hoạt động ổn định, bảo mật và có khả năng mở rộng.",
+      "Thiết kế và phát triển giao diện lập trình ứng dụng.",
+      "Tối ưu cơ sở dữ liệu và hiệu năng hệ thống.",
+      "Phối hợp với Frontend, Mobile và kiểm thử."
+    ],
+    "tasks": [
+      "Viết chức năng Backend.",
+      "Thiết kế cơ sở dữ liệu.",
+      "Xây dựng giao diện lập trình ứng dụng.",
+      "Xử lý lỗi và tối ưu hiệu năng.",
+      "Triển khai và bảo trì hệ thống."
+    ],
+    "skills": [
+      "Lập trình Backend",
+      "SQL",
+      "Thiết kế cơ sở dữ liệu",
+      "Kiến trúc phần mềm",
+      "Bảo mật hệ thống"
+    ],
+    "degree": [
+      "Công nghệ thông tin, kỹ thuật phần mềm, khoa học máy tính hoặc ngành liên quan.",
+      "Có thể tự học nếu có dự án Backend thực tế."
+    ],
+    "day": [
+      "Sáng kiểm tra lỗi và yêu cầu mới.",
+      "Trong ngày phát triển chức năng, tối ưu dữ liệu và phối hợp với các nhóm khác.",
+      "Cuối ngày kiểm thử và cập nhật tiến độ."
+    ],
+    "next": "Có thể phát triển thành Lập trình viên Backend cấp cao, Kiến trúc sư phần mềm hoặc Trưởng nhóm kỹ thuật."
+  },
+  {
+    "key": "lap-trinh-vien-frontend",
+    "title": "Lập trình viên Frontend",
+    "short": "Phát triển giao diện người dùng cho website và ứng dụng web.",
+    "subtitle": "Vị trí tập trung vào trải nghiệm người dùng và giao diện.",
+    "role": "Biến thiết kế thành giao diện thực tế, đảm bảo trải nghiệm trực quan, nhanh và dễ sử dụng.",
+    "responsibilities": [
+      "Xây dựng giao diện đúng thiết kế.",
+      "Đảm bảo khả năng tương thích trên nhiều thiết bị.",
+      "Kết nối dữ liệu từ Backend.",
+      "Tối ưu hiệu năng hiển thị."
+    ],
+    "tasks": [
+      "Phát triển giao diện.",
+      "Xử lý tương tác người dùng.",
+      "Kết nối giao diện với hệ thống.",
+      "Kiểm tra khả năng hiển thị đa thiết bị."
+    ],
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Thiết kế giao diện",
+      "Tối ưu trải nghiệm người dùng"
+    ],
+    "degree": [
+      "Công nghệ thông tin hoặc ngành liên quan.",
+      "Portfolio giao diện thực tế quan trọng hơn bằng cấp."
+    ],
+    "day": [
+      "Sáng rà soát giao diện và yêu cầu mới.",
+      "Trong ngày phát triển màn hình và phối hợp với thiết kế.",
+      "Cuối ngày kiểm thử hiển thị và sửa lỗi."
+    ],
+    "next": "Có thể phát triển thành Lập trình viên Frontend cấp cao, Chuyên gia giao diện hoặc Trưởng nhóm Frontend."
+  },
+  {
+    "key": "lap-trinh-vien-fullstack",
+    "title": "Lập trình viên Fullstack",
+    "short": "Phát triển cả Backend và Frontend trong cùng một dự án.",
+    "subtitle": "Phù hợp người thích hiểu toàn bộ hệ thống phần mềm.",
+    "role": "Xây dựng và vận hành sản phẩm từ giao diện đến xử lý dữ liệu phía máy chủ.",
+    "responsibilities": [
+      "Phát triển toàn bộ luồng hệ thống.",
+      "Phối hợp nhiều bộ phận kỹ thuật.",
+      "Tối ưu hiệu năng tổng thể sản phẩm."
+    ],
+    "tasks": [
+      "Xây dựng giao diện.",
+      "Viết Backend.",
+      "Thiết kế dữ liệu.",
+      "Triển khai tính năng hoàn chỉnh."
+    ],
+    "skills": [
+      "Frontend",
+      "Backend",
+      "Cơ sở dữ liệu",
+      "Kiến trúc hệ thống",
+      "Giải quyết vấn đề"
+    ],
+    "degree": [
+      "Công nghệ thông tin hoặc ngành liên quan.",
+      "Ưu tiên người có kinh nghiệm dự án thực tế đa nền tảng."
+    ],
+    "day": [
+      "Sáng xử lý yêu cầu sản phẩm.",
+      "Trong ngày phát triển cả giao diện và Backend.",
+      "Cuối ngày kiểm thử toàn bộ tính năng."
+    ],
+    "next": "Có thể phát triển thành Kiến trúc sư phần mềm, Trưởng nhóm kỹ thuật hoặc Quản lý kỹ thuật."
+  },
+  {
+    "key": "lap-trinh-vien-web",
+    "title": "Lập trình viên Web",
+    "short": "Phát triển website, cổng thông tin và ứng dụng web.",
+    "subtitle": "Vị trí tổng quát trong mảng phát triển web.",
+    "role": "Xây dựng các sản phẩm hoạt động trên trình duyệt web phục vụ người dùng hoặc doanh nghiệp.",
+    "responsibilities": [
+      "Phát triển chức năng website.",
+      "Đảm bảo tính ổn định và bảo mật.",
+      "Bảo trì và nâng cấp hệ thống."
+    ],
+    "tasks": [
+      "Xây dựng website.",
+      "Sửa lỗi hệ thống.",
+      "Tối ưu tốc độ tải trang.",
+      "Triển khai tính năng mới."
+    ],
+    "skills": [
+      "Lập trình web",
+      "Cơ sở dữ liệu",
+      "Hiểu quy trình phát triển phần mềm",
+      "Kiểm thử cơ bản"
+    ],
+    "degree": [
+      "Công nghệ thông tin hoặc ngành liên quan.",
+      "Có sản phẩm web thực tế là lợi thế."
+    ],
+    "day": [
+      "Sáng kiểm tra hệ thống.",
+      "Trong ngày phát triển chức năng mới.",
+      "Cuối ngày rà soát và kiểm thử."
+    ],
+    "next": "Có thể phát triển theo hướng Backend, Frontend hoặc Fullstack."
+  },
+  
+  {
+    "key": "lap-trinh-vien-game",
+    "title": "Lập trình viên Game",
+    "short": "Phát triển trò chơi trên máy tính, điện thoại và các nền tảng số.",
+    "subtitle": "Phù hợp người yêu thích công nghệ và sản phẩm giải trí tương tác.",
+    "role": "Xây dựng cơ chế trò chơi, hiệu ứng, giao diện và trải nghiệm người chơi.",
+    "responsibilities": [
+      "Phát triển gameplay.",
+      "Tối ưu hiệu năng trò chơi.",
+      "Phối hợp với họa sĩ, thiết kế game và kiểm thử."
+    ],
+    "tasks": [
+      "Lập trình gameplay.",
+      "Tích hợp tài nguyên trò chơi.",
+      "Sửa lỗi và tối ưu hiệu năng.",
+      "Kiểm thử trải nghiệm người chơi."
+    ],
+    "skills": [
+      "Lập trình game",
+      "Unity hoặc Unreal Engine",
+      "Tư duy gameplay",
+      "Tối ưu hiệu năng"
+    ],
+    "degree": [
+      "Công nghệ thông tin hoặc ngành liên quan.",
+      "Portfolio game thực tế rất quan trọng."
+    ],
+    "day": [
+      "Sáng kiểm tra lỗi và phản hồi kiểm thử.",
+      "Trong ngày phát triển tính năng game.",
+      "Cuối ngày chạy thử và tối ưu."
+    ],
+    "next": "Có thể phát triển thành Game Developer cấp cao, Technical Lead hoặc Game Director."
+  },
+  {
+    "key": "lap-trinh-vien-nhung",
+    "title": "Lập trình viên nhúng",
+    "short": "Phát triển phần mềm cho thiết bị điện tử, IoT, tự động hóa và hệ thống công nghiệp.",
+    "subtitle": "Nhánh kết hợp giữa phần mềm và phần cứng.",
+    "role": "Xây dựng chương trình điều khiển thiết bị và hệ thống nhúng hoạt động ổn định trong môi trường thực tế.",
+    "responsibilities": [
+      "Lập trình điều khiển thiết bị.",
+      "Tối ưu tài nguyên phần cứng.",
+      "Kiểm thử trên thiết bị thực tế."
+    ],
+    "tasks": [
+      "Viết chương trình nhúng.",
+      "Làm việc với cảm biến và vi điều khiển.",
+      "Kiểm thử thiết bị.",
+      "Tối ưu hiệu năng hệ thống."
+    ],
+    "skills": [
+      "C/C++",
+      "Vi điều khiển",
+      "Điện tử cơ bản",
+      "Tư duy hệ thống"
+    ],
+    "degree": [
+      "Kỹ thuật máy tính, điện tử viễn thông, tự động hóa, công nghệ thông tin hoặc ngành liên quan."
+    ],
+    "day": [
+      "Sáng kiểm tra thiết bị và lỗi kỹ thuật.",
+      "Trong ngày lập trình, nạp chương trình và kiểm thử.",
+      "Cuối ngày đánh giá kết quả và cập nhật phiên bản."
+    ],
+    "next": "Có thể phát triển thành Kỹ sư phần mềm nhúng cấp cao, Kỹ sư IoT hoặc Kiến trúc sư hệ thống nhúng."
+  }
+],
+  "skills": [
+    {
+      "name": "Tư duy lập trình",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Cấu trúc dữ liệu và thuật toán",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Cơ sở dữ liệu",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế hệ thống",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Làm việc nhóm kỹ thuật",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ và nền tảng",
+      "items": [
+        {
+          "text": "Git",
+          "url": ""
+        },
+        {
+          "text": "GitHub / GitLab",
+          "url": ""
+        },
+        {
+          "text": "Visual Studio Code",
+          "url": ""
+        },
+        {
+          "text": "Docker",
+          "url": ""
+        },
+        {
+          "text": "Postman",
+          "url": ""
+        },
+        {
+          "text": "Jira",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Ngôn ngữ và công nghệ phổ biến",
+      "items": [
+        {
+          "text": "JavaScript / TypeScript",
+          "url": ""
+        },
+        {
+          "text": "Java",
+          "url": ""
+        },
+        {
+          "text": "Python",
+          "url": ""
+        },
+        {
+          "text": "C#",
+          "url": ""
+        },
+        {
+          "text": "PHP",
+          "url": ""
+        },
+        {
+          "text": "Swift / Kotlin",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "AWS Certified Developer",
+          "url": ""
+        },
+        {
+          "text": "Microsoft Azure Developer",
+          "url": ""
+        },
+        {
+          "text": "Google Cloud Professional Developer",
+          "url": ""
+        },
+        {
+          "text": "Scrum",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kỹ thuật phần mềm",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết mã đơn giản",
+      "Cao",
+      "AI có thể tạo nhanh các đoạn mã phổ biến, hàm xử lý đơn giản, mã mẫu và gợi ý cách sửa lỗi."
+    ],
+    [
+      "Sửa lỗi cơ bản",
+      "Cao",
+      "AI hỗ trợ đọc thông báo lỗi, đề xuất nguyên nhân và gợi ý cách sửa, đặc biệt với lỗi phổ biến."
+    ],
+    [
+      "Viết tài liệu kỹ thuật và kiểm thử mẫu",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ tạo tài liệu, mô tả giao diện lập trình ứng dụng, ca kiểm thử và giải thích mã nguồn."
+    ],
+    [
+      "Thiết kế hệ thống phức tạp",
+      "Thấp – trung bình",
+      "AI có thể gợi ý phương án, nhưng vẫn cần con người hiểu bối cảnh sản phẩm, rủi ro, chi phí, bảo mật và khả năng vận hành."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ học cú pháp ngôn ngữ mà phải hiểu nền tảng máy tính, dữ liệu, mạng, bảo mật và thiết kế hệ thống.",
+      "Biết dùng AI như trợ lý lập trình để tăng năng suất, nhưng vẫn phải kiểm tra chất lượng, bảo mật và logic nghiệp vụ.",
+      "Phát triển năng lực đọc mã, thiết kế giải pháp, phân tích yêu cầu và xử lý lỗi phức tạp.",
+      "Hiểu sản phẩm và người dùng để không bị giới hạn trong vai trò chỉ viết mã theo yêu cầu.",
+      "Rèn tiếng Anh kỹ thuật để đọc tài liệu, làm việc với nhóm quốc tế và tiếp cận công nghệ mới nhanh hơn."
+    ]
+  },
+  "forecast": [
+    [
+      "Lập trình viên chỉ biết viết mã đơn giản sẽ bị cạnh tranh mạnh",
+      "AI và công cụ tự động hóa làm giảm giá trị của các công việc lặp lại, mã mẫu và tác vụ kỹ thuật đơn giản."
+    ],
+    [
+      "Nhu cầu với người thiết kế hệ thống vẫn cao",
+      "Doanh nghiệp vẫn cần người hiểu kiến trúc, bảo mật, dữ liệu, hiệu năng, vận hành và bối cảnh sản phẩm."
+    ],
+    [
+      "Kỹ năng kết hợp sản phẩm, dữ liệu và AI sẽ tăng giá trị",
+      "Lập trình viên biết dùng AI, hiểu dữ liệu, hiểu sản phẩm và giao tiếp tốt sẽ có lợi thế rõ rệt trong thị trường mới."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "QAQC phần mềm",
+      "url": "/nghe-nghiep/qaqc-phan-mem",
+      "desc": "Phù hợp người hiểu kỹ thuật phần mềm, thích kiểm tra chất lượng, phát hiện lỗi và đảm bảo sản phẩm ổn định."
+    },
+    {
+      "title": "Business Analyst (Phân tích nghiệp vụ)",
+      "url": "/nghe-nghiep/business-analyst",
+      "desc": "Phù hợp người muốn chuyển từ viết mã sang phân tích yêu cầu, làm việc với khách hàng, sản phẩm và quy trình nghiệp vụ."
+    },
+    {
+      "title": "DevOps",
+      "url": "/nghe-nghiep/devops",
+      "desc": "Phù hợp người thích hạ tầng, triển khai, tự động hóa, giám sát hệ thống và tối ưu vận hành phần mềm."
+    },
+    {
+      "title": "Product Manager (Quản lý sản phẩm)",
+      "url": "/nghe-nghiep/product-manager",
+      "desc": "Phù hợp người muốn mở rộng từ kỹ thuật sang chiến lược sản phẩm, người dùng, thị trường và kết quả kinh doanh."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Tập trung nhiều công ty công nghệ, ngân hàng, thương mại điện tử, tài chính, giáo dục, logistics, bán lẻ và công ty thuê ngoài phần mềm."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều tập đoàn công nghệ, ngân hàng, viễn thông, công ty phần mềm, cơ quan chuyển đổi số và doanh nghiệp lớn."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có hệ sinh thái công nghệ phát triển, nhiều công ty phần mềm, dịch vụ thuê ngoài và cơ hội làm việc từ xa."
+    ],
+    [
+      "Cần Thơ",
+      "Trung bình – cao",
+      "Nhu cầu tăng trong chuyển đổi số địa phương, doanh nghiệp dịch vụ, giáo dục, thương mại và làm việc từ xa."
+    ],
+    [
+      "Làm việc từ xa",
+      "Rất cao",
+      "Lập trình phần mềm là một trong những nghề có khả năng làm việc từ xa tốt, đặc biệt với người có tiếng Anh và kinh nghiệm quốc tế."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh khi gần ngày phát hành sản phẩm, khi hệ thống lỗi hoặc khi yêu cầu thay đổi liên tục.",
+        "Lập trình viên thường phải xử lý lỗi khó, đọc mã cũ và phối hợp với nhiều bộ phận.",
+        "Ở cấp cao, áp lực không chỉ là viết mã mà còn là quyết định kỹ thuật, chất lượng hệ thống và trách nhiệm với người dùng."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nhiều công ty công nghệ có giờ làm linh hoạt và cơ hội làm từ xa tốt hơn nhiều nghề khác.",
+        "Tuy nhiên giai đoạn phát hành, xử lý sự cố hoặc làm sản phẩm tăng trưởng nhanh có thể phải làm ngoài giờ.",
+        "Người lên quản lý kỹ thuật thường ít viết mã hơn nhưng phải họp, ra quyết định và chịu áp lực con người nhiều hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi lâu dễ gây đau lưng, mỏi cổ, mỏi mắt và giảm vận động.",
+        "Áp lực lỗi hệ thống, deadline và học công nghệ liên tục có thể gây căng thẳng tinh thần.",
+        "Cần chủ động vận động, nghỉ mắt, quản lý giấc ngủ và tránh làm việc quá lâu trước màn hình."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Người mới học lập trình rất dễ bị ngợp vì có quá nhiều công nghệ, nhưng nền tảng vẫn quan trọng hơn chạy theo xu hướng.",
+        "Lập trình viên giỏi không phải người nhớ nhiều cú pháp mà là người biết phân tích vấn đề và tạo giải pháp bền vững.",
+        "AI giúp tăng năng suất, nhưng cũng làm thị trường khắt khe hơn với người chỉ làm được việc đơn giản."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học cú pháp ngôn ngữ mà không hiểu tư duy lập trình và cấu trúc dữ liệu.",
+    "Sao chép mã mà không hiểu nguyên nhân hoạt động hoặc lỗi tiềm ẩn.",
+    "Không học Git, kiểm thử, cơ sở dữ liệu và quy trình làm việc nhóm.",
+    "Chạy theo quá nhiều công nghệ mới mà không có nền tảng vững.",
+    "Không rèn tiếng Anh kỹ thuật, giao tiếp và khả năng giải thích giải pháp."
+  ],
+  "faq": [
+    [
+      "Nghề lập trình phần mềm có dễ xin việc không?",
+      "Có nhu cầu cao, nhưng không còn dễ như trước với người chỉ biết kiến thức cơ bản. Vị trí tốt thường yêu cầu nền tảng lập trình vững, sản phẩm thực tế, khả năng tự học, làm việc nhóm và hiểu quy trình phát triển phần mềm."
+    ],
+    [
+      "Người trái ngành có học lập trình được không?",
+      "Có thể. Người trái ngành cần học từ nền tảng tư duy lập trình, cấu trúc dữ liệu, cơ sở dữ liệu, Git, một hướng chuyên môn cụ thể và xây sản phẩm thực tế để chứng minh năng lực."
+    ],
+    [
+      "AI có làm lập trình viên mất việc không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các tác vụ viết mã đơn giản, sửa lỗi phổ biến và tạo mã mẫu. Nhưng người biết thiết kế hệ thống, hiểu sản phẩm, kiểm soát chất lượng, bảo mật và giải quyết vấn đề phức tạp vẫn rất cần thiết."
+    ],
+    [
+      "Nên chọn Backend, Frontend, Fullstack hay Mobile?",
+      "Backend phù hợp người thích logic hệ thống và dữ liệu. Frontend phù hợp người thích giao diện và trải nghiệm người dùng. Fullstack phù hợp người muốn hiểu toàn bộ sản phẩm. Mobile phù hợp người thích ứng dụng di động và trải nghiệm trên thiết bị thật."
+    ],
+    [
+      "Mất bao lâu để trở thành lập trình viên cấp cao?",
+      "Thông thường cần khoảng 4–7 năm nếu làm dự án thực tế liên tục, hiểu sâu kỹ thuật, biết thiết kế giải pháp, rà soát mã, tối ưu hệ thống và hỗ trợ người khác."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về khoa học máy tính, kỹ thuật phần mềm, hệ thống thông tin, dữ liệu và nền tảng kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghệ – Đại học Quốc gia Hà Nội",
+      "strength": "Có thế mạnh về công nghệ thông tin, khoa học máy tính, trí tuệ nhân tạo và nghiên cứu kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Mạnh về kỹ thuật phần mềm, khoa học máy tính, hệ thống và công nghệ ứng dụng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn học thực hành phần mềm, tiếng Anh, quy trình doanh nghiệp và làm dự án sớm.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Công nghệ Bưu chính Viễn thông",
+      "strength": "Có nền tảng tốt về công nghệ thông tin, mạng, phần mềm, an toàn thông tin và viễn thông.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Lập trình phần mềm là nghề có thu nhập dài hạn tốt, cơ hội rộng và khả năng làm việc toàn cầu cao. Tuy nhiên, thị trường ngày càng cạnh tranh do AI và yêu cầu kỹ thuật cao hơn. Người muốn đi xa cần vượt khỏi việc chỉ viết mã, xây nền tảng vững về tư duy lập trình, dữ liệu, hệ thống, bảo mật, sản phẩm, tiếng Anh và khả năng làm việc với con người."
+}

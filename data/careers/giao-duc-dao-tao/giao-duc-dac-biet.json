@@ -1,0 +1,697 @@
+{
+  "context": {
+    "field": "Giáo dục – Đào tạo",
+    "fieldUrl": "/linh-vuc/giao-duc-dao-tao",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Giáo dục đặc biệt",
+  "lead": "Giáo dục đặc biệt là nghề hỗ trợ trẻ em và người học có nhu cầu giáo dục đặc thù như rối loạn phổ tự kỷ, chậm phát triển ngôn ngữ, khó khăn học tập, khuyết tật trí tuệ, khiếm thính, khiếm thị, rối loạn hành vi hoặc nhiều dạng khó khăn phát triển khác. Nghề này phù hợp với người kiên nhẫn, giàu thấu cảm, có khả năng quan sát tinh tế, thích làm việc cá nhân hóa với từng trẻ và sẵn sàng phối hợp chặt chẽ với gia đình, giáo viên phổ thông, chuyên viên trị liệu và nhà trường. Đây là nghề có ý nghĩa xã hội lớn, nhu cầu ngày càng rõ trong bối cảnh giáo dục hòa nhập phát triển, nhưng để đi xa người làm nghề cần vượt khỏi tình thương đơn thuần, xây dựng năng lực chuyên môn vững về đánh giá, lập kế hoạch giáo dục cá nhân, can thiệp sớm, quản lý hành vi, giao tiếp thay thế, phối hợp liên ngành và đạo đức nghề nghiệp.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "3/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Kiên nhẫn",
+        "ci-good"
+      ],
+      [
+        "Giàu thấu cảm",
+        "ci-good"
+      ],
+      [
+        "Quan sát tinh tế",
+        "ci-good"
+      ],
+      [
+        "Dễ kiệt sức cảm xúc nếu thiếu ranh giới",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người nóng vội",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Quan sát hành vi",
+        "Rất cao"
+      ],
+      [
+        "Sáng tạo sư phạm",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Có khả năng quan sát hành vi, ghi chép tiến bộ và điều chỉnh cách dạy theo từng trẻ.",
+      "Kiên nhẫn với tiến bộ nhỏ, không kỳ vọng kết quả nhanh theo kiểu đại trà.",
+      "Biết phối hợp với phụ huynh, giáo viên lớp hòa nhập, chuyên viên ngôn ngữ, tâm lý, hoạt động trị liệu và bác sĩ khi cần.",
+      "Tôn trọng nhân phẩm, quyền học tập và sự khác biệt của trẻ; tránh gắn nhãn, ép buộc hoặc can thiệp thiếu đạo đức.",
+      "Có năng lực thiết kế hoạt động học tập cá nhân hóa, vừa có cấu trúc vừa đủ linh hoạt."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Giáo dục đặc biệt"
+    ],
+    [
+      "Tên quốc tế",
+      "Special Education Teacher"
+    ],
+    [
+      "Lĩnh vực",
+      "Giáo dục – đào tạo"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sư phạm, hỗ trợ phát triển, can thiệp cá nhân hóa, giáo dục hòa nhập"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–45"
+    ],
+    [
+      "Môi trường",
+      "Trung tâm can thiệp sớm, trường mầm non, trường phổ thông hòa nhập, cơ sở giáo dục chuyên biệt, gia đình trẻ"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Phụ huynh, giáo viên mầm non, giáo viên phổ thông, chuyên viên tâm lý, chuyên viên ngôn ngữ trị liệu, chuyên viên hoạt động trị liệu, bác sĩ nhi, trung tâm hỗ trợ phát triển giáo dục hòa nhập, nhà trường"
+    ]
+  ],
+  "path": [
+    {
+      "key": "special-education-teacher",
+      "title": "Giáo viên giáo dục đặc biệt",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, trực tiếp dạy và hỗ trợ trẻ có nhu cầu giáo dục đặc biệt theo kế hoạch cá nhân hoặc nhóm nhỏ.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học cách quan sát trẻ, ghi chép hành vi, thiết kế mục tiêu nhỏ, sử dụng học liệu phù hợp và phối hợp với phụ huynh thay vì chỉ dạy theo cảm tính.",
+      "tasks": [
+        "Dạy cá nhân hoặc nhóm nhỏ cho trẻ có nhu cầu giáo dục đặc biệt",
+        "Quan sát hành vi, giao tiếp, tương tác xã hội và kỹ năng tự phục vụ của trẻ",
+        "Chuẩn bị học liệu trực quan, hoạt động chơi – học và bài tập cá nhân hóa",
+        "Ghi chép tiến bộ, khó khăn và phản hồi cho phụ huynh hoặc giáo viên phụ trách"
+      ],
+      "skills": [
+        "Quan sát hành vi",
+        "Giao tiếp với trẻ",
+        "Thiết kế hoạt động cá nhân hóa",
+        "Kiên nhẫn và kiểm soát cảm xúc"
+      ],
+      "next": [
+        "Hiểu các dạng nhu cầu giáo dục đặc biệt phổ biến",
+        "Biết xây mục tiêu can thiệp nhỏ, đo được và phù hợp với từng trẻ",
+        "Ghi chép dữ liệu tiến bộ hằng buổi thay vì chỉ nhận xét chung chung",
+        "Rèn kỹ năng làm việc với phụ huynh và giáo viên lớp hòa nhập",
+        "Học nền tảng về kế hoạch giáo dục cá nhân"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Tiếng Anh là lợi thế khi làm ở trường quốc tế, trung tâm song ngữ hoặc đọc tài liệu chuyên môn; không bắt buộc với mọi vị trí.",
+        "skills": "Ghi chép tiến bộ theo dữ liệu, làm việc đúng quy trình, biết phương pháp can thiệp hành vi ứng dụng và giao tiếp hỗ trợ là lợi thế.",
+        "discipline": "Yêu cầu cao về bảo mật thông tin trẻ, an toàn, chuẩn mực ứng xử và phối hợp với phụ huynh."
+      }
+    },
+    {
+      "key": "senior-special-education-teacher",
+      "title": "Giáo viên cấp cao",
+      "income": "15–25 triệu/tháng",
+      "desc": "Giáo viên có kinh nghiệm, có thể phụ trách ca khó hơn, hướng dẫn giáo viên mới, tham gia đánh giá ban đầu và xây dựng kế hoạch giáo dục cá nhân.",
+      "insight": "Đây là bước chuyển từ người dạy trực tiếp sang người biết đánh giá, lập kế hoạch, điều chỉnh chiến lược và hỗ trợ đồng nghiệp. Thu nhập bắt đầu phụ thuộc vào chất lượng chuyên môn, uy tín và khả năng làm việc với phụ huynh.",
+      "tasks": [
+        "Đánh giá mức phát triển hiện tại của trẻ",
+        "Xây dựng và điều chỉnh kế hoạch giáo dục cá nhân",
+        "Hướng dẫn giáo viên mới hoặc trợ giảng",
+        "Trao đổi chuyên môn với phụ huynh, giáo viên lớp hòa nhập và chuyên viên liên quan"
+      ],
+      "skills": [
+        "Đánh giá phát triển",
+        "Lập kế hoạch giáo dục cá nhân",
+        "Quản lý hành vi",
+        "Hướng dẫn đồng nghiệp"
+      ],
+      "next": [
+        "Nắm chắc quy trình đánh giá – mục tiêu – can thiệp – theo dõi tiến bộ",
+        "Biết phân tích nguyên nhân hành vi thay vì chỉ xử lý bề mặt",
+        "Có khả năng tư vấn phụ huynh ở mức thực tế, không hứa hẹn quá mức",
+        "Bắt đầu xây thư viện học liệu và mẫu kế hoạch chuyên môn",
+        "Rèn kỹ năng phản hồi sư phạm cho giáo viên trẻ"
+      ],
+      "fdi": {
+        "salary": "20–35 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên môn và có thể trao đổi cơ bản với phụ huynh hoặc quản lý nước ngoài nếu làm trong môi trường quốc tế.",
+        "skills": "Kế hoạch giáo dục cá nhân, quản lý hành vi tích cực, giao tiếp thay thế và bổ trợ, làm việc nhóm liên ngành.",
+        "discipline": "Yêu cầu chuẩn hóa hồ sơ, báo cáo tiến bộ, minh bạch mục tiêu và bảo mật thông tin gia đình."
+      }
+    },
+    {
+      "key": "special-education-team-leader",
+      "title": "Trưởng nhóm chuyên môn",
+      "income": "22–40 triệu/tháng",
+      "desc": "Quản lý một nhóm giáo viên hoặc một mảng chuyên môn, chịu trách nhiệm chất lượng can thiệp, hồ sơ chuyên môn, phân ca, hướng dẫn giáo viên và phối hợp với phụ huynh.",
+      "insight": "Trưởng nhóm chuyên môn cần chuyển từ dạy giỏi sang quản lý chất lượng. Người làm tốt không chỉ xử lý từng trẻ mà còn xây quy trình, giám sát ca, nâng năng lực đội ngũ và giữ chuẩn đạo đức nghề.",
+      "tasks": [
+        "Phân công giáo viên, theo dõi ca và kiểm tra chất lượng buổi học",
+        "Rà soát kế hoạch giáo dục cá nhân và báo cáo tiến bộ",
+        "Tổ chức họp chuyên môn, dự giờ và góp ý giáo viên",
+        "Xử lý tình huống khó với phụ huynh hoặc trẻ có hành vi phức tạp"
+      ],
+      "skills": [
+        "Quản lý chuyên môn",
+        "Dự giờ và phản hồi giáo viên",
+        "Kiểm soát chất lượng can thiệp",
+        "Giao tiếp với phụ huynh"
+      ],
+      "next": [
+        "Xây dựng quy trình đánh giá, can thiệp và báo cáo thống nhất",
+        "Biết quản lý rủi ro an toàn, đạo đức và truyền thông với phụ huynh",
+        "Có khả năng đào tạo nội bộ cho giáo viên mới",
+        "Hiểu vận hành cơ bản của trung tâm hoặc chương trình hỗ trợ đặc biệt",
+        "Phát triển tư duy quản lý nguồn lực và chất lượng dịch vụ giáo dục"
+      ],
+      "fdi": {
+        "salary": "35–55 triệu/tháng",
+        "english": "Tiếng Anh làm việc là lợi thế lớn khi phụ trách chương trình song ngữ, trường quốc tế hoặc hợp tác chuyên gia nước ngoài.",
+        "skills": "Giám sát chuyên môn, đào tạo giáo viên, quản lý hồ sơ, đánh giá tiến bộ, phối hợp liên ngành.",
+        "discipline": "Áp lực cao về chất lượng dịch vụ, sự hài lòng của phụ huynh, an toàn của trẻ và tính nhất quán chuyên môn."
+      }
+    },
+    {
+      "key": "support-center-manager",
+      "title": "Quản lý trung tâm hỗ trợ",
+      "income": "35–70 triệu/tháng",
+      "desc": "Vị trí quản lý vận hành trung tâm hoặc chương trình hỗ trợ, kết nối chuyên môn, nhân sự, phụ huynh, lịch học, chất lượng dịch vụ, tài chính cơ bản và tuân thủ quy định.",
+      "insight": "Ở cấp này, năng lực chuyên môn vẫn quan trọng nhưng chưa đủ. Người quản lý cần hiểu vận hành, nhân sự, tài chính, truyền thông phụ huynh, quản trị rủi ro và xây dựng môi trường làm việc bền vững cho giáo viên.",
+      "tasks": [
+        "Quản lý đội ngũ giáo viên, trợ giảng và chuyên viên hỗ trợ",
+        "Theo dõi chất lượng dịch vụ, lịch học, hồ sơ trẻ và phản hồi phụ huynh",
+        "Xây dựng quy trình vận hành, an toàn và bảo mật thông tin",
+        "Phối hợp với trường học, cơ sở y tế, tổ chức xã hội và đối tác chuyên môn"
+      ],
+      "skills": [
+        "Quản lý vận hành giáo dục",
+        "Quản trị nhân sự",
+        "Quản lý chất lượng dịch vụ",
+        "Xử lý khủng hoảng và khiếu nại"
+      ],
+      "next": [
+        "Nắm vững quản trị trung tâm giáo dục đặc biệt",
+        "Biết cân bằng giữa chất lượng chuyên môn và hiệu quả vận hành",
+        "Xây dựng hệ thống đào tạo, giám sát và đánh giá giáo viên",
+        "Quản lý rủi ro pháp lý, an toàn trẻ em và truyền thông với phụ huynh",
+        "Phát triển năng lực lãnh đạo tổ chức giáo dục"
+      ],
+      "fdi": {
+        "salary": "50–90 triệu/tháng",
+        "english": "Cần tiếng Anh khá đến tốt nếu vận hành môi trường quốc tế, làm việc với chương trình nước ngoài hoặc phụ huynh đa quốc tịch.",
+        "skills": "Quản trị trung tâm, quản lý chất lượng, đào tạo đội ngũ, hệ thống hồ sơ, bảo vệ trẻ em và quản lý rủi ro.",
+        "discipline": "Yêu cầu cao về minh bạch, bảo mật, chuẩn mực ứng xử, quản lý khiếu nại và tuân thủ quy định."
+      }
+    },
+    {
+      "key": "special-education-academic-director",
+      "title": "Giám đốc chuyên môn giáo dục đặc biệt",
+      "income": "60–150+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình giáo dục đặc biệt, chịu trách nhiệm chiến lược chuyên môn, chương trình can thiệp, đào tạo đội ngũ, chuẩn chất lượng, nghiên cứu ứng dụng và phát triển hệ thống hỗ trợ cho nhiều cơ sở hoặc nhiều chương trình.",
+      "insight": "Ở cấp giám đốc chuyên môn, người làm nghề không chỉ giỏi can thiệp cá nhân mà cần xây hệ thống. Trọng tâm là chuẩn hóa chương trình, phát triển đội ngũ, quản trị đạo đức, đo lường hiệu quả và tạo tác động xã hội bền vững.",
+      "tasks": [
+        "Xây dựng định hướng chuyên môn và khung chương trình giáo dục đặc biệt",
+        "Thiết kế hệ thống đánh giá, kế hoạch giáo dục cá nhân và theo dõi tiến bộ",
+        "Đào tạo, giám sát và phát triển đội ngũ giáo viên – chuyên viên",
+        "Làm việc với nhà trường, tổ chức xã hội, cơ quan quản lý, chuyên gia liên ngành và đối tác đào tạo"
+      ],
+      "skills": [
+        "Chiến lược chuyên môn",
+        "Phát triển chương trình",
+        "Đào tạo và giám sát đội ngũ",
+        "Quản trị đạo đức và chất lượng"
+      ],
+      "next": [
+        "Mở rộng sang tư vấn hệ thống giáo dục hòa nhập",
+        "Tham gia xây dựng chương trình đào tạo giáo viên",
+        "Phát triển mô hình trung tâm hoặc mạng lưới hỗ trợ chuyên biệt",
+        "Nghiên cứu ứng dụng và chuyển giao phương pháp giáo dục đặc biệt",
+        "Tham gia cố vấn chính sách, dự án xã hội hoặc tổ chức phi lợi nhuận trong lĩnh vực người khuyết tật"
+      ],
+      "fdi": {
+        "salary": "90–200+ triệu/tháng tùy quy mô tổ chức",
+        "english": "Tiếng Anh chuyên môn là lợi thế rất lớn để đọc nghiên cứu, làm việc với chuyên gia quốc tế, chương trình nước ngoài và tổ chức phát triển.",
+        "skills": "Thiết kế chương trình, giám sát chuyên môn, đánh giá tác động, đào tạo giáo viên, bảo vệ trẻ em, quản trị chất lượng.",
+        "discipline": "Áp lực rất cao về trách nhiệm chuyên môn, đạo đức nghề nghiệp, an toàn trẻ em, uy tín tổ chức và tác động xã hội."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "giao-vien-tre-tu-ky",
+      "title": "Giáo viên trẻ tự kỷ",
+      "short": "Hỗ trợ trẻ rối loạn phổ tự kỷ phát triển giao tiếp, tương tác xã hội, hành vi thích ứng, kỹ năng học tập và tự phục vụ.",
+      "subtitle": "Phù hợp người kiên nhẫn, quan sát tốt và chấp nhận tiến bộ từng bước nhỏ.",
+      "role": "Dạy cá nhân hoặc nhóm nhỏ cho trẻ rối loạn phổ tự kỷ, giúp trẻ tăng khả năng giao tiếp, tương tác, học tập, tự phục vụ và hòa nhập.",
+      "responsibilities": [
+        "Xây dựng mục tiêu can thiệp phù hợp với mức phát triển của từng trẻ.",
+        "Theo dõi hành vi, giao tiếp, chú ý, chơi, bắt chước, tương tác và kỹ năng tự phục vụ.",
+        "Phối hợp với phụ huynh để duy trì kỹ năng tại nhà và trong môi trường sinh hoạt hằng ngày."
+      ],
+      "tasks": [
+        "Dạy trẻ giao tiếp bằng lời nói, hình ảnh, cử chỉ hoặc công cụ hỗ trợ phù hợp.",
+        "Tổ chức hoạt động chơi có mục tiêu, bắt chước, luân phiên, chờ đợi và làm theo hướng dẫn.",
+        "Hỗ trợ giảm hành vi khó khăn bằng cách tìm nguyên nhân và thay thế bằng hành vi phù hợp.",
+        "Ghi dữ liệu tiến bộ sau mỗi buổi học và điều chỉnh hoạt động khi cần."
+      ],
+      "skills": [
+        "Hiểu rối loạn phổ tự kỷ",
+        "Quản lý hành vi tích cực",
+        "Giao tiếp hỗ trợ",
+        "Thiết kế học liệu trực quan"
+      ],
+      "degree": [
+        "Ưu tiên tốt nghiệp giáo dục đặc biệt, tâm lý học giáo dục, giáo dục mầm non, công tác xã hội hoặc ngành gần.",
+        "Người trái ngành có thể bắt đầu nếu được đào tạo bài bản về giáo dục đặc biệt, can thiệp sớm, đạo đức nghề và có giám sát chuyên môn."
+      ],
+      "day": [
+        "Sáng chuẩn bị học liệu, mục tiêu buổi học và xem lại ghi chép tiến bộ của trẻ.",
+        "Trong buổi học quan sát phản ứng của trẻ, dạy kỹ năng theo từng bước nhỏ và ghi nhận dữ liệu.",
+        "Cuối buổi trao đổi ngắn với phụ huynh hoặc giáo viên phụ trách, cập nhật việc cần luyện thêm tại nhà."
+      ],
+      "next": "Muốn phát triển cần học sâu về đánh giá phát triển, kế hoạch giáo dục cá nhân, giao tiếp hỗ trợ và phối hợp giáo dục hòa nhập."
+    },
+    {
+      "key": "giao-vien-can-thiep-som",
+      "title": "Giáo viên can thiệp sớm",
+      "short": "Hỗ trợ trẻ nhỏ có nguy cơ chậm phát triển hoặc nhu cầu đặc biệt trong giai đoạn vàng trước tuổi đi học.",
+      "subtitle": "Vai trò rất quan trọng vì can thiệp đúng thời điểm có thể cải thiện cơ hội hòa nhập và học tập của trẻ.",
+      "role": "Đánh giá nhu cầu ban đầu, thiết kế hoạt động can thiệp sớm và hướng dẫn gia đình hỗ trợ trẻ trong sinh hoạt hằng ngày.",
+      "responsibilities": [
+        "Phát hiện dấu hiệu khó khăn phát triển và đề xuất hướng hỗ trợ phù hợp.",
+        "Xây dựng mục tiêu về giao tiếp, vận động, nhận thức, chơi, cảm xúc, tự phục vụ và tương tác xã hội.",
+        "Hướng dẫn phụ huynh thực hành can thiệp trong bữa ăn, giờ chơi, sinh hoạt và giao tiếp hằng ngày."
+      ],
+      "tasks": [
+        "Quan sát trẻ trong hoạt động chơi, giao tiếp, vận động và sinh hoạt.",
+        "Thiết kế hoạt động can thiệp ngắn, vui, rõ mục tiêu và phù hợp độ tuổi.",
+        "Theo dõi tiến bộ theo tuần hoặc theo tháng.",
+        "Phối hợp với chuyên viên ngôn ngữ, hoạt động trị liệu, bác sĩ nhi hoặc chuyên viên tâm lý khi cần."
+      ],
+      "skills": [
+        "Đánh giá phát triển trẻ nhỏ",
+        "Tương tác chơi trị liệu",
+        "Hướng dẫn phụ huynh",
+        "Can thiệp dựa trên sinh hoạt hằng ngày"
+      ],
+      "degree": [
+        "Ưu tiên giáo dục đặc biệt, giáo dục mầm non, tâm lý học giáo dục, âm ngữ trị liệu, hoạt động trị liệu hoặc ngành gần.",
+        "Cần được đào tạo thêm về phát triển trẻ nhỏ, can thiệp sớm, an toàn trẻ em và làm việc với gia đình."
+      ],
+      "day": [
+        "Sáng chuẩn bị hoạt động theo mục tiêu phát triển của từng trẻ.",
+        "Trong ngày thực hiện các ca can thiệp, ghi nhận phản ứng, điều chỉnh hoạt động và hướng dẫn phụ huynh.",
+        "Cuối ngày cập nhật hồ sơ, trao đổi với nhóm chuyên môn và chuẩn bị mục tiêu tiếp theo."
+      ],
+      "next": "Có thể phát triển lên giáo viên cấp cao, trưởng nhóm can thiệp sớm hoặc chuyên viên tư vấn phụ huynh."
+    },
+    {
+      "key": "giao-vien-ho-tro-dac-biet",
+      "title": "Giáo viên hỗ trợ đặc biệt",
+      "short": "Hỗ trợ học sinh có nhu cầu đặc biệt trong lớp học hòa nhập, giúp các em tham gia học tập, giao tiếp và sinh hoạt cùng bạn bè.",
+      "subtitle": "Vai trò kết nối giữa giáo dục đặc biệt và giáo dục phổ thông.",
+      "role": "Làm việc trong trường mầm non, phổ thông hoặc chương trình hòa nhập để điều chỉnh hoạt động học tập, hỗ trợ hành vi, giao tiếp và kỹ năng học đường cho học sinh.",
+      "responsibilities": [
+        "Giúp học sinh tiếp cận bài học và hoạt động lớp theo khả năng.",
+        "Phối hợp với giáo viên chủ nhiệm, giáo viên bộ môn, phụ huynh và chuyên viên hỗ trợ.",
+        "Theo dõi tiến bộ học tập, hành vi, giao tiếp và mức độ tham gia của học sinh."
+      ],
+      "tasks": [
+        "Điều chỉnh nhiệm vụ học tập, học liệu và cách hướng dẫn phù hợp với học sinh.",
+        "Hỗ trợ học sinh trong giờ học, giờ chơi, chuyển tiết và hoạt động tập thể.",
+        "Ghi nhận khó khăn và đề xuất chiến lược hỗ trợ cho giáo viên lớp.",
+        "Tham gia họp kế hoạch giáo dục cá nhân và báo cáo tiến bộ."
+      ],
+      "skills": [
+        "Giáo dục hòa nhập",
+        "Điều chỉnh bài học",
+        "Hỗ trợ hành vi trong lớp",
+        "Làm việc với giáo viên phổ thông"
+      ],
+      "degree": [
+        "Ưu tiên giáo dục đặc biệt, sư phạm mầm non, sư phạm tiểu học, tâm lý học giáo dục hoặc ngành gần.",
+        "Cần hiểu chương trình học phổ thông/mầm non và nguyên tắc hỗ trợ học sinh có nhu cầu đặc biệt trong môi trường hòa nhập."
+      ],
+      "day": [
+        "Sáng trao đổi với giáo viên lớp về lịch học, hoạt động và điểm cần hỗ trợ.",
+        "Trong ngày đồng hành cùng học sinh ở các hoạt động cần thiết, điều chỉnh nhiệm vụ và ghi nhận dữ liệu.",
+        "Cuối ngày phản hồi với giáo viên, phụ huynh hoặc nhóm chuyên môn về tiến bộ và khó khăn."
+      ],
+      "next": "Có thể phát triển lên điều phối giáo dục hòa nhập, trưởng nhóm hỗ trợ đặc biệt hoặc quản lý chương trình hỗ trợ trong trường."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Quan sát và ghi chép hành vi",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Lập kế hoạch giáo dục cá nhân",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý hành vi tích cực",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp với phụ huynh",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế học liệu cá nhân hóa",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ và học liệu",
+      "items": [
+        {
+          "text": "Thẻ hình ảnh giao tiếp",
+          "url": ""
+        },
+        {
+          "text": "Bảng lịch trình trực quan",
+          "url": ""
+        },
+        {
+          "text": "Sổ ghi chép tiến bộ cá nhân",
+          "url": ""
+        },
+        {
+          "text": "Học liệu cảm giác – vận động",
+          "url": ""
+        },
+        {
+          "text": "Đồ chơi phát triển kỹ năng chơi và tương tác",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng hỗ trợ giao tiếp thay thế",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Phương pháp và chứng chỉ",
+      "items": [
+        {
+          "text": "Kế hoạch giáo dục cá nhân",
+          "url": ""
+        },
+        {
+          "text": "Can thiệp hành vi ứng dụng",
+          "url": ""
+        },
+        {
+          "text": "Quản lý hành vi tích cực",
+          "url": ""
+        },
+        {
+          "text": "Giao tiếp thay thế và bổ trợ",
+          "url": ""
+        },
+        {
+          "text": "Can thiệp sớm dựa vào gia đình",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên môn giáo dục đặc biệt",
+          "url": ""
+        },
+        {
+          "text": "Tâm lý học phát triển",
+          "url": ""
+        },
+        {
+          "text": "Âm ngữ trị liệu cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Hoạt động trị liệu cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Tư vấn phụ huynh",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Soạn học liệu và hoạt động mẫu",
+      "Trung bình",
+      "AI có thể hỗ trợ gợi ý hoạt động, câu chuyện xã hội, bảng lịch trình hoặc học liệu hình ảnh, nhưng giáo viên phải điều chỉnh theo năng lực, cảm giác, hành vi và bối cảnh của từng trẻ."
+    ],
+    [
+      "Ghi chép và tổng hợp báo cáo tiến bộ",
+      "Trung bình",
+      "AI có thể hỗ trợ tóm tắt ghi chép, chuẩn hóa báo cáo và phát hiện xu hướng dữ liệu, nhưng dữ liệu đầu vào vẫn cần giáo viên quan sát chính xác."
+    ],
+    [
+      "Dạy trực tiếp và xử lý hành vi",
+      "Thấp",
+      "Tương tác với trẻ có nhu cầu đặc biệt đòi hỏi sự hiện diện, quan sát tinh tế, điều chỉnh tức thời, cảm xúc an toàn và trách nhiệm đạo đức của con người."
+    ],
+    [
+      "Tư vấn phụ huynh và phối hợp liên ngành",
+      "Thấp – trung bình",
+      "AI có thể cung cấp tài liệu tham khảo, nhưng tư vấn thực tế cần hiểu gia đình, văn hóa, nguồn lực, tâm lý phụ huynh và mức phát triển của trẻ."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để soạn học liệu, tạo lịch trình trực quan, chuẩn hóa báo cáo và cá nhân hóa hoạt động, nhưng không thay thế quan sát chuyên môn.",
+      "Tăng năng lực đánh giá, ghi dữ liệu và đo tiến bộ thay vì chỉ dạy theo cảm nhận.",
+      "Hiểu đạo đức khi dùng công nghệ: bảo mật thông tin trẻ, không đưa dữ liệu nhạy cảm lên công cụ không an toàn.",
+      "Phát triển năng lực phối hợp với phụ huynh, giáo viên hòa nhập và chuyên viên trị liệu vì đây là phần AI khó thay thế.",
+      "Nâng cấp chuyên môn về quản lý hành vi, giao tiếp hỗ trợ, can thiệp sớm và giáo dục hòa nhập."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu giáo dục hòa nhập tăng",
+      "Khi nhận thức xã hội về trẻ có nhu cầu đặc biệt tăng, các trường mầm non, phổ thông, trung tâm hỗ trợ và gia đình sẽ cần nhiều giáo viên được đào tạo bài bản hơn."
+    ],
+    [
+      "Can thiệp sớm ngày càng quan trọng",
+      "Phụ huynh có xu hướng tìm hỗ trợ sớm hơn cho trẻ có dấu hiệu chậm nói, khó tương tác, khó tập trung, rối loạn phổ tự kỷ hoặc khó khăn phát triển."
+    ],
+    [
+      "Nghề cần chuẩn hóa chuyên môn mạnh hơn",
+      "Thị trường sẽ dần phân hóa giữa người chỉ chăm trẻ theo kinh nghiệm và giáo viên có năng lực đánh giá, lập kế hoạch, ghi dữ liệu, phối hợp liên ngành và tuân thủ đạo đức."
+    ],
+    [
+      "Trường học cần thêm nhân sự hỗ trợ đặc biệt",
+      "Giáo dục hòa nhập khiến nhu cầu giáo viên hỗ trợ đặc biệt trong trường mầm non, tiểu học và phổ thông tăng, nhất là tại đô thị lớn và các trung tâm vùng sau sáp nhập tỉnh thành."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Giáo viên mầm non",
+      "url": "/nghe-nghiep/giao-vien-mam-non",
+      "desc": "Phù hợp người muốn chuyển sang môi trường giáo dục đại trà cho trẻ nhỏ, vẫn sử dụng được hiểu biết về phát triển trẻ, quan sát hành vi và thiết kế hoạt động."
+    },
+    {
+      "title": "Giáo viên phổ thông",
+      "url": "/nghe-nghiep/giao-vien-pho-thong",
+      "desc": "Phù hợp người có nền tảng sư phạm và muốn làm trong trường học chính quy, đặc biệt nếu có thế mạnh về giáo dục hòa nhập và hỗ trợ học sinh khác biệt."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Sau sáp nhập, khu vực TP.HCM mở rộng có quy mô dân số lớn, nhiều trường tư, trường quốc tế, trung tâm can thiệp sớm, phòng khám phát triển trẻ và nhu cầu hỗ trợ trẻ tự kỷ, chậm nói, khó khăn học tập."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều trường đại học đào tạo sư phạm, bệnh viện, trung tâm đánh giá – can thiệp, trường công lập và tư thục có nhu cầu giáo dục hòa nhập."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Là trung tâm giáo dục – dịch vụ của miền Trung sau sáp nhập, có nhu cầu tăng ở mảng mầm non, trường tư, trung tâm hỗ trợ trẻ phát triển và giáo dục hòa nhập."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Là trung tâm vùng Tây Nam Bộ sau sáp nhập, có nhu cầu ở trường mầm non, phổ thông, trung tâm hỗ trợ và dịch vụ can thiệp sớm cho trẻ."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Khu vực đô thị – công nghiệp phát triển, nhu cầu giáo dục mầm non, phổ thông, hỗ trợ học sinh có nhu cầu đặc biệt và dịch vụ cho gia đình trẻ tăng."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Trung bình",
+      "Có nhu cầu tại đô thị, trường tư, trung tâm hỗ trợ và các cơ sở giáo dục hòa nhập, nhưng quy mô thị trường nhỏ hơn Hà Nội và TP.HCM."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ hành vi khó của trẻ, kỳ vọng của phụ huynh, tiến bộ chậm và yêu cầu ghi chép chi tiết.",
+        "Một số ca cần xử lý khóc kéo dài, chống đối, tự kích thích, khó chuyển hoạt động hoặc khó giao tiếp.",
+        "Giáo viên phải giữ bình tĩnh, nhất quán và an toàn, kể cả khi trẻ chưa hợp tác hoặc phụ huynh sốt ruột."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Lịch làm việc tại trung tâm thường theo ca, có thể làm buổi tối hoặc cuối tuần tùy mô hình dịch vụ.",
+        "Trường học chính quy thường ổn định hơn, nhưng vẫn có áp lực hồ sơ, họp phụ huynh và hỗ trợ ngoài giờ.",
+        "Khi lên quản lý chuyên môn, thời gian dạy trực tiếp có thể giảm nhưng áp lực vận hành, phụ huynh và đội ngũ tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Dễ mệt cảm xúc nếu tiếp xúc liên tục với ca khó mà thiếu nghỉ ngơi hoặc giám sát chuyên môn.",
+        "Có thể ảnh hưởng giọng nói, lưng, cổ, vai do phải ngồi sàn, cúi người, chơi vận động hoặc hỗ trợ trẻ nhỏ.",
+        "Cần học kỹ năng tự chăm sóc, quản lý ranh giới, phòng ngừa kiệt sức nghề nghiệp và xin hỗ trợ khi cần."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Tình thương là cần thiết nhưng không đủ; nghề này cần phương pháp, dữ liệu, đạo đức và giám sát chuyên môn.",
+        "Không phải trẻ nào cũng tiến bộ nhanh, và giáo viên cần biết đặt mục tiêu thực tế với phụ huynh.",
+        "Giao tiếp với phụ huynh đôi khi khó không kém dạy trẻ, vì phụ huynh có thể lo lắng, phủ nhận, kỳ vọng quá cao hoặc thiếu nguồn lực."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ dạy theo kinh nghiệm cá nhân mà không đánh giá, không đặt mục tiêu và không ghi dữ liệu tiến bộ.",
+    "Gắn nhãn trẻ là hư, lười, bướng mà không phân tích nguyên nhân hành vi hoặc khó khăn phát triển.",
+    "Hứa hẹn kết quả quá mức với phụ huynh, gây kỳ vọng sai và rủi ro đạo đức.",
+    "Dùng hình phạt, ép buộc hoặc can thiệp thiếu tôn trọng thay vì quản lý hành vi tích cực.",
+    "Không phối hợp với gia đình, giáo viên lớp hòa nhập và chuyên viên liên ngành.",
+    "Không bảo mật thông tin trẻ, hình ảnh, hồ sơ và câu chuyện gia đình.",
+    "Không chăm sóc sức khỏe tinh thần của bản thân, dẫn tới kiệt sức và giảm chất lượng hỗ trợ."
+  ],
+  "faq": [
+    [
+      "Giáo dục đặc biệt có phải chỉ dạy trẻ tự kỷ không?",
+      "Không. Trẻ rối loạn phổ tự kỷ là một nhóm phổ biến, nhưng giáo dục đặc biệt còn hỗ trợ trẻ chậm phát triển, khuyết tật trí tuệ, khiếm thính, khiếm thị, khó khăn học tập, rối loạn hành vi, khó khăn giao tiếp và nhiều nhu cầu giáo dục đặc thù khác."
+    ],
+    [
+      "Người trái ngành có theo nghề giáo dục đặc biệt được không?",
+      "Có thể, nhưng cần học bài bản về phát triển trẻ, giáo dục đặc biệt, can thiệp sớm, quản lý hành vi, đạo đức nghề nghiệp và cần được giám sát chuyên môn. Không nên làm nghề chỉ dựa vào tình thương hoặc kinh nghiệm chăm trẻ."
+    ],
+    [
+      "Nghề giáo dục đặc biệt có dễ xin việc không?",
+      "Nhu cầu đang tăng tại các đô thị lớn, trung tâm can thiệp sớm, trường mầm non, trường phổ thông hòa nhập và cơ sở giáo dục chuyên biệt. Tuy nhiên, nơi làm việc tốt thường yêu cầu năng lực thực hành, thái độ nghề nghiệp, kỹ năng làm việc với phụ huynh và khả năng ghi chép tiến bộ."
+    ],
+    [
+      "Làm giáo dục đặc biệt có áp lực không?",
+      "Có. Áp lực đến từ hành vi khó của trẻ, tiến bộ chậm, kỳ vọng của phụ huynh, hồ sơ chuyên môn và nguy cơ kiệt sức cảm xúc. Người phù hợp cần kiên nhẫn, có ranh giới nghề nghiệp và biết tự chăm sóc."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm chuyên môn?",
+      "Thông thường cần khoảng 4–7 năm nếu có kinh nghiệm dạy nhiều dạng nhu cầu, biết lập kế hoạch giáo dục cá nhân, hướng dẫn giáo viên mới, xử lý ca khó và giao tiếp tốt với phụ huynh."
+    ],
+    [
+      "AI có thay thế giáo viên giáo dục đặc biệt không?",
+      "Khó thay thế. AI có thể hỗ trợ soạn học liệu, tạo báo cáo và gợi ý hoạt động, nhưng tương tác trực tiếp, quan sát hành vi, điều chỉnh theo cảm xúc của trẻ, phối hợp gia đình và trách nhiệm đạo đức vẫn cần con người."
+    ],
+    [
+      "Muốn làm giáo viên trẻ tự kỷ nên học gì trước?",
+      "Nên học phát triển trẻ, rối loạn phổ tự kỷ, giao tiếp hỗ trợ, quản lý hành vi tích cực, can thiệp sớm, thiết kế hoạt động cá nhân hóa, ghi dữ liệu tiến bộ và làm việc với phụ huynh."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Đại học Sư phạm Hà Nội",
+      "strength": "Có nền tảng mạnh về sư phạm, giáo dục đặc biệt, tâm lý giáo dục và đào tạo giáo viên.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Sư phạm TP.HCM",
+      "strength": "Phù hợp người muốn theo giáo dục đặc biệt, tâm lý học giáo dục, giáo dục mầm non và giáo dục hòa nhập tại khu vực phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Giáo dục – Đại học Quốc gia Hà Nội",
+      "strength": "Có nền tảng về khoa học giáo dục, tâm lý học giáo dục, quản lý giáo dục và nghiên cứu giáo dục.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Sư phạm – Đại học Đà Nẵng",
+      "strength": "Phù hợp người học khu vực miền Trung muốn theo sư phạm, giáo dục mầm non, tâm lý giáo dục và hỗ trợ giáo dục hòa nhập.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Cần Thơ",
+      "strength": "Là trung tâm đào tạo lớn của vùng Tây Nam Bộ, phù hợp người muốn theo giáo dục, tâm lý, công tác xã hội hoặc các hướng hỗ trợ trẻ em.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Giáo dục đặc biệt là nghề có ý nghĩa xã hội lớn, nhu cầu tăng và tính ổn định tốt trong bối cảnh giáo dục hòa nhập, can thiệp sớm và hỗ trợ trẻ có nhu cầu đặc biệt ngày càng được quan tâm. Đây không phải nghề dành cho người chỉ có tình thương mà thiếu phương pháp. Người muốn đi xa cần xây nền tảng về phát triển trẻ, đánh giá, kế hoạch giáo dục cá nhân, quản lý hành vi tích cực, giao tiếp hỗ trợ, phối hợp phụ huynh, bảo mật thông tin, đạo đức nghề nghiệp và năng lực đào tạo đội ngũ."
+}

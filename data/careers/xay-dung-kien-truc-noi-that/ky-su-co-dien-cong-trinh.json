@@ -1,0 +1,699 @@
+{
+  "context": {
+    "field": "Xây dựng – Kiến trúc – Nội thất",
+    "fieldUrl": "/linh-vuc/xay-dung-kien-truc-noi-that",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Kỹ sư cơ điện công trình",
+  "lead": "Kỹ sư cơ điện công trình là nghề phù hợp với người có tư duy kỹ thuật, thích hệ thống điện, nước, điều hòa thông gió, phòng cháy chữa cháy và các hệ thống vận hành trong tòa nhà. Đây là nhóm nghề quan trọng trong xây dựng dân dụng, công nghiệp, khách sạn, trung tâm thương mại, bệnh viện, nhà máy và hạ tầng kỹ thuật. Để đi xa, kỹ sư cơ điện không chỉ cần hiểu bản vẽ và thi công, mà còn phải biết phối hợp đa bộ môn, kiểm soát tiến độ, chất lượng, an toàn, nghiệm thu, vận hành và tối ưu hệ thống.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích kỹ thuật hệ thống",
+        "ci-good"
+      ],
+      [
+        "Tư duy logic",
+        "ci-good"
+      ],
+      [
+        "Đọc bản vẽ tốt",
+        "ci-good"
+      ],
+      [
+        "Áp lực phối hợp nhiều bộ môn",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại chi tiết kỹ thuật",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Logic kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Khả năng phối hợp",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Đọc hiểu tốt bản vẽ điện, cấp thoát nước, điều hòa thông gió và phòng cháy chữa cháy.",
+      "Hiểu nguyên lý vận hành hệ thống, không chỉ triển khai theo bản vẽ.",
+      "Biết phối hợp với kiến trúc, kết cấu, thi công, nhà thầu phụ, tư vấn giám sát và chủ đầu tư.",
+      "Cẩn thận trong nghiệm thu, kiểm tra an toàn, chạy thử và bàn giao hệ thống."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Kỹ sư cơ điện công trình"
+    ],
+    [
+      "Tên quốc tế",
+      "MEP Engineer"
+    ],
+    [
+      "Lĩnh vực",
+      "Xây dựng – kiến trúc – nội thất"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật hệ thống, công trình, vận hành"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Công trường, văn phòng dự án, nhà máy, tòa nhà"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật tiêu chuẩn/quy chuẩn",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Thi công, thiết kế, tư vấn giám sát, nhà thầu phụ cơ điện, nhà cung cấp thiết bị, ban quản lý dự án, vận hành tòa nhà"
+    ]
+  ],
+  "path": [
+    {
+      "key": "mep-engineer",
+      "title": "Kỹ sư MEP",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề cơ điện công trình, thường tham gia triển khai bản vẽ, giám sát thi công, kiểm tra vật tư, theo dõi tiến độ và hỗ trợ nghiệm thu hệ thống.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần hiểu nguyên lý hệ thống điện, nước, điều hòa thông gió và phòng cháy chữa cháy thay vì chỉ kiểm tra bản vẽ hoặc làm báo cáo.",
+      "tasks": [
+        "Đọc và triển khai bản vẽ cơ điện",
+        "Giám sát thi công hệ thống cơ điện tại công trường",
+        "Kiểm tra vật tư, thiết bị và khối lượng lắp đặt",
+        "Hỗ trợ nghiệm thu, chạy thử và bàn giao hệ thống"
+      ],
+      "skills": [
+        "Đọc bản vẽ cơ điện",
+        "AutoCAD",
+        "Hiểu nguyên lý hệ thống",
+        "Giao tiếp công trường"
+      ],
+      "next": [
+        "Nắm chắc các hệ thống cơ điện chính trong công trình",
+        "Biết phối hợp bản vẽ cơ điện với kiến trúc và kết cấu",
+        "Hiểu quy trình nghiệm thu, chạy thử và bàn giao",
+        "Rèn kỹ năng làm việc với nhà thầu phụ và tư vấn giám sát"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Đọc hiểu bản vẽ, tài liệu thiết bị, thông số kỹ thuật và email cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "AutoCAD, Revit, kiểm tra bản vẽ, báo cáo tiến độ, hiểu tiêu chuẩn kỹ thuật và an toàn.",
+        "discipline": "Yêu cầu cao về quy trình, hồ sơ, an toàn, nghiệm thu và phối hợp liên bộ môn."
+      }
+    },
+    {
+      "key": "senior-mep-engineer",
+      "title": "Kỹ sư MEP cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách các hạng mục cơ điện phức tạp hơn, kiểm soát kỹ thuật, tiến độ, chất lượng, phối hợp nhà thầu phụ và xử lý phát sinh tại công trường.",
+      "insight": "Đây là bước chuyển từ kỹ sư triển khai sang người kiểm soát hệ thống. Kỹ sư cấp cao cần hiểu kỹ thuật, phối hợp nhiều bộ môn và dự báo rủi ro trước khi phát sinh lỗi thi công.",
+      "tasks": [
+        "Kiểm tra và rà soát bản vẽ thi công cơ điện",
+        "Điều phối nhà thầu phụ cơ điện",
+        "Kiểm soát tiến độ, chất lượng và an toàn hạng mục",
+        "Xử lý xung đột kỹ thuật giữa các hệ thống"
+      ],
+      "skills": [
+        "Phối hợp đa bộ môn",
+        "Kiểm soát chất lượng",
+        "Xử lý phát sinh kỹ thuật",
+        "Revit hoặc BIM là lợi thế"
+      ],
+      "next": [
+        "Biết quản lý kế hoạch thi công cơ điện theo tuần và tháng",
+        "Hiểu sâu nghiệm thu, chạy thử, kiểm định và bàn giao",
+        "Có khả năng hướng dẫn kỹ sư mới",
+        "Rèn kỹ năng quản lý nhà thầu phụ và báo cáo cho chỉ huy công trường"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật và trao đổi công việc cơ bản bằng tiếng Anh.",
+        "skills": "Revit, BIM coordination, kiểm soát bản vẽ, quản lý tiến độ và hồ sơ nghiệm thu.",
+        "discipline": "Áp lực cao về phối hợp kỹ thuật, tiến độ, chất lượng và tuân thủ tiêu chuẩn dự án."
+      }
+    },
+    {
+      "key": "deputy-mep-manager",
+      "title": "Chỉ huy phó MEP",
+      "income": "30–55 triệu/tháng",
+      "desc": "Hỗ trợ chỉ huy trưởng MEP quản lý thi công cơ điện, điều phối nhiều hệ thống, kiểm soát tiến độ, chất lượng, an toàn và hồ sơ nghiệm thu.",
+      "insight": "Đây là bước ngoặt từ kỹ sư chuyên môn sang quản lý hiện trường cơ điện. Người làm tốt cần hiểu kỹ thuật, nhân sự, nhà thầu phụ, vật tư, tiến độ và rủi ro vận hành.",
+      "tasks": [
+        "Điều phối các đội thi công cơ điện",
+        "Theo dõi tiến độ tổng thể phần MEP",
+        "Làm việc với tư vấn giám sát, chủ đầu tư và nhà thầu phụ",
+        "Hỗ trợ kiểm soát hồ sơ, nghiệm thu, chạy thử và bàn giao"
+      ],
+      "skills": [
+        "Quản lý thi công MEP",
+        "Điều phối nhà thầu phụ",
+        "Kiểm soát tiến độ",
+        "Giải quyết xung đột kỹ thuật"
+      ],
+      "next": [
+        "Hiểu quản lý ngân sách, hợp đồng và phát sinh phần MEP",
+        "Biết kiểm soát rủi ro trong nghiệm thu và vận hành",
+        "Có khả năng quản lý nhiều hệ thống cùng lúc",
+        "Rèn kỹ năng làm việc với chủ đầu tư và ban quản lý dự án"
+      ],
+      "fdi": {
+        "salary": "50–80 triệu/tháng",
+        "english": "Cần giao tiếp công việc, họp kỹ thuật và báo cáo bằng tiếng Anh ở mức khá.",
+        "skills": "Quản lý MEP, phối hợp BIM, kiểm soát nghiệm thu, chạy thử, hồ sơ bàn giao và nhà thầu phụ.",
+        "discipline": "Chịu áp lực cao về tiến độ, an toàn, chất lượng, nghiệm thu và phối hợp đa bên."
+      }
+    },
+    {
+      "key": "mep-site-manager",
+      "title": "Chỉ huy trưởng MEP",
+      "income": "45–90 triệu/tháng",
+      "desc": "Người chịu trách nhiệm chính về phần cơ điện của công trình, bao gồm tiến độ, chất lượng, an toàn, phối hợp kỹ thuật, nghiệm thu, chạy thử và bàn giao.",
+      "insight": "Chỉ huy trưởng MEP không chỉ giỏi kỹ thuật mà phải quản lý con người, nhà thầu phụ, chi phí, hồ sơ, rủi ro hệ thống và kỳ vọng của chủ đầu tư.",
+      "tasks": [
+        "Điều hành toàn bộ phần cơ điện tại công trường",
+        "Kiểm soát tiến độ, chất lượng, an toàn và hồ sơ MEP",
+        "Làm việc với chủ đầu tư, tư vấn giám sát, nhà thầu phụ và ban dự án",
+        "Quản lý nghiệm thu, chạy thử, kiểm định và bàn giao hệ thống"
+      ],
+      "skills": [
+        "Lãnh đạo đội MEP",
+        "Quản lý dự án cơ điện",
+        "Kiểm soát rủi ro hệ thống",
+        "Đàm phán và xử lý phát sinh"
+      ],
+      "next": [
+        "Nắm vững quản lý cơ điện cấp dự án",
+        "Hiểu chi phí, hợp đồng và mua sắm thiết bị MEP",
+        "Có năng lực phối hợp với vận hành sau bàn giao",
+        "Phát triển tư duy quản lý nhiều dự án hoặc nhiều hệ thống"
+      ],
+      "fdi": {
+        "salary": "80–140 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày, xử lý vấn đề và báo cáo với chủ đầu tư hoặc chuyên gia nước ngoài.",
+        "skills": "Quản lý dự án MEP, phối hợp BIM, quản lý hợp đồng, chạy thử hệ thống, quản trị rủi ro.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm lớn về tiến độ, chất lượng, an toàn và khả năng vận hành của hệ thống."
+      }
+    },
+    {
+      "key": "mep-project-manager",
+      "title": "Quản lý cơ điện dự án",
+      "income": "70–180+ triệu/tháng",
+      "desc": "Vai trò quản lý cấp cao phụ trách toàn bộ phần cơ điện của dự án, từ kế hoạch, thiết kế, thi công, mua sắm, nghiệm thu, chạy thử đến bàn giao vận hành.",
+      "insight": "Ở cấp quản lý cơ điện dự án, kỹ thuật là nền tảng nhưng chưa đủ. Người làm tốt cần quản trị tiến độ, chi phí, hợp đồng, rủi ro, nhà thầu phụ, thiết bị và hiệu quả vận hành dài hạn.",
+      "tasks": [
+        "Xây dựng kế hoạch triển khai phần MEP",
+        "Quản lý ngân sách, tiến độ, chất lượng và rủi ro cơ điện",
+        "Làm việc với chủ đầu tư, tư vấn, nhà thầu, nhà cung cấp và ban lãnh đạo",
+        "Ra quyết định về thiết kế, vật tư, thiết bị, phát sinh và bàn giao hệ thống"
+      ],
+      "skills": [
+        "Quản lý cơ điện cấp dự án",
+        "Quản lý chi phí và hợp đồng",
+        "Lãnh đạo đa bộ phận",
+        "Quản trị rủi ro kỹ thuật"
+      ],
+      "next": [
+        "Giám đốc kỹ thuật MEP",
+        "Giám đốc quản lý dự án",
+        "Tư vấn quản lý cơ điện",
+        "Quản lý vận hành kỹ thuật tòa nhà hoặc khu công nghiệp"
+      ],
+      "fdi": {
+        "salary": "120–250+ triệu/tháng tùy quy mô dự án",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, chủ đầu tư, tư vấn quốc tế và nhà cung cấp thiết bị nước ngoài.",
+        "skills": "Quản lý danh mục hệ thống MEP, chiến lược kỹ thuật, quản lý hợp đồng, kiểm soát chi phí, chạy thử và bàn giao vận hành.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, chính xác, phối hợp phức tạp và chịu trách nhiệm toàn diện về hiệu quả hệ thống."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-mep",
+      "title": "Kỹ sư MEP",
+      "short": "Phụ trách phối hợp và triển khai các hệ thống cơ điện trong công trình.",
+      "subtitle": "Vị trí tổng hợp, cần hiểu nhiều hệ thống cùng lúc.",
+      "role": "Theo dõi, triển khai và phối hợp thi công các hệ thống điện, nước, điều hòa thông gió, phòng cháy chữa cháy và các hệ thống kỹ thuật công trình.",
+      "responsibilities": [
+        "Đảm bảo hệ thống cơ điện thi công đúng bản vẽ và tiêu chuẩn kỹ thuật.",
+        "Phối hợp giữa các bộ môn để giảm xung đột khi lắp đặt.",
+        "Hỗ trợ nghiệm thu, chạy thử và bàn giao hệ thống."
+      ],
+      "tasks": [
+        "Kiểm tra bản vẽ cơ điện trước khi triển khai.",
+        "Giám sát lắp đặt hệ thống tại công trường.",
+        "Phối hợp với kiến trúc, kết cấu, thi công và nhà thầu phụ.",
+        "Lập báo cáo tiến độ, chất lượng và vấn đề phát sinh."
+      ],
+      "skills": [
+        "Đọc bản vẽ MEP",
+        "AutoCAD",
+        "Phối hợp hệ thống",
+        "Hiểu nghiệm thu và chạy thử"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành điện, cơ điện, cấp thoát nước, nhiệt lạnh, phòng cháy chữa cháy, xây dựng hoặc ngành kỹ thuật liên quan.",
+        "Người mới nên bắt đầu từ một hệ thống chính rồi mở rộng dần sang các hệ thống còn lại."
+      ],
+      "day": [
+        "Sáng kiểm tra kế hoạch thi công, bản vẽ và các điểm cần phối hợp.",
+        "Trong ngày giám sát lắp đặt, xử lý xung đột và làm việc với nhà thầu phụ.",
+        "Cuối ngày cập nhật tiến độ, hồ sơ nghiệm thu và vấn đề tồn đọng."
+      ],
+      "next": "Muốn lên kỹ sư MEP cấp cao cần hiểu sâu ít nhất một hệ thống, biết phối hợp đa bộ môn và kiểm soát hồ sơ nghiệm thu."
+    },
+    {
+      "key": "ky-su-dien-cong-trinh",
+      "title": "Kỹ sư điện công trình",
+      "short": "Phụ trách hệ thống điện động lực, chiếu sáng, tủ điện, tiếp địa và các hệ thống điện nhẹ.",
+      "subtitle": "Vai trò quan trọng trong mọi công trình dân dụng, công nghiệp và hạ tầng.",
+      "role": "Triển khai, giám sát và kiểm tra hệ thống điện công trình từ bản vẽ đến lắp đặt, nghiệm thu, thử nghiệm và bàn giao.",
+      "responsibilities": [
+        "Đảm bảo hệ thống điện thi công đúng thiết kế và an toàn.",
+        "Kiểm soát vật tư, thiết bị điện và chất lượng lắp đặt.",
+        "Phối hợp với các hệ thống khác để tránh xung đột kỹ thuật."
+      ],
+      "tasks": [
+        "Kiểm tra bản vẽ điện, sơ đồ tủ điện và tuyến cáp.",
+        "Giám sát lắp đặt máng cáp, dây cáp, tủ điện, thiết bị chiếu sáng.",
+        "Theo dõi kiểm tra cách điện, tiếp địa và thử nghiệm hệ thống.",
+        "Chuẩn bị hồ sơ nghiệm thu và bàn giao."
+      ],
+      "skills": [
+        "Điện công trình",
+        "Đọc sơ đồ điện",
+        "An toàn điện",
+        "Kiểm tra và thử nghiệm hệ thống"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành điện, điện công nghiệp, hệ thống điện, tự động hóa hoặc kỹ thuật liên quan.",
+        "Ưu tiên người có kinh nghiệm công trường và hiểu tiêu chuẩn an toàn điện."
+      ],
+      "day": [
+        "Sáng kiểm tra khu vực thi công điện, vật tư và bản vẽ liên quan.",
+        "Trong ngày giám sát lắp đặt, kiểm tra tuyến cáp, tủ điện và thiết bị.",
+        "Cuối ngày cập nhật khối lượng, lỗi kỹ thuật và hồ sơ nghiệm thu."
+      ],
+      "next": "Có thể phát triển thành kỹ sư MEP cấp cao, chỉ huy phó MEP hoặc chuyển ngang sang kỹ sư điện, tự động hóa công nghiệp."
+    },
+    {
+      "key": "ky-su-hvac",
+      "title": "Kỹ sư HVAC",
+      "short": "Phụ trách hệ thống sưởi, thông gió, điều hòa không khí và kiểm soát môi trường trong công trình.",
+      "subtitle": "Rất quan trọng trong khách sạn, trung tâm thương mại, bệnh viện, nhà máy và tòa nhà cao tầng.",
+      "role": "Triển khai và kiểm soát thi công hệ thống điều hòa thông gió, cấp gió, hồi gió, hút khói, đường ống gió, ống nước lạnh và thiết bị liên quan.",
+      "responsibilities": [
+        "Đảm bảo hệ thống điều hòa thông gió thi công đúng thiết kế và hiệu quả vận hành.",
+        "Kiểm soát chất lượng lắp đặt ống gió, đường ống, thiết bị và phụ kiện.",
+        "Hỗ trợ cân chỉnh, chạy thử và nghiệm thu hệ thống."
+      ],
+      "tasks": [
+        "Kiểm tra bản vẽ điều hòa thông gió và tuyến ống.",
+        "Giám sát lắp đặt ống gió, ống nước, máy lạnh, quạt, van và thiết bị.",
+        "Phối hợp với kiến trúc, kết cấu và các hệ thống MEP khác.",
+        "Theo dõi thử áp, cân chỉnh gió, chạy thử và bàn giao."
+      ],
+      "skills": [
+        "Kỹ thuật nhiệt lạnh",
+        "Đọc bản vẽ HVAC",
+        "Hiểu thiết bị điều hòa thông gió",
+        "Chạy thử và cân chỉnh hệ thống"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành nhiệt lạnh, cơ khí, kỹ thuật nhiệt, cơ điện hoặc ngành liên quan.",
+        "Ưu tiên người hiểu nguyên lý tải lạnh, thông gió, áp suất, lưu lượng và vận hành thiết bị."
+      ],
+      "day": [
+        "Sáng rà soát bản vẽ, khu vực lắp đặt và vật tư thiết bị.",
+        "Trong ngày giám sát thi công đường ống, thiết bị và xử lý xung đột mặt bằng.",
+        "Cuối ngày cập nhật tiến độ, lỗi kỹ thuật và kế hoạch kiểm tra tiếp theo."
+      ],
+      "next": "Có thể phát triển lên kỹ sư MEP cấp cao, chỉ huy MEP hoặc chuyển ngang sang kỹ thuật nhiệt lạnh."
+    },
+    {
+      "key": "ky-su-pccc-cong-trinh",
+      "title": "Kỹ sư PCCC công trình",
+      "short": "Phụ trách hệ thống phòng cháy chữa cháy, báo cháy, chữa cháy, hút khói và hồ sơ nghiệm thu PCCC.",
+      "subtitle": "Vai trò có yêu cầu cao về quy chuẩn, an toàn và pháp lý.",
+      "role": "Triển khai, giám sát và kiểm soát hệ thống phòng cháy chữa cháy trong công trình, đảm bảo đúng thiết kế, quy chuẩn và yêu cầu nghiệm thu.",
+      "responsibilities": [
+        "Đảm bảo hệ thống PCCC thi công đúng bản vẽ được duyệt.",
+        "Kiểm soát thiết bị, đường ống, đầu phun, báo cháy, bơm và hệ thống liên quan.",
+        "Hỗ trợ hồ sơ nghiệm thu, kiểm định và bàn giao PCCC."
+      ],
+      "tasks": [
+        "Kiểm tra bản vẽ và phạm vi thi công PCCC.",
+        "Giám sát lắp đặt đường ống, đầu phun, tủ trung tâm, đầu báo, bơm và van.",
+        "Theo dõi thử áp, chạy thử, liên động và kiểm tra chức năng.",
+        "Chuẩn bị hồ sơ nghiệm thu và phối hợp với các bên liên quan."
+      ],
+      "skills": [
+        "Quy chuẩn PCCC",
+        "Đọc bản vẽ PCCC",
+        "Kiểm tra thiết bị",
+        "Hồ sơ nghiệm thu"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành phòng cháy chữa cháy, cơ điện, cấp thoát nước, điện, xây dựng hoặc ngành liên quan.",
+        "Cần thường xuyên cập nhật quy chuẩn, tiêu chuẩn và yêu cầu nghiệm thu PCCC."
+      ],
+      "day": [
+        "Sáng kiểm tra khu vực thi công, vật tư và hồ sơ kỹ thuật PCCC.",
+        "Trong ngày giám sát lắp đặt, kiểm tra an toàn, thử áp hoặc chạy thử hệ thống.",
+        "Cuối ngày cập nhật hồ sơ nghiệm thu, lỗi kỹ thuật và việc cần xử lý."
+      ],
+      "next": "Có thể phát triển lên kỹ sư MEP cấp cao, chỉ huy MEP, chuyên gia PCCC hoặc tư vấn nghiệm thu PCCC."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Đọc bản vẽ cơ điện",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu nguyên lý hệ thống MEP",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Phối hợp đa bộ môn",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Nghiệm thu và chạy thử hệ thống",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý tiến độ thi công",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "AutoCAD",
+          "url": ""
+        },
+        {
+          "text": "Revit",
+          "url": ""
+        },
+        {
+          "text": "Navisworks",
+          "url": ""
+        },
+        {
+          "text": "MS Project",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Dialux",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ hành nghề thiết kế cơ điện",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ giám sát lắp đặt thiết bị công trình",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn lao động",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ liên quan PCCC",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "BIM",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kỹ thuật cơ điện",
+          "url": ""
+        },
+        {
+          "text": "Hiểu vận hành tòa nhà",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Kiểm tra xung đột bản vẽ",
+      "Trung bình",
+      "BIM và phần mềm phối hợp mô hình có thể hỗ trợ phát hiện va chạm giữa hệ thống cơ điện, kết cấu và kiến trúc."
+    ],
+    [
+      "Lập báo cáo tiến độ cơ bản",
+      "Trung bình",
+      "AI có thể hỗ trợ tổng hợp hình ảnh, nhật ký, checklist và báo cáo, nhưng dữ liệu hiện trường vẫn cần kỹ sư xác nhận."
+    ],
+    [
+      "Tính toán sơ bộ và tra cứu thông số thiết bị",
+      "Trung bình",
+      "AI có thể hỗ trợ tra cứu, so sánh và tính toán ban đầu, nhưng thiết kế và thi công vẫn cần người có chuyên môn kiểm tra."
+    ],
+    [
+      "Xử lý phát sinh, nghiệm thu và chạy thử",
+      "Thấp",
+      "Các tình huống công trường, vận hành hệ thống, lỗi lắp đặt và nghiệm thu thực tế vẫn cần kỹ sư trực tiếp xử lý."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học BIM, Revit, Navisworks và công cụ phối hợp mô hình thay vì chỉ dùng bản vẽ 2D.",
+      "Hiểu nguyên lý vận hành hệ thống để kiểm tra được kết quả do phần mềm hoặc AI gợi ý.",
+      "Nâng cấp năng lực nghiệm thu, chạy thử, kiểm định và bàn giao hệ thống.",
+      "Phát triển kỹ năng phối hợp đa bộ môn, quản lý nhà thầu phụ và xử lý xung đột kỹ thuật.",
+      "Học tiếng Anh kỹ thuật cơ điện để đọc tài liệu thiết bị và làm việc trong dự án FDI."
+    ]
+  },
+  "forecast": [
+    [
+      "Cơ điện công trình ngày càng quan trọng",
+      "Tòa nhà, nhà máy, bệnh viện, trung tâm thương mại và khu công nghiệp ngày càng phụ thuộc vào hệ thống điện, điều hòa thông gió, PCCC và tự động hóa."
+    ],
+    [
+      "BIM làm thay đổi cách làm MEP",
+      "Kỹ sư chỉ biết bản vẽ 2D sẽ giảm lợi thế; người biết phối hợp mô hình, phát hiện xung đột và làm việc trên dữ liệu sẽ có giá trị cao hơn."
+    ],
+    [
+      "Nghiệm thu và vận hành là lợi thế dài hạn",
+      "Người hiểu cả thi công, chạy thử, bàn giao và vận hành hệ thống sẽ có cơ hội phát triển lên quản lý kỹ thuật hoặc quản lý dự án."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kỹ sư điện",
+      "url": "/nghe-nghiep/ky-su-dien",
+      "desc": "Phù hợp người muốn chuyên sâu vào hệ thống điện, điện công nghiệp, điện tòa nhà hoặc hạ tầng điện."
+    },
+    {
+      "title": "Tự động hóa công nghiệp",
+      "url": "/nghe-nghiep/tu-dong-hoa-cong-nghiep",
+      "desc": "Phù hợp người muốn mở rộng sang điều khiển, cảm biến, hệ thống tự động và nhà máy thông minh."
+    },
+    {
+      "title": "Kỹ thuật nhiệt lạnh",
+      "url": "/nghe-nghiep/ky-thuat-nhiet-lanh",
+      "desc": "Phù hợp người mạnh về điều hòa không khí, thông gió, kho lạnh, hệ thống lạnh công nghiệp và tối ưu năng lượng."
+    },
+    {
+      "title": "BIM",
+      "url": "/nghe-nghiep/bim",
+      "desc": "Phù hợp người muốn chuyển sang mô hình thông tin công trình, phối hợp bản vẽ, kiểm tra xung đột và số hóa dự án."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhu cầu lớn từ cao tầng, trung tâm thương mại, khách sạn, bệnh viện, nhà máy, khu công nghiệp và dự án cải tạo."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều dự án dân dụng, thương mại, hạ tầng, cơ quan, bệnh viện, trường học và khu đô thị."
+    ],
+    [
+      "Bình Dương mới",
+      "Cao",
+      "Nhiều nhà máy, khu công nghiệp, kho vận và dự án FDI cần kỹ sư cơ điện, điện, HVAC và PCCC."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về công nghiệp, logistics, sân bay, khu đô thị và hạ tầng kỹ thuật."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có nhu cầu ở khách sạn, khu nghỉ dưỡng, tòa nhà, bệnh viện, hạ tầng và công trình dân dụng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao khi nhiều hệ thống phải phối hợp cùng lúc trong không gian hạn chế.",
+        "Giai đoạn nghiệm thu, chạy thử, kiểm định và bàn giao thường rất căng.",
+        "Sai sót kỹ thuật có thể ảnh hưởng đến an toàn, vận hành, chi phí sửa chữa và tiến độ bàn giao."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Kỹ sư cơ điện công trường có thể phải làm theo tiến độ dự án, làm thêm giờ hoặc đi công trình xa.",
+        "Giai đoạn chạy thử, bàn giao hoặc xử lý lỗi hệ thống thường phải theo sát hiện trường.",
+        "Khi lên vị trí quản lý, áp lực trách nhiệm tăng nhưng có quyền chủ động và thu nhập tốt hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Công trường có thể có bụi, tiếng ồn, không gian kỹ thuật hẹp và điều kiện làm việc thay đổi.",
+        "Làm việc với hệ thống điện, thiết bị cơ khí, PCCC và không gian cao đòi hỏi tuân thủ an toàn nghiêm ngặt.",
+        "Áp lực phối hợp và xử lý lỗi hệ thống có thể gây căng thẳng tinh thần nếu kéo dài."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "MEP thường bị kẹp giữa thiết kế, thi công, kiến trúc, kết cấu, chủ đầu tư và nhà thầu phụ.",
+        "Người chỉ biết một hệ thống sẽ khó lên quản lý nếu không hiểu phối hợp tổng thể.",
+        "Nghiệm thu và chạy thử là giai đoạn bộc lộ rõ năng lực thật của kỹ sư cơ điện."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ đọc bản vẽ mà không hiểu nguyên lý vận hành hệ thống.",
+    "Không phối hợp sớm với kiến trúc, kết cấu và các bộ môn khác dẫn đến xung đột khi thi công.",
+    "Xem nhẹ hồ sơ nghiệm thu, kiểm định, chạy thử và bàn giao.",
+    "Không cập nhật quy chuẩn, tiêu chuẩn an toàn và yêu cầu PCCC.",
+    "Không học BIM, Revit, Navisworks và tiếng Anh kỹ thuật nên khó vào dự án lớn hoặc FDI."
+  ],
+  "faq": [
+    [
+      "Kỹ sư cơ điện công trình có dễ xin việc không?",
+      "Có. Hầu hết công trình hiện đại đều cần hệ thống điện, nước, điều hòa thông gió, PCCC và các hệ thống kỹ thuật khác. Nhu cầu tuyển dụng ổn định ở nhà thầu, chủ đầu tư, tư vấn, nhà máy và đơn vị vận hành."
+    ],
+    [
+      "MEP là gì?",
+      "MEP là cách gọi phổ biến trong ngành xây dựng để chỉ nhóm hệ thống cơ điện công trình, thường bao gồm điện, cấp thoát nước, điều hòa thông gió, phòng cháy chữa cháy và các hệ thống kỹ thuật liên quan."
+    ],
+    [
+      "Người mới nên bắt đầu từ hệ nào?",
+      "Có thể bắt đầu từ điện, HVAC, cấp thoát nước hoặc PCCC tùy nền tảng học. Sau đó nên mở rộng dần để hiểu phối hợp tổng thể MEP."
+    ],
+    [
+      "Mất bao lâu để lên chỉ huy trưởng MEP?",
+      "Thông thường cần khoảng 6–10 năm, tùy quy mô dự án, năng lực kỹ thuật, khả năng quản lý nhà thầu phụ, nghiệm thu, chạy thử và phối hợp với chủ đầu tư."
+    ],
+    [
+      "AI có thay thế kỹ sư MEP không?",
+      "Khó thay thế hoàn toàn. AI và BIM có thể hỗ trợ kiểm tra bản vẽ, phát hiện xung đột và lập báo cáo, nhưng công trường, nghiệm thu, chạy thử và xử lý lỗi hệ thống vẫn cần kỹ sư có kinh nghiệm."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Mạnh về điện, cơ khí, nhiệt lạnh, tự động hóa và kỹ thuật hệ thống.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Xây dựng Hà Nội",
+      "strength": "Phù hợp người muốn theo cơ điện công trình, kỹ thuật hạ tầng, xây dựng và quản lý dự án.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Có thế mạnh về điện, điện tử, cơ điện tử, nhiệt lạnh và kỹ thuật ứng dụng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Phòng cháy Chữa cháy",
+      "strength": "Phù hợp người muốn chuyên sâu hệ thống PCCC, an toàn cháy nổ và nghiệm thu PCCC.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Kỹ sư cơ điện công trình là nghề có nhu cầu ổn định, vai trò quan trọng và cơ hội thu nhập tốt trong ngành xây dựng hiện đại. Đây là nghề phù hợp với người có tư duy kỹ thuật, thích hệ thống và chịu được áp lực phối hợp nhiều bên. Để đi xa, người làm MEP cần vượt khỏi việc giám sát lắp đặt, nâng cấp lên năng lực phối hợp đa bộ môn, BIM, nghiệm thu, chạy thử, quản lý nhà thầu phụ, chi phí, hợp đồng và vận hành hệ thống."
+}

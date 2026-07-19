@@ -1,0 +1,342 @@
+/* Career Compare Phase 3: share, print, CTA, reading guide */
+.ci-compare-experience-shell {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.ci-compare-reading-guide,
+.ci-compare-final-cta {
+  border: 1px solid #e8dce3;
+  background: linear-gradient(180deg, #ffffff 0%, #fffafd 100%);
+  border-radius: 26px;
+  box-shadow: 0 14px 34px rgba(17, 24, 39, 0.045);
+}
+
+.ci-compare-reading-guide {
+  margin: 24px auto 0;
+  max-width: 1180px;
+  padding: 24px;
+}
+
+.ci-compare-reading-guide h2 {
+  margin: 0 0 8px;
+  color: #111827;
+  font-size: clamp(24px, 3vw, 34px);
+  letter-spacing: -0.024em;
+}
+
+.ci-compare-reading-guide p {
+  margin: 0 0 16px;
+  color: #64748b;
+  line-height: 1.75;
+}
+
+.ci-compare-reading-guide ul {
+  margin: 0;
+  padding-left: 22px;
+  color: #334155;
+}
+
+.ci-compare-reading-guide li + li {
+  margin-top: 8px;
+}
+
+.ci-compare-share-panel {
+  max-width: 1180px;
+  margin: 22px auto 0;
+  padding: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ci-share-action {
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid #e8dce3;
+  background: #fff;
+  color: #9f2958;
+  font-weight: 800;
+  font-family: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.18s ease;
+}
+
+.ci-share-action:hover {
+  border-color: #cf3f74;
+  background: #fff4f8;
+  transform: translateY(-1px);
+}
+
+.ci-share-action svg {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ci-compare-final-cta {
+  max-width: 1180px;
+  margin: 34px auto;
+  padding: 30px;
+  display: grid;
+  grid-template-columns: 1.4fr auto;
+  gap: 22px;
+  align-items: center;
+}
+
+.ci-final-kicker {
+  display: inline-flex;
+  margin-bottom: 10px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  background: #ecfdf3;
+  border: 1px solid #bbf7d0;
+  color: #166534;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.ci-compare-final-cta h2 {
+  margin: 0 0 10px;
+  color: #111827;
+  font-size: clamp(26px, 3vw, 38px);
+  letter-spacing: -0.028em;
+  line-height: 1.18;
+}
+
+.ci-compare-final-cta p {
+  margin: 0;
+  color: #64748b;
+  line-height: 1.75;
+}
+
+.ci-final-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ci-final-primary,
+.ci-final-secondary,
+.ci-final-career-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 11px 16px;
+  border-radius: 999px;
+  font-weight: 850;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.ci-final-primary {
+  background: linear-gradient(135deg, #cf3f74, #9f2958);
+  color: #fff;
+}
+
+.ci-final-secondary {
+  background: #fff;
+  border: 1px solid #e8dce3;
+  color: #9f2958;
+}
+
+.ci-final-career-links {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-top: 4px;
+}
+
+.ci-final-career-links a {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1d4ed8;
+  font-size: 14px;
+}
+
+@media (max-width: 780px) {
+  .ci-compare-experience-shell {
+    padding: 0 14px;
+  }
+
+  .ci-compare-final-cta {
+    grid-template-columns: 1fr;
+    padding: 22px;
+  }
+
+  .ci-final-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .ci-final-primary,
+  .ci-final-secondary {
+    width: 100%;
+  }
+}
+
+@media print {
+  header,
+  footer,
+  nav,
+  .ci-compare-share-panel,
+  .ci-final-actions,
+  .ci-final-career-links,
+  .ci-related-comparisons-wrap {
+    display: none !important;
+  }
+
+  body {
+    background: #fff !important;
+  }
+
+  #ci-career-compare,
+  .ci-compare-reading-guide,
+  .ci-compare-final-cta {
+    box-shadow: none !important;
+    border-color: #ddd !important;
+  }
+
+  a {
+    color: #111 !important;
+    text-decoration: none !important;
+  }
+}
+
+/* RC1 final CTA + share placement */
+.ci-compare-final-cta.ci-compare-section-shell {
+  width: calc(100% - 40px);
+  max-width: 1180px;
+  margin: 34px auto 38px;
+  padding: 30px;
+  grid-template-columns: minmax(0, 1.35fr) minmax(220px, auto);
+}
+
+.ci-final-copy {
+  min-width: 0;
+}
+
+.ci-final-career-links {
+  margin-top: 18px;
+  padding-top: 0;
+}
+
+.ci-final-share-area {
+  grid-column: 1 / -1;
+  margin-top: 16px;
+  padding-top: 18px;
+  border-top: 1px solid #f0e4ea;
+}
+
+.ci-final-share-area p {
+  margin: 0 0 12px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.ci-compare-share-panel.is-compact {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+  justify-content: flex-start;
+}
+
+.ci-compare-share-panel.is-compact .ci-share-action {
+  min-height: 40px;
+}
+
+/* The reading guide/report is removed from the top flow in RC1. */
+.ci-compare-reading-guide {
+  display: none;
+}
+
+@media (max-width: 780px) {
+  .ci-compare-final-cta.ci-compare-section-shell {
+    width: calc(100% - 28px);
+    grid-template-columns: 1fr;
+    padding: 22px;
+  }
+
+  .ci-compare-share-panel.is-compact {
+    justify-content: stretch;
+  }
+
+  .ci-compare-share-panel.is-compact .ci-share-action {
+    flex: 1 1 150px;
+  }
+}
+
+
+/* RC2: save/share block belongs after detailed comparison, before related comparisons */
+.ci-compare-save-report.ci-compare-section-shell {
+  width: calc(100% - 40px);
+  max-width: 1180px;
+  margin: 34px auto 38px;
+  padding: 28px;
+  border: 1px solid #e8dce3;
+  border-radius: 26px;
+  background: linear-gradient(180deg, #ffffff 0%, #fffafd 100%);
+  box-shadow: 0 14px 34px rgba(17, 24, 39, 0.045);
+}
+
+.ci-compare-save-report .ci-section-head {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 18px;
+}
+
+.ci-compare-save-report .ci-section-head h2 {
+  margin: 8px 0 8px;
+  color: #111827;
+  font-size: clamp(24px, 3vw, 34px);
+  letter-spacing: -0.024em;
+  line-height: 1.18;
+}
+
+.ci-compare-save-report .ci-section-head p {
+  margin: 0;
+  color: #64748b;
+  line-height: 1.75;
+}
+
+.ci-compare-save-report .ci-compare-share-panel {
+  margin-top: 18px;
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+  padding: 0;
+}
+
+.ci-compare-final-cta .ci-final-share-area {
+  display: none !important;
+}
+
+#ci-compare-tool-picker + .ci-compare-final-cta,
+.ci-compare-picker-only-page + .ci-compare-final-cta {
+  margin-top: 28px;
+}
+
+@media (max-width: 780px) {
+  .ci-compare-save-report.ci-compare-section-shell {
+    width: calc(100% - 28px);
+    padding: 22px;
+  }
+}

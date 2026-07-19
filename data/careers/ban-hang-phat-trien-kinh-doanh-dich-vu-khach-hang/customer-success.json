@@ -1,0 +1,664 @@
+{
+  "context": {
+    "field": "Bán hàng – Phát triển kinh doanh – Dịch vụ khách hàng",
+    "fieldUrl": "/linh-vuc/ban-hang-phat-trien-kinh-doanh-dich-vu-khach-hang",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Customer Success (Thành công khách hàng)",
+  "lead": "Customer Success là nghề phù hợp với người thích làm việc với khách hàng, có khả năng giao tiếp tốt, biết lắng nghe, hiểu sản phẩm và muốn tạo giá trị dài hạn thay vì chỉ xử lý yêu cầu ngắn hạn. Nghề này đặc biệt phát triển trong các công ty công nghệ, phần mềm, SaaS, dịch vụ B2B, giáo dục, tài chính, thương mại điện tử và các mô hình kinh doanh cần giữ chân khách hàng. Để đi xa, người làm Customer Success cần vượt khỏi vai trò hỗ trợ thông thường, phát triển năng lực quản lý tài khoản, phân tích dữ liệu khách hàng, gia hạn hợp đồng, tăng doanh thu từ khách hàng hiện hữu và xây dựng trải nghiệm khách hàng bền vững.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích làm việc với khách hàng",
+        "ci-good"
+      ],
+      [
+        "Giao tiếp tốt",
+        "ci-good"
+      ],
+      [
+        "Kiên nhẫn",
+        "ci-good"
+      ],
+      [
+        "Áp lực chỉ số giữ chân khách hàng",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại xử lý phàn nàn",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Tư duy dịch vụ",
+        "Rất cao"
+      ],
+      [
+        "Logic dữ liệu",
+        "Trung bình – cao"
+      ],
+      [
+        "Bán hàng mềm",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Biết lắng nghe vấn đề thật của khách hàng, không chỉ trả lời theo kịch bản.",
+      "Hiểu sản phẩm, quy trình triển khai và giá trị kinh doanh mà sản phẩm mang lại.",
+      "Có khả năng giữ quan hệ dài hạn với khách hàng doanh nghiệp hoặc khách hàng giá trị cao.",
+      "Biết dùng dữ liệu để phát hiện rủi ro rời bỏ, cơ hội gia hạn, bán thêm và cải thiện trải nghiệm khách hàng."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Customer Success"
+    ],
+    [
+      "Tên quốc tế",
+      "Customer Success"
+    ],
+    [
+      "Lĩnh vực",
+      "Bán hàng – phát triển kinh doanh – dịch vụ khách hàng"
+    ],
+    [
+      "Nhóm tính chất",
+      "Dịch vụ khách hàng, quản lý quan hệ, tăng trưởng doanh thu hiện hữu"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–40"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, làm việc từ xa, công ty công nghệ, SaaS, B2B, dịch vụ chuyên nghiệp"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/quy trình",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Khách hàng doanh nghiệp, bộ phận kinh doanh, hỗ trợ kỹ thuật, sản phẩm, triển khai, marketing, tài chính, pháp lý hợp đồng"
+    ]
+  ],
+  "path": [
+    {
+      "key": "customer-success-specialist",
+      "title": "Chuyên viên Customer Success",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề Customer Success, thường phụ trách hướng dẫn khách hàng sử dụng sản phẩm, theo dõi mức độ hài lòng, xử lý vấn đề cơ bản và hỗ trợ giữ chân khách hàng.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần hiểu sản phẩm, hành trình khách hàng, quy trình hỗ trợ và cách đo lường sự hài lòng thay vì chỉ phản hồi tin nhắn hoặc chuyển yêu cầu cho bộ phận khác.",
+      "tasks": [
+        "Hướng dẫn khách hàng sử dụng sản phẩm hoặc dịch vụ",
+        "Theo dõi phản hồi, mức độ hài lòng và vấn đề phát sinh",
+        "Phối hợp với hỗ trợ kỹ thuật, sản phẩm và kinh doanh",
+        "Cập nhật thông tin khách hàng trên hệ thống CRM"
+      ],
+      "skills": [
+        "Giao tiếp khách hàng",
+        "Lắng nghe và xử lý vấn đề",
+        "Hiểu sản phẩm",
+        "Sử dụng CRM cơ bản"
+      ],
+      "next": [
+        "Hiểu rõ hành trình khách hàng từ lúc bắt đầu đến khi gia hạn",
+        "Biết phân loại vấn đề: kỹ thuật, vận hành, hợp đồng hay kỳ vọng sai",
+        "Theo dõi được các chỉ số cơ bản như mức độ hài lòng, tỷ lệ gia hạn và rủi ro rời bỏ",
+        "Rèn kỹ năng viết email, gọi điện, họp trực tuyến và ghi nhận thông tin khách hàng rõ ràng"
+      ],
+      "fdi": {
+        "salary": "18–30 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu sản phẩm, email và trao đổi khách hàng bằng tiếng Anh ở mức cơ bản đến khá.",
+        "skills": "CRM, giao tiếp đa kênh, báo cáo khách hàng, hiểu sản phẩm công nghệ hoặc dịch vụ B2B.",
+        "discipline": "Yêu cầu cao về phản hồi đúng hạn, ghi nhận dữ liệu đầy đủ, quy trình làm việc rõ ràng và thái độ chuyên nghiệp."
+      }
+    },
+    {
+      "key": "senior-customer-success-specialist",
+      "title": "Chuyên viên cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách nhóm khách hàng quan trọng hơn, xử lý các tình huống phức tạp, theo dõi rủi ro rời bỏ, hỗ trợ gia hạn và đề xuất cải thiện trải nghiệm khách hàng.",
+      "insight": "Đây là bước chuyển từ hỗ trợ sang quản lý quan hệ khách hàng. Người làm tốt không chỉ phản ứng khi khách hàng có vấn đề mà phải chủ động dự báo rủi ro và tạo giá trị trước khi khách hàng phàn nàn.",
+      "tasks": [
+        "Quản lý danh mục khách hàng được phân công",
+        "Theo dõi mức độ sử dụng sản phẩm và dấu hiệu rủi ro",
+        "Hỗ trợ gia hạn hợp đồng, bán thêm hoặc mở rộng dịch vụ",
+        "Tổng hợp phản hồi khách hàng để gửi cho bộ phận sản phẩm và vận hành"
+      ],
+      "skills": [
+        "Quản lý quan hệ khách hàng",
+        "Phân tích dữ liệu khách hàng",
+        "Xử lý tình huống khó",
+        "Tư duy giữ chân khách hàng"
+      ],
+      "next": [
+        "Biết lập kế hoạch chăm sóc cho từng nhóm khách hàng",
+        "Hiểu chỉ số giữ chân, rời bỏ, gia hạn và doanh thu mở rộng",
+        "Có khả năng làm việc với khách hàng doanh nghiệp ở cấp quản lý",
+        "Bắt đầu hướng dẫn người mới và chuẩn hóa quy trình chăm sóc"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá, có thể họp, viết email và giải thích vấn đề cho khách hàng hoặc đội ngũ quốc tế.",
+        "skills": "CRM nâng cao, phân tích dữ liệu khách hàng, quản lý tài khoản, xử lý rủi ro rời bỏ.",
+        "discipline": "Áp lực cao hơn về chỉ số gia hạn, mức độ hài lòng, chất lượng phản hồi và phối hợp nội bộ."
+      }
+    },
+    {
+      "key": "customer-success-team-leader",
+      "title": "Trưởng nhóm Customer Success",
+      "income": "30–50 triệu/tháng",
+      "desc": "Quản lý nhóm Customer Success, phân công danh mục khách hàng, theo dõi chỉ số dịch vụ, hỗ trợ xử lý ca khó và đảm bảo nhóm đạt mục tiêu giữ chân khách hàng.",
+      "insight": "Trưởng nhóm Customer Success cần chuyển từ làm tốt từng khách hàng sang quản lý hiệu suất của cả nhóm. Đây là giai đoạn quan trọng để rèn năng lực lãnh đạo, huấn luyện và thiết kế quy trình.",
+      "tasks": [
+        "Quản lý và huấn luyện đội ngũ Customer Success",
+        "Theo dõi chỉ số hài lòng, gia hạn, rời bỏ và sử dụng sản phẩm",
+        "Hỗ trợ xử lý khách hàng khó hoặc rủi ro cao",
+        "Chuẩn hóa quy trình chăm sóc và báo cáo khách hàng"
+      ],
+      "skills": [
+        "Quản lý đội nhóm",
+        "Huấn luyện nhân sự",
+        "Phân tích chỉ số khách hàng",
+        "Thiết kế quy trình chăm sóc"
+      ],
+      "next": [
+        "Xây dựng được hệ thống cảnh báo rủi ro rời bỏ khách hàng",
+        "Biết phân bổ khách hàng theo giá trị, mức độ rủi ro và tiềm năng mở rộng",
+        "Có khả năng phối hợp với kinh doanh, sản phẩm, kỹ thuật và marketing",
+        "Rèn kỹ năng báo cáo cho ban lãnh đạo bằng số liệu thay vì cảm tính"
+      ],
+      "fdi": {
+        "salary": "50–80 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp nội bộ, báo cáo chỉ số và xử lý khách hàng quốc tế nếu có.",
+        "skills": "Quản lý nhóm, CRM, báo cáo dữ liệu, quản lý gia hạn, cải tiến quy trình trải nghiệm khách hàng.",
+        "discipline": "Yêu cầu rõ ràng về chỉ số, nhịp báo cáo, năng lực huấn luyện và trách nhiệm với kết quả của cả nhóm."
+      }
+    },
+    {
+      "key": "customer-success-manager",
+      "title": "Quản lý Customer Success",
+      "income": "45–90 triệu/tháng",
+      "desc": "Quản lý toàn bộ hoạt động Customer Success ở cấp bộ phận hoặc phân khúc khách hàng, chịu trách nhiệm về giữ chân khách hàng, gia hạn, doanh thu từ khách hàng hiện hữu và chất lượng trải nghiệm.",
+      "insight": "Ở cấp quản lý, Customer Success không còn là hỗ trợ khách hàng mà là một chức năng tăng trưởng. Người làm tốt cần kết nối dịch vụ, kinh doanh, sản phẩm và dữ liệu để tạo doanh thu bền vững.",
+      "tasks": [
+        "Xây dựng chiến lược giữ chân khách hàng",
+        "Quản lý chỉ số hài lòng, rời bỏ, gia hạn và doanh thu mở rộng",
+        "Phối hợp với kinh doanh, sản phẩm, kỹ thuật và marketing",
+        "Thiết kế quy trình chăm sóc theo từng phân khúc khách hàng"
+      ],
+      "skills": [
+        "Chiến lược Customer Success",
+        "Quản lý doanh thu hiện hữu",
+        "Phân tích dữ liệu khách hàng",
+        "Lãnh đạo bộ phận"
+      ],
+      "next": [
+        "Hiểu sâu mô hình doanh thu định kỳ, gia hạn và mở rộng khách hàng",
+        "Có năng lực xây dựng hệ thống đo lường trải nghiệm khách hàng",
+        "Biết đưa tiếng nói khách hàng vào chiến lược sản phẩm và vận hành",
+        "Phát triển tư duy điều hành cấp cao về tăng trưởng, dịch vụ và thương hiệu"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với lãnh đạo khu vực, khách hàng quốc tế hoặc đội sản phẩm toàn cầu.",
+        "skills": "Chiến lược giữ chân khách hàng, quản lý doanh thu định kỳ, CRM, phân tích dữ liệu, lãnh đạo đa bộ phận.",
+        "discipline": "Áp lực cao về chỉ số kinh doanh, chất lượng trải nghiệm, giữ chân khách hàng và phối hợp nhiều phòng ban."
+      }
+    },
+    {
+      "key": "customer-experience-director",
+      "title": "Giám đốc trải nghiệm khách hàng",
+      "income": "80–200+ triệu/tháng",
+      "desc": "Cấp lãnh đạo cao, chịu trách nhiệm toàn diện về trải nghiệm khách hàng, chiến lược giữ chân, mức độ trung thành, danh tiếng thương hiệu và sự phối hợp giữa các điểm chạm khách hàng.",
+      "insight": "Ở cấp giám đốc, trọng tâm không chỉ là Customer Success mà là toàn bộ trải nghiệm khách hàng. Năng lực quan trọng nhất là thiết kế hệ thống, quản trị văn hóa lấy khách hàng làm trung tâm và biến trải nghiệm thành lợi thế cạnh tranh.",
+      "tasks": [
+        "Xây dựng chiến lược trải nghiệm khách hàng toàn doanh nghiệp",
+        "Quản lý các chỉ số hài lòng, trung thành, rời bỏ và giá trị vòng đời khách hàng",
+        "Kết nối kinh doanh, marketing, sản phẩm, vận hành và chăm sóc khách hàng",
+        "Đưa tiếng nói khách hàng vào quyết định sản phẩm, dịch vụ và thương hiệu"
+      ],
+      "skills": [
+        "Chiến lược trải nghiệm khách hàng",
+        "Lãnh đạo cấp cao",
+        "Quản trị dữ liệu khách hàng",
+        "Quản trị thay đổi tổ chức"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc vận hành",
+        "Điều hành khối khách hàng hoặc khối tăng trưởng",
+        "Tư vấn chiến lược trải nghiệm khách hàng",
+        "Tham gia xây dựng văn hóa dịch vụ cấp doanh nghiệp"
+      ],
+      "fdi": {
+        "salary": "150–300+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành, có thể trình bày chiến lược, báo cáo chỉ số và làm việc với lãnh đạo quốc tế.",
+        "skills": "Chiến lược trải nghiệm khách hàng, quản trị dữ liệu, quản trị thương hiệu dịch vụ, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao vì ảnh hưởng trực tiếp đến doanh thu, tỷ lệ giữ chân, hình ảnh thương hiệu và tăng trưởng dài hạn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-customer-success",
+      "title": "Chuyên viên Customer Success",
+      "short": "Hướng dẫn khách hàng sử dụng sản phẩm, theo dõi mức độ hài lòng và hỗ trợ giữ chân khách hàng.",
+      "subtitle": "Vị trí nền tảng cho người muốn phát triển trong dịch vụ khách hàng hiện đại.",
+      "role": "Đồng hành với khách hàng sau bán hàng, giúp họ sử dụng sản phẩm hiệu quả và duy trì quan hệ dài hạn với doanh nghiệp.",
+      "responsibilities": [
+        "Đảm bảo khách hàng hiểu cách sử dụng sản phẩm hoặc dịch vụ.",
+        "Ghi nhận vấn đề, phản hồi và nhu cầu phát sinh của khách hàng.",
+        "Phối hợp nội bộ để xử lý yêu cầu và cải thiện trải nghiệm khách hàng."
+      ],
+      "tasks": [
+        "Hướng dẫn khách hàng mới làm quen sản phẩm.",
+        "Trả lời câu hỏi qua email, điện thoại, chat hoặc họp trực tuyến.",
+        "Theo dõi tình trạng sử dụng dịch vụ của khách hàng.",
+        "Cập nhật thông tin khách hàng trên hệ thống CRM."
+      ],
+      "skills": [
+        "Giao tiếp rõ ràng",
+        "Lắng nghe",
+        "Hiểu sản phẩm",
+        "Sử dụng CRM"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng các ngành quản trị kinh doanh, marketing, thương mại, ngôn ngữ, công nghệ thông tin, kinh tế hoặc ngành liên quan.",
+        "Có thể trái ngành nếu giao tiếp tốt, học sản phẩm nhanh và có tư duy dịch vụ."
+      ],
+      "day": [
+        "Sáng kiểm tra danh sách khách hàng cần phản hồi, khách hàng mới và các vấn đề tồn đọng.",
+        "Trong ngày hướng dẫn khách hàng, xử lý yêu cầu, phối hợp với kỹ thuật hoặc sản phẩm.",
+        "Cuối ngày cập nhật CRM, ghi chú rủi ro và chuẩn bị việc cần theo dõi tiếp."
+      ],
+      "next": "Muốn lên chuyên viên cấp cao cần hiểu sâu sản phẩm, quản lý được danh mục khách hàng và biết theo dõi rủi ro rời bỏ."
+    },
+    {
+      "key": "chuyen-vien-ho-tro-khach-hang-doanh-nghiep",
+      "title": "Chuyên viên hỗ trợ khách hàng doanh nghiệp",
+      "short": "Hỗ trợ khách hàng B2B, xử lý yêu cầu vận hành, kỹ thuật, hợp đồng và phối hợp nhiều bên liên quan.",
+      "subtitle": "Phù hợp người giao tiếp tốt, kiên nhẫn và chịu được áp lực từ khách hàng doanh nghiệp.",
+      "role": "Đảm bảo khách hàng doanh nghiệp được hỗ trợ kịp thời, vấn đề được ghi nhận đúng và các bên nội bộ phối hợp hiệu quả.",
+      "responsibilities": [
+        "Đảm bảo yêu cầu của khách hàng doanh nghiệp được phản hồi đúng hạn.",
+        "Theo dõi các vấn đề ảnh hưởng đến vận hành, hợp đồng hoặc chất lượng dịch vụ.",
+        "Làm cầu nối giữa khách hàng, kỹ thuật, sản phẩm, kế toán và kinh doanh."
+      ],
+      "tasks": [
+        "Tiếp nhận và phân loại yêu cầu từ khách hàng doanh nghiệp.",
+        "Theo dõi tiến độ xử lý yêu cầu với các bộ phận liên quan.",
+        "Chuẩn bị báo cáo tình trạng dịch vụ cho khách hàng.",
+        "Cảnh báo sớm các vấn đề có thể ảnh hưởng đến gia hạn hợp đồng."
+      ],
+      "skills": [
+        "Giao tiếp doanh nghiệp",
+        "Quản lý yêu cầu",
+        "Phối hợp nội bộ",
+        "Xử lý tình huống"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng quản trị kinh doanh, thương mại, công nghệ, dịch vụ khách hàng hoặc ngành liên quan.",
+        "Ưu tiên người từng làm chăm sóc khách hàng, hỗ trợ kỹ thuật, triển khai phần mềm hoặc quản lý tài khoản."
+      ],
+      "day": [
+        "Sáng rà soát yêu cầu đang mở và mức độ ưu tiên của từng khách hàng.",
+        "Trong ngày trao đổi với khách hàng, đôn đốc nội bộ và cập nhật trạng thái xử lý.",
+        "Cuối ngày gửi báo cáo, cập nhật hệ thống và ghi nhận rủi ro."
+      ],
+      "next": "Có thể phát triển lên chuyên viên Customer Success cấp cao, quản lý tài khoản hoặc trưởng nhóm Customer Success."
+    },
+    {
+      "key": "quan-ly-trai-nghiem-khach-hang",
+      "title": "Quản lý trải nghiệm khách hàng",
+      "short": "Thiết kế, đo lường và cải thiện trải nghiệm khách hàng trên nhiều điểm chạm.",
+      "subtitle": "Vai trò phù hợp với người có tư duy hệ thống, dữ liệu và dịch vụ.",
+      "role": "Xây dựng quy trình, tiêu chuẩn và hệ thống đo lường để cải thiện trải nghiệm khách hàng xuyên suốt hành trình sử dụng sản phẩm hoặc dịch vụ.",
+      "responsibilities": [
+        "Đảm bảo trải nghiệm khách hàng nhất quán giữa các kênh và bộ phận.",
+        "Theo dõi chỉ số hài lòng, phản hồi, khiếu nại và rủi ro rời bỏ.",
+        "Đề xuất cải tiến quy trình, sản phẩm hoặc dịch vụ dựa trên dữ liệu khách hàng."
+      ],
+      "tasks": [
+        "Thiết kế hành trình khách hàng.",
+        "Đo lường mức độ hài lòng và phản hồi khách hàng.",
+        "Phân tích nguyên nhân gây phàn nàn hoặc rời bỏ.",
+        "Phối hợp cải tiến quy trình với kinh doanh, sản phẩm, vận hành và chăm sóc khách hàng."
+      ],
+      "skills": [
+        "Thiết kế hành trình khách hàng",
+        "Phân tích dữ liệu khách hàng",
+        "Cải tiến quy trình",
+        "Quản lý trải nghiệm"
+      ],
+      "degree": [
+        "Đại học quản trị kinh doanh, marketing, dịch vụ khách hàng, tâm lý học ứng dụng, công nghệ hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm Customer Success, chăm sóc khách hàng, nghiên cứu khách hàng hoặc vận hành dịch vụ."
+      ],
+      "day": [
+        "Sáng xem báo cáo phản hồi, khiếu nại, mức độ hài lòng và các điểm nghẽn trải nghiệm.",
+        "Trong ngày làm việc với các bộ phận để xử lý nguyên nhân gốc và cải tiến quy trình.",
+        "Cuối ngày cập nhật kế hoạch cải thiện trải nghiệm, chỉ số theo dõi và kết quả thử nghiệm."
+      ],
+      "next": "Có thể phát triển lên quản lý Customer Success, giám đốc trải nghiệm khách hàng hoặc vai trò vận hành dịch vụ cấp cao."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Giao tiếp khách hàng",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu sản phẩm",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý quan hệ khách hàng",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu khách hàng",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    },
+    {
+      "name": "Bán thêm và gia hạn hợp đồng",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "CRM",
+          "url": ""
+        },
+        {
+          "text": "HubSpot",
+          "url": ""
+        },
+        {
+          "text": "Salesforce",
+          "url": ""
+        },
+        {
+          "text": "Zendesk",
+          "url": ""
+        },
+        {
+          "text": "Intercom",
+          "url": ""
+        },
+        {
+          "text": "Google Sheets / Excel",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Customer Success Management",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ CRM",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ trải nghiệm khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ phân tích dữ liệu cơ bản",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh giao tiếp khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Hiểu mô hình SaaS",
+          "url": ""
+        },
+        {
+          "text": "Tư duy dữ liệu khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng thuyết trình và họp trực tuyến",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Trả lời câu hỏi lặp lại",
+      "Cao",
+      "AI chatbot và trung tâm trợ giúp tự động có thể xử lý nhiều câu hỏi đơn giản, hướng dẫn cơ bản và yêu cầu thường gặp."
+    ],
+    [
+      "Tổng hợp phản hồi khách hàng",
+      "Cao",
+      "AI có thể phân loại phản hồi, tóm tắt cuộc hội thoại, phát hiện chủ đề lặp lại và tạo báo cáo nhanh hơn con người."
+    ],
+    [
+      "Cảnh báo rủi ro rời bỏ",
+      "Trung bình – cao",
+      "Hệ thống dữ liệu và AI có thể dự báo khách hàng có nguy cơ rời bỏ dựa trên tần suất sử dụng, phản hồi và lịch sử tương tác."
+    ],
+    [
+      "Xây dựng quan hệ và xử lý khách hàng lớn",
+      "Thấp – trung bình",
+      "AI hỗ trợ chuẩn bị thông tin, nhưng việc đàm phán, tạo niềm tin, xử lý cảm xúc và giữ quan hệ dài hạn vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để tóm tắt cuộc gọi, phân loại phản hồi, chuẩn bị email và theo dõi rủi ro khách hàng.",
+      "Nâng cấp từ hỗ trợ phản ứng sang tư vấn chủ động, giúp khách hàng đạt kết quả kinh doanh rõ ràng.",
+      "Biết đọc dữ liệu sử dụng sản phẩm, mức độ hài lòng, tỷ lệ gia hạn và dấu hiệu rời bỏ.",
+      "Phát triển kỹ năng quản lý quan hệ với khách hàng doanh nghiệp và khách hàng giá trị cao.",
+      "Hiểu sản phẩm, mô hình doanh thu, quy trình triển khai và cách Customer Success đóng góp vào tăng trưởng."
+    ]
+  },
+  "forecast": [
+    [
+      "Hỗ trợ khách hàng đơn giản sẽ tự động hóa mạnh",
+      "Các câu hỏi lặp lại, hướng dẫn cơ bản, tóm tắt hội thoại và phân loại yêu cầu sẽ ngày càng được AI xử lý nhanh hơn."
+    ],
+    [
+      "Customer Success chuyển mạnh sang giữ chân và tăng trưởng",
+      "Doanh nghiệp sẽ coi Customer Success là bộ phận ảnh hưởng trực tiếp đến gia hạn, doanh thu từ khách hàng hiện hữu và giá trị vòng đời khách hàng."
+    ],
+    [
+      "Kỹ năng dữ liệu trở thành lợi thế lớn",
+      "Người biết dùng CRM, phân tích hành vi khách hàng, dự báo rời bỏ và báo cáo bằng số liệu sẽ có thu nhập và cơ hội thăng tiến tốt hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Account Management (Quản lý khách hàng)",
+      "url": "/nghe-nghiep/account-management",
+      "desc": "Gần với Customer Success ở phần quản lý quan hệ khách hàng, gia hạn hợp đồng, bán thêm và phát triển doanh thu từ tài khoản hiện hữu."
+    },
+    {
+      "title": "Chăm sóc khách hàng",
+      "url": "/nghe-nghiep/cham-soc-khach-hang",
+      "desc": "Phù hợp người muốn tập trung vào phản hồi, hỗ trợ, xử lý yêu cầu và duy trì sự hài lòng của khách hàng."
+    },
+    {
+      "title": "Business Development (Phát triển kinh doanh)",
+      "url": "/nghe-nghiep/business-development",
+      "desc": "Hướng chuyển phù hợp cho người muốn mở rộng sang tìm cơ hội kinh doanh mới, phát triển đối tác và tăng trưởng thị trường."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Tập trung nhiều công ty công nghệ, SaaS, thương mại điện tử, giáo dục, tài chính, dịch vụ B2B, startup và doanh nghiệp quốc tế cần Customer Success."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều công ty công nghệ, phần mềm doanh nghiệp, giáo dục, tài chính, viễn thông, dịch vụ chuyên nghiệp và doanh nghiệp B2B."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Thị trường công nghệ, dịch vụ phần mềm, du lịch, giáo dục và trung tâm chăm sóc khách hàng đang phát triển."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Có tiềm năng trong dịch vụ khách hàng, giáo dục, tài chính, thương mại điện tử, nông nghiệp công nghệ và doanh nghiệp vùng Đồng bằng sông Cửu Long."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Trung bình – cao",
+      "Nhu cầu tăng từ doanh nghiệp FDI, sản xuất, phần mềm hỗ trợ vận hành, dịch vụ B2B và quản lý khách hàng doanh nghiệp."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ khách hàng không hài lòng, chỉ số gia hạn, nguy cơ rời bỏ và yêu cầu phản hồi nhanh.",
+        "Người làm Customer Success thường phải xử lý vấn đề giữa nhiều bộ phận nên dễ bị kẹt giữa khách hàng và nội bộ.",
+        "Các giai đoạn triển khai, gia hạn hợp đồng, sự cố sản phẩm hoặc khách hàng lớn phàn nàn thường rất căng."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Môi trường công nghệ và dịch vụ B2B thường có lịch làm việc ổn định hơn bán hàng thị trường.",
+        "Nếu phụ trách khách hàng quốc tế hoặc khách hàng doanh nghiệp lớn, có thể phải họp ngoài giờ hành chính.",
+        "Khi lên quản lý, thời gian linh hoạt hơn nhưng áp lực chỉ số và trách nhiệm với đội nhóm tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc nhiều với màn hình, cuộc họp và tin nhắn dễ gây mỏi mắt, căng thẳng và quá tải thông tin.",
+        "Xử lý phàn nàn liên tục có thể ảnh hưởng đến cảm xúc nếu không biết tách vấn đề công việc khỏi cá nhân.",
+        "Cần rèn kỹ năng quản lý năng lượng, nghỉ ngắn, ghi chú rõ và phân loại ưu tiên để tránh kiệt sức."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Customer Success không chỉ là chăm sóc khách hàng dễ chịu; nhiều lúc phải nói chuyện khó về lỗi, hợp đồng, giá, gia hạn và kỳ vọng không đúng.",
+        "Người chỉ biết làm hài lòng khách hàng nhưng không biết bảo vệ lợi ích doanh nghiệp sẽ khó lên quản lý.",
+        "Muốn đi xa cần hiểu doanh thu, sản phẩm, dữ liệu và hành vi khách hàng, không chỉ giao tiếp tốt."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Nhầm Customer Success với chăm sóc khách hàng thuần túy nên chỉ phản hồi yêu cầu mà không chủ động tạo giá trị.",
+    "Không ghi nhận dữ liệu khách hàng đầy đủ trên CRM.",
+    "Không hiểu sản phẩm đủ sâu để tư vấn hoặc phát hiện vấn đề gốc.",
+    "Chỉ tập trung làm khách hàng vui mà bỏ qua chỉ số gia hạn, rời bỏ và doanh thu hiện hữu.",
+    "Không phối hợp tốt với kinh doanh, sản phẩm, kỹ thuật và vận hành."
+  ],
+  "faq": [
+    [
+      "Customer Success có phải là chăm sóc khách hàng không?",
+      "Không hoàn toàn. Chăm sóc khách hàng thường tập trung xử lý yêu cầu và phản hồi. Customer Success tập trung giúp khách hàng đạt kết quả mong muốn, tăng mức độ sử dụng, giữ chân khách hàng, gia hạn hợp đồng và phát triển doanh thu từ khách hàng hiện hữu."
+    ],
+    [
+      "Nghề Customer Success có dễ xin việc không?",
+      "Có xu hướng tăng nhu cầu, đặc biệt ở công ty công nghệ, SaaS, giáo dục, tài chính, dịch vụ B2B và doanh nghiệp có mô hình doanh thu định kỳ. Tuy nhiên, vị trí tốt thường yêu cầu giao tiếp tốt, hiểu sản phẩm, biết dùng CRM và có tư duy dữ liệu."
+    ],
+    [
+      "Người trái ngành có làm Customer Success được không?",
+      "Có thể. Người từng làm chăm sóc khách hàng, bán hàng, marketing, đào tạo, tư vấn, vận hành hoặc hỗ trợ kỹ thuật đều có thể chuyển sang nếu có kỹ năng giao tiếp, học sản phẩm nhanh và tư duy phục vụ khách hàng."
+    ],
+    [
+      "Customer Success có cần tiếng Anh không?",
+      "Không phải vị trí nào cũng bắt buộc, nhưng tiếng Anh là lợi thế lớn nếu làm ở công ty công nghệ, FDI, SaaS, khách hàng doanh nghiệp hoặc sản phẩm có tài liệu quốc tế."
+    ],
+    [
+      "AI có thay thế Customer Success không?",
+      "AI sẽ thay thế nhiều phần việc lặp lại như trả lời câu hỏi cơ bản, tóm tắt hội thoại và phân loại yêu cầu. Nhưng xây dựng quan hệ, xử lý khách hàng lớn, đàm phán gia hạn và tư vấn chiến lược vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp với nền tảng kinh doanh, marketing, quản trị, dịch vụ và phân tích khách hàng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về quản trị kinh doanh, marketing, thương mại và dịch vụ khách hàng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Ngoại thương",
+      "strength": "Phù hợp người muốn làm trong môi trường B2B, doanh nghiệp quốc tế, thương mại và phát triển kinh doanh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Có lợi thế về môi trường công nghệ, phần mềm, sản phẩm số và kỹ năng làm việc với doanh nghiệp công nghệ.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Customer Success là nghề đang ngày càng quan trọng trong các doanh nghiệp công nghệ, SaaS, B2B và dịch vụ cần giữ chân khách hàng dài hạn. Đây là nghề phù hợp với người giao tiếp tốt, kiên nhẫn, hiểu sản phẩm và có tư duy dữ liệu. Để phát triển bền vững, người làm Customer Success cần vượt khỏi chăm sóc khách hàng thông thường, nâng cấp lên quản lý quan hệ, phân tích hành vi khách hàng, gia hạn hợp đồng, bán thêm, cải thiện trải nghiệm và đóng góp trực tiếp vào tăng trưởng doanh thu."
+}

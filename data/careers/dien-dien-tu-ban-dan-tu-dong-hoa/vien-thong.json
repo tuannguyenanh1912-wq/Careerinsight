@@ -1,0 +1,701 @@
+{
+  "context": {
+    "field": "Điện – Điện tử – Bán dẫn – Tự động hóa",
+    "fieldUrl": "/linh-vuc/dien-dien-tu-ban-dan-tu-dong-hoa",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Viễn thông",
+  "lead": "Nghề viễn thông phù hợp với người có tư duy kỹ thuật, thích hạ tầng mạng, truyền dẫn, sóng vô tuyến, thiết bị viễn thông và hệ thống kết nối quy mô lớn. Đây là nghề nằm ở nền tảng của kinh tế số, trung tâm dữ liệu, 5G, Internet cáp quang, mạng doanh nghiệp, IoT và các dịch vụ số. Để đi xa, người làm viễn thông cần vượt khỏi việc vận hành thiết bị đơn lẻ, phát triển năng lực thiết kế hạ tầng, tối ưu mạng, bảo mật, tự động hóa vận hành, quản lý dự án và quản trị chất lượng dịch vụ.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích kỹ thuật hệ thống",
+        "ci-good"
+      ],
+      [
+        "Tư duy mạng và tín hiệu",
+        "ci-good"
+      ],
+      [
+        "Chịu trực ca/sự cố",
+        "ci-warn"
+      ],
+      [
+        "Cần học công nghệ liên tục",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ghét trực vận hành",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình"
+      ],
+      [
+        "Học công nghệ mới",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu nền tảng mạng viễn thông, truyền dẫn, mạng IP, vô tuyến và dịch vụ khách hàng.",
+      "Có khả năng phân tích sự cố theo lớp, từ thiết bị, đường truyền, cấu hình đến chất lượng dịch vụ.",
+      "Cẩn thận khi cấu hình, nghiệm thu, thay đổi hệ thống và xử lý sự cố trên mạng đang hoạt động.",
+      "Luôn cập nhật công nghệ như 5G, cáp quang, trung tâm dữ liệu, mạng lõi, điện toán đám mây, IoT và tự động hóa vận hành."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Viễn thông"
+    ],
+    [
+      "Tên quốc tế",
+      "Telecommunications Engineering"
+    ],
+    [
+      "Lĩnh vực",
+      "Điện – điện tử – bán dẫn – tự động hóa"
+    ],
+    [
+      "Nhóm tính chất",
+      "Hạ tầng mạng, truyền dẫn, vô tuyến, vận hành hệ thống"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–42"
+    ],
+    [
+      "Môi trường",
+      "Nhà mạng, trung tâm vận hành mạng, trạm viễn thông, trung tâm dữ liệu, dự án triển khai hạ tầng"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/tiêu chuẩn",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Đội vận hành mạng, đội truyền dẫn, vô tuyến, hạ tầng trạm, trung tâm dữ liệu, nhà cung cấp thiết bị, kỹ sư IT, an toàn thông tin, khách hàng doanh nghiệp, đơn vị thi công"
+    ]
+  ],
+  "path": [
+    {
+      "key": "telecom-engineer",
+      "title": "Kỹ sư viễn thông",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề viễn thông, thường tham gia triển khai, vận hành, kiểm tra, đo kiểm hoặc xử lý sự cố cơ bản cho hạ tầng mạng, truyền dẫn, vô tuyến hoặc dịch vụ khách hàng.",
+      "insight": "Đây là giai đoạn xây nền kỹ thuật. Người mới nên ưu tiên hiểu nguyên lý mạng, mô hình truyền dẫn, địa chỉ IP, thiết bị, quy trình xử lý sự cố và an toàn khi làm việc với trạm, cáp quang hoặc hệ thống đang chạy.",
+      "tasks": [
+        "Kiểm tra, vận hành và giám sát thiết bị viễn thông",
+        "Hỗ trợ triển khai trạm, tuyến truyền dẫn hoặc dịch vụ mạng",
+        "Đo kiểm tín hiệu, chất lượng đường truyền và trạng thái thiết bị",
+        "Ghi nhận sự cố, phối hợp xử lý và lập báo cáo kỹ thuật"
+      ],
+      "skills": [
+        "Kiến thức mạng cơ bản",
+        "Truyền dẫn và cáp quang",
+        "Đọc sơ đồ hệ thống",
+        "Xử lý sự cố cơ bản"
+      ],
+      "next": [
+        "Nắm chắc nền tảng TCP/IP, định tuyến, chuyển mạch và mô hình mạng",
+        "Hiểu thiết bị truyền dẫn, vô tuyến, nguồn, cáp quang và hạ tầng trạm",
+        "Biết đọc log, cảnh báo, sơ đồ đấu nối và tài liệu kỹ thuật",
+        "Rèn kỷ luật vận hành, ghi chép thay đổi và báo cáo sự cố rõ ràng"
+      ],
+      "fdi": {
+        "salary": "15–30 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu thiết bị, thông số kỹ thuật, email và cảnh báo hệ thống bằng tiếng Anh.",
+        "skills": "Mạng IP, truyền dẫn quang, cấu hình thiết bị, đo kiểm, làm việc theo quy trình vận hành.",
+        "discipline": "Yêu cầu cao về an toàn, quy trình thay đổi, ghi nhận sự cố, bảo mật thông tin và thời gian khôi phục dịch vụ."
+      }
+    },
+    {
+      "key": "senior-telecom-engineer",
+      "title": "Kỹ sư viễn thông cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách các hệ thống hoặc khu vực mạng phức tạp hơn, có khả năng phân tích sự cố, tối ưu chất lượng dịch vụ, hướng dẫn kỹ sư mới và phối hợp nhiều nhóm kỹ thuật.",
+      "insight": "Đây là bước chuyển từ làm theo quy trình sang làm chủ hệ thống. Kỹ sư cấp cao cần hiểu liên kết giữa mạng truy nhập, truyền dẫn, mạng lõi, hệ thống IP và trải nghiệm người dùng.",
+      "tasks": [
+        "Phân tích và xử lý sự cố phức tạp",
+        "Tối ưu chất lượng mạng, tuyến truyền dẫn hoặc vùng phủ",
+        "Tham gia thiết kế, nâng cấp và nghiệm thu hệ thống",
+        "Hướng dẫn kỹ sư mới và chuẩn hóa tài liệu kỹ thuật"
+      ],
+      "skills": [
+        "Phân tích sự cố nâng cao",
+        "Tối ưu mạng",
+        "Quản lý thay đổi kỹ thuật",
+        "Viết tài liệu và hướng dẫn kỹ thuật"
+      ],
+      "next": [
+        "Làm chủ ít nhất một mảng chuyên sâu: truyền dẫn, mạng IP, vô tuyến, mạng lõi hoặc vận hành mạng",
+        "Hiểu chỉ số chất lượng dịch vụ và cách tối ưu theo mục tiêu kinh doanh",
+        "Biết phối hợp với nhà cung cấp thiết bị, đội IT, an toàn thông tin và vận hành khách hàng",
+        "Rèn kỹ năng quản lý nhóm nhỏ, phân công ca trực và kiểm soát rủi ro kỹ thuật"
+      ],
+      "fdi": {
+        "salary": "30–60 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên sâu và có thể trao đổi kỹ thuật với nhà cung cấp, chuyên gia nước ngoài hoặc nhóm khu vực.",
+        "skills": "Mạng IP nâng cao, truyền dẫn quang, 4G/5G, giám sát mạng, tự động hóa vận hành, phân tích dữ liệu mạng.",
+        "discipline": "Áp lực cao về độ sẵn sàng dịch vụ, kiểm soát thay đổi, bảo mật cấu hình và phối hợp khắc phục sự cố."
+      }
+    },
+    {
+      "key": "telecom-team-leader",
+      "title": "Trưởng nhóm viễn thông",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý một nhóm kỹ sư phụ trách vận hành, triển khai, truyền dẫn, mạng vô tuyến, mạng IP hoặc hỗ trợ kỹ thuật cho một khu vực, dự án hoặc hệ thống.",
+      "insight": "Trưởng nhóm không chỉ giỏi kỹ thuật mà phải biết phân công, ưu tiên sự cố, kiểm soát chất lượng vận hành, đào tạo đội ngũ và báo cáo hiệu quả hệ thống.",
+      "tasks": [
+        "Phân công công việc cho nhóm kỹ sư",
+        "Kiểm soát sự cố, thay đổi cấu hình và tiến độ triển khai",
+        "Theo dõi chất lượng dịch vụ và chỉ số vận hành",
+        "Làm việc với các phòng ban, nhà cung cấp và khách hàng nội bộ"
+      ],
+      "skills": [
+        "Quản lý nhóm kỹ thuật",
+        "Quản lý sự cố",
+        "Báo cáo chất lượng dịch vụ",
+        "Phối hợp liên phòng ban"
+      ],
+      "next": [
+        "Biết xây dựng quy trình vận hành và tiêu chuẩn kỹ thuật cho nhóm",
+        "Hiểu ngân sách, vật tư, thiết bị, tiến độ và rủi ro triển khai",
+        "Có khả năng xử lý xung đột giữa kỹ thuật, kinh doanh và khách hàng",
+        "Phát triển tư duy quản lý hạ tầng viễn thông ở cấp phòng ban"
+      ],
+      "fdi": {
+        "salary": "50–85 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp kỹ thuật, viết báo cáo, trao đổi với nhà cung cấp thiết bị và nhóm quốc tế.",
+        "skills": "Quản lý vận hành mạng, quản lý chất lượng dịch vụ, quản lý dự án kỹ thuật, tự động hóa báo cáo, bảo mật hạ tầng.",
+        "discipline": "Yêu cầu cao về trách nhiệm đội nhóm, thời gian khôi phục dịch vụ, quy trình phê duyệt và an toàn thông tin."
+      }
+    },
+    {
+      "key": "telecom-manager",
+      "title": "Trưởng phòng viễn thông",
+      "income": "45–90 triệu/tháng",
+      "desc": "Quản lý phòng hoặc bộ phận viễn thông, chịu trách nhiệm về vận hành, triển khai, chất lượng dịch vụ, ngân sách, nhân sự, kế hoạch nâng cấp và phối hợp với các đơn vị liên quan.",
+      "insight": "Ở cấp trưởng phòng, năng lực kỹ thuật là nền tảng nhưng trọng tâm chuyển sang quản lý hệ thống, nhân sự, ngân sách, nhà cung cấp, chất lượng dịch vụ và rủi ro hạ tầng.",
+      "tasks": [
+        "Xây dựng kế hoạch vận hành, bảo trì và nâng cấp mạng",
+        "Quản lý ngân sách, thiết bị, nhà cung cấp và nhân sự kỹ thuật",
+        "Kiểm soát chất lượng dịch vụ, sự cố nghiêm trọng và chỉ số vận hành",
+        "Phối hợp với kinh doanh, IT, an toàn thông tin, pháp chế và đối tác"
+      ],
+      "skills": [
+        "Quản lý hạ tầng viễn thông",
+        "Quản lý ngân sách kỹ thuật",
+        "Quản lý nhà cung cấp",
+        "Lãnh đạo phòng ban"
+      ],
+      "next": [
+        "Nắm vững chiến lược phát triển hạ tầng viễn thông và hạ tầng số",
+        "Biết cân bằng chất lượng dịch vụ, chi phí đầu tư và nhu cầu kinh doanh",
+        "Có năng lực quản trị rủi ro, an toàn thông tin và tuân thủ pháp lý",
+        "Phát triển tư duy điều hành cấp cao về hạ tầng, trung tâm dữ liệu và dịch vụ số"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để trình bày kế hoạch, quản lý hợp đồng, làm việc với tập đoàn, nhà cung cấp và đối tác quốc tế.",
+        "skills": "Quản lý hạ tầng, quản trị dịch vụ, quản lý dự án, tối ưu chi phí, quản trị rủi ro và an toàn thông tin.",
+        "discipline": "Áp lực cao về độ sẵn sàng hệ thống, chi phí đầu tư, trách nhiệm quản trị và tuân thủ quy trình."
+      }
+    },
+    {
+      "key": "telecom-infrastructure-director",
+      "title": "Giám đốc hạ tầng viễn thông",
+      "income": "80–250+ triệu/tháng",
+      "desc": "Cấp điều hành cao trong lộ trình viễn thông, chịu trách nhiệm chiến lược hạ tầng mạng, đầu tư công nghệ, mở rộng vùng phủ, trung tâm dữ liệu, chất lượng dịch vụ, bảo mật và hiệu quả vận hành.",
+      "insight": "Ở cấp giám đốc hạ tầng viễn thông, kỹ thuật chuyên sâu chỉ là nền tảng. Điều quan trọng hơn là năng lực chiến lược, quản trị đầu tư, lựa chọn công nghệ, quản lý rủi ro, hợp tác với đối tác và định hướng hạ tầng số dài hạn.",
+      "tasks": [
+        "Xây dựng chiến lược hạ tầng viễn thông và hạ tầng số",
+        "Quản lý đầu tư mạng, thiết bị, truyền dẫn, trung tâm dữ liệu và nền tảng dịch vụ",
+        "Làm việc với ban lãnh đạo, cơ quan quản lý, đối tác công nghệ và khách hàng lớn",
+        "Ra quyết định về công nghệ, ngân sách, rủi ro, an toàn thông tin và chất lượng dịch vụ"
+      ],
+      "skills": [
+        "Chiến lược hạ tầng số",
+        "Quản trị đầu tư công nghệ",
+        "Lãnh đạo cấp cao",
+        "Quản trị rủi ro và an toàn thông tin"
+      ],
+      "next": [
+        "Giám đốc công nghệ hạ tầng",
+        "Giám đốc vận hành kỹ thuật",
+        "Tư vấn chiến lược hạ tầng số",
+        "Lãnh đạo mảng trung tâm dữ liệu, điện toán đám mây hoặc chuyển đổi số công nghiệp"
+      ],
+      "fdi": {
+        "salary": "150–350+ triệu/tháng tùy quy mô doanh nghiệp và hạ tầng quản lý",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành để làm việc với tập đoàn, nhà cung cấp thiết bị, đối tác quốc tế và khách hàng doanh nghiệp lớn.",
+        "skills": "Chiến lược mạng, quản trị đầu tư, quản lý hạ tầng đa vùng, an toàn thông tin, quản trị nhà cung cấp, quản lý rủi ro.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, khả năng ra quyết định lớn, quản trị rủi ro và chịu trách nhiệm với hạ tầng thiết yếu."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-vien-thong",
+      "title": "Kỹ sư viễn thông",
+      "short": "Triển khai, vận hành, kiểm tra và xử lý sự cố hệ thống viễn thông.",
+      "subtitle": "Vị trí nền tảng trong nhà mạng, doanh nghiệp hạ tầng, trung tâm dữ liệu và đơn vị triển khai kỹ thuật.",
+      "role": "Đảm bảo thiết bị, tuyến truyền dẫn, hạ tầng mạng hoặc dịch vụ viễn thông hoạt động ổn định, đúng thông số và đúng quy trình.",
+      "responsibilities": [
+        "Duy trì hoạt động ổn định của hệ thống được phân công.",
+        "Phối hợp xử lý sự cố và khôi phục dịch vụ.",
+        "Triển khai, đo kiểm và nghiệm thu thiết bị hoặc đường truyền.",
+        "Ghi nhận cấu hình, thay đổi, cảnh báo và báo cáo kỹ thuật."
+      ],
+      "tasks": [
+        "Kiểm tra trạng thái thiết bị và cảnh báo hệ thống.",
+        "Đo kiểm tín hiệu, suy hao cáp quang, chất lượng đường truyền hoặc vùng phủ.",
+        "Hỗ trợ cấu hình thiết bị mạng, thiết bị truyền dẫn hoặc thiết bị trạm.",
+        "Lập biên bản nghiệm thu, nhật ký vận hành và báo cáo sự cố."
+      ],
+      "skills": [
+        "Mạng máy tính cơ bản",
+        "Truyền dẫn quang",
+        "Đo kiểm kỹ thuật",
+        "Đọc tài liệu thiết bị"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành điện tử viễn thông, kỹ thuật điện tử, công nghệ thông tin, mạng máy tính hoặc ngành kỹ thuật liên quan.",
+        "Có chứng chỉ mạng, kinh nghiệm thực tập tại nhà mạng, trung tâm dữ liệu hoặc đơn vị triển khai hạ tầng là lợi thế."
+      ],
+      "day": [
+        "Sáng kiểm tra cảnh báo hệ thống, lịch triển khai, phiếu sự cố và kế hoạch bảo trì.",
+        "Trong ngày phối hợp đo kiểm, cấu hình, xử lý sự cố hoặc nghiệm thu thiết bị.",
+        "Cuối ngày cập nhật nhật ký, cấu hình, kết quả đo kiểm và báo cáo cho nhóm phụ trách."
+      ],
+      "next": "Muốn lên kỹ sư viễn thông cấp cao cần nắm chắc mạng IP, truyền dẫn, vô tuyến, quy trình vận hành và khả năng phân tích sự cố phức tạp."
+    },
+    {
+      "key": "ky-su-truyen-dan",
+      "title": "Kỹ sư truyền dẫn",
+      "short": "Quản lý tuyến truyền dẫn, cáp quang, thiết bị truyền tải và chất lượng kết nối giữa các điểm mạng.",
+      "subtitle": "Vai trò quan trọng trong xương sống hạ tầng viễn thông.",
+      "role": "Đảm bảo lưu lượng dữ liệu được truyền ổn định giữa trạm, tổng đài, trung tâm dữ liệu, khách hàng doanh nghiệp và các nút mạng.",
+      "responsibilities": [
+        "Đảm bảo tuyến truyền dẫn hoạt động ổn định và có dự phòng phù hợp.",
+        "Theo dõi chất lượng đường truyền, suy hao, lỗi, nghẽn và gián đoạn.",
+        "Phối hợp với đội cáp, đội trạm, mạng lõi và khách hàng doanh nghiệp khi có sự cố.",
+        "Tham gia thiết kế, mở rộng, chuyển tuyến hoặc tối ưu hạ tầng truyền dẫn."
+      ],
+      "tasks": [
+        "Giám sát thiết bị truyền dẫn, cổng kết nối và tuyến cáp quang.",
+        "Đo kiểm suy hao, chất lượng tín hiệu và điểm đứt cáp.",
+        "Cấu hình hoặc kiểm tra dịch vụ trên hệ thống truyền dẫn.",
+        "Lập phương án dự phòng, chuyển lưu lượng hoặc khôi phục sau sự cố."
+      ],
+      "skills": [
+        "Cáp quang",
+        "Truyền dẫn SDH/OTN",
+        "Mạng IP/MPLS",
+        "Phân tích lỗi đường truyền"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng điện tử viễn thông, mạng máy tính, kỹ thuật điện tử hoặc ngành liên quan.",
+        "Ưu tiên người hiểu cáp quang, thiết bị truyền dẫn, đo kiểm OTDR và cấu trúc mạng đường trục."
+      ],
+      "day": [
+        "Sáng kiểm tra cảnh báo tuyến, lưu lượng, suy hao và các phiếu yêu cầu xử lý.",
+        "Trong ngày phối hợp đội hiện trường để đo kiểm, chuyển tuyến, khôi phục hoặc mở rộng đường truyền.",
+        "Cuối ngày cập nhật sơ đồ tuyến, trạng thái dịch vụ, nguyên nhân sự cố và khuyến nghị phòng ngừa."
+      ],
+      "next": "Có thể phát triển thành kỹ sư truyền dẫn cấp cao, trưởng nhóm truyền dẫn, quản lý hạ tầng mạng hoặc chuyển sang quản trị hạ tầng IT."
+    },
+    {
+      "key": "ky-su-mang-vien-thong",
+      "title": "Kỹ sư mạng viễn thông",
+      "short": "Thiết kế, cấu hình, vận hành và tối ưu mạng IP, mạng lõi, mạng truy nhập hoặc mạng doanh nghiệp.",
+      "subtitle": "Vai trò giao thoa giữa viễn thông truyền thống và hạ tầng IT hiện đại.",
+      "role": "Đảm bảo hạ tầng mạng viễn thông truyền tải dữ liệu ổn định, an toàn, có khả năng mở rộng và đáp ứng chất lượng dịch vụ.",
+      "responsibilities": [
+        "Cấu hình và vận hành thiết bị mạng viễn thông.",
+        "Theo dõi lưu lượng, độ trễ, mất gói, nghẽn mạng và chất lượng dịch vụ.",
+        "Phân tích sự cố liên quan đến định tuyến, chuyển mạch, địa chỉ IP và kết nối dịch vụ.",
+        "Phối hợp với an toàn thông tin, trung tâm dữ liệu, khách hàng doanh nghiệp và nhà cung cấp thiết bị."
+      ],
+      "tasks": [
+        "Cấu hình thiết bị định tuyến, chuyển mạch và dịch vụ mạng.",
+        "Giám sát lưu lượng, cảnh báo, hiệu năng và trạng thái kết nối.",
+        "Phân tích log, bảng định tuyến, lỗi giao thức và sự cố dịch vụ.",
+        "Hỗ trợ thiết kế mở rộng mạng, phân tách vùng mạng và tăng dự phòng."
+      ],
+      "skills": [
+        "TCP/IP",
+        "Định tuyến và chuyển mạch",
+        "Mạng IP/MPLS",
+        "Bảo mật mạng cơ bản"
+      ],
+      "degree": [
+        "Đại học điện tử viễn thông, công nghệ thông tin, mạng máy tính, an toàn thông tin hoặc ngành kỹ thuật liên quan.",
+        "Chứng chỉ mạng như CCNA, CCNP hoặc chứng chỉ tương đương là lợi thế."
+      ],
+      "day": [
+        "Sáng kiểm tra tình trạng mạng, cảnh báo, lưu lượng và yêu cầu thay đổi cấu hình.",
+        "Trong ngày xử lý sự cố, cấu hình dịch vụ, phối hợp kiểm thử và tối ưu kết nối.",
+        "Cuối ngày lưu cấu hình, cập nhật tài liệu mạng và báo cáo rủi ro hoặc việc tồn."
+      ],
+      "next": "Có thể phát triển lên kỹ sư mạng cấp cao, trưởng nhóm viễn thông, quản trị hạ tầng IT hoặc chuyên gia mạng doanh nghiệp."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Mạng IP và định tuyến",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Truyền dẫn quang",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích và xử lý sự cố",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Vận hành và giám sát mạng",
+      "level": "86%",
+      "percent": "86%",
+      "url": ""
+    },
+    {
+      "name": "An toàn thông tin cơ bản",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm và hệ thống",
+      "items": [
+        {
+          "text": "Hệ thống giám sát mạng",
+          "url": ""
+        },
+        {
+          "text": "Wireshark",
+          "url": ""
+        },
+        {
+          "text": "Putty / SecureCRT",
+          "url": ""
+        },
+        {
+          "text": "Linux",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Công cụ quản lý cấu hình và nhật ký hệ thống",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Thiết bị và công nghệ",
+      "items": [
+        {
+          "text": "Thiết bị định tuyến và chuyển mạch",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị truyền dẫn quang",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị đo cáp quang OTDR",
+          "url": ""
+        },
+        {
+          "text": "Trạm phát sóng di động",
+          "url": ""
+        },
+        {
+          "text": "Mạng IP/MPLS",
+          "url": ""
+        },
+        {
+          "text": "5G",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "CCNA",
+          "url": ""
+        },
+        {
+          "text": "CCNP",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn thông tin cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kỹ thuật viễn thông",
+          "url": ""
+        },
+        {
+          "text": "Python cho tự động hóa vận hành",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức trung tâm dữ liệu và điện toán đám mây",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Giám sát cảnh báo và phân loại sự cố",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ gom cảnh báo, nhận diện bất thường, phân loại mức độ sự cố và gợi ý nguyên nhân ban đầu."
+    ],
+    [
+      "Tạo báo cáo vận hành",
+      "Cao",
+      "Các báo cáo lặp lại về lưu lượng, cảnh báo, thời gian gián đoạn và chất lượng dịch vụ có thể được tự động hóa mạnh."
+    ],
+    [
+      "Tối ưu mạng và dự báo nghẽn",
+      "Trung bình",
+      "AI có thể hỗ trợ phân tích lưu lượng, dự báo điểm nghẽn và đề xuất tối ưu, nhưng vẫn cần kỹ sư đánh giá bối cảnh kỹ thuật và rủi ro."
+    ],
+    [
+      "Xử lý sự cố hạ tầng trọng yếu",
+      "Thấp – trung bình",
+      "AI hỗ trợ tra cứu và gợi ý, nhưng quyết định thay đổi cấu hình, chuyển tuyến, khôi phục dịch vụ và chịu trách nhiệm vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học tự động hóa vận hành bằng Python, kịch bản lệnh, giao diện lập trình ứng dụng và công cụ quản lý cấu hình.",
+      "Nâng cấp từ vận hành thủ công sang phân tích dữ liệu mạng, tối ưu chất lượng dịch vụ và quản lý rủi ro.",
+      "Hiểu giao thoa giữa viễn thông, hạ tầng IT, trung tâm dữ liệu, điện toán đám mây và an toàn thông tin.",
+      "Biết kiểm soát thay đổi cấu hình, lưu vết, khôi phục và xây dựng quy trình vận hành chuẩn.",
+      "Phát triển tiếng Anh kỹ thuật để đọc tài liệu thiết bị, tiêu chuẩn, thông báo lỗi và làm việc với nhà cung cấp quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "5G và hạ tầng số tiếp tục mở rộng",
+      "Việc thương mại hóa 5G, phát triển trung tâm dữ liệu, dịch vụ số và IoT làm tăng nhu cầu kỹ sư có năng lực triển khai, vận hành và tối ưu hạ tầng."
+    ],
+    [
+      "Ranh giới giữa viễn thông và IT ngày càng mờ",
+      "Kỹ sư viễn thông cần hiểu thêm mạng doanh nghiệp, ảo hóa, điện toán đám mây, an toàn thông tin và tự động hóa để không bị giới hạn trong thiết bị truyền thống."
+    ],
+    [
+      "Vận hành mạng ngày càng tự động hóa",
+      "Các tác vụ giám sát, báo cáo, cảnh báo và kiểm tra cấu hình sẽ được phần mềm và AI hỗ trợ mạnh, làm giảm lợi thế của người chỉ thao tác thủ công."
+    ],
+    [
+      "An toàn, dự phòng và độ sẵn sàng trở thành trọng tâm",
+      "Khi hạ tầng viễn thông trở thành nền tảng cho tài chính số, sản xuất thông minh, logistics và dịch vụ công, yêu cầu về bảo mật, dự phòng và phục hồi sau sự cố sẽ cao hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Quản trị hệ thống & hạ tầng IT",
+      "url": "/nghe-nghiep/quan-tri-he-thong-ha-tang-it",
+      "desc": "Phù hợp người muốn mở rộng từ mạng viễn thông sang máy chủ, mạng doanh nghiệp, trung tâm dữ liệu, điện toán đám mây và an toàn hệ thống."
+    },
+    {
+      "title": "Kỹ sư điện tử",
+      "url": "/nghe-nghiep/ky-su-dien-tu",
+      "desc": "Phù hợp người muốn đi sâu hơn vào thiết bị, mạch điện tử, phần cứng, đo kiểm và hệ thống nhúng."
+    }
+  ],
+  "market": [
+    [
+      "TP. Hồ Chí Minh mới",
+      "Rất cao",
+      "Nhu cầu lớn từ nhà mạng, trung tâm dữ liệu, doanh nghiệp công nghệ, khu công nghiệp, cảng, logistics, tài chính số và khách hàng doanh nghiệp."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều trụ sở nhà mạng, cơ quan quản lý, trung tâm điều hành, doanh nghiệp công nghệ, dự án chính phủ số và hạ tầng mạng lõi."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Có nhu cầu từ trung tâm công nghệ, đô thị thông minh, du lịch, dịch vụ số, hạ tầng miền Trung và kết nối quốc tế."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Mạnh về công nghiệp điện tử, bán dẫn, khu công nghiệp và FDI, tạo nhu cầu về mạng doanh nghiệp, truyền dẫn, hạ tầng kết nối và trung tâm dữ liệu."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Nhu cầu từ cảng biển, logistics, khu công nghiệp, hạ tầng đô thị và kết nối truyền dẫn vùng duyên hải phía Bắc."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Nhu cầu từ sân bay, logistics, khu công nghiệp, đô thị mới và kết nối hạ tầng vùng Đông Nam Bộ."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Là đầu mối vùng Đồng bằng sông Cửu Long, có nhu cầu về hạ tầng viễn thông, chính quyền số, đô thị thông minh và kết nối vùng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng cao khi có sự cố diện rộng, đứt cáp, nghẽn mạng, mất kết nối khách hàng doanh nghiệp hoặc lỗi sau thay đổi cấu hình.",
+        "Một số vị trí phải trực ca, trực đêm, trực lễ tết hoặc sẵn sàng xử lý sự cố ngoài giờ.",
+        "Sai sót nhỏ trong cấu hình, đấu nối hoặc thao tác vận hành có thể gây gián đoạn dịch vụ trên diện rộng."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Vị trí vận hành mạng hoặc truyền dẫn có thể phải trực ca và xử lý sự cố đột xuất.",
+        "Vị trí thiết kế, quy hoạch hoặc quản lý dự án thường ổn định hơn nhưng vẫn bận vào giai đoạn triển khai, nâng cấp hoặc nghiệm thu.",
+        "Khi lên quản lý, thời gian chủ động hơn nhưng trách nhiệm với chất lượng dịch vụ, ngân sách và sự cố nghiêm trọng cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc ca kíp, trực đêm hoặc áp lực sự cố kéo dài có thể ảnh hưởng đến giấc ngủ và sức khỏe tinh thần.",
+        "Kỹ sư hiện trường có thể phải di chuyển nhiều, leo trạm, làm việc ngoài trời hoặc trong phòng máy lạnh sâu.",
+        "Cần tuân thủ an toàn điện, an toàn làm việc trên cao, bảo hộ lao động và quy trình vào phòng máy."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Viễn thông không chỉ là lắp trạm hay kéo cáp; nghề này ngày càng gần với IT, dữ liệu, bảo mật và tự động hóa.",
+        "Người chỉ biết một loại thiết bị hoặc chỉ làm theo hướng dẫn sẽ khó tăng thu nhập mạnh.",
+        "Kỹ sư hiểu cả mạng IP, truyền dẫn, vận hành, bảo mật và kinh doanh dịch vụ sẽ có lợi thế lớn."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học lý thuyết tín hiệu nhưng không nắm mạng IP, định tuyến, chuyển mạch và vận hành thực tế.",
+    "Không ghi chép cấu hình, thay đổi, sơ đồ đấu nối và lịch sử sự cố đầy đủ.",
+    "Chủ quan khi thao tác trên mạng đang hoạt động, gây lỗi dây chuyền hoặc gián đoạn dịch vụ.",
+    "Không cập nhật công nghệ 5G, trung tâm dữ liệu, điện toán đám mây, IoT và an toàn thông tin.",
+    "Không học tiếng Anh kỹ thuật nên khó đọc tài liệu thiết bị, tiêu chuẩn và làm việc với nhà cung cấp."
+  ],
+  "faq": [
+    [
+      "Nghề viễn thông có dễ xin việc không?",
+      "Có, đặc biệt tại nhà mạng, doanh nghiệp hạ tầng, trung tâm dữ liệu, công ty tích hợp hệ thống, khu công nghiệp và đơn vị triển khai kỹ thuật. Tuy nhiên, vị trí tốt thường yêu cầu nền tảng mạng, truyền dẫn, thiết bị và khả năng xử lý sự cố thực tế."
+    ],
+    [
+      "Viễn thông khác công nghệ thông tin như thế nào?",
+      "Viễn thông tập trung vào hạ tầng truyền dẫn, mạng truy nhập, vô tuyến, mạng lõi và dịch vụ kết nối quy mô lớn. Công nghệ thông tin thường tập trung hơn vào máy chủ, phần mềm, dữ liệu, hệ thống doanh nghiệp và dịch vụ số. Hai lĩnh vực đang ngày càng giao thoa mạnh."
+    ],
+    [
+      "Người mới học viễn thông nên bắt đầu từ đâu?",
+      "Nên bắt đầu từ mạng TCP/IP, định tuyến, chuyển mạch, cáp quang, truyền dẫn, kiến thức vô tuyến cơ bản, Linux, công cụ đo kiểm, tiếng Anh kỹ thuật và quy trình xử lý sự cố."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm viễn thông?",
+      "Thông thường cần khoảng 4–7 năm nếu có kinh nghiệm vận hành hoặc triển khai thực tế, xử lý được sự cố phức tạp, hiểu nhiều mảng kỹ thuật và có khả năng hướng dẫn nhóm."
+    ],
+    [
+      "AI có làm nghề viễn thông mất việc không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các việc lặp lại như giám sát cảnh báo, tạo báo cáo, phát hiện bất thường và gợi ý xử lý. Nhưng thiết kế hệ thống, xử lý sự cố phức tạp, thay đổi cấu hình quan trọng, quản lý rủi ro và chịu trách nhiệm vận hành vẫn cần con người."
+    ],
+    [
+      "Nghề viễn thông có phải đi công tác nhiều không?",
+      "Tùy vị trí. Kỹ sư hiện trường, truyền dẫn, triển khai trạm hoặc dự án có thể di chuyển nhiều. Kỹ sư vận hành mạng, mạng lõi hoặc trung tâm điều hành thường làm tại phòng máy, trung tâm vận hành hoặc văn phòng kỹ thuật."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Công nghệ Bưu chính Viễn thông",
+      "strength": "Mạnh về điện tử viễn thông, mạng, truyền dẫn, công nghệ thông tin và hạ tầng số.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Có nền tảng kỹ thuật mạnh về điện tử, viễn thông, mạng, điều khiển, tự động hóa và công nghệ thông tin.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Phù hợp người muốn học điện tử viễn thông, kỹ thuật máy tính, mạng, hệ thống nhúng và hạ tầng kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghệ – Đại học Quốc gia Hà Nội",
+      "strength": "Có thế mạnh về công nghệ thông tin, điện tử viễn thông, mạng máy tính và các hệ thống kỹ thuật hiện đại.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Giao thông Vận tải",
+      "strength": "Phù hợp với các hướng viễn thông, điện tử, hạ tầng giao thông thông minh, truyền dẫn và hệ thống kỹ thuật.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Viễn thông là nghề nền tảng của hạ tầng số, có nhu cầu ổn định và còn nhiều cơ hội khi 5G, trung tâm dữ liệu, IoT, đô thị thông minh, nhà máy thông minh và dịch vụ số tiếp tục phát triển. Tuy nhiên, nghề này đòi hỏi học liên tục, chịu áp lực vận hành và có kỷ luật kỹ thuật cao. Người muốn đi xa cần nâng cấp từ vận hành thiết bị sang thiết kế, tối ưu, tự động hóa, an toàn thông tin, quản lý hạ tầng và chiến lược công nghệ."
+}

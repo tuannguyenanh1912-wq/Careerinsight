@@ -1,0 +1,694 @@
+{
+  "context": {
+    "field": "Tài chính – Kế toán – Ngân hàng",
+    "fieldUrl": "/linh-vuc/tai-chinh-ke-toan-ngan-hang",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Ngân hàng thương mại",
+  "lead": "Nghề ngân hàng thương mại phù hợp với người cẩn thận, giao tiếp tốt, chịu được chỉ tiêu kinh doanh và có khả năng xử lý tiền, hồ sơ, khách hàng, rủi ro tín dụng. Đây là nhóm nghề có nhu cầu nhân sự rộng ở chi nhánh, phòng giao dịch, trung tâm khách hàng cá nhân, khách hàng doanh nghiệp và khối vận hành. Tuy nhiên, do ngân hàng số phát triển nhanh, người làm nghề cần vượt khỏi vai trò giao dịch đơn thuần, nâng cấp năng lực tư vấn tài chính, bán hàng có đạo đức, phân tích tín dụng, quản trị rủi ro, tuân thủ và khai thác dữ liệu khách hàng.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích giao tiếp khách hàng",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận với tiền và hồ sơ",
+        "ci-good"
+      ],
+      [
+        "Chịu được chỉ tiêu",
+        "ci-good"
+      ],
+      [
+        "Áp lực doanh số và tuân thủ",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại bán hàng",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Logic tài chính",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Tính tuân thủ",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Giữ được sự chính xác khi xử lý tiền, chứng từ, hồ sơ và thông tin khách hàng.",
+      "Biết tư vấn sản phẩm ngân hàng phù hợp với nhu cầu thay vì chỉ chạy theo chỉ tiêu ngắn hạn.",
+      "Có khả năng xây dựng niềm tin với khách hàng cá nhân, hộ kinh doanh và doanh nghiệp.",
+      "Hiểu rủi ro tín dụng, quy trình phê duyệt, quy định phòng chống rửa tiền và chuẩn mực đạo đức nghề nghiệp.",
+      "Biết dùng công cụ số, dữ liệu khách hàng và hệ thống ngân hàng lõi để làm việc hiệu quả hơn."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Ngân hàng thương mại"
+    ],
+    [
+      "Tên quốc tế",
+      "Commercial Banking"
+    ],
+    [
+      "Lĩnh vực",
+      "Tài chính – kế toán – ngân hàng"
+    ],
+    [
+      "Nhóm tính chất",
+      "Dịch vụ tài chính, khách hàng, tín dụng, vận hành"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–40"
+    ],
+    [
+      "Môi trường",
+      "Chi nhánh, phòng giao dịch, trung tâm khách hàng, văn phòng vùng, hội sở"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Khách hàng cá nhân, doanh nghiệp, kế toán doanh nghiệp, bảo hiểm, chứng khoán, bất động sản, thẩm định, pháp chế, vận hành, quản trị rủi ro"
+    ]
+  ],
+  "path": [
+    {
+      "key": "giao-dich-vien",
+      "title": "Giao dịch viên",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu phổ biến tại chi nhánh hoặc phòng giao dịch, trực tiếp phục vụ khách hàng, xử lý giao dịch tiền gửi, rút tiền, chuyển khoản, mở tài khoản, thẻ và các dịch vụ cơ bản.",
+      "insight": "Đây là giai đoạn xây nền về quy trình ngân hàng, tác phong dịch vụ, kiểm soát chứng từ và kỷ luật tiền mặt. Người mới nên học thật chắc quy định, sản phẩm cơ bản và kỹ năng giao tiếp thay vì chỉ làm thao tác trên hệ thống.",
+      "tasks": [
+        "Tiếp nhận và xử lý giao dịch tại quầy",
+        "Kiểm tra chứng từ, giấy tờ tùy thân và thông tin khách hàng",
+        "Tư vấn sản phẩm cơ bản như tài khoản, thẻ, tiết kiệm, ngân hàng số",
+        "Đối chiếu tiền mặt, chứng từ và báo cáo cuối ngày"
+      ],
+      "skills": [
+        "Dịch vụ khách hàng",
+        "Cẩn thận với tiền mặt và chứng từ",
+        "Hiểu sản phẩm ngân hàng cơ bản",
+        "Sử dụng hệ thống giao dịch ngân hàng"
+      ],
+      "next": [
+        "Nắm chắc quy trình giao dịch, kiểm soát chứng từ và hạn mức nghiệp vụ",
+        "Hiểu sản phẩm tiền gửi, thẻ, ngân hàng số, bảo hiểm liên kết và tín dụng cơ bản",
+        "Rèn kỹ năng nhận diện nhu cầu khách hàng và giới thiệu sản phẩm phù hợp",
+        "Giữ thái độ chuyên nghiệp khi gặp khách hàng khó tính hoặc giao dịch áp lực"
+      ],
+      "fdi": {
+        "salary": "10–20 triệu/tháng",
+        "english": "Tiếng Anh giao tiếp cơ bản là lợi thế, đặc biệt tại chi nhánh có khách nước ngoài hoặc khu vực doanh nghiệp FDI.",
+        "skills": "Dịch vụ khách hàng, kiểm soát chứng từ, sử dụng hệ thống ngân hàng, hiểu quy trình tuân thủ.",
+        "discipline": "Yêu cầu cao về đúng quy trình, bảo mật thông tin, kiểm soát sai sót và thái độ phục vụ."
+      }
+    },
+    {
+      "key": "chuyen-vien-quan-he-khach-hang",
+      "title": "Chuyên viên quan hệ khách hàng",
+      "income": "12–25 triệu/tháng",
+      "desc": "Vị trí phát triển từ giao dịch sang tư vấn và kinh doanh, phụ trách tìm kiếm, chăm sóc, tư vấn sản phẩm ngân hàng cho khách hàng cá nhân, hộ kinh doanh hoặc doanh nghiệp.",
+      "insight": "Đây là bước ngoặt từ vận hành sang kinh doanh ngân hàng. Người làm tốt cần biết bán hàng có trách nhiệm, hiểu nhu cầu tài chính, đọc hồ sơ cơ bản và xây dựng tệp khách hàng bền vững.",
+      "tasks": [
+        "Tìm kiếm và chăm sóc khách hàng",
+        "Tư vấn tiền gửi, vay vốn, thẻ, bảo hiểm, ngân hàng số và dịch vụ thanh toán",
+        "Thu thập hồ sơ, đánh giá nhu cầu và chuyển hồ sơ theo quy trình",
+        "Theo dõi chỉ tiêu, tình trạng khách hàng và chất lượng dịch vụ"
+      ],
+      "skills": [
+        "Tư vấn tài chính cá nhân hoặc doanh nghiệp",
+        "Bán hàng có đạo đức",
+        "Giao tiếp và xây dựng quan hệ",
+        "Hiểu sản phẩm tín dụng và tiền gửi"
+      ],
+      "next": [
+        "Xây dựng tệp khách hàng ổn định",
+        "Hiểu phân tích thu nhập, dòng tiền và khả năng trả nợ cơ bản",
+        "Biết phối hợp với thẩm định, vận hành, pháp chế và giao dịch viên",
+        "Rèn kỹ năng quản lý chỉ tiêu, chăm sóc sau bán và kiểm soát rủi ro"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng",
+        "english": "Tiếng Anh là lợi thế rõ khi phục vụ khách hàng doanh nghiệp, chuyên gia nước ngoài hoặc công ty FDI.",
+        "skills": "Tư vấn khách hàng, phân tích hồ sơ tín dụng cơ bản, bán chéo sản phẩm, quản lý danh mục khách hàng.",
+        "discipline": "Áp lực chỉ tiêu cao, yêu cầu tuân thủ quy trình bán hàng, hồ sơ và bảo mật thông tin."
+      }
+    },
+    {
+      "key": "chuyen-vien-cap-cao",
+      "title": "Chuyên viên cấp cao",
+      "income": "22–45 triệu/tháng",
+      "desc": "Phụ trách danh mục khách hàng lớn hơn, sản phẩm phức tạp hơn hoặc nhóm khách hàng có giá trị cao; có thể hướng dẫn nhân sự mới và tham gia xử lý hồ sơ tín dụng khó.",
+      "insight": "Ở cấp này, năng lực bán hàng phải đi kèm khả năng đánh giá rủi ro, giữ chất lượng danh mục và khai thác khách hàng dài hạn. Thu nhập tốt thường đến từ uy tín, mạng lưới và năng lực xử lý hồ sơ chuẩn.",
+      "tasks": [
+        "Quản lý danh mục khách hàng cá nhân hoặc doanh nghiệp",
+        "Tư vấn gói sản phẩm tài chính phù hợp với từng nhóm khách hàng",
+        "Phối hợp thẩm định, phê duyệt, giải ngân và quản lý sau vay",
+        "Hướng dẫn giao dịch viên hoặc chuyên viên mới về sản phẩm và quy trình"
+      ],
+      "skills": [
+        "Quản lý danh mục khách hàng",
+        "Phân tích tín dụng",
+        "Đàm phán và xử lý phản đối",
+        "Kiểm soát rủi ro bán hàng"
+      ],
+      "next": [
+        "Có thành tích ổn định về chỉ tiêu và chất lượng tín dụng",
+        "Biết phân tích báo cáo tài chính hoặc dòng tiền khách hàng ở mức thực hành",
+        "Có khả năng kèm cặp nhân sự mới",
+        "Phát triển tư duy quản lý nhóm và quản trị rủi ro danh mục"
+      ],
+      "fdi": {
+        "salary": "35–65 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá nếu phục vụ nhóm khách hàng doanh nghiệp hoặc khách hàng nước ngoài.",
+        "skills": "Phân tích tín dụng, quản lý quan hệ khách hàng, quản lý danh mục, hiểu sản phẩm tài trợ thương mại và thanh toán quốc tế là lợi thế.",
+        "discipline": "Yêu cầu cao về chất lượng hồ sơ, kiểm soát nợ xấu, tuân thủ và báo cáo đầy đủ."
+      }
+    },
+    {
+      "key": "truong-phong-khach-hang",
+      "title": "Trưởng phòng khách hàng",
+      "income": "35–80 triệu/tháng",
+      "desc": "Quản lý đội ngũ quan hệ khách hàng tại chi nhánh hoặc phòng giao dịch, chịu trách nhiệm về chỉ tiêu huy động, tín dụng, dịch vụ, chất lượng danh mục và trải nghiệm khách hàng.",
+      "insight": "Đây là bước chuyển từ chuyên viên giỏi sang quản lý kinh doanh ngân hàng. Người làm tốt phải biết phân bổ chỉ tiêu, huấn luyện đội nhóm, kiểm soát rủi ro và phối hợp với các bộ phận vận hành.",
+      "tasks": [
+        "Quản lý đội ngũ chuyên viên quan hệ khách hàng",
+        "Lập kế hoạch kinh doanh và phân bổ chỉ tiêu",
+        "Kiểm soát chất lượng hồ sơ, nợ quá hạn và rủi ro bán hàng",
+        "Làm việc với khách hàng lớn, đối tác và ban giám đốc chi nhánh"
+      ],
+      "skills": [
+        "Quản lý đội nhóm kinh doanh",
+        "Lập kế hoạch chỉ tiêu",
+        "Quản trị rủi ro tín dụng",
+        "Huấn luyện và đánh giá nhân sự"
+      ],
+      "next": [
+        "Có năng lực điều hành kinh doanh cấp phòng",
+        "Kiểm soát được tăng trưởng tín dụng đi kèm chất lượng danh mục",
+        "Biết phối hợp vận hành, giao dịch, thẩm định, pháp chế và thu hồi nợ",
+        "Phát triển tư duy quản trị chi nhánh và hiệu quả kinh doanh tổng thể"
+      ],
+      "fdi": {
+        "salary": "60–120 triệu/tháng",
+        "english": "Tiếng Anh làm việc tốt là lợi thế lớn nếu quản lý khách hàng doanh nghiệp, FDI hoặc khu vực có khách hàng quốc tế.",
+        "skills": "Quản lý kinh doanh ngân hàng, huấn luyện đội ngũ, quản lý rủi ro, phân tích danh mục khách hàng.",
+        "discipline": "Áp lực cao về chỉ tiêu, nợ xấu, tuân thủ, chất lượng dịch vụ và quản lý nhân sự."
+      }
+    },
+    {
+      "key": "giam-doc-chi-nhanh",
+      "title": "Giám đốc chi nhánh",
+      "income": "60–200+ triệu/tháng",
+      "desc": "Cấp quản lý cao tại đơn vị kinh doanh, chịu trách nhiệm toàn diện về kết quả kinh doanh, rủi ro, nhân sự, vận hành, tuân thủ và uy tín của chi nhánh.",
+      "insight": "Ở cấp giám đốc chi nhánh, năng lực bán hàng chỉ là một phần. Điều quan trọng hơn là quản trị danh mục, nhân sự, rủi ro, khách hàng lớn, quan hệ địa phương và hiệu quả vận hành toàn chi nhánh.",
+      "tasks": [
+        "Điều hành hoạt động kinh doanh và vận hành chi nhánh",
+        "Quản lý huy động, tín dụng, dịch vụ, bảo hiểm liên kết và các chỉ tiêu trọng yếu",
+        "Kiểm soát rủi ro tín dụng, tuân thủ, nợ xấu và chất lượng dịch vụ",
+        "Xây dựng quan hệ với khách hàng lớn, doanh nghiệp địa phương và đối tác chiến lược"
+      ],
+      "skills": [
+        "Lãnh đạo cấp chi nhánh",
+        "Quản trị kinh doanh ngân hàng",
+        "Quản trị rủi ro",
+        "Xây dựng quan hệ cấp cao"
+      ],
+      "next": [
+        "Giám đốc khu vực",
+        "Lãnh đạo khối khách hàng cá nhân hoặc doanh nghiệp",
+        "Quản lý kinh doanh cấp vùng",
+        "Tư vấn tài chính, đầu tư hoặc điều hành doanh nghiệp dịch vụ tài chính"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô chi nhánh và ngân hàng",
+        "english": "Tiếng Anh chuyên nghiệp là lợi thế ở ngân hàng nước ngoài, ngân hàng có khách hàng FDI hoặc vị trí quản lý vùng.",
+        "skills": "Quản trị chi nhánh, chiến lược khách hàng, quản trị rủi ro, quản lý nhân sự, phát triển kinh doanh.",
+        "discipline": "Áp lực rất cao về chỉ tiêu, tuân thủ, chất lượng tài sản, nhân sự và uy tín thương hiệu."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "giao-dich-vien",
+      "title": "Giao dịch viên",
+      "short": "Phục vụ khách hàng tại quầy, xử lý giao dịch tiền gửi, rút tiền, chuyển khoản, thẻ và dịch vụ ngân hàng cơ bản.",
+      "subtitle": "Phù hợp người mới bắt đầu, cẩn thận, giao tiếp tốt và thích môi trường dịch vụ chuyên nghiệp.",
+      "role": "Tiếp nhận khách hàng, xử lý giao dịch tại quầy và đảm bảo chứng từ, tiền mặt, thông tin khách hàng được kiểm soát đúng quy định.",
+      "responsibilities": [
+        "Đảm bảo giao dịch chính xác, đúng quy trình và bảo mật.",
+        "Tư vấn sản phẩm ngân hàng cơ bản khi khách hàng có nhu cầu.",
+        "Giữ hình ảnh chuyên nghiệp của chi nhánh hoặc phòng giao dịch."
+      ],
+      "tasks": [
+        "Mở tài khoản, phát hành thẻ, cập nhật thông tin khách hàng.",
+        "Xử lý nộp tiền, rút tiền, chuyển khoản, sổ tiết kiệm và dịch vụ tại quầy.",
+        "Kiểm tra giấy tờ, chữ ký, chứng từ và hạn mức giao dịch.",
+        "Đối chiếu tiền mặt, chứng từ và báo cáo cuối ngày."
+      ],
+      "skills": [
+        "Dịch vụ khách hàng",
+        "Cẩn thận",
+        "Kiểm soát chứng từ",
+        "Sử dụng hệ thống ngân hàng"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học tài chính, ngân hàng, kế toán, quản trị kinh doanh, kinh tế hoặc ngành liên quan.",
+        "Ngoại hình chuyên nghiệp, giọng nói rõ ràng và kỹ năng giao tiếp là lợi thế."
+      ],
+      "day": [
+        "Sáng chuẩn bị quầy, kiểm tra tiền mặt, hệ thống và lịch giao dịch.",
+        "Trong ngày tiếp nhận khách hàng, xử lý giao dịch và tư vấn sản phẩm cơ bản.",
+        "Cuối ngày đối chiếu tiền, chứng từ, báo cáo và bàn giao theo quy định."
+      ],
+      "next": "Muốn lên chuyên viên quan hệ khách hàng cần học thêm sản phẩm tín dụng, kỹ năng bán hàng, nhận diện nhu cầu và quản lý tệp khách hàng."
+    },
+    {
+      "key": "chuyen-vien-tin-dung",
+      "title": "Chuyên viên tín dụng",
+      "short": "Tư vấn vay vốn, thu thập hồ sơ, đánh giá khả năng trả nợ và theo dõi khoản vay của khách hàng.",
+      "subtitle": "Vai trò quan trọng trong tăng trưởng tín dụng và kiểm soát rủi ro ngân hàng.",
+      "role": "Tìm kiếm, tư vấn, lập hồ sơ và theo dõi các khoản vay cá nhân, hộ kinh doanh hoặc doanh nghiệp theo quy trình tín dụng.",
+      "responsibilities": [
+        "Đảm bảo hồ sơ tín dụng đầy đủ, đúng quy định và phản ánh đúng tình hình khách hàng.",
+        "Đánh giá sơ bộ khả năng trả nợ, tài sản bảo đảm và mục đích vay.",
+        "Theo dõi khoản vay, cảnh báo rủi ro và hỗ trợ xử lý nợ khi cần."
+      ],
+      "tasks": [
+        "Tìm kiếm khách hàng có nhu cầu vay vốn.",
+        "Thu thập hồ sơ pháp lý, thu nhập, dòng tiền và tài sản bảo đảm.",
+        "Phối hợp thẩm định, phê duyệt và giải ngân.",
+        "Theo dõi lịch trả nợ, tình trạng khoản vay và dấu hiệu rủi ro."
+      ],
+      "skills": [
+        "Phân tích tín dụng",
+        "Tư vấn vay vốn",
+        "Đọc hồ sơ tài chính",
+        "Quản lý rủi ro"
+      ],
+      "degree": [
+        "Đại học tài chính ngân hàng, kế toán, kiểm toán, kinh tế, quản trị kinh doanh hoặc ngành liên quan.",
+        "Có kiến thức về tài sản bảo đảm, dòng tiền và pháp lý cơ bản là lợi thế."
+      ],
+      "day": [
+        "Sáng kiểm tra danh sách khách hàng, hồ sơ cần bổ sung và khoản vay cần theo dõi.",
+        "Trong ngày gặp khách hàng, thu thập hồ sơ, làm việc với thẩm định và cập nhật tiến độ phê duyệt.",
+        "Cuối ngày rà soát chỉ tiêu, tình trạng hồ sơ, lịch giải ngân và rủi ro phát sinh."
+      ],
+      "next": "Có thể phát triển thành chuyên viên quan hệ khách hàng cấp cao, trưởng nhóm khách hàng hoặc chuyển sang thẩm định, quản trị rủi ro tín dụng."
+    },
+    {
+      "key": "chuyen-vien-quan-he-khach-hang",
+      "title": "Chuyên viên quan hệ khách hàng",
+      "short": "Tìm kiếm, chăm sóc và tư vấn giải pháp tài chính cho khách hàng cá nhân, hộ kinh doanh hoặc doanh nghiệp.",
+      "subtitle": "Vị trí trung tâm trong kinh doanh ngân hàng thương mại.",
+      "role": "Xây dựng tệp khách hàng, tư vấn sản phẩm phù hợp và phối hợp nội bộ để phục vụ nhu cầu tài chính của khách hàng.",
+      "responsibilities": [
+        "Tăng trưởng khách hàng, huy động, tín dụng và dịch vụ theo chỉ tiêu.",
+        "Duy trì quan hệ khách hàng dài hạn và nâng cao trải nghiệm dịch vụ.",
+        "Kiểm soát rủi ro bán hàng, rủi ro tín dụng và tuân thủ quy trình."
+      ],
+      "tasks": [
+        "Tìm kiếm khách hàng mới qua mạng lưới cá nhân, dữ liệu ngân hàng, đối tác và giới thiệu.",
+        "Tư vấn tiền gửi, vay vốn, thẻ, bảo hiểm liên kết, thanh toán và ngân hàng số.",
+        "Chuẩn bị hồ sơ, phối hợp thẩm định, vận hành và giải ngân.",
+        "Chăm sóc khách hàng sau bán và khai thác nhu cầu tiếp theo."
+      ],
+      "skills": [
+        "Bán hàng tư vấn",
+        "Quản lý quan hệ khách hàng",
+        "Hiểu sản phẩm ngân hàng",
+        "Theo dõi chỉ tiêu và rủi ro"
+      ],
+      "degree": [
+        "Đại học tài chính ngân hàng, kinh tế, quản trị kinh doanh, marketing, kế toán hoặc ngành liên quan.",
+        "Người trái ngành có thể bắt đầu nếu có kỹ năng bán hàng, giao tiếp và chịu được chỉ tiêu."
+      ],
+      "day": [
+        "Sáng rà soát danh sách khách hàng, chỉ tiêu và lịch hẹn.",
+        "Trong ngày gọi điện, gặp khách hàng, tư vấn, thu hồ sơ và phối hợp xử lý giao dịch.",
+        "Cuối ngày cập nhật hệ thống, theo dõi hồ sơ, báo cáo kết quả và lên kế hoạch chăm sóc."
+      ],
+      "next": "Muốn lên chuyên viên cấp cao cần có tệp khách hàng ổn định, kết quả kinh doanh tốt và chất lượng tín dụng an toàn."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Dịch vụ khách hàng",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Tư vấn và bán hàng",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu sản phẩm ngân hàng",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích tín dụng cơ bản",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Tuân thủ và quản trị rủi ro",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Hệ thống ngân hàng lõi",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng quản lý quan hệ khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống chấm điểm tín dụng",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng ngân hàng số",
+          "url": ""
+        },
+        {
+          "text": "Công cụ định danh khách hàng điện tử",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ nghiệp vụ ngân hàng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ tư vấn bảo hiểm theo quy định",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ hành nghề chứng khoán nếu chuyển sang mảng chứng khoán",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ phân tích tài chính cơ bản",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh tài chính ngân hàng",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng bán hàng tư vấn",
+          "url": ""
+        },
+        {
+          "text": "Phân tích báo cáo tài chính doanh nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Hiểu phòng chống rửa tiền và bảo mật dữ liệu",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Giao dịch tại quầy cơ bản",
+      "Cao",
+      "Ngân hàng số, tự động hóa, định danh điện tử và máy giao dịch tự động làm giảm nhu cầu với các giao dịch đơn giản tại quầy."
+    ],
+    [
+      "Tư vấn sản phẩm đơn giản",
+      "Trung bình – cao",
+      "Trợ lý số và hệ thống gợi ý sản phẩm có thể hỗ trợ giới thiệu sản phẩm cơ bản, nhưng khách hàng vẫn cần con người khi quyết định khoản vay hoặc sản phẩm có rủi ro."
+    ],
+    [
+      "Thu thập và kiểm tra hồ sơ tín dụng",
+      "Trung bình",
+      "AI có thể hỗ trợ kiểm tra thiếu sót, đối chiếu dữ liệu và cảnh báo bất thường, nhưng vẫn cần chuyên viên hiểu bối cảnh khách hàng."
+    ],
+    [
+      "Xây dựng quan hệ khách hàng và xử lý tình huống phức tạp",
+      "Thấp – trung bình",
+      "Niềm tin, đàm phán, xử lý phản đối, chăm sóc khách hàng lớn và quản lý rủi ro đạo đức vẫn phụ thuộc nhiều vào con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Nâng cấp từ giao dịch tại quầy sang tư vấn tài chính, tín dụng và quản lý quan hệ khách hàng.",
+      "Biết dùng dữ liệu khách hàng, hệ thống quản lý quan hệ khách hàng và công cụ số để chăm sóc đúng nhu cầu.",
+      "Hiểu phân tích tín dụng, dòng tiền, tài sản bảo đảm và rủi ro khách hàng thay vì chỉ bán sản phẩm.",
+      "Rèn kỹ năng bán hàng có đạo đức, tư vấn phù hợp và tuân thủ quy định bảo mật, phòng chống rửa tiền.",
+      "Phát triển tiếng Anh tài chính ngân hàng nếu muốn làm với khách hàng doanh nghiệp, FDI hoặc ngân hàng nước ngoài."
+    ]
+  },
+  "forecast": [
+    [
+      "Giao dịch truyền thống giảm dần",
+      "Các giao dịch đơn giản như chuyển tiền, mở tài khoản, thanh toán, tra cứu và tiết kiệm trực tuyến sẽ tiếp tục chuyển mạnh sang ngân hàng số."
+    ],
+    [
+      "Vai trò tư vấn và quan hệ khách hàng vẫn quan trọng",
+      "Ngân hàng vẫn cần nhân sự biết xây dựng niềm tin, tư vấn tín dụng, xử lý hồ sơ, chăm sóc khách hàng và kiểm soát rủi ro."
+    ],
+    [
+      "Tuân thủ và dữ liệu trở thành lợi thế",
+      "Nhân sự hiểu dữ liệu khách hàng, quy trình định danh, bảo mật, phòng chống rửa tiền và kiểm soát rủi ro sẽ có lợi thế rõ rệt."
+    ],
+    [
+      "Áp lực chỉ tiêu tiếp tục cao",
+      "Cạnh tranh giữa các ngân hàng, công ty tài chính, bảo hiểm, chứng khoán và nền tảng số khiến áp lực tăng trưởng khách hàng và doanh thu không giảm."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Bảo hiểm",
+      "url": "/nghe-nghiep/bao-hiem",
+      "desc": "Phù hợp người mạnh về tư vấn tài chính cá nhân, chăm sóc khách hàng và bán hàng dựa trên niềm tin."
+    },
+    {
+      "title": "Chứng khoán",
+      "url": "/nghe-nghiep/chung-khoan",
+      "desc": "Phù hợp người muốn chuyển sang tư vấn đầu tư, môi giới, phân tích thị trường và sản phẩm tài chính có tính biến động cao hơn."
+    },
+    {
+      "title": "Bán hàng doanh nghiệp (B2B)",
+      "url": "/nghe-nghiep/ban-hang-doanh-nghiep-b2b",
+      "desc": "Phù hợp người có kỹ năng quan hệ khách hàng, tìm kiếm khách hàng doanh nghiệp, đàm phán và quản lý chỉ tiêu."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Trung tâm tài chính, thương mại và dịch vụ lớn, tập trung nhiều hội sở, chi nhánh, khách hàng doanh nghiệp, bán lẻ, bất động sản và tiêu dùng."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung hội sở ngân hàng, cơ quan quản lý, doanh nghiệp lớn, khách hàng cá nhân thu nhập khá và nhu cầu dịch vụ tài chính đa dạng."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Trung tâm kinh tế miền Trung, nhu cầu ngân hàng bán lẻ, du lịch, dịch vụ, doanh nghiệp vừa và nhỏ, khách hàng cá nhân tăng trưởng tốt."
+    ],
+    [
+      "Cần Thơ",
+      "Cao",
+      "Trung tâm vùng Đồng bằng sông Cửu Long, nhu cầu tín dụng cá nhân, hộ kinh doanh, nông nghiệp, thương mại và dịch vụ địa phương."
+    ],
+    [
+      "Hải Phòng",
+      "Cao",
+      "Mạnh về cảng biển, logistics, công nghiệp, thương mại và khách hàng doanh nghiệp; nhu cầu tín dụng, thanh toán và dịch vụ tài chính ổn định."
+    ],
+    [
+      "Bình Dương mới",
+      "Cao",
+      "Sau sắp xếp đơn vị hành chính, khu vực Bình Dương mới tiếp tục là vùng công nghiệp, FDI và lao động đông, phù hợp phát triển ngân hàng bán lẻ và khách hàng doanh nghiệp."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Nhu cầu lớn từ công nghiệp, logistics, hạ tầng, khu dân cư và khách hàng doanh nghiệp trong chuỗi cung ứng."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Mạnh về công nghiệp, điện tử, FDI và lực lượng lao động trẻ; phù hợp các vị trí quan hệ khách hàng cá nhân và doanh nghiệp."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực lớn nhất đến từ chỉ tiêu huy động, tín dụng, thẻ, bảo hiểm liên kết, khách hàng mới và chất lượng danh mục.",
+        "Giao dịch viên chịu áp lực chính xác tiền mặt, chứng từ, thời gian phục vụ và khiếu nại khách hàng.",
+        "Chuyên viên quan hệ khách hàng chịu áp lực doanh số, hồ sơ, phê duyệt, nợ quá hạn và chăm sóc khách hàng ngoài giờ."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Giao dịch viên thường có giờ làm ổn định hơn nhưng vẫn có thể bận vào cuối ngày, cuối tháng hoặc mùa cao điểm.",
+        "Chuyên viên quan hệ khách hàng có giờ linh hoạt hơn nhưng dễ phải gặp khách, gọi điện, xử lý hồ sơ ngoài giờ.",
+        "Vị trí quản lý chi nhánh có quyền chủ động cao hơn nhưng áp lực trách nhiệm và quan hệ khách hàng lớn hơn nhiều."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Áp lực chỉ tiêu kéo dài có thể gây căng thẳng tinh thần, mất ngủ hoặc mệt mỏi.",
+        "Giao dịch viên ngồi nhiều, giao tiếp liên tục và phải tập trung cao với tiền, chứng từ.",
+        "Nhân sự kinh doanh ngân hàng cần quản lý cảm xúc tốt vì thường xuyên gặp từ chối, khiếu nại hoặc hồ sơ khó."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Ngân hàng không chỉ là công việc ổn định; nhiều vị trí kinh doanh có áp lực chỉ tiêu rất rõ.",
+        "Người chỉ làm giao dịch đơn giản nhiều năm có thể bị ảnh hưởng mạnh bởi ngân hàng số.",
+        "Muốn tăng thu nhập cần phát triển kỹ năng tư vấn, quan hệ khách hàng, phân tích tín dụng và quản trị rủi ro.",
+        "Bán sai sản phẩm hoặc bỏ qua tuân thủ có thể gây hậu quả lớn cho khách hàng, ngân hàng và sự nghiệp cá nhân."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học sản phẩm mà không hiểu nhu cầu thật và khả năng tài chính của khách hàng.",
+    "Chạy theo chỉ tiêu ngắn hạn nhưng bỏ qua tuân thủ, đạo đức bán hàng và rủi ro tín dụng.",
+    "Không cập nhật quy định về bảo mật thông tin, định danh khách hàng và phòng chống rửa tiền.",
+    "Không học phân tích hồ sơ, dòng tiền, báo cáo tài chính và tài sản bảo đảm.",
+    "Phụ thuộc vào giao dịch tại quầy mà không nâng cấp sang tư vấn, bán hàng, dữ liệu và quản lý quan hệ khách hàng."
+  ],
+  "faq": [
+    [
+      "Nghề ngân hàng thương mại có dễ xin việc không?",
+      "Có cơ hội khá rộng vì ngân hàng có mạng lưới chi nhánh, phòng giao dịch, khối khách hàng và vận hành trên toàn quốc. Tuy nhiên, vị trí tốt thường yêu cầu kỹ năng giao tiếp, chỉ tiêu kinh doanh, tuân thủ và hiểu sản phẩm tài chính."
+    ],
+    [
+      "Giao dịch viên có phải bán hàng không?",
+      "Có, nhưng mức độ tùy ngân hàng. Ngoài xử lý giao dịch, giao dịch viên thường cần giới thiệu tài khoản, thẻ, tiết kiệm, ngân hàng số, bảo hiểm liên kết hoặc chuyển nhu cầu cho chuyên viên quan hệ khách hàng."
+    ],
+    [
+      "Chuyên viên quan hệ khách hàng có áp lực không?",
+      "Có. Đây là vị trí có áp lực chỉ tiêu rõ ràng về khách hàng, huy động, tín dụng, thẻ, bảo hiểm liên kết và chất lượng hồ sơ. Người phù hợp thường có khả năng bán hàng, chịu áp lực và quản lý quan hệ tốt."
+    ],
+    [
+      "Mất bao lâu để lên trưởng phòng khách hàng?",
+      "Thông thường cần khoảng 5–8 năm nếu có thành tích kinh doanh ổn định, chất lượng tín dụng tốt, tệp khách hàng mạnh và năng lực quản lý đội nhóm."
+    ],
+    [
+      "AI và ngân hàng số có làm giảm việc làm ngân hàng không?",
+      "AI và ngân hàng số sẽ giảm nhu cầu ở các giao dịch đơn giản, lặp lại. Tuy nhiên, các vai trò tư vấn tài chính, quan hệ khách hàng, tín dụng, quản trị rủi ro và quản lý chi nhánh vẫn cần con người."
+    ],
+    [
+      "Người trái ngành có vào ngân hàng được không?",
+      "Có thể, đặc biệt ở vị trí giao dịch viên, tư vấn khách hàng hoặc kinh doanh nếu có kỹ năng giao tiếp, bán hàng, học nhanh quy trình và chịu được chỉ tiêu. Với tín dụng doanh nghiệp hoặc quản trị rủi ro, nền tảng tài chính – kế toán sẽ có lợi thế hơn."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Ngân hàng",
+      "strength": "Mạnh về tài chính ngân hàng, tín dụng, kế toán, kiểm toán và nghiệp vụ ngân hàng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về tài chính, ngân hàng, kinh tế, quản trị kinh doanh và phân tích thị trường.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp người muốn theo ngân hàng, tài chính, chứng khoán, bảo hiểm và quản trị kinh doanh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Ngân hàng TP.HCM",
+      "strength": "Đào tạo chuyên sâu về ngân hàng, tài chính, tín dụng, kế toán và công nghệ tài chính.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Tài chính",
+      "strength": "Có nền tảng tốt về tài chính, kế toán, kiểm toán, thuế và quản trị tài chính.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Ngân hàng thương mại là nhóm nghề có độ ổn định tốt, môi trường chuyên nghiệp và cơ hội thăng tiến rõ nếu người làm đáp ứng được chỉ tiêu, tuân thủ và chất lượng dịch vụ. Tuy nhiên, ngân hàng số và AI đang làm giảm giá trị của các công việc giao dịch lặp lại. Người muốn đi xa cần nâng cấp từ xử lý giao dịch sang tư vấn tài chính, quan hệ khách hàng, phân tích tín dụng, quản trị rủi ro, dữ liệu khách hàng và quản lý đội ngũ."
+}

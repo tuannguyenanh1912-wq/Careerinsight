@@ -1,0 +1,707 @@
+{
+  "context": {
+    "field": "Thiết kế – Đa phương tiện – Sáng tạo số",
+    "fieldUrl": "/linh-vuc/thiet-ke-da-phuong-tien-sang-tao-so",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Họa sĩ minh họa",
+  "lead": "Họa sĩ minh họa là nghề minh họa bằng hình ảnh, phù hợp với người có năng lực vẽ, kể chuyện bằng thị giác, quan sát tốt và kiên trì xây dựng phong cách cá nhân. Nghề này có cơ hội trong xuất bản, giáo dục, quảng cáo, truyện tranh, trò chơi, hoạt hình, sản phẩm số, truyền thông thương hiệu và nội dung mạng xã hội. Tuy nhiên, để đi xa, họa sĩ minh họa không thể chỉ vẽ đẹp mà cần hiểu brief, thị trường, bản quyền, quy trình sản xuất, công cụ số, trí tuệ nhân tạo tạo sinh và cách phát triển portfolio thương mại.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "6/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "8/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực cạnh tranh"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích vẽ và kể chuyện bằng hình ảnh",
+        "ci-good"
+      ],
+      [
+        "Có gu thẩm mỹ",
+        "ci-good"
+      ],
+      [
+        "Kiên trì luyện kỹ năng",
+        "ci-good"
+      ],
+      [
+        "Thu nhập đầu nghề không luôn ổn định",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại sửa nhiều lần",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Cao"
+      ],
+      [
+        "Tư duy hình ảnh",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp với khách hàng",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Có nền tảng vẽ tay, bố cục, màu sắc, ánh sáng, hình khối và giải phẫu cơ bản.",
+      "Biết đọc brief, đặt câu hỏi đúng và chuyển yêu cầu trừu tượng thành hình ảnh cụ thể.",
+      "Có portfolio rõ phong cách, thể hiện được năng lực thương mại chứ không chỉ bài tập cá nhân.",
+      "Chấp nhận sửa nhiều vòng, làm việc theo deadline và bảo vệ ý tưởng bằng lập luận thị giác.",
+      "Biết sử dụng công cụ số, đồng thời hiểu giới hạn bản quyền, đạo đức và rủi ro khi dùng AI tạo sinh."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Họa sĩ minh họa"
+    ],
+    [
+      "Tên tiếng Việt",
+      "Minh họa / Họa sĩ minh họa"
+    ],
+    [
+      "Tên quốc tế",
+      "Illustrator"
+    ],
+    [
+      "Lĩnh vực",
+      "Thiết kế – đa phương tiện – sáng tạo số"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sáng tạo, hình ảnh, kể chuyện, sản xuất nội dung"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–6 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–40"
+    ],
+    [
+      "Môi trường",
+      "Studio sáng tạo, công ty trò chơi, nhà xuất bản, agency, công ty truyền thông, làm tự do"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/công cụ",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Giám đốc nghệ thuật, biên tập viên, nhà xuất bản, nhà phát triển trò chơi, biên kịch, thiết kế đồ họa, marketing, khách hàng thương hiệu, cộng đồng sáng tạo"
+    ]
+  ],
+  "path": [
+    {
+      "key": "illustrator",
+      "title": "Họa sĩ minh họa",
+      "income": "8–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề minh họa, thường thực hiện hình minh họa theo brief cho sách, nội dung số, quảng cáo, bài đăng mạng xã hội, sản phẩm giáo dục, truyện tranh hoặc trò chơi 2D.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần ưu tiên kỹ năng vẽ, bố cục, màu sắc, kể chuyện bằng hình ảnh và khả năng hoàn thành sản phẩm đúng deadline thay vì chỉ theo đuổi phong cách cá nhân.",
+      "tasks": [
+        "Vẽ minh họa theo brief hoặc kịch bản được giao",
+        "Phác thảo ý tưởng, dựng bố cục và hoàn thiện hình ảnh",
+        "Sửa hình theo phản hồi của trưởng nhóm, khách hàng hoặc biên tập viên",
+        "Chuẩn bị file đúng định dạng cho in ấn, đăng tải số hoặc chuyển giao cho bộ phận khác"
+      ],
+      "skills": [
+        "Vẽ tay và vẽ số cơ bản",
+        "Bố cục, màu sắc, ánh sáng",
+        "Photoshop hoặc Procreate",
+        "Hiểu brief và làm việc đúng deadline"
+      ],
+      "next": [
+        "Xây portfolio có ít nhất 3–5 nhóm dự án rõ ràng",
+        "Luyện giải phẫu, phối cảnh, ánh sáng và biểu cảm nhân vật",
+        "Biết trình bày ý tưởng bằng phác thảo trước khi hoàn thiện",
+        "Hiểu quy trình sửa bài, bàn giao file và quyền sử dụng hình ảnh",
+        "Học cách nhận phản hồi mà không phòng thủ cảm xúc"
+      ],
+      "fdi": {
+        "salary": "12–25 triệu/tháng",
+        "english": "Đọc hiểu brief, phản hồi chỉnh sửa và thuật ngữ thiết kế bằng tiếng Anh là lợi thế.",
+        "skills": "Photoshop, Procreate, bảng vẽ điện tử, quản lý file, hiểu phong cách hình ảnh theo thị trường quốc tế.",
+        "discipline": "Yêu cầu đúng deadline, đặt tên file rõ ràng, phản hồi nhanh và làm việc theo quy trình kiểm duyệt nhiều vòng."
+      }
+    },
+    {
+      "key": "senior-illustrator",
+      "title": "Họa sĩ cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Họa sĩ có kinh nghiệm, đủ khả năng xử lý brief phức tạp, định hình phong cách hình ảnh cho một chiến dịch, đầu sách, bộ nhân vật, truyện tranh hoặc sản phẩm số.",
+      "insight": "Ở giai đoạn này, giá trị không chỉ nằm ở nét vẽ mà ở khả năng giải quyết vấn đề thị giác. Họa sĩ cấp cao cần biết chọn hướng hình ảnh phù hợp mục tiêu thương mại và đối tượng người xem.",
+      "tasks": [
+        "Phát triển hướng minh họa cho dự án hoặc chiến dịch",
+        "Vẽ các hình ảnh chính có độ hoàn thiện cao",
+        "Hướng dẫn họa sĩ mới về phong cách và tiêu chuẩn file",
+        "Làm việc với biên tập, thiết kế, nội dung, marketing hoặc đội sản xuất trò chơi"
+      ],
+      "skills": [
+        "Phong cách hình ảnh nhất quán",
+        "Kể chuyện bằng hình ảnh",
+        "Xử lý brief phức tạp",
+        "Phản biện và bảo vệ ý tưởng"
+      ],
+      "next": [
+        "Có năng lực xây dựng bộ quy chuẩn phong cách hình ảnh",
+        "Biết đánh giá chất lượng minh họa của người khác",
+        "Hiểu chi phí, thời gian và phạm vi công việc trong dự án minh họa",
+        "Rèn kỹ năng thuyết trình ý tưởng với khách hàng hoặc lãnh đạo sáng tạo",
+        "Biết dùng AI như công cụ tham khảo có kiểm soát, không phụ thuộc vào AI để thay thế nền tảng vẽ"
+      ],
+      "fdi": {
+        "salary": "25–50 triệu/tháng",
+        "english": "Cần đọc hiểu brief chi tiết, phản hồi chỉnh sửa và tài liệu phong cách bằng tiếng Anh; giao tiếp cơ bản là lợi thế lớn.",
+        "skills": "Vẽ số nâng cao, xây dựng phong cách, quản lý tài sản hình ảnh, phối hợp với đội thiết kế, trò chơi hoặc xuất bản.",
+        "discipline": "Áp lực cao về chất lượng, tính nhất quán, khả năng sửa nhanh và tuân thủ tiêu chuẩn thương hiệu."
+      }
+    },
+    {
+      "key": "illustration-team-lead",
+      "title": "Trưởng nhóm minh họa",
+      "income": "30–55 triệu/tháng",
+      "desc": "Người quản lý một nhóm họa sĩ, chịu trách nhiệm phân công, kiểm soát chất lượng hình ảnh, thống nhất phong cách và đảm bảo tiến độ sản xuất minh họa.",
+      "insight": "Đây là bước chuyển từ người vẽ giỏi sang người giúp cả nhóm vẽ tốt. Trưởng nhóm minh họa cần biết phản hồi hình ảnh rõ ràng, giữ tinh thần đội nhóm và kiểm soát tiến độ sản xuất.",
+      "tasks": [
+        "Phân công công việc cho họa sĩ trong nhóm",
+        "Kiểm tra phác thảo, màu sắc, bố cục và file hoàn thiện",
+        "Xây dựng hướng phong cách cho dự án minh họa",
+        "Làm việc với giám đốc nghệ thuật, biên tập, sản xuất hoặc khách hàng"
+      ],
+      "skills": [
+        "Quản lý nhóm sáng tạo",
+        "Phản hồi hình ảnh",
+        "Kiểm soát chất lượng",
+        "Lập kế hoạch sản xuất minh họa"
+      ],
+      "next": [
+        "Biết xây quy trình phác thảo – duyệt – hoàn thiện – bàn giao",
+        "Có khả năng đào tạo họa sĩ trẻ và nâng chuẩn đầu ra",
+        "Hiểu ngân sách, thời gian và rủi ro trong sản xuất hình ảnh",
+        "Rèn năng lực làm việc với nhiều bộ phận không chuyên về mỹ thuật",
+        "Phát triển tư duy quản lý phong cách, không chỉ sửa từng hình riêng lẻ"
+      ],
+      "fdi": {
+        "salary": "45–80 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, viết phản hồi, đọc tài liệu phong cách và phối hợp với đội quốc tế.",
+        "skills": "Quản lý phong cách hình ảnh, quản lý tiến độ, phản hồi chuyên môn, quy trình sản xuất sáng tạo.",
+        "discipline": "Yêu cầu cao về tiêu chuẩn chất lượng, kiểm soát phiên bản file, quy trình duyệt và trách nhiệm với tiến độ nhóm."
+      }
+    },
+    {
+      "key": "illustration-director",
+      "title": "Giám đốc minh họa",
+      "income": "45–90 triệu/tháng",
+      "desc": "Vai trò quản lý cấp cao hơn trong mảng minh họa, chịu trách nhiệm định hướng phong cách, chất lượng hình ảnh, năng lực đội ngũ và hiệu quả sản xuất cho nhiều dự án hoặc một dòng sản phẩm.",
+      "insight": "Giám đốc minh họa cần nhìn minh họa như một hệ thống: phong cách, nhân sự, quy trình, chi phí, thời gian, thị trường và nhận diện thương hiệu. Năng lực lãnh đạo quan trọng không kém năng lực vẽ.",
+      "tasks": [
+        "Định hướng phong cách minh họa cho nhiều dự án",
+        "Xây dựng tiêu chuẩn chất lượng và quy trình sản xuất hình ảnh",
+        "Tuyển chọn, đào tạo và đánh giá họa sĩ",
+        "Phối hợp với giám đốc nghệ thuật, sản xuất, marketing, xuất bản hoặc sản phẩm"
+      ],
+      "skills": [
+        "Định hướng phong cách",
+        "Quản trị đội ngũ sáng tạo",
+        "Quản lý quy trình sản xuất",
+        "Tư duy thương hiệu và thị trường"
+      ],
+      "next": [
+        "Mở rộng năng lực sang chiến lược hình ảnh cấp thương hiệu",
+        "Biết quản lý ngân sách, nhà cung cấp, cộng tác viên và năng lực sản xuất",
+        "Có khả năng ra quyết định khi có xung đột giữa sáng tạo, thời gian và thương mại",
+        "Phát triển tư duy quản trị tài sản hình ảnh và bản quyền",
+        "Chuẩn bị năng lực điều hành sáng tạo ở cấp giám đốc nghệ thuật"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt ở cấp quản lý để họp, trình bày định hướng, phản hồi đội quốc tế và làm việc với khách hàng nước ngoài.",
+        "skills": "Chiến lược phong cách, quản lý đội ngũ, tiêu chuẩn sản xuất, bản quyền hình ảnh, phối hợp đa phòng ban.",
+        "discipline": "Áp lực cao về chất lượng tổng thể, năng suất đội ngũ, chi phí sản xuất và tính nhất quán hình ảnh."
+      }
+    },
+    {
+      "key": "illustration-art-director",
+      "title": "Giám đốc nghệ thuật minh họa",
+      "income": "70–180+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình minh họa, tập trung vào chiến lược nghệ thuật, ngôn ngữ hình ảnh, nhận diện thị giác, quản trị sáng tạo và tác động thương hiệu của toàn bộ hệ thống minh họa.",
+      "insight": "Ở cấp giám đốc nghệ thuật minh họa, năng lực vẽ là nền tảng nhưng không còn là phần việc chính. Điều quan trọng hơn là tầm nhìn hình ảnh, ra quyết định sáng tạo, dẫn dắt đội ngũ và tạo giá trị thương hiệu dài hạn.",
+      "tasks": [
+        "Xây dựng tầm nhìn nghệ thuật cho thương hiệu, sản phẩm hoặc dự án lớn",
+        "Duyệt hướng hình ảnh, phong cách, nhân vật, bối cảnh và hệ thống minh họa",
+        "Lãnh đạo đội minh họa, thiết kế, nội dung, sản xuất hoặc cộng tác viên",
+        "Làm việc với lãnh đạo, khách hàng, nhà xuất bản, hãng trò chơi hoặc đối tác thương hiệu"
+      ],
+      "skills": [
+        "Tầm nhìn nghệ thuật",
+        "Lãnh đạo sáng tạo",
+        "Chiến lược thương hiệu hình ảnh",
+        "Ra quyết định cấp cao"
+      ],
+      "next": [
+        "Mở studio minh họa hoặc xưởng sáng tạo riêng",
+        "Giám đốc sáng tạo",
+        "Tư vấn hình ảnh thương hiệu, xuất bản, trò chơi hoặc sản phẩm số",
+        "Phát triển sở hữu trí tuệ nhân vật, truyện tranh hoặc vũ trụ hình ảnh riêng",
+        "Tham gia đào tạo, cố vấn hoặc quản trị sáng tạo cấp doanh nghiệp"
+      ],
+      "fdi": {
+        "salary": "120–250+ triệu/tháng tùy quy mô công ty và thị trường",
+        "english": "Cần tiếng Anh chuyên nghiệp để trình bày tầm nhìn, làm việc với khách hàng quốc tế, đội sản xuất toàn cầu và tài liệu sáng tạo.",
+        "skills": "Chiến lược nghệ thuật, lãnh đạo sáng tạo, quản trị thương hiệu hình ảnh, bản quyền, quản lý tài sản sáng tạo.",
+        "discipline": "Áp lực rất cao về định hướng sáng tạo, chất lượng hình ảnh, hiệu quả thương mại và trách nhiệm với đội ngũ."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "hoa-si-minh-hoa",
+      "title": "Họa sĩ minh họa",
+      "short": "Vẽ hình minh họa cho sách, báo, thương hiệu, giáo dục, quảng cáo, nội dung số hoặc sản phẩm sáng tạo.",
+      "subtitle": "Phù hợp người thích kể chuyện bằng hình ảnh và xây dựng phong cách cá nhân.",
+      "role": "Chuyển nội dung, ý tưởng hoặc thông điệp thành hình ảnh minh họa rõ ràng, hấp dẫn và phù hợp với mục tiêu sử dụng.",
+      "responsibilities": [
+        "Đảm bảo hình minh họa đúng brief, đúng phong cách và đúng mục tiêu truyền thông.",
+        "Phối hợp với biên tập, thiết kế, nội dung, marketing hoặc khách hàng.",
+        "Bàn giao file đúng định dạng, đúng kích thước, đúng thời hạn và đúng phạm vi sử dụng."
+      ],
+      "tasks": [
+        "Đọc brief và xác định đối tượng người xem.",
+        "Phác thảo ý tưởng, nhân vật, bố cục và màu sắc.",
+        "Vẽ hoàn thiện minh họa theo phong cách được duyệt.",
+        "Sửa hình theo phản hồi và xuất file cho in ấn hoặc nền tảng số."
+      ],
+      "skills": [
+        "Vẽ tay và vẽ số",
+        "Bố cục",
+        "Màu sắc",
+        "Hiểu brief",
+        "Quản lý file"
+      ],
+      "degree": [
+        "Có thể học mỹ thuật, thiết kế đồ họa, truyền thông đa phương tiện, hoạt hình hoặc tự học qua portfolio.",
+        "Bằng cấp là lợi thế, nhưng portfolio và năng lực hoàn thiện sản phẩm thường quan trọng hơn."
+      ],
+      "day": [
+        "Sáng đọc brief, xem phản hồi và lên phác thảo.",
+        "Trong ngày vẽ, chỉnh màu, trao đổi với thiết kế hoặc biên tập.",
+        "Cuối ngày gửi bản nháp, cập nhật file và ghi chú các điểm cần duyệt."
+      ],
+      "next": "Muốn lên họa sĩ cấp cao cần xây phong cách rõ, xử lý brief phức tạp, biết giải thích lựa chọn hình ảnh và có portfolio thương mại tốt."
+    },
+    {
+      "key": "hoa-si-concept",
+      "title": "Họa sĩ concept",
+      "short": "Phát triển ý tưởng hình ảnh cho nhân vật, bối cảnh, đạo cụ, thế giới quan hoặc phong cách thị giác của dự án.",
+      "subtitle": "Thường gặp trong trò chơi, hoạt hình, phim, truyện tranh và sản phẩm giải trí.",
+      "role": "Biến ý tưởng ban đầu thành thiết kế thị giác giúp đội sản xuất hiểu rõ nhân vật, không gian, đạo cụ và phong cách tổng thể.",
+      "responsibilities": [
+        "Đề xuất nhiều hướng ý tưởng hình ảnh cho dự án.",
+        "Đảm bảo thiết kế phù hợp câu chuyện, bối cảnh, chức năng và phong cách nghệ thuật.",
+        "Phối hợp với đội 3D, hoạt hình, trò chơi, biên kịch hoặc giám đốc nghệ thuật."
+      ],
+      "tasks": [
+        "Nghiên cứu tư liệu hình ảnh và bối cảnh.",
+        "Vẽ nhiều phương án nhân vật, môi trường hoặc đạo cụ.",
+        "Phát triển bản concept đã chọn thành hình rõ ràng hơn.",
+        "Chuẩn bị tài liệu hình ảnh để đội sản xuất tiếp tục triển khai."
+      ],
+      "skills": [
+        "Thiết kế nhân vật",
+        "Thiết kế bối cảnh",
+        "Phối cảnh và ánh sáng",
+        "Nghiên cứu tư liệu",
+        "Tư duy thế giới quan"
+      ],
+      "degree": [
+        "Mỹ thuật, thiết kế, hoạt hình, trò chơi hoặc tự học chuyên sâu đều có thể phù hợp.",
+        "Portfolio concept quan trọng hơn bằng cấp, đặc biệt là khả năng tạo nhiều phương án và giải thích quyết định thiết kế."
+      ],
+      "day": [
+        "Sáng đọc yêu cầu dự án, tìm tư liệu và xác định hướng ý tưởng.",
+        "Trong ngày phác nhiều phương án, trao đổi với trưởng nhóm hoặc giám đốc nghệ thuật.",
+        "Cuối ngày chọn hướng tốt nhất, tinh chỉnh và chuẩn bị bản trình bày."
+      ],
+      "next": "Có thể phát triển lên họa sĩ cấp cao, trưởng nhóm minh họa, họa sĩ ý tưởng cho trò chơi hoặc giám đốc nghệ thuật."
+    },
+    {
+      "key": "hoa-si-truyen-tranh",
+      "title": "Họa sĩ truyện tranh",
+      "short": "Vẽ nhân vật, khung truyện, biểu cảm, bối cảnh và nhịp kể hình ảnh cho truyện tranh hoặc webcomic.",
+      "subtitle": "Phù hợp người thích kể chuyện dài hơi, nhân vật và cảm xúc.",
+      "role": "Chuyển kịch bản hoặc ý tưởng truyện thành chuỗi hình ảnh có nhịp kể, cảm xúc, hành động và phong cách nhất quán.",
+      "responsibilities": [
+        "Đảm bảo truyện dễ đọc, nhân vật nhất quán và mạch hình ảnh rõ ràng.",
+        "Phối hợp với biên kịch, biên tập viên, người viết thoại hoặc nhà xuất bản.",
+        "Duy trì tiến độ ra chương, chất lượng nét vẽ và định dạng xuất bản."
+      ],
+      "tasks": [
+        "Chia khung truyện và dựng bố cục trang.",
+        "Vẽ phác, đi nét, tô màu hoặc xử lý sắc độ.",
+        "Thể hiện biểu cảm, hành động và nhịp cảm xúc của nhân vật.",
+        "Xuất file theo chuẩn nền tảng số, in ấn hoặc nhà xuất bản."
+      ],
+      "skills": [
+        "Kể chuyện bằng khung hình",
+        "Thiết kế nhân vật",
+        "Biểu cảm và hành động",
+        "Nhịp truyện",
+        "Kỷ luật sản xuất dài hạn"
+      ],
+      "degree": [
+        "Không bắt buộc bằng cấp chính quy nếu có năng lực vẽ, kể chuyện và portfolio truyện tranh tốt.",
+        "Học mỹ thuật, thiết kế, hoạt hình, văn học hoặc biên kịch đều là lợi thế tùy hướng phát triển."
+      ],
+      "day": [
+        "Sáng rà soát kịch bản, chia cảnh và lên bố cục trang.",
+        "Trong ngày vẽ phác, đi nét, tô màu hoặc chỉnh thoại.",
+        "Cuối ngày kiểm tra nhịp đọc, lỗi hình, file xuất và tiến độ chương."
+      ],
+      "next": "Có thể phát triển thành họa sĩ truyện tranh cấp cao, trưởng nhóm minh họa, tác giả truyện tranh hoặc giám đốc nghệ thuật cho dự án kể chuyện hình ảnh."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Vẽ tay và vẽ số",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Bố cục, màu sắc, ánh sáng",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Kể chuyện bằng hình ảnh",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế nhân vật và bối cảnh",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu brief và làm việc với phản hồi",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Photoshop",
+          "url": ""
+        },
+        {
+          "text": "Procreate",
+          "url": ""
+        },
+        {
+          "text": "Clip Studio Paint",
+          "url": ""
+        },
+        {
+          "text": "Illustrator",
+          "url": ""
+        },
+        {
+          "text": "Krita",
+          "url": ""
+        },
+        {
+          "text": "Figma",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Thiết bị",
+      "items": [
+        {
+          "text": "Bảng vẽ điện tử",
+          "url": ""
+        },
+        {
+          "text": "Máy tính bảng có bút vẽ",
+          "url": ""
+        },
+        {
+          "text": "Màn hình màu chuẩn",
+          "url": ""
+        },
+        {
+          "text": "Máy quét hoặc máy ảnh để số hóa phác thảo",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành sáng tạo",
+          "url": ""
+        },
+        {
+          "text": "Portfolio cá nhân",
+          "url": ""
+        },
+        {
+          "text": "Hiểu bản quyền hình ảnh",
+          "url": ""
+        },
+        {
+          "text": "Biết dùng AI tạo sinh có kiểm soát",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo hình tham khảo nhanh",
+      "Cao",
+      "AI tạo sinh có thể tạo moodboard, gợi ý bố cục, màu sắc, nhân vật và phong cách tham khảo rất nhanh, làm giảm lợi thế của người chỉ vẽ theo mẫu đơn giản."
+    ],
+    [
+      "Vẽ minh họa thương mại cơ bản",
+      "Trung bình – cao",
+      "Một số hình minh họa đơn giản cho mạng xã hội, bài viết hoặc quảng cáo nhỏ có thể được tạo nhanh bằng AI, nhưng vẫn cần người chỉnh sửa, định hướng và xử lý bản quyền."
+    ],
+    [
+      "Thiết kế nhân vật có chiều sâu",
+      "Trung bình",
+      "AI có thể gợi ý hình ảnh, nhưng việc tạo nhân vật nhất quán, có câu chuyện, biểu cảm và phù hợp sản xuất vẫn cần họa sĩ có nền tảng."
+    ],
+    [
+      "Kể chuyện bằng hình ảnh dài hơi",
+      "Thấp – trung bình",
+      "Truyện tranh, concept có hệ thống và minh họa thương hiệu cần tính nhất quán, nhịp kể, cảm xúc và quyết định sáng tạo của con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Xây nền tảng vẽ thật chắc: hình khối, giải phẫu, phối cảnh, ánh sáng, màu sắc và bố cục.",
+      "Phát triển phong cách cá nhân hoặc năng lực giải quyết brief mà AI khó sao chép trọn vẹn.",
+      "Học cách dùng AI để tìm hướng tham khảo, tạo moodboard, kiểm tra ý tưởng nhưng không phụ thuộc vào AI để thay thế tư duy hình ảnh.",
+      "Hiểu bản quyền, nguồn dữ liệu, quyền sử dụng hình ảnh và rủi ro pháp lý khi dùng AI tạo sinh.",
+      "Nâng cấp sang kể chuyện, thiết kế nhân vật, concept, giám đốc nghệ thuật hoặc quản lý phong cách hình ảnh.",
+      "Xây cộng đồng, kênh cá nhân và portfolio công khai để giảm phụ thuộc vào tuyển dụng truyền thống."
+    ]
+  },
+  "forecast": [
+    [
+      "Minh họa cơ bản bị cạnh tranh mạnh bởi AI",
+      "Các việc như hình nền đơn giản, hình minh họa bài đăng, ý tưởng nhanh và ảnh tham khảo sẽ bị AI tạo sinh cạnh tranh trực tiếp."
+    ],
+    [
+      "Họa sĩ có phong cách và tư duy kể chuyện vẫn có đất sống",
+      "Thị trường vẫn cần người tạo nhân vật, bối cảnh, truyện tranh, thế giới quan, hình ảnh thương hiệu và sản phẩm có cảm xúc nhất quán."
+    ],
+    [
+      "Game, truyện tranh, giáo dục số và nội dung thương hiệu tiếp tục tạo nhu cầu",
+      "Cơ hội tốt hơn nằm ở nơi minh họa gắn với sản phẩm, kịch bản, nhân vật, sở hữu trí tuệ hoặc trải nghiệm người dùng."
+    ],
+    [
+      "Portfolio và thương hiệu cá nhân ngày càng quan trọng",
+      "Nhà tuyển dụng và khách hàng sẽ đánh giá năng lực qua sản phẩm thật, phong cách nhất quán, quy trình làm việc và khả năng hoàn thiện đúng hạn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Game Art",
+      "url": "/nghe-nghiep/game-art",
+      "desc": "Phù hợp người muốn chuyển từ minh họa sang thiết kế nhân vật, vật phẩm, bối cảnh và tài sản hình ảnh cho trò chơi."
+    },
+    {
+      "title": "Thiết kế đồ họa",
+      "url": "/nghe-nghiep/thiet-ke-do-hoa",
+      "desc": "Gần với minh họa ở nền tảng thị giác, nhưng thiên hơn về bố cục, thương hiệu, truyền thông và ứng dụng thiết kế thương mại."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Trung tâm lớn về quảng cáo, truyền thông, thương hiệu, công ty trò chơi, sản phẩm số, xuất bản, giáo dục số và cộng đồng sáng tạo; sau sáp nhập cấp tỉnh, khu vực TP.HCM mới có quy mô thị trường rộng hơn."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Mạnh về nhà xuất bản, giáo dục, truyền thông, công ty công nghệ, trò chơi, studio sáng tạo và dự án nội dung số."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Trung bình – cao",
+      "Có tiềm năng trong công nghệ, du lịch, truyền thông, thiết kế số, làm tự do và dịch vụ sáng tạo phục vụ thị trường trong nước lẫn quốc tế."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình",
+      "Cơ hội tập trung ở giáo dục, truyền thông địa phương, thương hiệu vùng, nội dung số và làm tự do từ xa."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình",
+      "Có nhu cầu từ truyền thông doanh nghiệp, thương hiệu địa phương, giáo dục, thương mại điện tử và dịch vụ thiết kế sáng tạo."
+    ],
+    [
+      "Làm việc từ xa",
+      "Cao",
+      "Minh họa là nghề có thể làm tự do hoặc nhận dự án từ xa nếu có portfolio tốt, tiếng Anh đủ dùng, quy trình làm việc rõ và khả năng giao tiếp với khách hàng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực thường đến từ deadline, sửa nhiều vòng, yêu cầu mơ hồ và cạnh tranh phong cách.",
+        "Dự án thương mại đòi hỏi cân bằng giữa cá tính nghệ thuật, mục tiêu khách hàng và giới hạn thời gian.",
+        "Người làm tự do phải tự tìm khách hàng, báo giá, ký thỏa thuận, quản lý thanh toán và bảo vệ quyền sử dụng hình ảnh."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Làm trong công ty thường ổn định hơn làm tự do, nhưng có thể cao điểm vào mùa chiến dịch, ra mắt sản phẩm hoặc deadline xuất bản.",
+        "Làm tự do có quyền chủ động thời gian hơn nhưng thu nhập, lịch làm và áp lực khách hàng biến động mạnh.",
+        "Khi lên quản lý sáng tạo, thời gian vẽ trực tiếp giảm nhưng áp lực họp, duyệt, phản hồi và chịu trách nhiệm tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi lâu, nhìn màn hình nhiều và dùng bảng vẽ liên tục dễ gây mỏi mắt, đau cổ, đau vai, đau cổ tay.",
+        "Áp lực sáng tạo kéo dài có thể gây kiệt sức, mất cảm hứng hoặc tự so sánh với người khác.",
+        "Cần xây thói quen nghỉ mắt, vận động, quản lý lịch sửa bài và tách biệt dự án thương mại với giá trị bản thân."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Vẽ đẹp chưa đủ để sống tốt bằng nghề; cần biết làm việc với brief, khách hàng, deadline và tiền bạc.",
+        "Phong cách cá nhân quan trọng, nhưng phong cách phải có khả năng ứng dụng vào sản phẩm hoặc thị trường cụ thể.",
+        "Nhiều họa sĩ yếu ở báo giá, hợp đồng, bản quyền và giao tiếp nên dễ bị ép giá hoặc mất quyền sử dụng tác phẩm.",
+        "AI không chỉ là mối đe dọa; người biết dùng đúng cách có thể tăng tốc nghiên cứu, thử ý tưởng và trình bày hướng hình ảnh."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ vẽ theo cảm hứng cá nhân mà không học cách giải quyết brief thương mại.",
+    "Không xây portfolio rõ ràng theo nhóm năng lực: minh họa sách, nhân vật, truyện tranh, thương hiệu, trò chơi hoặc giáo dục.",
+    "Bỏ qua nền tảng hình khối, giải phẫu, phối cảnh, ánh sáng và màu sắc.",
+    "Không đặt thỏa thuận rõ về số vòng sửa, thời hạn, phạm vi sử dụng và bản quyền.",
+    "Dùng AI hoặc ảnh tham khảo thiếu kiểm soát, dễ gặp rủi ro đạo nhái, bản quyền hoặc phong cách không nhất quán.",
+    "Không học cách trình bày ý tưởng, nhận phản hồi và giải thích quyết định hình ảnh.",
+    "Định giá quá thấp vì nghĩ công việc sáng tạo chỉ là sở thích."
+  ],
+  "faq": [
+    [
+      "Nghề Họa sĩ minh họa có dễ xin việc không?",
+      "Có cơ hội nhưng cạnh tranh cao. Người có portfolio tốt, phong cách rõ, biết vẽ số, hiểu brief và làm được sản phẩm thương mại sẽ có lợi thế hơn người chỉ có bài vẽ cá nhân."
+    ],
+    [
+      "Có cần học đại học mỹ thuật mới làm được nghề này không?",
+      "Không bắt buộc. Bằng cấp có thể giúp xây nền tảng và mạng lưới, nhưng portfolio, kỹ năng vẽ, tư duy hình ảnh và khả năng hoàn thành dự án mới là yếu tố quyết định."
+    ],
+    [
+      "Người mới nên bắt đầu từ đâu?",
+      "Nên bắt đầu từ vẽ tay, hình khối, phối cảnh, màu sắc, bố cục, Photoshop hoặc Procreate, sau đó xây portfolio nhỏ theo một hướng rõ như minh họa sách, nhân vật, truyện tranh hoặc game."
+    ],
+    [
+      "AI có làm họa sĩ minh họa mất việc không?",
+      "AI sẽ cạnh tranh mạnh với phần việc minh họa đơn giản, tạo ý tưởng nhanh và hình ảnh thương mại cơ bản. Tuy nhiên, họa sĩ có nền tảng vẽ, phong cách, khả năng kể chuyện, hiểu thương hiệu và xử lý sản phẩm dài hơi vẫn có giá trị."
+    ],
+    [
+      "Làm tự do có tốt hơn làm công ty không?",
+      "Làm tự do có thể linh hoạt và thu nhập tốt nếu có khách hàng ổn định, kỹ năng báo giá và quản lý hợp đồng. Làm công ty giúp học quy trình, làm đội nhóm và có thu nhập đều hơn ở giai đoạn đầu."
+    ],
+    [
+      "Mất bao lâu để lên họa sĩ cấp cao?",
+      "Thông thường cần khoảng 3–5 năm luyện tập và làm dự án thật, tùy tốc độ phát triển kỹ năng, chất lượng portfolio, khả năng nhận phản hồi và mức độ va chạm với dự án thương mại."
+    ],
+    [
+      "Họa sĩ concept khác họa sĩ minh họa như thế nào?",
+      "Họa sĩ minh họa thường tạo hình ảnh hoàn thiện để truyền tải nội dung. Họa sĩ concept tập trung phát triển ý tưởng thị giác ban đầu cho nhân vật, bối cảnh, đạo cụ hoặc thế giới quan để đội sản xuất triển khai tiếp."
+    ],
+    [
+      "Họa sĩ truyện tranh cần kỹ năng gì khác họa sĩ minh họa?",
+      "Họa sĩ truyện tranh cần kể chuyện dài hơi bằng khung hình, giữ nhân vật nhất quán, kiểm soát nhịp đọc, biểu cảm, hành động và tiến độ ra chương đều đặn."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Mỹ thuật Việt Nam",
+      "strength": "Mạnh về nền tảng mỹ thuật, hình họa, bố cục, chất liệu và tư duy tạo hình.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Mỹ thuật TP.HCM",
+      "strength": "Phù hợp người muốn xây nền tảng mỹ thuật, minh họa, tạo hình và phát triển phong cách cá nhân.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kiến trúc TP.HCM",
+      "strength": "Có nền tảng tốt về mỹ thuật ứng dụng, thiết kế, bố cục, màu sắc và tư duy thị giác.",
+      "url": ""
+    },
+    {
+      "name": "Đại học RMIT Việt Nam",
+      "strength": "Phù hợp người muốn học thiết kế, truyền thông số, quy trình sáng tạo và môi trường quốc tế.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Có lợi thế ở thiết kế mỹ thuật số, truyền thông đa phương tiện, hoạt hình, trò chơi và sản phẩm số.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Hoa Sen",
+      "strength": "Phù hợp hướng thiết kế, truyền thông, sáng tạo số và ứng dụng thương mại.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Họa sĩ minh họa là nghề hấp dẫn với người có năng lực vẽ, gu thẩm mỹ và khả năng kể chuyện bằng hình ảnh, nhưng không còn là nghề chỉ dựa vào năng khiếu. Trong bối cảnh AI tạo sinh phát triển nhanh, người làm minh họa cần xây nền tảng vẽ thật chắc, hiểu brief, biết thương mại hóa phong cách, bảo vệ bản quyền, dùng công cụ số hiệu quả và phát triển portfolio có định hướng. Ai đi xa trong nghề thường không chỉ vẽ đẹp mà còn biết tạo hệ thống hình ảnh, dẫn dắt phong cách và biến minh họa thành giá trị cho sản phẩm, thương hiệu hoặc cộng đồng người xem."
+}

@@ -1,0 +1,713 @@
+{
+  "context": {
+    "field": "Thiết kế – Đa phương tiện – Sáng tạo số",
+    "fieldUrl": "/linh-vuc/thiet-ke-da-phuong-tien-sang-tao-so",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Thiết kế đồ họa",
+  "lead": "Nghề thiết kế đồ họa phù hợp với người có mắt thẩm mỹ, thích hình ảnh, bố cục, màu sắc, thương hiệu và truyền thông thị giác. Đây là nghề có nhu cầu rộng trong marketing, thương mại điện tử, truyền thông, xuất bản, quảng cáo, công nghệ, giáo dục và doanh nghiệp dịch vụ. Tuy nhiên, để đi xa, người làm thiết kế không thể chỉ biết dùng phần mềm; cần phát triển tư duy thương hiệu, tư duy người dùng, khả năng kể chuyện bằng hình ảnh, hiểu mục tiêu kinh doanh và biết phối hợp với nội dung, marketing, sản phẩm, in ấn hoặc đội ngũ sáng tạo.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "8/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực cạnh tranh"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích hình ảnh",
+        "ci-good"
+      ],
+      [
+        "Có gu thẩm mỹ",
+        "ci-good"
+      ],
+      [
+        "Kiên nhẫn sửa chi tiết",
+        "ci-good"
+      ],
+      [
+        "Áp lực góp ý nhiều vòng",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại học công cụ mới",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy hình ảnh",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Có khả năng biến yêu cầu mơ hồ thành bố cục, hình ảnh và thông điệp rõ ràng.",
+      "Biết bảo vệ lựa chọn thiết kế bằng lý do về thương hiệu, người xem, mục tiêu truyền thông và trải nghiệm thị giác.",
+      "Không chỉ làm đẹp mà còn hiểu thiết kế cần phục vụ bán hàng, nhận diện thương hiệu hoặc truyền tải thông tin.",
+      "Luôn cập nhật xu hướng hình ảnh, công cụ thiết kế, trí tuệ nhân tạo tạo sinh và chuẩn xuất bản đa nền tảng.",
+      "Có kỷ luật lưu file, đặt tên, quản lý phiên bản, xuất file đúng chuẩn in ấn hoặc nền tảng số."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Thiết kế đồ họa"
+    ],
+    [
+      "Tên quốc tế",
+      "Graphic Designer"
+    ],
+    [
+      "Lĩnh vực",
+      "Thiết kế – đa phương tiện – sáng tạo số"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sáng tạo, hình ảnh, thương hiệu, truyền thông"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–38"
+    ],
+    [
+      "Môi trường",
+      "Công ty, agency, studio, doanh nghiệp thương mại điện tử, làm tự do hoặc làm từ xa"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/xu hướng",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Marketing, nội dung, quản trị thương hiệu, nhiếp ảnh, in ấn, sản xuất video, thiết kế giao diện, khách hàng, giám đốc sáng tạo"
+    ]
+  ],
+  "path": [
+    {
+      "key": "graphic-designer",
+      "title": "Thiết kế đồ họa",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề thiết kế, thường thực hiện các ấn phẩm truyền thông, bài đăng mạng xã hội, banner, poster, tài liệu bán hàng hoặc thiết kế cơ bản theo bộ nhận diện có sẵn.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học bố cục, màu sắc, chữ, lưới, quy chuẩn thương hiệu và kỹ thuật xuất file, thay vì chỉ biết thao tác phần mềm hoặc sao chép mẫu có sẵn.",
+      "tasks": [
+        "Thiết kế bài đăng mạng xã hội, banner, poster, brochure và tài liệu truyền thông",
+        "Chỉnh sửa hình ảnh, cắt ghép, xử lý màu và dàn trang cơ bản",
+        "Làm theo hướng dẫn nhận diện thương hiệu có sẵn",
+        "Xuất file đúng kích thước, định dạng và yêu cầu in ấn hoặc nền tảng số"
+      ],
+      "skills": [
+        "Bố cục thị giác",
+        "Màu sắc và chữ",
+        "Photoshop",
+        "Illustrator",
+        "Canva hoặc Figma cơ bản"
+      ],
+      "next": [
+        "Nắm chắc nguyên lý bố cục, màu sắc, chữ và khoảng trắng",
+        "Biết thiết kế theo mục tiêu truyền thông, không chỉ làm đẹp",
+        "Làm được nhiều định dạng ấn phẩm số và in ấn cơ bản",
+        "Xây dựng hồ sơ năng lực cá nhân có dự án thật hoặc bài tập chất lượng",
+        "Rèn khả năng nhận góp ý và sửa thiết kế nhanh nhưng vẫn giữ chất lượng"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Đọc hiểu yêu cầu thiết kế, hướng dẫn thương hiệu, email và thuật ngữ thiết kế cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Adobe Photoshop, Illustrator, InDesign hoặc Figma; biết quản lý file, xuất file chuẩn và làm việc theo quy trình.",
+        "discipline": "Yêu cầu đúng hạn, tuân thủ nhận diện thương hiệu, quản lý phiên bản và phản hồi chỉnh sửa chuyên nghiệp."
+      }
+    },
+    {
+      "key": "senior-graphic-designer",
+      "title": "Thiết kế đồ họa cấp cao",
+      "income": "15–30 triệu/tháng",
+      "desc": "Vị trí có khả năng xử lý các dự án thiết kế phức tạp hơn, tự đề xuất hướng hình ảnh, phát triển hệ thống ấn phẩm và đảm bảo tính nhất quán thương hiệu.",
+      "insight": "Đây là bước chuyển từ người thực thi sang người giải quyết vấn đề bằng hình ảnh. Thiết kế cấp cao cần hiểu thương hiệu, đối tượng người xem, chiến dịch và lý do đằng sau từng lựa chọn thiết kế.",
+      "tasks": [
+        "Xây dựng hướng thiết kế cho chiến dịch hoặc bộ ấn phẩm",
+        "Thiết kế nhận diện thương hiệu cơ bản hoặc mở rộng nhận diện có sẵn",
+        "Kiểm soát tính nhất quán của hình ảnh trên nhiều kênh",
+        "Hướng dẫn thiết kế viên mới và phối hợp với nội dung, marketing, in ấn"
+      ],
+      "skills": [
+        "Tư duy thương hiệu",
+        "Thiết kế hệ thống ấn phẩm",
+        "Dàn trang nâng cao",
+        "Trình bày ý tưởng",
+        "Kiểm soát chất lượng thiết kế"
+      ],
+      "next": [
+        "Biết xây dựng hệ thống nhận diện thương hiệu nhất quán",
+        "Có khả năng trình bày và bảo vệ ý tưởng trước quản lý hoặc khách hàng",
+        "Biết đánh giá chất lượng thiết kế của người khác",
+        "Rèn kỹ năng quản lý thời gian, ưu tiên việc và hướng dẫn junior",
+        "Mở rộng sang chuyển động, giao diện, minh họa hoặc thiết kế trải nghiệm nếu phù hợp"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu thương hiệu, phản hồi khách hàng và trao đổi công việc bằng tiếng Anh ở mức khá.",
+        "skills": "Adobe Creative Cloud, Figma, hệ thống thiết kế thương hiệu, thiết kế đa nền tảng, hiểu quy trình sản xuất nội dung số.",
+        "discipline": "Yêu cầu chất lượng ổn định, phản hồi nhanh, quản lý nhiều đầu việc và phối hợp tốt trong nhóm quốc tế hoặc đa phòng ban."
+      }
+    },
+    {
+      "key": "design-team-lead",
+      "title": "Trưởng nhóm thiết kế",
+      "income": "25–45 triệu/tháng",
+      "desc": "Quản lý nhóm thiết kế nhỏ hoặc nhóm phụ trách một mảng hình ảnh, phân công công việc, kiểm soát chất lượng, tiến độ và định hướng thị giác cho chiến dịch.",
+      "insight": "Trưởng nhóm thiết kế cần chuyển từ làm đẹp cá nhân sang làm cho cả nhóm tạo ra chất lượng đồng đều. Kỹ năng phản hồi, phân công, chuẩn hóa quy trình và giữ tinh thần đội nhóm rất quan trọng.",
+      "tasks": [
+        "Phân công và kiểm tra chất lượng thiết kế của nhóm",
+        "Xây dựng hướng hình ảnh cho chiến dịch hoặc thương hiệu",
+        "Làm việc với marketing, nội dung, sản phẩm hoặc khách hàng",
+        "Quản lý tiến độ, phiên bản file và quy chuẩn thiết kế"
+      ],
+      "skills": [
+        "Quản lý nhóm thiết kế",
+        "Định hướng thị giác",
+        "Phản hồi thiết kế",
+        "Quản lý quy trình sáng tạo",
+        "Giao tiếp với các bộ phận"
+      ],
+      "next": [
+        "Biết xây dựng thư viện mẫu, quy chuẩn và hệ thống làm việc cho nhóm",
+        "Có khả năng đào tạo, phản hồi và nâng chất lượng nhân sự thiết kế",
+        "Hiểu mục tiêu kinh doanh, chiến dịch và chỉ số truyền thông",
+        "Rèn năng lực điều phối nhiều dự án cùng lúc",
+        "Phát triển tư duy thiết kế cấp thương hiệu hoặc cấp sản phẩm"
+      ],
+      "fdi": {
+        "salary": "40–70 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày ý tưởng, nhận phản hồi và phối hợp với đội ngũ khu vực hoặc khách hàng nước ngoài.",
+        "skills": "Quản lý nhóm sáng tạo, hệ thống nhận diện, quy trình thiết kế, Figma, Adobe Creative Cloud, hiểu dữ liệu hiệu quả truyền thông.",
+        "discipline": "Áp lực cao về tiến độ, chất lượng, tính nhất quán thương hiệu và năng lực phối hợp đa phòng ban."
+      }
+    },
+    {
+      "key": "design-director",
+      "title": "Giám đốc thiết kế",
+      "income": "40–90 triệu/tháng",
+      "desc": "Vai trò quản lý cấp cao phụ trách định hướng thiết kế, hệ thống nhận diện, tiêu chuẩn hình ảnh, chất lượng sáng tạo và năng lực đội ngũ thiết kế.",
+      "insight": "Giám đốc thiết kế không còn chỉ trực tiếp làm từng ấn phẩm mà phải xây dựng hệ thống thẩm mỹ, quy trình, tiêu chuẩn chất lượng và năng lực thiết kế cho tổ chức.",
+      "tasks": [
+        "Xây dựng định hướng thiết kế cho thương hiệu hoặc nhiều dòng sản phẩm",
+        "Quản lý đội ngũ thiết kế và tiêu chuẩn chất lượng",
+        "Phê duyệt hướng hình ảnh, bộ nhận diện, chiến dịch quan trọng",
+        "Làm việc với marketing, sản phẩm, kinh doanh và ban lãnh đạo"
+      ],
+      "skills": [
+        "Chiến lược thiết kế",
+        "Quản trị thương hiệu hình ảnh",
+        "Lãnh đạo sáng tạo",
+        "Quản lý ngân sách thiết kế",
+        "Ra quyết định thẩm mỹ cấp tổ chức"
+      ],
+      "next": [
+        "Mở rộng từ thiết kế sang chiến lược thương hiệu và truyền thông sáng tạo",
+        "Có khả năng xây dựng đội ngũ thiết kế đa chuyên môn",
+        "Biết liên kết thiết kế với doanh thu, nhận diện, trải nghiệm khách hàng và tăng trưởng",
+        "Phát triển năng lực quản trị nhà cung cấp, studio, sản xuất hình ảnh và chiến dịch lớn",
+        "Rèn tư duy điều hành sáng tạo cấp cao"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để trình bày chiến lược thiết kế, làm việc với lãnh đạo, đối tác và đội ngũ quốc tế.",
+        "skills": "Chiến lược thương hiệu, quản trị hệ thống thiết kế, lãnh đạo đội ngũ, quản lý ngân sách, hiểu trải nghiệm khách hàng.",
+        "discipline": "Yêu cầu chuẩn mực cao về chất lượng, tính nhất quán, tốc độ ra quyết định và trách nhiệm với hình ảnh thương hiệu."
+      }
+    },
+    {
+      "key": "creative-director",
+      "title": "Giám đốc sáng tạo",
+      "income": "60–200+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình sáng tạo, chịu trách nhiệm về ý tưởng lớn, định hướng sáng tạo, chiến dịch thương hiệu, trải nghiệm thị giác và tác động truyền thông của tổ chức hoặc khách hàng.",
+      "insight": "Ở cấp giám đốc sáng tạo, kỹ năng thiết kế là nền tảng. Điều quan trọng hơn là tư duy chiến lược, khả năng dẫn dắt ý tưởng, hiểu kinh doanh, hiểu văn hóa, quản lý đội ngũ sáng tạo và tạo ra hướng đi khác biệt cho thương hiệu.",
+      "tasks": [
+        "Xây dựng định hướng sáng tạo cho thương hiệu hoặc chiến dịch lớn",
+        "Dẫn dắt đội ngũ thiết kế, nội dung, hình ảnh, video và truyền thông",
+        "Làm việc với lãnh đạo, khách hàng lớn, đối tác sản xuất và agency",
+        "Đảm bảo ý tưởng sáng tạo phù hợp mục tiêu kinh doanh, văn hóa thương hiệu và người xem"
+      ],
+      "skills": [
+        "Chiến lược sáng tạo",
+        "Lãnh đạo cấp cao",
+        "Tư duy thương hiệu",
+        "Kể chuyện bằng hình ảnh",
+        "Đàm phán và thuyết trình ý tưởng"
+      ],
+      "next": [
+        "Mở rộng sang vai trò điều hành thương hiệu hoặc truyền thông",
+        "Thành lập studio, agency hoặc công ty sáng tạo riêng",
+        "Tư vấn chiến lược sáng tạo cho doanh nghiệp",
+        "Tham gia hội đồng cố vấn thương hiệu, truyền thông hoặc sản phẩm",
+        "Phát triển năng lực quản trị sáng tạo đa thị trường và đa nền tảng"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô doanh nghiệp hoặc agency",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức trình bày, đàm phán, dẫn dắt ý tưởng và làm việc với khách hàng hoặc lãnh đạo quốc tế.",
+        "skills": "Chiến lược sáng tạo, quản trị thương hiệu, lãnh đạo đội ngũ đa chuyên môn, sản xuất chiến dịch tích hợp, hiểu dữ liệu và hành vi người tiêu dùng.",
+        "discipline": "Áp lực rất cao về ý tưởng, uy tín thương hiệu, hiệu quả chiến dịch, ngân sách và kỳ vọng của lãnh đạo hoặc khách hàng lớn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "graphic-designer",
+      "title": "Graphic Designer",
+      "short": "Thiết kế ấn phẩm truyền thông, hình ảnh quảng cáo, nội dung mạng xã hội và tài liệu thị giác cho thương hiệu.",
+      "subtitle": "Tên quốc tế phổ biến, nên giữ để khớp thị trường tuyển dụng.",
+      "role": "Chuyển yêu cầu truyền thông hoặc kinh doanh thành hình ảnh, bố cục và ấn phẩm dễ hiểu, đúng thương hiệu và phù hợp nền tảng sử dụng.",
+      "responsibilities": [
+        "Đảm bảo thiết kế đúng mục tiêu truyền thông và nhận diện thương hiệu.",
+        "Tạo ra ấn phẩm có bố cục rõ, chữ dễ đọc, màu sắc phù hợp và đúng định dạng.",
+        "Phối hợp với nội dung, marketing, thương hiệu, in ấn hoặc sản xuất hình ảnh."
+      ],
+      "tasks": [
+        "Thiết kế bài đăng mạng xã hội, banner, poster, email hình ảnh và tài liệu bán hàng.",
+        "Chỉnh sửa ảnh, xử lý màu, cắt ghép hình và dàn trang.",
+        "Xuất file đúng kích thước, định dạng, hệ màu và dung lượng.",
+        "Sửa thiết kế theo phản hồi của quản lý, khách hàng hoặc các bộ phận liên quan."
+      ],
+      "skills": [
+        "Bố cục",
+        "Màu sắc",
+        "Chữ trong thiết kế",
+        "Photoshop",
+        "Illustrator"
+      ],
+      "degree": [
+        "Đại học, cao đẳng hoặc trung tâm đào tạo về thiết kế đồ họa, mỹ thuật ứng dụng, truyền thông đa phương tiện hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có hồ sơ năng lực tốt, tư duy thẩm mỹ rõ và sử dụng công cụ thiết kế thành thạo."
+      ],
+      "day": [
+        "Sáng nhận yêu cầu, đọc nội dung, kiểm tra kích thước và tài nguyên thiết kế.",
+        "Giữa ngày phác thảo bố cục, thiết kế phiên bản đầu và trao đổi với nội dung hoặc marketing.",
+        "Chiều chỉnh sửa theo góp ý, xuất file, lưu phiên bản và bàn giao đúng định dạng."
+      ],
+      "next": "Muốn phát triển cần nâng từ thao tác phần mềm lên tư duy thương hiệu, bố cục hệ thống, trình bày ý tưởng và kiểm soát chất lượng thiết kế."
+    },
+    {
+      "key": "thiet-ke-nhan-dien-thuong-hieu",
+      "title": "Thiết kế nhận diện thương hiệu",
+      "short": "Thiết kế logo, màu sắc, chữ, hệ thống hình ảnh và quy chuẩn sử dụng cho thương hiệu.",
+      "subtitle": "Phù hợp người thích tư duy hệ thống, thương hiệu và tính nhất quán thị giác.",
+      "role": "Xây dựng hoặc phát triển hệ thống hình ảnh giúp thương hiệu dễ nhận biết, nhất quán và khác biệt trên nhiều điểm chạm.",
+      "responsibilities": [
+        "Đảm bảo nhận diện thương hiệu có tính nhất quán và dễ ứng dụng.",
+        "Thiết kế hệ thống logo, màu sắc, chữ, biểu tượng, mẫu ấn phẩm và hướng dẫn sử dụng.",
+        "Phối hợp với chiến lược thương hiệu, marketing, nội dung, in ấn và sản xuất."
+      ],
+      "tasks": [
+        "Nghiên cứu ngành hàng, đối thủ và tính cách thương hiệu.",
+        "Thiết kế logo, bảng màu, kiểu chữ, biểu tượng và phong cách hình ảnh.",
+        "Lập bộ hướng dẫn nhận diện thương hiệu.",
+        "Ứng dụng nhận diện lên bao bì, tài liệu, mạng xã hội, website hoặc không gian."
+      ],
+      "skills": [
+        "Tư duy thương hiệu",
+        "Logo và hệ thống nhận diện",
+        "Typography",
+        "Dàn trang",
+        "Trình bày ý tưởng"
+      ],
+      "degree": [
+        "Thiết kế đồ họa, mỹ thuật ứng dụng, truyền thông, marketing hoặc ngành liên quan.",
+        "Cần hồ sơ năng lực thể hiện được quá trình nghiên cứu, phát triển ý tưởng và ứng dụng nhận diện."
+      ],
+      "day": [
+        "Sáng nghiên cứu thông tin thương hiệu, đối thủ và định hướng thị giác.",
+        "Trong ngày phát triển phương án logo, màu sắc, chữ và ứng dụng mẫu.",
+        "Cuối ngày trình bày hướng thiết kế, nhận phản hồi và hoàn thiện hệ thống."
+      ],
+      "next": "Có thể phát triển lên thiết kế đồ họa cấp cao, trưởng nhóm thiết kế, giám đốc thiết kế hoặc tư vấn thương hiệu."
+    },
+    {
+      "key": "thiet-ke-an-pham",
+      "title": "Thiết kế ấn phẩm",
+      "short": "Thiết kế poster, brochure, catalogue, bao bì, tài liệu bán hàng, hồ sơ năng lực và ấn phẩm in ấn hoặc kỹ thuật số.",
+      "subtitle": "Cần cẩn thận về bố cục, chữ, hình ảnh, kích thước, hệ màu và chuẩn xuất file.",
+      "role": "Dàn trang và thiết kế các ấn phẩm truyền thông hoặc bán hàng, đảm bảo dễ đọc, đúng thương hiệu và đúng tiêu chuẩn sản xuất.",
+      "responsibilities": [
+        "Đảm bảo ấn phẩm có bố cục rõ ràng, thông tin dễ tiếp nhận và hình ảnh phù hợp.",
+        "Kiểm tra lỗi chính tả, kích thước, lề, hệ màu, độ phân giải và định dạng file.",
+        "Phối hợp với nội dung, marketing, in ấn, chụp ảnh và bộ phận kinh doanh."
+      ],
+      "tasks": [
+        "Thiết kế brochure, catalogue, poster, standee, bao bì và tài liệu bán hàng.",
+        "Dàn trang hồ sơ năng lực, báo cáo, tài liệu giới thiệu sản phẩm.",
+        "Chỉnh sửa hình ảnh và kiểm tra chất lượng trước khi in hoặc đăng tải.",
+        "Làm việc với nhà in hoặc đơn vị sản xuất để kiểm soát thành phẩm."
+      ],
+      "skills": [
+        "Dàn trang",
+        "Chuẩn in ấn",
+        "Photoshop",
+        "Illustrator",
+        "InDesign"
+      ],
+      "degree": [
+        "Thiết kế đồ họa, mỹ thuật ứng dụng, truyền thông đa phương tiện hoặc ngành liên quan.",
+        "Có thể học nghề qua khóa thực hành nếu có nền tảng thẩm mỹ và hồ sơ năng lực tốt."
+      ],
+      "day": [
+        "Sáng nhận nội dung, hình ảnh, kích thước và yêu cầu sản xuất.",
+        "Trong ngày dàn trang, xử lý ảnh, kiểm tra lề, chữ, màu sắc và định dạng.",
+        "Cuối ngày gửi bản xem trước, chỉnh sửa và xuất file in hoặc file kỹ thuật số."
+      ],
+      "next": "Có thể phát triển sang thiết kế nhận diện thương hiệu, thiết kế bao bì, trưởng nhóm thiết kế hoặc giám đốc thiết kế."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Bố cục thị giác",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Màu sắc và chữ",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Photoshop / Illustrator",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Tư duy thương hiệu",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Trình bày và bảo vệ ý tưởng",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Adobe Photoshop",
+          "url": ""
+        },
+        {
+          "text": "Adobe Illustrator",
+          "url": ""
+        },
+        {
+          "text": "Adobe InDesign",
+          "url": ""
+        },
+        {
+          "text": "Figma",
+          "url": ""
+        },
+        {
+          "text": "Canva",
+          "url": ""
+        },
+        {
+          "text": "Procreate",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ / khóa học",
+      "items": [
+        {
+          "text": "Thiết kế đồ họa ứng dụng",
+          "url": ""
+        },
+        {
+          "text": "Mỹ thuật ứng dụng",
+          "url": ""
+        },
+        {
+          "text": "Thiết kế nhận diện thương hiệu",
+          "url": ""
+        },
+        {
+          "text": "Thiết kế ấn phẩm và dàn trang",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Nhiếp ảnh cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Biên tập video cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Thiết kế chuyển động",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh chuyên ngành thiết kế",
+          "url": ""
+        },
+        {
+          "text": "Công cụ AI tạo sinh hình ảnh",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo ý tưởng hình ảnh nháp",
+      "Cao",
+      "Công cụ AI tạo sinh có thể gợi ý bố cục, phong cách, hình ảnh minh họa và phương án thị giác rất nhanh, đặc biệt ở giai đoạn phác thảo."
+    ],
+    [
+      "Chỉnh sửa ảnh và tách nền cơ bản",
+      "Cao",
+      "Nhiều phần mềm đã tự động hóa mạnh các thao tác như tách nền, mở rộng ảnh, xóa vật thể, chỉnh màu và tạo biến thể."
+    ],
+    [
+      "Thiết kế bài đăng mẫu hoặc banner đơn giản",
+      "Trung bình – cao",
+      "AI và công cụ mẫu có thể tạo nhanh ấn phẩm cơ bản, nhưng vẫn cần người kiểm soát thương hiệu, thông điệp, bố cục và tính phù hợp văn hóa."
+    ],
+    [
+      "Xây dựng hệ thống nhận diện thương hiệu",
+      "Trung bình",
+      "AI có thể hỗ trợ ý tưởng và biến thể, nhưng chiến lược thương hiệu, tính nhất quán, ứng dụng thực tế và lý do thiết kế vẫn cần con người."
+    ],
+    [
+      "Dẫn dắt sáng tạo và bảo vệ ý tưởng",
+      "Thấp – trung bình",
+      "AI hỗ trợ tham khảo và sản xuất nhanh, nhưng việc hiểu bối cảnh kinh doanh, văn hóa, khách hàng và thuyết phục các bên vẫn phụ thuộc vào con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI tạo sinh như công cụ hỗ trợ nghiên cứu, phác thảo, tạo biến thể và tăng tốc sản xuất, không xem AI là đối thủ thuần túy.",
+      "Nâng cấp từ thao tác phần mềm sang tư duy thương hiệu, bố cục, kể chuyện bằng hình ảnh và giải quyết vấn đề truyền thông.",
+      "Xây dựng gu thẩm mỹ riêng và khả năng chọn lọc, chỉnh sửa, kết hợp kết quả AI thành thiết kế có chủ đích.",
+      "Học thêm thiết kế chuyển động, đa phương tiện, giao diện người dùng hoặc trải nghiệm người dùng để mở rộng cơ hội.",
+      "Rèn kỹ năng trình bày, phản biện, nhận góp ý và làm việc với marketing, sản phẩm, nội dung, khách hàng.",
+      "Hiểu bản quyền hình ảnh, giấy phép sử dụng, đạo đức sáng tạo và rủi ro khi dùng AI trong thiết kế thương mại."
+    ]
+  },
+  "forecast": [
+    [
+      "Thiết kế cơ bản bị cạnh tranh mạnh",
+      "Các mẫu có sẵn, công cụ thiết kế trực tuyến và AI sẽ làm giảm lợi thế của người chỉ biết ghép mẫu, chỉnh ảnh đơn giản hoặc làm banner lặp lại."
+    ],
+    [
+      "Thiết kế có tư duy thương hiệu vẫn cần thiết",
+      "Doanh nghiệp vẫn cần người hiểu thương hiệu, người xem, văn hóa thị giác và mục tiêu truyền thông để tạo hệ thống hình ảnh nhất quán."
+    ],
+    [
+      "Đa kỹ năng trở thành lợi thế lớn",
+      "Người biết thêm chuyển động, video, giao diện, nội dung, marketing hoặc AI sẽ có cơ hội tốt hơn so với người chỉ làm thiết kế tĩnh."
+    ],
+    [
+      "Làm tự do và làm từ xa tiếp tục mở rộng",
+      "Thiết kế đồ họa là nghề có thể làm theo dự án, làm từ xa hoặc xây dựng thương hiệu cá nhân, nhưng cạnh tranh về giá và chất lượng cũng cao."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Motion Graphic",
+      "url": "/nghe-nghiep/motion-graphic",
+      "desc": "Phù hợp người muốn đưa thiết kế tĩnh thành chuyển động, video ngắn, quảng cáo, intro, animation và nội dung mạng xã hội."
+    },
+    {
+      "title": "Thiết kế đa phương tiện",
+      "url": "/nghe-nghiep/thiet-ke-da-phuong-tien",
+      "desc": "Hướng mở rộng sang thiết kế đa phương tiện, kết hợp hình ảnh, âm thanh, video, tương tác và nội dung số."
+    },
+    {
+      "title": "UI UX Design",
+      "url": "/nghe-nghiep/ui-ux-design",
+      "desc": "Phù hợp người muốn chuyển từ thiết kế truyền thông sang thiết kế giao diện, trải nghiệm người dùng và sản phẩm số."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Sau sắp xếp đơn vị hành chính, TP.HCM mới tiếp tục là trung tâm lớn về quảng cáo, thương mại điện tử, bán lẻ, truyền thông, công nghệ, giáo dục, giải trí và doanh nghiệp dịch vụ."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều agency, tập đoàn, doanh nghiệp truyền thông, giáo dục, công nghệ, thương mại điện tử, xuất bản và tổ chức cần thiết kế đồ họa."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Có nhu cầu từ du lịch, dịch vụ, công nghệ, bất động sản, giáo dục, sự kiện và doanh nghiệp sáng tạo số."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Nhu cầu tăng từ thương mại địa phương, giáo dục, dịch vụ, bán lẻ, nông sản, truyền thông số và doanh nghiệp vùng Đồng bằng sông Cửu Long."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Có cơ hội ở doanh nghiệp công nghiệp, logistics, thương mại, giáo dục, dịch vụ, bất động sản và truyền thông địa phương."
+    ],
+    [
+      "Lâm Đồng mới",
+      "Trung bình",
+      "Nhu cầu đến từ du lịch, nông nghiệp thương hiệu, dịch vụ, bất động sản nghỉ dưỡng, truyền thông địa phương và doanh nghiệp nhỏ."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực thường đến từ deadline gấp, sửa nhiều vòng, yêu cầu mơ hồ và kỳ vọng thiết kế phải vừa đẹp vừa hiệu quả.",
+        "Làm trong agency hoặc đội marketing tốc độ cao có thể phải xử lý nhiều ấn phẩm trong thời gian ngắn.",
+        "Thiết kế cho thương hiệu lớn hoặc chiến dịch lớn đòi hỏi độ chính xác cao về nhận diện, thông điệp và trải nghiệm thị giác."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Làm in-house trong doanh nghiệp ổn định thường dễ cân bằng hơn agency hoặc làm tự do nhận nhiều dự án.",
+        "Giai đoạn ra mắt sản phẩm, chạy chiến dịch, sự kiện hoặc sát hạn in ấn có thể phải làm thêm giờ.",
+        "Khi lên quản lý, thời gian trực tiếp thiết kế giảm nhưng áp lực họp, duyệt ý tưởng, xử lý nhân sự và chịu trách nhiệm sáng tạo tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau cổ, đau vai gáy và đau lưng.",
+        "Deadline dồn dập và phản hồi tiêu cực có thể gây căng thẳng tinh thần hoặc mất cảm hứng sáng tạo.",
+        "Cần quản lý thời gian, nghỉ mắt, vận động, giữ thói quen lưu file và tránh làm việc quá khuya kéo dài."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Biết dùng phần mềm chỉ là điều kiện đầu vào, không phải lợi thế dài hạn.",
+        "Người thiết kế giỏi phải biết giải thích vì sao thiết kế như vậy, không chỉ nói rằng nhìn đẹp.",
+        "Gu thẩm mỹ cần rèn bằng quan sát, phân tích, làm dự án thật và nhận phản hồi, không thể chỉ học qua vài công cụ.",
+        "Làm tự do có thể thu nhập tốt nhưng cần biết báo giá, hợp đồng, quản lý khách hàng và bảo vệ phạm vi công việc."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học phần mềm mà không học bố cục, màu sắc, chữ và tư duy thị giác.",
+    "Sao chép mẫu quá nhiều nên thiếu khả năng tự phát triển ý tưởng.",
+    "Không tìm hiểu thương hiệu, người xem và mục tiêu truyền thông trước khi thiết kế.",
+    "Không biết xuất file đúng chuẩn in ấn, kích thước, hệ màu, độ phân giải hoặc định dạng nền tảng số.",
+    "Không lưu file khoa học, không quản lý phiên bản và dễ mất dữ liệu khi sửa nhiều vòng.",
+    "Ngại nhận góp ý, bảo vệ thiết kế bằng cảm tính thay vì lý do chuyên môn.",
+    "Không cập nhật AI, công cụ mới và xu hướng thiết kế đa nền tảng."
+  ],
+  "faq": [
+    [
+      "Nghề thiết kế đồ họa có dễ xin việc không?",
+      "Có, nếu có hồ sơ năng lực tốt và sử dụng công cụ thiết kế thành thạo. Tuy nhiên, thị trường cạnh tranh cao; người chỉ biết làm mẫu đơn giản sẽ khó có thu nhập tốt."
+    ],
+    [
+      "Có cần học đại học để làm thiết kế đồ họa không?",
+      "Không bắt buộc tuyệt đối, nhưng đào tạo bài bản giúp có nền tảng mỹ thuật, bố cục, màu sắc, chữ và tư duy thiết kế. Nhà tuyển dụng thường xem hồ sơ năng lực thực tế rất kỹ."
+    ],
+    [
+      "Người trái ngành có học thiết kế đồ họa được không?",
+      "Có. Người trái ngành nên bắt đầu từ nguyên lý thiết kế, Photoshop, Illustrator, bố cục, màu sắc, chữ, sau đó làm dự án thực tế để xây hồ sơ năng lực."
+    ],
+    [
+      "AI có làm thiết kế đồ họa mất việc không?",
+      "AI sẽ thay thế hoặc giảm giá trị nhiều phần việc thiết kế cơ bản, lặp lại và thiếu cá tính. Nhưng người có tư duy thương hiệu, khả năng chọn lọc, chỉnh sửa, kể chuyện bằng hình ảnh và làm việc với khách hàng vẫn có vai trò quan trọng."
+    ],
+    [
+      "Thiết kế đồ họa khác UI UX Design như thế nào?",
+      "Thiết kế đồ họa tập trung vào truyền thông thị giác, nhận diện và ấn phẩm. UI UX Design tập trung vào giao diện, luồng trải nghiệm và cách người dùng tương tác với sản phẩm số."
+    ],
+    [
+      "Muốn tăng thu nhập trong nghề thiết kế đồ họa nên học gì?",
+      "Nên học thêm nhận diện thương hiệu, thiết kế chuyển động, thiết kế giao diện, tư duy marketing, AI tạo sinh, trình bày ý tưởng và tiếng Anh chuyên ngành."
+    ],
+    [
+      "Làm thiết kế tự do có tốt không?",
+      "Có thể tốt nếu biết xây hồ sơ năng lực, tìm khách hàng, báo giá, ký thỏa thuận, quản lý thời gian và kiểm soát phạm vi chỉnh sửa. Nếu thiếu kỷ luật, làm tự do dễ bị ép giá và quá tải."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Mỹ thuật Công nghiệp",
+      "strength": "Mạnh về mỹ thuật ứng dụng, thiết kế đồ họa, tạo hình, bố cục, màu sắc và tư duy thẩm mỹ.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kiến trúc TP.HCM",
+      "strength": "Có nền tảng tốt về mỹ thuật, thiết kế, kiến trúc, nội thất và tư duy không gian – hình ảnh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn học thiết kế gắn với công nghệ, truyền thông đa phương tiện, sản phẩm số và môi trường doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học RMIT Việt Nam",
+      "strength": "Mạnh về truyền thông, thiết kế, tư duy sáng tạo quốc tế, hồ sơ năng lực và môi trường tiếng Anh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Văn Lang",
+      "strength": "Có đào tạo thiết kế đồ họa, mỹ thuật ứng dụng, truyền thông và các ngành sáng tạo liên quan.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Thiết kế đồ họa là nghề có nhiều cơ hội trong nền kinh tế số, nhưng cũng chịu cạnh tranh mạnh từ công cụ mẫu, AI và nguồn nhân lực trẻ. Người muốn đi xa cần vượt khỏi thao tác phần mềm, phát triển tư duy thị giác, thương hiệu, kể chuyện bằng hình ảnh, hiểu marketing, biết dùng AI đúng cách và mở rộng sang chuyển động, đa phương tiện hoặc thiết kế sản phẩm số. Đây là nghề phù hợp với người có gu thẩm mỹ, kỷ luật sáng tạo và khả năng học liên tục."
+}

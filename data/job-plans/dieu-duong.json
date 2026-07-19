@@ -1,0 +1,366 @@
+{
+  "version": 1,
+  "careerSlug": "dieu-duong",
+  "careerTitle": "Điều dưỡng",
+  "careerUrl": "/nghe-nghiep/dieu-duong",
+  "fieldSlug": "y-te-duoc-cham-soc-suc-khoe",
+  "fieldName": "Y tế – Dược – Chăm sóc sức khỏe",
+  "fieldUrl": "/linh-vuc/y-te-duoc-cham-soc-suc-khoe",
+  "profile": {
+    "portfolioPriority": "medium",
+    "certificatePriority": "medium",
+    "linkedinPriority": "medium",
+    "networkingPriority": "medium",
+    "englishPriority": "medium",
+    "practicalEvidencePriority": "high"
+  },
+  "targetLevels": [
+    {
+      "key": "intern",
+      "label": "Thực tập sinh / học việc"
+    },
+    {
+      "key": "fresher",
+      "label": "Fresher / nhân viên mới"
+    },
+    {
+      "key": "junior",
+      "label": "Junior / nhân viên chính thức"
+    },
+    {
+      "key": "senior",
+      "label": "Senior / chuyên viên cấp cao"
+    },
+    {
+      "key": "lead",
+      "label": "Trưởng nhóm / quản lý nhỏ"
+    }
+  ],
+  "weaknesses": [
+    {
+      "key": "cv",
+      "label": "CV chưa thể hiện đúng năng lực nghề",
+      "description": "CV chưa làm rõ chuyên môn, tuân thủ và giao tiếp với người bệnh.",
+      "icon": "cv"
+    },
+    {
+      "key": "experience",
+      "label": "Thiếu bằng chứng kinh nghiệm thực tế",
+      "description": "Chưa có hồ sơ thực hành, chứng chỉ và kinh nghiệm lâm sàng phù hợp để chứng minh khả năng làm việc.",
+      "icon": "experience"
+    },
+    {
+      "key": "skill",
+      "label": "Thiếu kỹ năng quan trọng của nghề",
+      "description": "Chưa tự tin về chuyên môn, tuân thủ và giao tiếp với người bệnh.",
+      "icon": "skill"
+    },
+    {
+      "key": "interview",
+      "label": "Chưa tự tin khi phỏng vấn",
+      "description": "Chưa chuẩn bị ví dụ thực tế và câu trả lời theo yêu cầu của vị trí.",
+      "icon": "interview"
+    },
+    {
+      "key": "market",
+      "label": "Chưa biết tìm cơ hội phù hợp",
+      "description": "Chưa có danh sách công ty, kênh tuyển dụng và tiêu chí chọn vị trí.",
+      "icon": "search"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "role-understanding",
+      "title": "Hiểu công việc thực tế",
+      "description": "Giải thích được công việc hằng ngày, yêu cầu chính và tiêu chuẩn đầu ra của nghề Điều dưỡng."
+    },
+    {
+      "key": "practical-proof",
+      "title": "Bằng chứng năng lực",
+      "description": "Chuẩn bị hồ sơ thực hành, chứng chỉ và kinh nghiệm lâm sàng phù hợp phù hợp với mức kinh nghiệm hiện tại."
+    },
+    {
+      "key": "problem-example",
+      "title": "Ví dụ giải quyết vấn đề",
+      "description": "Có ít nhất hai tình huống cho thấy cách bạn phân tích, hành động và tạo kết quả."
+    }
+  ],
+  "stages": [
+    {
+      "key": "foundation",
+      "order": 1,
+      "title": "Chuẩn bị nền tảng",
+      "estimatedTime": "Thường khoảng 1–2 tuần",
+      "goal": "Có đủ hồ sơ và hiểu biết để bắt đầu ứng tuyển đúng vị trí.",
+      "tasks": [
+        {
+          "key": "dieu-duong-review-jd",
+          "title": "Phân tích 10–15 JD nghề Điều dưỡng",
+          "description": "Ghi lại yêu cầu lặp lại về chuyên môn, tuân thủ và giao tiếp với người bệnh, công cụ, kinh nghiệm và cấp độ tuyển dụng.",
+          "required": true,
+          "weaknessKeys": [
+            "skill",
+            "market"
+          ],
+          "resourceUrl": "/nghe-nghiep/dieu-duong",
+          "resourceLabel": "Xem hồ sơ nghề"
+        },
+        {
+          "key": "dieu-duong-rewrite-cv",
+          "title": "Viết lại CV theo nghề mục tiêu",
+          "description": "Ưu tiên trải nghiệm liên quan, kết quả có thể chứng minh và từ khóa xuất hiện trong JD.",
+          "required": true,
+          "weaknessKeys": [
+            "cv"
+          ]
+        },
+        {
+          "key": "dieu-duong-prepare-evidence",
+          "title": "Chuẩn bị bằng chứng năng lực",
+          "description": "Tạo hoặc tập hợp hồ sơ thực hành, chứng chỉ và kinh nghiệm lâm sàng phù hợp; không chỉ liệt kê kỹ năng trên CV.",
+          "required": true,
+          "weaknessKeys": [
+            "experience",
+            "skill"
+          ]
+        },
+        {
+          "key": "dieu-duong-target-level",
+          "title": "Kiểm tra cấp độ vị trí mục tiêu",
+          "description": "So sánh yêu cầu của vị trí với kinh nghiệm hiện tại để tránh ứng tuyển quá thấp hoặc quá cao.",
+          "required": true
+        }
+      ],
+      "completionCriteria": [
+        "Đã phân tích ít nhất 10 JD phù hợp",
+        "CV đã được điều chỉnh theo nghề mục tiêu",
+        "Có ít nhất hai bằng chứng hoặc ví dụ năng lực",
+        "Đã xác định cấp độ vị trí phù hợp"
+      ]
+    },
+    {
+      "key": "strengthen",
+      "order": 2,
+      "title": "Hoàn thiện hồ sơ và năng lực",
+      "estimatedTime": "Thường khoảng 2–4 tuần",
+      "goal": "Tăng khả năng được nhà tuyển dụng mời phỏng vấn.",
+      "tasks": [
+        {
+          "key": "dieu-duong-close-skill-gap",
+          "title": "Xử lý một khoảng trống kỹ năng quan trọng",
+          "description": "Chọn một yêu cầu xuất hiện nhiều trong JD về chuyên môn, tuân thủ và giao tiếp với người bệnh và hoàn thành một bài thực hành có đầu ra.",
+          "required": true,
+          "weaknessKeys": [
+            "skill"
+          ]
+        },
+        {
+          "key": "dieu-duong-review-cv",
+          "title": "Nhờ người có kinh nghiệm review CV",
+          "description": "Yêu cầu phản hồi cụ thể về mức phù hợp, bằng chứng năng lực và độ rõ ràng.",
+          "required": true,
+          "weaknessKeys": [
+            "cv"
+          ]
+        },
+        {
+          "key": "dieu-duong-company-list",
+          "title": "Lập danh sách 15–20 công ty mục tiêu",
+          "description": "Chia thành nhóm ưu tiên cao, phù hợp và dự phòng; ghi rõ lý do chọn.",
+          "required": true,
+          "weaknessKeys": [
+            "market"
+          ]
+        },
+        {
+          "key": "dieu-duong-profile",
+          "title": "Hoàn thiện hồ sơ nghề nghiệp trực tuyến",
+          "description": "Cập nhật LinkedIn hoặc nền tảng nghề nghiệp phù hợp, thống nhất với nội dung CV.",
+          "required": false
+        }
+      ],
+      "completionCriteria": [
+        "Đã hoàn thành ít nhất một bài thực hành hoặc sản phẩm bổ sung",
+        "CV đã được review và chỉnh sửa",
+        "Có danh sách công ty mục tiêu",
+        "Hồ sơ trực tuyến thống nhất với CV"
+      ]
+    },
+    {
+      "key": "apply",
+      "order": 3,
+      "title": "Ứng tuyển và phỏng vấn",
+      "estimatedTime": "Tiếp tục cho đến khi nhận được offer phù hợp",
+      "goal": "Tăng tỷ lệ phản hồi, cải thiện qua dữ liệu thực tế và tiến tới offer phù hợp.",
+      "tasks": [
+        {
+          "key": "dieu-duong-targeted-apply",
+          "title": "Ứng tuyển có chọn lọc",
+          "description": "Ưu tiên vị trí phù hợp với cấp độ và điều chỉnh phần giới thiệu CV theo từng nhóm JD.",
+          "required": true,
+          "weaknessKeys": [
+            "market"
+          ]
+        },
+        {
+          "key": "dieu-duong-interview-cases",
+          "title": "Luyện câu trả lời dựa trên tình huống thật",
+          "description": "Chuẩn bị ít nhất 8 câu hỏi và trả lời theo cấu trúc bối cảnh, hành động, kết quả.",
+          "required": true,
+          "weaknessKeys": [
+            "interview"
+          ]
+        },
+        {
+          "key": "dieu-duong-track",
+          "title": "Theo dõi hồ sơ và phản hồi",
+          "description": "Ghi ngày nộp, phiên bản CV, trạng thái, phản hồi và hành động tiếp theo.",
+          "required": true
+        },
+        {
+          "key": "dieu-duong-weekly-review",
+          "title": "Đánh giá chiến lược mỗi tuần",
+          "description": "Nếu tỷ lệ phản hồi thấp, điều chỉnh CV, cấp độ vị trí hoặc kênh ứng tuyển thay vì nộp hàng loạt.",
+          "required": true
+        }
+      ],
+      "completionCriteria": [
+        "Có bảng theo dõi hồ sơ ứng tuyển",
+        "Đã luyện ít nhất 8 câu hỏi phỏng vấn",
+        "Biết điều chỉnh chiến lược dựa trên tỷ lệ phản hồi",
+        "Không nộp hồ sơ hàng loạt vào vị trí không phù hợp"
+      ]
+    }
+  ],
+  "interviewFocus": [
+    "Mức độ hiểu công việc của nghề Điều dưỡng",
+    "Ví dụ giải quyết vấn đề thực tế",
+    "Cách học kỹ năng mới và tiếp nhận phản hồi",
+    "Lý do chọn vị trí và doanh nghiệp",
+    "Khả năng phối hợp và chịu trách nhiệm với kết quả"
+  ],
+  "applicationChannels": [
+    "LinkedIn",
+    "TopCV",
+    "VietnamWorks",
+    "Website tuyển dụng của doanh nghiệp",
+    "Cộng đồng chuyên môn và mạng lưới cá nhân"
+  ],
+  "commonMistakes": [
+    "CV mô tả nhiệm vụ nhưng không cho thấy kết quả hoặc bằng chứng",
+    "Ứng tuyển sai cấp độ so với kinh nghiệm hiện tại",
+    "Không nghiên cứu JD và doanh nghiệp trước khi nộp",
+    "Trả lời phỏng vấn chung chung, không có tình huống thật",
+    "Nộp quá nhiều hồ sơ nhưng không theo dõi và cải thiện"
+  ],
+  "staticSeo": {
+    "status": "review",
+    "summary": "Để ứng tuyển nghề Điều dưỡng, ứng viên cần chuẩn bị hồ sơ thể hiện rõ chuyên môn, tuân thủ, an toàn, đạo đức nghề nghiệp và giao tiếp với người bệnh. Nhà tuyển dụng thường ưu tiên những người có thể mô tả công việc thực tế, đưa ra ví dụ cụ thể và giải thích vai trò cá nhân trong kết quả đạt được.",
+    "hiringFocus": "Ở nghề Điều dưỡng, nhà tuyển dụng thường xem xét chuyên môn, tuân thủ, an toàn, đạo đức nghề nghiệp và giao tiếp với người bệnh. CV nên ưu tiên bằng chứng, chỉ số hoặc đầu ra có thể kiểm chứng thay vì chỉ liệt kê nhiệm vụ.",
+    "mainChallenge": "Thách thức phổ biến khi xin việc Điều dưỡng là đáp ứng đầy đủ điều kiện hành nghề và chứng minh kinh nghiệm thực hành phù hợp. Ứng viên nên chuẩn bị hồ sơ thực hành, chứng chỉ, kinh nghiệm lâm sàng hoặc tình huống chăm sóc để giảm khoảng cách giữa kiến thức và yêu cầu công việc.",
+    "preparationAdvice": "Trước khi nộp hồ sơ, hãy đọc 10–15 JD Điều dưỡng, ghi lại các yêu cầu lặp lại, điều chỉnh CV theo đúng cấp độ và chuẩn bị ít nhất hai ví dụ năng lực liên quan.",
+    "faq": [
+      {
+        "question": "Xin việc Điều dưỡng cần chuẩn bị gì?",
+        "answer": "Bạn nên chuẩn bị CV theo đúng cấp độ, nghiên cứu JD, xác định kỹ năng cốt lõi và tập hợp hồ sơ thực hành, chứng chỉ, kinh nghiệm lâm sàng hoặc tình huống chăm sóc. Ngoài ra, hãy luyện cách trình bày tình huống thực tế và lý do bạn phù hợp với nghề Điều dưỡng."
+      },
+      {
+        "question": "CV Điều dưỡng nên nhấn mạnh nội dung nào?",
+        "answer": "CV nên nhấn mạnh chuyên môn, tuân thủ, an toàn, đạo đức nghề nghiệp và giao tiếp với người bệnh, các công cụ đã sử dụng, phạm vi trách nhiệm và kết quả cụ thể. Tránh chỉ mô tả nhiệm vụ chung mà không cho thấy mức độ đóng góp."
+      },
+      {
+        "question": "Phỏng vấn Điều dưỡng thường tập trung vào điều gì?",
+        "answer": "Phỏng vấn thường tập trung vào mức độ hiểu công việc, tình huống giải quyết vấn đề, khả năng phối hợp và cách bạn tạo ra kết quả. Hãy chuẩn bị câu trả lời bằng ví dụ thật."
+      },
+      {
+        "question": "Chưa có kinh nghiệm Điều dưỡng thì nên bắt đầu từ đâu?",
+        "answer": "Hãy bắt đầu bằng một dự án nhỏ, bài thực hành, vị trí thực tập hoặc công việc liên quan. Mục tiêu là tạo ra hồ sơ thực hành, chứng chỉ, kinh nghiệm lâm sàng hoặc tình huống chăm sóc để chứng minh bạn đã hiểu và thực hành các yêu cầu cơ bản."
+      },
+      {
+        "question": "Nghề Điều dưỡng có cần portfolio không?",
+        "answer": "Mức độ cần portfolio phụ thuộc đặc thù vị trí. Với nghề Điều dưỡng, hãy ưu tiên bằng chứng phù hợp như dự án, sản phẩm, tình huống công việc hoặc kết quả có thể kiểm chứng."
+      },
+      {
+        "question": "Ứng tuyển Điều dưỡng khi chuyển nghề cần lưu ý gì?",
+        "answer": "Người chuyển nghề nên chỉ ra kỹ năng có thể chuyển đổi, chọn cấp độ thực tế và tạo ít nhất một dự án hoặc trải nghiệm liên quan để giảm rủi ro trong mắt nhà tuyển dụng."
+      }
+    ]
+  },
+  "seoEngine": {
+    "quickAnswer": "Để xin việc Điều dưỡng, hãy ưu tiên hiểu rõ yêu cầu trong JD, chọn đúng cấp độ, điều chỉnh CV theo bằng chứng thực tế và luyện các tình huống phỏng vấn đặc thù. Bạn không cần hoàn hảo trước khi ứng tuyển, nhưng cần chứng minh được năng lực cốt lõi và cách mình tạo kết quả.",
+    "quickFacts": [
+      {
+        "key": "portfolio",
+        "label": "Portfolio",
+        "value": "Nên có",
+        "rating": 3,
+        "tone": "brand"
+      },
+      {
+        "key": "experience",
+        "label": "Kinh nghiệm thực tế",
+        "value": "Rất quan trọng",
+        "rating": 5,
+        "tone": "success"
+      },
+      {
+        "key": "certificate",
+        "label": "Chứng chỉ",
+        "value": "Nên có",
+        "rating": 3,
+        "tone": "warning"
+      },
+      {
+        "key": "networking",
+        "label": "Networking",
+        "value": "Nên có",
+        "rating": 3,
+        "tone": "purple"
+      },
+      {
+        "key": "english",
+        "label": "Tiếng Anh",
+        "value": "Có lợi thế",
+        "rating": 3,
+        "tone": "info"
+      },
+      {
+        "key": "competition",
+        "label": "Mức cạnh tranh",
+        "value": "Trung bình",
+        "rating": 3,
+        "tone": "neutral"
+      }
+    ],
+    "fitSignals": [
+      "Quan tâm đến công việc thực tế của nghề",
+      "Có tinh thần học hỏi",
+      "Sẵn sàng tạo bằng chứng năng lực",
+      "Có trách nhiệm với kết quả"
+    ],
+    "avoidSignals": [
+      "Chỉ quan tâm chức danh nhưng chưa hiểu công việc",
+      "Không muốn cập nhật kỹ năng",
+      "Ngại nhận phản hồi"
+    ],
+    "keySkills": [
+      "Chuyên môn cốt lõi",
+      "Giải quyết vấn đề",
+      "Giao tiếp",
+      "Quản lý công việc"
+    ],
+    "competitionLevel": "medium",
+    "aiPriority": "medium",
+    "expectedResults": {
+      "foundation": "Bạn có CV, bằng chứng và hiểu rõ cấp độ Điều dưỡng phù hợp để bắt đầu ứng tuyển.",
+      "strengthen": "Hồ sơ Điều dưỡng đã rõ hơn, có sản phẩm hoặc ví dụ thực tế và danh sách công ty mục tiêu.",
+      "apply": "Bạn có hệ thống ứng tuyển, biết cải thiện từ phản hồi và sẵn sàng tiến tới offer phù hợp."
+    },
+    "sourceNotes": [
+      "Dữ liệu Job Plan riêng theo nghề của CareerInsight.vn",
+      "Cấu trúc yêu cầu thường gặp trong mô tả công việc",
+      "Dữ liệu nghề nghiệp và lộ trình năng lực trên CareerInsight.vn"
+    ],
+    "reviewedAt": "2026-07-14"
+  }
+}

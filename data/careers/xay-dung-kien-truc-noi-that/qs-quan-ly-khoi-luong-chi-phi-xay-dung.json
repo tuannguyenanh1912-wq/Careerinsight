@@ -1,0 +1,733 @@
+{
+  "context": {
+    "field": "Xây dựng – Kiến trúc – Nội thất",
+    "fieldUrl": "/linh-vuc/xay-dung-kien-truc-noi-that",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "QS – Quản lý khối lượng & chi phí xây dựng",
+  "lead": "QS – Quản lý khối lượng & chi phí xây dựng phù hợp với người cẩn thận, giỏi đọc bản vẽ, thích số liệu, chi phí, hợp đồng và muốn phát triển trong ngành xây dựng nhưng không nhất thiết phải bám công trường liên tục. Đây là nghề giữ vai trò quan trọng trong kiểm soát ngân sách, khối lượng, dự toán, thanh quyết toán, đấu thầu và hiệu quả thương mại của dự án. Để đi xa, QS cần vượt khỏi việc bóc khối lượng đơn thuần, phát triển năng lực hợp đồng, chi phí, đàm phán, quản lý thay đổi và tư duy thương mại dự án.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích số liệu",
+        "ci-good"
+      ],
+      [
+        "Đọc bản vẽ tốt",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Áp lực deadline hồ sơ",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ghét chi tiết",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic số liệu",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy thương mại",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Đọc bản vẽ nhanh, hiểu kỹ thuật thi công và phát hiện sai lệch khối lượng.",
+      "Cẩn thận với số liệu, đơn giá, điều khoản hợp đồng và hồ sơ thanh quyết toán.",
+      "Biết phối hợp với thi công, thiết kế, mua hàng, kế toán, chủ đầu tư và nhà thầu phụ.",
+      "Có tư duy thương mại, biết nhìn chi phí, rủi ro, phát sinh và lợi nhuận dự án."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "QS – Quản lý khối lượng & chi phí xây dựng"
+    ],
+    [
+      "Tên quốc tế",
+      "Quantity Surveyor / Cost Engineer"
+    ],
+    [
+      "Lĩnh vực",
+      "Xây dựng – kiến trúc – nội thất"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, số liệu, chi phí, hợp đồng"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–42"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng dự án, công trường, phòng đấu thầu, phòng thương mại"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Thi công, thiết kế, procurement, kế toán dự án, nhà thầu phụ, nhà cung cấp, chủ đầu tư, tư vấn giám sát, pháp chế hợp đồng"
+    ]
+  ],
+  "path": [
+    {
+      "key": "qs",
+      "title": "QS",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề QS, thường phụ trách bóc tách khối lượng, kiểm tra bản vẽ, nhập đơn giá, hỗ trợ hồ sơ thanh toán hoặc hồ sơ thầu.",
+      "insight": "Đây là giai đoạn xây nền. Người mới không nên chỉ học bóc khối lượng máy móc mà cần hiểu bản vẽ, trình tự thi công, định mức, đơn giá và cách số liệu ảnh hưởng đến chi phí dự án.",
+      "tasks": [
+        "Bóc tách khối lượng từ bản vẽ",
+        "Kiểm tra sai lệch giữa bản vẽ và khối lượng",
+        "Hỗ trợ lập dự toán hoặc hồ sơ thanh toán",
+        "Cập nhật bảng khối lượng, đơn giá và hồ sơ liên quan"
+      ],
+      "skills": [
+        "Đọc bản vẽ",
+        "Excel",
+        "AutoCAD",
+        "Bóc tách khối lượng"
+      ],
+      "next": [
+        "Nắm chắc cách đọc bản vẽ kiến trúc, kết cấu, MEP hoặc nội thất",
+        "Hiểu trình tự thi công cơ bản",
+        "Biết lập bảng khối lượng rõ ràng và kiểm soát lỗi số liệu",
+        "Làm quen với đơn giá, định mức, dự toán và hồ sơ thanh toán"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Đọc hiểu bản vẽ, BOQ, chỉ dẫn kỹ thuật, email và thuật ngữ hợp đồng cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Excel tốt, AutoCAD, Revit/Navisworks là lợi thế, biết chuẩn hóa bảng khối lượng và hồ sơ.",
+        "discipline": "Yêu cầu cao về tính chính xác, lưu vết số liệu, deadline và quy trình phê duyệt."
+      }
+    },
+    {
+      "key": "senior-qs",
+      "title": "QS cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách các gói thầu hoặc hạng mục phức tạp hơn, có khả năng kiểm soát khối lượng, chi phí, hồ sơ thanh toán, phát sinh và làm việc trực tiếp với các bên liên quan.",
+      "insight": "Đây là bước chuyển từ người bóc khối lượng sang người kiểm soát chi phí. QS cấp cao cần hiểu rủi ro hợp đồng, phát sinh, thay đổi thiết kế và tác động đến ngân sách dự án.",
+      "tasks": [
+        "Kiểm tra khối lượng và đơn giá các hạng mục",
+        "Lập và kiểm soát hồ sơ thanh toán",
+        "Theo dõi phát sinh, variation order và claim",
+        "Làm việc với thi công, nhà thầu phụ và chủ đầu tư"
+      ],
+      "skills": [
+        "Dự toán xây dựng",
+        "Kiểm soát chi phí",
+        "Hồ sơ thanh quyết toán",
+        "Giao tiếp và giải trình số liệu"
+      ],
+      "next": [
+        "Hiểu sâu hợp đồng xây dựng và điều khoản thanh toán",
+        "Biết phân tích chênh lệch ngân sách và chi phí thực tế",
+        "Có khả năng rà soát hồ sơ thầu hoặc hồ sơ phát sinh",
+        "Rèn kỹ năng hướng dẫn QS junior và phối hợp đa bộ phận"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần đọc hiểu hợp đồng, BOQ, chỉ dẫn kỹ thuật và có thể trao đổi công việc bằng tiếng Anh.",
+        "skills": "Quản lý chi phí, quản lý hợp đồng, Excel nâng cao, bóc khối lượng BIM là lợi thế.",
+        "discipline": "Yêu cầu minh bạch số liệu, chứng từ đầy đủ, giải trình logic và tuân thủ quy trình thương mại."
+      }
+    },
+    {
+      "key": "qs-team-leader",
+      "title": "Trưởng nhóm QS",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm QS, phân công bóc tách, kiểm tra hồ sơ khối lượng, chi phí, thanh toán, phát sinh và phối hợp với các bộ phận dự án.",
+      "insight": "Trưởng nhóm QS cần chuyển từ làm tốt phần việc cá nhân sang kiểm soát chất lượng số liệu của cả nhóm. Đây là bước quan trọng để tiến vào vai trò quản lý thương mại dự án.",
+      "tasks": [
+        "Phân công và kiểm tra công việc của nhóm QS",
+        "Rà soát BOQ, dự toán, hồ sơ thanh toán và phát sinh",
+        "Phối hợp với thi công, procurement, kế toán và hợp đồng",
+        "Báo cáo chi phí, rủi ro và tình trạng thương mại dự án"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Kiểm soát chi phí dự án",
+        "Rà soát hợp đồng",
+        "Báo cáo thương mại"
+      ],
+      "next": [
+        "Có năng lực quản lý nhiều gói thầu cùng lúc",
+        "Hiểu chiến lược mua hàng, hợp đồng và dòng tiền dự án",
+        "Biết xây dựng quy trình kiểm soát khối lượng và thanh toán",
+        "Rèn kỹ năng đàm phán và xử lý tranh chấp thương mại"
+      ],
+      "fdi": {
+        "salary": "50–80 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, viết báo cáo, giải trình số liệu và trao đổi với các bên quốc tế.",
+        "skills": "báo cáo thương mại, kế hoạch chi phí, quản lý hợp đồng, quản lý claim, BIM/ERP là lợi thế.",
+        "discipline": "Áp lực cao về deadline, độ chính xác, trách nhiệm số liệu và kiểm soát rủi ro hợp đồng."
+      }
+    },
+    {
+      "key": "project-commercial-manager",
+      "title": "Quản lý thương mại dự án",
+      "income": "45–90 triệu/tháng",
+      "desc": "Vai trò quản lý cấp dự án, chịu trách nhiệm về chi phí, hợp đồng, thanh toán, phát sinh, claim, procurement interface và hiệu quả thương mại của dự án.",
+      "insight": "Ở cấp này, QS không chỉ làm khối lượng mà phải nhìn toàn bộ lợi nhuận dự án. Người làm tốt cần hiểu kỹ thuật, hợp đồng, tài chính, dòng tiền và chiến lược thương mại.",
+      "tasks": [
+        "Quản lý ngân sách và chi phí dự án",
+        "Kiểm soát hợp đồng, phát sinh, claim và thanh quyết toán",
+        "Làm việc với chủ đầu tư, tư vấn, nhà thầu phụ và ban dự án",
+        "Báo cáo tình trạng thương mại, dòng tiền và rủi ro chi phí"
+      ],
+      "skills": [
+        "Quản lý thương mại",
+        "Quản lý hợp đồng",
+        "Quản lý chi phí",
+        "Đàm phán và quản trị rủi ro"
+      ],
+      "next": [
+        "Nắm vững chiến lược thương mại dự án",
+        "Biết quản lý claim, dispute và thay đổi hợp đồng",
+        "Có khả năng làm việc với lãnh đạo, pháp chế và tài chính",
+        "Phát triển năng lực quản lý phòng ban hoặc đấu thầu cấp công ty"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với chủ đầu tư, tư vấn quốc tế, nhà thầu nước ngoài và báo cáo cấp vùng.",
+        "skills": "FIDIC, chiến lược hợp đồng, quản lý claim, dự báo chi phí, quản lý rủi ro, lãnh đạo.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm lớn về lợi nhuận, rủi ro hợp đồng và hiệu quả tài chính dự án."
+      }
+    },
+    {
+      "key": "tendering-manager",
+      "title": "Trưởng phòng đấu thầu",
+      "income": "60–150+ triệu/tháng",
+      "desc": "Cấp quản lý phòng ban, chịu trách nhiệm chiến lược đấu thầu, hồ sơ thầu, giá dự thầu, phân tích cạnh tranh, điều phối kỹ thuật – thương mại và tỷ lệ thắng thầu.",
+      "insight": "Trưởng phòng đấu thầu cần kết hợp năng lực QS, dự toán, thị trường, kỹ thuật, hợp đồng và chiến lược kinh doanh. Đây là vị trí có ảnh hưởng trực tiếp đến doanh thu và biên lợi nhuận của doanh nghiệp xây dựng.",
+      "tasks": [
+        "Xây dựng chiến lược đấu thầu",
+        "Quản lý hồ sơ thầu kỹ thuật và tài chính",
+        "Phân tích giá, đối thủ, rủi ro và biên lợi nhuận",
+        "Điều phối QS, kỹ thuật, procurement, pháp chế và ban lãnh đạo"
+      ],
+      "skills": [
+        "Chiến lược đấu thầu",
+        "Dự toán và pricing",
+        "Quản lý phòng ban",
+        "Đàm phán thương mại cấp cao"
+      ],
+      "next": [
+        "Giám đốc thương mại",
+        "Giám đốc phát triển kinh doanh xây dựng",
+        "Giám đốc khối đấu thầu",
+        "Tư vấn đấu thầu hoặc quản lý chi phí cấp cao"
+      ],
+      "fdi": {
+        "salary": "120–250+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp để xử lý hồ sơ thầu quốc tế, hợp đồng, đàm phán và trình bày với lãnh đạo hoặc khách hàng nước ngoài.",
+        "skills": "Chiến lược đấu thầu, kế hoạch chi phí, quản lý đấu thầu, đánh giá rủi ro hợp đồng, đàm phán, lãnh đạo.",
+        "discipline": "Áp lực rất cao về deadline thầu, độ chính xác giá, rủi ro hợp đồng và trách nhiệm với doanh thu tương lai."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "qs-cong-truong",
+      "title": "QS công trường",
+      "short": "Theo dõi khối lượng thực tế, hồ sơ thanh toán, phát sinh và phối hợp trực tiếp tại công trường.",
+      "subtitle": "Phù hợp người muốn hiểu sâu thực tế thi công và dòng tiền dự án.",
+      "role": "Kiểm soát khối lượng, hồ sơ thanh toán, phát sinh và chứng từ thương mại tại công trường.",
+      "responsibilities": [
+        "Đảm bảo khối lượng thực tế được ghi nhận đúng và đủ.",
+        "Hỗ trợ thanh toán với chủ đầu tư và nhà thầu phụ.",
+        "Phối hợp với kỹ sư hiện trường, QAQC, HSE và chỉ huy công trường."
+      ],
+      "tasks": [
+        "Đo bóc khối lượng thực tế tại công trường.",
+        "Kiểm tra biên bản nghiệm thu và hồ sơ thanh toán.",
+        "Theo dõi phát sinh, thay đổi thiết kế và claim.",
+        "Cập nhật bảng khối lượng, chi phí và hồ sơ thanh quyết toán."
+      ],
+      "skills": [
+        "Đọc bản vẽ",
+        "Đo bóc khối lượng",
+        "Hồ sơ nghiệm thu",
+        "Giao tiếp hiện trường"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng xây dựng, kinh tế xây dựng, quản lý xây dựng hoặc ngành kỹ thuật liên quan.",
+        "Có kinh nghiệm công trường là lợi thế lớn."
+      ],
+      "day": [
+        "Sáng kiểm tra hồ sơ, khối lượng và các hạng mục thi công trong ngày.",
+        "Trong ngày phối hợp với hiện trường để xác nhận khối lượng, nghiệm thu và phát sinh.",
+        "Cuối ngày cập nhật số liệu, hồ sơ và báo cáo cho trưởng nhóm hoặc chỉ huy công trường."
+      ],
+      "next": "Muốn phát triển cần học sâu hợp đồng, claim, thanh quyết toán và kiểm soát chi phí dự án."
+    },
+    {
+      "key": "qs-van-phong",
+      "title": "QS văn phòng",
+      "short": "Bóc tách khối lượng, lập BOQ, dự toán, hồ sơ thầu và kiểm soát chi phí từ văn phòng dự án hoặc công ty.",
+      "subtitle": "Phù hợp người cẩn thận, thích số liệu và làm việc với bản vẽ, dự toán, hợp đồng.",
+      "role": "Xử lý khối lượng, đơn giá, dự toán, hồ sơ thầu và báo cáo chi phí phục vụ dự án hoặc đấu thầu.",
+      "responsibilities": [
+        "Đảm bảo BOQ, dự toán và hồ sơ chi phí chính xác.",
+        "Hỗ trợ đấu thầu, mua hàng và quản lý ngân sách.",
+        "Rà soát sai lệch giữa bản vẽ, chỉ dẫn kỹ thuật và khối lượng."
+      ],
+      "tasks": [
+        "Bóc tách khối lượng từ bản vẽ.",
+        "Lập BOQ và bảng dự toán.",
+        "So sánh báo giá nhà thầu phụ hoặc nhà cung cấp.",
+        "Cập nhật ngân sách, chi phí và báo cáo thương mại."
+      ],
+      "skills": [
+        "Excel nâng cao",
+        "AutoCAD",
+        "Dự toán",
+        "Kiểm tra bản vẽ"
+      ],
+      "degree": [
+        "Đại học kinh tế xây dựng, xây dựng dân dụng, xây dựng công nghiệp, kiến trúc hoặc quản lý xây dựng.",
+        "Ưu tiên người có khả năng đọc nhiều bộ môn bản vẽ."
+      ],
+      "day": [
+        "Sáng rà soát bản vẽ, hồ sơ và danh sách công việc cần bóc tách.",
+        "Trong ngày lập bảng khối lượng, kiểm tra đơn giá và phối hợp với kỹ thuật hoặc đấu thầu.",
+        "Cuối ngày kiểm tra lỗi số liệu, cập nhật file và gửi báo cáo."
+      ],
+      "next": "Có thể phát triển lên QS cấp cao, kỹ sư dự toán, chuyên viên đấu thầu hoặc trưởng nhóm QS."
+    },
+    {
+      "key": "ky-su-du-toan",
+      "title": "Kỹ sư dự toán",
+      "short": "Lập dự toán, phân tích đơn giá, định mức, chi phí vật tư, nhân công, máy móc và tổng mức gói thầu.",
+      "subtitle": "Vai trò quan trọng trong kiểm soát ngân sách và giá dự thầu.",
+      "role": "Tính toán chi phí xây dựng, lập dự toán và hỗ trợ ra quyết định về giá, ngân sách, hiệu quả tài chính dự án.",
+      "responsibilities": [
+        "Đảm bảo dự toán phản ánh đúng phạm vi và yêu cầu kỹ thuật.",
+        "Phân tích đơn giá và cấu phần chi phí.",
+        "Hỗ trợ đấu thầu, thương thảo và kiểm soát ngân sách."
+      ],
+      "tasks": [
+        "Lập dự toán theo bản vẽ và hồ sơ kỹ thuật.",
+        "Phân tích đơn giá vật tư, nhân công, máy móc.",
+        "Cập nhật định mức, báo giá và biến động thị trường.",
+        "So sánh chi phí dự toán với ngân sách hoặc giá thầu."
+      ],
+      "skills": [
+        "Dự toán xây dựng",
+        "Định mức đơn giá",
+        "Excel",
+        "Phân tích chi phí"
+      ],
+      "degree": [
+        "Đại học kinh tế xây dựng, xây dựng, kỹ thuật công trình hoặc ngành liên quan.",
+        "Ưu tiên người biết phần mềm dự toán và có nền tảng kỹ thuật thi công."
+      ],
+      "day": [
+        "Sáng kiểm tra hồ sơ đầu vào, bản vẽ và phạm vi công việc.",
+        "Trong ngày bóc khối lượng, áp đơn giá, kiểm tra định mức và cập nhật báo giá.",
+        "Cuối ngày rà soát tổng chi phí, sai lệch và các giả định dự toán."
+      ],
+      "next": "Có thể phát triển thành QS cấp cao, chuyên viên đấu thầu, quản lý chi phí hoặc trưởng nhóm QS."
+    },
+    {
+      "key": "chuyen-vien-dau-thau",
+      "title": "Chuyên viên đấu thầu",
+      "short": "Chuẩn bị hồ sơ thầu, phối hợp kỹ thuật – tài chính, phân tích giá và hỗ trợ chiến lược dự thầu.",
+      "subtitle": "Phù hợp người hiểu chi phí, hồ sơ, deadline và có tư duy cạnh tranh thương mại.",
+      "role": "Tổ chức và hoàn thiện hồ sơ dự thầu, đảm bảo hồ sơ đúng yêu cầu, đúng hạn và có tính cạnh tranh.",
+      "responsibilities": [
+        "Đảm bảo hồ sơ thầu đầy đủ, hợp lệ và đúng yêu cầu mời thầu.",
+        "Phối hợp các bộ phận để hoàn thiện phần kỹ thuật và tài chính.",
+        "Hỗ trợ phân tích rủi ro, giá dự thầu và điều kiện hợp đồng."
+      ],
+      "tasks": [
+        "Đọc hồ sơ mời thầu và lập checklist yêu cầu.",
+        "Chuẩn bị hồ sơ năng lực, kỹ thuật và tài chính.",
+        "Phối hợp QS, kỹ thuật, procurement và pháp chế.",
+        "Theo dõi deadline, nộp thầu và làm rõ hồ sơ."
+      ],
+      "skills": [
+        "Đọc hồ sơ mời thầu",
+        "Quản lý deadline",
+        "Soạn hồ sơ",
+        "Phân tích thương mại"
+      ],
+      "degree": [
+        "Đại học xây dựng, kinh tế xây dựng, quản trị kinh doanh, luật hoặc ngành liên quan.",
+        "Ưu tiên người hiểu kỹ thuật xây dựng và có kinh nghiệm QS hoặc dự toán."
+      ],
+      "day": [
+        "Sáng rà soát yêu cầu hồ sơ mời thầu và trạng thái các đầu việc.",
+        "Trong ngày phối hợp thu thập tài liệu, cập nhật giá, xử lý làm rõ và hoàn thiện hồ sơ.",
+        "Giai đoạn sát hạn tập trung kiểm tra tính hợp lệ, đóng gói và nộp hồ sơ."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm đấu thầu, trưởng phòng đấu thầu hoặc quản lý thương mại."
+    },
+    {
+      "key": "chuyen-vien-hop-dong",
+      "title": "Chuyên viên hợp đồng",
+      "short": "Theo dõi điều khoản hợp đồng, thanh toán, phát sinh, claim, phụ lục và rủi ro thương mại.",
+      "subtitle": "Vai trò phù hợp với người cẩn thận, hiểu chi phí và thích xử lý điều khoản, chứng từ, rủi ro.",
+      "role": "Quản lý hồ sơ hợp đồng xây dựng, hỗ trợ đàm phán, theo dõi nghĩa vụ, thanh toán, phát sinh và tranh chấp thương mại.",
+      "responsibilities": [
+        "Đảm bảo hợp đồng, phụ lục và hồ sơ liên quan được theo dõi đầy đủ.",
+        "Cảnh báo rủi ro điều khoản, thanh toán, tiến độ và phát sinh.",
+        "Phối hợp với QS, pháp chế, kế toán, procurement và ban dự án."
+      ],
+      "tasks": [
+        "Rà soát điều khoản hợp đồng và phụ lục.",
+        "Theo dõi nghĩa vụ thanh toán, bảo lãnh, bảo hành và tiến độ.",
+        "Chuẩn bị hồ sơ phát sinh, claim hoặc tranh chấp.",
+        "Lưu trữ và cập nhật hồ sơ hợp đồng."
+      ],
+      "skills": [
+        "Hợp đồng xây dựng",
+        "Tư duy pháp lý cơ bản",
+        "Quản lý chứng từ",
+        "Đàm phán và giải trình"
+      ],
+      "degree": [
+        "Đại học xây dựng, kinh tế xây dựng, luật, quản lý dự án hoặc ngành liên quan.",
+        "Ưu tiên người có nền tảng QS, đấu thầu hoặc pháp chế hợp đồng."
+      ],
+      "day": [
+        "Sáng kiểm tra trạng thái hợp đồng, thanh toán, phụ lục và các mốc nghĩa vụ.",
+        "Trong ngày làm việc với QS, kế toán, pháp chế và các bên liên quan để xử lý hồ sơ.",
+        "Cuối ngày cập nhật rủi ro, việc tồn và tài liệu cần bổ sung."
+      ],
+      "next": "Có thể phát triển lên quản lý hợp đồng, quản lý thương mại dự án hoặc trưởng nhóm QS."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Đọc bản vẽ",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Bóc tách khối lượng",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Excel",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Dự toán & đơn giá",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Hợp đồng xây dựng",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "AutoCAD",
+          "url": ""
+        },
+        {
+          "text": "Revit",
+          "url": ""
+        },
+        {
+          "text": "Navisworks",
+          "url": ""
+        },
+        {
+          "text": "CostX",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm dự toán G8 / Delta / F1",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ định giá xây dựng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ đấu thầu",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý dự án xây dựng",
+          "url": ""
+        },
+        {
+          "text": "RICS",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh hợp đồng xây dựng",
+          "url": ""
+        },
+        {
+          "text": "BIM Quantity Takeoff",
+          "url": ""
+        },
+        {
+          "text": "FIDIC",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Bóc tách khối lượng cơ bản",
+      "Trung bình – cao",
+      "BIM, AI và phần mềm bóc khối lượng có thể hỗ trợ đo bóc nhanh hơn, đặc biệt khi mô hình và bản vẽ được chuẩn hóa."
+    ],
+    [
+      "Lập bảng dự toán mẫu",
+      "Trung bình",
+      "AI có thể hỗ trợ tạo bảng, kiểm tra công thức và gợi ý cấu trúc dự toán, nhưng vẫn cần người kiểm tra đơn giá, định mức và phạm vi."
+    ],
+    [
+      "Kiểm tra lỗi hồ sơ và số liệu",
+      "Trung bình",
+      "AI và phần mềm có thể phát hiện sai lệch, thiếu dữ liệu hoặc bất thường, nhưng không thay thế được kinh nghiệm thương mại và kỹ thuật."
+    ],
+    [
+      "Đàm phán hợp đồng, claim và quản lý rủi ro",
+      "Thấp",
+      "Các quyết định liên quan đến hợp đồng, phát sinh, tranh chấp và chiến lược thương mại vẫn cần con người chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học BIM, Revit, Navisworks, CostX và các công cụ bóc tách khối lượng số thay vì chỉ làm thủ công trên bản vẽ 2D.",
+      "Nâng cấp từ bóc khối lượng sang kiểm soát chi phí, hợp đồng, phát sinh và claim.",
+      "Hiểu kỹ thuật thi công để kiểm tra tính hợp lý của khối lượng và đơn giá.",
+      "Rèn kỹ năng phân tích dữ liệu chi phí, báo cáo thương mại và dự báo ngân sách.",
+      "Phát triển tiếng Anh chuyên ngành xây dựng, hợp đồng và đấu thầu để vào dự án FDI hoặc nhà thầu quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "QS thủ công sẽ giảm lợi thế",
+      "Các phần việc đo bóc lặp lại, kiểm tra bảng tính đơn giản và tạo báo cáo mẫu sẽ ngày càng được hỗ trợ bởi BIM, phần mềm và AI."
+    ],
+    [
+      "QS hiểu hợp đồng và chi phí sẽ tăng giá trị",
+      "Doanh nghiệp vẫn cần người kiểm soát ngân sách, rủi ro thương mại, phát sinh, claim và thanh quyết toán."
+    ],
+    [
+      "BIM và dữ liệu chi phí trở thành lợi thế cạnh tranh",
+      "Người biết kết hợp kỹ thuật, phần mềm, dữ liệu và tư duy thương mại sẽ có cơ hội thu nhập tốt hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Thi công hiện trường",
+      "url": "/nghe-nghiep/thi-cong-hien-truong",
+      "desc": "Phù hợp người muốn hiểu sâu thực tế công trường, tiến độ, tổ đội và kỹ thuật thi công."
+    },
+    {
+      "title": "Procurement (Mua sắm)",
+      "url": "/nghe-nghiep/procurement",
+      "desc": "Gần với QS ở phần báo giá, nhà cung cấp, hợp đồng mua hàng và kiểm soát chi phí đầu vào."
+    },
+    {
+      "title": "Thẩm định giá",
+      "url": "/nghe-nghiep/tham-dinh-gia",
+      "desc": "Phù hợp người mạnh về phân tích giá trị tài sản, chi phí, thị trường và hồ sơ định giá."
+    },
+    {
+      "title": "Đầu tư & phát triển dự án bất động sản",
+      "url": "/nghe-nghiep/dau-tu-phat-trien-du-an-bat-dong-san",
+      "desc": "Hướng chuyển tốt cho người muốn mở rộng từ chi phí xây dựng sang hiệu quả đầu tư, ngân sách và phát triển dự án."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhiều dự án dân dụng, cao tầng, hạ tầng, khu đô thị, nội thất, nhà xưởng và bất động sản cần QS, dự toán, đấu thầu."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều tổng thầu, chủ đầu tư, công ty tư vấn, dự án dân dụng, hạ tầng và cơ quan quản lý."
+    ],
+    [
+      "Bình Dương mới",
+      "Cao",
+      "Nhu cầu lớn từ nhà xưởng, khu công nghiệp, logistics, FDI và dự án công nghiệp."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về công nghiệp, hạ tầng, logistics, sân bay, khu đô thị và chuỗi cung ứng."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có nhu cầu ở mảng dân dụng, khách sạn, du lịch, nội thất, hạ tầng và dự án đô thị."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao vào giai đoạn nộp thầu, thanh toán, quyết toán, claim hoặc thay đổi thiết kế.",
+        "Sai sót nhỏ trong khối lượng, đơn giá hoặc điều khoản có thể gây thiệt hại lớn cho dự án.",
+        "Công việc đòi hỏi tập trung cao, kiểm tra chéo nhiều lần và chịu deadline từ nhiều bên."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "QS văn phòng thường cân bằng hơn kỹ sư hiện trường, nhưng mùa thầu hoặc quyết toán có thể làm thêm giờ nhiều.",
+        "QS công trường có thể phải đi dự án xa, phụ thuộc tiến độ và lịch nghiệm thu.",
+        "Khi lên vai trò quản lý thương mại hoặc trưởng phòng đấu thầu, áp lực trách nhiệm tăng nhưng thu nhập và quyền chủ động cũng cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau cổ, đau lưng và căng thẳng tinh thần.",
+        "Giai đoạn sát hạn thầu hoặc quyết toán có thể gây thiếu ngủ và áp lực kéo dài.",
+        "QS công trường còn chịu thêm yếu tố di chuyển, thời tiết và môi trường dự án."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "QS giỏi không chỉ bóc khối lượng nhanh mà phải biết bảo vệ số liệu và lập luận thương mại.",
+        "Người không hiểu thi công thực tế rất dễ bóc sai, thiếu hoặc không phát hiện rủi ro bản vẽ.",
+        "Muốn thu nhập cao cần học hợp đồng, claim, quản lý chi phí và tiếng Anh, không chỉ Excel và AutoCAD."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ biết bóc khối lượng nhưng không hiểu trình tự thi công.",
+    "Không kiểm tra chéo bản vẽ, chỉ dẫn kỹ thuật, BOQ và điều khoản hợp đồng.",
+    "Phụ thuộc quá nhiều vào file mẫu mà không hiểu logic chi phí.",
+    "Không lưu vết giả định, nguồn số liệu và thay đổi trong quá trình làm hồ sơ.",
+    "Không học BIM, phần mềm bóc tách, hợp đồng, đấu thầu và quản lý phát sinh."
+  ],
+  "faq": [
+    [
+      "Nghề QS có dễ xin việc không?",
+      "Có. QS là vị trí phổ biến trong nhà thầu, chủ đầu tư, tư vấn, công ty nội thất, hạ tầng và công nghiệp. Tuy nhiên, vị trí tốt thường yêu cầu đọc bản vẽ tốt, Excel tốt, hiểu dự toán, hợp đồng và có kinh nghiệm dự án."
+    ],
+    [
+      "QS khác kỹ sư hiện trường như thế nào?",
+      "Kỹ sư hiện trường tập trung tổ chức và giám sát thi công thực tế. QS tập trung vào khối lượng, chi phí, hồ sơ thanh toán, dự toán, hợp đồng và hiệu quả thương mại của dự án."
+    ],
+    [
+      "Người mới học QS nên bắt đầu từ đâu?",
+      "Nên bắt đầu từ đọc bản vẽ, bóc tách khối lượng, Excel, AutoCAD, dự toán cơ bản, định mức đơn giá và hồ sơ thanh toán. Nếu có cơ hội nên đi công trường để hiểu thực tế thi công."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm QS?",
+      "Thông thường cần khoảng 4–7 năm nếu có kinh nghiệm ở nhiều gói thầu, biết kiểm soát hồ sơ, hướng dẫn người khác và hiểu hợp đồng, thanh toán, phát sinh."
+    ],
+    [
+      "AI có làm nghề QS mất việc không?",
+      "AI và BIM sẽ thay thế hoặc hỗ trợ mạnh các phần việc lặp lại như bóc khối lượng cơ bản, kiểm tra bảng tính và tạo báo cáo mẫu. Nhưng QS hiểu kỹ thuật, hợp đồng, chi phí, claim và đàm phán vẫn rất khó bị thay thế."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Xây dựng Hà Nội",
+      "strength": "Mạnh về kinh tế xây dựng, quản lý xây dựng, xây dựng dân dụng và kỹ thuật công trình.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Giao thông Vận tải",
+      "strength": "Phù hợp người muốn theo QS, dự toán và chi phí trong công trình giao thông, hạ tầng và cầu đường.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kiến trúc TP.HCM",
+      "strength": "Có nền tảng tốt về kiến trúc, xây dựng, nội thất và quản lý dự án công trình.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Mạnh về kỹ thuật xây dựng, hạ tầng, quản lý kỹ thuật và tư duy hệ thống.",
+      "url": ""
+    }
+  ],
+  "conclusion": "QS – Quản lý khối lượng & chi phí xây dựng là nghề có tính ổn định cao, phù hợp với người cẩn thận, giỏi bản vẽ, số liệu và tư duy chi phí. Đây là con đường tốt để phát triển từ kỹ thuật xây dựng sang thương mại dự án, đấu thầu, hợp đồng và quản lý chi phí. Để đi xa, người làm QS cần vượt khỏi việc bóc khối lượng, nâng cấp lên BIM, dự toán, hợp đồng, claim, kiểm soát chi phí, tiếng Anh và tư duy thương mại dự án."
+}

@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "careerSlug": "barista",
+  "careerTitle": "Barista",
+  "fieldSlug": "khach-san-nha-hang-du-lich-hang-khong",
+  "status": "review",
+  "positioning": "Barista là vai trò thuộc lĩnh vực Khách sạn – Nhà hàng – Du lịch – Hàng không, tập trung vào dịch vụ, ngoại ngữ, vận hành. Nhà tuyển dụng ưu tiên ứng viên có thể chứng minh năng lực bằng ví dụ và kết quả thực tế.",
+  "employerExpectations": [
+    "Hiểu rõ nhiệm vụ cốt lõi của nghề Barista",
+    "Dịch vụ",
+    "Ngoại ngữ",
+    "Vận hành",
+    "Xử lý tình huống",
+    "Có bằng chứng năng lực phù hợp với cấp độ ứng tuyển"
+  ],
+  "fitSignals": [
+    "Quan tâm đến công việc thực tế của nghề Barista",
+    "Quan tâm đến dịch vụ",
+    "Sẵn sàng phát triển ngoại ngữ",
+    "Có trách nhiệm với chất lượng đầu ra",
+    "Chủ động học từ phản hồi thực tế"
+  ],
+  "avoidSignals": [
+    "Chỉ quan tâm chức danh Barista nhưng chưa hiểu công việc",
+    "Chỉ quan tâm chức danh nhưng chưa hiểu công việc",
+    "Không muốn cập nhật kỹ năng",
+    "Ngại nhận phản hồi hoặc chịu trách nhiệm"
+  ],
+  "keySkills": [
+    {
+      "key": "barista-skill-1",
+      "title": "Dịch vụ",
+      "summary": "Dịch vụ là năng lực quan trọng để thực hiện công việc Barista và cần được chứng minh bằng tình huống hoặc đầu ra thực tế.",
+      "examples": [
+        "Ví dụ thực tế về dịch vụ",
+        "Kết quả hoặc sản phẩm thể hiện dịch vụ"
+      ]
+    },
+    {
+      "key": "barista-skill-2",
+      "title": "Ngoại ngữ",
+      "summary": "Ngoại ngữ là năng lực quan trọng để thực hiện công việc Barista và cần được chứng minh bằng tình huống hoặc đầu ra thực tế.",
+      "examples": [
+        "Ví dụ thực tế về ngoại ngữ",
+        "Kết quả hoặc sản phẩm thể hiện ngoại ngữ"
+      ]
+    },
+    {
+      "key": "barista-skill-3",
+      "title": "Vận hành",
+      "summary": "Vận hành là năng lực quan trọng để thực hiện công việc Barista và cần được chứng minh bằng tình huống hoặc đầu ra thực tế.",
+      "examples": [
+        "Ví dụ thực tế về vận hành",
+        "Kết quả hoặc sản phẩm thể hiện vận hành"
+      ]
+    },
+    {
+      "key": "barista-skill-4",
+      "title": "Xử lý tình huống",
+      "summary": "Xử lý tình huống là năng lực quan trọng để thực hiện công việc Barista và cần được chứng minh bằng tình huống hoặc đầu ra thực tế.",
+      "examples": [
+        "Ví dụ thực tế về xử lý tình huống",
+        "Kết quả hoặc sản phẩm thể hiện xử lý tình huống"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "title": "Case thể hiện dịch vụ",
+      "whyItMatters": "Giúp nhà tuyển dụng đánh giá mức độ sẵn sàng thực tế cho nghề Barista.",
+      "strongExample": "Trình bày bối cảnh, vai trò cá nhân, cách thực hiện và kết quả liên quan đến case thể hiện dịch vụ.",
+      "weakExample": "Chỉ liệt kê kỹ năng hoặc nhiệm vụ mà không có bằng chứng."
+    },
+    {
+      "title": "Sản phẩm hoặc đầu ra liên quan đến ngoại ngữ",
+      "whyItMatters": "Giúp nhà tuyển dụng đánh giá mức độ sẵn sàng thực tế cho nghề Barista.",
+      "strongExample": "Trình bày bối cảnh, vai trò cá nhân, cách thực hiện và kết quả liên quan đến sản phẩm hoặc đầu ra liên quan đến ngoại ngữ.",
+      "weakExample": "Chỉ liệt kê kỹ năng hoặc nhiệm vụ mà không có bằng chứng."
+    },
+    {
+      "title": "Tình huống giải quyết vấn đề có kết quả",
+      "whyItMatters": "Giúp nhà tuyển dụng đánh giá mức độ sẵn sàng thực tế cho nghề Barista.",
+      "strongExample": "Trình bày bối cảnh, vai trò cá nhân, cách thực hiện và kết quả liên quan đến tình huống giải quyết vấn đề có kết quả.",
+      "weakExample": "Chỉ liệt kê kỹ năng hoặc nhiệm vụ mà không có bằng chứng."
+    }
+  ],
+  "interview": [
+    {
+      "question": "Hãy kể về một tình huống bạn giải quyết vấn đề thực tế.",
+      "employerIntent": "Kiểm tra chiều sâu chuyên môn và vai trò cá nhân.",
+      "preparationAdvice": "Chuẩn bị câu trả lời theo bối cảnh, hành động, kết quả và bài học; dùng ví dụ thật thay vì nhận xét chung."
+    },
+    {
+      "question": "Bạn học kỹ năng mới như thế nào?",
+      "employerIntent": "Đánh giá khả năng giải quyết vấn đề và ra quyết định.",
+      "preparationAdvice": "Chuẩn bị câu trả lời theo bối cảnh, hành động, kết quả và bài học; dùng ví dụ thật thay vì nhận xét chung."
+    },
+    {
+      "question": "Bạn từng nhận phản hồi khó và cải thiện ra sao?",
+      "employerIntent": "Kiểm tra khả năng giao tiếp và học từ trải nghiệm.",
+      "preparationAdvice": "Chuẩn bị câu trả lời theo bối cảnh, hành động, kết quả và bài học; dùng ví dụ thật thay vì nhận xét chung."
+    }
+  ],
+  "commonFailures": [
+    "CV Barista chỉ liệt kê nhiệm vụ mà không nêu kết quả",
+    "CV chỉ liệt kê nhiệm vụ mà không nêu kết quả",
+    "Ứng tuyển sai cấp độ so với kinh nghiệm",
+    "Không nghiên cứu JD và doanh nghiệp",
+    "Trả lời phỏng vấn chung chung, thiếu ví dụ",
+    "Ứng tuyển sai cấp độ so với kinh nghiệm hiện tại"
+  ],
+  "portfolioGuidance": {
+    "priority": "low",
+    "summary": "Với nghề Barista, portfolio hoặc bằng chứng năng lực nên tập trung vào quy trình, vai trò cá nhân và chất lượng đầu ra. mỗi sản phẩm nên làm rõ bối cảnh, vai trò, quy trình và kết quả liên quan đến dịch vụ, ngoại ngữ, vận hành và trải nghiệm khách hàng.",
+    "recommendedContents": [
+      "Bài thực hành hoặc dự án",
+      "Case study có bối cảnh và kết quả",
+      "Sản phẩm hoặc tài liệu minh họa",
+      "Case study có bài học",
+      "Bằng chứng vai trò cá nhân"
+    ]
+  },
+  "certificateGuidance": {
+    "priority": "medium",
+    "summary": "Đối với Barista, chứng chỉ chỉ có giá trị khi hỗ trợ đúng yêu cầu nghề và đi kèm khả năng áp dụng thực tế. chỉ nên ưu tiên chứng chỉ xuất hiện thường xuyên trong jd và có thể áp dụng vào công việc."
+  },
+  "englishGuidance": {
+    "priority": "high",
+    "summary": "Đối với Barista, tiếng anh giúp đọc tài liệu, sử dụng công cụ và mở rộng cơ hội ở doanh nghiệp có yếu tố quốc tế. nên luyện từ vựng và tình huống giao tiếp thực tế của lĩnh vực."
+  },
+  "networkingGuidance": {
+    "priority": "medium",
+    "summary": "Đối với Barista, networking nên được dùng để hiểu thị trường và tiếp cận cơ hội phù hợp, không thay thế năng lực thực tế. nên xây quan hệ bằng cách chia sẻ giá trị và tham gia cộng đồng chuyên môn."
+  },
+  "aiGuidance": {
+    "priority": "low",
+    "impact": "Trong nghề Barista, ai đang thay đổi cách thực hiện các nhiệm vụ lặp lại và nâng yêu cầu về tư duy, kiểm tra và ra quyết định.",
+    "preparation": [
+      "Học cách dùng AI để hỗ trợ nghiên cứu và chuẩn bị",
+      "Kiểm tra đầu ra thay vì phụ thuộc hoàn toàn",
+      "Phát triển năng lực khó tự động hóa",
+      "Ghi rõ phần nào do AI hỗ trợ và phần nào do bạn chịu trách nhiệm",
+      "Không đưa dữ liệu nhạy cảm vào công cụ công cộng"
+    ]
+  },
+  "careerSwitchGuidance": [
+    "Xác định kỹ năng hiện tại có thể chuyển sang nghề Barista",
+    "Chọn cấp độ Barista phù hợp với kinh nghiệm liên quan",
+    "Tạo ít nhất một bằng chứng hoặc dự án gần với công việc Barista",
+    "Chuẩn bị câu chuyện chuyển nghề nhất quán và thực tế"
+  ],
+  "first90DaysFocus": [
+    "Hiểu quy trình và tiêu chuẩn đầu ra của vị trí Barista",
+    "Nắm công cụ, dữ liệu và đầu mối phối hợp chính",
+    "Hoàn thành một đầu việc có kết quả rõ ràng",
+    "Xin phản hồi và điều chỉnh cách làm"
+  ],
+  "sourceNotes": [
+    "Field Knowledge Pack: Khách sạn – Nhà hàng – Du lịch – Hàng không",
+    "Job Plan nghề Barista trên CareerInsight.vn",
+    "Mẫu yêu cầu thường gặp trong mô tả công việc"
+  ],
+  "reviewedAt": "2026-07-15"
+}

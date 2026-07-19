@@ -1,0 +1,696 @@
+{
+  "context": {
+    "field": "Logistics – Chuỗi cung ứng – Ngoại thương",
+    "fieldUrl": "/linh-vuc/logistics-chuoi-cung-ung-ngoai-thuong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Supply Chain – Quản lý chuỗi cung ứng",
+  "lead": "Nghề Supply Chain – Quản lý chuỗi cung ứng phù hợp với người có tư duy hệ thống, thích lập kế hoạch, phối hợp nhiều bộ phận và tối ưu dòng hàng từ nhà cung cấp đến sản xuất, kho, phân phối và khách hàng. Đây là nghề có nhu cầu cao trong sản xuất, bán lẻ, thương mại điện tử, logistics, xuất nhập khẩu và doanh nghiệp FDI. Để đi xa, người làm chuỗi cung ứng cần vượt khỏi việc theo dõi đơn hàng, phát triển năng lực dự báo nhu cầu, lập kế hoạch cung ứng, quản lý tồn kho, phối hợp sản xuất, tối ưu chi phí, dữ liệu và công nghệ vận hành.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích tối ưu hệ thống",
+        "ci-good"
+      ],
+      [
+        "Giỏi phối hợp",
+        "ci-good"
+      ],
+      [
+        "Thích số liệu vận hành",
+        "ci-good"
+      ],
+      [
+        "Áp lực tiến độ giao hàng",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người làm việc rời rạc",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Tư duy hệ thống",
+        "Rất cao"
+      ],
+      [
+        "Logic số liệu",
+        "Cao"
+      ],
+      [
+        "Giao tiếp phối hợp",
+        "Cao"
+      ],
+      [
+        "Sáng tạo cải tiến",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Nhìn được toàn bộ chuỗi từ nhu cầu khách hàng, mua hàng, sản xuất, kho, vận tải đến giao hàng.",
+      "Biết dùng dữ liệu để dự báo, lập kế hoạch, kiểm soát tồn kho và cảnh báo rủi ro thiếu hàng hoặc dư hàng.",
+      "Giao tiếp tốt với bán hàng, mua hàng, sản xuất, kho, logistics, tài chính và nhà cung cấp.",
+      "Chịu được áp lực thay đổi đơn hàng, chậm nguyên vật liệu, biến động chi phí và deadline giao hàng."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Supply Chain – Quản lý chuỗi cung ứng"
+    ],
+    [
+      "Tên quốc tế",
+      "Supply Chain"
+    ],
+    [
+      "Lĩnh vực",
+      "Logistics – chuỗi cung ứng – ngoại thương"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kế hoạch, điều phối, dữ liệu, vận hành"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–42"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng vận hành, nhà máy, kho, trung tâm phân phối, doanh nghiệp FDI"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật thị trường/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Bán hàng, mua hàng, sản xuất, kho, logistics, xuất nhập khẩu, tài chính, nhà cung cấp, khách hàng, đơn vị vận tải"
+    ]
+  ],
+  "path": [
+    {
+      "key": "supply-chain-specialist",
+      "title": "Chuyên viên chuỗi cung ứng",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề chuỗi cung ứng, thường theo dõi đơn hàng, tồn kho, tiến độ cung ứng, dữ liệu vận hành và phối hợp giữa các bộ phận.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần hiểu dòng hàng, dòng thông tin và dòng tiền trong chuỗi cung ứng thay vì chỉ cập nhật file hoặc nhắc tiến độ.",
+      "tasks": [
+        "Theo dõi đơn hàng, tồn kho và tiến độ giao hàng",
+        "Cập nhật dữ liệu cung ứng trên Excel hoặc phần mềm quản trị",
+        "Phối hợp với mua hàng, kho, sản xuất và logistics",
+        "Hỗ trợ báo cáo tình trạng hàng hóa, thiếu hàng, dư hàng hoặc chậm giao"
+      ],
+      "skills": [
+        "Excel",
+        "Tư duy quy trình",
+        "Theo dõi tiến độ",
+        "Giao tiếp nội bộ"
+      ],
+      "next": [
+        "Hiểu quy trình từ đặt hàng đến giao hàng",
+        "Nắm được các chỉ số cơ bản như tồn kho, mức phục vụ, thời gian giao hàng và tỷ lệ giao đúng hạn",
+        "Biết đọc dữ liệu đơn hàng, tồn kho và kế hoạch sản xuất",
+        "Rèn kỹ năng phối hợp với nhiều bộ phận mà không làm mất thông tin"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Cần đọc hiểu email, đơn hàng, kế hoạch giao hàng và thuật ngữ chuỗi cung ứng cơ bản bằng tiếng Anh.",
+        "skills": "Excel tốt, biết hệ thống ERP là lợi thế, làm việc theo quy trình và dữ liệu chuẩn.",
+        "discipline": "Yêu cầu đúng hạn, cập nhật chính xác, phản hồi nhanh và tuân thủ quy trình nội bộ cao."
+      }
+    },
+    {
+      "key": "senior-supply-chain-specialist",
+      "title": "Chuyên viên cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách nhóm sản phẩm, nhóm khách hàng hoặc một mảng trong chuỗi cung ứng như kế hoạch cung ứng, tồn kho, điều phối giao hàng hoặc phối hợp sản xuất.",
+      "insight": "Đây là bước chuyển từ theo dõi sang kiểm soát. Người làm tốt cần biết phân tích nguyên nhân thiếu hàng, tồn kho cao, giao hàng chậm và đề xuất phương án xử lý.",
+      "tasks": [
+        "Lập và theo dõi kế hoạch cung ứng theo tuần hoặc tháng",
+        "Phân tích tồn kho, nhu cầu và tiến độ cung ứng",
+        "Cảnh báo rủi ro thiếu hàng, dư hàng, chậm nguyên vật liệu hoặc chậm giao hàng",
+        "Làm việc với nhà cung cấp, nhà máy, kho, bán hàng và logistics"
+      ],
+      "skills": [
+        "Lập kế hoạch cung ứng",
+        "Phân tích dữ liệu vận hành",
+        "Quản lý tồn kho",
+        "Giải quyết vấn đề"
+      ],
+      "next": [
+        "Nắm chắc dự báo nhu cầu, kế hoạch cung ứng và quản lý tồn kho",
+        "Hiểu cách phối hợp giữa bán hàng, sản xuất, mua hàng và logistics",
+        "Biết xây dựng báo cáo cảnh báo rủi ro bằng dữ liệu",
+        "Rèn kỹ năng hướng dẫn nhân sự mới và điều phối nhóm nhỏ"
+      ],
+      "fdi": {
+        "salary": "28–50 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc ở mức đọc hiểu báo cáo, họp nội bộ và trao đổi với nhà cung cấp hoặc bộ phận khu vực.",
+        "skills": "Excel nâng cao, ERP, lập kế hoạch cung ứng, quản lý tồn kho và báo cáo dữ liệu.",
+        "discipline": "Áp lực cao về độ chính xác dữ liệu, cam kết giao hàng và phối hợp nhiều đầu mối."
+      }
+    },
+    {
+      "key": "supply-chain-team-leader",
+      "title": "Trưởng nhóm chuỗi cung ứng",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm phụ trách kế hoạch, điều phối, tồn kho hoặc cung ứng cho một nhóm sản phẩm, nhà máy, kênh bán hàng hoặc khu vực.",
+      "insight": "Trưởng nhóm chuỗi cung ứng cần chuyển từ xử lý việc cá nhân sang xây hệ thống phối hợp. Năng lực quan trọng là chuẩn hóa quy trình, kiểm soát chỉ số và phát triển đội ngũ.",
+      "tasks": [
+        "Phân công và kiểm soát công việc của nhóm",
+        "Theo dõi chỉ số tồn kho, giao hàng, thiếu hàng và độ chính xác kế hoạch",
+        "Điều phối giữa bán hàng, sản xuất, mua hàng, kho và logistics",
+        "Đề xuất cải tiến quy trình, dữ liệu và phương án xử lý rủi ro"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Phân tích chỉ số chuỗi cung ứng",
+        "Cải tiến quy trình",
+        "Điều phối liên phòng ban"
+      ],
+      "next": [
+        "Biết quản lý chỉ số vận hành theo mục tiêu kinh doanh",
+        "Có khả năng thiết kế quy trình phối hợp giữa nhiều phòng ban",
+        "Hiểu chi phí tồn kho, chi phí vận chuyển và tác động đến lợi nhuận",
+        "Rèn kỹ năng trình bày với quản lý cấp cao và thương lượng với các bên liên quan"
+      ],
+      "fdi": {
+        "salary": "45–80 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày báo cáo và phối hợp với nhà máy, vùng hoặc tập đoàn mẹ.",
+        "skills": "Quản lý chỉ số chuỗi cung ứng, ERP, lập kế hoạch tích hợp, phân tích dữ liệu và quản lý đội nhóm.",
+        "discipline": "Yêu cầu cao về chuẩn hóa báo cáo, quản trị rủi ro, cam kết tiến độ và năng lực dẫn dắt nhóm."
+      }
+    },
+    {
+      "key": "supply-chain-manager",
+      "title": "Trưởng phòng chuỗi cung ứng",
+      "income": "50–100 triệu/tháng",
+      "desc": "Quản lý toàn bộ hoạt động chuỗi cung ứng ở cấp phòng, bao gồm kế hoạch cung ứng, tồn kho, phối hợp sản xuất, kho, vận chuyển, mức phục vụ khách hàng và tối ưu chi phí.",
+      "insight": "Ở cấp trưởng phòng, chuỗi cung ứng không còn là việc theo dõi đơn hàng mà là năng lực cân bằng giữa doanh thu, chi phí, tồn kho, năng lực sản xuất và trải nghiệm khách hàng.",
+      "tasks": [
+        "Xây dựng kế hoạch chuỗi cung ứng theo tháng, quý và năm",
+        "Quản lý tồn kho, mức phục vụ, giao hàng và chi phí vận hành",
+        "Điều phối bán hàng, sản xuất, mua hàng, kho, logistics và tài chính",
+        "Dẫn dắt cải tiến quy trình, hệ thống dữ liệu và năng lực đội ngũ"
+      ],
+      "skills": [
+        "Quản trị chuỗi cung ứng",
+        "Quản lý tồn kho và chi phí",
+        "Lập kế hoạch tích hợp",
+        "Lãnh đạo phòng ban"
+      ],
+      "next": [
+        "Nắm vững chiến lược chuỗi cung ứng theo mô hình kinh doanh",
+        "Biết quản trị ngân sách, năng lực cung ứng và rủi ro đứt gãy",
+        "Có khả năng làm việc với ban lãnh đạo, nhà cung cấp lớn và đối tác logistics",
+        "Phát triển tư duy điều hành chuỗi cung ứng cấp doanh nghiệp"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, nhà máy nước ngoài, nhà cung cấp quốc tế và báo cáo cấp vùng.",
+        "skills": "Lập kế hoạch tích hợp, quản lý tồn kho, tối ưu chi phí, quản trị rủi ro, phân tích dữ liệu và lãnh đạo.",
+        "discipline": "Áp lực cao về mục tiêu giao hàng, tồn kho, chi phí, tuân thủ quy trình và hiệu quả toàn chuỗi."
+      }
+    },
+    {
+      "key": "supply-chain-director",
+      "title": "Giám đốc chuỗi cung ứng",
+      "income": "100–250+ triệu/tháng",
+      "desc": "Cấp điều hành cao trong chuỗi cung ứng, chịu trách nhiệm chiến lược cung ứng, năng lực vận hành, mạng lưới nhà cung cấp, sản xuất, kho vận, chi phí, rủi ro và khả năng phục vụ tăng trưởng của doanh nghiệp.",
+      "insight": "Ở cấp giám đốc, năng lực vận hành chỉ là nền tảng. Điều quan trọng hơn là thiết kế chiến lược chuỗi cung ứng, quản trị rủi ro, tối ưu vốn lưu động, xây năng lực cạnh tranh và hỗ trợ tăng trưởng doanh nghiệp.",
+      "tasks": [
+        "Xây dựng chiến lược chuỗi cung ứng toàn doanh nghiệp",
+        "Quản trị mạng lưới cung ứng, nhà máy, kho, vận chuyển và đối tác",
+        "Tối ưu chi phí, tồn kho, dòng tiền và mức phục vụ khách hàng",
+        "Tham gia quyết định mở rộng thị trường, nguồn cung, sản xuất và chuyển đổi số vận hành"
+      ],
+      "skills": [
+        "Chiến lược chuỗi cung ứng",
+        "Lãnh đạo cấp cao",
+        "Quản trị rủi ro cung ứng",
+        "Tối ưu chi phí và vốn lưu động"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc vận hành",
+        "Tham gia điều hành doanh nghiệp sản xuất, bán lẻ hoặc logistics",
+        "Tư vấn chuỗi cung ứng cấp cao",
+        "Phát triển năng lực quản trị tổng thể doanh nghiệp"
+      ],
+      "fdi": {
+        "salary": "150–350+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, đối tác quốc tế, nhà cung cấp chiến lược và ban điều hành khu vực.",
+        "skills": "Chiến lược chuỗi cung ứng, quản trị mạng lưới cung ứng, quản trị rủi ro, chuyển đổi số, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, tốc độ ra quyết định, khả năng chống đứt gãy và trách nhiệm lớn với hiệu quả kinh doanh."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-chuoi-cung-ung",
+      "title": "Chuyên viên chuỗi cung ứng",
+      "short": "Theo dõi dòng hàng, tồn kho, đơn hàng, kế hoạch cung ứng và phối hợp nhiều bộ phận trong chuỗi.",
+      "subtitle": "Vị trí nền tảng để bước vào ngành chuỗi cung ứng.",
+      "role": "Đảm bảo thông tin về đơn hàng, tồn kho, kế hoạch và tiến độ cung ứng được cập nhật chính xác, giúp các bộ phận phối hợp hiệu quả.",
+      "responsibilities": [
+        "Đảm bảo dữ liệu đơn hàng, tồn kho và tiến độ cung ứng rõ ràng.",
+        "Phát hiện sớm nguy cơ thiếu hàng, dư hàng hoặc giao hàng trễ.",
+        "Hỗ trợ phối hợp giữa bán hàng, mua hàng, kho, sản xuất và logistics."
+      ],
+      "tasks": [
+        "Cập nhật đơn hàng, tồn kho và lịch giao hàng.",
+        "Theo dõi tình trạng cung ứng của từng nhóm hàng.",
+        "Chuẩn bị báo cáo vận hành hằng ngày hoặc hằng tuần.",
+        "Phối hợp xử lý vấn đề phát sinh với các bộ phận liên quan."
+      ],
+      "skills": [
+        "Excel",
+        "Theo dõi tiến độ",
+        "Tư duy quy trình",
+        "Giao tiếp nội bộ"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học logistics, quản trị chuỗi cung ứng, kinh doanh quốc tế, ngoại thương, quản trị kinh doanh, công nghiệp hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có Excel tốt, tư duy vận hành và chịu học quy trình thực tế."
+      ],
+      "day": [
+        "Sáng kiểm tra đơn hàng, tồn kho, việc tồn và cảnh báo chậm tiến độ.",
+        "Trong ngày cập nhật dữ liệu, phối hợp với mua hàng, kho, logistics và bán hàng.",
+        "Cuối ngày tổng hợp vấn đề phát sinh, cập nhật báo cáo và kế hoạch hôm sau."
+      ],
+      "next": "Muốn lên chuyên viên cấp cao cần học thêm quản lý tồn kho, dự báo nhu cầu, lập kế hoạch cung ứng và phân tích dữ liệu vận hành."
+    },
+    {
+      "key": "chuyen-vien-lap-ke-hoach-cung-ung",
+      "title": "Chuyên viên lập kế hoạch cung ứng",
+      "short": "Lập kế hoạch cung ứng dựa trên nhu cầu, tồn kho, năng lực sản xuất, thời gian giao hàng và mục tiêu kinh doanh.",
+      "subtitle": "Vị trí quan trọng trong doanh nghiệp sản xuất, bán lẻ, phân phối và FDI.",
+      "role": "Cân bằng giữa nhu cầu thị trường, khả năng cung ứng, tồn kho và chi phí để đảm bảo hàng hóa sẵn sàng đúng thời điểm.",
+      "responsibilities": [
+        "Đảm bảo kế hoạch cung ứng đáp ứng nhu cầu bán hàng hoặc sản xuất.",
+        "Kiểm soát tồn kho để giảm thiếu hàng và dư hàng.",
+        "Cảnh báo rủi ro về nguyên vật liệu, năng lực sản xuất hoặc thời gian giao hàng."
+      ],
+      "tasks": [
+        "Thu thập dữ liệu nhu cầu, đơn hàng và tồn kho.",
+        "Lập kế hoạch cung ứng theo tuần, tháng hoặc quý.",
+        "Theo dõi thực hiện kế hoạch và điều chỉnh khi có biến động.",
+        "Phối hợp với mua hàng, sản xuất, kho và bán hàng."
+      ],
+      "skills": [
+        "Dự báo nhu cầu",
+        "Lập kế hoạch cung ứng",
+        "Quản lý tồn kho",
+        "Excel nâng cao"
+      ],
+      "degree": [
+        "Đại học logistics, quản trị chuỗi cung ứng, kinh tế, ngoại thương, quản trị kinh doanh, kỹ thuật công nghiệp hoặc thống kê.",
+        "Ưu tiên người có khả năng phân tích số liệu và hiểu vận hành doanh nghiệp."
+      ],
+      "day": [
+        "Sáng kiểm tra nhu cầu mới, tồn kho, đơn hàng và các cảnh báo thiếu hàng.",
+        "Trong ngày cập nhật kế hoạch, trao đổi với sản xuất, mua hàng và logistics.",
+        "Cuối ngày rà soát thay đổi, cập nhật báo cáo và gửi kế hoạch điều chỉnh nếu cần."
+      ],
+      "next": "Có thể phát triển lên chuyên viên cấp cao, trưởng nhóm kế hoạch hoặc trưởng nhóm chuỗi cung ứng."
+    },
+    {
+      "key": "chuyen-vien-dieu-phoi-chuoi-cung-ung",
+      "title": "Chuyên viên điều phối chuỗi cung ứng",
+      "short": "Điều phối dòng hàng, thông tin, lịch giao nhận, kho, vận chuyển và các bộ phận liên quan trong chuỗi.",
+      "subtitle": "Phù hợp người giao tiếp tốt, xử lý tình huống nhanh và chịu được áp lực tiến độ.",
+      "role": "Kết nối các bộ phận để đảm bảo đơn hàng, nguyên vật liệu hoặc hàng hóa được di chuyển đúng kế hoạch và xử lý nhanh khi có phát sinh.",
+      "responsibilities": [
+        "Đảm bảo các đầu mối trong chuỗi cung ứng phối hợp nhịp nhàng.",
+        "Theo dõi tiến độ giao nhận, lưu kho, vận chuyển và xử lý vấn đề phát sinh.",
+        "Giảm đứt gãy thông tin giữa bán hàng, kho, logistics, mua hàng, sản xuất và khách hàng."
+      ],
+      "tasks": [
+        "Theo dõi lịch giao nhận và tiến độ đơn hàng.",
+        "Điều phối thông tin giữa kho, vận tải, mua hàng, sản xuất và bán hàng.",
+        "Cập nhật tình trạng hàng hóa và cảnh báo rủi ro chậm giao.",
+        "Xử lý phát sinh như thiếu hàng, sai lệch số lượng, đổi lịch hoặc ưu tiên đơn gấp."
+      ],
+      "skills": [
+        "Điều phối vận hành",
+        "Giao tiếp rõ ràng",
+        "Xử lý tình huống",
+        "Quản lý thời gian"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học logistics, chuỗi cung ứng, ngoại thương, quản trị kinh doanh hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm kho, vận tải, chăm sóc khách hàng B2B hoặc điều phối vận hành."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch giao nhận, đơn hàng ưu tiên và các vấn đề còn tồn.",
+        "Trong ngày liên tục cập nhật tình trạng hàng hóa, điều phối bộ phận liên quan và xử lý phát sinh.",
+        "Cuối ngày chốt trạng thái đơn hàng, báo cáo vấn đề và chuẩn bị lịch ngày tiếp theo."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm điều phối, trưởng nhóm chuỗi cung ứng hoặc chuyển sang logistics, kế hoạch cung ứng."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Excel",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Lập kế hoạch cung ứng",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý tồn kho",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu vận hành",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Điều phối liên phòng ban",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        },
+        {
+          "text": "ERP",
+          "url": ""
+        },
+        {
+          "text": "SAP",
+          "url": ""
+        },
+        {
+          "text": "Oracle NetSuite",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý kho WMS",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý vận tải TMS",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "APICS CSCP",
+          "url": ""
+        },
+        {
+          "text": "APICS CPIM",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý logistics và chuỗi cung ứng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ phân tích dữ liệu vận hành",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuỗi cung ứng",
+          "url": ""
+        },
+        {
+          "text": "Lập kế hoạch bán hàng và vận hành S&OP",
+          "url": ""
+        },
+        {
+          "text": "Tư duy cải tiến Lean Six Sigma",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu bằng SQL hoặc Python",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Dự báo nhu cầu",
+      "Trung bình – cao",
+      "AI có thể phân tích dữ liệu bán hàng, mùa vụ, xu hướng và tồn kho để hỗ trợ dự báo, nhưng vẫn cần con người kiểm tra bối cảnh kinh doanh và quyết định cuối cùng."
+    ],
+    [
+      "Lập kế hoạch cung ứng cơ bản",
+      "Trung bình",
+      "Phần mềm và AI có thể đề xuất kế hoạch đặt hàng, mức tồn kho và lịch cung ứng, nhưng cần người xử lý ngoại lệ, ưu tiên kinh doanh và ràng buộc thực tế."
+    ],
+    [
+      "Theo dõi đơn hàng và cảnh báo rủi ro",
+      "Cao",
+      "Các hệ thống số có thể tự động cảnh báo chậm giao, thiếu hàng, tồn kho thấp hoặc lệch kế hoạch nếu dữ liệu được chuẩn hóa."
+    ],
+    [
+      "Đàm phán, điều phối và xử lý khủng hoảng cung ứng",
+      "Thấp",
+      "Các tình huống đứt gãy nguồn cung, xung đột ưu tiên, thay đổi kế hoạch và thương lượng với đối tác vẫn cần con người có kinh nghiệm và trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học Excel nâng cao, Power BI, ERP, phần mềm quản lý kho và phần mềm quản lý vận tải thay vì chỉ theo dõi bằng file thủ công.",
+      "Biết dùng dữ liệu để dự báo nhu cầu, kiểm soát tồn kho, phân tích chậm giao và cảnh báo rủi ro.",
+      "Hiểu toàn bộ chuỗi từ nhu cầu, mua hàng, sản xuất, kho, vận chuyển đến giao hàng.",
+      "Nâng cấp từ điều phối đơn hàng sang lập kế hoạch, tối ưu chi phí và quản trị rủi ro cung ứng.",
+      "Phát triển tiếng Anh và kỹ năng làm việc liên phòng ban để vào doanh nghiệp FDI hoặc chuỗi cung ứng khu vực."
+    ]
+  },
+  "forecast": [
+    [
+      "Chuỗi cung ứng ngày càng số hóa",
+      "Doanh nghiệp sẽ dùng nhiều hơn hệ thống ERP, phần mềm quản lý kho, phần mềm quản lý vận tải, bảng điều khiển dữ liệu và AI để theo dõi dòng hàng, tồn kho và rủi ro."
+    ],
+    [
+      "Nhân sự chỉ nhập liệu sẽ giảm lợi thế",
+      "Các phần việc cập nhật đơn hàng, nhắc tiến độ và làm báo cáo lặp lại dễ được tự động hóa nếu dữ liệu chuẩn."
+    ],
+    [
+      "Nhân sự hiểu dữ liệu và vận hành sẽ tăng giá trị",
+      "Người biết lập kế hoạch, phân tích tồn kho, tối ưu chi phí, xử lý đứt gãy và phối hợp đa bộ phận sẽ có cơ hội thu nhập tốt hơn."
+    ],
+    [
+      "Tái cấu trúc địa bàn sau sáp nhập làm thay đổi bản đồ tuyển dụng",
+      "Các vùng công nghiệp, cảng biển, sân bay, trung tâm phân phối và cửa khẩu trong các tỉnh, thành mới sẽ trở thành điểm nóng nhân lực chuỗi cung ứng."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Logistics",
+      "url": "/nghe-nghiep/logistics",
+      "desc": "Phù hợp người muốn đi sâu vào kho, vận tải, giao nhận, phân phối và tối ưu chi phí vận hành hàng hóa."
+    },
+    {
+      "title": "Procurement (Mua sắm)",
+      "url": "/nghe-nghiep/procurement",
+      "desc": "Phù hợp người mạnh về nhà cung cấp, mua hàng, đàm phán, giá mua và đảm bảo nguồn cung."
+    },
+    {
+      "title": "Kế hoạch sản xuất",
+      "url": "/nghe-nghiep/ke-hoach-san-xuat",
+      "desc": "Gần với chuỗi cung ứng ở phần cân đối nhu cầu, nguyên vật liệu, năng lực nhà máy và lịch sản xuất."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Trung tâm lớn về thương mại, cảng biển, sân bay, kho phân phối, thương mại điện tử, bán lẻ, sản xuất và doanh nghiệp FDI sau khi mở rộng không gian kinh tế vùng."
+    ],
+    [
+      "Hải Phòng mới",
+      "Rất cao",
+      "Mạnh về cảng biển, khu công nghiệp, xuất nhập khẩu, sản xuất, logistics và chuỗi cung ứng miền Bắc."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Tập trung nhiều doanh nghiệp điện tử, công nghiệp hỗ trợ, sản xuất FDI và nhu cầu lớn về kế hoạch cung ứng, tồn kho, mua hàng, logistics."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về sản xuất, khu công nghiệp, logistics, kho vận, liên kết cảng – sân bay – vùng kinh tế phía Nam."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Trung bình – cao",
+      "Có vai trò kết nối miền Trung, cảng biển, logistics, du lịch, thương mại, công nghệ và phân phối khu vực."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Trung tâm vùng Đồng bằng sông Cửu Long, phù hợp chuỗi cung ứng nông sản, thực phẩm, kho lạnh, phân phối và logistics nội địa."
+    ],
+    [
+      "Tây Ninh mới",
+      "Trung bình – cao",
+      "Có lợi thế cửa khẩu, sản xuất, kho vận biên giới, thương mại và kết nối chuỗi cung ứng với Campuchia."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng khi thiếu hàng, chậm giao, thay đổi đơn hàng, sai lệch tồn kho hoặc đứt gãy nguồn cung.",
+        "Công việc thường phải xử lý nhiều đầu mối cùng lúc nên dễ căng thẳng nếu thông tin không rõ ràng.",
+        "Giai đoạn cao điểm bán hàng, cuối tháng, cuối quý hoặc mùa sản xuất có thể phải làm thêm giờ."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Vị trí văn phòng chuỗi cung ứng thường cân bằng hơn logistics hiện trường hoặc kho vận, nhưng vẫn chịu áp lực deadline.",
+        "Doanh nghiệp sản xuất, bán lẻ, thương mại điện tử hoặc xuất khẩu có mùa cao điểm rõ, thời gian cá nhân có thể bị ảnh hưởng.",
+        "Khi lên cấp quản lý, quyền chủ động cao hơn nhưng trách nhiệm với doanh thu, tồn kho và giao hàng cũng lớn hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính nhiều dễ gây mỏi mắt, đau cổ, đau lưng và căng thẳng do theo dõi số liệu liên tục.",
+        "Áp lực xử lý sự cố giao hàng, thiếu hàng hoặc thay đổi kế hoạch có thể ảnh hưởng tinh thần.",
+        "Cần rèn thói quen quản lý ưu tiên, nghỉ mắt, vận động và phân quyền khi lên vị trí quản lý."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Chuỗi cung ứng không chỉ là logistics; đây là nghề quản lý dòng hàng, dữ liệu, kế hoạch, tồn kho, chi phí và phối hợp nhiều bộ phận.",
+        "Người chỉ biết theo dõi đơn hàng sẽ khó tăng lương mạnh nếu không học phân tích dữ liệu, kế hoạch và tối ưu chi phí.",
+        "Một quyết định tồn kho sai có thể làm doanh nghiệp mất doanh thu, tăng chi phí lưu kho hoặc chậm phục vụ khách hàng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Nghĩ chuỗi cung ứng chỉ là giao nhận hoặc logistics.",
+    "Chỉ cập nhật file theo yêu cầu mà không hiểu dòng hàng và nguyên nhân biến động.",
+    "Không học Excel nâng cao, ERP, Power BI hoặc các công cụ dữ liệu.",
+    "Thiếu kỹ năng phối hợp nên làm mất thông tin giữa bán hàng, mua hàng, sản xuất, kho và logistics.",
+    "Không hiểu tồn kho, thời gian giao hàng, mức phục vụ khách hàng và chi phí vận hành.",
+    "Không học tiếng Anh nên khó vào doanh nghiệp FDI hoặc vai trò chuỗi cung ứng khu vực."
+  ],
+  "faq": [
+    [
+      "Supply Chain khác Logistics như thế nào?",
+      "Logistics thường tập trung vào kho, vận tải, giao nhận và phân phối. Supply Chain – Chuỗi cung ứng rộng hơn, bao gồm nhu cầu, mua hàng, sản xuất, tồn kho, kho vận, phân phối, dữ liệu và tối ưu toàn bộ dòng hàng."
+    ],
+    [
+      "Nghề chuỗi cung ứng có dễ xin việc không?",
+      "Có. Nhu cầu tốt trong sản xuất, bán lẻ, thương mại điện tử, logistics, xuất nhập khẩu và FDI. Tuy nhiên, vị trí tốt thường yêu cầu Excel, tư duy dữ liệu, tiếng Anh và hiểu quy trình vận hành."
+    ],
+    [
+      "Người mới nên bắt đầu từ vị trí nào?",
+      "Có thể bắt đầu từ chuyên viên chuỗi cung ứng, điều phối đơn hàng, điều phối logistics, kế hoạch cung ứng, mua hàng hoặc quản lý tồn kho tùy nền tảng cá nhân."
+    ],
+    [
+      "Có cần giỏi tiếng Anh để làm chuỗi cung ứng không?",
+      "Không phải vị trí nào cũng bắt buộc ngay từ đầu, nhưng tiếng Anh là lợi thế lớn, đặc biệt trong FDI, xuất nhập khẩu, mua hàng quốc tế, làm việc với nhà cung cấp và hệ thống khu vực."
+    ],
+    [
+      "AI có thay thế nghề chuỗi cung ứng không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh phần việc nhập liệu, báo cáo lặp lại, cảnh báo tồn kho và dự báo cơ bản. Nhưng điều phối, xử lý ngoại lệ, thương lượng, quản trị rủi ro và ra quyết định vẫn cần con người."
+    ],
+    [
+      "Mất bao lâu để lên trưởng phòng chuỗi cung ứng?",
+      "Thường cần khoảng 7–10 năm nếu có kinh nghiệm ở kế hoạch, tồn kho, logistics, mua hàng, sản xuất hoặc vận hành, đồng thời có năng lực quản lý đội nhóm và phân tích dữ liệu."
+    ],
+    [
+      "Ngành nào trả lương tốt cho Supply Chain?",
+      "Các ngành thường có cơ hội tốt gồm sản xuất FDI, điện tử, hàng tiêu dùng nhanh, bán lẻ, thương mại điện tử, dược phẩm, thực phẩm, logistics 3PL và xuất nhập khẩu."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Ngoại thương",
+      "strength": "Mạnh về kinh doanh quốc tế, ngoại thương, logistics và nền tảng làm việc trong doanh nghiệp xuất nhập khẩu.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Giao thông Vận tải TP.HCM",
+      "strength": "Phù hợp người muốn học logistics, vận tải, cảng biển, chuỗi cung ứng và khai thác vận hành.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Có nền tảng tốt về quản trị, kinh doanh, logistics, phân tích dữ liệu và vận hành doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Mạnh về quản trị kinh doanh, logistics, chuỗi cung ứng, thương mại và phân tích kinh tế.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Phù hợp người muốn kết hợp kỹ thuật công nghiệp, quản lý sản xuất, tối ưu vận hành và chuỗi cung ứng.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Supply Chain – Quản lý chuỗi cung ứng là nghề có tiềm năng dài hạn trong nền kinh tế sản xuất, thương mại, logistics và xuất nhập khẩu của Việt Nam. Đây là nghề phù hợp với người có tư duy hệ thống, thích dữ liệu, giỏi phối hợp và muốn tham gia vào các quyết định vận hành quan trọng của doanh nghiệp. Để đi xa, người làm chuỗi cung ứng cần nâng cấp từ theo dõi đơn hàng sang lập kế hoạch, quản lý tồn kho, tối ưu chi phí, phân tích dữ liệu, quản trị rủi ro, tiếng Anh và năng lực điều hành chuỗi cung ứng."
+}

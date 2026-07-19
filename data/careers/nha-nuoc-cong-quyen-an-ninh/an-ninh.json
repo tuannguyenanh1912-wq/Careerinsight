@@ -1,0 +1,682 @@
+{
+  "context": {
+    "field": "Nhà nước – Công quyền – An ninh",
+    "fieldUrl": "/linh-vuc/nha-nuoc-cong-quyen-an-ninh",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "An ninh",
+  "lead": "Nghề an ninh phù hợp với người kỷ luật, quan sát tốt, giữ bí mật, chịu áp lực và có ý thức bảo vệ con người, tài sản, dữ liệu, quy trình và uy tín tổ chức. Trong bối cảnh doanh nghiệp, khu công nghiệp, trung tâm thương mại, ngân hàng, logistics, công nghệ, sản xuất và bất động sản ngày càng chú trọng quản trị rủi ro, an ninh không còn chỉ là bảo vệ vật lý mà mở rộng sang kiểm soát ra vào, điều tra nội bộ, phòng chống thất thoát, tuân thủ quy trình, an ninh chuỗi cung ứng và phối hợp với pháp chế, nhân sự, kiểm toán nội bộ, công nghệ thông tin và cơ quan chức năng.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Kỷ luật cao",
+        "ci-good"
+      ],
+      [
+        "Quan sát tốt",
+        "ci-good"
+      ],
+      [
+        "Giữ bí mật",
+        "ci-good"
+      ],
+      [
+        "Ca kíp và trực sự cố",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người nóng vội, thiếu kiểm soát cảm xúc",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Tư duy kiểm soát rủi ro",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Sáng tạo",
+        "Trung bình"
+      ]
+    ],
+    "success_traits": [
+      "Giữ nguyên tắc, trung thực và không bị chi phối bởi quan hệ cá nhân trong xử lý vi phạm.",
+      "Quan sát chi tiết, nhận diện bất thường và biết kiểm tra chéo thông tin.",
+      "Giao tiếp bình tĩnh, rõ ràng, có khả năng xử lý xung đột mà không làm leo thang tình huống.",
+      "Hiểu quy trình vận hành, pháp luật cơ bản, bảo mật thông tin và văn hóa tổ chức."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "An ninh"
+    ],
+    [
+      "Tên quốc tế",
+      "Corporate Security / Security Management"
+    ],
+    [
+      "Lĩnh vực",
+      "Nhà nước – công quyền – an ninh"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kiểm soát, phòng ngừa rủi ro, điều tra nội bộ, bảo vệ tài sản và con người"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Doanh nghiệp, nhà máy, khu công nghiệp, tòa nhà, ngân hàng, logistics, bán lẻ, công nghệ, cơ quan/tổ chức"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Nhân sự, pháp chế, kiểm toán nội bộ, công nghệ thông tin, vận hành, quản lý cơ sở, nhà cung cấp dịch vụ bảo vệ, công an địa phương, chính quyền cơ sở"
+    ]
+  ],
+  "path": [
+    {
+      "key": "security-specialist",
+      "title": "Chuyên viên an ninh",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong mảng an ninh doanh nghiệp, thường phụ trách kiểm soát ra vào, tuần tra, giám sát camera, lập biên bản sự việc và hỗ trợ xử lý vi phạm quy trình.",
+      "insight": "Giai đoạn này cần xây nền về kỷ luật, quan sát, báo cáo, xử lý tình huống và hiểu quy trình vận hành. Người mới không nên chỉ làm theo ca trực mà cần học cách nhận diện rủi ro và ghi nhận bằng chứng đúng chuẩn.",
+      "tasks": [
+        "Kiểm soát ra vào, khách, nhân viên, nhà thầu và phương tiện",
+        "Theo dõi camera, báo động, nhật ký an ninh và sự cố",
+        "Tuần tra khu vực được phân công",
+        "Lập biên bản, báo cáo sự việc và chuyển thông tin cho cấp trên"
+      ],
+      "skills": [
+        "Quan sát",
+        "Giao tiếp tình huống",
+        "Lập báo cáo sự việc",
+        "Hiểu quy trình an ninh cơ bản"
+      ],
+      "next": [
+        "Nắm chắc quy trình kiểm soát ra vào và xử lý sự cố",
+        "Biết ghi nhận bằng chứng, hình ảnh, thời gian và nhân chứng đúng cách",
+        "Rèn kỹ năng giao tiếp với nhân viên, khách, nhà thầu và lực lượng bảo vệ",
+        "Hiểu nguyên tắc bảo mật thông tin và bảo vệ dữ liệu cá nhân trong phạm vi công việc"
+      ],
+      "fdi": {
+        "salary": "14–25 triệu/tháng",
+        "english": "Đọc hiểu quy trình, email, biểu mẫu sự cố và thuật ngữ an ninh cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Báo cáo rõ ràng, dùng hệ thống camera, kiểm soát ra vào, thẻ từ, phần mềm quản lý khách và quy trình an toàn.",
+        "discipline": "Yêu cầu tuân thủ quy trình, ghi nhận sự kiện chính xác, bảo mật thông tin và ứng xử chuyên nghiệp."
+      }
+    },
+    {
+      "key": "senior-security-specialist",
+      "title": "Chuyên viên an ninh cấp cao",
+      "income": "18–30 triệu/tháng",
+      "desc": "Phụ trách các điểm kiểm soát quan trọng, tham gia điều tra sự cố, đánh giá rủi ro và hướng dẫn nhân viên an ninh hoặc đội bảo vệ.",
+      "insight": "Đây là bước chuyển từ thực thi sang phân tích và kiểm soát. Người làm tốt cần biết đánh giá rủi ro, phối hợp nhiều bộ phận và đề xuất cải thiện quy trình.",
+      "tasks": [
+        "Phân tích sự cố, bất thường và nguy cơ thất thoát",
+        "Hỗ trợ điều tra nội bộ ở mức ban đầu",
+        "Kiểm tra việc tuân thủ quy trình an ninh",
+        "Hướng dẫn nhân viên an ninh, bảo vệ và nhà thầu dịch vụ"
+      ],
+      "skills": [
+        "Đánh giá rủi ro",
+        "Phỏng vấn và thu thập thông tin",
+        "Kiểm soát tuân thủ",
+        "Báo cáo phân tích sự cố"
+      ],
+      "next": [
+        "Biết lập kế hoạch kiểm tra an ninh định kỳ",
+        "Có khả năng phân loại mức độ nghiêm trọng của sự cố",
+        "Rèn kỹ năng phỏng vấn, xác minh và bảo toàn chứng cứ",
+        "Hiểu phối hợp với nhân sự, pháp chế, kiểm toán nội bộ và công nghệ thông tin"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng",
+        "english": "Cần đọc hiểu chính sách tập đoàn, quy trình điều tra, tài liệu tuân thủ và báo cáo bằng tiếng Anh.",
+        "skills": "Risk assessment, incident reporting, access control, CCTV review, internal investigation basics.",
+        "discipline": "Chuẩn hóa hồ sơ, tôn trọng quyền riêng tư, bảo mật thông tin và tuân thủ quy trình điều tra nội bộ."
+      }
+    },
+    {
+      "key": "security-team-leader",
+      "title": "Trưởng nhóm an ninh",
+      "income": "25–40 triệu/tháng",
+      "desc": "Quản lý nhóm an ninh hoặc ca trực, phân công nhiệm vụ, giám sát chất lượng thực thi và trực tiếp xử lý các sự cố có mức độ phức tạp hơn.",
+      "insight": "Ở cấp trưởng nhóm, năng lực kỹ thuật an ninh phải đi cùng quản lý con người. Người làm tốt cần biết huấn luyện đội nhóm, xử lý xung đột và duy trì kỷ luật ca trực.",
+      "tasks": [
+        "Phân công ca trực, khu vực và nhiệm vụ cho nhân sự an ninh",
+        "Kiểm tra nhật ký, camera, điểm tuần tra và biên bản sự việc",
+        "Xử lý sự cố tại hiện trường và báo cáo cấp quản lý",
+        "Đào tạo quy trình cho nhân viên mới và lực lượng bảo vệ thuê ngoài"
+      ],
+      "skills": [
+        "Quản lý ca trực",
+        "Huấn luyện đội nhóm",
+        "Xử lý xung đột",
+        "Điều phối hiện trường"
+      ],
+      "next": [
+        "Nắm vững quản lý nhà cung cấp dịch vụ bảo vệ",
+        "Biết xây dựng checklist kiểm tra an ninh",
+        "Có khả năng phối hợp ứng phó khẩn cấp",
+        "Rèn kỹ năng báo cáo quản trị cho trưởng phòng hoặc ban điều hành"
+      ],
+      "fdi": {
+        "salary": "35–60 triệu/tháng",
+        "english": "Cần giao tiếp công việc cơ bản đến khá, có thể viết báo cáo sự cố ngắn và tham gia họp vận hành.",
+        "skills": "Shift management, vendor control, emergency response, loss prevention, compliance checks.",
+        "discipline": "Áp lực về tính sẵn sàng, báo cáo đúng hạn, không bỏ sót điểm kiểm soát và quản lý đội nhóm công bằng."
+      }
+    },
+    {
+      "key": "security-manager",
+      "title": "Trưởng phòng an ninh",
+      "income": "35–80 triệu/tháng",
+      "desc": "Quản lý toàn bộ hoạt động an ninh của doanh nghiệp, nhà máy, tòa nhà hoặc chuỗi cơ sở; chịu trách nhiệm về hệ thống kiểm soát, ngân sách, nhà cung cấp, điều tra sự cố và phối hợp liên phòng ban.",
+      "insight": "Đây là giai đoạn người làm an ninh cần chuyển mạnh sang tư duy quản trị rủi ro, tuân thủ, ngân sách, con người và bảo vệ uy tín tổ chức.",
+      "tasks": [
+        "Xây dựng chính sách, quy trình và tiêu chuẩn an ninh",
+        "Quản lý đội ngũ an ninh và nhà cung cấp dịch vụ bảo vệ",
+        "Chỉ đạo điều tra nội bộ, xử lý vi phạm và báo cáo rủi ro",
+        "Phối hợp với pháp chế, nhân sự, vận hành, công nghệ thông tin và cơ quan chức năng"
+      ],
+      "skills": [
+        "Quản trị rủi ro an ninh",
+        "Quản lý ngân sách",
+        "Điều tra nội bộ",
+        "Lãnh đạo phòng ban"
+      ],
+      "next": [
+        "Có năng lực xây dựng chiến lược an ninh toàn doanh nghiệp",
+        "Hiểu quản trị khủng hoảng, liên tục kinh doanh và bảo mật thông tin",
+        "Biết làm việc với lãnh đạo cấp cao và cơ quan chức năng",
+        "Phát triển tư duy an ninh tích hợp giữa con người, tài sản, quy trình và dữ liệu"
+      ],
+      "fdi": {
+        "salary": "60–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt, có thể họp, trình bày báo cáo rủi ro, viết quy trình và trao đổi với tập đoàn.",
+        "skills": "Enterprise security, compliance, investigation, crisis management, vendor management, security technology.",
+        "discipline": "Chuẩn mực cao về minh bạch, bảo mật, quyền riêng tư, quản lý nhà cung cấp và báo cáo theo hệ thống tập đoàn."
+      }
+    },
+    {
+      "key": "security-director",
+      "title": "Giám đốc an ninh",
+      "income": "70–200+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình an ninh doanh nghiệp, chịu trách nhiệm chiến lược bảo vệ con người, tài sản, dữ liệu, thương hiệu, chuỗi cung ứng, khủng hoảng và tuân thủ an ninh trên nhiều cơ sở hoặc toàn tập đoàn.",
+      "insight": "Ở cấp giám đốc an ninh, năng lực hiện trường chỉ là nền tảng. Điều quan trọng hơn là quản trị rủi ro chiến lược, phối hợp cấp điều hành, bảo vệ uy tín doanh nghiệp và xây dựng hệ thống an ninh bền vững.",
+      "tasks": [
+        "Xây dựng chiến lược an ninh toàn tổ chức",
+        "Quản trị rủi ro an ninh, khủng hoảng, gian lận và thất thoát",
+        "Làm việc với ban lãnh đạo, pháp chế, kiểm toán, nhân sự, công nghệ thông tin và cơ quan chức năng",
+        "Quản lý ngân sách, hệ thống công nghệ an ninh và tiêu chuẩn an ninh nhiều địa điểm"
+      ],
+      "skills": [
+        "Chiến lược an ninh doanh nghiệp",
+        "Quản trị khủng hoảng",
+        "Lãnh đạo cấp cao",
+        "Quản trị tuân thủ và rủi ro"
+      ],
+      "next": [
+        "Mở rộng sang quản trị rủi ro doanh nghiệp",
+        "Tham gia vai trò điều hành vận hành hoặc tuân thủ cấp cao",
+        "Tư vấn an ninh, điều tra nội bộ hoặc chống gian lận cho doanh nghiệp lớn",
+        "Phát triển năng lực quản trị an ninh tích hợp giữa an ninh vật lý, con người, dữ liệu và chuỗi cung ứng"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, kiểm toán, tư vấn, cơ quan chức năng và đối tác quốc tế.",
+        "skills": "Security strategy, enterprise risk management, compliance, crisis response, investigation governance, executive communication.",
+        "discipline": "Áp lực rất cao, yêu cầu bảo mật tuyệt đối, ra quyết định nhanh, trách nhiệm lớn và khả năng xử lý khủng hoảng."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-an-ninh-doanh-nghiep",
+      "title": "Chuyên viên an ninh doanh nghiệp",
+      "short": "Bảo vệ con người, tài sản, quy trình và thông tin của doanh nghiệp thông qua kiểm soát, giám sát và phòng ngừa rủi ro.",
+      "subtitle": "Phổ biến trong nhà máy, khu công nghiệp, ngân hàng, logistics, bất động sản, bán lẻ và tập đoàn lớn.",
+      "role": "Triển khai các hoạt động an ninh nội bộ, phối hợp với bảo vệ, vận hành, nhân sự, pháp chế và các bộ phận liên quan để phòng ngừa rủi ro an ninh.",
+      "responsibilities": [
+        "Đảm bảo khu vực làm việc, tài sản, nhân sự, khách và nhà thầu được kiểm soát theo quy định.",
+        "Phát hiện bất thường, thất thoát, vi phạm nội quy hoặc nguy cơ mất an toàn.",
+        "Lập báo cáo sự cố và đề xuất biện pháp phòng ngừa tái diễn."
+      ],
+      "tasks": [
+        "Kiểm tra quy trình ra vào, thẻ nhân viên, khách và nhà thầu.",
+        "Theo dõi camera, báo động, nhật ký tuần tra và biên bản sự việc.",
+        "Hỗ trợ xử lý sự cố mất mát, xâm nhập, gây rối hoặc vi phạm nội quy.",
+        "Phối hợp kiểm tra an ninh định kỳ tại văn phòng, kho, nhà máy hoặc điểm bán."
+      ],
+      "skills": [
+        "Quan sát",
+        "Lập báo cáo",
+        "Giao tiếp tình huống",
+        "Hiểu quy trình vận hành doanh nghiệp"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học các ngành an ninh, luật, quản trị, quản lý công nghiệp, kỹ thuật hoặc lĩnh vực liên quan là lợi thế.",
+        "Người từng làm công an, quân đội, bảo vệ chuyên nghiệp, vận hành hoặc kiểm soát nội bộ có thể chuyển sang nếu có tư duy quy trình và kỷ luật tốt."
+      ],
+      "day": [
+        "Sáng rà soát nhật ký ca trước, camera, báo động và các điểm rủi ro cần theo dõi.",
+        "Trong ngày kiểm tra khu vực, làm việc với bảo vệ, nhân sự, vận hành và xử lý sự việc phát sinh.",
+        "Cuối ngày tổng hợp báo cáo, cập nhật biên bản, khuyến nghị xử lý và bàn giao ca nếu có."
+      ],
+      "next": "Muốn phát triển cần học thêm đánh giá rủi ro, điều tra nội bộ, pháp luật lao động cơ bản, bảo mật thông tin và quản lý đội bảo vệ."
+    },
+    {
+      "key": "chuyen-vien-kiem-soat-an-ninh",
+      "title": "Chuyên viên kiểm soát an ninh",
+      "short": "Kiểm tra việc tuân thủ quy trình an ninh, kiểm soát ra vào, tuần tra, camera, hệ thống báo động và nhà cung cấp dịch vụ.",
+      "subtitle": "Phù hợp người cẩn thận, thích checklist, kiểm tra hiện trường và phát hiện lỗ hổng quy trình.",
+      "role": "Theo dõi và đánh giá hệ thống kiểm soát an ninh để đảm bảo các điểm kiểm soát được vận hành đúng, đủ và hiệu quả.",
+      "responsibilities": [
+        "Đảm bảo các điểm kiểm soát an ninh được thực hiện đúng quy trình.",
+        "Phát hiện lỗ hổng trong kiểm soát ra vào, tuần tra, camera, khóa, thẻ và khu vực hạn chế.",
+        "Đề xuất cải tiến quy trình, công cụ và phân quyền truy cập."
+      ],
+      "tasks": [
+        "Kiểm tra checklist an ninh theo ngày, tuần hoặc tháng.",
+        "Rà soát phân quyền thẻ ra vào, lịch sử truy cập và nhật ký sự kiện.",
+        "Đánh giá chất lượng nhà cung cấp bảo vệ.",
+        "Tham gia diễn tập ứng phó sự cố, cháy nổ, xâm nhập hoặc khẩn cấp."
+      ],
+      "skills": [
+        "Kiểm soát quy trình",
+        "Phân tích lỗ hổng",
+        "Excel",
+        "Sử dụng hệ thống camera và kiểm soát ra vào"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành an ninh, quản trị, luật, công nghệ thông tin, kỹ thuật hoặc lĩnh vực liên quan.",
+        "Có chứng chỉ an toàn, phòng cháy chữa cháy, quản lý rủi ro hoặc kiểm soát nội bộ là lợi thế."
+      ],
+      "day": [
+        "Sáng kiểm tra checklist, điểm kiểm soát trọng yếu và sự kiện bất thường.",
+        "Trong ngày kiểm tra thực địa, đối chiếu log hệ thống và phỏng vấn nhân sự liên quan khi cần.",
+        "Chiều lập báo cáo phát hiện, mức độ rủi ro và đề xuất hành động khắc phục."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm an ninh, trưởng phòng an ninh hoặc chuyển ngang sang Compliance – kiểm soát tuân thủ."
+    },
+    {
+      "key": "chuyen-vien-dieu-tra-noi-bo",
+      "title": "Chuyên viên điều tra nội bộ",
+      "short": "Xác minh sự việc, thu thập chứng cứ, phỏng vấn người liên quan và hỗ trợ xử lý gian lận, thất thoát hoặc vi phạm nội quy.",
+      "subtitle": "Vai trò nhạy cảm, cần bảo mật, khách quan và hiểu pháp lý cơ bản.",
+      "role": "Tham gia điều tra các sự cố nội bộ như mất tài sản, gian lận, xung đột lợi ích, vi phạm quy trình, tiết lộ thông tin hoặc hành vi gây rủi ro cho tổ chức.",
+      "responsibilities": [
+        "Đảm bảo quá trình xác minh sự việc khách quan, bảo mật và có chứng cứ.",
+        "Bảo vệ quyền lợi hợp pháp của doanh nghiệp đồng thời tránh xâm phạm quyền riêng tư và danh dự cá nhân.",
+        "Lập báo cáo điều tra, kết luận ban đầu và khuyến nghị xử lý hoặc phòng ngừa."
+      ],
+      "tasks": [
+        "Tiếp nhận thông tin sự việc và xác định phạm vi điều tra.",
+        "Thu thập camera, log hệ thống, chứng từ, tài liệu và lời khai liên quan.",
+        "Phỏng vấn người liên quan theo quy trình phù hợp.",
+        "Viết báo cáo điều tra và phối hợp với nhân sự, pháp chế hoặc kiểm toán nội bộ."
+      ],
+      "skills": [
+        "Phỏng vấn điều tra",
+        "Thu thập và bảo toàn chứng cứ",
+        "Tư duy phản biện",
+        "Bảo mật thông tin"
+      ],
+      "degree": [
+        "Đại học ngành luật, an ninh, điều tra, kiểm toán, quản trị rủi ro, nhân sự hoặc lĩnh vực liên quan là lợi thế.",
+        "Cần hiểu pháp luật lao động, quyền riêng tư, bảo vệ dữ liệu cá nhân và quy trình xử lý kỷ luật trong doanh nghiệp."
+      ],
+      "day": [
+        "Sáng rà soát hồ sơ sự việc, dữ liệu, camera hoặc tài liệu cần xác minh.",
+        "Trong ngày làm việc với các bên liên quan, phỏng vấn, đối chiếu chứng cứ và cập nhật tiến độ điều tra.",
+        "Cuối ngày ghi nhận kết quả, đánh giá giả thuyết, bảo mật tài liệu và báo cáo cấp quản lý."
+      ],
+      "next": "Có thể phát triển thành chuyên viên an ninh cấp cao, trưởng nhóm điều tra nội bộ, trưởng phòng an ninh hoặc chuyển sang kiểm soát tuân thủ, kiểm toán nội bộ, chống gian lận."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Quan sát và nhận diện bất thường",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Xử lý tình huống và xung đột",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Điều tra nội bộ và thu thập chứng cứ",
+      "level": "86%",
+      "percent": "86%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm soát tuân thủ quy trình",
+      "level": "84%",
+      "percent": "84%",
+      "url": ""
+    },
+    {
+      "name": "Bảo mật thông tin và đạo đức nghề nghiệp",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm và hệ thống",
+      "items": [
+        {
+          "text": "CCTV / hệ thống camera giám sát",
+          "url": ""
+        },
+        {
+          "text": "Access Control / hệ thống kiểm soát ra vào",
+          "url": ""
+        },
+        {
+          "text": "Visitor Management / phần mềm quản lý khách",
+          "url": ""
+        },
+        {
+          "text": "Incident Reporting / hệ thống báo cáo sự cố",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ nghiệp vụ bảo vệ",
+          "url": ""
+        },
+        {
+          "text": "Chứng nhận phòng cháy chữa cháy và cứu nạn cứu hộ",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn lao động",
+          "url": ""
+        },
+        {
+          "text": "CFE – Certified Fraud Examiner",
+          "url": ""
+        },
+        {
+          "text": "ASIS CPP / PSP / PCI",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành an ninh",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức pháp luật lao động và bảo vệ dữ liệu cá nhân",
+          "url": ""
+        },
+        {
+          "text": "Quản trị rủi ro doanh nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng phỏng vấn và viết báo cáo điều tra",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Giám sát camera và phát hiện bất thường",
+      "Trung bình – cao",
+      "AI thị giác máy tính có thể hỗ trợ nhận diện xâm nhập, tụ tập, hành vi bất thường hoặc khu vực cấm, nhưng vẫn cần con người xác minh bối cảnh và xử lý hiện trường."
+    ],
+    [
+      "Tổng hợp báo cáo sự cố",
+      "Trung bình",
+      "AI có thể hỗ trợ viết báo cáo, tóm tắt dữ liệu, phân loại mức độ sự cố và nhắc việc khắc phục, nhưng nội dung cần người có trách nhiệm kiểm tra."
+    ],
+    [
+      "Kiểm tra nhật ký truy cập và dữ liệu hệ thống",
+      "Trung bình",
+      "Phần mềm có thể phát hiện mẫu bất thường trong log, thẻ ra vào hoặc camera, nhưng cần chuyên viên phân tích nguyên nhân và liên hệ với quy trình vận hành."
+    ],
+    [
+      "Phỏng vấn, xử lý xung đột và điều tra nội bộ",
+      "Thấp",
+      "Các phần việc liên quan đến con người, tâm lý, pháp lý, đạo đức và bảo mật vẫn cần chuyên viên có kinh nghiệm trực tiếp xử lý."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách sử dụng hệ thống camera thông minh, kiểm soát ra vào, báo cáo sự cố và phân tích dữ liệu an ninh.",
+      "Không chỉ làm tuần tra hoặc trực giám sát mà phải biết đánh giá rủi ro, xác minh sự việc và đề xuất cải tiến quy trình.",
+      "Hiểu pháp luật lao động, bảo vệ dữ liệu cá nhân, quyền riêng tư và quy trình xử lý kỷ luật trong doanh nghiệp.",
+      "Phát triển kỹ năng điều tra nội bộ, phỏng vấn, viết báo cáo, bảo mật chứng cứ và giao tiếp với lãnh đạo.",
+      "Kết hợp an ninh vật lý với an ninh thông tin, an toàn vận hành, tuân thủ và quản trị rủi ro doanh nghiệp."
+    ]
+  },
+  "forecast": [
+    [
+      "An ninh doanh nghiệp chuyển từ bảo vệ sang quản trị rủi ro",
+      "Các doanh nghiệp lớn ngày càng cần đội ngũ an ninh biết kiểm soát quy trình, điều tra nội bộ, phòng chống thất thoát, bảo vệ dữ liệu và phối hợp liên phòng ban."
+    ],
+    [
+      "Công nghệ giám sát sẽ thay đổi cách làm việc",
+      "Camera thông minh, kiểm soát ra vào, phân tích log, phần mềm báo cáo sự cố và dữ liệu vận hành sẽ giảm việc thủ công nhưng tăng yêu cầu phân tích và kiểm soát."
+    ],
+    [
+      "Nhu cầu cao ở khu công nghiệp, logistics, bán lẻ, ngân hàng và công nghệ",
+      "Các lĩnh vực có tài sản lớn, dữ liệu nhạy cảm, chuỗi cung ứng phức tạp hoặc nhiều điểm vận hành sẽ cần nhân sự an ninh chuyên nghiệp hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Công an",
+      "url": "/nghe-nghiep/cong-an",
+      "desc": "Phù hợp người muốn chuyển sang hệ thống công quyền, thực thi pháp luật, điều tra, quản lý trật tự hoặc bảo vệ an ninh xã hội."
+    },
+    {
+      "title": "Compliance – Kiểm soát tuân thủ",
+      "url": "/nghe-nghiep/compliance-kiem-soat-tuan-thu",
+      "desc": "Phù hợp người mạnh về quy trình, kiểm tra, điều tra nội bộ, đạo đức kinh doanh, kiểm soát rủi ro và tuân thủ pháp luật."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Sau sắp xếp hành chính, TP.HCM mới là siêu trung tâm kinh tế với nhu cầu lớn về an ninh doanh nghiệp, tòa nhà, khu công nghiệp, cảng biển, logistics, ngân hàng, bán lẻ, công nghệ và bất động sản."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung cơ quan, tập đoàn, ngân hàng, trung tâm thương mại, khu đô thị, công nghệ và dịch vụ chuyên nghiệp nên nhu cầu an ninh, kiểm soát nội bộ và điều tra nội bộ ổn định."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Mạnh về sản xuất, điện tử, khu công nghiệp và chuỗi cung ứng FDI, phù hợp với an ninh nhà máy, kiểm soát ra vào, phòng chống thất thoát và an ninh nhà thầu."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Nhiều khu công nghiệp, logistics, hạ tầng và nhà máy quy mô lớn, tạo nhu cầu cao cho chuyên viên an ninh doanh nghiệp và kiểm soát an ninh."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Lợi thế cảng biển, logistics, công nghiệp và chuỗi cung ứng làm tăng nhu cầu an ninh hàng hóa, kho bãi, cảng, nhà máy và kiểm soát nhà thầu."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Trung bình – cao",
+      "Phát triển dịch vụ, du lịch, công nghệ, đô thị và hạ tầng khu vực miền Trung, phù hợp với an ninh tòa nhà, khách sạn, sự kiện, công nghệ và vận hành."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh khi xảy ra mất mát tài sản, xung đột, vi phạm nội quy, khủng hoảng truyền thông, sự cố an toàn hoặc vụ việc có yếu tố pháp lý.",
+        "Nhiều vị trí phải trực ca, sẵn sàng phản ứng ngoài giờ hoặc xử lý tình huống khẩn cấp.",
+        "Công việc đòi hỏi vừa cứng rắn vừa khéo léo, vì xử lý sai có thể gây xung đột lao động, khiếu nại hoặc ảnh hưởng uy tín doanh nghiệp."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Vị trí ca kíp, nhà máy, tòa nhà, bán lẻ hoặc logistics có thể phải làm cuối tuần, lễ tết hoặc trực đêm.",
+        "Khi lên quản lý, thời gian linh hoạt hơn nhưng trách nhiệm tăng và có thể phải xử lý sự cố bất cứ lúc nào.",
+        "Doanh nghiệp có hệ thống an ninh chuyên nghiệp, quy trình rõ và đội ngũ đủ người thường giúp cân bằng tốt hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ca đêm, căng thẳng kéo dài và xử lý xung đột có thể ảnh hưởng giấc ngủ, huyết áp và sức khỏe tinh thần.",
+        "Một số môi trường như nhà máy, kho bãi, công trường, cảng hoặc sự kiện đông người có rủi ro va chạm, tiếng ồn và di chuyển nhiều.",
+        "Cần duy trì thể lực, kỹ năng kiểm soát cảm xúc, nghỉ ngơi hợp lý và tuân thủ trang bị bảo hộ khi làm việc tại hiện trường."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "An ninh doanh nghiệp không chỉ là bắt lỗi; mục tiêu lớn hơn là phòng ngừa rủi ro và giữ hệ thống vận hành an toàn.",
+        "Người làm an ninh dễ bị áp lực từ nhiều phía, nên tính độc lập, bảo mật và nguyên tắc nghề nghiệp rất quan trọng.",
+        "Muốn lên quản lý cần biết viết quy trình, quản lý nhà cung cấp, đọc dữ liệu, làm việc với pháp chế/nhân sự và trình bày rủi ro cho lãnh đạo."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung kiểm soát con người mà không hiểu quy trình vận hành của doanh nghiệp.",
+    "Lập biên bản, thu thập chứng cứ hoặc lưu trữ dữ liệu không đúng cách.",
+    "Xử lý tình huống bằng cảm tính, nóng vội hoặc thiếu tôn trọng quyền riêng tư.",
+    "Không cập nhật pháp luật lao động, bảo vệ dữ liệu cá nhân, phòng cháy chữa cháy và quy định nội bộ.",
+    "Không học công nghệ an ninh, phân tích dữ liệu, báo cáo quản trị và kỹ năng điều tra nội bộ."
+  ],
+  "faq": [
+    [
+      "Nghề an ninh doanh nghiệp có khác bảo vệ không?",
+      "Có. Bảo vệ thường tập trung vào tuần tra, trực chốt và kiểm soát hiện trường. An ninh doanh nghiệp rộng hơn, bao gồm đánh giá rủi ro, kiểm soát quy trình, điều tra nội bộ, phòng chống thất thoát, quản lý nhà cung cấp, bảo mật thông tin và báo cáo cho lãnh đạo."
+    ],
+    [
+      "Người không học ngành công an, quân đội có làm an ninh doanh nghiệp được không?",
+      "Có thể. Người học luật, quản trị, kỹ thuật, công nghệ thông tin, kiểm toán, nhân sự, vận hành hoặc từng làm bảo vệ chuyên nghiệp đều có thể chuyển sang nếu có kỷ luật, tư duy kiểm soát rủi ro, giao tiếp tốt và hiểu quy trình doanh nghiệp."
+    ],
+    [
+      "Làm an ninh có cần tiếng Anh không?",
+      "Ở doanh nghiệp Việt Nam nhỏ và vừa, tiếng Anh không phải lúc nào cũng bắt buộc. Nhưng ở doanh nghiệp FDI, khu công nghiệp, khách sạn, logistics, công nghệ hoặc tập đoàn, tiếng Anh là lợi thế lớn vì cần đọc quy trình, viết báo cáo và trao đổi với quản lý nước ngoài."
+    ],
+    [
+      "AI có thay thế nghề an ninh không?",
+      "AI sẽ hỗ trợ mạnh trong camera thông minh, phân tích log, cảnh báo bất thường và báo cáo sự cố. Tuy nhiên, xử lý hiện trường, phỏng vấn, đánh giá bối cảnh, ra quyết định và chịu trách nhiệm vẫn cần con người."
+    ],
+    [
+      "Muốn lên trưởng phòng an ninh cần gì?",
+      "Cần kinh nghiệm thực tế, khả năng quản lý đội nhóm, hiểu điều tra nội bộ, kiểm soát tuân thủ, quản lý nhà cung cấp, ngân sách, pháp luật liên quan và kỹ năng báo cáo rủi ro cho lãnh đạo."
+    ],
+    [
+      "Nghề an ninh có phù hợp với nữ không?",
+      "Có, đặc biệt ở các mảng kiểm soát tuân thủ an ninh, điều tra nội bộ, phân tích dữ liệu, quản lý hệ thống, kiểm soát ra vào, phòng chống thất thoát và quản trị rủi ro. Một số vị trí hiện trường nặng về ca kíp hoặc phản ứng khẩn cấp có thể yêu cầu thể lực và thời gian linh hoạt hơn."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện An ninh nhân dân",
+      "strength": "Mạnh về an ninh, điều tra, quản lý nhà nước về an ninh và nền tảng nghiệp vụ trong lĩnh vực công quyền.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Cảnh sát nhân dân",
+      "strength": "Phù hợp người quan tâm đến điều tra, trật tự, quản lý rủi ro xã hội và thực thi pháp luật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Luật Hà Nội",
+      "strength": "Có nền tảng pháp luật tốt, phù hợp với điều tra nội bộ, tuân thủ, xử lý kỷ luật và quản trị rủi ro pháp lý.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Luật TP.HCM",
+      "strength": "Phù hợp người muốn kết hợp an ninh doanh nghiệp với pháp chế, lao động, tuân thủ và bảo vệ dữ liệu cá nhân.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng quản trị, kiểm soát nội bộ, quản trị rủi ro và vận hành doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp người muốn phát triển theo hướng quản trị doanh nghiệp, kiểm soát, tuân thủ và quản lý rủi ro.",
+      "url": ""
+    }
+  ],
+  "conclusion": "An ninh là nghề có vai trò ngày càng quan trọng trong doanh nghiệp hiện đại, đặc biệt khi rủi ro không chỉ nằm ở tài sản vật lý mà còn ở con người, quy trình, dữ liệu, chuỗi cung ứng và uy tín tổ chức. Người làm nghề muốn đi xa cần vượt khỏi tư duy bảo vệ truyền thống, phát triển năng lực kiểm soát rủi ro, điều tra nội bộ, tuân thủ, công nghệ an ninh, bảo mật thông tin và giao tiếp cấp quản lý."
+}

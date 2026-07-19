@@ -1,0 +1,359 @@
+import plan0 from "./thi-cong-hien-truong.json";
+import plan1 from "./qs-quan-ly-khoi-luong-chi-phi-xay-dung.json";
+import plan2 from "./qaqc-xay-dung.json";
+import plan3 from "./hse-cong-trinh.json";
+import plan4 from "./bim.json";
+import plan5 from "./thiet-ke-ket-cau.json";
+import plan6 from "./giam-sat-cong-trinh.json";
+import plan7 from "./kien-truc-su.json";
+import plan8 from "./thiet-ke-noi-that.json";
+import plan9 from "./thiet-ke-canh-quan.json";
+import plan10 from "./trac-dia.json";
+import plan11 from "./quy-hoach-do-thi.json";
+import plan12 from "./ky-su-co-dien-cong-trinh.json";
+import plan13 from "./moi-gioi-bat-dong-san.json";
+import plan14 from "./dau-tu-phat-trien-du-an-bat-dong-san.json";
+import plan15 from "./quan-ly-van-hanh-bat-dong-san.json";
+import plan16 from "./tham-dinh-gia.json";
+import plan17 from "./quan-ly-tai-san.json";
+import plan18 from "./lap-trinh-phan-mem.json";
+import plan19 from "./phat-trien-ung-dung-di-dong.json";
+import plan20 from "./phat-trien-game.json";
+import plan21 from "./qaqc-phan-mem.json";
+import plan22 from "./business-analyst.json";
+import plan23 from "./product-manager.json";
+import plan24 from "./ui-ux-design.json";
+import plan25 from "./devops.json";
+import plan26 from "./cloud-engineer.json";
+import plan27 from "./an-ninh-mang.json";
+import plan28 from "./data-analyst.json";
+import plan29 from "./data-scientist.json";
+import plan30 from "./ai-engineer.json";
+import plan31 from "./ky-su-ai-automation.json";
+import plan32 from "./quan-tri-he-thong-ha-tang-it.json";
+import plan33 from "./digital-marketing.json";
+import plan34 from "./seo.json";
+import plan35 from "./performance-marketing.json";
+import plan36 from "./content-marketing.json";
+import plan37 from "./copywriting.json";
+import plan38 from "./social-media-marketing.json";
+import plan39 from "./branding.json";
+import plan40 from "./pr-quan-he-cong-chung.json";
+import plan41 from "./truyen-thong-doanh-nghiep.json";
+import plan42 from "./hoach-dinh-truyen-thong.json";
+import plan43 from "./thuong-mai-dien-tu.json";
+import plan44 from "./livestream-ban-hang.json";
+import plan45 from "./sang-tao-noi-dung-so.json";
+import plan46 from "./kinh-doanh-online.json";
+import plan47 from "./ban-hang-doanh-nghiep-b2b.json";
+import plan48 from "./ban-hang-tieu-dung-b2c.json";
+import plan49 from "./business-development.json";
+import plan50 from "./account-management.json";
+import plan51 from "./customer-success.json";
+import plan52 from "./cham-soc-khach-hang.json";
+import plan53 from "./ke-toan-doanh-nghiep.json";
+import plan54 from "./kiem-toan.json";
+import plan55 from "./tai-chinh-doanh-nghiep.json";
+import plan56 from "./phan-tich-tai-chinh.json";
+import plan57 from "./thue.json";
+import plan58 from "./ngan-hang-thuong-mai.json";
+import plan59 from "./chung-khoan.json";
+import plan60 from "./dau-tu-tai-chinh.json";
+import plan61 from "./bao-hiem.json";
+import plan62 from "./dinh-phi-bao-hiem.json";
+import plan63 from "./logistics.json";
+import plan64 from "./supply-chain-quan-ly-chuoi-cung-ung.json";
+import plan65 from "./xuat-nhap-khau.json";
+import plan66 from "./ngoai-thuong.json";
+import plan67 from "./procurement.json";
+import plan68 from "./kho-van.json";
+import plan69 from "./ke-hoach-san-xuat.json";
+import plan70 from "./hai-quan.json";
+import plan71 from "./tuyen-dung-talent-acquisition.json";
+import plan72 from "./headhunter.json";
+import plan73 from "./cb-luong-thuong-phuc-loi.json";
+import plan74 from "./ld-dao-tao-phat-trien.json";
+import plan75 from "./hrbp.json";
+import plan76 from "./hanh-chinh-van-phong.json";
+import plan77 from "./phap-che-doanh-nghiep.json";
+import plan78 from "./compliance-kiem-soat-tuan-thu.json";
+import plan79 from "./ky-su-co-khi.json";
+import plan80 from "./thiet-ke-co-khi.json";
+import plan81 from "./gia-cong-cnc.json";
+import plan82 from "./ky-thuat-che-tao-may.json";
+import plan83 from "./qaqc-nha-may.json";
+import plan84 from "./quan-ly-san-xuat.json";
+import plan85 from "./bao-tri-cong-nghiep.json";
+import plan86 from "./cai-tien-san-xuat.json";
+import plan87 from "./ky-thuat-o-to.json";
+import plan88 from "./ky-thuat-xe-dien.json";
+import plan89 from "./ky-su-dien.json";
+import plan90 from "./ky-su-dien-tu.json";
+import plan91 from "./tu-dong-hoa-cong-nghiep.json";
+import plan92 from "./plc-engineer.json";
+import plan93 from "./robot-cong-nghiep.json";
+import plan94 from "./thiet-ke-vi-mach.json";
+import plan95 from "./ky-thuat-ban-dan.json";
+import plan96 from "./ky-thuat-nhung.json";
+import plan97 from "./vien-thong.json";
+import plan98 from "./ky-thuat-nhiet-lanh.json";
+import plan99 from "./bac-si.json";
+import plan100 from "./dieu-duong.json";
+import plan101 from "./duoc-si.json";
+import plan102 from "./trinh-duoc-vien.json";
+import plan103 from "./ky-thuat-xet-nghiem.json";
+import plan104 from "./ky-thuat-chan-doan-hinh-anh.json";
+import plan105 from "./vat-ly-tri-lieu.json";
+import plan106 from "./dinh-duong.json";
+import plan107 from "./y-te-cong-cong.json";
+import plan108 from "./cham-soc-nguoi-cao-tuoi.json";
+import plan109 from "./nha-khoa.json";
+import plan110 from "./giao-vien-mam-non.json";
+import plan111 from "./giao-vien-pho-thong.json";
+import plan112 from "./giang-vien.json";
+import plan113 from "./giao-duc-dac-biet.json";
+import plan114 from "./giang-day-tieng-anh.json";
+import plan115 from "./bien-phien-dich.json";
+import plan116 from "./dao-tao-doanh-nghiep.json";
+import plan117 from "./instructional-design.json";
+import plan118 from "./quan-tri-khach-san.json";
+import plan119 from "./quan-tri-fb.json";
+import plan120 from "./dau-bep.json";
+import plan121 from "./bartender.json";
+import plan122 from "./barista.json";
+import plan123 from "./huong-dan-du-lich.json";
+import plan124 from "./dieu-hanh-tour.json";
+import plan125 from "./to-chuc-su-kien.json";
+import plan126 from "./tiep-vien-hang-khong.json";
+import plan127 from "./phi-cong-dan-dung.json";
+import plan128 from "./dieu-phoi-dich-vu-hang-khong.json";
+import plan129 from "./bao-chi.json";
+import plan130 from "./truyen-hinh.json";
+import plan131 from "./dien-anh.json";
+import plan132 from "./mc-dan-chuong-trinh.json";
+import plan133 from "./san-xuat-noi-dung.json";
+import plan134 from "./producer.json";
+import plan135 from "./am-nhac.json";
+import plan136 from "./nghe-thuat-bieu-dien.json";
+import plan137 from "./nhiep-anh.json";
+import plan138 from "./quay-dung-video.json";
+import plan139 from "./thiet-ke-do-hoa.json";
+import plan140 from "./motion-graphic.json";
+import plan141 from "./3d-design.json";
+import plan142 from "./thiet-ke-da-phuong-tien.json";
+import plan143 from "./hoa-si-minh-hoa.json";
+import plan144 from "./game-art.json";
+import plan145 from "./spa-cham-soc-da.json";
+import plan146 from "./nail-cham-soc-mong.json";
+import plan147 from "./trang-diem.json";
+import plan148 from "./cat-toc-nam.json";
+import plan149 from "./stylist.json";
+import plan150 from "./thiet-ke-thoi-trang.json";
+import plan151 from "./phun-xam-tham-my.json";
+import plan152 from "./nong-nghiep-cong-nghe-cao.json";
+import plan153 from "./cong-nghe-thuc-pham.json";
+import plan154 from "./chan-nuoi.json";
+import plan155 from "./thuy-san.json";
+import plan156 from "./moi-truong.json";
+import plan157 from "./thu-y.json";
+import plan158 from "./lam-nghiep.json";
+import plan159 from "./rd-nghien-cuu-phat-trien.json";
+import plan160 from "./cong-nghe-sinh-hoc.json";
+import plan161 from "./hoa-hoc-ung-dung.json";
+import plan162 from "./khoa-hoc-vat-lieu.json";
+import plan163 from "./cong-nghe-nano.json";
+import plan164 from "./nghien-cuu-khoa-hoc.json";
+import plan165 from "./hanh-chinh-nha-nuoc.json";
+import plan166 from "./cong-an.json";
+import plan167 from "./quan-doi.json";
+import plan168 from "./phong-chay-chua-chay.json";
+import plan169 from "./an-ninh.json";
+import plan170 from "./chinh-sach-cong.json";
+import plan171 from "./dien-lanh.json";
+import plan172 from "./dien-dan-dung.json";
+import plan173 from "./han.json";
+import plan174 from "./ky-thuat-sua-chua.json";
+import plan175 from "./van-hanh-may-cong-nghiep.json";
+import plan176 from "./may-mac.json";
+
+import type { JobPlanData } from "@/types/job-plan";
+
+export const JOB_PLAN_MAP: Record<string, JobPlanData> = {
+  "thi-cong-hien-truong": plan0 as JobPlanData,
+  "qs-quan-ly-khoi-luong-chi-phi-xay-dung": plan1 as JobPlanData,
+  "qaqc-xay-dung": plan2 as JobPlanData,
+  "hse-cong-trinh": plan3 as JobPlanData,
+  "bim": plan4 as JobPlanData,
+  "thiet-ke-ket-cau": plan5 as JobPlanData,
+  "giam-sat-cong-trinh": plan6 as JobPlanData,
+  "kien-truc-su": plan7 as JobPlanData,
+  "thiet-ke-noi-that": plan8 as JobPlanData,
+  "thiet-ke-canh-quan": plan9 as JobPlanData,
+  "trac-dia": plan10 as JobPlanData,
+  "quy-hoach-do-thi": plan11 as JobPlanData,
+  "ky-su-co-dien-cong-trinh": plan12 as JobPlanData,
+  "moi-gioi-bat-dong-san": plan13 as JobPlanData,
+  "dau-tu-phat-trien-du-an-bat-dong-san": plan14 as JobPlanData,
+  "quan-ly-van-hanh-bat-dong-san": plan15 as JobPlanData,
+  "tham-dinh-gia": plan16 as JobPlanData,
+  "quan-ly-tai-san": plan17 as JobPlanData,
+  "lap-trinh-phan-mem": plan18 as JobPlanData,
+  "phat-trien-ung-dung-di-dong": plan19 as JobPlanData,
+  "phat-trien-game": plan20 as JobPlanData,
+  "qaqc-phan-mem": plan21 as JobPlanData,
+  "business-analyst": plan22 as JobPlanData,
+  "product-manager": plan23 as JobPlanData,
+  "ui-ux-design": plan24 as JobPlanData,
+  "devops": plan25 as JobPlanData,
+  "cloud-engineer": plan26 as JobPlanData,
+  "an-ninh-mang": plan27 as JobPlanData,
+  "data-analyst": plan28 as JobPlanData,
+  "data-scientist": plan29 as JobPlanData,
+  "ai-engineer": plan30 as JobPlanData,
+  "ky-su-ai-automation": plan31 as JobPlanData,
+  "quan-tri-he-thong-ha-tang-it": plan32 as JobPlanData,
+  "digital-marketing": plan33 as JobPlanData,
+  "seo": plan34 as JobPlanData,
+  "performance-marketing": plan35 as JobPlanData,
+  "content-marketing": plan36 as JobPlanData,
+  "copywriting": plan37 as JobPlanData,
+  "social-media-marketing": plan38 as JobPlanData,
+  "branding": plan39 as JobPlanData,
+  "pr-quan-he-cong-chung": plan40 as JobPlanData,
+  "truyen-thong-doanh-nghiep": plan41 as JobPlanData,
+  "hoach-dinh-truyen-thong": plan42 as JobPlanData,
+  "thuong-mai-dien-tu": plan43 as JobPlanData,
+  "livestream-ban-hang": plan44 as JobPlanData,
+  "sang-tao-noi-dung-so": plan45 as JobPlanData,
+  "kinh-doanh-online": plan46 as JobPlanData,
+  "ban-hang-doanh-nghiep-b2b": plan47 as JobPlanData,
+  "ban-hang-tieu-dung-b2c": plan48 as JobPlanData,
+  "business-development": plan49 as JobPlanData,
+  "account-management": plan50 as JobPlanData,
+  "customer-success": plan51 as JobPlanData,
+  "cham-soc-khach-hang": plan52 as JobPlanData,
+  "ke-toan-doanh-nghiep": plan53 as JobPlanData,
+  "kiem-toan": plan54 as JobPlanData,
+  "tai-chinh-doanh-nghiep": plan55 as JobPlanData,
+  "phan-tich-tai-chinh": plan56 as JobPlanData,
+  "thue": plan57 as JobPlanData,
+  "ngan-hang-thuong-mai": plan58 as JobPlanData,
+  "chung-khoan": plan59 as JobPlanData,
+  "dau-tu-tai-chinh": plan60 as JobPlanData,
+  "bao-hiem": plan61 as JobPlanData,
+  "dinh-phi-bao-hiem": plan62 as JobPlanData,
+  "logistics": plan63 as JobPlanData,
+  "supply-chain-quan-ly-chuoi-cung-ung": plan64 as JobPlanData,
+  "xuat-nhap-khau": plan65 as JobPlanData,
+  "ngoai-thuong": plan66 as JobPlanData,
+  "procurement": plan67 as JobPlanData,
+  "kho-van": plan68 as JobPlanData,
+  "ke-hoach-san-xuat": plan69 as JobPlanData,
+  "hai-quan": plan70 as JobPlanData,
+  "tuyen-dung-talent-acquisition": plan71 as JobPlanData,
+  "headhunter": plan72 as JobPlanData,
+  "cb-luong-thuong-phuc-loi": plan73 as JobPlanData,
+  "ld-dao-tao-phat-trien": plan74 as JobPlanData,
+  "hrbp": plan75 as JobPlanData,
+  "hanh-chinh-van-phong": plan76 as JobPlanData,
+  "phap-che-doanh-nghiep": plan77 as JobPlanData,
+  "compliance-kiem-soat-tuan-thu": plan78 as JobPlanData,
+  "ky-su-co-khi": plan79 as JobPlanData,
+  "thiet-ke-co-khi": plan80 as JobPlanData,
+  "gia-cong-cnc": plan81 as JobPlanData,
+  "ky-thuat-che-tao-may": plan82 as JobPlanData,
+  "qaqc-nha-may": plan83 as JobPlanData,
+  "quan-ly-san-xuat": plan84 as JobPlanData,
+  "bao-tri-cong-nghiep": plan85 as JobPlanData,
+  "cai-tien-san-xuat": plan86 as JobPlanData,
+  "ky-thuat-o-to": plan87 as JobPlanData,
+  "ky-thuat-xe-dien": plan88 as JobPlanData,
+  "ky-su-dien": plan89 as JobPlanData,
+  "ky-su-dien-tu": plan90 as JobPlanData,
+  "tu-dong-hoa-cong-nghiep": plan91 as JobPlanData,
+  "plc-engineer": plan92 as JobPlanData,
+  "robot-cong-nghiep": plan93 as JobPlanData,
+  "thiet-ke-vi-mach": plan94 as JobPlanData,
+  "ky-thuat-ban-dan": plan95 as JobPlanData,
+  "ky-thuat-nhung": plan96 as JobPlanData,
+  "vien-thong": plan97 as JobPlanData,
+  "ky-thuat-nhiet-lanh": plan98 as JobPlanData,
+  "bac-si": plan99 as JobPlanData,
+  "dieu-duong": plan100 as JobPlanData,
+  "duoc-si": plan101 as JobPlanData,
+  "trinh-duoc-vien": plan102 as JobPlanData,
+  "ky-thuat-xet-nghiem": plan103 as JobPlanData,
+  "ky-thuat-chan-doan-hinh-anh": plan104 as JobPlanData,
+  "vat-ly-tri-lieu": plan105 as JobPlanData,
+  "dinh-duong": plan106 as JobPlanData,
+  "y-te-cong-cong": plan107 as JobPlanData,
+  "cham-soc-nguoi-cao-tuoi": plan108 as JobPlanData,
+  "nha-khoa": plan109 as JobPlanData,
+  "giao-vien-mam-non": plan110 as JobPlanData,
+  "giao-vien-pho-thong": plan111 as JobPlanData,
+  "giang-vien": plan112 as JobPlanData,
+  "giao-duc-dac-biet": plan113 as JobPlanData,
+  "giang-day-tieng-anh": plan114 as JobPlanData,
+  "bien-phien-dich": plan115 as JobPlanData,
+  "dao-tao-doanh-nghiep": plan116 as JobPlanData,
+  "instructional-design": plan117 as JobPlanData,
+  "quan-tri-khach-san": plan118 as JobPlanData,
+  "quan-tri-fb": plan119 as JobPlanData,
+  "dau-bep": plan120 as JobPlanData,
+  "bartender": plan121 as JobPlanData,
+  "barista": plan122 as JobPlanData,
+  "huong-dan-du-lich": plan123 as JobPlanData,
+  "dieu-hanh-tour": plan124 as JobPlanData,
+  "to-chuc-su-kien": plan125 as JobPlanData,
+  "tiep-vien-hang-khong": plan126 as JobPlanData,
+  "phi-cong-dan-dung": plan127 as JobPlanData,
+  "dieu-phoi-dich-vu-hang-khong": plan128 as JobPlanData,
+  "bao-chi": plan129 as JobPlanData,
+  "truyen-hinh": plan130 as JobPlanData,
+  "dien-anh": plan131 as JobPlanData,
+  "mc-dan-chuong-trinh": plan132 as JobPlanData,
+  "san-xuat-noi-dung": plan133 as JobPlanData,
+  "producer": plan134 as JobPlanData,
+  "am-nhac": plan135 as JobPlanData,
+  "nghe-thuat-bieu-dien": plan136 as JobPlanData,
+  "nhiep-anh": plan137 as JobPlanData,
+  "quay-dung-video": plan138 as JobPlanData,
+  "thiet-ke-do-hoa": plan139 as JobPlanData,
+  "motion-graphic": plan140 as JobPlanData,
+  "3d-design": plan141 as JobPlanData,
+  "thiet-ke-da-phuong-tien": plan142 as JobPlanData,
+  "hoa-si-minh-hoa": plan143 as JobPlanData,
+  "game-art": plan144 as JobPlanData,
+  "spa-cham-soc-da": plan145 as JobPlanData,
+  "nail-cham-soc-mong": plan146 as JobPlanData,
+  "trang-diem": plan147 as JobPlanData,
+  "cat-toc-nam": plan148 as JobPlanData,
+  "stylist": plan149 as JobPlanData,
+  "thiet-ke-thoi-trang": plan150 as JobPlanData,
+  "phun-xam-tham-my": plan151 as JobPlanData,
+  "nong-nghiep-cong-nghe-cao": plan152 as JobPlanData,
+  "cong-nghe-thuc-pham": plan153 as JobPlanData,
+  "chan-nuoi": plan154 as JobPlanData,
+  "thuy-san": plan155 as JobPlanData,
+  "moi-truong": plan156 as JobPlanData,
+  "thu-y": plan157 as JobPlanData,
+  "lam-nghiep": plan158 as JobPlanData,
+  "rd-nghien-cuu-phat-trien": plan159 as JobPlanData,
+  "cong-nghe-sinh-hoc": plan160 as JobPlanData,
+  "hoa-hoc-ung-dung": plan161 as JobPlanData,
+  "khoa-hoc-vat-lieu": plan162 as JobPlanData,
+  "cong-nghe-nano": plan163 as JobPlanData,
+  "nghien-cuu-khoa-hoc": plan164 as JobPlanData,
+  "hanh-chinh-nha-nuoc": plan165 as JobPlanData,
+  "cong-an": plan166 as JobPlanData,
+  "quan-doi": plan167 as JobPlanData,
+  "phong-chay-chua-chay": plan168 as JobPlanData,
+  "an-ninh": plan169 as JobPlanData,
+  "chinh-sach-cong": plan170 as JobPlanData,
+  "dien-lanh": plan171 as JobPlanData,
+  "dien-dan-dung": plan172 as JobPlanData,
+  "han": plan173 as JobPlanData,
+  "ky-thuat-sua-chua": plan174 as JobPlanData,
+  "van-hanh-may-cong-nghiep": plan175 as JobPlanData,
+  "may-mac": plan176 as JobPlanData,
+};

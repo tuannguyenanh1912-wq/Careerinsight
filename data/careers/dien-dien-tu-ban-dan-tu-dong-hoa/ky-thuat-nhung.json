@@ -1,0 +1,703 @@
+{
+  "context": {
+    "field": "Điện – Điện tử – Bán dẫn – Tự động hóa",
+    "fieldUrl": "/linh-vuc/dien-dien-tu-ban-dan-tu-dong-hoa",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Kỹ thuật nhúng",
+  "lead": "Kỹ thuật nhúng là nghề phù hợp với người thích kết hợp phần cứng, phần mềm, vi điều khiển và các hệ thống điện tử thực tế. Đây là nhóm nghề quan trọng trong thiết bị thông minh, ô tô, IoT, robot, thiết bị y tế, viễn thông, nhà máy thông minh và công nghiệp bán dẫn. Người làm kỹ thuật nhúng cần vượt khỏi việc viết mã đơn thuần, hiểu kiến trúc phần cứng, giao tiếp ngoại vi, hệ điều hành thời gian thực, kiểm thử, an toàn hệ thống và khả năng tối ưu sản phẩm chạy ổn định trên thiết bị thật.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích phần cứng và phần mềm",
+        "ci-good"
+      ],
+      [
+        "Tư duy logic tốt",
+        "ci-good"
+      ],
+      [
+        "Kiên nhẫn sửa lỗi",
+        "ci-good"
+      ],
+      [
+        "Áp lực kiểm thử thiết bị thật",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ghét chi tiết kỹ thuật",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình"
+      ],
+      [
+        "Sáng tạo kỹ thuật",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu cả phần mềm nhúng, vi điều khiển, mạch điện tử và cách thiết bị hoạt động ngoài thực tế.",
+      "Kiên nhẫn tìm lỗi khó, đọc tài liệu kỹ thuật và kiểm tra tín hiệu bằng thiết bị đo.",
+      "Có khả năng tối ưu bộ nhớ, tốc độ xử lý, tiêu thụ điện và độ ổn định hệ thống.",
+      "Biết phối hợp với kỹ sư điện tử, cơ khí, kiểm thử, sản xuất và quản lý sản phẩm."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Kỹ thuật nhúng"
+    ],
+    [
+      "Tên quốc tế",
+      "Embedded Engineering"
+    ],
+    [
+      "Lĩnh vực",
+      "Điện – điện tử – bán dẫn – tự động hóa"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, phần mềm gần phần cứng, hệ thống thiết bị"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–42"
+    ],
+    [
+      "Môi trường",
+      "Phòng nghiên cứu phát triển, phòng thử nghiệm, nhà máy, công ty công nghệ, dự án sản phẩm"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kỹ sư điện tử, thiết kế mạch, kiểm thử, sản xuất, tự động hóa, thiết kế vi mạch, nhà cung cấp linh kiện, quản lý sản phẩm"
+    ]
+  ],
+  "path": [
+    {
+      "key": "embedded-engineer",
+      "title": "Kỹ sư nhúng",
+      "income": "12–25 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề kỹ thuật nhúng, thường tham gia viết chương trình cho vi điều khiển, kiểm thử chức năng, tích hợp cảm biến, giao tiếp ngoại vi và sửa lỗi thiết bị.",
+      "insight": "Đây là giai đoạn xây nền rất quan trọng. Người mới nên học chắc C/C++, cấu trúc dữ liệu cơ bản, vi điều khiển, giao tiếp ngoại vi và cách đọc tài liệu linh kiện thay vì chỉ sao chép thư viện mẫu.",
+      "tasks": [
+        "Viết và kiểm thử chương trình cho vi điều khiển",
+        "Tích hợp cảm biến, mô-đun truyền thông và thiết bị ngoại vi",
+        "Sửa lỗi phần mềm nhúng trên mạch thật",
+        "Đọc tài liệu kỹ thuật và hỗ trợ kiểm thử sản phẩm"
+      ],
+      "skills": [
+        "C/C++",
+        "Vi điều khiển",
+        "Giao tiếp UART, SPI, I2C",
+        "Sửa lỗi cơ bản bằng thiết bị đo"
+      ],
+      "next": [
+        "Nắm chắc C/C++, con trỏ, bộ nhớ, ngắt và thanh ghi",
+        "Làm được dự án với ít nhất một dòng vi điều khiển phổ biến",
+        "Hiểu giao tiếp ngoại vi, cảm biến và cách kiểm tra tín hiệu",
+        "Rèn thói quen viết mã rõ ràng, dễ kiểm thử và dễ bảo trì"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu linh kiện, tài liệu kỹ thuật, ghi chú ứng dụng và email kỹ thuật bằng tiếng Anh.",
+        "skills": "C/C++, vi điều khiển, kiểm thử thiết bị thật, quản lý mã nguồn bằng Git và quy trình phát triển sản phẩm.",
+        "discipline": "Yêu cầu cao về tài liệu, kiểm thử, quản lý phiên bản và tuân thủ quy trình kỹ thuật."
+      }
+    },
+    {
+      "key": "senior-embedded-engineer",
+      "title": "Kỹ sư nhúng cấp cao",
+      "income": "25–45 triệu/tháng",
+      "desc": "Phụ trách các mô-đun quan trọng của sản phẩm, có khả năng thiết kế kiến trúc phần mềm nhúng, tối ưu hiệu năng, xử lý lỗi phức tạp và hướng dẫn kỹ sư trẻ.",
+      "insight": "Kỹ sư nhúng cấp cao cần chuyển từ viết chức năng đơn lẻ sang tư duy hệ thống. Giá trị lớn nằm ở khả năng thiết kế ổn định, tối ưu tài nguyên và xử lý lỗi khó trên thiết bị thật.",
+      "tasks": [
+        "Thiết kế kiến trúc phần mềm nhúng cho mô-đun sản phẩm",
+        "Tối ưu bộ nhớ, tốc độ xử lý và tiêu thụ điện",
+        "Xử lý lỗi khó liên quan đến phần cứng, thời gian thực hoặc truyền thông",
+        "Rà soát mã, hướng dẫn kỹ sư trẻ và chuẩn hóa tài liệu kỹ thuật"
+      ],
+      "skills": [
+        "Thiết kế phần mềm nhúng",
+        "Hệ điều hành thời gian thực",
+        "Tối ưu tài nguyên",
+        "Phân tích lỗi hệ thống"
+      ],
+      "next": [
+        "Hiểu kiến trúc hệ thống nhúng tổng thể",
+        "Có kinh nghiệm thiết kế trình điều khiển thiết bị hoặc lớp phần mềm nền",
+        "Biết xây dựng quy trình kiểm thử và tự động hóa kiểm thử cơ bản",
+        "Rèn kỹ năng dẫn dắt kỹ thuật và trao đổi với phần cứng, kiểm thử, sản xuất"
+      ],
+      "fdi": {
+        "salary": "40–70 triệu/tháng",
+        "english": "Cần đọc tài liệu chuyên sâu, viết tài liệu thiết kế và trao đổi kỹ thuật bằng tiếng Anh.",
+        "skills": "Hệ điều hành thời gian thực, Linux nhúng, trình điều khiển thiết bị, kiểm thử tự động, Git, quy trình phát triển chuyên nghiệp.",
+        "discipline": "Áp lực cao về chất lượng mã, độ ổn định sản phẩm, kiểm thử hồi quy và khả năng truy vết lỗi."
+      }
+    },
+    {
+      "key": "embedded-team-leader",
+      "title": "Trưởng nhóm nhúng",
+      "income": "40–70 triệu/tháng",
+      "desc": "Quản lý nhóm kỹ sư nhúng, phân chia nhiệm vụ, kiểm soát tiến độ kỹ thuật, rà soát thiết kế, xử lý rủi ro và phối hợp với các nhóm liên quan.",
+      "insight": "Đây là bước chuyển từ chuyên gia cá nhân sang người dẫn dắt kỹ thuật. Trưởng nhóm nhúng cần vừa đủ sâu để ra quyết định kỹ thuật, vừa đủ rộng để quản lý tiến độ, chất lượng và con người.",
+      "tasks": [
+        "Phân công công việc cho nhóm kỹ sư nhúng",
+        "Rà soát thiết kế, mã nguồn và kế hoạch kiểm thử",
+        "Phối hợp với nhóm phần cứng, kiểm thử, sản xuất và quản lý sản phẩm",
+        "Theo dõi tiến độ, rủi ro kỹ thuật và chất lượng phát hành"
+      ],
+      "skills": [
+        "Lãnh đạo nhóm kỹ thuật",
+        "Thiết kế hệ thống nhúng",
+        "Quản lý tiến độ kỹ thuật",
+        "Rà soát mã và tài liệu"
+      ],
+      "next": [
+        "Biết quản lý nhiều mô-đun hoặc nhiều dòng sản phẩm",
+        "Có năng lực xây dựng chuẩn mã, chuẩn kiểm thử và quy trình phát hành",
+        "Rèn kỹ năng giao tiếp với khách hàng nội bộ, sản xuất và lãnh đạo",
+        "Phát triển tư duy quản lý nguồn lực, rủi ro và ngân sách kỹ thuật"
+      ],
+      "fdi": {
+        "salary": "60–100 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp kỹ thuật, viết tài liệu, báo cáo tiến độ và phối hợp với nhóm quốc tế.",
+        "skills": "Quản lý nhóm, kiến trúc hệ thống, quy trình phát triển phần mềm nhúng, kiểm thử tự động, quản lý phát hành.",
+        "discipline": "Yêu cầu rõ ràng về kế hoạch, chất lượng, trách nhiệm kỹ thuật và khả năng xử lý sự cố đúng quy trình."
+      }
+    },
+    {
+      "key": "embedded-systems-manager",
+      "title": "Trưởng phòng hệ thống nhúng",
+      "income": "60–120 triệu/tháng",
+      "desc": "Quản lý phòng hoặc bộ phận hệ thống nhúng, chịu trách nhiệm về kiến trúc kỹ thuật, nguồn lực, chất lượng sản phẩm, lộ trình công nghệ và phối hợp liên phòng ban.",
+      "insight": "Ở cấp trưởng phòng, kỹ năng kỹ thuật vẫn quan trọng nhưng không còn đủ. Người làm tốt cần quản lý đội ngũ, ngân sách, quy trình, chất lượng, chiến lược sản phẩm và năng lực phát triển dài hạn của bộ phận.",
+      "tasks": [
+        "Xây dựng định hướng kỹ thuật cho hệ thống nhúng",
+        "Quản lý đội ngũ kỹ sư, kế hoạch nhân sự và năng lực chuyên môn",
+        "Chuẩn hóa quy trình phát triển, kiểm thử và phát hành sản phẩm",
+        "Làm việc với lãnh đạo, sản xuất, khách hàng và đối tác công nghệ"
+      ],
+      "skills": [
+        "Quản lý bộ phận kỹ thuật",
+        "Kiến trúc hệ thống",
+        "Quản lý chất lượng sản phẩm",
+        "Hoạch định công nghệ"
+      ],
+      "next": [
+        "Xây dựng năng lực kỹ thuật lõi cho doanh nghiệp",
+        "Quản lý danh mục sản phẩm hoặc nhiều nền tảng công nghệ",
+        "Biết cân bằng chất lượng, tiến độ, chi phí và rủi ro",
+        "Phát triển năng lực quản trị cấp cao và định hướng đổi mới công nghệ"
+      ],
+      "fdi": {
+        "salary": "100–180 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, khách hàng, đối tác, nhà cung cấp linh kiện và nhóm kỹ thuật quốc tế.",
+        "skills": "Quản trị bộ phận nghiên cứu phát triển, chiến lược nền tảng nhúng, quản lý chất lượng, an toàn hệ thống, quản lý nhà cung cấp.",
+        "discipline": "Áp lực cao về chất lượng sản phẩm, chi phí lỗi, tiến độ phát hành và năng lực giữ chân nhân sự kỹ thuật."
+      }
+    },
+    {
+      "key": "embedded-technical-director",
+      "title": "Giám đốc kỹ thuật nhúng",
+      "income": "100–250+ triệu/tháng",
+      "desc": "Cấp lãnh đạo kỹ thuật cao, chịu trách nhiệm chiến lược công nghệ nhúng, nền tảng sản phẩm, đội ngũ kỹ thuật, ngân sách nghiên cứu phát triển và năng lực cạnh tranh công nghệ của doanh nghiệp.",
+      "insight": "Ở cấp giám đốc kỹ thuật nhúng, năng lực lập trình chỉ là nền tảng. Điều quan trọng hơn là xây dựng chiến lược công nghệ, kiến trúc nền tảng, tiêu chuẩn kỹ thuật, đội ngũ kế thừa và khả năng biến công nghệ thành sản phẩm thương mại.",
+      "tasks": [
+        "Xây dựng chiến lược công nghệ nhúng và nền tảng sản phẩm",
+        "Quản lý ngân sách nghiên cứu phát triển và nguồn lực kỹ thuật",
+        "Ra quyết định về kiến trúc, tiêu chuẩn, bảo mật, an toàn và lộ trình công nghệ",
+        "Làm việc với ban lãnh đạo, khách hàng lớn, đối tác công nghệ và nhà cung cấp linh kiện"
+      ],
+      "skills": [
+        "Chiến lược công nghệ",
+        "Lãnh đạo kỹ thuật cấp cao",
+        "Quản trị nền tảng sản phẩm",
+        "Ra quyết định về rủi ro kỹ thuật"
+      ],
+      "next": [
+        "Giám đốc công nghệ",
+        "Giám đốc nghiên cứu phát triển",
+        "Cố vấn công nghệ nhúng và IoT",
+        "Sáng lập hoặc điều hành doanh nghiệp sản phẩm công nghệ phần cứng"
+      ],
+      "fdi": {
+        "salary": "180–350+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành, có thể trình bày chiến lược, đàm phán kỹ thuật và làm việc với tập đoàn quốc tế.",
+        "skills": "Chiến lược sản phẩm công nghệ, quản trị nghiên cứu phát triển, an toàn hệ thống, bảo mật thiết bị, quản lý danh mục nền tảng kỹ thuật.",
+        "discipline": "Áp lực rất cao về định hướng công nghệ, chi phí sai lầm kỹ thuật, bảo mật, chất lượng sản phẩm và trách nhiệm lãnh đạo."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-firmware",
+      "title": "Kỹ sư firmware",
+      "short": "Viết phần mềm điều khiển trực tiếp phần cứng, vi điều khiển, cảm biến, mô-đun truyền thông và thiết bị ngoại vi.",
+      "subtitle": "Vị trí phổ biến nhất trong nghề kỹ thuật nhúng.",
+      "role": "Phát triển phần mềm chạy trực tiếp trên vi điều khiển hoặc bộ xử lý nhúng để điều khiển thiết bị, thu thập dữ liệu và giao tiếp với các thành phần khác.",
+      "responsibilities": [
+        "Đảm bảo thiết bị hoạt động đúng chức năng và ổn định trên phần cứng thật.",
+        "Tối ưu bộ nhớ, tốc độ xử lý, tiêu thụ điện và khả năng khôi phục lỗi.",
+        "Phối hợp với kỹ sư điện tử, kiểm thử và sản xuất để hoàn thiện sản phẩm."
+      ],
+      "tasks": [
+        "Viết chương trình điều khiển cảm biến, nút bấm, màn hình, động cơ hoặc mô-đun truyền thông.",
+        "Làm việc với giao tiếp UART, SPI, I2C, CAN, USB hoặc Ethernet tùy sản phẩm.",
+        "Sửa lỗi bằng trình gỡ lỗi, dao động ký, máy phân tích tín hiệu hoặc nhật ký hệ thống.",
+        "Viết tài liệu kỹ thuật, hướng dẫn kiểm thử và ghi chú phát hành."
+      ],
+      "skills": [
+        "C/C++",
+        "Vi điều khiển",
+        "Giao tiếp ngoại vi",
+        "Sửa lỗi phần cứng – phần mềm"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành điện tử, kỹ thuật máy tính, tự động hóa, cơ điện tử, viễn thông hoặc công nghệ thông tin.",
+        "Có thể trái ngành nếu có dự án thực tế về vi điều khiển, mạch điện tử và lập trình C/C++."
+      ],
+      "day": [
+        "Sáng kiểm tra lỗi tồn, yêu cầu chức năng và trạng thái phần cứng thử nghiệm.",
+        "Trong ngày viết mã, nạp chương trình, đo tín hiệu, sửa lỗi và phối hợp với phần cứng.",
+        "Cuối ngày cập nhật mã nguồn, tài liệu, kết quả kiểm thử và vấn đề cần xử lý."
+      ],
+      "next": "Muốn lên kỹ sư nhúng cấp cao cần hiểu sâu kiến trúc vi điều khiển, hệ điều hành thời gian thực, kiểm thử tự động và thiết kế phần mềm ổn định."
+    },
+    {
+      "key": "ky-su-he-thong-nhung",
+      "title": "Kỹ sư hệ thống nhúng",
+      "short": "Thiết kế, tích hợp và kiểm soát toàn bộ hệ thống nhúng gồm phần mềm, phần cứng, giao tiếp, nguồn, cảm biến và kết nối.",
+      "subtitle": "Phù hợp người có tư duy hệ thống và thích giải quyết bài toán tích hợp phức tạp.",
+      "role": "Phân tích yêu cầu, thiết kế kiến trúc hệ thống nhúng, lựa chọn nền tảng kỹ thuật và đảm bảo các mô-đun phần cứng – phần mềm hoạt động đồng bộ.",
+      "responsibilities": [
+        "Đảm bảo kiến trúc hệ thống đáp ứng yêu cầu chức năng, hiệu năng, độ tin cậy và chi phí.",
+        "Phối hợp giữa phần cứng, phần mềm, kiểm thử, sản xuất và quản lý sản phẩm.",
+        "Đánh giá rủi ro kỹ thuật, khả năng mở rộng, khả năng bảo trì và bảo mật thiết bị."
+      ],
+      "tasks": [
+        "Phân tích yêu cầu sản phẩm và chuyển thành yêu cầu kỹ thuật.",
+        "Thiết kế sơ đồ kiến trúc hệ thống, luồng dữ liệu và giao tiếp giữa mô-đun.",
+        "Tích hợp vi điều khiển, cảm biến, truyền thông, nguồn và phần mềm điều khiển.",
+        "Rà soát lỗi hệ thống, kiểm thử tích hợp và đánh giá độ ổn định."
+      ],
+      "skills": [
+        "Kiến trúc hệ thống",
+        "Tích hợp phần cứng – phần mềm",
+        "Phân tích yêu cầu",
+        "Kiểm thử hệ thống"
+      ],
+      "degree": [
+        "Đại học ngành điện tử, kỹ thuật máy tính, tự động hóa, cơ điện tử, viễn thông hoặc hệ thống nhúng.",
+        "Ưu tiên người đã có kinh nghiệm firmware, phần cứng hoặc kiểm thử sản phẩm nhúng."
+      ],
+      "day": [
+        "Sáng rà soát yêu cầu, lỗi tích hợp và kế hoạch kiểm thử.",
+        "Trong ngày làm việc với nhiều nhóm để giải quyết vấn đề giao tiếp, hiệu năng, nguồn, nhiễu hoặc phần mềm.",
+        "Cuối ngày cập nhật tài liệu kiến trúc, ma trận yêu cầu và trạng thái rủi ro kỹ thuật."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm nhúng, kiến trúc sư hệ thống nhúng hoặc trưởng phòng hệ thống nhúng."
+    },
+    {
+      "key": "ky-su-vi-dieu-khien",
+      "title": "Kỹ sư vi điều khiển",
+      "short": "Phát triển chương trình điều khiển trên các dòng vi điều khiển, làm việc sát với thanh ghi, ngắt, bộ định thời, ngoại vi và năng lượng thấp.",
+      "subtitle": "Phù hợp người thích kỹ thuật gần phần cứng và tối ưu tài nguyên.",
+      "role": "Lập trình và tối ưu ứng dụng chạy trên vi điều khiển trong thiết bị điện tử, điều khiển công nghiệp, IoT, robot, thiết bị gia dụng hoặc thiết bị đo lường.",
+      "responsibilities": [
+        "Đảm bảo vi điều khiển điều khiển chính xác các chức năng của thiết bị.",
+        "Tối ưu tài nguyên bộ nhớ, thời gian xử lý, tiêu thụ điện và độ ổn định.",
+        "Hỗ trợ lựa chọn vi điều khiển, ngoại vi, sơ đồ chân và phương án giao tiếp."
+      ],
+      "tasks": [
+        "Cấu hình ngắt, bộ định thời, ADC, PWM, DMA và các ngoại vi khác.",
+        "Viết chương trình điều khiển cảm biến, động cơ, hiển thị hoặc giao tiếp không dây.",
+        "Tối ưu mã cho thiết bị tiêu thụ điện thấp hoặc tài nguyên hạn chế.",
+        "Kiểm tra lỗi liên quan đến thời gian thực, nhiễu, treo hệ thống hoặc mất dữ liệu."
+      ],
+      "skills": [
+        "C/C++ mức thấp",
+        "Thanh ghi và ngoại vi vi điều khiển",
+        "Tối ưu bộ nhớ",
+        "Thiết bị đo và gỡ lỗi"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng điện tử, tự động hóa, kỹ thuật máy tính, cơ điện tử hoặc ngành kỹ thuật liên quan.",
+        "Dự án cá nhân với STM32, ESP32, AVR, PIC hoặc các dòng vi điều khiển tương tự là lợi thế."
+      ],
+      "day": [
+        "Sáng kiểm tra lỗi phần mềm, tín hiệu và trạng thái mạch thử nghiệm.",
+        "Trong ngày cấu hình ngoại vi, viết mã điều khiển, nạp chương trình và đo kiểm.",
+        "Cuối ngày lưu kết quả thử nghiệm, cập nhật mã nguồn và ghi chú lỗi."
+      ],
+      "next": "Có thể phát triển thành kỹ sư firmware, kỹ sư hệ thống nhúng hoặc kỹ sư nhúng cấp cao."
+    }
+  ],
+  "skills": [
+    {
+      "name": "C/C++",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Vi điều khiển và giao tiếp ngoại vi",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Sửa lỗi phần cứng – phần mềm",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Hệ điều hành thời gian thực",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Linux nhúng",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "STM32CubeIDE",
+          "url": ""
+        },
+        {
+          "text": "Keil",
+          "url": ""
+        },
+        {
+          "text": "IAR Embedded Workbench",
+          "url": ""
+        },
+        {
+          "text": "Visual Studio Code",
+          "url": ""
+        },
+        {
+          "text": "Git",
+          "url": ""
+        },
+        {
+          "text": "CMake",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Nền tảng và công nghệ",
+      "items": [
+        {
+          "text": "STM32",
+          "url": ""
+        },
+        {
+          "text": "ESP32",
+          "url": ""
+        },
+        {
+          "text": "ARM Cortex-M",
+          "url": ""
+        },
+        {
+          "text": "FreeRTOS",
+          "url": ""
+        },
+        {
+          "text": "Linux nhúng",
+          "url": ""
+        },
+        {
+          "text": "Zephyr",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Thiết bị đo và lợi thế thêm",
+      "items": [
+        {
+          "text": "Dao động ký",
+          "url": ""
+        },
+        {
+          "text": "Máy phân tích tín hiệu logic",
+          "url": ""
+        },
+        {
+          "text": "JTAG/SWD Debugger",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh tài liệu kỹ thuật",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức mạch điện tử",
+          "url": ""
+        },
+        {
+          "text": "An toàn chức năng cho hệ thống nhúng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết đoạn mã mẫu",
+      "Cao",
+      "AI có thể hỗ trợ tạo đoạn mã C/C++, ví dụ cấu hình ngoại vi, xử lý chuỗi, giao thức hoặc khung kiểm thử, nhưng vẫn cần kỹ sư kiểm tra trên phần cứng thật."
+    ],
+    [
+      "Sửa lỗi phần mềm thông thường",
+      "Trung bình",
+      "AI có thể gợi ý nguyên nhân lỗi, đọc nhật ký và giải thích mã, nhưng các lỗi liên quan đến tín hiệu, nhiễu, thời gian thực hoặc phần cứng vẫn cần kinh nghiệm thực tế."
+    ],
+    [
+      "Tạo tài liệu kỹ thuật và kiểm thử",
+      "Trung bình – cao",
+      "AI hỗ trợ viết tài liệu, trường hợp kiểm thử và bảng yêu cầu, giúp tăng năng suất nếu dữ liệu đầu vào rõ ràng."
+    ],
+    [
+      "Thiết kế kiến trúc hệ thống nhúng",
+      "Thấp – trung bình",
+      "AI có thể hỗ trợ tham khảo phương án, nhưng quyết định kiến trúc, an toàn, bảo mật, chi phí linh kiện và độ tin cậy vẫn cần kỹ sư có kinh nghiệm chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ học viết mã, cần hiểu phần cứng, vi điều khiển, tín hiệu, nguồn, nhiễu và kiểm thử thiết bị thật.",
+      "Sử dụng AI như trợ lý viết mã, đọc tài liệu, tạo kiểm thử và rà soát lỗi, nhưng phải biết kiểm chứng bằng thiết bị đo.",
+      "Nâng cấp lên thiết kế hệ thống, hệ điều hành thời gian thực, Linux nhúng, bảo mật thiết bị và kiểm thử tự động.",
+      "Học quy trình phát triển sản phẩm, quản lý phiên bản, tài liệu kỹ thuật và kiểm soát chất lượng.",
+      "Phát triển tiếng Anh kỹ thuật vì phần lớn tài liệu linh kiện, bộ công cụ và tiêu chuẩn đều bằng tiếng Anh."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu gắn với thiết bị thông minh và nhà máy số",
+      "Kỹ thuật nhúng tiếp tục quan trọng trong IoT, thiết bị gia dụng thông minh, tự động hóa, robot, ô tô, thiết bị y tế, viễn thông và sản phẩm điện tử xuất khẩu."
+    ],
+    [
+      "Bán dẫn kéo theo nhu cầu hệ thống nhúng",
+      "Khi chuỗi cung ứng điện tử và bán dẫn mở rộng tại Việt Nam, nhu cầu kỹ sư hiểu phần cứng, firmware, kiểm thử và tích hợp hệ thống sẽ tăng."
+    ],
+    [
+      "AI làm tăng năng suất nhưng không thay thế hoàn toàn",
+      "AI hỗ trợ viết mã và tài liệu, nhưng thiết bị nhúng cần kiểm chứng trên phần cứng thật, tối ưu tài nguyên, xử lý lỗi thời gian thực và đảm bảo độ tin cậy."
+    ],
+    [
+      "Kỹ sư biết cả nhúng và điện tử sẽ có lợi thế",
+      "Người chỉ biết phần mềm có thể bị cạnh tranh mạnh hơn, trong khi người hiểu mạch, tín hiệu, vi điều khiển, kiểm thử và sản xuất có giá trị bền vững hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kỹ sư điện tử",
+      "url": "/nghe-nghiep/ky-su-dien-tu",
+      "desc": "Phù hợp người muốn chuyển sâu hơn sang thiết kế mạch, phần cứng, nguồn, tín hiệu và kiểm thử thiết bị điện tử."
+    },
+    {
+      "title": "Thiết kế vi mạch",
+      "url": "/nghe-nghiep/thiet-ke-vi-mach",
+      "desc": "Phù hợp người muốn đi sâu vào bán dẫn, thiết kế logic số, kiểm chứng vi mạch, kiến trúc phần cứng và công nghệ chip."
+    }
+  ],
+  "market": [
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều trung tâm nghiên cứu phát triển, viễn thông, quốc phòng công nghệ cao, IoT, thiết bị thông minh, tự động hóa và công ty phần mềm – phần cứng."
+    ],
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Sau sắp xếp đơn vị hành chính, TP.HCM mở rộng có lợi thế lớn về công nghệ, sản xuất, khu công nghệ cao, điện tử, IoT, thiết bị thông minh và hệ sinh thái khởi nghiệp phần cứng."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Rất cao",
+      "Sau sáp nhập, Bắc Ninh mới là cụm điện tử – công nghiệp lớn ở miền Bắc, phù hợp với kỹ sư nhúng làm trong sản phẩm điện tử, thiết bị thông minh, nhà máy và chuỗi cung ứng FDI."
+    ],
+    [
+      "Thái Nguyên",
+      "Cao",
+      "Có nền tảng sản xuất điện tử lớn và đang được chú ý thêm ở mảng bán dẫn, kiểm thử chip, thiết bị điện tử và chuỗi cung ứng công nghệ cao."
+    ],
+    [
+      "TP. Đà Nẵng mới",
+      "Trung bình – cao",
+      "Sau sáp nhập với Quảng Nam, Đà Nẵng mới có tiềm năng ở công nghệ, điện tử, tự động hóa, phần mềm nhúng, IoT và kết nối với khu công nghiệp miền Trung."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Có lợi thế công nghiệp, cảng biển, logistics, sản xuất điện tử, tự động hóa nhà máy và các dự án FDI cần kỹ sư hệ thống, điều khiển và nhúng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng cao khi sản phẩm gần ngày thử nghiệm, sản xuất thử, chứng nhận hoặc giao cho khách hàng.",
+        "Lỗi nhúng thường khó tìm vì có thể nằm ở mã nguồn, phần cứng, nguồn điện, nhiễu, giao tiếp hoặc điều kiện môi trường.",
+        "Công việc đòi hỏi sự tập trung cao, kiểm tra nhiều lần và khả năng chịu trách nhiệm với thiết bị thật."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "So với công việc công trường hoặc sản xuất trực ca, kỹ thuật nhúng thường có lịch văn phòng ổn định hơn.",
+        "Giai đoạn kiểm thử, sửa lỗi khẩn cấp hoặc chuẩn bị sản xuất có thể phải làm thêm giờ.",
+        "Vị trí càng cao càng ít viết mã trực tiếp nhưng áp lực quyết định kỹ thuật, tiến độ và chất lượng tăng lên."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau cổ, đau lưng và căng thẳng tinh thần.",
+        "Làm việc với thiết bị đo, mạch điện và phòng thử nghiệm cần tuân thủ an toàn điện.",
+        "Áp lực sửa lỗi khó kéo dài có thể gây mất ngủ hoặc mệt mỏi nếu không quản lý thời gian tốt."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Kỹ thuật nhúng không chỉ là lập trình, mà là làm cho phần mềm chạy ổn định trên phần cứng thật.",
+        "Một lỗi nhỏ về thời gian, bộ nhớ, nguồn hoặc giao tiếp có thể khiến thiết bị hoạt động sai trong điều kiện thực tế.",
+        "Người hiểu cả điện tử, phần mềm, kiểm thử và sản xuất thường có cơ hội đi xa hơn người chỉ biết viết mã."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học Arduino hoặc thư viện mẫu mà không hiểu vi điều khiển, thanh ghi, ngắt và giao tiếp ngoại vi.",
+    "Không đọc tài liệu kỹ thuật của linh kiện, mô-đun và bộ xử lý.",
+    "Thiếu kiến thức điện tử cơ bản nên khó sửa lỗi trên mạch thật.",
+    "Không biết dùng thiết bị đo như dao động ký, đồng hồ đo, máy phân tích tín hiệu logic.",
+    "Viết mã không có cấu trúc, khó kiểm thử, khó bảo trì và không quản lý phiên bản bằng Git.",
+    "Không học tiếng Anh kỹ thuật nên bị giới hạn khi đọc tài liệu, tiêu chuẩn và trao đổi với đội quốc tế."
+  ],
+  "faq": [
+    [
+      "Kỹ thuật nhúng có dễ xin việc không?",
+      "Có, nhưng không dễ như một số mảng phần mềm phổ thông vì yêu cầu kết hợp phần mềm, phần cứng và kiểm thử thiết bị thật. Người có dự án thực tế, biết C/C++, vi điều khiển, giao tiếp ngoại vi và tiếng Anh kỹ thuật sẽ có lợi thế rõ."
+    ],
+    [
+      "Kỹ thuật nhúng khác lập trình phần mềm thông thường thế nào?",
+      "Lập trình phần mềm thông thường chủ yếu chạy trên máy tính, máy chủ hoặc ứng dụng. Kỹ thuật nhúng viết phần mềm chạy trên thiết bị thật, bị giới hạn bởi bộ nhớ, tốc độ, nguồn điện, phần cứng và yêu cầu thời gian thực."
+    ],
+    [
+      "Người mới nên bắt đầu từ đâu?",
+      "Nên bắt đầu với C/C++, vi điều khiển, giao tiếp UART/SPI/I2C, ngắt, bộ định thời, cảm biến, điều khiển LED, động cơ, màn hình và một dự án hoàn chỉnh có mạch thật."
+    ],
+    [
+      "Có cần giỏi điện tử mới làm được kỹ thuật nhúng không?",
+      "Không nhất thiết phải giỏi như kỹ sư thiết kế mạch, nhưng cần hiểu điện tử cơ bản, tín hiệu, nguồn, cảm biến, sơ đồ nguyên lý và cách dùng thiết bị đo để sửa lỗi."
+    ],
+    [
+      "AI có làm kỹ sư nhúng mất việc không?",
+      "AI sẽ hỗ trợ mạnh việc viết mã mẫu, đọc tài liệu, tạo kiểm thử và giải thích lỗi. Tuy nhiên, kỹ sư nhúng vẫn cần kiểm chứng trên phần cứng thật, xử lý lỗi thời gian thực, tối ưu tài nguyên và chịu trách nhiệm về độ ổn định thiết bị."
+    ],
+    [
+      "Mất bao lâu để lên kỹ sư nhúng cấp cao?",
+      "Thông thường cần khoảng 4–7 năm nếu có kinh nghiệm thực tế với nhiều dòng vi điều khiển, hệ điều hành thời gian thực, kiểm thử, sửa lỗi khó và thiết kế hệ thống ổn định."
+    ],
+    [
+      "Kỹ thuật nhúng có liên quan đến bán dẫn không?",
+      "Có liên quan ở phần hệ thống, phần mềm điều khiển, kiểm thử thiết bị, nền tảng phần cứng và sản phẩm điện tử dùng chip. Nếu muốn đi sâu vào bán dẫn, có thể chuyển sang thiết kế vi mạch, kiểm chứng vi mạch hoặc phần mềm cho công cụ và hệ thống bán dẫn."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về điện tử, kỹ thuật máy tính, tự động hóa, viễn thông, hệ thống nhúng và nền tảng kỹ thuật chuyên sâu.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng mạnh về điện – điện tử, kỹ thuật máy tính, tự động hóa, viễn thông và nghiên cứu phát triển sản phẩm kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghệ – Đại học Quốc gia Hà Nội",
+      "strength": "Phù hợp với hướng kỹ thuật máy tính, điện tử, hệ thống nhúng, IoT, trí tuệ nhân tạo trên thiết bị và công nghệ cao.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Công nghệ Bưu chính Viễn thông",
+      "strength": "Mạnh về viễn thông, điện tử, mạng, IoT, hệ thống nhúng và phần mềm cho thiết bị kết nối.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Phù hợp với điện – điện tử, cơ điện tử, tự động hóa, vi điều khiển và ứng dụng kỹ thuật thực hành.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp Hà Nội",
+      "strength": "Có thế mạnh về điện tử, tự động hóa, kỹ thuật máy tính, thực hành công nghiệp và kết nối sản xuất.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Kỹ thuật nhúng là nghề có triển vọng tốt trong bối cảnh Việt Nam phát triển điện tử, tự động hóa, IoT, thiết bị thông minh và bán dẫn. Đây không phải nghề chỉ dành cho người thích lập trình, mà phù hợp nhất với người muốn làm sản phẩm kỹ thuật chạy trên thiết bị thật. Để đi xa, người làm kỹ thuật nhúng cần nắm chắc C/C++, vi điều khiển, hệ điều hành thời gian thực, Linux nhúng, kiểm thử, điện tử cơ bản, tiếng Anh kỹ thuật và tư duy hệ thống."
+}

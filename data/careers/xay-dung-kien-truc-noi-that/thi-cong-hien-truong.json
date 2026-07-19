@@ -1,0 +1,642 @@
+{
+  "context": {
+    "field": "Xây dựng – Kiến trúc – Nội thất",
+    "fieldUrl": "/linh-vuc/xay-dung-kien-truc-noi-that",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Thi công hiện trường",
+  "lead": "Nghề thi công hiện trường phù hợp với người thích công trình thực tế, chịu được áp lực tiến độ, có tư duy kỹ thuật và khả năng phối hợp nhiều đội nhóm. Đây là nghề có nhu cầu ổn định trong xây dựng dân dụng, công nghiệp, hạ tầng và nội thất, nhưng để đi xa người làm hiện trường cần vượt khỏi vai trò giám sát đơn thuần, phát triển năng lực quản lý tiến độ, chất lượng, an toàn, chi phí, hợp đồng và điều phối dự án.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "3/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      ["Thích công trình thực tế", "ci-good"],
+      ["Chịu áp lực tốt", "ci-good"],
+      ["Tư duy kỹ thuật", "ci-good"],
+      ["Di chuyển nhiều", "ci-warn"],
+      ["Không hợp người thích văn phòng cố định", "ci-risk"]
+    ],
+    "scores": [
+      ["Hướng ngoại", "Trung bình – cao"],
+      ["Tư duy kỹ thuật", "Rất cao"],
+      ["Giao tiếp", "Cao"],
+      ["Sáng tạo", "Trung bình"]
+    ],
+    "success_traits": [
+      "Đọc hiểu bản vẽ, biện pháp thi công và tiêu chuẩn kỹ thuật tốt.",
+      "Chịu được áp lực tiến độ, thời tiết, nhân công và phát sinh tại công trường.",
+      "Biết điều phối tổ đội, vật tư, thiết bị và nhà thầu phụ.",
+      "Có tư duy an toàn, chất lượng và kiểm soát rủi ro hiện trường."
+    ]
+  },
+  "profile": [
+    ["Tên nghề", "Thi công hiện trường"],
+    ["Tên quốc tế", "Construction Site Execution / Site Engineering"],
+    ["Lĩnh vực", "Xây dựng – kiến trúc – nội thất"],
+    ["Nhóm tính chất", "Kỹ thuật, hiện trường, quản lý thi công"],
+    ["Thời gian ổn định", "3–5 năm"],
+    ["Độ tuổi phát triển mạnh", "25–45"],
+    ["Môi trường", "Công trường, dự án, thường xuyên di chuyển"],
+    ["Mức độ căng thẳng", "Cao"],
+    ["Cập nhật pháp luật/chính sách", "Trung bình – cao"],
+    ["Mạng lưới quan hệ cần xây dựng", "Chủ đầu tư, tư vấn giám sát, nhà thầu phụ, đội thi công, QS, QAQC, HSE, nhà cung cấp vật tư"]
+  ],
+  "path": [
+    {
+      "key": "site-engineer",
+      "title": "Kỹ sư hiện trường",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề thi công, trực tiếp triển khai bản vẽ, giám sát tổ đội và theo dõi công việc tại công trường.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên hiểu bản vẽ, trình tự thi công, nghiệm thu, an toàn và cách phối hợp với tổ đội thay vì chỉ làm báo cáo hiện trường.",
+      "tasks": [
+        "Triển khai bản vẽ thi công tại công trường",
+        "Giám sát tổ đội thi công",
+        "Kiểm tra khối lượng và chất lượng công việc",
+        "Lập nhật ký và báo cáo tiến độ hằng ngày"
+      ],
+      "skills": [
+        "Đọc bản vẽ",
+        "AutoCAD cơ bản",
+        "Hiểu quy trình thi công",
+        "Giao tiếp hiện trường"
+      ],
+      "next": [
+        "Nắm chắc trình tự thi công các hạng mục chính",
+        "Biết kiểm tra sai lệch giữa bản vẽ và thực tế",
+        "Hiểu hồ sơ nghiệm thu cơ bản",
+        "Rèn kỹ năng làm việc với tổ đội và nhà thầu phụ"
+      ],
+      "fdi": {
+        "salary": "15–25 triệu/tháng",
+        "english": "Đọc hiểu bản vẽ, tiêu chuẩn kỹ thuật, email và thuật ngữ xây dựng cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "AutoCAD, MS Project cơ bản, báo cáo hiện trường, tuân thủ quy trình an toàn và chất lượng.",
+        "discipline": "Yêu cầu đúng quy trình, báo cáo rõ ràng, tuân thủ an toàn và kỷ luật công trường cao hơn."
+      }
+    },
+    {
+      "key": "senior-site-engineer",
+      "title": "Kỹ sư hiện trường cấp cao",
+      "income": "18–30 triệu/tháng",
+      "desc": "Phụ trách các hạng mục lớn hơn, quản lý nhiều tổ đội hoặc nhà thầu phụ và chịu trách nhiệm sâu hơn về tiến độ, chất lượng và phối hợp hiện trường.",
+      "insight": "Đây là bước chuyển từ làm kỹ thuật trực tiếp sang quản lý công việc. Người làm tốt cần biết lập kế hoạch, dự báo rủi ro và điều phối nguồn lực.",
+      "tasks": [
+        "Lập kế hoạch thi công ngắn hạn",
+        "Điều phối tổ đội và nhà thầu phụ",
+        "Kiểm soát tiến độ hạng mục",
+        "Xử lý phát sinh kỹ thuật tại hiện trường"
+      ],
+      "skills": [
+        "Quản lý tiến độ",
+        "Kỹ thuật thi công nâng cao",
+        "Giải quyết vấn đề",
+        "Điều phối nhân lực và vật tư"
+      ],
+      "next": [
+        "Biết lập kế hoạch tuần và kế hoạch tháng",
+        "Hiểu phối hợp giữa kỹ thuật, QS, QAQC và HSE",
+        "Có khả năng kiểm soát vật tư, nhân công và thiết bị",
+        "Rèn kỹ năng quản lý nhóm nhỏ"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật và có thể trao đổi công việc cơ bản bằng tiếng Anh.",
+        "skills": "MS Project, Primavera hoặc BIM là lợi thế; biết chuẩn hóa báo cáo và kiểm soát tiến độ.",
+        "discipline": "Yêu cầu phối hợp chặt chẽ, báo cáo đúng hạn và tuân thủ quy trình nghiệm thu."
+      }
+    },
+    {
+      "key": "deputy-site-manager",
+      "title": "Chỉ huy phó",
+      "income": "25–50 triệu/tháng",
+      "desc": "Hỗ trợ chỉ huy trưởng quản lý công trường, điều phối nhiều hạng mục, kiểm soát tiến độ, chất lượng, an toàn và nguồn lực thi công.",
+      "insight": "Đây là bước ngoặt quan trọng từ kỹ sư hiện trường sang quản lý công trường. Người làm tốt cần hiểu kỹ thuật, con người, tiến độ, hợp đồng và chi phí cơ bản.",
+      "tasks": [
+        "Điều phối các hạng mục thi công",
+        "Theo dõi tiến độ tổng thể công trường",
+        "Làm việc với tư vấn giám sát và nhà thầu phụ",
+        "Hỗ trợ kiểm soát chất lượng, an toàn và chi phí"
+      ],
+      "skills": [
+        "Quản lý công trường",
+        "Lập kế hoạch thi công",
+        "Điều phối đội nhóm",
+        "Xử lý xung đột và phát sinh"
+      ],
+      "next": [
+        "Hiểu hợp đồng, tiến độ tổng và ngân sách dự án",
+        "Biết quản lý nhiều bộ phận cùng lúc",
+        "Rèn kỹ năng làm việc với chủ đầu tư và tư vấn giám sát",
+        "Có tư duy quản trị rủi ro công trường"
+      ],
+      "fdi": {
+        "salary": "40–70 triệu/tháng",
+        "english": "Cần giao tiếp công việc, họp kỹ thuật và báo cáo bằng tiếng Anh ở mức khá.",
+        "skills": "Project Management, BIM, Primavera/MS Project, QAQC, HSE và quản lý nhà thầu phụ.",
+        "discipline": "Áp lực cao về tiến độ, an toàn, hồ sơ và phối hợp đa bên."
+      }
+    },
+    {
+      "key": "site-manager",
+      "title": "Chỉ huy trưởng",
+      "income": "40–90 triệu/tháng",
+      "desc": "Người chịu trách nhiệm chính tại công trường về tiến độ, chất lượng, an toàn, nhân sự, phối hợp các bên và kết quả thi công.",
+      "insight": "Chỉ huy trưởng không chỉ giỏi kỹ thuật mà phải quản lý con người, hợp đồng, chi phí, rủi ro và uy tín của nhà thầu trước chủ đầu tư.",
+      "tasks": [
+        "Điều hành toàn bộ công trường",
+        "Kiểm soát tiến độ, chất lượng và an toàn",
+        "Làm việc với chủ đầu tư, tư vấn giám sát và nhà thầu phụ",
+        "Quản lý nhân sự, vật tư, thiết bị và chi phí thi công"
+      ],
+      "skills": [
+        "Lãnh đạo công trường",
+        "Quản lý dự án",
+        "Quản lý hợp đồng",
+        "Kiểm soát chi phí và rủi ro"
+      ],
+      "next": [
+        "Nắm vững quản trị dự án xây dựng",
+        "Có năng lực quản lý ngân sách và dòng tiền dự án",
+        "Biết đàm phán với chủ đầu tư, nhà thầu phụ và nhà cung cấp",
+        "Phát triển tư duy điều hành cấp dự án"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt, có thể họp, trình bày và xử lý vấn đề với chuyên gia hoặc chủ đầu tư nước ngoài.",
+        "skills": "Project Management, Contract Management, Risk Management, BIM và hệ thống báo cáo dự án.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm lớn về tiến độ, chất lượng, an toàn và ngân sách."
+      }
+    },
+    {
+      "key": "construction-project-director",
+      "title": "Giám đốc dự án xây dựng",
+      "income": "70–200+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong lộ trình thi công, chịu trách nhiệm toàn diện về mục tiêu dự án, ngân sách, tiến độ, chất lượng, hợp đồng, nhân sự và quan hệ với chủ đầu tư.",
+      "insight": "Ở cấp giám đốc dự án, kỹ thuật chỉ là nền tảng. Điều quan trọng hơn là năng lực quản trị, ra quyết định, kiểm soát tài chính, hợp đồng và rủi ro dự án.",
+      "tasks": [
+        "Xây dựng chiến lược triển khai dự án",
+        "Quản lý ngân sách, tiến độ và nguồn lực",
+        "Làm việc với chủ đầu tư, tư vấn, nhà thầu và ban lãnh đạo",
+        "Ra quyết định về rủi ro, thay đổi thiết kế, phát sinh và hợp đồng"
+      ],
+      "skills": [
+        "Quản trị dự án cấp cao",
+        "Tài chính dự án",
+        "Đàm phán hợp đồng",
+        "Lãnh đạo đa phòng ban"
+      ],
+      "next": [
+        "Giám đốc khối xây dựng",
+        "Giám đốc vận hành doanh nghiệp xây dựng",
+        "Tư vấn quản lý dự án",
+        "Tham gia đầu tư hoặc phát triển bất động sản"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô dự án",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, chủ đầu tư, tư vấn quốc tế và nhà thầu nước ngoài.",
+        "skills": "Project Portfolio Management, Contract Strategy, Risk Management, Cost Control, Leadership.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, tốc độ ra quyết định, quản trị rủi ro và trách nhiệm toàn diện."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-hien-truong",
+      "title": "Kỹ sư hiện trường",
+      "short": "Triển khai bản vẽ, giám sát tổ đội và theo dõi công việc thi công tại công trường.",
+      "subtitle": "Vị trí nền tảng cho người mới vào nghề thi công.",
+      "role": "Theo dõi thi công thực tế, đảm bảo công việc tại hiện trường đúng bản vẽ, đúng tiến độ và đúng yêu cầu kỹ thuật.",
+      "responsibilities": [
+        "Đảm bảo tổ đội thi công đúng bản vẽ và biện pháp.",
+        "Ghi nhận tiến độ và vấn đề phát sinh tại hiện trường.",
+        "Phối hợp với QAQC, HSE, QS và chỉ huy công trường."
+      ],
+      "tasks": [
+        "Kiểm tra bản vẽ trước khi triển khai.",
+        "Giám sát tổ đội thi công trong ngày.",
+        "Lập nhật ký công trình và báo cáo tiến độ.",
+        "Hỗ trợ nghiệm thu công việc hoàn thành."
+      ],
+      "skills": [
+        "Đọc bản vẽ",
+        "AutoCAD",
+        "Kỹ thuật thi công",
+        "Giao tiếp hiện trường"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành xây dựng dân dụng, xây dựng công nghiệp, cầu đường, hạ tầng hoặc quản lý xây dựng.",
+        "Có thể bắt đầu từ vị trí giám sát phụ nếu chưa có nhiều kinh nghiệm."
+      ],
+      "day": [
+        "Sáng kiểm tra kế hoạch thi công, nhân lực và vật tư.",
+        "Trong ngày giám sát tổ đội, xử lý phát sinh và phối hợp các bộ phận.",
+        "Cuối ngày cập nhật nhật ký, khối lượng và báo cáo tiến độ."
+      ],
+      "next": "Muốn lên kỹ sư hiện trường cấp cao cần nắm chắc biện pháp thi công, nghiệm thu, điều phối tổ đội và kiểm soát tiến độ."
+    },
+    {
+      "key": "ky-su-thi-cong",
+      "title": "Kỹ sư thi công",
+      "short": "Tổ chức thi công theo biện pháp, kiểm soát tiến độ, nhân lực, vật tư và chất lượng hạng mục.",
+      "subtitle": "Vai trò thiên về tổ chức công việc và quản lý hạng mục.",
+      "role": "Lập kế hoạch, triển khai và kiểm soát các hạng mục thi công được phân công.",
+      "responsibilities": [
+        "Đảm bảo hạng mục thi công đúng tiến độ.",
+        "Kiểm soát chất lượng và khối lượng thi công.",
+        "Phối hợp nhân công, vật tư, thiết bị và nhà thầu phụ."
+      ],
+      "tasks": [
+        "Lập kế hoạch thi công tuần hoặc tháng.",
+        "Theo dõi tiến độ và khối lượng thực hiện.",
+        "Kiểm tra điều kiện thi công trước khi triển khai.",
+        "Xử lý các vướng mắc kỹ thuật tại hiện trường."
+      ],
+      "skills": [
+        "Kỹ thuật thi công",
+        "Lập kế hoạch",
+        "MS Project",
+        "Giải quyết vấn đề"
+      ],
+      "degree": [
+        "Đại học chuyên ngành xây dựng, kỹ thuật công trình hoặc quản lý xây dựng.",
+        "Ưu tiên người có kinh nghiệm thi công thực tế tại công trường."
+      ],
+      "day": [
+        "Sáng rà soát tiến độ, nhân lực, vật tư và công việc trong ngày.",
+        "Trong ngày điều phối tổ đội, kiểm tra kỹ thuật và xử lý phát sinh.",
+        "Chiều cập nhật tiến độ, khối lượng và chuẩn bị kế hoạch ngày tiếp theo."
+      ],
+      "next": "Có thể phát triển lên kỹ sư hiện trường cấp cao, chỉ huy phó hoặc chuyển ngang sang QS, QAQC."
+    },
+    {
+      "key": "ky-su-tuyen",
+      "title": "Kỹ sư tuyến",
+      "short": "Phụ trách thi công theo tuyến hoặc phân đoạn trong các dự án hạ tầng, giao thông, điện, nước hoặc viễn thông.",
+      "subtitle": "Phù hợp với dự án trải dài, cần di chuyển nhiều và phối hợp nhiều điểm thi công.",
+      "role": "Quản lý thi công theo tuyến, kiểm tra hiện trạng, tổ chức thi công và phối hợp với nhiều đội ở các vị trí khác nhau.",
+      "responsibilities": [
+        "Đảm bảo thi công đúng tuyến, đúng cao độ, đúng thiết kế.",
+        "Theo dõi tiến độ từng phân đoạn.",
+        "Phối hợp với địa phương, tổ đội, trắc đạc và tư vấn giám sát."
+      ],
+      "tasks": [
+        "Khảo sát hiện trường tuyến.",
+        "Kiểm tra mốc, cao độ và phạm vi thi công.",
+        "Theo dõi thi công từng đoạn tuyến.",
+        "Báo cáo tiến độ và vướng mắc mặt bằng."
+      ],
+      "skills": [
+        "Trắc đạc cơ bản",
+        "Đọc bản vẽ tuyến",
+        "Điều phối hiện trường",
+        "Quản lý tiến độ phân đoạn"
+      ],
+      "degree": [
+        "Đại học xây dựng công trình giao thông, hạ tầng kỹ thuật, thủy lợi, điện hoặc ngành kỹ thuật liên quan.",
+        "Ưu tiên người chịu được di chuyển và làm việc ngoài trời."
+      ],
+      "day": [
+        "Sáng di chuyển kiểm tra các điểm tuyến cần triển khai.",
+        "Trong ngày phối hợp tổ đội, trắc đạc và xử lý vướng mắc hiện trường.",
+        "Cuối ngày tổng hợp tiến độ từng đoạn và báo cáo chỉ huy công trường."
+      ],
+      "next": "Có thể phát triển lên chỉ huy phó, chỉ huy trưởng dự án hạ tầng hoặc chuyển sang giám sát công trình."
+    },
+    {
+      "key": "ky-su-dieu-phoi-cong-truong",
+      "title": "Kỹ sư điều phối công trường",
+      "short": "Điều phối tiến độ, nhân lực, vật tư, thiết bị và phối hợp giữa các đội thi công.",
+      "subtitle": "Vai trò kết nối giữa kỹ thuật hiện trường và quản lý công trường.",
+      "role": "Theo dõi kế hoạch thi công tổng thể, điều phối nguồn lực và giảm xung đột giữa các đội thi công.",
+      "responsibilities": [
+        "Đảm bảo các đội thi công phối hợp nhịp nhàng.",
+        "Giảm chồng chéo công việc và chậm trễ tiến độ.",
+        "Cập nhật thông tin giữa chỉ huy công trường, kỹ sư, QS, QAQC, HSE và nhà thầu phụ."
+      ],
+      "tasks": [
+        "Theo dõi kế hoạch thi công ngày, tuần.",
+        "Điều phối vật tư, nhân lực và thiết bị.",
+        "Cập nhật tiến độ các hạng mục.",
+        "Nhắc việc, cảnh báo rủi ro chậm tiến độ."
+      ],
+      "skills": [
+        "Điều phối",
+        "Quản lý thời gian",
+        "MS Project",
+        "Giao tiếp và xử lý xung đột"
+      ],
+      "degree": [
+        "Đại học xây dựng, quản lý xây dựng hoặc kỹ thuật công trình.",
+        "Phù hợp người có tư duy tổ chức và giao tiếp tốt."
+      ],
+      "day": [
+        "Sáng rà soát kế hoạch thi công và nguồn lực.",
+        "Trong ngày theo dõi các điểm nghẽn, phối hợp các bộ phận và xử lý xung đột.",
+        "Cuối ngày cập nhật tiến độ, việc tồn và kế hoạch ngày hôm sau."
+      ],
+      "next": "Có thể phát triển lên chỉ huy phó, chỉ huy trưởng hoặc quản lý tiến độ dự án."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Đọc bản vẽ",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Kỹ thuật thi công",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý tiến độ",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Điều phối tổ đội",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "An toàn lao động công trường",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "AutoCAD",
+          "url": ""
+        },
+        {
+          "text": "Revit",
+          "url": ""
+        },
+        {
+          "text": "Navisworks",
+          "url": ""
+        },
+        {
+          "text": "MS Project",
+          "url": ""
+        },
+        {
+          "text": "Primavera P6",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ hành nghề giám sát thi công",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn lao động",
+          "url": ""
+        },
+        {
+          "text": "PMP",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý dự án xây dựng",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "BIM",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kỹ thuật xây dựng",
+          "url": ""
+        },
+        {
+          "text": "Quản lý hợp đồng xây dựng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Lập báo cáo tiến độ cơ bản",
+      "Trung bình",
+      "AI và phần mềm quản lý dự án có thể hỗ trợ tổng hợp hình ảnh, tiến độ và báo cáo, nhưng dữ liệu hiện trường vẫn cần người kiểm tra."
+    ],
+    [
+      "Đọc và kiểm tra bản vẽ",
+      "Trung bình",
+      "AI, BIM và phần mềm kiểm tra xung đột có thể hỗ trợ phát hiện lỗi, nhưng quyết định thi công vẫn cần kỹ sư hiểu thực tế công trường."
+    ],
+    [
+      "Điều phối tổ đội và xử lý phát sinh",
+      "Thấp",
+      "Công việc phụ thuộc vào con người, hiện trạng công trường, thời tiết, vật tư và nhiều tình huống khó chuẩn hóa."
+    ],
+    [
+      "Quản lý tiến độ và rủi ro dự án",
+      "Thấp – trung bình",
+      "AI hỗ trợ dự báo chậm tiến độ và tối ưu kế hoạch, nhưng vẫn cần người quản lý ra quyết định và chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học BIM, MS Project, Primavera và công cụ quản lý tiến độ thay vì chỉ giám sát bằng kinh nghiệm.",
+      "Biết dùng dữ liệu hiện trường để báo cáo, dự báo rủi ro và ra quyết định.",
+      "Hiểu phối hợp giữa thiết kế, thi công, QS, QAQC, HSE và hợp đồng.",
+      "Nâng cấp năng lực quản lý con người, đàm phán và xử lý xung đột.",
+      "Phát triển tiếng Anh kỹ thuật để làm việc với dự án FDI hoặc nhà thầu quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "Công trường ngày càng số hóa",
+      "BIM, camera công trường, drone, phần mềm quản lý tiến độ và báo cáo số sẽ làm thay đổi cách kỹ sư hiện trường làm việc."
+    ],
+    [
+      "Kỹ sư chỉ biết giám sát thủ công sẽ giảm lợi thế",
+      "Người không biết phần mềm, không biết báo cáo dữ liệu và không hiểu quản lý tiến độ sẽ khó tăng thu nhập mạnh."
+    ],
+    [
+      "Vai trò quản lý hiện trường vẫn rất quan trọng",
+      "Thi công là môi trường nhiều biến động thực tế nên vẫn cần người có mặt tại công trường để điều phối, xử lý phát sinh và chịu trách nhiệm."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "QS – Quản lý khối lượng & chi phí xây dựng",
+      "url": "/nghe-nghiep/qs-quan-ly-khoi-luong-chi-phi-xay-dung/",
+      "desc": "Phù hợp người mạnh về bản vẽ, khối lượng, dự toán, hợp đồng và kiểm soát chi phí."
+    },
+    {
+      "title": "QAQC xây dựng",
+      "url": "/nghe-nghiep/qaqc-xay-dung/",
+      "desc": "Phù hợp người cẩn thận, thích kiểm soát chất lượng, nghiệm thu và tiêu chuẩn kỹ thuật."
+    },
+    {
+      "title": "HSE công trình",
+      "url": "/nghe-nghiep/hse-cong-trinh/",
+      "desc": "Phù hợp người quan tâm đến an toàn lao động, môi trường và kiểm soát rủi ro công trường."
+    },
+    {
+      "title": "Giám sát công trình",
+      "url": "/nghe-nghiep/giam-sat-cong-trinh/",
+      "desc": "Gần với thi công hiện trường, nhưng thiên về kiểm tra, giám sát độc lập và đại diện cho chủ đầu tư hoặc tư vấn."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhu cầu lớn từ xây dựng dân dụng, cao tầng, hạ tầng, khu đô thị, nội thất và cải tạo công trình."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều dự án dân dụng, thương mại, hạ tầng và công trình công cộng."
+    ],
+    [
+      "Bình Dương mới",
+      "Cao",
+      "Nhiều khu công nghiệp, nhà xưởng, logistics và dự án FDI cần kỹ sư hiện trường."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về công nghiệp, hạ tầng, logistics và các dự án kết nối vùng."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có nhu cầu ở mảng dân dụng, du lịch, khách sạn, hạ tầng và nội thất."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao do tiến độ, thời tiết, nhân công, vật tư và phát sinh hiện trường.",
+        "Công việc thường bắt đầu sớm, kết thúc muộn và có thể phải xử lý việc ngoài giờ.",
+        "Sai sót trong thi công có thể gây ảnh hưởng lớn đến chất lượng, chi phí và an toàn."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Dự án xa nhà hoặc công trình lớn có thể làm giảm thời gian cá nhân.",
+        "Giai đoạn đổ bê tông, nghiệm thu, chạy tiến độ hoặc bàn giao thường rất bận.",
+        "Khi lên quản lý cao hơn, áp lực tăng nhưng có quyền chủ động và thu nhập tốt hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc ngoài trời dễ chịu ảnh hưởng bởi nắng nóng, mưa, bụi và tiếng ồn.",
+        "Di chuyển nhiều, đứng lâu và áp lực kéo dài có thể gây mệt mỏi thể chất lẫn tinh thần.",
+        "Cần chú ý bảo hộ lao động, giấc ngủ, dinh dưỡng và kiểm soát stress."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Kỹ sư hiện trường giỏi không chỉ biết kỹ thuật mà còn phải biết quản lý con người.",
+        "Người không học tiến độ, hợp đồng, chi phí và quản lý dự án sẽ dễ bị kẹt ở cấp kỹ sư.",
+        "Quan hệ với tổ đội, nhà thầu phụ, tư vấn giám sát và chủ đầu tư ảnh hưởng rất lớn đến hiệu quả công việc."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ biết đọc bản vẽ nhưng không hiểu trình tự thi công thực tế.",
+    "Không ghi chép nhật ký, khối lượng và phát sinh đầy đủ.",
+    "Thiếu kỹ năng giao tiếp với tổ đội, nhà thầu phụ và tư vấn giám sát.",
+    "Không quan tâm đúng mức đến an toàn lao động.",
+    "Không học phần mềm quản lý tiến độ, BIM, hợp đồng và kiểm soát chi phí."
+  ],
+  "faq": [
+    [
+      "Nghề thi công hiện trường có dễ xin việc không?",
+      "Có. Đây là nghề có nhu cầu tuyển dụng ổn định vì hầu hết dự án xây dựng đều cần kỹ sư hiện trường, kỹ sư thi công hoặc giám sát. Tuy nhiên, vị trí tốt thường yêu cầu kinh nghiệm công trường, đọc bản vẽ tốt và chịu được áp lực."
+    ],
+    [
+      "Làm thi công hiện trường có vất vả không?",
+      "Có. Công việc thường phải đi công trường, làm ngoài trời, chịu áp lực tiến độ và xử lý nhiều phát sinh. Bù lại, người giỏi có cơ hội tăng thu nhập và lên quản lý khá rõ."
+    ],
+    [
+      "Mất bao lâu để lên chỉ huy trưởng?",
+      "Thông thường cần khoảng 6–10 năm, tùy năng lực, quy mô dự án và khả năng quản lý. Người có kinh nghiệm ở nhiều hạng mục, biết quản lý tiến độ, chi phí, an toàn và nhân sự sẽ có cơ hội nhanh hơn."
+    ],
+    [
+      "AI có thay thế kỹ sư hiện trường không?",
+      "Khó thay thế hoàn toàn. AI có thể hỗ trợ báo cáo, kiểm tra bản vẽ, quản lý tiến độ và phân tích dữ liệu, nhưng công trường vẫn cần con người điều phối thực tế, xử lý phát sinh và chịu trách nhiệm."
+    ],
+    [
+      "Người mới nên học gì để theo nghề thi công?",
+      "Nên học đọc bản vẽ, AutoCAD, quy trình thi công, nghiệm thu, an toàn lao động, Excel, MS Project và kỹ năng giao tiếp hiện trường."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Xây dựng Hà Nội",
+      "strength": "Mạnh về xây dựng dân dụng, công nghiệp, quản lý xây dựng và kỹ thuật công trình.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kiến trúc TP.HCM",
+      "strength": "Phù hợp người muốn theo xây dựng, kiến trúc, nội thất và quản lý công trình.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng kỹ thuật mạnh, phù hợp với xây dựng, hạ tầng và quản lý dự án kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Giao thông Vận tải",
+      "strength": "Mạnh về công trình giao thông, hạ tầng, cầu đường và kỹ thuật tuyến.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Thi công hiện trường là nghề có nhu cầu ổn định, thu nhập dài hạn tốt và lộ trình thăng tiến rõ trong ngành xây dựng. Tuy nhiên, đây cũng là nghề áp lực cao, đòi hỏi sức bền, kỹ thuật, giao tiếp và khả năng quản lý con người. Người muốn đi xa cần nâng cấp từ kỹ sư giám sát sang quản lý tiến độ, chất lượng, an toàn, chi phí, hợp đồng và dự án."
+}

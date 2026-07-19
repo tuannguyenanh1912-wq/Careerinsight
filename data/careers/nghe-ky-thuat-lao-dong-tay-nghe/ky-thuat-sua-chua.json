@@ -1,0 +1,719 @@
+{
+  "context": {
+    "field": "Nghề kỹ thuật – Lao động tay nghề",
+    "fieldUrl": "/linh-vuc/nghe-ky-thuat-lao-dong-tay-nghe",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Kỹ thuật sửa chữa",
+  "lead": "Nghề kỹ thuật sửa chữa phù hợp với người thích tìm lỗi, xử lý sự cố thực tế, làm việc bằng tay nghề và muốn có một nghề bền vững trong đời sống hiện đại. Đây là nhóm nghề có nhu cầu ổn định vì gia đình, cửa hàng, nhà máy, tòa nhà, trung tâm thương mại và doanh nghiệp đều cần người sửa chữa thiết bị, máy móc, điện máy hoặc hệ thống kỹ thuật. Để đi xa, kỹ thuật viên không nên chỉ dừng ở sửa lỗi theo kinh nghiệm mà cần hiểu nguyên lý thiết bị, đọc được tài liệu kỹ thuật, biết chẩn đoán bằng công cụ đo, quản lý linh kiện, giao tiếp với khách hàng và từng bước nâng cấp lên bảo trì, quản lý dịch vụ hoặc quản lý đội kỹ thuật.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích sửa lỗi thực tế",
+        "ci-good"
+      ],
+      [
+        "Khéo tay và kiên nhẫn",
+        "ci-good"
+      ],
+      [
+        "Tư duy kỹ thuật",
+        "ci-good"
+      ],
+      [
+        "Có thể phải đi hiện trường",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại bụi bẩn hoặc áp lực khách hàng",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Logic kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Sức bền thể chất",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Kiên nhẫn tìm nguyên nhân gốc thay vì chỉ xử lý phần hỏng nhìn thấy trước mắt.",
+      "Biết dùng đồng hồ đo, dụng cụ kiểm tra, tài liệu kỹ thuật và quy trình an toàn.",
+      "Giao tiếp rõ ràng với khách hàng hoặc bộ phận vận hành về lỗi, chi phí, thời gian và rủi ro.",
+      "Luôn cập nhật công nghệ thiết bị mới như máy inverter, bo mạch điện tử, cảm biến, điều khiển thông minh và hệ thống kết nối."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Kỹ thuật sửa chữa"
+    ],
+    [
+      "Tên quốc tế",
+      "Repair Technician / Service Technician"
+    ],
+    [
+      "Lĩnh vực",
+      "Nghề kỹ thuật – lao động tay nghề"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật thực hành, sửa chữa, bảo trì, dịch vụ"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–45"
+    ],
+    [
+      "Môi trường",
+      "Xưởng sửa chữa, trung tâm bảo hành, nhà khách hàng, nhà máy, tòa nhà, cửa hàng dịch vụ"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/thiết bị",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Khách hàng, trung tâm bảo hành, nhà cung cấp linh kiện, kỹ thuật viên cùng ngành, bộ phận vận hành, bảo trì, kho linh kiện và đội dịch vụ"
+    ]
+  ],
+  "path": [
+    {
+      "key": "repair-technician",
+      "title": "Kỹ thuật viên sửa chữa",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, thường thực hiện kiểm tra lỗi, thay thế linh kiện cơ bản, vệ sinh, bảo dưỡng và hỗ trợ sửa chữa thiết bị hoặc máy móc theo hướng dẫn.",
+      "insight": "Đây là giai đoạn học nghề thực tế. Người mới nên ưu tiên hiểu nguyên lý hoạt động, an toàn điện, cách dùng dụng cụ đo và quy trình chẩn đoán lỗi thay vì chỉ học mẹo sửa nhanh.",
+      "tasks": [
+        "Tiếp nhận thiết bị hoặc yêu cầu sửa chữa",
+        "Kiểm tra lỗi cơ bản bằng quan sát và dụng cụ đo",
+        "Thay thế linh kiện đơn giản, vệ sinh và bảo dưỡng thiết bị",
+        "Ghi nhận tình trạng lỗi, vật tư sử dụng và kết quả sửa chữa"
+      ],
+      "skills": [
+        "Sử dụng dụng cụ cầm tay",
+        "Đo điện cơ bản",
+        "Đọc sơ đồ đơn giản",
+        "An toàn lao động"
+      ],
+      "next": [
+        "Nắm chắc nguyên lý điện, cơ khí hoặc điện lạnh tùy mảng theo đuổi",
+        "Biết dùng đồng hồ vạn năng, ampe kìm và dụng cụ kiểm tra thông dụng",
+        "Sửa được các lỗi phổ biến mà không phụ thuộc hoàn toàn vào người hướng dẫn",
+        "Rèn tác phong sạch sẽ, đúng hẹn và ghi chép đầy đủ lịch sử sửa chữa"
+      ],
+      "fdi": {
+        "salary": "10–18 triệu/tháng",
+        "english": "Đọc hiểu ký hiệu, mã lỗi, tài liệu kỹ thuật và tên linh kiện tiếng Anh là lợi thế.",
+        "skills": "Tuân thủ quy trình sửa chữa, an toàn, 5S, ghi nhận dữ liệu trên phần mềm dịch vụ hoặc hệ thống bảo trì.",
+        "discipline": "Yêu cầu đúng quy trình, báo cáo rõ ràng, không tự ý thay đổi phương án sửa chữa khi chưa được phê duyệt."
+      }
+    },
+    {
+      "key": "senior-repair-technician",
+      "title": "Kỹ thuật viên cấp cao",
+      "income": "15–25 triệu/tháng",
+      "desc": "Kỹ thuật viên có kinh nghiệm xử lý lỗi phức tạp hơn, hướng dẫn người mới, đọc tài liệu kỹ thuật và đưa ra phương án sửa chữa hiệu quả.",
+      "insight": "Giai đoạn này quyết định khả năng tăng thu nhập. Người làm tốt không chỉ sửa được lỗi khó mà còn biết giải thích nguyên nhân, phòng lỗi tái diễn và tối ưu thời gian xử lý.",
+      "tasks": [
+        "Chẩn đoán lỗi phức tạp trên thiết bị, máy móc hoặc điện máy",
+        "Sửa chữa, cân chỉnh và kiểm tra thiết bị sau sửa",
+        "Hướng dẫn kỹ thuật viên mới",
+        "Đề xuất linh kiện, phương án sửa và biện pháp phòng lỗi"
+      ],
+      "skills": [
+        "Chẩn đoán sự cố",
+        "Đọc tài liệu kỹ thuật",
+        "Sửa chữa bo mạch hoặc cụm kỹ thuật",
+        "Giao tiếp với khách hàng"
+      ],
+      "next": [
+        "Xử lý được lỗi khó và lỗi lặp lại",
+        "Biết phân tích nguyên nhân gốc của sự cố",
+        "Có khả năng đào tạo kỹ thuật viên mới",
+        "Bắt đầu học quản lý tồn kho linh kiện, chi phí sửa chữa và lịch làm việc"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng",
+        "english": "Cần đọc hiểu hướng dẫn kỹ thuật, catalogue, mã lỗi và email nội bộ bằng tiếng Anh; giao tiếp cơ bản là lợi thế.",
+        "skills": "Kỹ năng chẩn đoán, đọc sơ đồ điện, hiểu cảm biến, biến tần, PLC cơ bản hoặc hệ thống điều khiển tùy lĩnh vực.",
+        "discipline": "Yêu cầu chuẩn hóa thao tác, ghi nhận dữ liệu sửa chữa và tuân thủ quy định bảo hành, an toàn."
+      }
+    },
+    {
+      "key": "repair-team-leader",
+      "title": "Trưởng nhóm sửa chữa",
+      "income": "22–40 triệu/tháng",
+      "desc": "Quản lý một nhóm kỹ thuật viên, phân công công việc, kiểm tra chất lượng sửa chữa, xử lý ca khó và chịu trách nhiệm về tiến độ dịch vụ.",
+      "insight": "Đây là bước chuyển từ tay nghề cá nhân sang quản lý nhóm. Người làm tốt cần biết phân việc, kiểm soát chất lượng, xử lý khách hàng khó và đào tạo đội ngũ.",
+      "tasks": [
+        "Phân công lịch sửa chữa cho kỹ thuật viên",
+        "Hỗ trợ xử lý sự cố khó hoặc khiếu nại kỹ thuật",
+        "Kiểm tra chất lượng sau sửa chữa",
+        "Theo dõi năng suất, vật tư và thời gian xử lý"
+      ],
+      "skills": [
+        "Quản lý nhóm nhỏ",
+        "Kiểm soát chất lượng dịch vụ",
+        "Xử lý khiếu nại",
+        "Quản lý linh kiện"
+      ],
+      "next": [
+        "Quản lý được lịch làm việc và năng suất đội kỹ thuật",
+        "Biết xây dựng quy trình kiểm tra sau sửa chữa",
+        "Theo dõi tỷ lệ sửa lại, tỷ lệ bảo hành và mức độ hài lòng khách hàng",
+        "Rèn năng lực báo cáo, đào tạo và phối hợp với kho, chăm sóc khách hàng, bán hàng"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần đọc hiểu quy trình hãng, làm báo cáo kỹ thuật và trao đổi nội bộ bằng tiếng Anh ở mức khá.",
+        "skills": "Quản lý dịch vụ, phân tích lỗi lặp lại, kiểm soát chất lượng, phần mềm quản lý bảo trì hoặc dịch vụ.",
+        "discipline": "Chịu trách nhiệm về KPI sửa chữa, thời gian phản hồi, an toàn và chất lượng bàn giao."
+      }
+    },
+    {
+      "key": "maintenance-repair-manager",
+      "title": "Quản lý bảo trì sửa chữa",
+      "income": "35–70 triệu/tháng",
+      "desc": "Vị trí quản lý cấp trung, chịu trách nhiệm hệ thống bảo trì, sửa chữa, nhân sự kỹ thuật, linh kiện, ngân sách và chất lượng dịch vụ.",
+      "insight": "Ở cấp quản lý, năng lực sửa chữa chỉ là nền tảng. Điều quan trọng hơn là quản trị quy trình, ngân sách, đội ngũ, dữ liệu sự cố và khả năng giảm thời gian dừng máy hoặc gián đoạn dịch vụ.",
+      "tasks": [
+        "Quản lý đội kỹ thuật sửa chữa và bảo trì",
+        "Xây dựng kế hoạch bảo trì, sửa chữa và kiểm tra định kỳ",
+        "Kiểm soát ngân sách vật tư, linh kiện và công cụ",
+        "Phân tích dữ liệu sự cố để giảm lỗi lặp lại"
+      ],
+      "skills": [
+        "Quản lý bảo trì",
+        "Lập kế hoạch",
+        "Phân tích dữ liệu sự cố",
+        "Quản trị ngân sách kỹ thuật"
+      ],
+      "next": [
+        "Xây dựng hệ thống bảo trì phòng ngừa thay vì chỉ sửa khi hỏng",
+        "Biết dùng phần mềm quản lý bảo trì hoặc quản lý dịch vụ",
+        "Quản lý ngân sách, nhà cung cấp và tồn kho linh kiện",
+        "Phát triển tư duy dịch vụ, vận hành và quản trị rủi ro"
+      ],
+      "fdi": {
+        "salary": "55–100 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt, có thể đọc báo cáo kỹ thuật, họp với chuyên gia và nhà cung cấp nước ngoài.",
+        "skills": "CMMS, TPM, 5S, phân tích nguyên nhân gốc, quản lý phụ tùng, quản lý nhà thầu kỹ thuật.",
+        "discipline": "Áp lực cao về thời gian dừng máy, chi phí sửa chữa, an toàn, tuân thủ và chất lượng dịch vụ."
+      }
+    },
+    {
+      "key": "technical-service-director",
+      "title": "Giám đốc dịch vụ kỹ thuật",
+      "income": "60–180+ triệu/tháng",
+      "desc": "Cấp quản lý cao, chịu trách nhiệm chiến lược dịch vụ kỹ thuật, hệ thống bảo hành, bảo trì, sửa chữa, trải nghiệm khách hàng, chi phí vận hành và năng lực đội ngũ kỹ thuật.",
+      "insight": "Ở cấp giám đốc dịch vụ kỹ thuật, tay nghề là nền tảng nhưng không còn là trọng tâm. Điều quan trọng là xây dựng hệ thống dịch vụ bền vững, tối ưu chi phí, chuẩn hóa chất lượng và tạo lợi thế cạnh tranh cho doanh nghiệp.",
+      "tasks": [
+        "Xây dựng chiến lược dịch vụ kỹ thuật và bảo hành",
+        "Quản lý nhiều đội kỹ thuật, trung tâm dịch vụ hoặc khu vực",
+        "Kiểm soát chi phí, chất lượng, năng suất và trải nghiệm khách hàng",
+        "Làm việc với nhà sản xuất, nhà cung cấp, đối tác và ban lãnh đạo"
+      ],
+      "skills": [
+        "Chiến lược dịch vụ kỹ thuật",
+        "Lãnh đạo cấp cao",
+        "Quản trị vận hành",
+        "Quản lý trải nghiệm khách hàng"
+      ],
+      "next": [
+        "Mở rộng sang giám đốc vận hành trong doanh nghiệp dịch vụ kỹ thuật",
+        "Phát triển hệ thống nhượng quyền hoặc chuỗi trung tâm sửa chữa",
+        "Tư vấn kỹ thuật, bảo trì hoặc quản trị dịch vụ cho doanh nghiệp",
+        "Tham gia kinh doanh thiết bị, linh kiện hoặc giải pháp bảo trì"
+      ],
+      "fdi": {
+        "salary": "100–250+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, hãng sản xuất, nhà cung cấp và khách hàng doanh nghiệp.",
+        "skills": "Service Operations, Warranty Management, Customer Experience, Cost Control, Digital Service Platform.",
+        "discipline": "Chịu trách nhiệm toàn diện về hiệu quả dịch vụ, chi phí, thương hiệu, tiêu chuẩn kỹ thuật và sự hài lòng khách hàng."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-thuat-vien-sua-chua-thiet-bi",
+      "title": "Kỹ thuật viên sửa chữa thiết bị",
+      "short": "Kiểm tra, chẩn đoán và sửa chữa thiết bị dân dụng, thương mại hoặc thiết bị chuyên dụng.",
+      "subtitle": "Phù hợp người thích xử lý lỗi đa dạng và làm việc trực tiếp với thiết bị.",
+      "role": "Tiếp nhận thiết bị hỏng, kiểm tra nguyên nhân, sửa chữa hoặc thay thế linh kiện và bàn giao thiết bị sau khi kiểm tra hoạt động ổn định.",
+      "responsibilities": [
+        "Đảm bảo thiết bị được chẩn đoán đúng lỗi và sửa đúng kỹ thuật.",
+        "Tư vấn rõ tình trạng, chi phí và thời gian sửa chữa cho khách hàng hoặc bộ phận liên quan.",
+        "Ghi nhận lịch sử sửa chữa, linh kiện thay thế và khuyến nghị sử dụng."
+      ],
+      "tasks": [
+        "Tiếp nhận thiết bị và ghi nhận hiện tượng lỗi.",
+        "Kiểm tra nguồn điện, bo mạch, cảm biến, cơ cấu cơ khí hoặc phần mềm điều khiển.",
+        "Thay thế linh kiện, vệ sinh, cân chỉnh hoặc cập nhật cấu hình khi cần.",
+        "Kiểm tra lại thiết bị sau sửa và hướng dẫn khách hàng sử dụng đúng cách."
+      ],
+      "skills": [
+        "Đọc mã lỗi",
+        "Sử dụng dụng cụ đo",
+        "Sửa chữa điện tử cơ bản",
+        "Giao tiếp với khách hàng"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học ngành điện, điện tử, cơ điện tử, tự động hóa, kỹ thuật thiết bị hoặc ngành liên quan.",
+        "Có thể học nghề thực tế nếu có nền tảng kỹ thuật, chịu khó thực hành và được kèm cặp bài bản."
+      ],
+      "day": [
+        "Sáng kiểm tra danh sách thiết bị cần xử lý và ưu tiên ca gấp.",
+        "Trong ngày kiểm tra lỗi, báo giá, sửa chữa, thay linh kiện và cập nhật tình trạng.",
+        "Cuối ngày kiểm tra lại thiết bị đã sửa, bàn giao hoặc ghi chú ca cần theo dõi tiếp."
+      ],
+      "next": "Muốn phát triển cần học sâu nguyên lý thiết bị, kỹ năng chẩn đoán lỗi, đọc tài liệu kỹ thuật và quản lý linh kiện."
+    },
+    {
+      "key": "ky-thuat-vien-sua-chua-may-moc",
+      "title": "Kỹ thuật viên sửa chữa máy móc",
+      "short": "Sửa chữa, cân chỉnh và khắc phục sự cố máy móc trong sản xuất, xưởng dịch vụ hoặc nhà máy.",
+      "subtitle": "Quan trọng trong sản xuất, cơ khí, tự động hóa, bao bì, thực phẩm, dệt may và logistics.",
+      "role": "Kiểm tra máy móc, xác định nguyên nhân hỏng, sửa chữa cơ khí, điện, khí nén, thủy lực hoặc hệ thống điều khiển để máy hoạt động ổn định trở lại.",
+      "responsibilities": [
+        "Giảm thời gian máy dừng và đảm bảo máy vận hành an toàn.",
+        "Phối hợp với vận hành, bảo trì, kho phụ tùng và nhà cung cấp.",
+        "Phát hiện lỗi lặp lại và đề xuất biện pháp phòng ngừa."
+      ],
+      "tasks": [
+        "Kiểm tra tiếng ồn, rung động, nhiệt độ, dòng điện hoặc áp suất bất thường.",
+        "Thay thế bạc đạn, dây đai, motor, cảm biến, van, xy lanh hoặc linh kiện điều khiển.",
+        "Cân chỉnh máy sau sửa chữa.",
+        "Ghi nhận nguyên nhân lỗi, thời gian dừng máy và phụ tùng đã sử dụng."
+      ],
+      "skills": [
+        "Cơ khí căn bản",
+        "Điện công nghiệp",
+        "Khí nén và thủy lực",
+        "Chẩn đoán lỗi máy"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học cơ khí, cơ điện tử, điện công nghiệp, tự động hóa hoặc bảo trì công nghiệp.",
+        "Ưu tiên người đã thực tập hoặc làm việc trong nhà máy, xưởng sản xuất."
+      ],
+      "day": [
+        "Sáng kiểm tra tình trạng máy, ca lỗi tồn và lịch sửa chữa ưu tiên.",
+        "Trong ca xử lý sự cố phát sinh, thay thế phụ tùng và chạy thử máy.",
+        "Cuối ca cập nhật báo cáo lỗi, phụ tùng, nguyên nhân và khuyến nghị bảo trì."
+      ],
+      "next": "Có thể phát triển lên kỹ thuật viên cấp cao, trưởng nhóm sửa chữa hoặc chuyển sang bảo trì công nghiệp."
+    },
+    {
+      "key": "ky-thuat-vien-sua-chua-dien-may",
+      "title": "Kỹ thuật viên sửa chữa điện máy",
+      "short": "Sửa chữa thiết bị điện máy gia dụng và thương mại như máy lạnh, máy giặt, tủ lạnh, bếp điện, máy nước nóng hoặc thiết bị tương tự.",
+      "subtitle": "Nhu cầu rộng ở hộ gia đình, trung tâm bảo hành, chuỗi bán lẻ điện máy, tòa nhà và dịch vụ tại nhà.",
+      "role": "Kiểm tra, bảo dưỡng, sửa chữa và lắp đặt thiết bị điện máy, đảm bảo thiết bị hoạt động an toàn, đúng thông số và đáp ứng nhu cầu sử dụng.",
+      "responsibilities": [
+        "Chẩn đoán đúng lỗi và sửa chữa an toàn.",
+        "Tư vấn khách hàng sử dụng, vệ sinh và bảo dưỡng thiết bị đúng cách.",
+        "Đảm bảo chất lượng dịch vụ tại nhà, đúng hẹn và minh bạch chi phí."
+      ],
+      "tasks": [
+        "Kiểm tra nguồn điện, block, motor, quạt, bo mạch, cảm biến hoặc đường gas.",
+        "Vệ sinh, bảo dưỡng, thay linh kiện hoặc nạp gas theo đúng quy trình.",
+        "Lắp đặt, chạy thử và kiểm tra an toàn thiết bị.",
+        "Ghi nhận bảo hành, linh kiện và hướng dẫn khách hàng sau sửa."
+      ],
+      "skills": [
+        "Điện dân dụng",
+        "Điện lạnh cơ bản",
+        "Sửa chữa bo mạch cơ bản",
+        "Dịch vụ khách hàng"
+      ],
+      "degree": [
+        "Trung cấp hoặc cao đẳng điện, điện lạnh, điện tử, cơ điện lạnh hoặc ngành kỹ thuật liên quan.",
+        "Có thể học nghề tại trung tâm đào tạo, trung tâm bảo hành hoặc theo thợ có kinh nghiệm."
+      ],
+      "day": [
+        "Sáng nhận lịch hẹn, chuẩn bị dụng cụ và linh kiện thường dùng.",
+        "Trong ngày di chuyển đến khách hàng, kiểm tra lỗi, báo phương án và sửa chữa.",
+        "Cuối ngày cập nhật kết quả, thu hồi linh kiện lỗi và theo dõi ca bảo hành."
+      ],
+      "next": "Có thể phát triển lên kỹ thuật viên cấp cao, trưởng nhóm dịch vụ, quản lý trạm bảo hành hoặc chuyển ngang sang điện lạnh chuyên sâu."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Chẩn đoán sự cố",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "An toàn điện và an toàn lao động",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Sử dụng dụng cụ đo và dụng cụ sửa chữa",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Đọc sơ đồ kỹ thuật và tài liệu thiết bị",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp khách hàng và báo cáo kỹ thuật",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Dụng cụ và thiết bị đo",
+      "items": [
+        {
+          "text": "Đồng hồ vạn năng",
+          "url": ""
+        },
+        {
+          "text": "Ampe kìm",
+          "url": ""
+        },
+        {
+          "text": "Bút thử điện",
+          "url": ""
+        },
+        {
+          "text": "Máy hàn thiếc",
+          "url": ""
+        },
+        {
+          "text": "Bộ dụng cụ cầm tay",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị kiểm tra rò điện hoặc cách điện",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Phần mềm và hệ thống",
+      "items": [
+        {
+          "text": "Phần mềm quản lý bảo trì CMMS",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng quản lý lịch sửa chữa",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm tra cứu mã lỗi",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống quản lý bảo hành",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng quản lý kho linh kiện",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Chứng chỉ an toàn điện",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ nghề điện công nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ nghề điện lạnh",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn lao động",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kỹ thuật cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức 5S và bảo trì phòng ngừa",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tra cứu mã lỗi và tài liệu kỹ thuật",
+      "Cao",
+      "AI có thể hỗ trợ tra cứu mã lỗi, tóm tắt hướng dẫn sửa chữa và gợi ý bước kiểm tra ban đầu."
+    ],
+    [
+      "Chẩn đoán lỗi đơn giản từ mô tả hoặc hình ảnh",
+      "Trung bình – cao",
+      "Một số lỗi phổ biến có thể được AI hỗ trợ nhận diện, nhưng vẫn cần kỹ thuật viên đo kiểm và xác nhận thực tế."
+    ],
+    [
+      "Sửa chữa trực tiếp thiết bị, máy móc",
+      "Thấp",
+      "Công việc cần thao tác tay nghề, dụng cụ, đánh giá hiện trường và trách nhiệm an toàn nên khó tự động hóa hoàn toàn."
+    ],
+    [
+      "Quản lý lịch sửa chữa và báo cáo dịch vụ",
+      "Trung bình",
+      "Phần mềm và AI có thể tự động hóa lịch hẹn, báo cáo, nhắc bảo trì và phân tích dữ liệu lỗi."
+    ],
+    [
+      "Tư vấn khách hàng cơ bản",
+      "Trung bình",
+      "Chatbot có thể trả lời lỗi đơn giản hoặc hướng dẫn kiểm tra ban đầu, nhưng ca phức tạp vẫn cần người có kinh nghiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để tra cứu tài liệu kỹ thuật, mã lỗi và quy trình kiểm tra thay vì làm hoàn toàn theo trí nhớ.",
+      "Nâng cấp kỹ năng đo kiểm, chẩn đoán nguyên nhân gốc và đọc sơ đồ kỹ thuật để kiểm chứng gợi ý của phần mềm.",
+      "Biết ghi nhận dữ liệu sửa chữa, lịch sử lỗi và linh kiện để tạo lợi thế trong quản lý dịch vụ.",
+      "Phát triển kỹ năng giao tiếp, minh bạch báo giá, xử lý khiếu nại và chăm sóc khách hàng sau sửa.",
+      "Mở rộng sang bảo trì phòng ngừa, điện lạnh, điện công nghiệp, cơ điện tử hoặc quản lý đội kỹ thuật để tăng thu nhập dài hạn."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu sửa chữa vẫn ổn định",
+      "Thiết bị gia dụng, điện máy, máy móc sản xuất, hệ thống tòa nhà và thiết bị thương mại ngày càng nhiều nên nhu cầu sửa chữa, bảo trì và dịch vụ sau bán hàng vẫn lớn."
+    ],
+    [
+      "Tay nghề thấp sẽ bị cạnh tranh mạnh",
+      "Những người chỉ biết thay linh kiện đơn giản, không hiểu nguyên lý và không có tác phong dịch vụ sẽ dễ bị cạnh tranh bởi đội giá rẻ, bảo hành hãng và nền tảng dịch vụ."
+    ],
+    [
+      "Sửa chữa chuyển dần sang dịch vụ có dữ liệu",
+      "Lịch sử lỗi, mã thiết bị, bảo hành, kho linh kiện, đánh giá khách hàng và phần mềm điều phối sẽ ngày càng quan trọng."
+    ],
+    [
+      "Điện tử hóa và thiết bị thông minh làm nghề khó hơn",
+      "Bo mạch, cảm biến, inverter, điều khiển thông minh và kết nối mạng khiến kỹ thuật viên phải học liên tục thay vì chỉ dựa vào kinh nghiệm cũ."
+    ],
+    [
+      "Người biết bảo trì phòng ngừa có lợi thế",
+      "Doanh nghiệp và nhà máy ưu tiên giảm thời gian dừng máy, nên kỹ thuật viên hiểu bảo trì định kỳ, phân tích lỗi và cải tiến độ tin cậy sẽ có cơ hội tốt hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Bảo trì công nghiệp",
+      "url": "/nghe-nghiep/bao-tri-cong-nghiep",
+      "desc": "Phù hợp người muốn chuyển từ sửa chữa thiết bị sang bảo trì máy móc, dây chuyền, hệ thống điện, cơ khí và tự động hóa trong nhà máy."
+    },
+    {
+      "title": "Điện lạnh",
+      "url": "/nghe-nghiep/dien-lanh",
+      "desc": "Phù hợp người muốn chuyên sâu vào máy lạnh, tủ lạnh, kho lạnh, hệ thống HVAC và dịch vụ điện lạnh dân dụng hoặc công nghiệp."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Nhu cầu lớn từ hộ gia đình, chuỗi bán lẻ điện máy, trung tâm bảo hành, tòa nhà, nhà máy, khu công nghiệp, logistics và dịch vụ kỹ thuật tại nhà."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều tòa nhà, văn phòng, khu dân cư, trung tâm thương mại, nhà máy vệ tinh và doanh nghiệp dịch vụ kỹ thuật."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về khu công nghiệp, sản xuất, logistics và nhà máy, phù hợp kỹ thuật sửa chữa máy móc, bảo trì và điện công nghiệp."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Tập trung nhiều doanh nghiệp sản xuất, điện tử, công nghiệp phụ trợ và FDI, có nhu cầu kỹ thuật viên biết quy trình và kỷ luật nhà máy."
+    ],
+    [
+      "Hải Phòng",
+      "Cao",
+      "Có nhu cầu từ cảng biển, logistics, công nghiệp, khu kinh tế, nhà máy và dịch vụ kỹ thuật cho thiết bị, máy móc, điện lạnh."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Nhu cầu đến từ dịch vụ du lịch, khách sạn, tòa nhà, dân dụng, điện máy và bảo trì hệ thống kỹ thuật."
+    ],
+    [
+      "Cần Thơ",
+      "Trung bình – cao",
+      "Là trung tâm vùng, có nhu cầu sửa chữa điện máy, thiết bị thương mại, máy móc nông nghiệp, kho lạnh và dịch vụ kỹ thuật."
+    ],
+    [
+      "Tây Ninh mới",
+      "Trung bình – cao",
+      "Sau sắp xếp, khu vực có nhiều hoạt động công nghiệp, thương mại và dân cư, phù hợp mảng sửa chữa điện máy, thiết bị và bảo trì nhà máy."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng khi khách hàng cần sửa gấp, thiết bị dừng hoạt động hoặc máy móc gây ảnh hưởng sản xuất.",
+        "Một số ca lỗi khó cần thử nhiều bước, chờ linh kiện hoặc phối hợp hãng sản xuất.",
+        "Kỹ thuật viên dịch vụ tại nhà thường chịu áp lực đúng giờ, thái độ phục vụ và minh bạch chi phí."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Làm tại trung tâm bảo hành hoặc xưởng cố định thường dễ cân bằng hơn làm dịch vụ lưu động.",
+        "Mùa nóng, mùa cao điểm điện lạnh, cuối năm hoặc thời điểm nhà máy chạy tiến độ có thể phải làm thêm giờ.",
+        "Khi lên trưởng nhóm hoặc quản lý, thời gian linh hoạt hơn nhưng trách nhiệm xử lý sự cố và khiếu nại cũng lớn hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Công việc có thể phải đứng lâu, mang vác thiết bị, leo cao, làm trong môi trường nóng, bụi hoặc chật hẹp.",
+        "Rủi ro điện giật, bỏng, đứt tay, kẹp cơ khí hoặc tiếp xúc hóa chất cần được kiểm soát bằng bảo hộ và quy trình an toàn.",
+        "Người làm lâu nên chú ý lưng, vai, cổ tay, mắt và thói quen nghỉ ngơi sau ca sửa chữa căng thẳng."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Người sửa giỏi không chỉ thay linh kiện nhanh mà phải giải thích được vì sao hỏng và làm sao tránh hỏng lại.",
+        "Uy tín cá nhân, sự đúng hẹn và minh bạch chi phí quyết định lượng khách quay lại.",
+        "Người biết quản lý dữ liệu lỗi, kho linh kiện và đội nhóm thường tăng thu nhập nhanh hơn người chỉ làm thợ độc lập."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học mẹo sửa mà không hiểu nguyên lý điện, cơ khí, điện tử hoặc điện lạnh.",
+    "Không tuân thủ an toàn điện và quy trình khóa nguồn trước khi sửa chữa.",
+    "Báo lỗi, báo giá hoặc thời gian sửa không rõ ràng khiến khách hàng mất niềm tin.",
+    "Không ghi nhận lịch sử sửa chữa, linh kiện đã thay và nguyên nhân lỗi.",
+    "Không cập nhật thiết bị mới như inverter, cảm biến, bo mạch điều khiển, thiết bị thông minh.",
+    "Phụ thuộc quá nhiều vào thay linh kiện, không phân tích nguyên nhân gốc.",
+    "Không rèn kỹ năng giao tiếp, xử lý khiếu nại và tác phong dịch vụ."
+  ],
+  "faq": [
+    [
+      "Nghề kỹ thuật sửa chữa có dễ xin việc không?",
+      "Có. Đây là nhóm nghề có nhu cầu ổn định vì thiết bị, máy móc, điện máy, hệ thống tòa nhà và dây chuyền sản xuất đều cần sửa chữa hoặc bảo trì. Vị trí tốt thường yêu cầu tay nghề thực tế, an toàn điện, kỹ năng chẩn đoán và thái độ dịch vụ tốt."
+    ],
+    [
+      "Người không học đại học có theo nghề kỹ thuật sửa chữa được không?",
+      "Có. Nhiều vị trí có thể bắt đầu từ trung cấp, cao đẳng, học nghề hoặc học việc thực tế. Tuy nhiên, muốn đi xa cần học nguyên lý kỹ thuật, đọc tài liệu, dùng dụng cụ đo, an toàn lao động và quản lý dịch vụ."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm sửa chữa?",
+      "Thông thường cần khoảng 3–6 năm nếu tích lũy đủ tay nghề, xử lý được lỗi khó, biết hướng dẫn người mới và có khả năng phân công công việc."
+    ],
+    [
+      "Nghề này có phù hợp với người thích tự kinh doanh không?",
+      "Có. Sau khi có tay nghề, uy tín và nguồn khách ổn định, kỹ thuật viên có thể mở dịch vụ sửa chữa, trung tâm bảo hành độc lập, cửa hàng linh kiện hoặc đội kỹ thuật tại nhà."
+    ],
+    [
+      "AI có làm nghề kỹ thuật sửa chữa mất việc không?",
+      "AI sẽ hỗ trợ tra mã lỗi, hướng dẫn kiểm tra, lập báo cáo và quản lý lịch sửa chữa. Tuy nhiên, thao tác sửa chữa thực tế, đo kiểm, đánh giá an toàn, xử lý hiện trường và xây dựng niềm tin với khách hàng vẫn cần con người."
+    ],
+    [
+      "Nên chọn sửa chữa thiết bị, máy móc hay điện máy?",
+      "Nếu thích dịch vụ khách hàng và thị trường dân dụng rộng, có thể chọn điện máy. Nếu thích nhà máy và thu nhập ổn định hơn, có thể chọn sửa chữa máy móc hoặc bảo trì công nghiệp. Nếu muốn đa dạng thiết bị, có thể bắt đầu từ sửa chữa thiết bị rồi chuyên sâu dần."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Cao đẳng Kỹ thuật Cao Thắng",
+      "strength": "Mạnh về điện, điện tử, cơ khí, cơ điện tử và đào tạo thực hành kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Công nghệ Thủ Đức",
+      "strength": "Phù hợp người muốn học nghề kỹ thuật ứng dụng, điện, điện tử, cơ khí và bảo trì.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Cơ điện Hà Nội",
+      "strength": "Có nền tảng tốt cho điện công nghiệp, cơ điện tử, tự động hóa và sửa chữa thiết bị.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Điện tử - Điện lạnh Hà Nội",
+      "strength": "Phù hợp người muốn theo điện lạnh, điện tử, thiết bị dân dụng và kỹ thuật dịch vụ.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Lý Tự Trọng TP.HCM",
+      "strength": "Có nhiều ngành kỹ thuật thực hành như điện, điện lạnh, cơ khí, ô tô và tự động hóa.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Phù hợp người muốn nền tảng kỹ thuật sâu hơn trong điện, điện tử, cơ điện tử, cơ khí và tự động hóa.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Kỹ thuật sửa chữa là nghề bền vững, thực tế và có nhiều cơ hội cho người chịu khó học tay nghề. Thu nhập ban đầu có thể chưa quá cao, nhưng người giỏi chẩn đoán lỗi, có tác phong dịch vụ tốt, hiểu thiết bị mới và biết quản lý dữ liệu sửa chữa có thể phát triển lên trưởng nhóm, quản lý bảo trì sửa chữa, giám đốc dịch vụ kỹ thuật hoặc tự kinh doanh. Trong tương lai, AI và phần mềm sẽ hỗ trợ mạnh việc tra cứu, điều phối và báo cáo, nhưng tay nghề thực tế, an toàn, uy tín và khả năng xử lý sự cố tại chỗ vẫn là lợi thế cốt lõi của nghề."
+}

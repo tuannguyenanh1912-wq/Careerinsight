@@ -1,0 +1,681 @@
+{
+  "context": {
+    "field": "Nghệ thuật – Truyền thông – Giải trí",
+    "fieldUrl": "/linh-vuc/nghe-thuat-truyen-thong-giai-tri",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Báo chí",
+  "lead": "Nghề báo chí phù hợp với người tò mò, ham tìm hiểu sự thật, viết tốt, giao tiếp tốt, chịu được áp lực thời hạn và có trách nhiệm xã hội cao. Đây là nghề có vai trò quan trọng trong cung cấp thông tin, giám sát xã hội, phản ánh đời sống và giải thích các vấn đề công chúng quan tâm. Tuy nhiên, báo chí hiện đại không còn chỉ là viết bài in hoặc đưa tin nhanh; người làm báo cần biết tác nghiệp đa nền tảng, kiểm chứng thông tin, sử dụng dữ liệu, ảnh, video, âm thanh, mạng xã hội, công cụ số và trí tuệ nhân tạo một cách có đạo đức.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "7/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích viết và kể chuyện",
+        "ci-good"
+      ],
+      [
+        "Tò mò, ham tìm hiểu",
+        "ci-good"
+      ],
+      [
+        "Giao tiếp tốt",
+        "ci-good"
+      ],
+      [
+        "Áp lực thời hạn cao",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại va chạm",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Ngôn ngữ",
+        "Rất cao"
+      ],
+      [
+        "Tư duy phản biện",
+        "Rất cao"
+      ],
+      [
+        "Sáng tạo",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Có khả năng tìm đề tài, đặt câu hỏi đúng và kiểm chứng thông tin trước khi xuất bản.",
+      "Viết rõ ràng, chính xác, có cấu trúc và phù hợp với từng nền tảng báo chí.",
+      "Giữ đạo đức nghề nghiệp, tôn trọng sự thật, nguồn tin và lợi ích công chúng.",
+      "Biết thích nghi với báo chí số, dữ liệu, mạng xã hội, video ngắn, âm thanh và công cụ AI hỗ trợ tác nghiệp."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Báo chí"
+    ],
+    [
+      "Tên quốc tế",
+      "Journalism"
+    ],
+    [
+      "Lĩnh vực",
+      "Nghệ thuật – giải trí – biểu diễn"
+    ],
+    [
+      "Nhóm tính chất",
+      "Thông tin, truyền thông, nội dung, xã hội"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–45"
+    ],
+    [
+      "Môi trường",
+      "Tòa soạn, hiện trường, sự kiện, cơ quan, doanh nghiệp, nền tảng số"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Nguồn tin, chuyên gia, cơ quan quản lý, doanh nghiệp, cộng đồng địa phương, đồng nghiệp tòa soạn, nhiếp ảnh, quay phim, dựng video, pháp chế, truyền thông số"
+    ]
+  ],
+  "path": [
+    {
+      "key": "phong-vien",
+      "title": "Phóng viên",
+      "income": "8–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề báo chí, trực tiếp tìm đề tài, thu thập thông tin, phỏng vấn, tác nghiệp hiện trường và viết tin bài theo phân công của tòa soạn.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học cách tìm đề tài, kiểm chứng thông tin, viết đúng chuẩn báo chí, tôn trọng nguồn tin và làm việc nhanh nhưng không cẩu thả.",
+      "tasks": [
+        "Tìm kiếm và đề xuất đề tài",
+        "Phỏng vấn nguồn tin, chuyên gia hoặc nhân vật liên quan",
+        "Viết tin, bài phản ánh, phỏng vấn hoặc ghi nhận sự kiện",
+        "Phối hợp với biên tập viên, ảnh, video và bộ phận xuất bản"
+      ],
+      "skills": [
+        "Viết tin bài",
+        "Phỏng vấn",
+        "Kiểm chứng thông tin",
+        "Tác nghiệp hiện trường"
+      ],
+      "next": [
+        "Viết được tin nhanh, bài phản ánh và bài phân tích cơ bản",
+        "Xây dựng nguồn tin đáng tin cậy trong lĩnh vực phụ trách",
+        "Biết kiểm tra dữ kiện, số liệu, hình ảnh và phát ngôn",
+        "Rèn đạo đức nghề nghiệp, kỹ năng quan sát và chịu áp lực thời hạn"
+      ],
+      "fdi": {
+        "salary": "12–25 triệu/tháng",
+        "english": "Tiếng Anh là lợi thế lớn nếu làm mảng quốc tế, kinh tế, công nghệ, đối ngoại hoặc hợp tác với hãng tin nước ngoài.",
+        "skills": "Viết đa nền tảng, nghiên cứu thông tin, kiểm chứng nguồn, sử dụng công cụ số và giao tiếp chuyên nghiệp.",
+        "discipline": "Yêu cầu cao về chính xác, thời hạn, bảo mật nguồn tin, quy trình biên tập và trách nhiệm pháp lý."
+      }
+    },
+    {
+      "key": "phong-vien-cap-cao",
+      "title": "Phóng viên cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phóng viên có kinh nghiệm, thường phụ trách mảng chuyên sâu, thực hiện bài phân tích, điều tra, phỏng vấn quan trọng hoặc tuyến bài có ảnh hưởng lớn.",
+      "insight": "Đây là bước chuyển từ đưa tin theo sự kiện sang tạo giá trị chuyên môn. Phóng viên cấp cao cần có nguồn tin mạnh, hiểu lĩnh vực sâu và biết biến dữ kiện phức tạp thành câu chuyện công chúng hiểu được.",
+      "tasks": [
+        "Phát triển tuyến bài chuyên sâu hoặc dài kỳ",
+        "Phỏng vấn nhân vật, chuyên gia hoặc bên liên quan ở cấp cao hơn",
+        "Kiểm chứng thông tin phức tạp, tài liệu, dữ liệu và bối cảnh",
+        "Hướng dẫn phóng viên trẻ hoặc phối hợp nhóm tác nghiệp"
+      ],
+      "skills": [
+        "Viết chuyên sâu",
+        "Khai thác nguồn tin",
+        "Phân tích dữ liệu và bối cảnh",
+        "Xử lý đề tài nhạy cảm"
+      ],
+      "next": [
+        "Có lĩnh vực chuyên môn rõ ràng như kinh tế, chính sách, giáo dục, y tế, công nghệ, pháp luật, văn hóa hoặc môi trường",
+        "Biết quản lý rủi ro pháp lý và rủi ro đạo đức trong bài viết",
+        "Có khả năng dẫn dắt nhóm phóng viên theo tuyến đề tài",
+        "Rèn tư duy biên tập, lựa chọn góc tiếp cận và kiểm soát chất lượng nội dung"
+      ],
+      "fdi": {
+        "salary": "25–50 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu quốc tế, báo cáo chuyên ngành và có thể phỏng vấn hoặc trao đổi bằng tiếng Anh trong một số mảng.",
+        "skills": "Báo chí dữ liệu, điều tra nguồn mở, kiểm chứng số, kể chuyện đa phương tiện và phân tích chính sách.",
+        "discipline": "Yêu cầu cao về kiểm chứng, ghi chép, lưu trữ tài liệu, bảo vệ nguồn tin và tuân thủ chuẩn biên tập."
+      }
+    },
+    {
+      "key": "truong-ban-bien-tap",
+      "title": "Trưởng ban biên tập",
+      "income": "30–60 triệu/tháng",
+      "desc": "Vị trí quản lý nội dung cấp ban, chịu trách nhiệm định hướng đề tài, phân công phóng viên, kiểm soát chất lượng bài vở và đảm bảo nội dung phù hợp tôn chỉ, pháp luật và chiến lược tòa soạn.",
+      "insight": "Trưởng ban biên tập không chỉ viết giỏi mà phải biết quản lý luồng tin, đánh giá rủi ro, dẫn dắt đội ngũ và giữ chất lượng nội dung dưới áp lực tốc độ.",
+      "tasks": [
+        "Xây dựng kế hoạch đề tài cho ban chuyên môn",
+        "Phân công phóng viên, duyệt đề cương và theo dõi tiến độ",
+        "Biên tập, kiểm tra thông tin và quản lý rủi ro nội dung",
+        "Phối hợp với các bộ phận xuất bản, ảnh, video, dữ liệu và truyền thông số"
+      ],
+      "skills": [
+        "Quản lý nội dung",
+        "Biên tập chuyên sâu",
+        "Lãnh đạo nhóm phóng viên",
+        "Đánh giá rủi ro pháp lý và đạo đức"
+      ],
+      "next": [
+        "Nắm vững chiến lược nội dung và tôn chỉ tòa soạn",
+        "Biết quản lý nhiều tuyến đề tài cùng lúc",
+        "Có năng lực đào tạo phóng viên, xây dựng nguồn tin và nâng chuẩn bài viết",
+        "Phát triển tư duy quản trị tòa soạn số, dữ liệu độc giả và mô hình phân phối nội dung"
+      ],
+      "fdi": {
+        "salary": "45–80 triệu/tháng",
+        "english": "Tiếng Anh tốt giúp làm việc với đối tác truyền thông quốc tế, theo dõi xu hướng báo chí toàn cầu và xử lý nguồn tin nước ngoài.",
+        "skills": "Quản lý tòa soạn số, chiến lược nội dung, kiểm chứng thông tin, quản lý khủng hoảng truyền thông và phân tích dữ liệu độc giả.",
+        "discipline": "Áp lực cao về chất lượng, tốc độ, trách nhiệm pháp lý, uy tín tòa soạn và quản lý nhân sự."
+      }
+    },
+    {
+      "key": "pho-tong-bien-tap",
+      "title": "Phó tổng biên tập",
+      "income": "45–90 triệu/tháng",
+      "desc": "Cấp lãnh đạo tòa soạn, phụ trách một hoặc nhiều mảng nội dung, vận hành biên tập, chiến lược số, chất lượng xuất bản và quản trị rủi ro.",
+      "insight": "Ở cấp này, năng lực nghề báo cần mở rộng sang quản trị tổ chức, định hướng công chúng, chuyển đổi số, pháp lý báo chí, nhân sự và tài chính nội dung.",
+      "tasks": [
+        "Tham gia xây dựng chiến lược nội dung và định hướng xuất bản",
+        "Quản lý các ban chuyên môn, quy trình biên tập và lịch xuất bản",
+        "Xử lý khủng hoảng nội dung, khiếu nại, phản hồi và rủi ro pháp lý",
+        "Dẫn dắt chuyển đổi số, cải tiến sản phẩm nội dung và phát triển độc giả"
+      ],
+      "skills": [
+        "Chiến lược biên tập",
+        "Quản trị tòa soạn",
+        "Quản lý rủi ro nội dung",
+        "Lãnh đạo cấp cao"
+      ],
+      "next": [
+        "Có năng lực quản trị toàn bộ hệ thống nội dung",
+        "Hiểu sâu pháp luật báo chí, đạo đức nghề nghiệp và trách nhiệm xã hội",
+        "Biết kết hợp báo chí, công nghệ, dữ liệu, sản phẩm số và mô hình doanh thu",
+        "Phát triển năng lực đại diện tòa soạn với cơ quan quản lý, đối tác và công chúng"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng",
+        "english": "Tiếng Anh chuyên nghiệp là lợi thế khi hợp tác quốc tế, tiếp cận xu hướng báo chí số và làm việc với tổ chức truyền thông nước ngoài.",
+        "skills": "Quản trị nội dung đa nền tảng, chuyển đổi số, quản trị khủng hoảng, dữ liệu độc giả và lãnh đạo tổ chức.",
+        "discipline": "Yêu cầu rất cao về trách nhiệm xã hội, kiểm soát rủi ro, minh bạch quy trình và uy tín tổ chức."
+      }
+    },
+    {
+      "key": "tong-bien-tap",
+      "title": "Tổng biên tập",
+      "income": "70–150+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình nghề báo tại tòa soạn, chịu trách nhiệm toàn diện về định hướng nội dung, pháp lý, tổ chức, uy tín, chiến lược phát triển và tác động xã hội của cơ quan báo chí.",
+      "insight": "Ở cấp tổng biên tập, viết và biên tập chỉ là nền tảng. Điều quan trọng hơn là bản lĩnh nghề nghiệp, tư duy chiến lược, năng lực quản trị, hiểu công chúng, hiểu pháp luật và dẫn dắt tòa soạn trong môi trường truyền thông biến động.",
+      "tasks": [
+        "Định hướng chiến lược nội dung và giá trị cốt lõi của tòa soạn",
+        "Chịu trách nhiệm cuối cùng về xuất bản, pháp lý và uy tín cơ quan báo chí",
+        "Quản lý đội ngũ lãnh đạo, nguồn lực, sản phẩm nội dung và chuyển đổi số",
+        "Làm việc với cơ quan chủ quản, cơ quan quản lý, đối tác và công chúng"
+      ],
+      "skills": [
+        "Lãnh đạo tòa soạn",
+        "Chiến lược truyền thông",
+        "Quản trị tổ chức báo chí",
+        "Ra quyết định trong môi trường rủi ro cao"
+      ],
+      "next": [
+        "Mở rộng ảnh hưởng sang quản trị truyền thông, chính sách truyền thông hoặc đào tạo báo chí",
+        "Tham gia hội đồng chuyên môn, tổ chức nghề nghiệp hoặc tư vấn chiến lược truyền thông",
+        "Dẫn dắt đổi mới mô hình tòa soạn, sản phẩm báo chí số và quản trị dữ liệu độc giả",
+        "Xây dựng thế hệ lãnh đạo biên tập kế cận và văn hóa tòa soạn có trách nhiệm"
+      ],
+      "fdi": {
+        "salary": "100–250+ triệu/tháng tùy loại hình tổ chức, quy mô tòa soạn và mô hình truyền thông",
+        "english": "Tiếng Anh chuyên nghiệp là lợi thế lớn trong hợp tác quốc tế, trao đổi nghề nghiệp, diễn đàn báo chí và quản trị sản phẩm truyền thông toàn cầu.",
+        "skills": "Chiến lược tòa soạn, quản trị danh tiếng, chuyển đổi số, lãnh đạo tổ chức, pháp lý báo chí và đạo đức nghề nghiệp.",
+        "discipline": "Áp lực rất cao, trách nhiệm lớn với xã hội, pháp luật, đội ngũ, thương hiệu tòa soạn và niềm tin công chúng."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "phong-vien",
+      "title": "Phóng viên",
+      "short": "Tìm đề tài, phỏng vấn, xác minh thông tin và viết tin bài cho tòa soạn.",
+      "subtitle": "Vị trí nền tảng của nghề báo chí, phù hợp người thích tìm hiểu đời sống xã hội.",
+      "role": "Thu thập thông tin, tiếp cận nguồn tin, tác nghiệp tại sự kiện hoặc địa bàn và tạo ra sản phẩm báo chí chính xác, có giá trị với công chúng.",
+      "responsibilities": [
+        "Đảm bảo thông tin được thu thập, kiểm chứng và trình bày đúng chuẩn báo chí.",
+        "Xây dựng nguồn tin đáng tin cậy trong lĩnh vực được phân công.",
+        "Tuân thủ đạo đức nghề nghiệp, pháp luật và quy trình biên tập của tòa soạn."
+      ],
+      "tasks": [
+        "Theo dõi dòng sự kiện, tìm đề tài và đề xuất góc tiếp cận.",
+        "Liên hệ nguồn tin, đặt lịch phỏng vấn và ghi nhận thông tin.",
+        "Viết tin nhanh, bài phản ánh, bài phỏng vấn hoặc bài phân tích.",
+        "Phối hợp với biên tập viên để chỉnh sửa, bổ sung dữ kiện và hoàn thiện bài."
+      ],
+      "skills": [
+        "Viết báo",
+        "Phỏng vấn",
+        "Kiểm chứng thông tin",
+        "Quản lý nguồn tin"
+      ],
+      "degree": [
+        "Đại học báo chí, truyền thông, ngữ văn, quan hệ quốc tế, luật, kinh tế, xã hội học hoặc ngành liên quan.",
+        "Người trái ngành vẫn có thể theo nghề nếu viết tốt, có hiểu biết lĩnh vực chuyên sâu và được đào tạo nghiệp vụ báo chí."
+      ],
+      "day": [
+        "Sáng theo dõi tin tức, họp đề tài hoặc nhận phân công từ ban biên tập.",
+        "Trong ngày đi hiện trường, gọi nguồn tin, phỏng vấn, kiểm tra dữ kiện và viết bài.",
+        "Cuối ngày chỉnh sửa theo phản hồi biên tập, cập nhật diễn biến mới và chuẩn bị đề tài tiếp theo."
+      ],
+      "next": "Muốn lên phóng viên cấp cao cần có lĩnh vực chuyên sâu, nguồn tin tốt, viết bài có chiều sâu và kiểm soát rủi ro thông tin."
+    },
+    {
+      "key": "bien-tap-vien",
+      "title": "Biên tập viên",
+      "short": "Biên tập, kiểm tra thông tin, chuẩn hóa ngôn ngữ, tiêu đề, cấu trúc và chất lượng nội dung trước khi xuất bản.",
+      "subtitle": "Vai trò gác cổng chất lượng nội dung trong tòa soạn.",
+      "role": "Đảm bảo bài viết rõ ràng, chính xác, đúng tôn chỉ, đúng pháp luật, đúng chuẩn ngôn ngữ và phù hợp với độc giả mục tiêu.",
+      "responsibilities": [
+        "Kiểm tra lỗi thông tin, lỗi diễn đạt, lỗi logic và rủi ro pháp lý trong bài.",
+        "Làm việc với phóng viên để bổ sung dữ kiện, nguồn trích dẫn hoặc bối cảnh.",
+        "Tối ưu tiêu đề, mô tả, ảnh, chú thích và cách trình bày trên nền tảng số."
+      ],
+      "tasks": [
+        "Đọc và chỉnh sửa bản thảo tin bài.",
+        "Kiểm tra tên riêng, số liệu, phát ngôn, nguồn dẫn và bối cảnh.",
+        "Viết tiêu đề, sapo, chú thích ảnh và gợi ý cách trình bày.",
+        "Phối hợp với xuất bản, ảnh, video và mạng xã hội để đưa bài đến độc giả."
+      ],
+      "skills": [
+        "Biên tập ngôn ngữ",
+        "Kiểm chứng dữ kiện",
+        "Tư duy tiêu đề",
+        "Đánh giá rủi ro nội dung"
+      ],
+      "degree": [
+        "Đại học báo chí, truyền thông, ngôn ngữ, ngữ văn, luật, khoa học xã hội hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm viết báo, hiểu quy trình tòa soạn và có nền tảng ngôn ngữ tốt."
+      ],
+      "day": [
+        "Sáng rà soát kế hoạch bài vở, dòng tin và các bản thảo cần xử lý.",
+        "Trong ngày biên tập tin bài, trao đổi với phóng viên và kiểm tra thông tin trước xuất bản.",
+        "Cuối ngày theo dõi phản hồi độc giả, cập nhật bài khi có diễn biến mới và bàn giao ca xuất bản."
+      ],
+      "next": "Có thể phát triển lên thư ký tòa soạn, trưởng ban biên tập hoặc quản lý nội dung số nếu kiểm soát tốt chất lượng và quy trình."
+    },
+    {
+      "key": "phong-vien-hien-truong",
+      "title": "Phóng viên hiện trường",
+      "short": "Tác nghiệp trực tiếp tại sự kiện, điểm nóng, địa bàn hoặc nơi xảy ra vụ việc để ghi nhận thông tin nhanh và chính xác.",
+      "subtitle": "Phù hợp người linh hoạt, dạn dĩ, chịu áp lực và phản ứng nhanh.",
+      "role": "Có mặt tại hiện trường để ghi nhận diễn biến, phỏng vấn nhân chứng, chụp ảnh, quay video, truyền thông tin về tòa soạn và cập nhật tình hình liên tục.",
+      "responsibilities": [
+        "Đưa thông tin nhanh nhưng vẫn phải chính xác và có kiểm chứng.",
+        "Bảo đảm an toàn cá nhân, an toàn nguồn tin và tuân thủ quy định tại khu vực tác nghiệp.",
+        "Phối hợp với biên tập viên, ảnh, video và đội xuất bản khi sự kiện diễn biến nhanh."
+      ],
+      "tasks": [
+        "Di chuyển đến hiện trường, quan sát và ghi nhận diễn biến.",
+        "Phỏng vấn nhân chứng, người liên quan hoặc đại diện cơ quan chức năng.",
+        "Gửi tin nhanh, ảnh, video, ghi âm hoặc cập nhật trực tiếp về tòa soạn.",
+        "Theo dõi diễn biến sau sự kiện và bổ sung thông tin xác minh."
+      ],
+      "skills": [
+        "Tác nghiệp hiện trường",
+        "Quan sát nhanh",
+        "Phỏng vấn tại chỗ",
+        "Chụp ảnh và quay video cơ bản"
+      ],
+      "degree": [
+        "Đại học báo chí, truyền thông, xã hội học, luật, quan hệ quốc tế hoặc ngành liên quan.",
+        "Ưu tiên người có sức khỏe tốt, kỹ năng di chuyển, phản ứng nhanh và khả năng làm việc trong điều kiện không ổn định."
+      ],
+      "day": [
+        "Đầu ngày theo dõi lịch sự kiện, điểm nóng hoặc địa bàn được phân công.",
+        "Trong ngày di chuyển, ghi nhận, phỏng vấn, gửi thông tin nhanh và cập nhật liên tục.",
+        "Cuối ngày hoàn thiện bài sâu hơn, đối chiếu dữ kiện và lưu trữ tài liệu tác nghiệp."
+      ],
+      "next": "Có thể phát triển thành phóng viên cấp cao, phóng viên điều tra, phóng viên truyền hình hoặc biên tập viên hiện trường."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Viết và biên tập",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm chứng thông tin",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Phỏng vấn và khai thác nguồn tin",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Tư duy phản biện",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Tác nghiệp đa nền tảng",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ tác nghiệp",
+      "items": [
+        {
+          "text": "Máy ghi âm",
+          "url": ""
+        },
+        {
+          "text": "Máy ảnh hoặc điện thoại quay chụp tốt",
+          "url": ""
+        },
+        {
+          "text": "Công cụ ghi chú và lưu trữ tài liệu",
+          "url": ""
+        },
+        {
+          "text": "Công cụ kiểm tra chính tả và ngôn ngữ",
+          "url": ""
+        },
+        {
+          "text": "Bảng tính",
+          "url": ""
+        },
+        {
+          "text": "Công cụ kiểm chứng hình ảnh và nguồn mở",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Nền tảng và kỹ năng số",
+      "items": [
+        {
+          "text": "Hệ thống quản trị nội dung",
+          "url": ""
+        },
+        {
+          "text": "Tối ưu tìm kiếm",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu độc giả",
+          "url": ""
+        },
+        {
+          "text": "Dựng video cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Sản xuất âm thanh hoặc podcast",
+          "url": ""
+        },
+        {
+          "text": "Mạng xã hội",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Nghiệp vụ báo chí",
+          "url": ""
+        },
+        {
+          "text": "Báo chí dữ liệu",
+          "url": ""
+        },
+        {
+          "text": "Kiểm chứng thông tin số",
+          "url": ""
+        },
+        {
+          "text": "Pháp luật báo chí và truyền thông",
+          "url": ""
+        },
+        {
+          "text": "Ngoại ngữ chuyên ngành",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tóm tắt tài liệu và gợi ý dàn ý",
+      "Cao",
+      "AI có thể hỗ trợ đọc nhanh tài liệu dài, gợi ý cấu trúc bài, rút ý chính và chuẩn bị câu hỏi phỏng vấn."
+    ],
+    [
+      "Viết tin ngắn từ dữ liệu có sẵn",
+      "Trung bình – cao",
+      "Các bản tin lặp lại như lịch sự kiện, kết quả, thông cáo hoặc dữ liệu định kỳ có thể được AI hỗ trợ mạnh, nhưng vẫn cần biên tập viên kiểm tra."
+    ],
+    [
+      "Kiểm tra ngôn ngữ, tiêu đề và phân phối nội dung",
+      "Trung bình",
+      "AI giúp chỉnh câu, đề xuất tiêu đề, tối ưu nội dung cho nền tảng số và phân tích phản ứng độc giả."
+    ],
+    [
+      "Điều tra, phỏng vấn, kiểm chứng và chịu trách nhiệm xuất bản",
+      "Thấp – trung bình",
+      "Các phần việc liên quan đến nguồn tin, bối cảnh xã hội, đạo đức nghề nghiệp, pháp lý và trách nhiệm công chúng vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Sử dụng AI như công cụ hỗ trợ nghiên cứu, tóm tắt, gợi ý câu hỏi và kiểm tra ngôn ngữ, không dùng thay thế kiểm chứng.",
+      "Nâng cấp kỹ năng kiểm chứng thông tin, kiểm tra hình ảnh, video, tài khoản mạng xã hội và dữ liệu nguồn mở.",
+      "Phát triển báo chí chuyên sâu, báo chí dữ liệu, phỏng vấn chất lượng cao và năng lực phân tích bối cảnh.",
+      "Biết sản xuất nội dung đa nền tảng: chữ, ảnh, video, âm thanh, bản tin ngắn, đồ họa và mạng xã hội.",
+      "Giữ đạo đức nghề nghiệp, minh bạch nguồn thông tin và năng lực chịu trách nhiệm trước công chúng."
+    ]
+  },
+  "forecast": [
+    [
+      "Tin nhanh lặp lại sẽ bị tự động hóa mạnh",
+      "Các dạng tin ngắn dựa trên thông cáo, lịch sự kiện, số liệu định kỳ hoặc dữ liệu có cấu trúc sẽ ngày càng được hỗ trợ bởi AI và hệ thống xuất bản tự động."
+    ],
+    [
+      "Báo chí chuyên sâu và kiểm chứng sẽ tăng giá trị",
+      "Trong môi trường nhiều tin giả, nội dung do AI tạo và mạng xã hội nhiễu loạn, nhà báo có năng lực xác minh, giải thích và tạo niềm tin sẽ quan trọng hơn."
+    ],
+    [
+      "Tòa soạn chuyển sang đa nền tảng và dữ liệu",
+      "Người làm báo cần hiểu cách độc giả tiếp cận nội dung qua website, ứng dụng, mạng xã hội, video, âm thanh và bản tin cá nhân hóa."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Truyền hình",
+      "url": "/nghe-nghiep/truyen-hinh",
+      "desc": "Phù hợp người muốn chuyển từ viết báo sang sản xuất phóng sự, bản tin, dẫn hiện trường, quay dựng và kể chuyện bằng hình ảnh."
+    },
+    {
+      "title": "Sản xuất nội dung",
+      "url": "/nghe-nghiep/san-xuat-noi-dung",
+      "desc": "Gần với báo chí ở kỹ năng viết, tìm đề tài, hiểu công chúng và kể chuyện, nhưng linh hoạt hơn trong môi trường thương hiệu, nền tảng số và giải trí."
+    }
+  ],
+  "market": [
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Trung tâm lớn của cơ quan báo chí, cơ quan quản lý, chính sách, sự kiện chính trị – xã hội, trường đào tạo báo chí và các tòa soạn trung ương."
+    ],
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Thị trường truyền thông, kinh tế, giải trí, doanh nghiệp, công nghệ và đời sống đô thị lớn; nhu cầu phóng viên, biên tập viên, nội dung số và truyền thông đa nền tảng rất mạnh."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Sau sắp xếp với Quảng Nam, khu vực có nhiều đề tài về du lịch, đô thị, văn hóa, kinh tế biển, công nghệ và phát triển vùng miền Trung."
+    ],
+    [
+      "Cần Thơ",
+      "Trung bình – cao",
+      "Trung tâm vùng Đồng bằng sông Cửu Long, có nhu cầu báo chí về nông nghiệp, khí hậu, đô thị, giáo dục, y tế, du lịch và đời sống miền Tây."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Trung bình – cao",
+      "Khu vực mạnh về du lịch biển, kinh tế biển, đô thị ven biển, văn hóa và dịch vụ, phù hợp phóng viên mảng địa phương, du lịch, kinh tế và đời sống."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Khu vực cảng biển, công nghiệp, logistics và đô thị lớn phía Bắc, có nhiều đề tài về kinh tế, hạ tầng, lao động, môi trường và phát triển vùng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao vì phải theo dòng tin liên tục, chạy thời hạn, cập nhật diễn biến mới và cạnh tranh tốc độ với mạng xã hội.",
+        "Sai sót trong tên người, số liệu, phát ngôn, bối cảnh hoặc nguồn tin có thể ảnh hưởng uy tín cá nhân và tòa soạn.",
+        "Một số mảng như pháp luật, điều tra, chính sách, y tế, tài chính hoặc môi trường có rủi ro nghề nghiệp và áp lực kiểm chứng cao hơn."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Lịch làm việc có thể không cố định, nhất là khi có sự kiện nóng, thiên tai, tai nạn, họp báo, phiên tòa hoặc nhiệm vụ hiện trường.",
+        "Phóng viên hiện trường thường phải di chuyển đột xuất, làm cuối tuần hoặc theo lịch sự kiện.",
+        "Khi lên quản lý biên tập, áp lực trách nhiệm tăng nhưng có thể chủ động hơn về định hướng công việc và phân bổ nguồn lực."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Áp lực tin tức, phản hồi công chúng và thời hạn liên tục có thể gây căng thẳng tinh thần.",
+        "Làm việc nhiều với màn hình, điện thoại và mạng xã hội dễ gây quá tải thông tin, mỏi mắt và mất tập trung.",
+        "Tác nghiệp hiện trường có thể chịu rủi ro di chuyển, thời tiết, đám đông, khu vực nguy hiểm hoặc sự kiện căng thẳng."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Nghề báo không chỉ là viết hay mà còn là kiểm chứng, chịu trách nhiệm và giữ bản lĩnh trước áp lực nhiều phía.",
+        "Người chỉ chạy tin nhanh mà không có mảng chuyên sâu sẽ dễ bị thay thế bởi công cụ số và mạng xã hội.",
+        "Nguồn tin, uy tín cá nhân, đạo đức nghề nghiệp và khả năng phán đoán rủi ro quyết định đường dài của nghề."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chạy theo tốc độ mà xem nhẹ kiểm chứng thông tin.",
+    "Viết theo cảm tính, thiếu dữ kiện, thiếu nguồn và thiếu bối cảnh.",
+    "Không lưu ghi âm, ghi chú, tài liệu và bằng chứng tác nghiệp đầy đủ.",
+    "Không cập nhật kỹ năng số, kiểm chứng hình ảnh, dữ liệu và cách phân phối nội dung mới.",
+    "Lẫn lộn giữa báo chí, quảng cáo, quan điểm cá nhân và nội dung chưa được xác minh."
+  ],
+  "faq": [
+    [
+      "Nghề báo chí có dễ xin việc không?",
+      "Có cơ hội nhưng cạnh tranh cao. Các tòa soạn và nền tảng nội dung cần người viết tốt, kiểm chứng tốt, biết tác nghiệp đa phương tiện và hiểu công chúng số. Người chỉ biết viết cơ bản sẽ khó nổi bật."
+    ],
+    [
+      "Muốn làm báo có bắt buộc học đúng ngành báo chí không?",
+      "Không tuyệt đối bắt buộc. Học báo chí là lợi thế lớn, nhưng người học luật, kinh tế, công nghệ, y tế, giáo dục, văn hóa hoặc ngoại ngữ vẫn có thể làm báo nếu có năng lực viết, tư duy phản biện và được đào tạo nghiệp vụ."
+    ],
+    [
+      "Phóng viên và biên tập viên khác nhau thế nào?",
+      "Phóng viên tập trung tìm đề tài, tác nghiệp, phỏng vấn và viết bài. Biên tập viên kiểm tra, chỉnh sửa, chuẩn hóa thông tin, tiêu đề, cấu trúc và rủi ro trước khi xuất bản."
+    ],
+    [
+      "AI có làm nghề báo mất việc không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các việc lặp lại như tóm tắt, gợi ý dàn ý, tạo bản nháp và xử lý tin ngắn từ dữ liệu có sẵn. Nhưng điều tra, phỏng vấn, kiểm chứng, phân tích bối cảnh, đạo đức và trách nhiệm xuất bản vẫn cần nhà báo."
+    ],
+    [
+      "Người mới nên học gì để theo nghề báo chí?",
+      "Nên học viết tin bài, phỏng vấn, kiểm chứng thông tin, pháp luật báo chí, đạo đức nghề nghiệp, tác nghiệp hiện trường, chụp ảnh/quay video cơ bản, phân tích dữ liệu và sử dụng công cụ số."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Báo chí và Tuyên truyền",
+      "strength": "Một trong những cơ sở đào tạo báo chí, truyền thông, xuất bản và quan hệ công chúng nổi bật tại Việt Nam.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Xã hội và Nhân văn – Đại học Quốc gia Hà Nội",
+      "strength": "Có nền tảng mạnh về báo chí, truyền thông, xã hội, ngôn ngữ và nghiên cứu con người.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Xã hội và Nhân văn TP.HCM",
+      "strength": "Phù hợp người muốn theo báo chí, truyền thông, văn hóa, xã hội, đối ngoại và nội dung số.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sân khấu – Điện ảnh Hà Nội",
+      "strength": "Có lợi thế nếu muốn mở rộng sang truyền hình, phim tài liệu, hình ảnh, âm thanh và kể chuyện bằng video.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Văn hóa Hà Nội",
+      "strength": "Phù hợp người muốn làm báo chí, truyền thông văn hóa, xuất bản, nội dung về đời sống và nghệ thuật.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Báo chí là nghề có ý nghĩa xã hội lớn, nhưng cũng chịu áp lực mạnh từ tốc độ tin tức, mạng xã hội, chuyển đổi số và AI. Người muốn đi xa không thể chỉ viết nhanh; cần kiểm chứng tốt, có mảng chuyên sâu, hiểu pháp luật và đạo đức nghề nghiệp, biết tác nghiệp đa nền tảng, sử dụng công cụ số và giữ uy tín cá nhân. Trong tương lai, giá trị cốt lõi của nhà báo sẽ nằm ở năng lực tìm sự thật, giải thích bối cảnh, tạo niềm tin và chịu trách nhiệm trước công chúng."
+}

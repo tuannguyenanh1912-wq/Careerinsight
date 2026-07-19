@@ -1,0 +1,692 @@
+{
+  "context": {
+    "field": "Nhân sự – Hành chính – Pháp lý doanh nghiệp",
+    "fieldUrl": "/linh-vuc/nhan-su-hanh-chinh-phap-ly-doanh-nghiep",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Hành chính văn phòng",
+  "lead": "Hành chính văn phòng là nghề phù hợp với người cẩn thận, có tinh thần phục vụ nội bộ, thích tổ chức công việc, quản lý giấy tờ, tài sản, lịch họp, không gian làm việc và các hoạt động vận hành hằng ngày của doanh nghiệp. Đây là nghề có nhu cầu ổn định vì hầu hết tổ chức đều cần bộ phận hành chính để duy trì môi trường làm việc, quy trình nội bộ và trải nghiệm nhân viên. Tuy nhiên, để đi xa, người làm hành chính cần vượt khỏi việc xử lý việc vặt, phát triển năng lực quản trị văn phòng, điều phối vận hành, quản lý nhà cung cấp, kiểm soát chi phí, số hóa quy trình và hỗ trợ tuân thủ nội bộ.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "6/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích tổ chức công việc",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Giao tiếp nội bộ tốt",
+        "ci-good"
+      ],
+      [
+        "Nhiều việc nhỏ phát sinh",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại phục vụ và hỗ trợ",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình"
+      ],
+      [
+        "Tổ chức công việc",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Logic quy trình",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Luôn chủ động theo dõi việc tồn, lịch trình, tài sản, hồ sơ và các đầu việc vận hành.",
+      "Giao tiếp rõ ràng với nhân viên, quản lý, nhà cung cấp, tòa nhà và các bộ phận nội bộ.",
+      "Không xem hành chính là việc vặt mà biết chuẩn hóa quy trình, kiểm soát chi phí và nâng cao trải nghiệm nhân viên.",
+      "Biết dùng công cụ số để quản lý yêu cầu nội bộ, tài sản, văn thư, đặt lịch, mua sắm và báo cáo."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Hành chính văn phòng"
+    ],
+    [
+      "Tên quốc tế",
+      "Office Administration"
+    ],
+    [
+      "Lĩnh vực",
+      "Nhân sự – hành chính – pháp lý doanh nghiệp"
+    ],
+    [
+      "Nhóm tính chất",
+      "Văn phòng, vận hành nội bộ, quy trình, hỗ trợ tổ chức"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "23–40"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng doanh nghiệp, tòa nhà, cơ sở vận hành, nhà máy, trường học, tổ chức dịch vụ"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Nhân sự, kế toán, pháp chế, IT, mua hàng, quản lý tòa nhà, nhà cung cấp, bảo vệ, lễ tân, vệ sinh, chuyển phát, cơ quan hành chính khi cần"
+    ]
+  ],
+  "path": [
+    {
+      "key": "administrative-staff",
+      "title": "Nhân viên hành chính",
+      "income": "8–14 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề hành chính văn phòng, thường phụ trách văn thư, lễ tân, đặt lịch, mua sắm nhỏ, quản lý hồ sơ, hỗ trợ sự kiện nội bộ và xử lý các yêu cầu hành chính hằng ngày.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên học cách theo dõi việc, quản lý giấy tờ, giao tiếp nội bộ và xử lý yêu cầu đúng hạn thay vì chỉ làm theo chỉ đạo từng việc nhỏ.",
+      "tasks": [
+        "Tiếp nhận và xử lý yêu cầu hành chính từ nhân viên",
+        "Quản lý văn thư, hồ sơ, con dấu, chuyển phát và tài liệu nội bộ",
+        "Hỗ trợ đặt phòng họp, lịch họp, công tác phí, vé xe, vé máy bay hoặc khách sạn",
+        "Theo dõi văn phòng phẩm, tài sản nhỏ, thiết bị và chi phí hành chính cơ bản"
+      ],
+      "skills": [
+        "Tin học văn phòng",
+        "Giao tiếp nội bộ",
+        "Sắp xếp hồ sơ",
+        "Quản lý thời gian"
+      ],
+      "next": [
+        "Nắm chắc quy trình hành chính nội bộ",
+        "Biết theo dõi việc bằng bảng công việc hoặc phần mềm quản lý",
+        "Giao tiếp lịch sự, rõ ràng với nhân viên và nhà cung cấp",
+        "Hiểu nguyên tắc bảo mật hồ sơ, con dấu, tài sản và thông tin nội bộ"
+      ],
+      "fdi": {
+        "salary": "10–18 triệu/tháng",
+        "english": "Đọc hiểu email, biểu mẫu, lịch họp và yêu cầu hành chính cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Tin học văn phòng tốt, giao tiếp chuyên nghiệp, làm việc đúng quy trình, biết dùng phần mềm quản lý yêu cầu nội bộ.",
+        "discipline": "Yêu cầu cao về đúng hạn, thái độ phục vụ, bảo mật thông tin và tuân thủ quy trình."
+      }
+    },
+    {
+      "key": "administrative-specialist",
+      "title": "Chuyên viên hành chính",
+      "income": "12–22 triệu/tháng",
+      "desc": "Vị trí có kinh nghiệm hơn, phụ trách các mảng hành chính quan trọng như quản trị văn phòng, mua sắm hành chính, quản lý tài sản, điều phối nhà cung cấp, hợp đồng dịch vụ và chi phí vận hành.",
+      "insight": "Đây là bước chuyển từ xử lý việc phát sinh sang quản lý mảng việc. Chuyên viên hành chính cần biết lập kế hoạch, kiểm soát chi phí, chuẩn hóa quy trình và giải quyết vấn đề chủ động.",
+      "tasks": [
+        "Quản lý tài sản, thiết bị, văn phòng phẩm và không gian làm việc",
+        "Điều phối nhà cung cấp dịch vụ văn phòng",
+        "Theo dõi hợp đồng hành chính, thanh toán và ngân sách vận hành",
+        "Hỗ trợ tổ chức sự kiện nội bộ, di chuyển công tác và các chương trình gắn kết nhân viên"
+      ],
+      "skills": [
+        "Quản trị văn phòng",
+        "Theo dõi ngân sách",
+        "Quản lý nhà cung cấp",
+        "Soạn thảo quy trình và thông báo nội bộ"
+      ],
+      "next": [
+        "Biết lập ngân sách hành chính theo tháng, quý, năm",
+        "Có khả năng đánh giá chất lượng nhà cung cấp",
+        "Xây dựng được quy trình đặt mua, cấp phát, thanh toán và lưu trữ",
+        "Rèn kỹ năng phân tích chi phí, báo cáo và đề xuất cải tiến"
+      ],
+      "fdi": {
+        "salary": "18–30 triệu/tháng",
+        "english": "Cần đọc hiểu email, hợp đồng dịch vụ, báo giá và quy trình nội bộ bằng tiếng Anh; giao tiếp cơ bản là lợi thế lớn.",
+        "skills": "Quản lý văn phòng, quản lý tài sản, kiểm soát chi phí, điều phối nhà cung cấp, báo cáo bằng bảng tính.",
+        "discipline": "Chuẩn mực làm việc cao, yêu cầu minh bạch chi phí, lưu trữ chứng từ và phản hồi yêu cầu đúng hạn."
+      }
+    },
+    {
+      "key": "administrative-team-leader",
+      "title": "Trưởng nhóm hành chính",
+      "income": "20–35 triệu/tháng",
+      "desc": "Quản lý một nhóm hành chính nhỏ hoặc phụ trách một cụm văn phòng/cơ sở, chịu trách nhiệm phân công công việc, kiểm soát dịch vụ nội bộ, chi phí, tài sản và trải nghiệm nhân viên.",
+      "insight": "Trưởng nhóm hành chính cần chuyển từ làm tốt cá nhân sang điều phối người khác. Đây là giai đoạn phải biết quản lý kỳ vọng của nhân viên, lãnh đạo và nhà cung cấp cùng lúc.",
+      "tasks": [
+        "Phân công và theo dõi công việc của nhóm hành chính",
+        "Kiểm soát chất lượng dịch vụ văn phòng, lễ tân, vệ sinh, bảo vệ, chuyển phát và hỗ trợ nội bộ",
+        "Theo dõi ngân sách, mua sắm, tài sản và hợp đồng dịch vụ",
+        "Xử lý khiếu nại nội bộ, sự cố văn phòng và các việc phát sinh khẩn cấp"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Điều phối hành chính",
+        "Kiểm soát chi phí",
+        "Xử lý tình huống"
+      ],
+      "next": [
+        "Biết thiết lập chỉ số đo hiệu quả dịch vụ hành chính",
+        "Có năng lực đào tạo nhân viên hành chính mới",
+        "Hiểu quản lý tài sản, hợp đồng dịch vụ và ngân sách vận hành",
+        "Rèn kỹ năng làm việc với lãnh đạo, nhân sự, kế toán và nhà cung cấp lớn"
+      ],
+      "fdi": {
+        "salary": "30–50 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc ở mức khá để họp nội bộ, xử lý email, báo cáo và làm việc với nhà cung cấp quốc tế nếu có.",
+        "skills": "Quản lý đội nhóm, quản trị văn phòng, kiểm soát ngân sách, quản lý nhà cung cấp, cải tiến quy trình.",
+        "discipline": "Áp lực cao hơn về chất lượng dịch vụ, chi phí, thời gian phản hồi và tính chuyên nghiệp của đội nhóm."
+      }
+    },
+    {
+      "key": "administrative-manager",
+      "title": "Trưởng phòng hành chính",
+      "income": "30–60 triệu/tháng",
+      "desc": "Người chịu trách nhiệm quản lý toàn bộ hoạt động hành chính của doanh nghiệp hoặc nhiều chi nhánh, bao gồm văn phòng, tài sản, chi phí, nhà cung cấp, an toàn cơ sở, quy trình nội bộ và hỗ trợ vận hành.",
+      "insight": "Trưởng phòng hành chính không chỉ xử lý việc hậu cần mà còn phải quản trị hệ thống vận hành nội bộ. Người làm tốt biết cân bằng chi phí, chất lượng dịch vụ, trải nghiệm nhân viên và tuân thủ.",
+      "tasks": [
+        "Xây dựng chiến lược và ngân sách hành chính",
+        "Quản lý đội ngũ hành chính, lễ tân, văn thư và hỗ trợ văn phòng",
+        "Kiểm soát hợp đồng dịch vụ, tài sản, cơ sở vật chất và chi phí vận hành",
+        "Phối hợp với nhân sự, pháp chế, kế toán, IT và ban lãnh đạo trong các dự án nội bộ"
+      ],
+      "skills": [
+        "Quản trị vận hành văn phòng",
+        "Lập ngân sách hành chính",
+        "Quản lý nhà cung cấp",
+        "Lãnh đạo phòng ban"
+      ],
+      "next": [
+        "Nắm vững quản trị vận hành nhiều văn phòng hoặc nhiều cơ sở",
+        "Biết xây dựng chính sách, quy trình và tiêu chuẩn dịch vụ hành chính",
+        "Có năng lực quản lý dự án chuyển văn phòng, mở chi nhánh hoặc tái cấu trúc không gian làm việc",
+        "Phát triển tư duy điều hành và quản trị rủi ro nội bộ"
+      ],
+      "fdi": {
+        "salary": "50–90 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để trình bày, viết báo cáo, họp với quản lý nước ngoài và xử lý hợp đồng dịch vụ.",
+        "skills": "Quản trị cơ sở vật chất, ngân sách, nhà cung cấp, tuân thủ nội bộ, an toàn văn phòng và quản lý dự án.",
+        "discipline": "Yêu cầu cao về minh bạch chi phí, tiêu chuẩn dịch vụ, an toàn, bảo mật và quản trị rủi ro."
+      }
+    },
+    {
+      "key": "administrative-director",
+      "title": "Giám đốc hành chính",
+      "income": "60–150+ triệu/tháng",
+      "desc": "Cấp quản lý cao phụ trách chiến lược hành chính và vận hành nội bộ ở quy mô doanh nghiệp, tập đoàn hoặc hệ thống nhiều cơ sở, thường liên quan đến bất động sản văn phòng, cơ sở vật chất, mua sắm hành chính, an toàn, tuân thủ và trải nghiệm nhân viên.",
+      "insight": "Ở cấp giám đốc hành chính, năng lực xử lý công việc hằng ngày chỉ là nền tảng. Điều quan trọng hơn là quản trị hệ thống, tối ưu chi phí, chuẩn hóa vận hành, quản lý rủi ro và hỗ trợ chiến lược tăng trưởng của doanh nghiệp.",
+      "tasks": [
+        "Xây dựng chiến lược hành chính và tiêu chuẩn vận hành nội bộ",
+        "Quản lý ngân sách hành chính, tài sản, cơ sở vật chất và danh mục nhà cung cấp lớn",
+        "Điều phối các dự án mở rộng văn phòng, chuyển địa điểm, tích hợp sau sáp nhập hoặc tái cấu trúc không gian làm việc",
+        "Tham gia quyết định cấp cao liên quan đến môi trường làm việc, chi phí vận hành, an toàn, tuân thủ và trải nghiệm nhân viên"
+      ],
+      "skills": [
+        "Chiến lược vận hành nội bộ",
+        "Quản trị ngân sách lớn",
+        "Lãnh đạo cấp cao",
+        "Quản trị rủi ro và thay đổi tổ chức"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc vận hành",
+        "Quản lý vận hành bất động sản doanh nghiệp",
+        "Tham gia điều hành hệ thống văn phòng hoặc chuỗi cơ sở",
+        "Tư vấn quản trị hành chính, cơ sở vật chất và chuyển đổi vận hành"
+      ],
+      "fdi": {
+        "salary": "100–250+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, nhà cung cấp quốc tế, lãnh đạo vùng và các dự án đa quốc gia.",
+        "skills": "Quản trị văn phòng đa địa điểm, chiến lược chi phí, quản lý rủi ro, quản lý thay đổi, mua sắm dịch vụ và quản trị cơ sở vật chất.",
+        "discipline": "Áp lực rất cao về ngân sách, tiêu chuẩn dịch vụ, an toàn, bảo mật, tuân thủ và trách nhiệm với trải nghiệm nhân viên toàn doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nhan-vien-hanh-chinh",
+      "title": "Nhân viên hành chính",
+      "short": "Xử lý công việc hành chính hằng ngày, văn thư, hồ sơ, đặt lịch, mua sắm nhỏ và hỗ trợ nhân viên trong văn phòng.",
+      "subtitle": "Phù hợp người mới bắt đầu, cẩn thận và thích công việc tổ chức nội bộ.",
+      "role": "Hỗ trợ vận hành văn phòng, đảm bảo các yêu cầu hành chính cơ bản được xử lý đúng hạn, đúng quy trình và đúng thái độ dịch vụ.",
+      "responsibilities": [
+        "Đảm bảo hồ sơ, văn thư, chuyển phát và tài liệu nội bộ được quản lý gọn gàng.",
+        "Hỗ trợ nhân viên trong các nhu cầu hành chính hằng ngày.",
+        "Theo dõi văn phòng phẩm, phòng họp, tài sản nhỏ và chi phí phát sinh cơ bản."
+      ],
+      "tasks": [
+        "Tiếp nhận thư từ, chuyển phát và tài liệu.",
+        "Sắp xếp phòng họp, lịch họp và hỗ trợ tiếp khách.",
+        "Theo dõi văn phòng phẩm, nước uống, thiết bị văn phòng.",
+        "Hỗ trợ đặt xe, vé, khách sạn, công tác phí hoặc sự kiện nội bộ."
+      ],
+      "skills": [
+        "Tin học văn phòng",
+        "Giao tiếp lịch sự",
+        "Sắp xếp hồ sơ",
+        "Theo dõi việc"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học hành chính, quản trị văn phòng, quản trị kinh doanh, nhân sự, luật, ngôn ngữ hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có thái độ dịch vụ tốt, cẩn thận và học nhanh quy trình."
+      ],
+      "day": [
+        "Sáng kiểm tra thư từ, lịch họp, yêu cầu hành chính và tình trạng văn phòng.",
+        "Trong ngày xử lý yêu cầu của nhân viên, đặt lịch, mua sắm nhỏ, chuyển phát và hỗ trợ hồ sơ.",
+        "Cuối ngày cập nhật việc tồn, chi phí phát sinh và chuẩn bị cho ngày làm việc tiếp theo."
+      ],
+      "next": "Muốn lên chuyên viên hành chính cần biết quản lý tài sản, nhà cung cấp, hợp đồng dịch vụ, chi phí và quy trình nội bộ."
+    },
+    {
+      "key": "quan-tri-van-phong",
+      "title": "Quản trị văn phòng",
+      "short": "Quản lý không gian làm việc, tài sản, dịch vụ văn phòng, nhà cung cấp và trải nghiệm nhân viên.",
+      "subtitle": "Vai trò trung tâm trong vận hành văn phòng hiện đại.",
+      "role": "Đảm bảo văn phòng hoạt động ổn định, an toàn, tiết kiệm và tạo trải nghiệm tốt cho nhân viên, khách hàng, đối tác.",
+      "responsibilities": [
+        "Đảm bảo không gian làm việc sạch, an toàn, đầy đủ và chuyên nghiệp.",
+        "Quản lý tài sản, thiết bị, phòng họp, khu vực chung và dịch vụ văn phòng.",
+        "Theo dõi chất lượng nhà cung cấp, chi phí vận hành và mức độ hài lòng nội bộ."
+      ],
+      "tasks": [
+        "Quản lý chỗ ngồi, phòng họp, thẻ ra vào và tài sản văn phòng.",
+        "Làm việc với tòa nhà, vệ sinh, bảo vệ, cây xanh, nước uống, sửa chữa.",
+        "Theo dõi hợp đồng thuê, dịch vụ, bảo trì và chi phí văn phòng.",
+        "Đề xuất cải tiến không gian làm việc và quy trình hỗ trợ nhân viên."
+      ],
+      "skills": [
+        "Quản lý cơ sở vật chất",
+        "Quản lý nhà cung cấp",
+        "Kiểm soát chi phí",
+        "Dịch vụ nội bộ"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng quản trị văn phòng, quản trị kinh doanh, hành chính, nhân sự, quản lý vận hành hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm vận hành văn phòng, tòa nhà, dịch vụ hoặc khách sạn."
+      ],
+      "day": [
+        "Sáng kiểm tra tình trạng văn phòng, phòng họp, vệ sinh, thiết bị và yêu cầu phát sinh.",
+        "Trong ngày làm việc với nhà cung cấp, xử lý sự cố, theo dõi tài sản và hỗ trợ nhân viên.",
+        "Cuối ngày cập nhật chi phí, việc tồn, phản hồi nội bộ và kế hoạch cải tiến."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm hành chính, trưởng phòng hành chính hoặc chuyển sang quản lý & vận hành bất động sản."
+    },
+    {
+      "key": "dieu-phoi-hanh-chinh",
+      "title": "Điều phối hành chính",
+      "short": "Điều phối yêu cầu hành chính giữa các phòng ban, chi nhánh, nhà cung cấp và đội vận hành nội bộ.",
+      "subtitle": "Phù hợp người giao tiếp tốt, xử lý nhiều đầu việc và thích vận hành hệ thống.",
+      "role": "Kết nối các bên để đảm bảo yêu cầu hành chính, hậu cần, lịch trình, sự kiện và vận hành văn phòng được xử lý trôi chảy.",
+      "responsibilities": [
+        "Đảm bảo yêu cầu hành chính được phân loại, ưu tiên và xử lý đúng hạn.",
+        "Giảm tình trạng chồng chéo, bỏ sót hoặc phản hồi chậm giữa các bộ phận.",
+        "Theo dõi tiến độ công việc hành chính, sự kiện, di chuyển và hỗ trợ nội bộ."
+      ],
+      "tasks": [
+        "Tiếp nhận và phân phối yêu cầu hành chính.",
+        "Điều phối lịch họp, công tác, sự kiện nội bộ và hỗ trợ hậu cần.",
+        "Theo dõi tiến độ xử lý việc giữa nhân viên, nhà cung cấp và các phòng ban.",
+        "Tổng hợp báo cáo yêu cầu, phản hồi và vấn đề phát sinh."
+      ],
+      "skills": [
+        "Điều phối công việc",
+        "Giao tiếp nội bộ",
+        "Quản lý thời gian",
+        "Xử lý tình huống"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học quản trị văn phòng, quản trị kinh doanh, nhân sự, truyền thông, dịch vụ hoặc ngành liên quan.",
+        "Phù hợp người từng làm lễ tân, chăm sóc khách hàng, điều phối vận hành hoặc trợ lý."
+      ],
+      "day": [
+        "Sáng rà soát danh sách yêu cầu, lịch họp, lịch công tác và việc cần ưu tiên.",
+        "Trong ngày điều phối giữa nhân viên, phòng ban, nhà cung cấp và quản lý.",
+        "Cuối ngày cập nhật trạng thái xử lý, phản hồi chậm và các việc cần bàn giao."
+      ],
+      "next": "Có thể phát triển lên chuyên viên hành chính, trưởng nhóm hành chính, trợ lý vận hành hoặc HRBP nếu hiểu thêm nhân sự."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tin học văn phòng",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Tổ chức và theo dõi công việc",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp nội bộ",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý tài sản và nhà cung cấp",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm soát chi phí hành chính",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Microsoft Excel",
+          "url": ""
+        },
+        {
+          "text": "Google Trang tính",
+          "url": ""
+        },
+        {
+          "text": "Microsoft Word",
+          "url": ""
+        },
+        {
+          "text": "Google Tài liệu",
+          "url": ""
+        },
+        {
+          "text": "Trello / Asana / Notion",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý tài sản hoặc yêu cầu nội bộ",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Nghiệp vụ hành chính văn phòng",
+          "url": ""
+        },
+        {
+          "text": "Quản trị văn phòng",
+          "url": ""
+        },
+        {
+          "text": "Nghiệp vụ văn thư – lưu trữ",
+          "url": ""
+        },
+        {
+          "text": "Nghiệp vụ đấu thầu hoặc mua sắm cơ bản",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh công sở",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng tổ chức sự kiện nội bộ",
+          "url": ""
+        },
+        {
+          "text": "Quản lý nhà cung cấp",
+          "url": ""
+        },
+        {
+          "text": "Số hóa quy trình hành chính",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Soạn thông báo, email và biểu mẫu hành chính",
+      "Cao",
+      "AI có thể hỗ trợ viết thông báo, email, nội quy, biên bản, biểu mẫu và tài liệu hướng dẫn nhanh hơn."
+    ],
+    [
+      "Sắp xếp lịch, nhắc việc và tổng hợp yêu cầu",
+      "Cao",
+      "Công cụ tự động hóa có thể hỗ trợ đặt lịch, nhắc hạn, phân loại yêu cầu và tổng hợp trạng thái công việc."
+    ],
+    [
+      "Quản lý hồ sơ, tài sản và chi phí cơ bản",
+      "Trung bình",
+      "Phần mềm và AI có thể hỗ trợ nhập liệu, tìm kiếm hồ sơ, đối chiếu tài sản và tạo báo cáo, nhưng vẫn cần người kiểm tra thực tế."
+    ],
+    [
+      "Xử lý sự cố, giao tiếp nội bộ và quản lý nhà cung cấp",
+      "Thấp – trung bình",
+      "Các tình huống liên quan đến con người, thái độ phục vụ, thương lượng và xử lý phát sinh vẫn cần con người trực tiếp điều phối."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để soạn thảo thông báo, quy trình, biên bản, biểu mẫu và báo cáo nhanh hơn.",
+      "Biết số hóa danh sách tài sản, yêu cầu nội bộ, lịch họp, hợp đồng dịch vụ và chi phí hành chính.",
+      "Nâng cấp từ làm việc lặt vặt sang quản trị quy trình, nhà cung cấp, ngân sách và trải nghiệm nhân viên.",
+      "Rèn kỹ năng giao tiếp, xử lý xung đột và phục vụ nội bộ vì đây là phần AI khó thay thế.",
+      "Phát triển năng lực phân tích chi phí, cải tiến quy trình và phối hợp liên phòng ban."
+    ]
+  },
+  "forecast": [
+    [
+      "Công việc hành chính lặp lại sẽ được tự động hóa",
+      "Các việc như đặt lịch, nhắc việc, soạn mẫu email, lưu hồ sơ, tổng hợp báo cáo và theo dõi yêu cầu sẽ ngày càng được hỗ trợ bởi phần mềm và AI."
+    ],
+    [
+      "Hành chính văn phòng chuyển sang vai trò vận hành nội bộ",
+      "Doanh nghiệp cần người biết quản lý văn phòng, tài sản, nhà cung cấp, trải nghiệm nhân viên, an toàn và chi phí hơn là chỉ làm văn thư."
+    ],
+    [
+      "Sau sắp xếp đơn vị hành chính, nhu cầu cập nhật địa chỉ và hồ sơ tăng",
+      "Từ năm 2025, việc thay đổi địa giới hành chính ở nhiều địa phương khiến doanh nghiệp cần rà soát địa chỉ, hồ sơ pháp lý, hợp đồng, thông tin nhà cung cấp và dữ liệu nhân viên kỹ hơn."
+    ],
+    [
+      "Văn phòng linh hoạt làm tăng yêu cầu điều phối",
+      "Làm việc kết hợp, nhiều chi nhánh, văn phòng chia sẻ và mô hình thuê ngoài khiến người làm hành chính cần giỏi điều phối, đo lường dịch vụ và quản lý nhà cung cấp."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Quản lý & vận hành bất động sản",
+      "url": "/nghe-nghiep/quan-ly-van-hanh-bat-dong-san",
+      "desc": "Phù hợp người có kinh nghiệm quản lý cơ sở vật chất, nhà cung cấp, dịch vụ tòa nhà, an toàn và trải nghiệm người sử dụng."
+    },
+    {
+      "title": "HRBP - Đối tác nhân sự chiến lược",
+      "url": "/nghe-nghiep/hrbp",
+      "desc": "Phù hợp người muốn chuyển từ hỗ trợ hành chính sang đồng hành với phòng ban về nhân sự, trải nghiệm nhân viên và vận hành tổ chức."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Trung tâm doanh nghiệp, dịch vụ, tài chính, công nghệ, bán lẻ, bất động sản và văn phòng khu vực; sau sắp xếp địa giới, nhu cầu hành chính liên quan đến văn phòng, hồ sơ, địa chỉ, chi nhánh và nhà cung cấp càng cần được quản lý chặt."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung trụ sở doanh nghiệp, cơ quan, tổ chức, tập đoàn, ngân hàng, giáo dục và dịch vụ chuyên nghiệp, nhu cầu hành chính văn phòng ổn định."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có nhu cầu từ dịch vụ, công nghệ, du lịch, giáo dục, văn phòng đại diện và doanh nghiệp đang mở rộng ở miền Trung."
+    ],
+    [
+      "Bình Dương mới",
+      "Cao",
+      "Nhiều khu công nghiệp, nhà máy, văn phòng vận hành, doanh nghiệp FDI và nhu cầu quản lý hành chính tại cơ sở sản xuất."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về công nghiệp, logistics, hạ tầng và nhà máy, cần hành chính cơ sở, quản lý tài sản, xe, văn phòng, nhà cung cấp và hồ sơ nhân viên."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Tập trung sản xuất, điện tử, khu công nghiệp và doanh nghiệp FDI; nhu cầu hành chính nhà máy, văn phòng và hỗ trợ chuyên gia ổn định."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Mạnh về cảng biển, logistics, công nghiệp và dịch vụ, cần nhân sự hành chính cho văn phòng, kho vận, nhà máy và chi nhánh."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực chủ yếu đến từ nhiều việc nhỏ phát sinh cùng lúc, yêu cầu gấp và kỳ vọng phục vụ nội bộ.",
+        "Công việc có thể bị đánh giá thấp nếu chỉ nhìn bề ngoài, nhưng sai sót về lịch họp, hồ sơ, tài sản, chi phí hoặc nhà cung cấp có thể ảnh hưởng lớn đến vận hành.",
+        "Giai đoạn chuyển văn phòng, tổ chức sự kiện, kiểm kê tài sản, thay đổi địa chỉ hoặc mở chi nhánh thường rất bận."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Phần lớn vị trí hành chính văn phòng có giờ làm ổn định hơn các nghề kinh doanh hoặc dự án.",
+        "Một số thời điểm có thể làm thêm giờ khi có sự kiện nội bộ, tiếp đoàn, chuyển văn phòng, sửa chữa, kiểm kê hoặc xử lý sự cố.",
+        "Khi lên cấp quản lý, áp lực trách nhiệm tăng nhưng có quyền chủ động cao hơn trong tổ chức công việc."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính nhiều dễ gây mỏi mắt, đau cổ, đau lưng.",
+        "Việc phải xử lý nhiều yêu cầu nhỏ, bị gián đoạn liên tục có thể gây căng thẳng tinh thần.",
+        "Nếu phụ trách cơ sở vật chất, sự kiện hoặc văn phòng nhiều tầng, công việc có thể phải di chuyển và đứng nhiều hơn."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Hành chính giỏi là người giúp cả văn phòng vận hành trơn tru, nhưng thường chỉ được chú ý khi có lỗi xảy ra.",
+        "Người chỉ làm việc theo yêu cầu từng việc nhỏ sẽ khó tăng lương mạnh.",
+        "Người biết quản lý ngân sách, nhà cung cấp, tài sản, quy trình và trải nghiệm nhân viên có thể phát triển lên vai trò vận hành nội bộ rất tốt."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Xem hành chính chỉ là việc vặt nên không học quy trình, ngân sách và quản lý nhà cung cấp.",
+    "Không ghi nhận yêu cầu, việc tồn và chứng từ rõ ràng dẫn đến bỏ sót hoặc khó giải trình.",
+    "Giao tiếp thiếu kiên nhẫn với nhân viên nội bộ hoặc nhà cung cấp.",
+    "Không bảo mật hồ sơ, thông tin nhân viên, hợp đồng, con dấu hoặc dữ liệu nội bộ.",
+    "Không cập nhật công cụ số, dẫn đến quản lý tài sản, lịch họp, yêu cầu và chi phí bằng cách thủ công kém hiệu quả.",
+    "Không kiểm tra lại địa chỉ, hồ sơ và thông tin nhà cung cấp sau thay đổi địa giới hành chính hoặc thay đổi văn phòng."
+  ],
+  "faq": [
+    [
+      "Nghề hành chính văn phòng có dễ xin việc không?",
+      "Có. Đây là nghề có nhu cầu ổn định vì hầu hết doanh nghiệp đều cần người xử lý vận hành văn phòng, hồ sơ, tài sản, nhà cung cấp và hỗ trợ nội bộ. Tuy nhiên, vị trí tốt thường yêu cầu tin học văn phòng, giao tiếp tốt, cẩn thận và biết quản lý nhiều đầu việc."
+    ],
+    [
+      "Hành chính văn phòng có phải chỉ làm giấy tờ không?",
+      "Không. Giấy tờ chỉ là một phần. Hành chính hiện đại còn quản lý không gian làm việc, tài sản, dịch vụ văn phòng, nhà cung cấp, chi phí, sự kiện nội bộ, trải nghiệm nhân viên và số hóa quy trình."
+    ],
+    [
+      "Mất bao lâu để lên trưởng phòng hành chính?",
+      "Thông thường cần khoảng 5–8 năm nếu có kinh nghiệm quản trị văn phòng, quản lý tài sản, nhà cung cấp, ngân sách, đội nhóm và các dự án nội bộ như chuyển văn phòng hoặc mở chi nhánh."
+    ],
+    [
+      "AI có làm nghề hành chính mất việc không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các phần việc lặp lại như soạn mẫu văn bản, đặt lịch, nhắc việc, tổng hợp báo cáo và lưu trữ hồ sơ. Nhưng các phần việc cần xử lý con người, nhà cung cấp, sự cố thực tế, trải nghiệm nhân viên và quản trị văn phòng vẫn cần người phụ trách."
+    ],
+    [
+      "Người trái ngành có làm hành chính văn phòng được không?",
+      "Có. Người trái ngành có thể bắt đầu nếu cẩn thận, giao tiếp tốt, biết tin học văn phòng và có thái độ hỗ trợ. Nên học thêm nghiệp vụ hành chính văn phòng, văn thư – lưu trữ, quản lý tài sản, chi phí và quy trình nội bộ."
+    ],
+    [
+      "Hành chính văn phòng có thể chuyển sang nhân sự không?",
+      "Có. Một số người chuyển sang nhân sự tổng hợp, trải nghiệm nhân viên, tuyển dụng nội bộ hoặc HRBP nếu có thêm kiến thức về chính sách nhân sự, quan hệ lao động, dữ liệu nhân sự và làm việc với trưởng bộ phận."
+    ],
+    [
+      "Sau sáp nhập tỉnh thành, hành chính văn phòng cần chú ý gì?",
+      "Cần kiểm tra lại địa chỉ trên hợp đồng, hồ sơ doanh nghiệp, thông tin chi nhánh, dữ liệu nhân viên, nhà cung cấp, hóa đơn, biển hiệu, giấy tờ nội bộ và các biểu mẫu dùng địa danh hành chính cũ."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Nội vụ Hà Nội",
+      "strength": "Phù hợp với quản trị văn phòng, hành chính, văn thư – lưu trữ và quản lý nhà nước.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Hành chính Quốc gia",
+      "strength": "Có nền tảng về hành chính, quản lý công, tổ chức và quy trình quản trị.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Phù hợp người muốn kết hợp hành chính với quản trị kinh doanh, nhân sự và vận hành doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về quản trị, vận hành, nhân sự và môi trường doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Thương mại",
+      "strength": "Phù hợp người muốn theo hành chính doanh nghiệp, quản trị văn phòng, dịch vụ và vận hành nội bộ.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Mở TP.HCM",
+      "strength": "Có các ngành phù hợp với quản trị kinh doanh, luật, nhân sự và hành chính văn phòng.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Hành chính văn phòng là nghề ổn định, dễ bắt đầu và có vai trò quan trọng trong vận hành doanh nghiệp. Tuy nhiên, để phát triển dài hạn, người làm nghề không nên dừng ở việc xử lý giấy tờ hay việc vặt, mà cần nâng cấp lên quản trị văn phòng, quản lý tài sản, nhà cung cấp, ngân sách, trải nghiệm nhân viên, số hóa quy trình và hỗ trợ tuân thủ nội bộ. Trong bối cảnh doanh nghiệp ngày càng số hóa và địa giới hành chính thay đổi sau năm 2025, hành chính văn phòng càng cần tính chính xác, cập nhật và tư duy vận hành chuyên nghiệp."
+}

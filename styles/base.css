@@ -1,0 +1,70 @@
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  background:#fff;
+  color:var(--ci-text);
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+
+img{
+  max-width:100%;
+  display:block;
+}
+
+button,
+input,
+textarea,
+select{
+  font:inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+  color:var(--ci-heading-color);
+  font-weight:var(--ci-fw-bold);
+  line-height:1.2;
+}
+
+p,
+li,
+td{
+  color:var(--ci-body-color);
+}
+
+strong,
+b,
+th{
+  color:var(--ci-heading-color);
+  font-weight:var(--ci-fw-bold);
+}
+
+
+html {
+  scroll-padding-top: 92px;
+}
+
+body {
+  scroll-padding-top: 92px;
+}
+
+main,
+section[id],
+[id] {
+  scroll-margin-top: 92px;
+}

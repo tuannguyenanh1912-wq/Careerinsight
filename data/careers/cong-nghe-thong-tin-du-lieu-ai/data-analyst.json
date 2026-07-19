@@ -1,0 +1,731 @@
+{
+  "context": {
+    "field": "Công nghệ thông tin – Dữ liệu – AI",
+    "fieldUrl": "/linh-vuc/cong-nghe-thong-tin-du-lieu-ai",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Data Analyst (Phân tích dữ liệu)",
+  "lead": "Data Analyst là nghề phù hợp với người thích số liệu, tư duy logic, biết đặt câu hỏi kinh doanh và muốn biến dữ liệu thành thông tin hỗ trợ ra quyết định. Đây là nghề có nhu cầu cao trong ngân hàng, thương mại điện tử, bán lẻ, tài chính, giáo dục, logistics, công nghệ, sản phẩm số và marketing. Tuy nhiên, để đi xa, người làm phân tích dữ liệu cần vượt khỏi việc làm báo cáo đơn thuần, phát triển năng lực hiểu bài toán kinh doanh, xử lý dữ liệu, trực quan hóa, phân tích nguyên nhân, kể chuyện bằng dữ liệu và sử dụng AI như công cụ tăng năng suất.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "7/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích số liệu",
+        "ci-good"
+      ],
+      [
+        "Tư duy logic",
+        "ci-good"
+      ],
+      [
+        "Thích tìm nguyên nhân",
+        "ci-good"
+      ],
+      [
+        "Cần giao tiếp với phòng ban",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ghét chi tiết",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic số liệu",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy kinh doanh",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Không chỉ làm báo cáo mà biết đặt câu hỏi đúng từ dữ liệu.",
+      "Hiểu nghiệp vụ kinh doanh để phân tích số liệu có ý nghĩa thực tế.",
+      "Giỏi SQL, Excel, công cụ BI và có nền tảng thống kê cơ bản.",
+      "Biết kiểm tra nguồn dữ liệu, định nghĩa chỉ số và sai lệch trước khi kết luận.",
+      "Biết trình bày phát hiện dữ liệu rõ ràng cho quản lý và các phòng ban không chuyên kỹ thuật."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Data Analyst"
+    ],
+    [
+      "Tên quốc tế",
+      "Data Analyst"
+    ],
+    [
+      "Lĩnh vực",
+      "Công nghệ thông tin – dữ liệu – AI"
+    ],
+    [
+      "Nhóm tính chất",
+      "Số liệu, phân tích, báo cáo, hỗ trợ ra quyết định"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "23–38"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, làm việc từ xa, công ty công nghệ, ngân hàng, bán lẻ, thương mại điện tử, doanh nghiệp chuyển đổi số"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kinh doanh, marketing, tài chính, sản phẩm, vận hành, công nghệ thông tin, dữ liệu, quản lý cấp trung và lãnh đạo doanh nghiệp"
+    ]
+  ],
+  "path": [
+    {
+      "key": "data-analyst",
+      "title": "Data Analyst",
+      "income": "12–25 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề phân tích dữ liệu, thường phụ trách làm báo cáo, xử lý dữ liệu, truy vấn dữ liệu và hỗ trợ các phòng ban đọc hiểu số liệu.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên học SQL, Excel, Power BI hoặc công cụ BI tương đương, đồng thời hiểu cách dữ liệu gắn với doanh thu, chi phí, khách hàng, sản phẩm và vận hành.",
+      "tasks": [
+        "Truy vấn và làm sạch dữ liệu",
+        "Lập báo cáo định kỳ",
+        "Xây dựng bảng điều khiển dữ liệu",
+        "Phân tích số liệu cơ bản theo yêu cầu phòng ban",
+        "Kiểm tra sai lệch dữ liệu trước khi gửi báo cáo"
+      ],
+      "skills": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Tư duy phân tích số liệu",
+        "Hiểu chỉ số kinh doanh cơ bản"
+      ],
+      "next": [
+        "Nắm chắc SQL và cấu trúc dữ liệu cơ bản",
+        "Biết làm sạch dữ liệu và kiểm tra sai lệch",
+        "Tạo được báo cáo dễ hiểu cho người không chuyên dữ liệu",
+        "Hiểu nghiệp vụ của ít nhất một mảng như bán hàng, marketing, tài chính, sản phẩm hoặc vận hành",
+        "Biết giải thích số liệu thay vì chỉ gửi bảng và biểu đồ"
+      ],
+      "fdi": {
+        "salary": "20–40 triệu/tháng",
+        "english": "Đọc hiểu yêu cầu phân tích, tài liệu dữ liệu, email và báo cáo bằng tiếng Anh là lợi thế lớn.",
+        "skills": "SQL, Excel nâng cao, Power BI hoặc Tableau, tư duy thống kê cơ bản và khả năng trình bày số liệu.",
+        "discipline": "Yêu cầu cao về tính chính xác, bảo mật dữ liệu, deadline báo cáo và chuẩn hóa quy trình làm việc."
+      }
+    },
+    {
+      "key": "senior-data-analyst",
+      "title": "Data Analyst cấp cao",
+      "income": "25–50 triệu/tháng",
+      "desc": "Vị trí có khả năng xử lý dữ liệu phức tạp hơn, phân tích nguyên nhân, xây dựng mô hình báo cáo, đề xuất hành động và làm việc trực tiếp với các phòng ban kinh doanh.",
+      "insight": "Đây là bước chuyển từ người làm báo cáo sang người giải thích dữ liệu. Data Analyst cấp cao cần biết đặt giả thuyết, kiểm tra dữ liệu, phân tích nguyên nhân và đưa ra khuyến nghị có giá trị.",
+      "tasks": [
+        "Phân tích xu hướng và nguyên nhân biến động số liệu",
+        "Xây dựng hệ thống chỉ số cho phòng ban",
+        "Thiết kế bảng điều khiển dữ liệu nâng cao",
+        "Đề xuất hành động dựa trên dữ liệu",
+        "Hướng dẫn người mới kiểm tra và diễn giải dữ liệu"
+      ],
+      "skills": [
+        "SQL nâng cao",
+        "Thống kê ứng dụng",
+        "Trực quan hóa dữ liệu",
+        "Kể chuyện bằng dữ liệu",
+        "Phân tích bài toán kinh doanh"
+      ],
+      "next": [
+        "Hiểu sâu nghiệp vụ và mô hình kinh doanh",
+        "Biết thiết kế hệ thống chỉ số đo lường hiệu quả",
+        "Có khả năng hướng dẫn Data Analyst junior",
+        "Rèn kỹ năng trình bày phân tích với quản lý cấp trung",
+        "Biết ưu tiên câu hỏi phân tích theo giá trị kinh doanh"
+      ],
+      "fdi": {
+        "salary": "45–80 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên môn, trình bày phân tích và trao đổi với các nhóm quốc tế bằng tiếng Anh.",
+        "skills": "SQL nâng cao, Python cơ bản cho phân tích dữ liệu, Power BI/Tableau, kiểm định dữ liệu, phân tích kinh doanh.",
+        "discipline": "Áp lực cao hơn về độ tin cậy số liệu, tính nhất quán báo cáo và trách nhiệm với khuyến nghị phân tích."
+      }
+    },
+    {
+      "key": "data-analytics-team-lead",
+      "title": "Trưởng nhóm phân tích dữ liệu",
+      "income": "45–80 triệu/tháng",
+      "desc": "Quản lý nhóm phân tích dữ liệu, phân công công việc, chuẩn hóa báo cáo, kiểm soát chất lượng số liệu và hỗ trợ các phòng ban ra quyết định bằng dữ liệu.",
+      "insight": "Trưởng nhóm phân tích dữ liệu cần chuyển từ làm phân tích cá nhân sang xây năng lực phân tích cho cả nhóm. Vai trò này đòi hỏi kỹ năng quản lý, tư duy hệ thống chỉ số và khả năng làm việc với nhiều phòng ban.",
+      "tasks": [
+        "Phân công và kiểm soát chất lượng phân tích của nhóm",
+        "Xây dựng chuẩn báo cáo và hệ thống chỉ số",
+        "Làm việc với các phòng ban để xác định nhu cầu dữ liệu",
+        "Huấn luyện thành viên về phân tích, trình bày và kiểm tra số liệu",
+        "Ưu tiên yêu cầu dữ liệu theo mức độ ảnh hưởng đến kinh doanh"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Thiết kế hệ thống chỉ số",
+        "Kiểm soát chất lượng dữ liệu",
+        "Giao tiếp liên phòng ban",
+        "Quản lý yêu cầu phân tích"
+      ],
+      "next": [
+        "Biết xây dựng quy trình phân tích dữ liệu cho doanh nghiệp",
+        "Hiểu quản trị dữ liệu và phân quyền dữ liệu",
+        "Có khả năng ưu tiên yêu cầu phân tích theo giá trị kinh doanh",
+        "Rèn kỹ năng quản lý hiệu suất và phát triển năng lực đội nhóm",
+        "Biết kết nối nhóm dữ liệu với mục tiêu của sản phẩm, marketing, tài chính và vận hành"
+      ],
+      "fdi": {
+        "salary": "70–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày báo cáo và phối hợp với nhóm dữ liệu hoặc kinh doanh quốc tế.",
+        "skills": "Quản lý nhóm phân tích, quản trị báo cáo, mô hình dữ liệu, Power BI/Tableau, SQL nâng cao và tư duy sản phẩm dữ liệu.",
+        "discipline": "Yêu cầu chuẩn hóa cao, chịu trách nhiệm với hệ thống báo cáo, độ tin cậy số liệu và tiến độ của nhóm."
+      }
+    },
+    {
+      "key": "analytics-manager",
+      "title": "Quản lý phân tích dữ liệu",
+      "income": "70–140 triệu/tháng",
+      "desc": "Vai trò quản lý cấp trung, chịu trách nhiệm chiến lược phân tích dữ liệu, hệ thống báo cáo, đội ngũ phân tích và khả năng ứng dụng dữ liệu vào quyết định kinh doanh.",
+      "insight": "Ở cấp quản lý, người làm dữ liệu không chỉ trả lời câu hỏi mà phải giúp doanh nghiệp đặt đúng câu hỏi. Vai trò này cần kết nối dữ liệu với mục tiêu tăng trưởng, vận hành, tài chính và trải nghiệm khách hàng.",
+      "tasks": [
+        "Xây dựng chiến lược phân tích dữ liệu cho phòng ban hoặc doanh nghiệp",
+        "Quản lý đội ngũ phân tích dữ liệu",
+        "Thiết kế hệ thống báo cáo quản trị",
+        "Tư vấn quyết định kinh doanh dựa trên dữ liệu",
+        "Phối hợp với công nghệ, sản phẩm và lãnh đạo để chuẩn hóa dữ liệu"
+      ],
+      "skills": [
+        "Chiến lược dữ liệu",
+        "Quản lý con người",
+        "Phân tích kinh doanh",
+        "Ra quyết định dựa trên dữ liệu",
+        "Quản trị chất lượng dữ liệu"
+      ],
+      "next": [
+        "Hiểu chiến lược doanh nghiệp và mô hình tài chính",
+        "Biết quản trị dữ liệu, bảo mật dữ liệu và chất lượng dữ liệu",
+        "Có khả năng làm việc trực tiếp với lãnh đạo cấp cao",
+        "Phát triển năng lực dẫn dắt chuyển đổi dữ liệu trong tổ chức",
+        "Biết xây dựng văn hóa ra quyết định dựa trên dữ liệu trong nhiều phòng ban"
+      ],
+      "fdi": {
+        "salary": "120–220 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để quản lý nhóm quốc tế, trình bày chiến lược dữ liệu và báo cáo cho lãnh đạo nước ngoài.",
+        "skills": "Chiến lược phân tích dữ liệu, quản trị dữ liệu, quản lý đội nhóm, tư duy kinh doanh, quản lý dự án dữ liệu.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm với chất lượng phân tích, bảo mật dữ liệu và tác động đến quyết định kinh doanh."
+      }
+    },
+    {
+      "key": "chief-analytics-officer",
+      "title": "Giám đốc phân tích dữ liệu",
+      "income": "150–400+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình phân tích dữ liệu, chịu trách nhiệm định hướng năng lực phân tích, hệ thống chỉ số, văn hóa dữ liệu, quản trị dữ liệu và tác động của dữ liệu đến chiến lược doanh nghiệp.",
+      "insight": "Ở cấp giám đốc phân tích dữ liệu, kỹ năng công cụ chỉ là nền tảng. Điều quan trọng hơn là tầm nhìn dữ liệu, hiểu kinh doanh, xây tổ chức phân tích, quản trị rủi ro dữ liệu và tạo ảnh hưởng ở cấp chiến lược.",
+      "tasks": [
+        "Xây dựng tầm nhìn và chiến lược phân tích dữ liệu",
+        "Quản lý đội ngũ phân tích, dữ liệu và báo cáo",
+        "Thiết lập hệ thống chỉ số quản trị cấp doanh nghiệp",
+        "Làm việc với ban lãnh đạo để chuyển dữ liệu thành quyết định chiến lược",
+        "Định hướng ứng dụng AI và phân tích nâng cao trong doanh nghiệp"
+      ],
+      "skills": [
+        "Lãnh đạo dữ liệu cấp cao",
+        "Quản trị dữ liệu",
+        "Chiến lược kinh doanh",
+        "Quản trị thay đổi",
+        "Tư duy điều hành"
+      ],
+      "next": [
+        "Mở rộng phạm vi lãnh đạo sang chiến lược dữ liệu toàn doanh nghiệp",
+        "Xây dựng hệ thống quản trị dữ liệu, AI ứng dụng, bảo mật dữ liệu và tuân thủ dữ liệu cấp tổ chức",
+        "Tham gia hoạch định chiến lược tăng trưởng, sản phẩm, khách hàng và vận hành dựa trên dữ liệu",
+        "Xây dựng văn hóa ra quyết định dựa trên dữ liệu trong toàn tổ chức",
+        "Phát triển năng lực điều hành cấp cao để tạo ảnh hưởng ở ban lãnh đạo hoặc hội đồng tư vấn chiến lược"
+      ],
+      "fdi": {
+        "salary": "250–700+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành, có thể trình bày chiến lược dữ liệu với tập đoàn, nhà đầu tư và lãnh đạo quốc tế.",
+        "skills": "Chiến lược dữ liệu, quản trị dữ liệu, phân tích nâng cao, AI ứng dụng, lãnh đạo tổ chức và quản trị rủi ro.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, bảo mật, trách nhiệm với quyết định chiến lược và khả năng tạo giá trị kinh doanh từ dữ liệu."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-phan-tich-du-lieu",
+      "title": "Chuyên viên phân tích dữ liệu",
+      "short": "Thu thập, xử lý, phân tích dữ liệu và đưa ra nhận định hỗ trợ các phòng ban ra quyết định.",
+      "subtitle": "Vị trí phổ biến nhất trong nghề Data Analyst.",
+      "role": "Biến dữ liệu thô thành báo cáo, phân tích và khuyến nghị có ý nghĩa cho kinh doanh, vận hành, tài chính, sản phẩm hoặc marketing.",
+      "responsibilities": [
+        "Đảm bảo dữ liệu được xử lý đúng và đáng tin cậy.",
+        "Phân tích xu hướng, nguyên nhân và điểm bất thường trong số liệu.",
+        "Hỗ trợ các phòng ban hiểu số liệu và ra quyết định tốt hơn."
+      ],
+      "tasks": [
+        "Truy vấn dữ liệu bằng SQL.",
+        "Làm sạch và chuẩn hóa dữ liệu.",
+        "Phân tích chỉ số kinh doanh.",
+        "Trình bày kết quả phân tích bằng báo cáo hoặc biểu đồ."
+      ],
+      "skills": [
+        "SQL",
+        "Excel",
+        "Phân tích số liệu",
+        "Tư duy kinh doanh"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành công nghệ thông tin, hệ thống thông tin, thống kê, kinh tế, tài chính, toán ứng dụng hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có nền tảng Excel, SQL, tư duy số liệu và dự án phân tích thực tế."
+      ],
+      "day": [
+        "Sáng kiểm tra dữ liệu, yêu cầu phân tích và các chỉ số cần theo dõi.",
+        "Trong ngày truy vấn dữ liệu, làm sạch số liệu, phân tích nguyên nhân và trao đổi với phòng ban liên quan.",
+        "Cuối ngày hoàn thiện báo cáo, kiểm tra số liệu và gửi nhận định cho quản lý hoặc nhóm nghiệp vụ."
+      ],
+      "next": "Muốn phát triển cần học SQL nâng cao, thống kê ứng dụng, trực quan hóa dữ liệu, kể chuyện bằng dữ liệu và hiểu sâu nghiệp vụ."
+    },
+    {
+      "key": "chuyen-vien-bi",
+      "title": "Chuyên viên BI",
+      "short": "Xây dựng bảng điều khiển, hệ thống báo cáo và mô hình dữ liệu phục vụ quản trị doanh nghiệp.",
+      "subtitle": "Phù hợp người thích báo cáo trực quan, mô hình dữ liệu và hệ thống chỉ số.",
+      "role": "Thiết kế và vận hành hệ thống báo cáo dữ liệu giúp doanh nghiệp theo dõi hiệu quả kinh doanh, vận hành và tài chính.",
+      "responsibilities": [
+        "Đảm bảo báo cáo trực quan, dễ hiểu và đúng số liệu.",
+        "Xây dựng mô hình dữ liệu phục vụ phân tích.",
+        "Chuẩn hóa hệ thống chỉ số giữa các phòng ban."
+      ],
+      "tasks": [
+        "Xây dựng bảng điều khiển bằng Power BI, Tableau hoặc công cụ tương đương.",
+        "Thiết kế mô hình dữ liệu cho báo cáo.",
+        "Kết nối dữ liệu từ nhiều nguồn.",
+        "Tối ưu hiệu năng và quyền truy cập báo cáo."
+      ],
+      "skills": [
+        "Power BI",
+        "Mô hình dữ liệu",
+        "SQL",
+        "Trực quan hóa dữ liệu"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành công nghệ thông tin, hệ thống thông tin, dữ liệu, thống kê, kinh tế hoặc tài chính.",
+        "Ưu tiên người có tư duy hệ thống, hiểu cơ sở dữ liệu và biết thiết kế báo cáo cho người dùng kinh doanh."
+      ],
+      "day": [
+        "Sáng kiểm tra trạng thái cập nhật dữ liệu và lỗi báo cáo.",
+        "Trong ngày xây dựng hoặc chỉnh sửa bảng điều khiển, trao đổi với phòng ban về chỉ số và logic dữ liệu.",
+        "Cuối ngày kiểm tra quyền truy cập, hiệu năng báo cáo và ghi chú thay đổi."
+      ],
+      "next": "Có thể phát triển lên chuyên gia BI, trưởng nhóm phân tích dữ liệu, kỹ sư dữ liệu thiên về báo cáo hoặc quản lý phân tích dữ liệu."
+    },
+    {
+      "key": "chuyen-vien-bao-cao-du-lieu",
+      "title": "Chuyên viên báo cáo dữ liệu",
+      "short": "Tổng hợp, kiểm tra và trình bày báo cáo dữ liệu định kỳ cho quản lý và các phòng ban.",
+      "subtitle": "Phù hợp người cẩn thận, thích quy trình, số liệu và báo cáo định kỳ.",
+      "role": "Đảm bảo các báo cáo vận hành, kinh doanh, tài chính hoặc marketing được cập nhật đúng hạn, đúng số liệu và dễ hiểu.",
+      "responsibilities": [
+        "Đảm bảo báo cáo định kỳ chính xác và đúng hạn.",
+        "Kiểm tra sai lệch dữ liệu trước khi gửi báo cáo.",
+        "Hỗ trợ chuẩn hóa biểu mẫu và quy trình báo cáo."
+      ],
+      "tasks": [
+        "Tổng hợp dữ liệu từ nhiều nguồn.",
+        "Cập nhật báo cáo ngày, tuần, tháng.",
+        "Kiểm tra sai lệch và đối chiếu số liệu.",
+        "Trình bày báo cáo cho quản lý hoặc phòng ban liên quan."
+      ],
+      "skills": [
+        "Excel nâng cao",
+        "SQL cơ bản",
+        "Kiểm tra số liệu",
+        "Trình bày báo cáo"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành kinh tế, thống kê, tài chính, công nghệ thông tin, hệ thống thông tin hoặc ngành liên quan.",
+        "Phù hợp với người mới vào nghề dữ liệu nếu có Excel tốt và tư duy cẩn thận."
+      ],
+      "day": [
+        "Sáng lấy dữ liệu mới và kiểm tra trạng thái báo cáo định kỳ.",
+        "Trong ngày đối chiếu số liệu, cập nhật biểu mẫu, xử lý sai lệch và trả lời câu hỏi từ phòng ban.",
+        "Cuối ngày gửi báo cáo, lưu trữ phiên bản và ghi nhận lỗi dữ liệu nếu có."
+      ],
+      "next": "Muốn đi xa cần học thêm SQL, Power BI, tư duy phân tích nguyên nhân và kỹ năng trình bày phát hiện dữ liệu."
+    }    
+  ],
+  "skills": [
+    {
+      "name": "SQL",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Excel",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Power BI / Tableau",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Tư duy phân tích dữ liệu",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Thống kê ứng dụng",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    },
+    {
+      "name": "Kể chuyện bằng dữ liệu",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ phân tích và báo cáo",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        },
+        {
+          "text": "Tableau",
+          "url": ""
+        },
+        {
+          "text": "Looker Studio",
+          "url": ""
+        },
+        {
+          "text": "Google Sheets",
+          "url": ""
+        },
+        {
+          "text": "Metabase",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Kỹ thuật dữ liệu cần biết",
+      "items": [
+        {
+          "text": "SQL",
+          "url": ""
+        },
+        {
+          "text": "Python",
+          "url": ""
+        },
+        {
+          "text": "Cơ sở dữ liệu quan hệ",
+          "url": ""
+        },
+        {
+          "text": "Kho dữ liệu",
+          "url": ""
+        },
+        {
+          "text": "Mô hình dữ liệu",
+          "url": ""
+        },
+        {
+          "text": "Kiểm tra chất lượng dữ liệu",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Microsoft Power BI Data Analyst",
+          "url": ""
+        },
+        {
+          "text": "Google Data Analytics",
+          "url": ""
+        },
+        {
+          "text": "Tableau Desktop Specialist",
+          "url": ""
+        },
+        {
+          "text": "IBM Data Analyst",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh dữ liệu và kinh doanh",
+          "url": ""
+        },
+        {
+          "text": "Tư duy sản phẩm dữ liệu",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Làm sạch dữ liệu đơn giản",
+      "Cao",
+      "AI có thể hỗ trợ phát hiện lỗi định dạng, gợi ý cách xử lý dữ liệu thiếu và tạo công thức hoặc đoạn mã xử lý dữ liệu."
+    ],
+    [
+      "Tạo báo cáo và biểu đồ mẫu",
+      "Cao",
+      "AI có thể gợi ý biểu đồ, mô tả xu hướng và tạo bản nháp báo cáo nhanh hơn nếu dữ liệu đầu vào rõ ràng."
+    ],
+    [
+      "Viết truy vấn SQL cơ bản",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ viết truy vấn SQL, nhưng người dùng vẫn cần hiểu cấu trúc dữ liệu, logic nghiệp vụ và kiểm tra kết quả."
+    ],
+    [
+      "Phân tích nguyên nhân và đề xuất hành động",
+      "Trung bình",
+      "AI hỗ trợ tìm mẫu và gợi ý giả thuyết, nhưng quyết định cuối cùng vẫn cần người hiểu bối cảnh kinh doanh, độ tin cậy dữ liệu và mục tiêu doanh nghiệp."
+    ],
+    [
+      "Thiết kế hệ thống chỉ số quản trị",
+      "Thấp – trung bình",
+      "AI có thể gợi ý chỉ số, nhưng việc chọn chỉ số đúng phụ thuộc vào mô hình kinh doanh, chiến lược và cách vận hành thực tế."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ làm báo cáo định kỳ mà phải biết phân tích nguyên nhân và đưa ra khuyến nghị.",
+      "Học SQL thật chắc, hiểu mô hình dữ liệu và chất lượng dữ liệu thay vì chỉ kéo thả biểu đồ.",
+      "Biết dùng AI để tăng tốc viết truy vấn, kiểm tra dữ liệu, tạo bản nháp phân tích và giải thích kết quả.",
+      "Phát triển tư duy kinh doanh, hiểu doanh thu, chi phí, khách hàng, sản phẩm và vận hành.",
+      "Rèn kỹ năng kể chuyện bằng dữ liệu để trình bày phát hiện rõ ràng cho người ra quyết định.",
+      "Học cách kiểm tra kết quả do AI tạo ra, đặc biệt là truy vấn, biểu đồ, nhận định và khuyến nghị."
+    ]
+  },
+  "forecast": [
+    [
+      "Báo cáo thủ công sẽ bị tự động hóa mạnh",
+      "Các báo cáo lặp lại, bảng tính thủ công và biểu đồ đơn giản sẽ ngày càng được thay thế bằng công cụ BI, tự động hóa và AI."
+    ],
+    [
+      "Data Analyst hiểu kinh doanh sẽ có giá trị cao hơn",
+      "Doanh nghiệp cần người không chỉ lấy số liệu mà còn giải thích được nguyên nhân, tác động và hành động nên làm."
+    ],
+    [
+      "Ranh giới giữa phân tích dữ liệu và AI ngày càng gần",
+      "Người biết kết hợp SQL, BI, thống kê, Python và AI ứng dụng sẽ có lợi thế rõ rệt trong thị trường lao động."
+    ],
+    [
+      "Vai trò phân tích dữ liệu sẽ chuyên môn hóa hơn",
+      "Thị trường sẽ có nhiều nhánh như phân tích sản phẩm, phân tích marketing, phân tích tài chính, phân tích khách hàng và phân tích rủi ro."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Business Analyst (Phân tích nghiệp vụ)",
+      "url": "/nghe-nghiep/business-analyst",
+      "desc": "Phù hợp người muốn chuyển từ phân tích số liệu sang phân tích yêu cầu, quy trình nghiệp vụ và giải pháp cho doanh nghiệp."
+    },
+    {
+      "title": "Data Scientist (Khoa học dữ liệu)",
+      "url": "/nghe-nghiep/data-scientist",
+      "desc": "Phù hợp người muốn đi sâu hơn vào thống kê, mô hình dự đoán, học máy và AI ứng dụng."
+    },
+    {
+      "title": "Digital Marketing (Tiếp thị số)",
+      "url": "/nghe-nghiep/digital-marketing",
+      "desc": "Phù hợp người muốn dùng dữ liệu để tối ưu quảng cáo, nội dung, phễu chuyển đổi, khách hàng và tăng trưởng."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Nhu cầu lớn trong thương mại điện tử, ngân hàng, tài chính, bán lẻ, công nghệ, giáo dục, logistics và doanh nghiệp chuyển đổi số."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều ngân hàng, tập đoàn công nghệ, công ty tài chính, viễn thông, thương mại điện tử và doanh nghiệp lớn cần phân tích dữ liệu."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có nhu cầu tăng trong công nghệ, dịch vụ phần mềm, du lịch, thương mại điện tử và các công ty làm việc từ xa."
+    ],
+    [
+      "Cần Thơ",
+      "Trung bình – cao",
+      "Nhu cầu đang tăng ở bán lẻ, giáo dục, tài chính, logistics và doanh nghiệp địa phương chuyển đổi số."
+    ],
+    [
+      "Làm việc từ xa",
+      "Cao",
+      "Nghề Data Analyst có thể làm từ xa tốt nếu dữ liệu, công cụ báo cáo và quy trình phối hợp được chuẩn hóa."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng khi báo cáo phục vụ họp quản trị, chiến dịch kinh doanh, kiểm toán dữ liệu hoặc ra quyết định quan trọng.",
+        "Sai số nhỏ trong dữ liệu có thể dẫn đến nhận định sai và ảnh hưởng đến quyết định của phòng ban.",
+        "Người làm dữ liệu thường phải xử lý yêu cầu gấp, dữ liệu thiếu, định nghĩa chỉ số không rõ và tranh luận về số liệu giữa các phòng ban.",
+        "Áp lực lớn nhất không phải chỉ là làm báo cáo nhanh, mà là đảm bảo số liệu đúng và giải thích được vì sao có biến động."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "So với nhiều nghề công nghệ khác, Data Analyst thường có khả năng cân bằng tốt nếu hệ thống dữ liệu ổn định.",
+        "Giai đoạn cuối tháng, cuối quý, mùa báo cáo hoặc chiến dịch lớn có thể phải làm thêm giờ.",
+        "Khi lên quản lý, thời gian làm phân tích trực tiếp giảm nhưng áp lực họp, ưu tiên yêu cầu và chịu trách nhiệm số liệu tăng.",
+        "Các vị trí làm gần kinh doanh, marketing hoặc sản phẩm thường chịu nhịp công việc nhanh hơn vị trí báo cáo định kỳ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau cổ, đau lưng và căng thẳng do tập trung số liệu.",
+        "Áp lực từ dữ liệu sai, yêu cầu gấp và báo cáo quan trọng có thể gây căng thẳng tinh thần.",
+        "Cần chủ động nghỉ mắt, vận động, quản lý thời gian và kiểm tra số liệu theo quy trình để giảm áp lực.",
+        "Người làm dữ liệu nên xây thói quen kiểm tra chéo để tránh căng thẳng do sai số vào phút cuối."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Data Analyst không chỉ là người làm biểu đồ đẹp mà phải hiểu dữ liệu đó giúp quyết định gì.",
+        "Người chỉ biết công cụ BI nhưng không hiểu SQL và nghiệp vụ sẽ dễ bị giới hạn thu nhập.",
+        "Kỹ năng hỏi đúng câu hỏi thường quan trọng không kém kỹ năng làm báo cáo.",
+        "Người hiểu kinh doanh và giao tiếp tốt thường thăng tiến nhanh hơn người chỉ mạnh kỹ thuật nhưng không giải thích được kết quả."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học Power BI hoặc Excel mà không học SQL và tư duy dữ liệu nền tảng.",
+    "Làm biểu đồ đẹp nhưng không trả lời được câu hỏi kinh doanh.",
+    "Không kiểm tra nguồn dữ liệu, định nghĩa chỉ số và sai lệch trước khi báo cáo.",
+    "Phụ thuộc quá nhiều vào công cụ hoặc AI mà không hiểu logic phân tích.",
+    "Không rèn kỹ năng trình bày, kể chuyện bằng dữ liệu và giao tiếp với phòng ban.",
+    "Không lưu lại giả định phân tích, cách tính chỉ số và nguồn dữ liệu khiến báo cáo khó kiểm chứng.",
+    "Chỉ làm báo cáo theo yêu cầu mà không chủ động hỏi mục tiêu kinh doanh phía sau."
+  ],
+  "faq": [
+    [
+      "Data Analyst có dễ xin việc không?",
+      "Có nhu cầu cao, nhưng cạnh tranh ngày càng tăng. Người có SQL tốt, biết công cụ BI, hiểu nghiệp vụ và có dự án phân tích thực tế sẽ có lợi thế rõ hơn."
+    ],
+    [
+      "Người trái ngành có học Data Analyst được không?",
+      "Có thể. Người trái ngành nên bắt đầu từ Excel, SQL, thống kê cơ bản, Power BI và một lĩnh vực nghiệp vụ quen thuộc như marketing, tài chính, bán hàng hoặc vận hành."
+    ],
+    [
+      "Data Analyst có cần giỏi lập trình không?",
+      "Không cần giỏi như lập trình viên phần mềm, nhưng nên biết SQL thật chắc và có thể học Python ở mức phục vụ xử lý, phân tích và tự động hóa dữ liệu."
+    ],
+    [
+      "AI có làm Data Analyst mất việc không?",
+      "AI sẽ thay thế nhiều phần việc báo cáo lặp lại, viết truy vấn đơn giản và mô tả biểu đồ cơ bản. Nhưng người hiểu dữ liệu, nghiệp vụ, nguyên nhân và biết đưa ra khuyến nghị vẫn rất cần thiết."
+    ],
+    [
+      "Data Analyst khác Data Scientist như thế nào?",
+      "Data Analyst tập trung phân tích dữ liệu hiện có, báo cáo và hỗ trợ quyết định kinh doanh. Data Scientist đi sâu hơn vào thống kê, mô hình dự đoán, học máy và AI ứng dụng."
+    ],
+    [
+      "Data Analyst nên học công cụ nào trước?",
+      "Nên bắt đầu với Excel và SQL, sau đó học Power BI hoặc Tableau. Khi đã có nền tảng tốt, có thể học Python để xử lý dữ liệu, tự động hóa và phân tích nâng cao hơn."
+    ],
+    [
+      "Data Analyst có cần giỏi toán không?",
+      "Không cần giỏi toán cao cấp ở giai đoạn đầu, nhưng cần hiểu thống kê cơ bản, tỷ lệ, trung bình, phân phối, tương quan, sai lệch và cách diễn giải số liệu đúng."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về công nghệ thông tin, khoa học dữ liệu, hệ thống thông tin, toán ứng dụng và nền tảng kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Phù hợp người muốn kết hợp dữ liệu với kinh tế, kinh doanh, tài chính, thống kê và quản trị.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghệ – Đại học Quốc gia Hà Nội",
+      "strength": "Có thế mạnh về công nghệ thông tin, khoa học máy tính, dữ liệu và AI.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Mạnh về kỹ thuật, công nghệ thông tin, hệ thống, dữ liệu và tư duy phân tích.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn học thực hành công nghệ, dữ liệu, tiếng Anh và làm dự án sớm.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Data Analyst là nghề có cơ hội tốt trong kỷ nguyên dữ liệu, phù hợp với người thích số liệu, logic và ra quyết định dựa trên bằng chứng. Tuy nhiên, nghề này đang thay đổi nhanh vì AI và tự động hóa báo cáo. Người muốn đi xa cần vượt khỏi vai trò làm báo cáo, nâng cấp lên SQL, BI, thống kê, tư duy kinh doanh, kể chuyện bằng dữ liệu, hiểu sản phẩm và khả năng biến phân tích thành hành động thực tế."
+}

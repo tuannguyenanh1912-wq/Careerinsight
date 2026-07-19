@@ -1,0 +1,668 @@
+{
+  "context": {
+    "field": "Tài chính – Kế toán – Ngân hàng",
+    "fieldUrl": "/linh-vuc/tai-chinh-ke-toan-ngan-hang",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Kiểm toán",
+  "lead": "Nghề kiểm toán phù hợp với người cẩn thận, thích số liệu, có tư duy kiểm tra, chịu được áp lực mùa cao điểm và muốn hiểu sâu cách doanh nghiệp vận hành qua báo cáo tài chính, quy trình kiểm soát và rủi ro. Đây là nghề có nhu cầu ổn định trong công ty kiểm toán độc lập, doanh nghiệp lớn, tập đoàn, ngân hàng và tổ chức có hệ thống kiểm soát nội bộ. Để đi xa, người làm kiểm toán cần vượt khỏi việc kiểm tra chứng từ đơn lẻ, phát triển năng lực phân tích rủi ro, hiểu chuẩn mực kế toán – kiểm toán, giao tiếp với khách hàng, quản lý nhóm, tư vấn kiểm soát và sử dụng công cụ dữ liệu.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Thích kiểm tra số liệu",
+        "ci-good"
+      ],
+      [
+        "Chịu được mùa cao điểm",
+        "ci-good"
+      ],
+      [
+        "Di chuyển và làm việc nhiều giờ",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại áp lực deadline",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic số liệu",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Tư duy phản biện",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Luôn đặt câu hỏi về tính hợp lý của số liệu, quy trình và bằng chứng kiểm toán.",
+      "Có khả năng làm việc chi tiết nhưng vẫn nhìn được bức tranh tổng thể của doanh nghiệp.",
+      "Chịu được áp lực mùa kiểm toán, deadline gấp và cường độ làm việc cao.",
+      "Giao tiếp rõ ràng với khách hàng, cấp trên và nhóm kiểm toán mà vẫn giữ tính độc lập nghề nghiệp."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Kiểm toán"
+    ],
+    [
+      "Tên quốc tế",
+      "Auditor"
+    ],
+    [
+      "Lĩnh vực",
+      "Tài chính – kế toán – ngân hàng"
+    ],
+    [
+      "Nhóm tính chất",
+      "Số liệu, kiểm tra, rủi ro, tuân thủ"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "23–38"
+    ],
+    [
+      "Môi trường",
+      "Công ty kiểm toán, doanh nghiệp lớn, ngân hàng, tập đoàn, công tác tại khách hàng"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kế toán, tài chính, thuế, kiểm soát nội bộ, pháp chế, ngân hàng, ban lãnh đạo doanh nghiệp, kiểm toán viên hành nghề"
+    ]
+  ],
+  "path": [
+    {
+      "key": "audit-assistant",
+      "title": "Trợ lý kiểm toán",
+      "income": "9–16 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề kiểm toán, thường hỗ trợ kiểm tra chứng từ, thu thập bằng chứng, đối chiếu số liệu và lập giấy tờ làm việc theo hướng dẫn của kiểm toán viên phụ trách.",
+      "insight": "Đây là giai đoạn học nghề rất nhanh nhưng áp lực cao. Người mới cần ưu tiên hiểu quy trình kiểm toán, chuẩn bị hồ sơ rõ ràng, kiểm tra số liệu cẩn thận và học cách đặt câu hỏi thay vì chỉ làm theo mẫu.",
+      "tasks": [
+        "Thu thập chứng từ, báo cáo và dữ liệu từ khách hàng",
+        "Đối chiếu số liệu giữa sổ sách, chứng từ và báo cáo tài chính",
+        "Thực hiện các thủ tục kiểm tra cơ bản theo chương trình kiểm toán",
+        "Lập giấy tờ làm việc và ghi nhận vấn đề phát hiện"
+      ],
+      "skills": [
+        "Excel cơ bản – khá",
+        "Nguyên lý kế toán",
+        "Cẩn thận với chứng từ",
+        "Giao tiếp chuyên nghiệp"
+      ],
+      "next": [
+        "Nắm chắc quy trình kiểm toán báo cáo tài chính cơ bản",
+        "Hiểu các khoản mục phổ biến như tiền, công nợ, hàng tồn kho, doanh thu, chi phí",
+        "Lập giấy tờ làm việc rõ ràng, có bằng chứng và kết luận hợp lý",
+        "Rèn kỹ năng hỏi thông tin khách hàng và quản lý thời gian trong mùa cao điểm"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu, email, báo cáo và thuật ngữ kế toán – kiểm toán bằng tiếng Anh ở mức cơ bản đến khá.",
+        "skills": "Excel tốt, hiểu kế toán, biết làm việc theo quy trình, có tinh thần học nhanh và chịu áp lực.",
+        "discipline": "Yêu cầu cao về đúng hạn, lưu hồ sơ, bảo mật thông tin và tuân thủ phương pháp kiểm toán."
+      }
+    },
+    {
+      "key": "auditor",
+      "title": "Kiểm toán viên",
+      "income": "16–28 triệu/tháng",
+      "desc": "Vị trí thực hiện các phần hành kiểm toán độc lập hơn, có khả năng xử lý nhiều khoản mục, làm việc trực tiếp với khách hàng và hỗ trợ hướng dẫn trợ lý kiểm toán.",
+      "insight": "Đây là giai đoạn chuyển từ làm theo hướng dẫn sang tự chịu trách nhiệm về khoản mục. Người làm tốt cần hiểu rủi ro, biết chọn mẫu, kiểm tra bằng chứng và giải thích được kết luận kiểm toán.",
+      "tasks": [
+        "Thực hiện kiểm toán các khoản mục được phân công",
+        "Đánh giá rủi ro và thiết kế thủ tục kiểm tra phù hợp",
+        "Làm việc với khách hàng để làm rõ số liệu và chứng từ",
+        "Tổng hợp sai sót, vấn đề kiểm soát và đề xuất điều chỉnh"
+      ],
+      "skills": [
+        "Chuẩn mực kế toán và kiểm toán",
+        "Phân tích báo cáo tài chính",
+        "Kiểm tra bằng chứng",
+        "Giao tiếp với khách hàng"
+      ],
+      "next": [
+        "Làm chủ nhiều khoản mục phức tạp hơn",
+        "Biết đánh giá rủi ro trọng yếu và rủi ro gian lận ở mức cơ bản",
+        "Hướng dẫn trợ lý kiểm toán thực hiện phần việc đơn giản",
+        "Bắt đầu học chứng chỉ CPA Việt Nam, ACCA hoặc chứng chỉ liên quan nếu phù hợp"
+      ],
+      "fdi": {
+        "salary": "22–40 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kiểm toán, làm việc qua email và có thể trao đổi nghiệp vụ bằng tiếng Anh.",
+        "skills": "Excel nâng cao, phân tích số liệu, hiểu chuẩn mực, làm việc với hệ thống kế toán hoặc ERP.",
+        "discipline": "Yêu cầu độc lập, bảo mật, đúng phương pháp và chịu trách nhiệm rõ ràng về hồ sơ."
+      }
+    },
+    {
+      "key": "senior-auditor",
+      "title": "Kiểm toán viên cấp cao",
+      "income": "28–45 triệu/tháng",
+      "desc": "Phụ trách các phần việc trọng yếu, hướng dẫn nhóm nhỏ, rà soát hồ sơ của cấp dưới và tham gia thảo luận các vấn đề kế toán – kiểm toán với khách hàng.",
+      "insight": "Đây là bước ngoặt từ người thực hiện sang người quản lý chất lượng công việc. Kiểm toán viên cấp cao cần biết nhìn rủi ro tổng thể, kiểm soát tiến độ và bảo vệ kết luận kiểm toán trước khách hàng và cấp quản lý.",
+      "tasks": [
+        "Lập kế hoạch kiểm toán chi tiết cho các phần hành quan trọng",
+        "Rà soát giấy tờ làm việc của trợ lý và kiểm toán viên",
+        "Trao đổi vấn đề kế toán, thuế và kiểm soát với khách hàng",
+        "Tổng hợp sai sót, khuyến nghị và điểm cần báo cáo"
+      ],
+      "skills": [
+        "Đánh giá rủi ro",
+        "Rà soát hồ sơ kiểm toán",
+        "Quản lý nhóm nhỏ",
+        "Phân tích và trình bày phát hiện"
+      ],
+      "next": [
+        "Có năng lực dẫn dắt nhóm kiểm toán tại khách hàng",
+        "Hiểu sâu báo cáo tài chính, thuế, kiểm soát nội bộ và rủi ro ngành",
+        "Rèn kỹ năng thương lượng lịch làm việc, xử lý phản hồi và bảo vệ quan điểm nghề nghiệp",
+        "Tích lũy điều kiện để lấy chứng chỉ hành nghề hoặc chứng chỉ chuyên môn cao hơn"
+      ],
+      "fdi": {
+        "salary": "40–70 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để trao đổi với khách hàng, quản lý nước ngoài hoặc nhóm kiểm toán khu vực.",
+        "skills": "Phân tích dữ liệu, kiểm toán theo rủi ro, kiểm soát nội bộ, ERP, kỹ năng đào tạo nhân sự trẻ.",
+        "discipline": "Áp lực cao về chất lượng hồ sơ, tiến độ, quản lý nhóm và phản hồi của khách hàng."
+      }
+    },
+    {
+      "key": "audit-team-leader",
+      "title": "Trưởng nhóm kiểm toán",
+      "income": "40–70 triệu/tháng",
+      "desc": "Quản lý nhóm kiểm toán tại từng hợp đồng, chịu trách nhiệm lập kế hoạch, phân công công việc, kiểm soát tiến độ, rà soát hồ sơ và làm việc với khách hàng ở cấp quản lý.",
+      "insight": "Trưởng nhóm kiểm toán không chỉ giỏi nghiệp vụ mà còn phải quản lý con người, thời gian, rủi ro, chất lượng hồ sơ và quan hệ khách hàng. Đây là nền tảng để phát triển lên quản lý hoặc giám đốc kiểm toán.",
+      "tasks": [
+        "Lập kế hoạch và điều phối nhóm kiểm toán",
+        "Rà soát hồ sơ, bằng chứng và kết luận kiểm toán",
+        "Làm việc với kế toán trưởng, giám đốc tài chính và ban lãnh đạo khách hàng",
+        "Báo cáo vấn đề trọng yếu cho cấp quản lý và đối tác kiểm toán"
+      ],
+      "skills": [
+        "Quản lý hợp đồng kiểm toán",
+        "Lãnh đạo nhóm",
+        "Đánh giá rủi ro trọng yếu",
+        "Giao tiếp cấp quản lý"
+      ],
+      "next": [
+        "Nắm vững quản lý danh mục khách hàng và chất lượng dịch vụ",
+        "Có năng lực xử lý vấn đề kế toán phức tạp và tình huống nhạy cảm",
+        "Biết đào tạo, đánh giá và giữ chân nhân sự kiểm toán",
+        "Phát triển tư duy kinh doanh dịch vụ kiểm toán và tư vấn rủi ro"
+      ],
+      "fdi": {
+        "salary": "65–110 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để họp, trình bày, viết báo cáo và làm việc với khách hàng hoặc tập đoàn quốc tế.",
+        "skills": "Quản lý kiểm toán theo rủi ro, kiểm soát chất lượng, phân tích dữ liệu, tư vấn kiểm soát nội bộ.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm lớn về chất lượng hồ sơ, tiến độ và uy tín nghề nghiệp."
+      }
+    },
+    {
+      "key": "audit-director",
+      "title": "Giám đốc kiểm toán",
+      "income": "80–200+ triệu/tháng",
+      "desc": "Cấp quản lý cao, chịu trách nhiệm danh mục khách hàng, chất lượng kiểm toán, phát triển dịch vụ, quản lý đội ngũ và xử lý các vấn đề nghề nghiệp quan trọng.",
+      "insight": "Ở cấp giám đốc kiểm toán, năng lực kỹ thuật chỉ là nền tảng. Điều quan trọng hơn là quản trị rủi ro nghề nghiệp, kiểm soát chất lượng, phát triển khách hàng, lãnh đạo đội ngũ và bảo vệ tính độc lập của kiểm toán.",
+      "tasks": [
+        "Quản lý danh mục khách hàng và hợp đồng kiểm toán",
+        "Rà soát vấn đề trọng yếu và báo cáo kiểm toán trước khi phát hành",
+        "Làm việc với ban lãnh đạo khách hàng, cơ quan quản lý và đội ngũ chuyên môn",
+        "Phát triển dịch vụ kiểm toán, kiểm soát nội bộ và tư vấn rủi ro"
+      ],
+      "skills": [
+        "Lãnh đạo cấp cao",
+        "Kiểm soát chất lượng kiểm toán",
+        "Quản trị rủi ro nghề nghiệp",
+        "Phát triển khách hàng và dịch vụ"
+      ],
+      "next": [
+        "Mở rộng sang vai trò thành viên ban điều hành công ty kiểm toán",
+        "Trở thành đối tác kiểm toán nếu đủ điều kiện và định hướng",
+        "Tư vấn quản trị rủi ro, kiểm soát nội bộ hoặc tài chính cấp cao",
+        "Tham gia hội nghề nghiệp, đào tạo hoặc xây dựng chuẩn mực chuyên môn"
+      ],
+      "fdi": {
+        "salary": "150–350+ triệu/tháng tùy quy mô công ty và danh mục khách hàng",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, khách hàng quốc tế, báo cáo khu vực và đội ngũ chuyên gia nước ngoài.",
+        "skills": "Quản trị chất lượng kiểm toán, chuẩn mực quốc tế, quản lý rủi ro, phát triển khách hàng, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao về tính độc lập, chất lượng báo cáo, rủi ro pháp lý, đạo đức nghề nghiệp và uy tín cá nhân."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "tro-ly-kiem-toan",
+      "title": "Trợ lý kiểm toán",
+      "short": "Hỗ trợ thu thập bằng chứng, kiểm tra chứng từ, đối chiếu số liệu và lập giấy tờ làm việc.",
+      "subtitle": "Vị trí khởi đầu phổ biến cho sinh viên kế toán, kiểm toán, tài chính mới ra trường.",
+      "role": "Thực hiện các thủ tục kiểm tra cơ bản dưới sự hướng dẫn của kiểm toán viên hoặc trưởng nhóm.",
+      "responsibilities": [
+        "Đảm bảo hồ sơ kiểm toán được chuẩn bị đầy đủ và rõ ràng.",
+        "Kiểm tra chứng từ, số liệu và bằng chứng theo chương trình kiểm toán.",
+        "Ghi nhận vấn đề phát hiện để cấp trên xem xét."
+      ],
+      "tasks": [
+        "Thu thập báo cáo, sổ sách và chứng từ từ khách hàng.",
+        "Đối chiếu số dư, kiểm tra mẫu chứng từ và lập bảng tổng hợp.",
+        "Cập nhật giấy tờ làm việc theo mẫu của công ty.",
+        "Hỗ trợ xác nhận công nợ, kiểm kê hàng tồn kho hoặc tiền mặt khi cần."
+      ],
+      "skills": [
+        "Excel",
+        "Nguyên lý kế toán",
+        "Cẩn thận",
+        "Quản lý thời gian"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng kế toán, kiểm toán, tài chính, ngân hàng hoặc ngành gần.",
+        "Sinh viên mới ra trường có thể bắt đầu nếu có nền tảng kế toán tốt, Excel khá và thái độ học nhanh."
+      ],
+      "day": [
+        "Sáng kiểm tra danh sách tài liệu cần khách hàng cung cấp.",
+        "Trong ngày đối chiếu chứng từ, nhập dữ liệu và cập nhật giấy tờ làm việc.",
+        "Cuối ngày báo cáo tiến độ, vấn đề thiếu hồ sơ và câu hỏi cần làm rõ."
+      ],
+      "next": "Muốn lên kiểm toán viên cần hiểu quy trình kiểm toán, nắm chắc các khoản mục báo cáo tài chính và làm hồ sơ rõ ràng, có kết luận."
+    },
+    {
+      "key": "kiem-toan-vien",
+      "title": "Kiểm toán viên",
+      "short": "Thực hiện kiểm toán các khoản mục, đánh giá bằng chứng, trao đổi với khách hàng và tổng hợp sai sót.",
+      "subtitle": "Vị trí nòng cốt trong nhóm kiểm toán, yêu cầu nghiệp vụ và khả năng làm việc độc lập cao hơn.",
+      "role": "Kiểm tra tính trung thực, hợp lý của số liệu tài chính theo phạm vi được giao.",
+      "responsibilities": [
+        "Đảm bảo phần hành kiểm toán có bằng chứng đầy đủ và kết luận hợp lý.",
+        "Phát hiện sai sót, rủi ro và vấn đề kiểm soát trong phạm vi phụ trách.",
+        "Trao đổi chuyên nghiệp với khách hàng và hỗ trợ trợ lý kiểm toán."
+      ],
+      "tasks": [
+        "Lập kế hoạch kiểm tra cho từng khoản mục.",
+        "Chọn mẫu, kiểm tra chứng từ và phân tích biến động.",
+        "Làm việc với kế toán khách hàng để làm rõ số liệu.",
+        "Tổng hợp sai sót và đề xuất điều chỉnh."
+      ],
+      "skills": [
+        "Chuẩn mực kế toán",
+        "Chuẩn mực kiểm toán",
+        "Phân tích số liệu",
+        "Giao tiếp khách hàng"
+      ],
+      "degree": [
+        "Đại học kế toán, kiểm toán, tài chính hoặc ngành liên quan là lợi thế lớn.",
+        "Nên học thêm CPA Việt Nam, ACCA hoặc các chứng chỉ nghề nghiệp nếu muốn đi xa."
+      ],
+      "day": [
+        "Sáng rà soát kế hoạch kiểm tra và tài liệu đã nhận.",
+        "Trong ngày thực hiện thủ tục kiểm toán, trao đổi với khách hàng và cập nhật hồ sơ.",
+        "Cuối ngày tổng hợp phát hiện, sai sót và việc còn tồn."
+      ],
+      "next": "Muốn lên kiểm toán viên cấp cao cần làm chủ nhiều khoản mục, biết đánh giá rủi ro và hướng dẫn nhân sự mới."
+    },
+    {
+      "key": "kiem-toan-noi-bo",
+      "title": "Kiểm toán nội bộ",
+      "short": "Đánh giá quy trình, kiểm soát nội bộ, rủi ro vận hành, tuân thủ và hiệu quả hoạt động bên trong doanh nghiệp.",
+      "subtitle": "Phù hợp người muốn chuyển từ kiểm toán độc lập sang môi trường doanh nghiệp hoặc tập đoàn.",
+      "role": "Kiểm tra hệ thống kiểm soát, quy trình và rủi ro trong doanh nghiệp để đưa ra khuyến nghị cải thiện.",
+      "responsibilities": [
+        "Đánh giá mức độ tuân thủ quy trình và chính sách nội bộ.",
+        "Phát hiện điểm yếu kiểm soát, rủi ro gian lận hoặc thất thoát.",
+        "Đề xuất cải tiến quy trình, phân quyền, kiểm soát và báo cáo."
+      ],
+      "tasks": [
+        "Lập kế hoạch kiểm toán nội bộ theo rủi ro.",
+        "Phỏng vấn bộ phận liên quan và kiểm tra hồ sơ quy trình.",
+        "Thử nghiệm kiểm soát, rà soát giao dịch và phân tích dữ liệu.",
+        "Lập báo cáo phát hiện và theo dõi hành động khắc phục."
+      ],
+      "skills": [
+        "Kiểm soát nội bộ",
+        "Quản trị rủi ro",
+        "Phân tích quy trình",
+        "Viết báo cáo khuyến nghị"
+      ],
+      "degree": [
+        "Đại học kế toán, kiểm toán, tài chính, ngân hàng, quản trị rủi ro hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm kiểm toán độc lập, kế toán tổng hợp, tài chính hoặc vận hành doanh nghiệp."
+      ],
+      "day": [
+        "Sáng rà soát kế hoạch kiểm toán, quy trình và dữ liệu cần kiểm tra.",
+        "Trong ngày phỏng vấn bộ phận, kiểm tra mẫu, phân tích dữ liệu và ghi nhận điểm yếu kiểm soát.",
+        "Cuối ngày tổng hợp phát hiện, bằng chứng và khuyến nghị cải thiện."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm kiểm toán nội bộ, quản lý rủi ro, kiểm soát nội bộ hoặc quản lý tài chính."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Chuẩn mực kế toán và kiểm toán",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Excel và phân tích số liệu",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Đánh giá rủi ro",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm soát nội bộ",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp và viết báo cáo",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm kiểm toán nội bộ",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm kế toán",
+          "url": ""
+        },
+        {
+          "text": "ERP",
+          "url": ""
+        },
+        {
+          "text": "Công cụ phân tích dữ liệu",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "CPA Việt Nam",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ kiểm toán viên hành nghề",
+          "url": ""
+        },
+        {
+          "text": "ACCA",
+          "url": ""
+        },
+        {
+          "text": "CIA",
+          "url": ""
+        },
+        {
+          "text": "CFA",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành tài chính – kiểm toán",
+          "url": ""
+        },
+        {
+          "text": "IFRS",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu kiểm toán",
+          "url": ""
+        },
+        {
+          "text": "Hiểu hệ thống kiểm soát nội bộ",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Kiểm tra chứng từ lặp lại",
+      "Cao",
+      "AI và công cụ phân tích dữ liệu có thể hỗ trợ đọc chứng từ, phát hiện thiếu thông tin, trùng lặp hoặc bất thường nhanh hơn con người."
+    ],
+    [
+      "Đối chiếu số liệu cơ bản",
+      "Cao",
+      "Phần mềm có thể tự động đối chiếu dữ liệu giữa sổ cái, bảng phụ, chứng từ và báo cáo nếu dữ liệu đầu vào chuẩn."
+    ],
+    [
+      "Phân tích biến động và phát hiện bất thường",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ nhận diện mẫu bất thường, giao dịch lạ và biến động ngoài kỳ vọng, nhưng vẫn cần kiểm toán viên đánh giá bối cảnh."
+    ],
+    [
+      "Đánh giá rủi ro, xét đoán nghề nghiệp và kết luận kiểm toán",
+      "Thấp – trung bình",
+      "Các quyết định liên quan đến trọng yếu, rủi ro gian lận, bằng chứng phù hợp và ý kiến kiểm toán vẫn cần con người chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học phân tích dữ liệu, Power BI, Excel nâng cao và công cụ kiểm tra dữ liệu thay vì chỉ kiểm tra chứng từ thủ công.",
+      "Hiểu bản chất kế toán, kiểm toán, rủi ro và kiểm soát nội bộ để đánh giá kết quả do phần mềm tạo ra.",
+      "Phát triển kỹ năng xét đoán nghề nghiệp, đặt câu hỏi và phát hiện bất thường trong bối cảnh doanh nghiệp.",
+      "Cập nhật chuẩn mực kế toán, kiểm toán, thuế, IFRS và yêu cầu báo cáo mới.",
+      "Rèn kỹ năng giao tiếp với khách hàng, viết báo cáo, trình bày phát hiện và bảo vệ quan điểm chuyên môn."
+    ]
+  },
+  "forecast": [
+    [
+      "Kiểm toán dữ liệu sẽ tăng mạnh",
+      "Doanh nghiệp sử dụng phần mềm, hóa đơn điện tử và hệ thống quản trị nhiều hơn, khiến kiểm toán viên cần biết phân tích dữ liệu thay vì chỉ chọn mẫu thủ công."
+    ],
+    [
+      "Công việc kiểm tra lặp lại sẽ được tự động hóa",
+      "Các thủ tục đối chiếu, kiểm tra mẫu đơn giản và phát hiện lỗi cơ bản sẽ được hỗ trợ mạnh bởi phần mềm và AI."
+    ],
+    [
+      "Kiểm toán viên có năng lực rủi ro và tư vấn sẽ có giá trị cao",
+      "Nhu cầu sẽ tăng với người hiểu kiểm soát nội bộ, gian lận, quản trị rủi ro, báo cáo tài chính và khuyến nghị cải thiện hệ thống."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kế toán doanh nghiệp",
+      "url": "/nghe-nghiep/ke-toan-doanh-nghiep",
+      "desc": "Gần kiểm toán nhất, phù hợp người muốn chuyển sang môi trường doanh nghiệp, làm kế toán tổng hợp, kế toán trưởng hoặc quản lý tài chính kế toán."
+    },
+    {
+      "title": "Tài chính doanh nghiệp",
+      "url": "/nghe-nghiep/tai-chinh-doanh-nghiep",
+      "desc": "Phù hợp người muốn dùng nền tảng báo cáo tài chính, phân tích số liệu và hiểu doanh nghiệp để chuyển sang lập kế hoạch tài chính, ngân sách và phân tích hiệu quả."
+    },
+    {
+      "title": "Thuế",
+      "url": "/nghe-nghiep/thue",
+      "desc": "Phù hợp người mạnh về quy định thuế, rủi ro tuân thủ, hồ sơ quyết toán và tư vấn nghĩa vụ thuế cho doanh nghiệp."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Trung tâm lớn về doanh nghiệp, ngân hàng, công ty kiểm toán, tập đoàn, thương mại, dịch vụ, sản xuất và khách hàng vốn nước ngoài."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều công ty kiểm toán, trụ sở tập đoàn, ngân hàng, doanh nghiệp nhà nước, cơ quan quản lý và tổ chức tài chính."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Nhu cầu tốt từ sản xuất, điện tử, khu công nghiệp, chuỗi cung ứng và doanh nghiệp vốn nước ngoài cần kiểm toán, kiểm soát và tuân thủ."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Mạnh về cảng biển, logistics, công nghiệp, xuất nhập khẩu và doanh nghiệp sản xuất có nhu cầu kiểm toán và kiểm soát nội bộ."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Nhiều doanh nghiệp sản xuất, logistics, công nghiệp và dự án lớn cần kiểm toán, kế toán, thuế và quản trị rủi ro."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực rất cao vào mùa kiểm toán, thường rơi vào giai đoạn cuối năm tài chính, sau Tết và mùa lập báo cáo tài chính.",
+        "Deadline dày, làm việc với nhiều khách hàng và phải di chuyển hoặc làm tại địa điểm khách hàng.",
+        "Sai sót trong hồ sơ, bằng chứng hoặc kết luận có thể ảnh hưởng đến chất lượng kiểm toán và rủi ro nghề nghiệp."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Mùa thấp điểm có thể cân bằng hơn, nhưng mùa cao điểm thường làm thêm giờ nhiều.",
+        "Công ty kiểm toán lớn hoặc khách hàng phức tạp thường có cường độ làm việc cao hơn.",
+        "Chuyển sang kiểm toán nội bộ hoặc tài chính doanh nghiệp có thể giúp ổn định thời gian hơn sau vài năm kinh nghiệm."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu, thiếu ngủ mùa cao điểm và di chuyển nhiều dễ gây mệt mỏi.",
+        "Áp lực trách nhiệm và phản hồi từ khách hàng có thể gây căng thẳng tinh thần.",
+        "Cần quản lý thời gian, nghỉ ngơi, vận động và chủ động phục hồi sau mùa cao điểm."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Kiểm toán là nghề học rất nhanh nhưng cũng đào thải nhanh nếu không chịu được áp lực.",
+        "Người chỉ làm hồ sơ máy móc sẽ khó đi xa; người hiểu rủi ro, kiểm soát và kinh doanh của khách hàng sẽ có lợi thế lớn.",
+        "Kinh nghiệm kiểm toán là nền tảng tốt để chuyển sang kế toán trưởng, tài chính doanh nghiệp, kiểm toán nội bộ, quản trị rủi ro hoặc thuế."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ kiểm tra chứng từ theo mẫu mà không hiểu mục tiêu kiểm toán.",
+    "Không nắm chắc nguyên lý kế toán và báo cáo tài chính.",
+    "Lập giấy tờ làm việc thiếu bằng chứng, thiếu kết luận hoặc không lưu vết rõ ràng.",
+    "Ngại hỏi khách hàng hoặc hỏi không rõ ràng khiến hồ sơ kéo dài.",
+    "Không học phân tích dữ liệu, kiểm soát nội bộ, tiếng Anh và chứng chỉ nghề nghiệp khi muốn đi xa."
+  ],
+  "faq": [
+    [
+      "Nghề kiểm toán có dễ xin việc không?",
+      "Có, đặc biệt với sinh viên kế toán, kiểm toán, tài chính có nền tảng tốt, Excel khá và chịu được áp lực. Tuy nhiên, công ty tốt thường tuyển chọn kỹ về tư duy số liệu, tiếng Anh, thái độ học hỏi và khả năng làm việc cường độ cao."
+    ],
+    [
+      "Kiểm toán có vất vả hơn kế toán không?",
+      "Thường vất vả hơn trong mùa cao điểm vì phải làm nhiều khách hàng, di chuyển và chịu deadline dày. Bù lại, kiểm toán giúp học nhanh về nhiều ngành, nhiều mô hình doanh nghiệp và có lộ trình chuyển nghề rộng."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm kiểm toán?",
+      "Thông thường cần khoảng 4–6 năm nếu làm tốt, chịu được mùa cao điểm, có năng lực quản lý nhóm, hiểu rủi ro và xử lý được khách hàng phức tạp."
+    ],
+    [
+      "Kiểm toán nội bộ khác kiểm toán độc lập thế nào?",
+      "Kiểm toán độc lập tập trung đưa ra ý kiến về báo cáo tài chính cho khách hàng bên ngoài. Kiểm toán nội bộ làm bên trong doanh nghiệp, tập trung đánh giá quy trình, kiểm soát, rủi ro và hiệu quả hoạt động."
+    ],
+    [
+      "AI có làm kiểm toán mất việc không?",
+      "AI sẽ thay thế nhiều phần kiểm tra lặp lại như đối chiếu, đọc chứng từ và phát hiện lỗi cơ bản. Nhưng đánh giá rủi ro, xét đoán nghề nghiệp, giao tiếp với khách hàng, kết luận kiểm toán và trách nhiệm pháp lý vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về kế toán, kiểm toán, tài chính, ngân hàng và môi trường doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về kế toán, kiểm toán, tài chính doanh nghiệp và quản trị kinh doanh.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Tài chính",
+      "strength": "Phù hợp người muốn theo kiểm toán, kế toán, thuế, tài chính công và tài chính doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Ngoại thương",
+      "strength": "Có lợi thế về tiếng Anh, tài chính, kinh doanh quốc tế và môi trường tuyển dụng cạnh tranh.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Kiểm toán là nghề có tốc độ học nhanh, tính cạnh tranh cao và lộ trình phát triển rõ trong lĩnh vực tài chính – kế toán – ngân hàng. Đây là nền tảng tốt để đi tiếp sang kiểm toán nội bộ, kế toán trưởng, tài chính doanh nghiệp, thuế, quản trị rủi ro hoặc lãnh đạo kiểm toán. Tuy nhiên, để đi xa, người làm kiểm toán cần vượt khỏi việc kiểm tra chứng từ, nâng cấp lên tư duy rủi ro, kiểm soát nội bộ, phân tích dữ liệu, chuẩn mực nghề nghiệp, tiếng Anh và năng lực quản lý khách hàng."
+}

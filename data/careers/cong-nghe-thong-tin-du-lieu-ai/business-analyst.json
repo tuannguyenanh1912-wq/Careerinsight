@@ -1,0 +1,643 @@
+{
+  "context": {
+    "field": "Công nghệ thông tin – Dữ liệu – AI",
+    "fieldUrl": "/linh-vuc/cong-nghe-thong-tin-du-lieu-ai",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Business Analyst (Phân tích nghiệp vụ)",
+  "lead": "Business Analyst là nghề phù hợp với người có tư duy phân tích, giao tiếp tốt, hiểu quy trình kinh doanh và có khả năng chuyển nhu cầu của người dùng, khách hàng hoặc doanh nghiệp thành yêu cầu rõ ràng cho đội kỹ thuật. Đây là vai trò cầu nối giữa kinh doanh, sản phẩm, vận hành và công nghệ. Để đi xa, Business Analyst cần vượt khỏi việc ghi nhận yêu cầu, phát triển năng lực phân tích hệ thống, mô hình hóa quy trình, quản lý bên liên quan, tư duy sản phẩm, dữ liệu và hiểu biết kỹ thuật phần mềm.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Giao tiếp tốt",
+        "ci-good"
+      ],
+      [
+        "Tư duy phân tích",
+        "ci-good"
+      ],
+      [
+        "Hiểu quy trình",
+        "ci-good"
+      ],
+      [
+        "Phải làm việc với nhiều bên",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại hỏi sâu",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic nghiệp vụ",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Kỹ thuật",
+        "Trung bình"
+      ]
+    ],
+    "success_traits": [
+      "Biết hỏi đúng câu hỏi để làm rõ nhu cầu thật thay vì chỉ ghi lại yêu cầu bề mặt.",
+      "Có khả năng mô hình hóa quy trình, dữ liệu, luồng người dùng và quy tắc nghiệp vụ.",
+      "Giao tiếp tốt với khách hàng, người dùng, đội kỹ thuật, kiểm thử, thiết kế và sản phẩm.",
+      "Hiểu công nghệ ở mức đủ sâu để trao đổi với lập trình viên và đánh giá tính khả thi của giải pháp."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Business Analyst"
+    ],
+    [
+      "Tên quốc tế",
+      "Business Analyst / System Analyst"
+    ],
+    [
+      "Lĩnh vực",
+      "Công nghệ thông tin – dữ liệu – AI"
+    ],
+    [
+      "Nhóm tính chất",
+      "Phân tích nghiệp vụ, giao tiếp, quy trình, sản phẩm số"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–40"
+    ],
+    [
+      "Môi trường",
+      "Công ty công nghệ, ngân hàng, thương mại điện tử, doanh nghiệp chuyển đổi số, công ty tư vấn, công ty phần mềm"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/quy trình",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Khách hàng, người dùng nội bộ, lập trình viên, kiểm thử phần mềm, thiết kế giao diện, quản lý sản phẩm, dữ liệu, vận hành, lãnh đạo phòng ban"
+    ]
+  ],
+  "path": [
+    {
+      "key": "business-analyst",
+      "title": "Business Analyst",
+      "income": "12–25 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề phân tích nghiệp vụ, thường phụ trách ghi nhận yêu cầu, viết tài liệu nghiệp vụ, mô tả luồng xử lý và hỗ trợ đội kỹ thuật hiểu đúng nhu cầu.",
+      "insight": "Đây là giai đoạn xây nền. Người mới không nên chỉ ghi chép yêu cầu mà cần học cách hỏi sâu, phân tích nguyên nhân, hiểu quy trình, mô tả nghiệp vụ rõ ràng và kiểm tra xem giải pháp có đáp ứng đúng vấn đề hay không.",
+      "tasks": [
+        "Thu thập và làm rõ yêu cầu nghiệp vụ",
+        "Viết tài liệu yêu cầu và mô tả chức năng",
+        "Vẽ luồng quy trình, luồng màn hình hoặc sơ đồ hệ thống cơ bản",
+        "Phối hợp với lập trình viên, kiểm thử và người dùng để xác nhận yêu cầu"
+      ],
+      "skills": [
+        "Giao tiếp nghiệp vụ",
+        "Viết tài liệu yêu cầu",
+        "Mô hình hóa quy trình",
+        "Hiểu quy trình phát triển phần mềm"
+      ],
+      "next": [
+        "Nắm chắc cách thu thập yêu cầu và đặt câu hỏi làm rõ",
+        "Biết viết tài liệu rõ ràng, có cấu trúc và dễ hiểu cho đội kỹ thuật",
+        "Hiểu cơ bản về cơ sở dữ liệu, giao diện lập trình ứng dụng và kiểm thử phần mềm",
+        "Rèn khả năng phát hiện mâu thuẫn, thiếu sót và rủi ro trong yêu cầu"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu, viết yêu cầu, trao đổi email và tham gia họp cơ bản bằng tiếng Anh.",
+        "skills": "Viết tài liệu nghiệp vụ, vẽ quy trình, hiểu phần mềm, quản lý yêu cầu, giao tiếp với khách hàng và đội kỹ thuật.",
+        "discipline": "Yêu cầu cao về tính rõ ràng của tài liệu, cập nhật thay đổi đúng quy trình và giao tiếp minh bạch."
+      }
+    },
+    {
+      "key": "senior-business-analyst",
+      "title": "Business Analyst cấp cao",
+      "income": "25–50 triệu/tháng",
+      "desc": "Vị trí có khả năng phụ trách yêu cầu phức tạp, phân tích hệ thống, làm việc với nhiều bên liên quan và định hướng giải pháp nghiệp vụ cho sản phẩm hoặc dự án.",
+      "insight": "Đây là bước chuyển từ người ghi nhận yêu cầu sang người phân tích và tư vấn giải pháp. Business Analyst cấp cao cần hiểu bối cảnh kinh doanh, hệ thống, dữ liệu, giới hạn kỹ thuật và tác động của thay đổi.",
+      "tasks": [
+        "Phân tích yêu cầu phức tạp và nhiều bên liên quan",
+        "Mô hình hóa quy trình, dữ liệu và quy tắc nghiệp vụ",
+        "Đề xuất giải pháp nghiệp vụ phù hợp với hệ thống",
+        "Hỗ trợ kiểm thử nghiệm thu và quản lý thay đổi yêu cầu"
+      ],
+      "skills": [
+        "Phân tích hệ thống",
+        "Quản lý yêu cầu",
+        "Tư duy dữ liệu",
+        "Giải quyết xung đột nghiệp vụ"
+      ],
+      "next": [
+        "Hiểu sâu miền nghiệp vụ như ngân hàng, bảo hiểm, bán lẻ, logistics hoặc thương mại điện tử",
+        "Biết phân tích tác động thay đổi lên hệ thống và quy trình vận hành",
+        "Có khả năng hướng dẫn Business Analyst mới",
+        "Rèn kỹ năng điều phối cuộc họp, thương lượng phạm vi và quản lý kỳ vọng"
+      ],
+      "fdi": {
+        "salary": "40–80 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để viết tài liệu, họp với khách hàng nước ngoài và giải thích yêu cầu cho đội quốc tế.",
+        "skills": "Phân tích nghiệp vụ chuyên sâu, phân tích hệ thống, quản lý thay đổi, kiểm thử nghiệm thu, mô hình hóa dữ liệu và giao tiếp liên văn hóa.",
+        "discipline": "Áp lực cao về độ chính xác của yêu cầu, kiểm soát phạm vi, quản lý thay đổi và phối hợp nhiều múi giờ."
+      }
+    },
+    {
+      "key": "ba-team-lead",
+      "title": "Trưởng nhóm BA",
+      "income": "40–75 triệu/tháng",
+      "desc": "Quản lý nhóm Business Analyst, phân công công việc, kiểm soát chất lượng tài liệu, chuẩn hóa quy trình phân tích và phối hợp với quản lý dự án, sản phẩm, kỹ thuật.",
+      "insight": "Trưởng nhóm BA cần chuyển từ làm tốt cá nhân sang giúp cả nhóm làm đúng và đồng đều. Vai trò này đòi hỏi năng lực hướng dẫn, kiểm soát chất lượng, quản lý phạm vi và xây dựng phương pháp làm việc.",
+      "tasks": [
+        "Phân công và theo dõi công việc của nhóm BA",
+        "Rà soát tài liệu yêu cầu, quy trình và mô hình nghiệp vụ",
+        "Làm việc với quản lý dự án, sản phẩm và kỹ thuật để thống nhất phạm vi",
+        "Đào tạo, hướng dẫn và chuẩn hóa cách làm BA trong nhóm"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Kiểm soát chất lượng tài liệu",
+        "Quản lý phạm vi yêu cầu",
+        "Điều phối nhiều bên liên quan"
+      ],
+      "next": [
+        "Biết xây dựng quy trình phân tích nghiệp vụ cho dự án hoặc công ty",
+        "Có khả năng quản lý nhiều luồng yêu cầu cùng lúc",
+        "Hiểu chiến lược sản phẩm và mục tiêu kinh doanh",
+        "Rèn kỹ năng lãnh đạo, phản hồi và phát triển nhân sự"
+      ],
+      "fdi": {
+        "salary": "70–120 triệu/tháng",
+        "english": "Cần tiếng Anh tốt để điều phối nhóm, họp với khách hàng quốc tế, rà soát tài liệu và báo cáo tiến độ.",
+        "skills": "Lãnh đạo nhóm BA, quản lý yêu cầu, quản lý phạm vi, phân tích hệ thống, giao tiếp với lãnh đạo và khách hàng.",
+        "discipline": "Chịu trách nhiệm về chất lượng đầu ra của nhóm, tiến độ tài liệu, kiểm soát thay đổi và sự rõ ràng trong phối hợp."
+      }
+    },
+    {
+      "key": "business-analysis-manager",
+      "title": "Quản lý phân tích nghiệp vụ",
+      "income": "70–130 triệu/tháng",
+      "desc": "Vai trò quản lý cấp trung, chịu trách nhiệm tổ chức năng lực phân tích nghiệp vụ, quản lý đội BA, chuẩn hóa quy trình, phối hợp chiến lược sản phẩm, công nghệ và vận hành.",
+      "insight": "Ở cấp quản lý, Business Analyst không chỉ xử lý yêu cầu dự án mà phải xây năng lực phân tích cho tổ chức. Người làm tốt cần hiểu kinh doanh, sản phẩm, công nghệ, dữ liệu và quản trị con người.",
+      "tasks": [
+        "Quản lý đội Business Analyst hoặc nhiều nhóm BA",
+        "Xây dựng chuẩn tài liệu, quy trình phân tích và quản lý yêu cầu",
+        "Phối hợp với lãnh đạo sản phẩm, kỹ thuật, vận hành và kinh doanh",
+        "Đánh giá năng lực, đào tạo và phát triển đội ngũ BA"
+      ],
+      "skills": [
+        "Quản lý con người",
+        "Chiến lược phân tích nghiệp vụ",
+        "Quản trị quy trình",
+        "Tư duy sản phẩm và dữ liệu"
+      ],
+      "next": [
+        "Có khả năng xây dựng mô hình vận hành phân tích nghiệp vụ cấp công ty",
+        "Hiểu mối liên hệ giữa mục tiêu kinh doanh, sản phẩm, dữ liệu và hệ thống",
+        "Biết quản lý ngân sách, năng lực đội ngũ và ưu tiên chiến lược",
+        "Phát triển năng lực lãnh đạo cấp cao"
+      ],
+      "fdi": {
+        "salary": "110–200 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với lãnh đạo, khách hàng lớn, nhóm toàn cầu và báo cáo cấp vùng.",
+        "skills": "Quản trị năng lực BA, chiến lược sản phẩm – nghiệp vụ, quản lý thay đổi, quản lý bên liên quan, phân tích dữ liệu và lãnh đạo đội ngũ.",
+        "discipline": "Áp lực cao về chất lượng phân tích, hiệu quả đội ngũ, kiểm soát rủi ro yêu cầu và tác động đến mục tiêu kinh doanh."
+      }
+    },
+    {
+      "key": "business-analysis-director",
+      "title": "Giám đốc phân tích nghiệp vụ",
+      "income": "120–300+ triệu/tháng",
+      "desc": "Cấp quản lý cao, chịu trách nhiệm chiến lược phân tích nghiệp vụ, chuyển đổi số, mô hình vận hành, danh mục dự án, năng lực đội ngũ và kết nối giữa kinh doanh – công nghệ – dữ liệu.",
+      "insight": "Ở cấp giám đốc, Business Analyst trở thành vai trò lãnh đạo chiến lược. Trọng tâm không còn là viết tài liệu yêu cầu mà là định hình cách doanh nghiệp hiểu vấn đề, ra quyết định, xây hệ thống và chuyển đổi quy trình.",
+      "tasks": [
+        "Xây dựng chiến lược phân tích nghiệp vụ và chuyển đổi số",
+        "Quản lý năng lực BA trên nhiều dự án hoặc nhiều đơn vị",
+        "Làm việc với ban lãnh đạo, công nghệ, sản phẩm, dữ liệu và vận hành",
+        "Định hướng phương pháp phân tích, quản lý thay đổi và cải tiến quy trình"
+      ],
+      "skills": [
+        "Lãnh đạo cấp cao",
+        "Chiến lược chuyển đổi số",
+        "Quản trị danh mục dự án",
+        "Ra quyết định dựa trên dữ liệu"
+      ],
+      "next": [
+        "Giám đốc sản phẩm",
+        "Giám đốc chuyển đổi số",
+        "Giám đốc vận hành",
+        "Cố vấn chiến lược nghiệp vụ – công nghệ"
+      ],
+      "fdi": {
+        "salary": "200–500+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh điều hành để làm việc với tập đoàn, đối tác quốc tế, lãnh đạo cấp cao và nhóm đa quốc gia.",
+        "skills": "Chiến lược nghiệp vụ, chuyển đổi số, quản trị thay đổi, lãnh đạo tổ chức, phân tích dữ liệu, sản phẩm và công nghệ.",
+        "discipline": "Chịu trách nhiệm lớn về hiệu quả chuyển đổi, chất lượng quyết định, năng lực đội ngũ và tác động đến doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-phan-tich-nghiep-vu",
+      "title": "Chuyên viên phân tích nghiệp vụ",
+      "short": "Thu thập yêu cầu, phân tích quy trình, viết tài liệu nghiệp vụ và làm cầu nối giữa người dùng với đội kỹ thuật.",
+      "subtitle": "Vị trí phổ biến nhất cho người mới vào nghề BA.",
+      "role": "Làm rõ nhu cầu kinh doanh, chuyển nhu cầu thành yêu cầu phần mềm và hỗ trợ đội kỹ thuật xây đúng giải pháp.",
+      "responsibilities": [
+        "Đảm bảo yêu cầu nghiệp vụ được mô tả rõ ràng, đầy đủ và dễ hiểu.",
+        "Phối hợp với người dùng, khách hàng, lập trình viên, kiểm thử và sản phẩm.",
+        "Theo dõi thay đổi yêu cầu và hỗ trợ nghiệm thu sản phẩm."
+      ],
+      "tasks": [
+        "Phỏng vấn người dùng hoặc khách hàng.",
+        "Ghi nhận và phân tích yêu cầu nghiệp vụ.",
+        "Viết tài liệu mô tả chức năng, quy trình và quy tắc nghiệp vụ.",
+        "Hỗ trợ kiểm thử nghiệm thu và giải thích yêu cầu cho đội kỹ thuật."
+      ],
+      "skills": [
+        "Giao tiếp",
+        "Phân tích quy trình",
+        "Viết tài liệu",
+        "Tư duy hệ thống"
+      ],
+      "degree": [
+        "Đại học công nghệ thông tin, hệ thống thông tin, quản trị kinh doanh, tài chính, thương mại điện tử hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có tư duy phân tích tốt, hiểu quy trình doanh nghiệp và học thêm nền tảng phần mềm."
+      ],
+      "day": [
+        "Sáng rà soát yêu cầu, phản hồi từ người dùng và việc cần làm với đội kỹ thuật.",
+        "Trong ngày họp làm rõ yêu cầu, viết tài liệu, cập nhật luồng xử lý và trao đổi với lập trình viên hoặc kiểm thử.",
+        "Cuối ngày kiểm tra tài liệu, cập nhật trạng thái yêu cầu và chuẩn bị câu hỏi cho các bên liên quan."
+      ],
+      "next": "Muốn phát triển cần học phân tích hệ thống, cơ sở dữ liệu, giao diện lập trình ứng dụng, kiểm thử nghiệm thu và quản lý yêu cầu."
+    },
+    {
+      "key": "chuyen-vien-phan-tich-he-thong",
+      "title": "Chuyên viên phân tích hệ thống",
+      "short": "Phân tích cách hệ thống vận hành, dữ liệu, tích hợp, luồng xử lý và yêu cầu kỹ thuật ở mức sâu hơn BA nghiệp vụ.",
+      "subtitle": "Phù hợp người có nền tảng công nghệ tốt và muốn đứng giữa nghiệp vụ với kiến trúc hệ thống.",
+      "role": "Chuyển yêu cầu nghiệp vụ thành mô hình hệ thống, luồng dữ liệu, quy tắc xử lý và đặc tả kỹ thuật đủ rõ cho đội phát triển.",
+      "responsibilities": [
+        "Đảm bảo yêu cầu nghiệp vụ được chuyển hóa đúng thành thiết kế hệ thống.",
+        "Phân tích dữ liệu, tích hợp, luồng xử lý và ảnh hưởng lên hệ thống hiện có.",
+        "Phối hợp chặt với kiến trúc sư phần mềm, lập trình viên, kiểm thử và vận hành."
+      ],
+      "tasks": [
+        "Phân tích luồng dữ liệu và xử lý hệ thống.",
+        "Mô tả giao diện lập trình ứng dụng, dữ liệu đầu vào và đầu ra.",
+        "Rà soát tác động thay đổi lên hệ thống liên quan.",
+        "Hỗ trợ kiểm thử tích hợp, kiểm thử hệ thống và nghiệm thu kỹ thuật."
+      ],
+      "skills": [
+        "Phân tích hệ thống",
+        "Cơ sở dữ liệu",
+        "Giao diện lập trình ứng dụng",
+        "Mô hình hóa dữ liệu"
+      ],
+      "degree": [
+        "Đại học công nghệ thông tin, hệ thống thông tin, khoa học máy tính, kỹ thuật phần mềm hoặc ngành gần.",
+        "Ưu tiên người từng làm lập trình, kiểm thử kỹ thuật hoặc có nền tảng hệ thống thông tin."
+      ],
+      "day": [
+        "Sáng kiểm tra yêu cầu kỹ thuật, luồng dữ liệu và các điểm cần làm rõ với đội phát triển.",
+        "Trong ngày phân tích hệ thống, viết đặc tả, rà soát dữ liệu và trao đổi với kỹ thuật.",
+        "Cuối ngày cập nhật sơ đồ, tài liệu đặc tả và danh sách rủi ro kỹ thuật."
+      ],
+      "next": "Có thể phát triển lên Business Analyst cấp cao, kiến trúc sư giải pháp, quản lý phân tích nghiệp vụ hoặc Product Manager thiên kỹ thuật."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Thu thập và phân tích yêu cầu",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp và quản lý bên liên quan",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Viết tài liệu nghiệp vụ",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Mô hình hóa quy trình",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu hệ thống phần mềm",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ làm việc",
+      "items": [
+        {
+          "text": "Jira",
+          "url": ""
+        },
+        {
+          "text": "Confluence",
+          "url": ""
+        },
+        {
+          "text": "Microsoft Visio",
+          "url": ""
+        },
+        {
+          "text": "Draw.io",
+          "url": ""
+        },
+        {
+          "text": "Figma",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Kiến thức và chứng chỉ",
+      "items": [
+        {
+          "text": "IIBA",
+          "url": ""
+        },
+        {
+          "text": "CBAP",
+          "url": ""
+        },
+        {
+          "text": "Scrum",
+          "url": ""
+        },
+        {
+          "text": "Agile",
+          "url": ""
+        },
+        {
+          "text": "UML",
+          "url": ""
+        },
+        {
+          "text": "BPMN",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "SQL",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh nghiệp vụ – công nghệ",
+          "url": ""
+        },
+        {
+          "text": "Tư duy sản phẩm",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu cơ bản",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tóm tắt yêu cầu và biên bản họp",
+      "Cao",
+      "AI có thể hỗ trợ ghi chú, tóm tắt cuộc họp, phân loại yêu cầu và tạo bản nháp tài liệu nhanh hơn."
+    ],
+    [
+      "Viết tài liệu yêu cầu mẫu",
+      "Trung bình – cao",
+      "AI có thể tạo khung tài liệu, mô tả chức năng, câu chuyện người dùng và tiêu chí nghiệm thu, nhưng vẫn cần BA kiểm tra bối cảnh."
+    ],
+    [
+      "Vẽ luồng và phân tích quy trình cơ bản",
+      "Trung bình",
+      "AI có thể hỗ trợ gợi ý quy trình, phát hiện thiếu sót và mô tả luồng xử lý, nhưng dữ liệu thực tế cần người xác minh."
+    ],
+    [
+      "Quản lý bên liên quan và làm rõ nhu cầu thật",
+      "Thấp",
+      "Việc hiểu động cơ, mâu thuẫn lợi ích, ưu tiên kinh doanh và kỳ vọng của con người vẫn cần kỹ năng giao tiếp và phán đoán của BA."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng AI để tăng tốc ghi chú, tóm tắt, tạo bản nháp tài liệu và kiểm tra thiếu sót, nhưng không phụ thuộc hoàn toàn vào AI.",
+      "Nâng cấp từ ghi nhận yêu cầu sang phân tích nguyên nhân, phân tích hệ thống, dữ liệu và tác động kinh doanh.",
+      "Hiểu công nghệ phần mềm đủ sâu để không bị giới hạn trong vai trò thư ký dự án.",
+      "Phát triển kỹ năng giao tiếp, thương lượng, quản lý xung đột và quản lý bên liên quan.",
+      "Học thêm SQL, phân tích dữ liệu, tư duy sản phẩm và tiếng Anh để mở rộng cơ hội trong dự án quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "BA chỉ ghi chép yêu cầu sẽ giảm lợi thế",
+      "AI có thể hỗ trợ mạnh việc ghi chú, tóm tắt, tạo tài liệu mẫu và chuyển đổi định dạng thông tin."
+    ],
+    [
+      "BA hiểu hệ thống và dữ liệu sẽ tăng giá trị",
+      "Doanh nghiệp cần người có khả năng kết nối nghiệp vụ, sản phẩm, dữ liệu và công nghệ để ra quyết định đúng."
+    ],
+    [
+      "Vai trò BA sẽ gần hơn với sản phẩm và chuyển đổi số",
+      "Business Analyst trong tương lai cần hiểu không chỉ yêu cầu phần mềm mà còn quy trình vận hành, trải nghiệm người dùng và hiệu quả kinh doanh."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Product Manager (Quản lý sản phẩm)",
+      "url": "/nghe-nghiep/product-manager",
+      "desc": "Phù hợp người muốn mở rộng từ phân tích yêu cầu sang chiến lược sản phẩm, ưu tiên tính năng, người dùng và kết quả kinh doanh."
+    },
+    {
+      "title": "Data Analyst (Phân tích dữ liệu)",
+      "url": "/nghe-nghiep/data-analyst",
+      "desc": "Phù hợp người thích dữ liệu, báo cáo, đo lường hiệu quả và phân tích hành vi hoặc quy trình bằng số liệu."
+    },
+    {
+      "title": "Lập trình phần mềm",
+      "url": "/nghe-nghiep/lap-trinh-phan-mem",
+      "desc": "Phù hợp người muốn đi sâu vào kỹ thuật, xây dựng hệ thống và chuyển từ phân tích yêu cầu sang trực tiếp phát triển phần mềm."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Nhiều công ty công nghệ, ngân hàng, tài chính, thương mại điện tử, bán lẻ, logistics và doanh nghiệp chuyển đổi số cần BA."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung ngân hàng, viễn thông, tập đoàn công nghệ, công ty phần mềm, dự án nhà nước và doanh nghiệp lớn."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có nhiều công ty phần mềm, dịch vụ thuê ngoài, dự án quốc tế và cơ hội làm việc từ xa."
+    ],
+    [
+      "Cần Thơ",
+      "Trung bình – cao",
+      "Nhu cầu tăng từ chuyển đổi số doanh nghiệp, giáo dục, thương mại, tài chính và dịch vụ địa phương."
+    ],
+    [
+      "Làm việc từ xa",
+      "Cao",
+      "BA có thể làm việc từ xa trong nhiều dự án phần mềm, nhưng vẫn cần kỹ năng giao tiếp, tài liệu rõ ràng và phối hợp tốt qua công cụ số."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực thường đến từ yêu cầu mơ hồ, thay đổi liên tục, nhiều bên liên quan và deadline dự án.",
+        "BA dễ bị kẹt giữa khách hàng, sản phẩm, kỹ thuật và kiểm thử nếu yêu cầu không rõ.",
+        "Sai sót trong phân tích có thể khiến đội kỹ thuật làm sai, tốn chi phí sửa lại và ảnh hưởng tiến độ."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "BA thường có lịch làm việc ổn định hơn một số vai trò kỹ thuật vận hành, nhưng giai đoạn chốt yêu cầu hoặc nghiệm thu có thể bận.",
+        "Dự án quốc tế có thể phải họp lệch múi giờ.",
+        "Khi lên quản lý, thời gian họp và xử lý xung đột tăng lên, nhưng quyền chủ động cũng cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi họp và làm tài liệu nhiều dễ gây mỏi mắt, đau lưng và căng thẳng tinh thần.",
+        "Giao tiếp với nhiều bên có thể gây áp lực cảm xúc nếu kỳ vọng mâu thuẫn.",
+        "Cần rèn kỹ năng quản lý lịch họp, ghi chú rõ ràng và giữ ranh giới công việc."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "BA không phải chỉ là người ghi biên bản họp hoặc viết tài liệu.",
+        "BA giỏi là người làm rõ vấn đề thật, giảm hiểu sai và giúp đội kỹ thuật xây đúng thứ cần xây.",
+        "Người không hiểu hệ thống, dữ liệu hoặc sản phẩm sẽ khó đi xa trong nghề này."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ ghi lại yêu cầu mà không hỏi nguyên nhân và mục tiêu thật.",
+    "Viết tài liệu dài nhưng thiếu rõ ràng, thiếu ví dụ và thiếu tiêu chí nghiệm thu.",
+    "Không hiểu kỹ thuật cơ bản nên khó trao đổi với lập trình viên.",
+    "Không kiểm soát thay đổi yêu cầu khiến phạm vi dự án bị trôi.",
+    "Không rèn tiếng Anh, tư duy dữ liệu và hiểu biết sản phẩm."
+  ],
+  "faq": [
+    [
+      "Business Analyst có cần biết lập trình không?",
+      "Không bắt buộc phải lập trình giỏi, nhưng nên hiểu nền tảng phần mềm, cơ sở dữ liệu, giao diện lập trình ứng dụng, kiểm thử và quy trình phát triển để trao đổi hiệu quả với đội kỹ thuật."
+    ],
+    [
+      "Người trái ngành có làm Business Analyst được không?",
+      "Có thể. Người trái ngành có lợi thế nếu hiểu nghiệp vụ như tài chính, ngân hàng, bán lẻ, logistics, bảo hiểm hoặc vận hành. Tuy nhiên cần học thêm phân tích yêu cầu, tài liệu phần mềm, quy trình phát triển và tư duy hệ thống."
+    ],
+    [
+      "Business Analyst khác Product Manager như thế nào?",
+      "Business Analyst tập trung làm rõ yêu cầu, quy trình, hệ thống và hỗ trợ đội kỹ thuật xây đúng giải pháp. Product Manager tập trung nhiều hơn vào chiến lược sản phẩm, ưu tiên tính năng, thị trường, người dùng và kết quả kinh doanh."
+    ],
+    [
+      "AI có thay thế Business Analyst không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các việc như ghi chú, tóm tắt, tạo tài liệu mẫu và phân loại yêu cầu. Nhưng việc hiểu nhu cầu thật, xử lý xung đột, quản lý bên liên quan và ra quyết định nghiệp vụ vẫn cần con người."
+    ],
+    [
+      "Mất bao lâu để lên Business Analyst cấp cao?",
+      "Thông thường cần khoảng 3–5 năm nếu làm nhiều dự án thực tế, hiểu sâu nghiệp vụ, biết phân tích hệ thống, quản lý yêu cầu, giao tiếp tốt và hỗ trợ được người khác."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Công nghệ – Đại học Quốc gia Hà Nội",
+      "strength": "Mạnh về công nghệ thông tin, hệ thống thông tin, khoa học máy tính và nền tảng kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng tốt về kỹ thuật phần mềm, hệ thống thông tin, dữ liệu và tư duy kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Phù hợp người muốn kết hợp quản trị kinh doanh, hệ thống thông tin, phân tích nghiệp vụ và chuyển đổi số.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về kinh doanh, công nghệ kinh doanh, thương mại điện tử, dữ liệu và hệ thống thông tin quản lý.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn học theo hướng thực hành phần mềm, tiếng Anh, quy trình dự án và làm việc với doanh nghiệp.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Business Analyst là nghề có vai trò quan trọng trong công nghệ, chuyển đổi số và phát triển sản phẩm. Nghề này phù hợp với người giao tiếp tốt, tư duy phân tích mạnh, hiểu nghiệp vụ và có khả năng kết nối kinh doanh với kỹ thuật. Để đi xa, Business Analyst cần vượt khỏi việc ghi nhận yêu cầu, nâng cấp lên phân tích hệ thống, dữ liệu, sản phẩm, quản lý thay đổi, tiếng Anh và năng lực lãnh đạo nghiệp vụ."
+}

@@ -1,0 +1,698 @@
+{
+  "context": {
+    "field": "Khoa học – Nghiên cứu – Công nghệ sinh học",
+    "fieldUrl": "/linh-vuc/khoa-hoc-nghien-cuu-cong-nghe-sinh-hoc",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Công nghệ sinh học",
+  "lead": "Công nghệ sinh học là nghề phù hợp với người yêu khoa học sự sống, thích thí nghiệm, nghiên cứu, phân tích mẫu và ứng dụng tri thức sinh học vào y dược, nông nghiệp, thực phẩm, môi trường và công nghiệp. Đây là lĩnh vực được Việt Nam xác định là hướng phát triển quan trọng trong kinh tế tri thức, nhưng người học cần hiểu rằng lộ trình nghề thường đòi hỏi nền tảng chuyên môn sâu, kiên nhẫn trong phòng thí nghiệm, khả năng đọc tài liệu khoa học và tư duy nghiên cứu – phát triển. Để đi xa, người làm công nghệ sinh học cần vượt khỏi thao tác kỹ thuật đơn thuần, phát triển năng lực thiết kế thí nghiệm, phân tích dữ liệu, kiểm soát chất lượng, thương mại hóa kết quả nghiên cứu và quản lý nhóm chuyên môn.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực cạnh tranh"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích khoa học sự sống",
+        "ci-good"
+      ],
+      [
+        "Kiên nhẫn với thí nghiệm",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận và chính xác",
+        "ci-good"
+      ],
+      [
+        "Cần học chuyên sâu lâu dài",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người thiếu kiên trì",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy khoa học",
+        "Rất cao"
+      ],
+      [
+        "Logic số liệu",
+        "Cao"
+      ],
+      [
+        "Giao tiếp học thuật",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Kiên nhẫn với quy trình thí nghiệm, mẫu thử, sai số và kết quả lặp lại.",
+      "Cẩn thận trong ghi chép, bảo quản mẫu, vận hành thiết bị và kiểm soát nhiễm chéo.",
+      "Có khả năng đọc tài liệu khoa học, hiểu sinh học phân tử, vi sinh, hóa sinh và tế bào học.",
+      "Biết kết nối nghiên cứu với ứng dụng thực tế trong y dược, nông nghiệp, thực phẩm, môi trường hoặc sản xuất sinh học."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Công nghệ sinh học"
+    ],
+    [
+      "Tên quốc tế",
+      "Biotechnology"
+    ],
+    [
+      "Lĩnh vực",
+      "Khoa học – nghiên cứu – công nghệ sinh học"
+    ],
+    [
+      "Nhóm tính chất",
+      "Phòng thí nghiệm, nghiên cứu, phân tích mẫu, ứng dụng công nghệ"
+    ],
+    [
+      "Thời gian ổn định",
+      "4–6 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Phòng thí nghiệm, viện nghiên cứu, trường đại học, doanh nghiệp dược, thực phẩm, nông nghiệp, môi trường"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật khoa học/công nghệ",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Viện nghiên cứu, trường đại học, bệnh viện, doanh nghiệp dược – thực phẩm – nông nghiệp, phòng kiểm nghiệm, cơ quan quản lý, nhóm nghiên cứu quốc tế"
+    ]
+  ],
+  "path": [
+    {
+      "key": "biotech-engineer",
+      "title": "Kỹ sư công nghệ sinh học",
+      "income": "9–16 triệu/tháng",
+      "desc": "Cấp khởi đầu trong ngành công nghệ sinh học, thường tham gia thao tác thí nghiệm, chuẩn bị mẫu, nuôi cấy, kiểm nghiệm, vận hành thiết bị và hỗ trợ nghiên cứu hoặc sản xuất.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên thao tác phòng thí nghiệm chuẩn, hiểu nguyên lý thí nghiệm, ghi chép dữ liệu đầy đủ và học cách đọc tài liệu khoa học thay vì chỉ làm theo quy trình có sẵn.",
+      "tasks": [
+        "Chuẩn bị mẫu, hóa chất, môi trường nuôi cấy và dụng cụ thí nghiệm",
+        "Thực hiện các quy trình cơ bản như nuôi cấy vi sinh, tách chiết, điện di, kiểm nghiệm hoặc phân tích mẫu",
+        "Ghi chép kết quả thí nghiệm và hỗ trợ xử lý dữ liệu ban đầu",
+        "Tuân thủ an toàn sinh học, vệ sinh phòng thí nghiệm và quy trình kiểm soát chất lượng"
+      ],
+      "skills": [
+        "Kỹ thuật phòng thí nghiệm cơ bản",
+        "Vi sinh, hóa sinh và sinh học phân tử nền tảng",
+        "Ghi chép dữ liệu thí nghiệm",
+        "An toàn sinh học"
+      ],
+      "next": [
+        "Nắm chắc quy trình thao tác chuẩn trong phòng thí nghiệm",
+        "Hiểu nguyên lý các kỹ thuật thường dùng như PCR, điện di, nuôi cấy tế bào hoặc kiểm nghiệm vi sinh",
+        "Biết đọc tài liệu chuyên ngành và ghi chép thí nghiệm có hệ thống",
+        "Rèn tính chính xác, sạch sẽ, kiên nhẫn và khả năng kiểm soát sai số"
+      ],
+      "fdi": {
+        "salary": "13–25 triệu/tháng",
+        "english": "Cần đọc hiểu quy trình, tài liệu kỹ thuật, nhãn hóa chất, tiêu chuẩn kiểm nghiệm và email chuyên môn bằng tiếng Anh.",
+        "skills": "Thao tác phòng thí nghiệm chuẩn, hiểu an toàn sinh học, biết sử dụng thiết bị phân tích và phần mềm xử lý số liệu cơ bản.",
+        "discipline": "Yêu cầu cao về tuân thủ quy trình, truy xuất dữ liệu, bảo mật mẫu, an toàn và kiểm soát chất lượng."
+      }
+    },
+    {
+      "key": "senior-biotech-engineer",
+      "title": "Kỹ sư cấp cao",
+      "income": "16–30 triệu/tháng",
+      "desc": "Vị trí có kinh nghiệm, có thể phụ trách một nhóm thí nghiệm, tối ưu quy trình, xử lý kết quả phức tạp hơn và hỗ trợ đào tạo nhân sự mới.",
+      "insight": "Đây là bước chuyển từ thao tác kỹ thuật sang làm chủ quy trình. Người làm tốt cần hiểu vì sao thí nghiệm thất bại, biết tối ưu điều kiện, kiểm soát chất lượng và giải thích kết quả.",
+      "tasks": [
+        "Thiết lập và tối ưu quy trình thí nghiệm hoặc quy trình sản xuất sinh học",
+        "Phân tích kết quả, phát hiện sai số và đề xuất điều chỉnh",
+        "Hướng dẫn kỹ thuật viên hoặc nhân sự mới",
+        "Phối hợp với nhóm nghiên cứu, sản xuất, kiểm nghiệm hoặc đảm bảo chất lượng"
+      ],
+      "skills": [
+        "Thiết kế và tối ưu thí nghiệm",
+        "Phân tích dữ liệu sinh học",
+        "Kiểm soát chất lượng",
+        "Đào tạo kỹ thuật"
+      ],
+      "next": [
+        "Làm chủ ít nhất một mảng chuyên sâu như sinh học phân tử, vi sinh, tế bào, enzyme, lên men, kiểm nghiệm hoặc công nghệ sinh học nông nghiệp",
+        "Biết đánh giá độ tin cậy của kết quả thí nghiệm",
+        "Có khả năng viết báo cáo kỹ thuật rõ ràng",
+        "Bắt đầu rèn kỹ năng quản lý nhóm nhỏ và lập kế hoạch nghiên cứu"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu khoa học, tiêu chuẩn kỹ thuật và trao đổi chuyên môn bằng tiếng Anh ở mức khá.",
+        "skills": "Thiết kế thí nghiệm, phân tích số liệu, kiểm soát chất lượng, vận hành thiết bị chuyên sâu và tuân thủ tiêu chuẩn phòng thí nghiệm.",
+        "discipline": "Yêu cầu rõ ràng về dữ liệu, báo cáo, bảo mật, an toàn sinh học và trách nhiệm với kết quả."
+      }
+    },
+    {
+      "key": "biotech-team-leader",
+      "title": "Trưởng nhóm công nghệ sinh học",
+      "income": "25–45 triệu/tháng",
+      "desc": "Quản lý nhóm chuyên môn, phân công thí nghiệm, kiểm soát tiến độ nghiên cứu, chất lượng dữ liệu và phối hợp với các bộ phận liên quan.",
+      "insight": "Trưởng nhóm cần chuyển từ giỏi chuyên môn cá nhân sang dẫn dắt người khác. Thành công phụ thuộc vào khả năng thiết kế kế hoạch, kiểm soát rủi ro thí nghiệm, bảo vệ kết quả và phối hợp đa bộ phận.",
+      "tasks": [
+        "Lập kế hoạch nghiên cứu, kiểm nghiệm hoặc phát triển quy trình",
+        "Phân công công việc cho kỹ sư, chuyên viên và kỹ thuật viên",
+        "Rà soát dữ liệu, báo cáo, sai số và tiến độ",
+        "Làm việc với sản xuất, đảm bảo chất lượng, pháp lý, kinh doanh hoặc đối tác nghiên cứu"
+      ],
+      "skills": [
+        "Quản lý nhóm nghiên cứu",
+        "Thiết kế kế hoạch thí nghiệm",
+        "Đánh giá dữ liệu khoa học",
+        "Giao tiếp chuyên môn"
+      ],
+      "next": [
+        "Có năng lực quản lý nhiều thí nghiệm hoặc dự án nhỏ cùng lúc",
+        "Hiểu quy trình chuyển giao từ nghiên cứu sang ứng dụng hoặc sản xuất thử",
+        "Biết lập ngân sách vật tư, hóa chất, thiết bị và nhân lực",
+        "Rèn kỹ năng trình bày kết quả với lãnh đạo, đối tác hoặc hội đồng chuyên môn"
+      ],
+      "fdi": {
+        "salary": "40–70 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp kỹ thuật, viết báo cáo, đọc tài liệu chuyên sâu và làm việc với chuyên gia nước ngoài.",
+        "skills": "Quản lý dự án nghiên cứu, kiểm soát chất lượng dữ liệu, chuyển giao quy trình, an toàn sinh học và quản lý thiết bị.",
+        "discipline": "Áp lực cao về tiến độ nghiên cứu, độ tin cậy dữ liệu, chi phí thí nghiệm và tiêu chuẩn vận hành."
+      }
+    },
+    {
+      "key": "biotech-manager",
+      "title": "Trưởng phòng công nghệ sinh học",
+      "income": "40–80 triệu/tháng",
+      "desc": "Vị trí quản lý cấp phòng, chịu trách nhiệm về chiến lược chuyên môn, nhân sự, ngân sách, dự án nghiên cứu, quy trình ứng dụng và kết quả đầu ra của bộ phận công nghệ sinh học.",
+      "insight": "Ở cấp trưởng phòng, năng lực phòng thí nghiệm chỉ là nền tảng. Người làm tốt cần hiểu quản trị nghiên cứu, thương mại hóa, tiêu chuẩn chất lượng, pháp lý sản phẩm và hiệu quả đầu tư.",
+      "tasks": [
+        "Xây dựng định hướng nghiên cứu, phát triển sản phẩm hoặc cải tiến quy trình",
+        "Quản lý nhân sự, ngân sách, thiết bị, vật tư và tiến độ dự án",
+        "Làm việc với ban lãnh đạo, đối tác, cơ quan kiểm định hoặc khách hàng kỹ thuật",
+        "Đánh giá khả năng ứng dụng, rủi ro pháp lý và hiệu quả thương mại của kết quả nghiên cứu"
+      ],
+      "skills": [
+        "Quản trị nghiên cứu",
+        "Quản lý ngân sách phòng thí nghiệm",
+        "Phát triển sản phẩm sinh học",
+        "Lãnh đạo phòng ban"
+      ],
+      "next": [
+        "Nắm vững chiến lược công nghệ sinh học trong lĩnh vực doanh nghiệp đang theo đuổi",
+        "Có khả năng quản lý danh mục dự án nghiên cứu và phát triển",
+        "Hiểu tiêu chuẩn, pháp lý, sở hữu trí tuệ và thương mại hóa sản phẩm",
+        "Phát triển tư duy điều hành cấp cao và quản trị đổi mới sáng tạo"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, viện nghiên cứu, chuyên gia quốc tế, nhà cung cấp thiết bị và đối tác kiểm định.",
+        "skills": "Quản trị nghiên cứu – phát triển, tiêu chuẩn chất lượng, quản lý dự án, quản lý nhân sự chuyên môn và thương mại hóa công nghệ.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm về ngân sách, dữ liệu, chất lượng, an toàn và kết quả đổi mới của bộ phận."
+      }
+    },
+    {
+      "key": "biotech-director",
+      "title": "Giám đốc công nghệ sinh học",
+      "income": "80–200+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong lĩnh vực công nghệ sinh học, chịu trách nhiệm chiến lược công nghệ, danh mục nghiên cứu, phát triển sản phẩm, hợp tác khoa học, đầu tư thiết bị, nhân sự cấp cao và năng lực cạnh tranh dài hạn của tổ chức.",
+      "insight": "Ở cấp giám đốc, chuyên môn sâu vẫn quan trọng nhưng chưa đủ. Trọng tâm là chọn đúng hướng công nghệ, biến nghiên cứu thành giá trị ứng dụng, xây dựng đội ngũ, quản trị rủi ro và kết nối với thị trường.",
+      "tasks": [
+        "Xây dựng chiến lược công nghệ sinh học cho tổ chức",
+        "Quản lý danh mục dự án nghiên cứu, ứng dụng và phát triển sản phẩm",
+        "Làm việc với ban lãnh đạo, nhà đầu tư, viện nghiên cứu, trường đại học và đối tác quốc tế",
+        "Ra quyết định về đầu tư công nghệ, sở hữu trí tuệ, thương mại hóa và mở rộng năng lực sản xuất hoặc dịch vụ"
+      ],
+      "skills": [
+        "Chiến lược công nghệ",
+        "Quản trị đổi mới sáng tạo",
+        "Lãnh đạo cấp cao",
+        "Thương mại hóa kết quả nghiên cứu"
+      ],
+      "next": [
+        "Mở rộng sang điều hành doanh nghiệp khoa học – công nghệ",
+        "Tham gia hội đồng khoa học, hội đồng cố vấn hoặc quỹ đầu tư công nghệ",
+        "Xây dựng trung tâm nghiên cứu, phòng thí nghiệm hoặc doanh nghiệp công nghệ sinh học",
+        "Phát triển năng lực quản trị hệ sinh thái nghiên cứu, sản xuất và thị trường"
+      ],
+      "fdi": {
+        "salary": "150–300+ triệu/tháng tùy quy mô tổ chức",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức đàm phán, chiến lược, hợp tác nghiên cứu, gọi vốn, chuyển giao công nghệ và làm việc với tập đoàn quốc tế.",
+        "skills": "Chiến lược công nghệ sinh học, quản trị danh mục nghiên cứu, sở hữu trí tuệ, phát triển sản phẩm, quản trị rủi ro và lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch dữ liệu, hiệu quả đầu tư, năng lực đổi mới và trách nhiệm với định hướng công nghệ dài hạn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-cong-nghe-sinh-hoc",
+      "title": "Kỹ sư công nghệ sinh học",
+      "short": "Thực hiện thí nghiệm, vận hành quy trình sinh học và hỗ trợ nghiên cứu hoặc sản xuất.",
+      "subtitle": "Vị trí nền tảng cho người học công nghệ sinh học mới ra trường.",
+      "role": "Ứng dụng kiến thức sinh học, hóa sinh, vi sinh, sinh học phân tử hoặc tế bào vào thí nghiệm, kiểm nghiệm, sản xuất thử hoặc phát triển quy trình.",
+      "responsibilities": [
+        "Đảm bảo quy trình thí nghiệm hoặc sản xuất sinh học được thực hiện đúng.",
+        "Ghi chép dữ liệu đầy đủ, sạch và có khả năng truy xuất.",
+        "Tuân thủ an toàn sinh học, vệ sinh phòng thí nghiệm và quy định bảo quản mẫu."
+      ],
+      "tasks": [
+        "Chuẩn bị mẫu, hóa chất, môi trường nuôi cấy và dụng cụ.",
+        "Thực hiện thao tác thí nghiệm theo quy trình.",
+        "Vận hành thiết bị cơ bản trong phòng thí nghiệm.",
+        "Ghi nhận kết quả, xử lý dữ liệu ban đầu và báo cáo cho người phụ trách."
+      ],
+      "skills": [
+        "Thao tác phòng thí nghiệm",
+        "Vi sinh và sinh học phân tử cơ bản",
+        "Ghi chép dữ liệu",
+        "An toàn sinh học"
+      ],
+      "degree": [
+        "Đại học công nghệ sinh học, sinh học, sinh học ứng dụng, hóa sinh, công nghệ thực phẩm, nông học hoặc ngành gần.",
+        "Vị trí nghiên cứu chuyên sâu thường ưu tiên ứng viên có kinh nghiệm phòng thí nghiệm, khóa luận nghiên cứu hoặc học tiếp sau đại học."
+      ],
+      "day": [
+        "Sáng kiểm tra kế hoạch thí nghiệm, mẫu, hóa chất, thiết bị và điều kiện phòng.",
+        "Trong ngày thực hiện thí nghiệm, theo dõi phản ứng, nuôi cấy hoặc kiểm nghiệm.",
+        "Cuối ngày ghi chép kết quả, vệ sinh khu vực làm việc và cập nhật dữ liệu."
+      ],
+      "next": "Muốn lên kỹ sư cấp cao cần làm chủ quy trình, hiểu nguyên lý thí nghiệm, biết phân tích sai số và có khả năng hướng dẫn người mới."
+    },
+    {
+      "key": "chuyen-vien-cong-nghe-sinh-hoc",
+      "title": "Chuyên viên công nghệ sinh học",
+      "short": "Ứng dụng công nghệ sinh học vào kiểm nghiệm, sản xuất, phát triển sản phẩm hoặc hỗ trợ kỹ thuật.",
+      "subtitle": "Phù hợp với doanh nghiệp dược, thực phẩm, nông nghiệp, môi trường và phòng kiểm nghiệm.",
+      "role": "Thực hiện và cải tiến các quy trình sinh học phục vụ kiểm nghiệm, sản xuất, phát triển sản phẩm hoặc hỗ trợ kỹ thuật cho khách hàng nội bộ và bên ngoài.",
+      "responsibilities": [
+        "Đảm bảo kết quả kiểm nghiệm hoặc thử nghiệm có độ tin cậy.",
+        "Hỗ trợ cải tiến quy trình sản xuất hoặc phát triển sản phẩm sinh học.",
+        "Phối hợp với đảm bảo chất lượng, sản xuất, kinh doanh kỹ thuật hoặc nghiên cứu."
+      ],
+      "tasks": [
+        "Thực hiện kiểm nghiệm vi sinh, hóa sinh, sinh học phân tử hoặc chất lượng sản phẩm.",
+        "Theo dõi độ ổn định của quy trình hoặc sản phẩm.",
+        "Phân tích kết quả và đề xuất điều chỉnh kỹ thuật.",
+        "Viết báo cáo kỹ thuật, quy trình thao tác hoặc tài liệu hướng dẫn."
+      ],
+      "skills": [
+        "Kiểm nghiệm sinh học",
+        "Phân tích kết quả",
+        "Viết báo cáo kỹ thuật",
+        "Kiểm soát chất lượng"
+      ],
+      "degree": [
+        "Đại học công nghệ sinh học, sinh học, hóa sinh, công nghệ thực phẩm, dược, nông nghiệp công nghệ cao hoặc môi trường.",
+        "Ưu tiên người có kinh nghiệm kiểm nghiệm, sản xuất sinh học, quản lý chất lượng hoặc hỗ trợ kỹ thuật."
+      ],
+      "day": [
+        "Sáng rà soát mẫu, tiêu chuẩn kiểm nghiệm, thiết bị và tài liệu liên quan.",
+        "Trong ngày thực hiện phân tích, kiểm tra kết quả, trao đổi với các bộ phận liên quan.",
+        "Cuối ngày hoàn thiện báo cáo, cập nhật hồ sơ và lưu mẫu hoặc dữ liệu."
+      ],
+      "next": "Có thể phát triển lên kỹ sư cấp cao, trưởng nhóm công nghệ sinh học, chuyên viên nghiên cứu phát triển hoặc quản lý chất lượng."
+    },
+    {
+      "key": "chuyen-vien-nghien-cuu-sinh-hoc",
+      "title": "Chuyên viên nghiên cứu sinh học",
+      "short": "Thiết kế thí nghiệm, phân tích dữ liệu và tham gia nghiên cứu trong sinh học phân tử, vi sinh, tế bào, y sinh, nông nghiệp hoặc môi trường.",
+      "subtitle": "Phù hợp người thích nghiên cứu chuyên sâu và có định hướng học thuật hoặc phát triển công nghệ.",
+      "role": "Tham gia xây dựng giả thuyết nghiên cứu, thiết kế thí nghiệm, phân tích kết quả và đề xuất hướng ứng dụng hoặc công bố khoa học.",
+      "responsibilities": [
+        "Đảm bảo thí nghiệm được thiết kế có cơ sở khoa học và kiểm soát sai số.",
+        "Phân tích dữ liệu trung thực, có khả năng kiểm chứng và lặp lại.",
+        "Đóng góp vào báo cáo nghiên cứu, hồ sơ đề tài, bài báo hoặc chuyển giao công nghệ."
+      ],
+      "tasks": [
+        "Tìm đọc tài liệu khoa học và tổng hợp nền tảng nghiên cứu.",
+        "Thiết kế thí nghiệm, lựa chọn phương pháp và điều kiện thử nghiệm.",
+        "Thực hiện hoặc phối hợp thực hiện thí nghiệm.",
+        "Phân tích dữ liệu, viết báo cáo và trình bày kết quả."
+      ],
+      "skills": [
+        "Đọc tài liệu khoa học",
+        "Thiết kế thí nghiệm",
+        "Phân tích dữ liệu sinh học",
+        "Viết báo cáo nghiên cứu"
+      ],
+      "degree": [
+        "Đại học công nghệ sinh học, sinh học, y sinh, hóa sinh hoặc ngành gần.",
+        "Vị trí nghiên cứu chuyên sâu thường ưu tiên thạc sĩ, tiến sĩ hoặc ứng viên có kinh nghiệm đề tài, công bố, phòng thí nghiệm chuyên ngành."
+      ],
+      "day": [
+        "Sáng đọc tài liệu, chuẩn bị kế hoạch thí nghiệm hoặc rà soát dữ liệu cũ.",
+        "Trong ngày thực hiện thí nghiệm, họp nhóm nghiên cứu hoặc xử lý dữ liệu.",
+        "Cuối ngày ghi nhật ký nghiên cứu, cập nhật kết quả và lập kế hoạch bước tiếp theo."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm nghiên cứu, trưởng nhóm công nghệ sinh học, quản lý nghiên cứu phát triển hoặc học tiếp sau đại học."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Kỹ thuật phòng thí nghiệm",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Sinh học phân tử và vi sinh",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế thí nghiệm",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu sinh học",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Đọc tài liệu khoa học tiếng Anh",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Thiết bị và kỹ thuật",
+      "items": [
+        {
+          "text": "PCR – kỹ thuật khuếch đại ADN",
+          "url": ""
+        },
+        {
+          "text": "ELISA – xét nghiệm miễn dịch gắn enzyme",
+          "url": ""
+        },
+        {
+          "text": "Điện di gel",
+          "url": ""
+        },
+        {
+          "text": "Kính hiển vi",
+          "url": ""
+        },
+        {
+          "text": "Tủ an toàn sinh học",
+          "url": ""
+        },
+        {
+          "text": "Máy ly tâm",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Phần mềm và dữ liệu",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "R",
+          "url": ""
+        },
+        {
+          "text": "Python",
+          "url": ""
+        },
+        {
+          "text": "GraphPad Prism",
+          "url": ""
+        },
+        {
+          "text": "BLAST",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý dữ liệu phòng thí nghiệm",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "An toàn sinh học phòng thí nghiệm",
+          "url": ""
+        },
+        {
+          "text": "Thực hành tốt phòng kiểm nghiệm",
+          "url": ""
+        },
+        {
+          "text": "Thực hành tốt sản xuất",
+          "url": ""
+        },
+        {
+          "text": "Quản lý chất lượng ISO 17025",
+          "url": ""
+        },
+        {
+          "text": "Tin sinh học",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh khoa học",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tổng hợp tài liệu khoa học",
+      "Cao",
+      "AI có thể hỗ trợ tìm ý chính, tóm tắt bài báo, gợi ý hướng đọc và so sánh tài liệu, nhưng người nghiên cứu vẫn phải kiểm chứng nguồn và hiểu phương pháp."
+    ],
+    [
+      "Phân tích dữ liệu sinh học",
+      "Trung bình – cao",
+      "AI và phần mềm thống kê có thể hỗ trợ xử lý dữ liệu lớn, phân tích chuỗi, nhận diện mẫu và tạo biểu đồ, nhưng vẫn cần chuyên môn để diễn giải sinh học."
+    ],
+    [
+      "Thiết kế thí nghiệm",
+      "Trung bình",
+      "AI có thể gợi ý phương án, biến số và tài liệu tham khảo, nhưng thiết kế cuối cùng cần người có kinh nghiệm kiểm soát sai số, điều kiện phòng thí nghiệm và tính khả thi."
+    ],
+    [
+      "Thao tác phòng thí nghiệm thực tế",
+      "Thấp – trung bình",
+      "Tự động hóa và robot phòng thí nghiệm có thể thay một số thao tác lặp lại, nhưng nhiều quy trình vẫn cần người kiểm tra mẫu, xử lý tình huống và chịu trách nhiệm kết quả."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để đọc tài liệu, đặt câu hỏi nghiên cứu và kiểm tra giả thuyết nhưng không phụ thuộc mù quáng.",
+      "Nâng cấp năng lực phân tích dữ liệu sinh học, thống kê, R, Python và tin sinh học.",
+      "Hiểu sâu phương pháp thí nghiệm để kiểm chứng kết quả do phần mềm hoặc thiết bị tạo ra.",
+      "Phát triển kỹ năng viết báo cáo, trình bày kết quả và chuyển hóa dữ liệu thành quyết định nghiên cứu hoặc sản phẩm.",
+      "Kết hợp chuyên môn sinh học với y dược, nông nghiệp công nghệ cao, thực phẩm, môi trường hoặc dữ liệu để tăng khả năng cạnh tranh."
+    ]
+  },
+  "forecast": [
+    [
+      "Công nghệ sinh học được ưu tiên trong chiến lược phát triển",
+      "Việt Nam đang thúc đẩy công nghệ sinh học như một lĩnh vực quan trọng trong khoa học, công nghệ, nông nghiệp, y dược, môi trường và công nghiệp chế biến."
+    ],
+    [
+      "Nhu cầu nhân lực tăng nhưng yêu cầu cao hơn",
+      "Thị trường cần người có nền tảng chuyên môn tốt, biết nghiên cứu – phát triển, phân tích dữ liệu, tiếng Anh khoa học và khả năng làm việc trong môi trường chuẩn hóa."
+    ],
+    [
+      "Phòng thí nghiệm sẽ số hóa và tự động hóa nhiều hơn",
+      "Thiết bị tự động, dữ liệu lớn, AI và tin sinh học sẽ làm giảm các thao tác lặp lại nhưng tăng nhu cầu với người biết thiết kế thí nghiệm và diễn giải dữ liệu."
+    ],
+    [
+      "Cơ hội tốt hơn ở các hướng ứng dụng",
+      "Y sinh, dược sinh học, nông nghiệp công nghệ cao, giống cây trồng, vi sinh ứng dụng, thực phẩm chức năng, kiểm nghiệm và môi trường là các hướng có tiềm năng phát triển."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "R&D (Nghiên cứu & Phát triển)",
+      "url": "/nghe-nghiep/rd-nghien-cuu-phat-trien",
+      "desc": "Phù hợp người muốn mở rộng từ phòng thí nghiệm sang phát triển sản phẩm, tối ưu quy trình và thương mại hóa kết quả nghiên cứu."
+    },
+    {
+      "title": "Y tế công cộng",
+      "url": "/nghe-nghiep/y-te-cong-cong",
+      "desc": "Phù hợp người quan tâm đến dịch tễ học, sức khỏe cộng đồng, xét nghiệm, dữ liệu y tế và các chương trình phòng bệnh."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Sau sáp nhập với Bình Dương và Bà Rịa – Vũng Tàu, khu vực này có lợi thế lớn về đại học, viện nghiên cứu, bệnh viện, doanh nghiệp dược, thực phẩm, khu công nghiệp và hệ sinh thái đổi mới sáng tạo."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều viện nghiên cứu, trường đại học, bệnh viện, cơ quan quản lý, phòng kiểm nghiệm, doanh nghiệp dược và các chương trình khoa học cấp quốc gia."
+    ],
+    [
+      "Cần Thơ mới",
+      "Cao",
+      "Sau sáp nhập với Hậu Giang và Sóc Trăng, khu vực này có tiềm năng lớn ở công nghệ sinh học nông nghiệp, thủy sản, thực phẩm, vi sinh và môi trường vùng Đồng bằng sông Cửu Long."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Có lợi thế về khu công nghiệp, thực phẩm, chăn nuôi, nông nghiệp công nghệ cao, sản xuất và kiểm nghiệm chất lượng trong chuỗi cung ứng."
+    ],
+    [
+      "Lâm Đồng mới",
+      "Cao",
+      "Có tiềm năng mạnh về nông nghiệp công nghệ cao, giống cây trồng, nuôi cấy mô, vi sinh nông nghiệp, chế phẩm sinh học và ứng dụng công nghệ sinh học trong sản xuất xanh."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Sau sáp nhập với Hải Dương, khu vực này có lợi thế về công nghiệp, logistics, thực phẩm, dược, kiểm nghiệm và liên kết sản xuất vùng phía Bắc."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ độ chính xác của kết quả, thời gian nuôi cấy, chất lượng mẫu, deadline đề tài hoặc yêu cầu kiểm nghiệm.",
+        "Thí nghiệm có thể thất bại nhiều lần, cần kiên nhẫn tìm nguyên nhân thay vì nóng vội.",
+        "Người làm nghiên cứu phải chấp nhận việc kết quả không phải lúc nào cũng rõ ràng hoặc có thể ứng dụng ngay."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Công việc phòng thí nghiệm trong doanh nghiệp thường ổn định hơn nếu quy trình rõ ràng.",
+        "Mảng nghiên cứu, đề tài, sản xuất thử hoặc kiểm nghiệm gấp có thể phải làm ngoài giờ, theo dõi mẫu vào cuối tuần hoặc xử lý dữ liệu vào buổi tối.",
+        "Khi lên quản lý, thời gian linh hoạt hơn nhưng áp lực về ngân sách, nhân sự, kết quả và đối tác tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc với hóa chất, mẫu sinh học và thiết bị cần tuân thủ nghiêm ngặt an toàn sinh học.",
+        "Ngồi phân tích dữ liệu hoặc đứng thao tác lâu trong phòng thí nghiệm có thể gây mỏi mắt, đau lưng, căng cổ và mệt mỏi.",
+        "Cần chú ý bảo hộ cá nhân, vệ sinh phòng thí nghiệm, nghỉ ngơi hợp lý và quản lý căng thẳng."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Học công nghệ sinh học không đồng nghĩa chắc chắn làm nghiên cứu cao cấp ngay; nhiều người bắt đầu từ kiểm nghiệm, kỹ thuật phòng thí nghiệm hoặc hỗ trợ sản xuất.",
+        "Thu nhập ban đầu có thể chưa cao nếu chỉ có bằng đại học và thiếu kỹ năng dữ liệu, tiếng Anh hoặc kinh nghiệm phòng thí nghiệm.",
+        "Người đi xa thường là người kết hợp được chuyên môn sinh học với dữ liệu, sản phẩm, pháp lý, chất lượng hoặc thương mại hóa."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học lý thuyết nhưng thiếu kinh nghiệm thao tác phòng thí nghiệm thực tế.",
+    "Không ghi chép thí nghiệm đầy đủ, làm mất khả năng truy xuất dữ liệu và kiểm tra sai số.",
+    "Yếu tiếng Anh khoa học nên khó đọc tài liệu, quy trình, bài báo và tiêu chuẩn quốc tế.",
+    "Không học thống kê, phân tích dữ liệu, tin sinh học hoặc công cụ số hỗ trợ nghiên cứu.",
+    "Nghĩ công nghệ sinh học chỉ có một hướng nghiên cứu, trong khi nghề có nhiều nhánh như y sinh, nông nghiệp, thực phẩm, môi trường, kiểm nghiệm và sản xuất sinh học."
+  ],
+  "faq": [
+    [
+      "Ngành công nghệ sinh học có dễ xin việc không?",
+      "Có cơ hội nhưng không phải ngành dễ nếu chỉ học lý thuyết. Người có kinh nghiệm phòng thí nghiệm, tiếng Anh tốt, biết kiểm nghiệm, phân tích dữ liệu hoặc có định hướng ứng dụng rõ sẽ có lợi thế hơn."
+    ],
+    [
+      "Học công nghệ sinh học ra làm gì?",
+      "Có thể làm kỹ sư công nghệ sinh học, chuyên viên kiểm nghiệm, chuyên viên nghiên cứu sinh học, nhân viên phòng thí nghiệm, chuyên viên nghiên cứu phát triển, kỹ thuật viên sản xuất sinh học, hỗ trợ kỹ thuật thiết bị – sinh phẩm hoặc học tiếp sau đại học."
+    ],
+    [
+      "Công nghệ sinh học có cần học cao học không?",
+      "Không bắt buộc cho mọi vị trí. Nếu làm kiểm nghiệm, sản xuất hoặc kỹ thuật ứng dụng, bằng đại học và kỹ năng thực tế có thể đủ để bắt đầu. Nếu muốn đi sâu nghiên cứu, giảng dạy, làm trưởng nhóm nghiên cứu hoặc tham gia đề tài lớn, thạc sĩ hoặc tiến sĩ là lợi thế rõ rệt."
+    ],
+    [
+      "AI có làm nghề công nghệ sinh học mất việc không?",
+      "AI sẽ hỗ trợ mạnh việc đọc tài liệu, phân tích dữ liệu, dự đoán cấu trúc, thiết kế thí nghiệm và báo cáo. Tuy nhiên, thao tác phòng thí nghiệm, kiểm soát mẫu, đánh giá sai số, diễn giải sinh học và quyết định nghiên cứu vẫn cần con người có chuyên môn."
+    ],
+    [
+      "Người mới nên học gì để theo công nghệ sinh học?",
+      "Nên học chắc vi sinh, hóa sinh, sinh học phân tử, tế bào học, kỹ thuật phòng thí nghiệm, an toàn sinh học, Excel, thống kê cơ bản, đọc tài liệu tiếng Anh và một công cụ phân tích dữ liệu như R hoặc Python."
+    ],
+    [
+      "Công nghệ sinh học có phù hợp với người hướng nội không?",
+      "Có. Nhiều công việc cần tập trung, cẩn thận và làm việc độc lập. Tuy nhiên, để phát triển lên vị trí cao hơn, vẫn cần giao tiếp chuyên môn, viết báo cáo, trình bày kết quả và phối hợp nhóm."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Khoa học Tự nhiên – Đại học Quốc gia TP.HCM",
+      "strength": "Mạnh về sinh học, công nghệ sinh học, sinh học phân tử, vi sinh và nghiên cứu nền tảng.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Bách khoa – Đại học Quốc gia TP.HCM",
+      "strength": "Có lợi thế về công nghệ sinh học theo hướng kỹ thuật, quy trình, công nghiệp sinh học và ứng dụng sản xuất.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Tự nhiên – Đại học Quốc gia Hà Nội",
+      "strength": "Mạnh về khoa học sự sống, sinh học, công nghệ sinh học và định hướng nghiên cứu.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Nông nghiệp Việt Nam",
+      "strength": "Phù hợp người muốn theo công nghệ sinh học nông nghiệp, giống cây trồng, vi sinh nông nghiệp, chăn nuôi và thực phẩm.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Cần Thơ",
+      "strength": "Có lợi thế về công nghệ sinh học nông nghiệp, thủy sản, vi sinh, môi trường và ứng dụng tại Đồng bằng sông Cửu Long.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Quốc tế – Đại học Quốc gia TP.HCM",
+      "strength": "Phù hợp người muốn học trong môi trường có yếu tố quốc tế, chú trọng tiếng Anh, công nghệ sinh học và ứng dụng y sinh.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Công nghệ sinh học là nghề có tiềm năng dài hạn trong bối cảnh Việt Nam ưu tiên khoa học, công nghệ, y dược, nông nghiệp công nghệ cao, thực phẩm, môi trường và công nghiệp sinh học. Tuy nhiên, đây không phải con đường dễ đi nếu thiếu kiên nhẫn, kỹ năng phòng thí nghiệm, tiếng Anh khoa học và năng lực phân tích dữ liệu. Người muốn phát triển bền vững cần xây nền chuyên môn chắc, chọn hướng ứng dụng rõ, học thêm công cụ số, hiểu tiêu chuẩn chất lượng và từng bước nâng cấp từ thao tác kỹ thuật lên nghiên cứu – phát triển, quản lý nhóm, quản trị công nghệ và thương mại hóa kết quả nghiên cứu."
+}

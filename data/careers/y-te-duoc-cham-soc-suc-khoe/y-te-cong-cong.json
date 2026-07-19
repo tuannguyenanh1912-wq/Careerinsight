@@ -1,0 +1,692 @@
+{
+  "context": {
+    "field": "Y tế – Dược – Chăm sóc sức khỏe",
+    "fieldUrl": "/linh-vuc/y-te-duoc-cham-soc-suc-khoe",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Y tế công cộng",
+  "lead": "Y tế công cộng là nghề phù hợp với người quan tâm đến sức khỏe cộng đồng, phòng bệnh hơn chữa bệnh, thích làm việc với dữ liệu sức khỏe, chương trình can thiệp, truyền thông thay đổi hành vi và chính sách y tế. Đây là nghề có ý nghĩa xã hội lớn, hiện diện trong hệ thống y tế dự phòng, trung tâm kiểm soát bệnh tật, tổ chức phi chính phủ, viện nghiên cứu, trường đại học, bệnh viện, doanh nghiệp chăm sóc sức khỏe và các dự án phát triển cộng đồng. Để đi xa, người làm y tế công cộng cần vượt khỏi vai trò triển khai hoạt động đơn lẻ, phát triển năng lực dịch tễ, thống kê, quản lý chương trình, đánh giá tác động, truyền thông nguy cơ, điều phối liên ngành và lãnh đạo hệ thống sức khỏe cộng đồng.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Quan tâm sức khỏe cộng đồng",
+        "ci-good"
+      ],
+      [
+        "Thích phòng bệnh",
+        "ci-good"
+      ],
+      [
+        "Có tư duy dữ liệu",
+        "ci-good"
+      ],
+      [
+        "Cần kiên nhẫn với thủ tục và dự án",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người chỉ muốn khám chữa bệnh trực tiếp",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình"
+      ],
+      [
+        "Logic số liệu",
+        "Cao"
+      ],
+      [
+        "Giao tiếp cộng đồng",
+        "Cao"
+      ],
+      [
+        "Tư duy chính sách",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu nguyên lý y tế công cộng, dịch tễ học, thống kê y học và các yếu tố xã hội ảnh hưởng đến sức khỏe.",
+      "Biết thu thập, làm sạch, phân tích và diễn giải dữ liệu sức khỏe cộng đồng.",
+      "Có khả năng thiết kế, triển khai, giám sát và đánh giá chương trình can thiệp sức khỏe.",
+      "Giao tiếp tốt với cộng đồng, cơ sở y tế, chính quyền địa phương, trường học, doanh nghiệp và tổ chức xã hội.",
+      "Giữ đạo đức nghề nghiệp, bảo mật dữ liệu cá nhân và thận trọng khi truyền thông thông tin sức khỏe."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Y tế công cộng"
+    ],
+    [
+      "Tên quốc tế",
+      "Public Health"
+    ],
+    [
+      "Lĩnh vực",
+      "Y tế – dược – chăm sóc sức khỏe"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sức khỏe cộng đồng, dự phòng, dữ liệu, chương trình, chính sách"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Cơ quan y tế, trung tâm kiểm soát bệnh tật, viện nghiên cứu, tổ chức xã hội, dự án cộng đồng, bệnh viện, trường học, doanh nghiệp y tế"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Sở Y tế, trung tâm kiểm soát bệnh tật, trung tâm y tế, trạm y tế, bệnh viện, trường học, chính quyền địa phương, tổ chức phi chính phủ, viện nghiên cứu, chuyên gia dịch tễ, dinh dưỡng, điều dưỡng, truyền thông sức khỏe"
+    ]
+  ],
+  "path": [
+    {
+      "key": "public-health-officer",
+      "title": "Chuyên viên y tế công cộng",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, thường tham gia triển khai hoạt động truyền thông sức khỏe, thu thập dữ liệu, hỗ trợ giám sát dịch bệnh, quản lý hồ sơ chương trình và phối hợp với cộng đồng.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên hiểu hệ thống y tế dự phòng, nguyên lý dịch tễ, cách làm việc với dữ liệu và kỹ năng triển khai hoạt động cộng đồng thay vì chỉ làm giấy tờ dự án.",
+      "tasks": [
+        "Thu thập và cập nhật dữ liệu sức khỏe cộng đồng",
+        "Hỗ trợ truyền thông giáo dục sức khỏe",
+        "Tham gia giám sát dịch bệnh và các yếu tố nguy cơ",
+        "Phối hợp tổ chức tập huấn, khảo sát, chiến dịch hoặc hoạt động cộng đồng"
+      ],
+      "skills": [
+        "Kiến thức y tế công cộng cơ bản",
+        "Dịch tễ học cơ bản",
+        "Excel và nhập liệu sạch",
+        "Giao tiếp cộng đồng"
+      ],
+      "next": [
+        "Nắm chắc hệ thống y tế cơ sở và y tế dự phòng",
+        "Hiểu cách thiết kế phiếu khảo sát, thu thập và kiểm tra dữ liệu",
+        "Biết viết báo cáo hoạt động rõ ràng, đúng cấu trúc",
+        "Rèn kỹ năng làm việc với cộng đồng và chính quyền địa phương",
+        "Bắt đầu học thống kê y học và phần mềm phân tích dữ liệu"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Đọc hiểu tài liệu dự án, hướng dẫn kỹ thuật và báo cáo sức khỏe bằng tiếng Anh là lợi thế.",
+        "skills": "Excel tốt, nhập liệu chính xác, hiểu giám sát chương trình, giao tiếp cộng đồng, có khả năng làm việc theo quy trình dự án.",
+        "discipline": "Yêu cầu cao về đúng hạn, bảo mật dữ liệu, báo cáo minh bạch và tuân thủ quy trình nghiên cứu hoặc dự án."
+      }
+    },
+    {
+      "key": "senior-public-health-specialist",
+      "title": "Chuyên viên cấp cao",
+      "income": "15–28 triệu/tháng",
+      "desc": "Vị trí có kinh nghiệm, phụ trách mảng chuyên môn hoặc chương trình cụ thể như sức khỏe bà mẹ trẻ em, bệnh không lây nhiễm, phòng chống dịch, sức khỏe học đường, sức khỏe môi trường hoặc truyền thông thay đổi hành vi.",
+      "insight": "Đây là bước chuyển từ triển khai hoạt động sang quản lý mảng chuyên môn. Người làm tốt cần biết đọc dữ liệu, phát hiện vấn đề sức khỏe, đề xuất can thiệp và đánh giá kết quả.",
+      "tasks": [
+        "Phân tích số liệu sức khỏe và viết báo cáo chuyên môn",
+        "Lập kế hoạch hoạt động cho chương trình y tế công cộng",
+        "Giám sát triển khai tại địa phương hoặc cơ sở",
+        "Đào tạo, hỗ trợ kỹ thuật và theo dõi chất lượng hoạt động"
+      ],
+      "skills": [
+        "Dịch tễ học ứng dụng",
+        "Thống kê y học",
+        "Quản lý chương trình",
+        "Viết báo cáo chuyên môn"
+      ],
+      "next": [
+        "Làm chủ kỹ năng phân tích số liệu và diễn giải kết quả",
+        "Biết thiết kế chỉ số theo dõi và đánh giá chương trình",
+        "Hiểu truyền thông nguy cơ và truyền thông thay đổi hành vi",
+        "Có khả năng hướng dẫn chuyên viên mới hoặc cộng tác viên địa phương",
+        "Phát triển năng lực viết đề xuất dự án và kế hoạch ngân sách cơ bản"
+      ],
+      "fdi": {
+        "salary": "22–40 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, viết email, báo cáo và tham gia họp chuyên môn bằng tiếng Anh ở mức khá.",
+        "skills": "Phân tích dữ liệu, quản lý chỉ số dự án, điều phối địa phương, viết báo cáo, hiểu đạo đức nghiên cứu và bảo mật dữ liệu.",
+        "discipline": "Yêu cầu chuẩn hóa tài liệu, kiểm soát chất lượng dữ liệu, báo cáo tiến độ và tuân thủ cam kết với nhà tài trợ hoặc đối tác."
+      }
+    },
+    {
+      "key": "public-health-team-leader",
+      "title": "Trưởng nhóm y tế công cộng",
+      "income": "25–45 triệu/tháng",
+      "desc": "Quản lý nhóm chuyên viên, điều phối hoạt động y tế công cộng, chịu trách nhiệm về tiến độ, chất lượng dữ liệu, kết quả can thiệp và phối hợp với các đối tác.",
+      "insight": "Trưởng nhóm không chỉ giỏi chuyên môn mà phải biết phân công, huấn luyện đội nhóm, quản lý rủi ro, làm việc với nhiều bên và bảo vệ chất lượng chương trình.",
+      "tasks": [
+        "Phân công và giám sát công việc của nhóm",
+        "Quản lý kế hoạch, ngân sách và tiến độ hoạt động",
+        "Rà soát chất lượng dữ liệu, báo cáo và tài liệu truyền thông",
+        "Làm việc với địa phương, cơ sở y tế, trường học hoặc tổ chức đối tác"
+      ],
+      "skills": [
+        "Quản lý đội nhóm",
+        "Giám sát và đánh giá chương trình",
+        "Quản lý dữ liệu sức khỏe",
+        "Điều phối liên ngành"
+      ],
+      "next": [
+        "Có năng lực xây dựng kế hoạch năm hoặc kế hoạch theo dự án",
+        "Biết quản lý ngân sách, nhân sự, rủi ro và chất lượng đầu ra",
+        "Hiểu cách làm việc với cơ quan nhà nước, nhà tài trợ và cộng đồng",
+        "Rèn kỹ năng trình bày trước lãnh đạo và đối tác",
+        "Phát triển tư duy chính sách và năng lực quản lý hệ thống"
+      ],
+      "fdi": {
+        "salary": "40–70 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, viết báo cáo, trình bày kết quả và làm việc với chuyên gia quốc tế.",
+        "skills": "Quản lý dự án y tế, giám sát đánh giá, phân tích dữ liệu, điều phối đối tác, đào tạo đội nhóm.",
+        "discipline": "Áp lực cao về tiến độ, kiểm soát ngân sách, bằng chứng dữ liệu và trách nhiệm với cộng đồng thụ hưởng."
+      }
+    },
+    {
+      "key": "public-health-department-head",
+      "title": "Trưởng phòng y tế công cộng",
+      "income": "35–70 triệu/tháng",
+      "desc": "Vị trí quản lý cấp phòng, chịu trách nhiệm về chiến lược chương trình, nhân sự, ngân sách, chất lượng chuyên môn, quan hệ đối tác và hiệu quả sức khỏe cộng đồng.",
+      "insight": "Ở cấp trưởng phòng, năng lực chuyên môn phải kết hợp với quản trị. Người làm tốt cần nhìn được bức tranh dân số, gánh nặng bệnh tật, nguồn lực, chính sách và ưu tiên can thiệp.",
+      "tasks": [
+        "Xây dựng chiến lược và kế hoạch hoạt động của phòng",
+        "Quản lý nhân sự, ngân sách, đối tác và chỉ số kết quả",
+        "Phê duyệt báo cáo chuyên môn, tài liệu truyền thông và kế hoạch can thiệp",
+        "Tham mưu cho lãnh đạo về ưu tiên sức khỏe cộng đồng"
+      ],
+      "skills": [
+        "Lãnh đạo phòng ban",
+        "Hoạch định chương trình y tế",
+        "Quản lý ngân sách",
+        "Tham mưu chính sách sức khỏe"
+      ],
+      "next": [
+        "Nắm vững quản trị hệ thống y tế và chính sách y tế",
+        "Có khả năng huy động nguồn lực và xây dựng quan hệ đối tác dài hạn",
+        "Biết đánh giá tác động chương trình ở cấp dân số",
+        "Phát triển năng lực truyền thông với công chúng và lãnh đạo cấp cao",
+        "Mở rộng năng lực quản trị đa chương trình hoặc đa địa bàn"
+      ],
+      "fdi": {
+        "salary": "60–110 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để xây dựng đề xuất, đàm phán dự án, trình bày báo cáo và làm việc với tổ chức quốc tế.",
+        "skills": "Quản trị chương trình, quản lý tài trợ, phân tích chính sách, lãnh đạo đội ngũ, quản lý rủi ro và chất lượng.",
+        "discipline": "Chuẩn mực cao về minh bạch, trách nhiệm giải trình, hiệu quả sử dụng ngân sách và đạo đức dữ liệu."
+      }
+    },
+    {
+      "key": "community-health-director",
+      "title": "Giám đốc y tế cộng đồng",
+      "income": "60–150+ triệu/tháng",
+      "desc": "Cấp lãnh đạo cao, định hướng chiến lược sức khỏe cộng đồng, quản lý nhiều chương trình hoặc nhiều địa bàn, làm việc với cơ quan quản lý, đối tác quốc tế, nhà tài trợ và lãnh đạo tổ chức.",
+      "insight": "Ở cấp giám đốc, chuyên môn y tế công cộng là nền tảng. Điều quan trọng hơn là năng lực lãnh đạo hệ thống, quản trị nguồn lực, xây dựng chính sách, xử lý khủng hoảng sức khỏe và tạo tác động bền vững cho cộng đồng.",
+      "tasks": [
+        "Xây dựng chiến lược sức khỏe cộng đồng dài hạn",
+        "Quản lý danh mục chương trình, ngân sách và đội ngũ lãnh đạo cấp dưới",
+        "Làm việc với cơ quan quản lý, nhà tài trợ, tổ chức quốc tế và cộng đồng",
+        "Ra quyết định trong tình huống khẩn cấp y tế, dịch bệnh hoặc khủng hoảng truyền thông"
+      ],
+      "skills": [
+        "Lãnh đạo cấp cao",
+        "Chiến lược y tế công cộng",
+        "Quản trị nguồn lực",
+        "Truyền thông nguy cơ và xử lý khủng hoảng"
+      ],
+      "next": [
+        "Mở rộng sang quản lý hệ thống y tế hoặc chính sách y tế",
+        "Tham gia ban lãnh đạo tổ chức y tế, tổ chức phi chính phủ hoặc chương trình quốc gia",
+        "Tư vấn chiến lược sức khỏe cộng đồng",
+        "Giảng dạy, nghiên cứu hoặc cố vấn chính sách cấp cao"
+      ],
+      "fdi": {
+        "salary": "100–250+ triệu/tháng tùy tổ chức và quy mô chương trình",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tổ chức quốc tế, nhà tài trợ, chuyên gia khu vực và báo cáo cấp chiến lược.",
+        "skills": "Chiến lược y tế công cộng, quản trị chương trình lớn, huy động nguồn lực, chính sách y tế, lãnh đạo đa bên.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, trách nhiệm giải trình, ra quyết định dựa trên bằng chứng và bảo vệ lợi ích cộng đồng."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-y-te-cong-dong",
+      "title": "Chuyên viên y tế cộng đồng",
+      "short": "Triển khai hoạt động chăm sóc sức khỏe cộng đồng, truyền thông giáo dục sức khỏe và hỗ trợ chương trình dự phòng.",
+      "subtitle": "Phù hợp người muốn làm việc trực tiếp với cộng đồng, trường học, cơ sở y tế và địa phương.",
+      "role": "Hỗ trợ phát hiện vấn đề sức khỏe trong cộng đồng, tổ chức hoạt động can thiệp, truyền thông thay đổi hành vi và theo dõi kết quả chương trình.",
+      "responsibilities": [
+        "Đảm bảo hoạt động y tế cộng đồng được triển khai đúng kế hoạch.",
+        "Kết nối cơ sở y tế, cộng đồng, trường học, chính quyền địa phương và các bên liên quan.",
+        "Ghi nhận dữ liệu, phản hồi từ cộng đồng và các vấn đề cần can thiệp."
+      ],
+      "tasks": [
+        "Tổ chức truyền thông giáo dục sức khỏe.",
+        "Khảo sát nhu cầu và hành vi sức khỏe của cộng đồng.",
+        "Hỗ trợ chiến dịch tiêm chủng, phòng bệnh, dinh dưỡng, sức khỏe học đường hoặc bệnh không lây nhiễm.",
+        "Theo dõi người tham gia chương trình và tổng hợp báo cáo hoạt động."
+      ],
+      "skills": [
+        "Giao tiếp cộng đồng",
+        "Tổ chức hoạt động",
+        "Kiến thức sức khỏe dự phòng",
+        "Viết báo cáo"
+      ],
+      "degree": [
+        "Đại học y tế công cộng, y học dự phòng, điều dưỡng, dinh dưỡng, công tác xã hội y tế hoặc ngành sức khỏe liên quan.",
+        "Ưu tiên người có kinh nghiệm dự án cộng đồng, khảo sát hoặc truyền thông sức khỏe."
+      ],
+      "day": [
+        "Sáng rà soát kế hoạch hoạt động, tài liệu truyền thông và danh sách người tham gia.",
+        "Trong ngày đi địa bàn, làm việc với cộng đồng, trạm y tế, trường học hoặc nhóm thụ hưởng.",
+        "Cuối ngày tổng hợp dữ liệu, phản hồi, hình ảnh, biên bản và báo cáo tiến độ."
+      ],
+      "next": "Muốn phát triển cần học thêm dịch tễ học, thống kê y học, giám sát đánh giá chương trình và kỹ năng quản lý dự án."
+    },
+    {
+      "key": "chuyen-vien-dich-te",
+      "title": "Chuyên viên dịch tễ",
+      "short": "Theo dõi mô hình bệnh tật, phân tích dữ liệu dịch tễ, giám sát nguy cơ và hỗ trợ phòng chống dịch.",
+      "subtitle": "Phù hợp người mạnh về dữ liệu, điều tra, phân tích nguyên nhân và dự báo nguy cơ sức khỏe.",
+      "role": "Thu thập, phân tích và diễn giải dữ liệu bệnh tật hoặc yếu tố nguy cơ để hỗ trợ quyết định phòng bệnh và kiểm soát dịch.",
+      "responsibilities": [
+        "Đảm bảo dữ liệu giám sát dịch tễ chính xác và có thể sử dụng được.",
+        "Phát hiện xu hướng bất thường, ổ dịch hoặc nhóm nguy cơ.",
+        "Cung cấp bằng chứng cho quyết định can thiệp và truyền thông nguy cơ."
+      ],
+      "tasks": [
+        "Thu thập và làm sạch dữ liệu bệnh tật.",
+        "Phân tích tỷ lệ mắc, tỷ lệ tử vong, yếu tố nguy cơ hoặc xu hướng dịch.",
+        "Tham gia điều tra ca bệnh, ổ dịch hoặc sự kiện y tế công cộng.",
+        "Viết báo cáo dịch tễ và đề xuất biện pháp kiểm soát."
+      ],
+      "skills": [
+        "Dịch tễ học",
+        "Thống kê y học",
+        "Phân tích dữ liệu",
+        "Tư duy điều tra nguyên nhân"
+      ],
+      "degree": [
+        "Đại học hoặc sau đại học y tế công cộng, y học dự phòng, dịch tễ học, thống kê y học, y đa khoa hoặc ngành sức khỏe liên quan.",
+        "Ưu tiên người biết phần mềm phân tích dữ liệu và có kinh nghiệm giám sát dịch bệnh."
+      ],
+      "day": [
+        "Sáng kiểm tra dữ liệu mới, tín hiệu bất thường và các báo cáo từ cơ sở.",
+        "Trong ngày phân tích dữ liệu, liên hệ địa phương để xác minh thông tin và cập nhật tình hình.",
+        "Cuối ngày viết báo cáo, biểu đồ, nhận định và khuyến nghị can thiệp."
+      ],
+      "next": "Có thể phát triển thành chuyên viên cấp cao, trưởng nhóm dịch tễ, quản lý chương trình phòng chống dịch hoặc nghiên cứu viên sức khỏe cộng đồng."
+    },
+    {
+      "key": "chuyen-vien-suc-khoe-cong-dong",
+      "title": "Chuyên viên sức khỏe cộng đồng",
+      "short": "Thiết kế, triển khai và đánh giá các chương trình nâng cao sức khỏe cho nhóm dân cư cụ thể.",
+      "subtitle": "Phù hợp người thích kết hợp kiến thức sức khỏe, truyền thông, dữ liệu và phát triển cộng đồng.",
+      "role": "Xây dựng hoạt động nâng cao sức khỏe, phòng bệnh và cải thiện hành vi sức khỏe cho cộng đồng, trường học, nơi làm việc hoặc nhóm nguy cơ.",
+      "responsibilities": [
+        "Xác định vấn đề sức khỏe ưu tiên của nhóm dân cư.",
+        "Thiết kế hoạt động phù hợp với văn hóa, hành vi và điều kiện địa phương.",
+        "Theo dõi kết quả, điều chỉnh hoạt động và báo cáo tác động chương trình."
+      ],
+      "tasks": [
+        "Phân tích nhu cầu sức khỏe của cộng đồng.",
+        "Thiết kế tài liệu truyền thông và hoạt động thay đổi hành vi.",
+        "Tổ chức lớp tập huấn, hội thảo, chiến dịch hoặc tư vấn nhóm.",
+        "Đánh giá trước – sau can thiệp và tổng hợp bài học kinh nghiệm."
+      ],
+      "skills": [
+        "Nâng cao sức khỏe",
+        "Truyền thông thay đổi hành vi",
+        "Thiết kế chương trình",
+        "Giám sát và đánh giá"
+      ],
+      "degree": [
+        "Đại học y tế công cộng, giáo dục sức khỏe, dinh dưỡng, điều dưỡng, tâm lý học sức khỏe hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm làm việc với cộng đồng, trường học, nhóm yếu thế hoặc dự án xã hội."
+      ],
+      "day": [
+        "Sáng chuẩn bị tài liệu, kịch bản hoạt động và kế hoạch làm việc với đối tác.",
+        "Trong ngày triển khai hoạt động truyền thông, tập huấn, tư vấn hoặc khảo sát cộng đồng.",
+        "Cuối ngày tổng hợp phản hồi, chỉ số tham gia và đề xuất cải thiện hoạt động."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm y tế công cộng, quản lý chương trình sức khỏe hoặc chuyên gia truyền thông sức khỏe."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Dịch tễ học",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Thống kê y học và phân tích dữ liệu",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Giám sát và đánh giá chương trình",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Truyền thông giáo dục sức khỏe",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý chương trình y tế",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "SPSS",
+          "url": ""
+        },
+        {
+          "text": "Stata",
+          "url": ""
+        },
+        {
+          "text": "R",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        },
+        {
+          "text": "KoboToolbox",
+          "url": ""
+        },
+        {
+          "text": "DHIS2",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ dịch tễ học ứng dụng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ thống kê y học",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ giám sát và đánh giá chương trình",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ đạo đức nghiên cứu y sinh học",
+          "url": ""
+        },
+        {
+          "text": "Thạc sĩ Y tế công cộng",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành y tế công cộng",
+          "url": ""
+        },
+        {
+          "text": "Viết đề xuất dự án",
+          "url": ""
+        },
+        {
+          "text": "Truyền thông nguy cơ",
+          "url": ""
+        },
+        {
+          "text": "Phân tích chính sách y tế",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Nhập liệu và làm sạch dữ liệu khảo sát",
+      "Cao",
+      "AI và phần mềm có thể hỗ trợ phát hiện lỗi, chuẩn hóa biến, tóm tắt dữ liệu và tạo bảng mô tả nhanh hơn."
+    ],
+    [
+      "Tổng hợp tài liệu và viết bản nháp báo cáo",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ tóm tắt nghiên cứu, tạo dàn ý báo cáo và gợi ý cách trình bày, nhưng vẫn cần chuyên gia kiểm tra bằng chứng và bối cảnh Việt Nam."
+    ],
+    [
+      "Phân tích dữ liệu sức khỏe",
+      "Trung bình",
+      "AI hỗ trợ phân tích, trực quan hóa và phát hiện xu hướng, nhưng quyết định chuyên môn cần hiểu dịch tễ, sai lệch dữ liệu và yếu tố xã hội."
+    ],
+    [
+      "Làm việc với cộng đồng và truyền thông nguy cơ",
+      "Thấp – trung bình",
+      "AI có thể hỗ trợ soạn tài liệu, nhưng niềm tin cộng đồng, xử lý tin sai lệch, giao tiếp nhạy cảm và điều phối địa phương vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học phân tích dữ liệu, trực quan hóa dữ liệu và kiểm soát chất lượng dữ liệu thay vì chỉ nhập liệu thủ công.",
+      "Hiểu dịch tễ học, thống kê y học và phương pháp nghiên cứu để kiểm tra được kết quả do phần mềm hoặc AI gợi ý.",
+      "Biết dùng AI để hỗ trợ tóm tắt tài liệu, soạn bảng hỏi, xây dựng tài liệu truyền thông và tạo bản nháp báo cáo nhưng không phụ thuộc máy móc.",
+      "Phát triển năng lực làm việc với cộng đồng, truyền thông nguy cơ, xử lý tin sai lệch và xây dựng niềm tin.",
+      "Nâng cấp tiếng Anh chuyên ngành để tiếp cận tài liệu quốc tế, dự án tài trợ và mạng lưới chuyên gia."
+    ]
+  },
+  "forecast": [
+    [
+      "Y tế dự phòng và sức khỏe cộng đồng ngày càng quan trọng",
+      "Dịch bệnh mới nổi, già hóa dân số, bệnh không lây nhiễm, sức khỏe tâm thần, ô nhiễm môi trường và biến đổi khí hậu làm tăng nhu cầu nhân lực y tế công cộng."
+    ],
+    [
+      "Dữ liệu sức khỏe trở thành năng lực lõi",
+      "Người biết phân tích dữ liệu, giám sát dịch tễ, đánh giá chương trình và trình bày bằng chứng sẽ có lợi thế rõ rệt."
+    ],
+    [
+      "Địa bàn quản lý thay đổi sau sắp xếp đơn vị hành chính",
+      "Từ ngày 1/7/2025, Việt Nam vận hành 34 đơn vị hành chính cấp tỉnh, gồm 28 tỉnh và 6 thành phố trực thuộc Trung ương; nhân lực y tế công cộng cần thích ứng với địa bàn rộng hơn, mạng lưới cơ sở thay đổi và yêu cầu điều phối liên tỉnh, liên vùng tốt hơn."
+    ],
+    [
+      "Vai trò truyền thông sức khỏe sẽ mở rộng",
+      "Tin sai lệch, do dự tiêm chủng, bệnh mạn tính và hành vi sức khỏe phức tạp khiến kỹ năng truyền thông nguy cơ, truyền thông thay đổi hành vi và làm việc với cộng đồng ngày càng quan trọng."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Dinh dưỡng",
+      "url": "/nghe-nghiep/dinh-duong",
+      "desc": "Phù hợp người muốn chuyên sâu vào khẩu phần, tình trạng dinh dưỡng, can thiệp dinh dưỡng cộng đồng, dinh dưỡng học đường hoặc dinh dưỡng bệnh viện."
+    },
+    {
+      "title": "Điều dưỡng",
+      "url": "/nghe-nghiep/dieu-duong",
+      "desc": "Phù hợp người muốn chuyển sang chăm sóc người bệnh trực tiếp, giáo dục sức khỏe tại cơ sở y tế và theo dõi sức khỏe cá nhân."
+    }
+  ],
+  "market": [
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung Bộ Y tế, viện nghiên cứu, trường đại học, bệnh viện tuyến trung ương, tổ chức quốc tế, tổ chức phi chính phủ và nhiều chương trình y tế công cộng."
+    ],
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Nhu cầu lớn từ hệ thống y tế, bệnh viện, trường đại học, tổ chức xã hội, doanh nghiệp chăm sóc sức khỏe, chương trình đô thị và nhóm dân cư đa dạng."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Là trung tâm vùng miền Trung, có nhu cầu về y tế dự phòng, sức khỏe du lịch, sức khỏe đô thị, bệnh không lây nhiễm và quản lý chương trình cộng đồng."
+    ],
+    [
+      "Cần Thơ",
+      "Cao",
+      "Trung tâm vùng Đồng bằng sông Cửu Long, cần nhân lực cho y tế cơ sở, dịch bệnh, dinh dưỡng, nước sạch, bệnh không lây nhiễm và thích ứng biến đổi khí hậu."
+    ],
+    [
+      "Hải Phòng",
+      "Cao",
+      "Thành phố cảng, công nghiệp và logistics lớn, có nhu cầu về sức khỏe lao động, phòng chống dịch, y tế trường học, sức khỏe môi trường và giám sát cộng đồng."
+    ],
+    [
+      "Các tỉnh sau sáp nhập có địa bàn rộng",
+      "Trung bình – cao",
+      "Các địa phương sau sắp xếp đơn vị hành chính cần tăng năng lực điều phối hệ thống y tế cơ sở, giám sát dịch tễ, truyền thông sức khỏe và quản lý dữ liệu dân cư."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng rõ khi có dịch bệnh, sự kiện y tế công cộng, chiến dịch tiêm chủng, khảo sát lớn hoặc báo cáo gấp cho cơ quan quản lý và nhà tài trợ.",
+        "Công việc đòi hỏi cân bằng giữa bằng chứng khoa học, thực tế địa phương, nguồn lực hạn chế và kỳ vọng của cộng đồng.",
+        "Sai sót trong dữ liệu, truyền thông hoặc khuyến nghị có thể ảnh hưởng đến quyết định sức khỏe của nhiều người."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Công việc thường ổn định hơn nhóm lâm sàng trực ca, nhưng có thể đi công tác địa bàn, làm ngoài giờ trong giai đoạn chiến dịch hoặc khẩn cấp y tế.",
+        "Người làm dự án có thể chịu áp lực theo mốc báo cáo, giải ngân, nghiệm thu và đánh giá cuối kỳ.",
+        "Khi lên quản lý, thời gian chủ động hơn nhưng trách nhiệm với đội ngũ, cộng đồng và đối tác tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc với dữ liệu và báo cáo nhiều có thể gây mỏi mắt, căng thẳng và áp lực tinh thần.",
+        "Đi địa bàn có thể gặp rủi ro thời tiết, di chuyển, dịch bệnh hoặc môi trường làm việc không ổn định.",
+        "Cần chú ý bảo hộ, tiêm chủng, quản lý stress và duy trì ranh giới công việc trong giai đoạn khẩn cấp."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Y tế công cộng không phải nghề chỉ đi tuyên truyền; phần quan trọng nằm ở dữ liệu, bằng chứng, thiết kế can thiệp và đánh giá tác động.",
+        "Thu nhập ban đầu có thể không cao bằng một số nghề lâm sàng hoặc dược thương mại, nhưng cơ hội mở rộng tốt nếu giỏi dữ liệu, dự án, tiếng Anh và chính sách.",
+        "Làm tốt nghề này cần kiên nhẫn vì tác động sức khỏe cộng đồng thường không thấy ngay như khám chữa bệnh trực tiếp.",
+        "Người giỏi y tế công cộng phải biết nói ngôn ngữ của cả chuyên môn y tế, cộng đồng, chính quyền, nhà tài trợ và truyền thông."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Nghĩ y tế công cộng chỉ là truyền thông sức khỏe, không học vững dịch tễ học, thống kê y học và phương pháp nghiên cứu.",
+    "Thu thập dữ liệu nhưng không kiểm soát chất lượng, dẫn đến báo cáo thiếu tin cậy.",
+    "Viết báo cáo dài nhưng không rút ra được khuyến nghị rõ ràng cho quyết định quản lý.",
+    "Thiết kế can thiệp không dựa trên nhu cầu thực tế, văn hóa địa phương và nguồn lực sẵn có.",
+    "Không chú ý bảo mật dữ liệu cá nhân, đạo đức nghiên cứu và quyền lợi của người tham gia.",
+    "Không nâng cấp tiếng Anh, kỹ năng dự án và phân tích dữ liệu nên khó vào tổ chức quốc tế hoặc vị trí quản lý."
+  ],
+  "faq": [
+    [
+      "Ngành y tế công cộng có phải là bác sĩ không?",
+      "Không nhất thiết. Y tế công cộng tập trung vào sức khỏe của cộng đồng và dân số, bao gồm phòng bệnh, giám sát dịch tễ, truyền thông sức khỏe, chính sách, dữ liệu và quản lý chương trình. Một số người học y hoặc y học dự phòng có thể làm y tế công cộng, nhưng nghề này cũng mở cho nhiều ngành sức khỏe liên quan."
+    ],
+    [
+      "Y tế công cộng có dễ xin việc không?",
+      "Có cơ hội ổn định nếu người học có nền tảng dịch tễ, thống kê, dữ liệu, dự án và truyền thông sức khỏe. Việc làm có thể ở cơ quan y tế, trung tâm kiểm soát bệnh tật, viện nghiên cứu, trường đại học, bệnh viện, tổ chức phi chính phủ, tổ chức quốc tế hoặc doanh nghiệp chăm sóc sức khỏe."
+    ],
+    [
+      "Thu nhập nghề y tế công cộng có cao không?",
+      "Thu nhập khởi điểm thường ở mức vừa phải, đặc biệt trong khu vực công. Thu nhập tốt hơn khi làm dự án quốc tế, tổ chức phi chính phủ, viện nghiên cứu lớn, doanh nghiệp y tế, hoặc khi lên vị trí quản lý chương trình, trưởng phòng, giám đốc y tế cộng đồng."
+    ],
+    [
+      "Người học y tế công cộng cần giỏi môn gì?",
+      "Cần học tốt dịch tễ học, thống kê y học, phương pháp nghiên cứu, quản lý chương trình, truyền thông sức khỏe, chính sách y tế, tin học và tiếng Anh chuyên ngành."
+    ],
+    [
+      "AI có làm nghề y tế công cộng mất việc không?",
+      "AI sẽ hỗ trợ mạnh việc xử lý dữ liệu, tóm tắt tài liệu, tạo báo cáo nháp và phát hiện xu hướng. Tuy nhiên, thiết kế can thiệp, làm việc với cộng đồng, ra quyết định chính sách, truyền thông nguy cơ và xử lý khủng hoảng vẫn cần con người."
+    ],
+    [
+      "Y tế công cộng khác y học dự phòng như thế nào?",
+      "Y học dự phòng thường gắn chặt với phòng bệnh, kiểm soát dịch và hoạt động y tế dự phòng trong hệ thống y tế. Y tế công cộng rộng hơn, bao gồm dịch tễ, thống kê, chính sách, truyền thông sức khỏe, môi trường, dinh dưỡng, quản lý chương trình và các yếu tố xã hội ảnh hưởng đến sức khỏe."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Đại học Y tế Công cộng",
+      "strength": "Cơ sở đào tạo chuyên sâu về y tế công cộng, quản lý y tế, dinh dưỡng, công tác xã hội và các lĩnh vực sức khỏe cộng đồng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Hà Nội",
+      "strength": "Có nền tảng mạnh về y học dự phòng, y tế công cộng, dịch tễ học, dinh dưỡng, quản lý y tế và nghiên cứu sức khỏe.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược TP.HCM",
+      "strength": "Phù hợp người muốn học trong môi trường y dược lớn, có liên kết với bệnh viện, cơ sở y tế và nghiên cứu sức khỏe.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược Huế",
+      "strength": "Có thế mạnh đào tạo khối ngành sức khỏe, phù hợp người muốn theo y tế công cộng, y học dự phòng và sức khỏe cộng đồng tại miền Trung.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược Cần Thơ",
+      "strength": "Phù hợp người muốn phát triển trong hệ thống y tế vùng Đồng bằng sông Cửu Long, y tế cơ sở, dịch tễ và sức khỏe cộng đồng.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Y tế công cộng là nghề có ý nghĩa xã hội lớn, phù hợp với người muốn cải thiện sức khỏe cho cộng đồng thay vì chỉ can thiệp cho từng cá nhân. Nghề này có lộ trình phát triển rõ từ chuyên viên đến quản lý chương trình và lãnh đạo sức khỏe cộng đồng. Để đi xa, người làm y tế công cộng cần kết hợp kiến thức dịch tễ, thống kê, dữ liệu, truyền thông, chính sách, quản lý dự án, đạo đức nghề nghiệp và năng lực làm việc với nhiều bên trong hệ thống y tế."
+}

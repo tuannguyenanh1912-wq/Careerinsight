@@ -1,0 +1,720 @@
+{
+  "context": {
+    "field": "Điện – Điện tử – Bán dẫn – Tự động hóa",
+    "fieldUrl": "/linh-vuc/dien-dien-tu-ban-dan-tu-dong-hoa",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Tự động hóa công nghiệp",
+  "lead": "Tự động hóa công nghiệp phù hợp với người có tư duy kỹ thuật, thích máy móc, điện điều khiển, dây chuyền sản xuất và muốn làm việc trong môi trường nhà máy hiện đại. Đây là nghề giữ vai trò quan trọng trong việc lập trình, vận hành, tích hợp và tối ưu hệ thống điều khiển tự động cho sản xuất. Nhu cầu nghề tăng cùng xu hướng nhà máy thông minh, sản xuất điện tử, bán dẫn, thực phẩm, dược phẩm, logistics, năng lượng và công nghiệp chế tạo. Để đi xa, kỹ sư tự động hóa cần vượt khỏi việc đấu nối và lập trình đơn lẻ, phát triển năng lực thiết kế hệ thống, điều khiển dây chuyền, SCADA, tích hợp dữ liệu sản xuất, an toàn máy, quản lý đội nhóm và chiến lược tự động hóa cấp nhà máy.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích kỹ thuật thực tế",
+        "ci-good"
+      ],
+      [
+        "Giỏi logic điều khiển",
+        "ci-good"
+      ],
+      [
+        "Thích nhà máy và dây chuyền",
+        "ci-good"
+      ],
+      [
+        "Có thể phải đi công tác/làm ca",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại xử lý sự cố",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo kỹ thuật",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu nguyên lý điện, điều khiển, cảm biến, cơ cấu chấp hành và dây chuyền sản xuất.",
+      "Giỏi tư duy logic, phân tích nguyên nhân lỗi và xử lý sự cố dưới áp lực thời gian.",
+      "Biết lập trình PLC, cấu hình HMI/SCADA và đọc tài liệu kỹ thuật của thiết bị.",
+      "Có khả năng phối hợp với cơ khí, điện, sản xuất, bảo trì, công nghệ thông tin nhà máy và nhà cung cấp thiết bị."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Tự động hóa công nghiệp"
+    ],
+    [
+      "Tên quốc tế",
+      "Industrial Automation Engineering"
+    ],
+    [
+      "Lĩnh vực",
+      "Điện – điện tử – bán dẫn – tự động hóa"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, điều khiển, nhà máy, tích hợp hệ thống"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–42"
+    ],
+    [
+      "Môi trường",
+      "Nhà máy, xưởng sản xuất, phòng kỹ thuật, công trường lắp đặt, phòng điều khiển"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/tiêu chuẩn",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Sản xuất, bảo trì, cơ khí, điện, công nghệ thông tin nhà máy, nhà cung cấp thiết bị, tích hợp hệ thống, an toàn lao động, quản lý nhà máy"
+    ]
+  ],
+  "path": [
+    {
+      "key": "automation-engineer",
+      "title": "Kỹ sư tự động hóa",
+      "income": "12–22 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, thường tham gia lập trình PLC, cấu hình HMI, đấu nối tín hiệu, chạy thử thiết bị, hỗ trợ bảo trì và xử lý lỗi hệ thống tự động.",
+      "insight": "Đây là giai đoạn xây nền kỹ thuật. Người mới nên ưu tiên hiểu điện điều khiển, cảm biến, biến tần, servo, khí nén, PLC và quy trình vận hành dây chuyền thay vì chỉ học một phần mềm lập trình.",
+      "tasks": [
+        "Lập trình PLC theo yêu cầu đơn giản",
+        "Cấu hình màn hình HMI và giao diện vận hành cơ bản",
+        "Kiểm tra tín hiệu cảm biến, động cơ, van, biến tần và thiết bị ngoại vi",
+        "Hỗ trợ chạy thử, nghiệm thu và xử lý lỗi hệ thống tại nhà máy"
+      ],
+      "skills": [
+        "Điện điều khiển",
+        "Lập trình PLC cơ bản",
+        "Đọc bản vẽ điện",
+        "Xử lý sự cố thiết bị"
+      ],
+      "next": [
+        "Nắm chắc nguyên lý điều khiển, mạch điện, tín hiệu vào/ra và an toàn điện",
+        "Làm được chương trình PLC cho máy hoặc cụm thiết bị độc lập",
+        "Hiểu cách cấu hình HMI, biến tần, servo, cảm biến và truyền thông công nghiệp cơ bản",
+        "Rèn kỹ năng đọc tài liệu kỹ thuật và ghi chép lỗi hệ thống rõ ràng"
+      ],
+      "fdi": {
+        "salary": "18–32 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu thiết bị, bản vẽ điện, thông số kỹ thuật và email kỹ thuật bằng tiếng Anh.",
+        "skills": "PLC, HMI, biến tần, servo, mạng truyền thông công nghiệp, xử lý sự cố, báo cáo kỹ thuật.",
+        "discipline": "Yêu cầu cao về an toàn điện, quy trình thay đổi chương trình, ghi nhận lỗi và tuân thủ tiêu chuẩn nhà máy."
+      }
+    },
+    {
+      "key": "senior-automation-engineer",
+      "title": "Kỹ sư tự động hóa cấp cao",
+      "income": "22–40 triệu/tháng",
+      "desc": "Phụ trách thiết kế, lập trình, tối ưu và xử lý các hệ thống điều khiển phức tạp hơn, có thể hướng dẫn kỹ sư trẻ và làm việc trực tiếp với nhà cung cấp hoặc khách hàng nội bộ.",
+      "insight": "Đây là bước chuyển từ làm theo yêu cầu sang tự thiết kế giải pháp. Kỹ sư cấp cao cần hiểu toàn hệ thống: điều khiển, truyền thông, cơ khí, an toàn máy, quy trình sản xuất và dữ liệu vận hành.",
+      "tasks": [
+        "Thiết kế logic điều khiển cho máy, dây chuyền hoặc khu vực sản xuất",
+        "Lập trình PLC/HMI nâng cao và cấu hình truyền thông công nghiệp",
+        "Tối ưu thời gian chu kỳ, độ ổn định và độ tin cậy của hệ thống",
+        "Phân tích lỗi khó, đề xuất cải tiến và hướng dẫn kỹ sư mới"
+      ],
+      "skills": [
+        "PLC nâng cao",
+        "SCADA cơ bản",
+        "Truyền thông công nghiệp",
+        "Phân tích và tối ưu hệ thống"
+      ],
+      "next": [
+        "Thiết kế được kiến trúc điều khiển cho dây chuyền hoặc khu vực sản xuất",
+        "Hiểu SCADA, cơ sở dữ liệu sản xuất và kết nối thiết bị với hệ thống giám sát",
+        "Biết chuẩn hóa chương trình, tài liệu kỹ thuật và quy trình sao lưu",
+        "Rèn kỹ năng quản lý nhóm nhỏ, lập kế hoạch chạy thử và phối hợp đa bộ phận"
+      ],
+      "fdi": {
+        "salary": "35–60 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên sâu và có thể trao đổi kỹ thuật với chuyên gia nước ngoài.",
+        "skills": "PLC đa hãng, SCADA, HMI, truyền thông công nghiệp, an toàn máy, tài liệu hóa hệ thống.",
+        "discipline": "Yêu cầu kiểm soát thay đổi chương trình chặt chẽ, tuân thủ an toàn và báo cáo kỹ thuật minh bạch."
+      }
+    },
+    {
+      "key": "automation-team-leader",
+      "title": "Trưởng nhóm tự động hóa",
+      "income": "35–65 triệu/tháng",
+      "desc": "Quản lý nhóm kỹ sư tự động hóa, phân công công việc, kiểm soát thiết kế, lập trình, chạy thử, bảo trì cải tiến và phối hợp với các bộ phận trong nhà máy hoặc dự án.",
+      "insight": "Trưởng nhóm không chỉ giỏi kỹ thuật mà phải biết tổ chức nguồn lực, quản lý tiến độ, kiểm soát rủi ro và đảm bảo hệ thống vận hành ổn định sau khi bàn giao.",
+      "tasks": [
+        "Phân công và kiểm tra công việc của kỹ sư tự động hóa",
+        "Rà soát thiết kế điện điều khiển, chương trình PLC/HMI/SCADA và tài liệu kỹ thuật",
+        "Lập kế hoạch chạy thử, cải tiến, bảo trì và nâng cấp hệ thống",
+        "Làm việc với sản xuất, bảo trì, cơ khí, công nghệ thông tin nhà máy và nhà cung cấp"
+      ],
+      "skills": [
+        "Quản lý nhóm kỹ thuật",
+        "Thiết kế hệ thống điều khiển",
+        "Quản lý chạy thử và nghiệm thu",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Quản lý được nhiều hệ thống hoặc nhiều dây chuyền cùng lúc",
+        "Biết lập ngân sách kỹ thuật, kế hoạch bảo trì cải tiến và danh mục rủi ro",
+        "Hiểu tích hợp dữ liệu sản xuất, truy xuất nguồn gốc, báo cáo hiệu suất thiết bị",
+        "Rèn năng lực đào tạo đội ngũ, chuẩn hóa kỹ thuật và quản lý nhà cung cấp"
+      ],
+      "fdi": {
+        "salary": "55–90 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp kỹ thuật, viết báo cáo, trao đổi với nhà cung cấp và chuyên gia tập đoàn.",
+        "skills": "Quản lý nhóm, SCADA, hệ thống điều khiển phân tán, dữ liệu sản xuất, an toàn máy, quản lý dự án kỹ thuật.",
+        "discipline": "Áp lực cao về thời gian dừng máy, an toàn, chất lượng vận hành và tiến độ dự án."
+      }
+    },
+    {
+      "key": "automation-manager",
+      "title": "Trưởng phòng tự động hóa",
+      "income": "55–100 triệu/tháng",
+      "desc": "Quản lý phòng tự động hóa hoặc bộ phận kỹ thuật điều khiển, chịu trách nhiệm chiến lược tự động hóa, tiêu chuẩn kỹ thuật, dự án nâng cấp, đội ngũ kỹ sư và hiệu quả vận hành hệ thống.",
+      "insight": "Ở cấp trưởng phòng, kỹ thuật chuyên sâu vẫn quan trọng nhưng chưa đủ. Người làm tốt cần hiểu chiến lược nhà máy, năng suất, chất lượng, chi phí, an toàn và chuyển đổi số trong sản xuất.",
+      "tasks": [
+        "Xây dựng tiêu chuẩn kỹ thuật tự động hóa cho nhà máy hoặc doanh nghiệp",
+        "Quản lý danh mục dự án tự động hóa, cải tiến và nâng cấp dây chuyền",
+        "Lập ngân sách, lựa chọn nhà cung cấp và kiểm soát hiệu quả đầu tư",
+        "Phối hợp với sản xuất, bảo trì, chất lượng, công nghệ thông tin và ban lãnh đạo"
+      ],
+      "skills": [
+        "Chiến lược tự động hóa",
+        "Quản lý dự án kỹ thuật",
+        "Quản lý ngân sách",
+        "Lãnh đạo phòng ban"
+      ],
+      "next": [
+        "Nắm vững chiến lược nhà máy thông minh và chuyển đổi số sản xuất",
+        "Biết đánh giá hiệu quả đầu tư tự động hóa bằng năng suất, chất lượng, chi phí và an toàn",
+        "Có năng lực quản trị rủi ro kỹ thuật và an ninh mạng công nghiệp",
+        "Phát triển tư duy điều hành cấp cao trong sản xuất hoặc kỹ thuật"
+      ],
+      "fdi": {
+        "salary": "85–150 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, nhà cung cấp quốc tế, chuyên gia nước ngoài và lãnh đạo nhà máy.",
+        "skills": "Chiến lược tự động hóa, nhà máy thông minh, quản lý dự án, ngân sách, an toàn máy, dữ liệu sản xuất.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm về độ ổn định dây chuyền, hiệu quả đầu tư và năng lực đội ngũ."
+      }
+    },
+    {
+      "key": "automation-director",
+      "title": "Giám đốc tự động hóa",
+      "income": "90–250+ triệu/tháng",
+      "desc": "Cấp lãnh đạo cao trong mảng tự động hóa, phụ trách chiến lược tự động hóa nhiều nhà máy, chuyển đổi số sản xuất, tiêu chuẩn kỹ thuật, đầu tư công nghệ, năng suất và năng lực cạnh tranh vận hành.",
+      "insight": "Ở cấp giám đốc tự động hóa, năng lực lập trình chỉ là nền tảng. Điều quan trọng hơn là tầm nhìn công nghệ, quản trị đầu tư, tiêu chuẩn hóa hệ thống, an toàn, dữ liệu sản xuất và năng lực dẫn dắt thay đổi trong tổ chức.",
+      "tasks": [
+        "Xây dựng chiến lược tự động hóa và nhà máy thông minh cấp doanh nghiệp",
+        "Quản lý danh mục đầu tư công nghệ, dây chuyền, robot, SCADA và dữ liệu sản xuất",
+        "Làm việc với ban lãnh đạo, nhà máy, đối tác công nghệ và tập đoàn mẹ",
+        "Định hướng chuẩn kỹ thuật, an toàn máy, an ninh mạng công nghiệp và phát triển đội ngũ"
+      ],
+      "skills": [
+        "Lãnh đạo công nghệ sản xuất",
+        "Quản trị đầu tư tự động hóa",
+        "Chiến lược nhà máy thông minh",
+        "Quản trị thay đổi tổ chức"
+      ],
+      "next": [
+        "Giám đốc kỹ thuật nhà máy",
+        "Giám đốc vận hành sản xuất",
+        "Tư vấn chiến lược tự động hóa",
+        "Lãnh đạo chuyển đổi số công nghiệp"
+      ],
+      "fdi": {
+        "salary": "150–350+ triệu/tháng tùy quy mô tập đoàn và số lượng nhà máy",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành, có thể trình bày chiến lược, ngân sách và hiệu quả đầu tư với tập đoàn hoặc đối tác quốc tế.",
+        "skills": "Chiến lược tự động hóa, quản trị danh mục dự án, dữ liệu sản xuất, an ninh mạng công nghiệp, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, hiệu quả đầu tư, an toàn, tính liên tục sản xuất và trách nhiệm chiến lược."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-tu-dong-hoa",
+      "title": "Kỹ sư tự động hóa",
+      "short": "Thiết kế, lập trình, chạy thử và xử lý sự cố hệ thống điều khiển tự động trong nhà máy.",
+      "subtitle": "Vị trí nền tảng của nghề tự động hóa công nghiệp.",
+      "role": "Lập trình và vận hành hệ thống điều khiển tự động, đảm bảo máy móc, dây chuyền và thiết bị sản xuất hoạt động ổn định, an toàn và đúng yêu cầu kỹ thuật.",
+      "responsibilities": [
+        "Đảm bảo hệ thống điều khiển hoạt động đúng logic và an toàn.",
+        "Hỗ trợ xử lý sự cố thiết bị, tín hiệu, chương trình và truyền thông.",
+        "Phối hợp với sản xuất, bảo trì, cơ khí và nhà cung cấp thiết bị."
+      ],
+      "tasks": [
+        "Đọc bản vẽ điện và kiểm tra tín hiệu vào/ra.",
+        "Lập trình PLC, cấu hình HMI và kiểm tra thiết bị ngoại vi.",
+        "Chạy thử máy, ghi nhận lỗi và hiệu chỉnh thông số.",
+        "Lập tài liệu kỹ thuật, hướng dẫn vận hành và bàn giao hệ thống."
+      ],
+      "skills": [
+        "Điện điều khiển",
+        "PLC",
+        "HMI",
+        "Đọc bản vẽ điện"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành tự động hóa, điện – điện tử, cơ điện tử, điều khiển tự động, kỹ thuật điện hoặc ngành kỹ thuật liên quan.",
+        "Người trái ngành kỹ thuật có thể chuyển sang nếu có nền tảng điện, lập trình và thực hành thiết bị đủ tốt."
+      ],
+      "day": [
+        "Sáng kiểm tra trạng thái dây chuyền, danh sách lỗi hoặc công việc lập trình cần xử lý.",
+        "Trong ngày lập trình, kiểm tra tín hiệu, phối hợp chạy thử và xử lý sự cố phát sinh.",
+        "Cuối ngày cập nhật thay đổi chương trình, ghi nhận lỗi, sao lưu dữ liệu và báo cáo kỹ thuật."
+      ],
+      "next": "Muốn lên kỹ sư tự động hóa cấp cao cần học sâu PLC, HMI, SCADA, truyền thông công nghiệp, an toàn máy và tối ưu dây chuyền."
+    },
+    {
+      "key": "ky-su-scada",
+      "title": "Kỹ sư SCADA",
+      "short": "Thiết kế, cấu hình và vận hành hệ thống giám sát – điều khiển dữ liệu cho nhà máy hoặc hạ tầng kỹ thuật.",
+      "subtitle": "Vai trò kết nối giữa thiết bị hiện trường, phòng điều khiển và dữ liệu sản xuất.",
+      "role": "Xây dựng hệ thống giám sát, cảnh báo, thu thập dữ liệu và điều khiển từ xa cho dây chuyền, trạm, nhà máy hoặc hệ thống năng lượng – nước – hạ tầng.",
+      "responsibilities": [
+        "Đảm bảo dữ liệu thiết bị được thu thập chính xác và hiển thị rõ ràng.",
+        "Thiết lập cảnh báo, phân quyền, lịch sử vận hành và báo cáo hệ thống.",
+        "Phối hợp với kỹ sư PLC, công nghệ thông tin nhà máy và vận hành."
+      ],
+      "tasks": [
+        "Cấu hình giao diện giám sát, màn hình vận hành và sơ đồ công nghệ.",
+        "Kết nối SCADA với PLC, cảm biến, bộ đo và cơ sở dữ liệu.",
+        "Thiết lập cảnh báo, xu hướng dữ liệu, báo cáo và phân quyền người dùng.",
+        "Kiểm tra tính ổn định, sao lưu cấu hình và hỗ trợ xử lý lỗi truyền thông."
+      ],
+      "skills": [
+        "SCADA",
+        "Truyền thông công nghiệp",
+        "Cơ sở dữ liệu cơ bản",
+        "Tư duy hệ thống"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành tự động hóa, điện – điện tử, công nghệ thông tin công nghiệp, điều khiển hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm PLC, mạng công nghiệp và hệ thống giám sát nhà máy."
+      ],
+      "day": [
+        "Sáng kiểm tra trạng thái kết nối, cảnh báo, dữ liệu và yêu cầu vận hành.",
+        "Trong ngày cấu hình giao diện, kiểm tra truyền thông, làm việc với PLC và cơ sở dữ liệu.",
+        "Cuối ngày sao lưu cấu hình, ghi nhận thay đổi và cập nhật tài liệu hệ thống."
+      ],
+      "next": "Có thể phát triển thành kỹ sư tự động hóa cấp cao, kỹ sư tích hợp hệ thống, trưởng nhóm tự động hóa hoặc chuyên gia dữ liệu sản xuất."
+    },
+    {
+      "key": "ky-su-tich-hop-he-thong",
+      "title": "Kỹ sư tích hợp hệ thống",
+      "short": "Kết nối PLC, HMI, SCADA, robot, cảm biến, thiết bị đo và dữ liệu nhà máy thành một hệ thống vận hành đồng bộ.",
+      "subtitle": "Vai trò phù hợp với người có tư duy tổng thể và thích xử lý các hệ thống phức tạp.",
+      "role": "Thiết kế, kết nối, chạy thử và tối ưu các hệ thống tự động hóa nhiều thiết bị, nhiều giao thức và nhiều bộ phận tham gia.",
+      "responsibilities": [
+        "Đảm bảo các thiết bị và phần mềm trong hệ thống giao tiếp ổn định.",
+        "Tích hợp dữ liệu vận hành phục vụ giám sát, truy xuất nguồn gốc và cải tiến sản xuất.",
+        "Giảm rủi ro xung đột kỹ thuật giữa thiết bị, nhà cung cấp và yêu cầu vận hành."
+      ],
+      "tasks": [
+        "Khảo sát yêu cầu kỹ thuật và đề xuất kiến trúc hệ thống.",
+        "Kết nối PLC, SCADA, robot, cảm biến, máy đo và hệ thống dữ liệu.",
+        "Chạy thử tích hợp, kiểm tra liên động, an toàn và truyền thông.",
+        "Lập tài liệu cấu hình, sơ đồ kết nối và quy trình khôi phục hệ thống."
+      ],
+      "skills": [
+        "Kiến trúc hệ thống điều khiển",
+        "Truyền thông công nghiệp",
+        "Tích hợp dữ liệu",
+        "Quản lý chạy thử"
+      ],
+      "degree": [
+        "Đại học ngành tự động hóa, điều khiển, điện – điện tử, cơ điện tử, công nghệ thông tin công nghiệp hoặc ngành kỹ thuật liên quan.",
+        "Ưu tiên người đã từng làm PLC, SCADA, robot hoặc triển khai dự án nhà máy."
+      ],
+      "day": [
+        "Sáng rà soát yêu cầu tích hợp, trạng thái thiết bị và danh sách lỗi cần xử lý.",
+        "Trong ngày làm việc với nhiều nhóm kỹ thuật để cấu hình, kiểm tra truyền thông và chạy thử liên động.",
+        "Cuối ngày cập nhật tài liệu, ghi nhận rủi ro và kế hoạch kiểm thử tiếp theo."
+      ],
+      "next": "Có thể phát triển thành trưởng nhóm tự động hóa, quản lý dự án kỹ thuật, chuyên gia tích hợp nhà máy thông minh hoặc trưởng phòng tự động hóa."
+    }
+  ],
+  "skills": [
+    {
+      "name": "PLC",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Điện điều khiển",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "SCADA/HMI",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Truyền thông công nghiệp",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Xử lý sự cố dây chuyền",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm và nền tảng kỹ thuật",
+      "items": [
+        {
+          "text": "TIA Portal",
+          "url": ""
+        },
+        {
+          "text": "Studio 5000",
+          "url": ""
+        },
+        {
+          "text": "GX Works",
+          "url": ""
+        },
+        {
+          "text": "CX-One / Sysmac Studio",
+          "url": ""
+        },
+        {
+          "text": "WinCC",
+          "url": ""
+        },
+        {
+          "text": "AVEVA System Platform / InTouch",
+          "url": ""
+        },
+        {
+          "text": "Ignition SCADA",
+          "url": ""
+        },
+        {
+          "text": "AutoCAD Electrical",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Thiết bị và công nghệ",
+      "items": [
+        {
+          "text": "PLC",
+          "url": ""
+        },
+        {
+          "text": "HMI",
+          "url": ""
+        },
+        {
+          "text": "SCADA",
+          "url": ""
+        },
+        {
+          "text": "Biến tần",
+          "url": ""
+        },
+        {
+          "text": "Servo",
+          "url": ""
+        },
+        {
+          "text": "Cảm biến công nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Robot công nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Mạng truyền thông công nghiệp",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Chứng chỉ an toàn điện",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ lập trình PLC",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ robot công nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn máy",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kỹ thuật tự động hóa",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức an ninh mạng công nghiệp",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết và kiểm tra đoạn mã PLC đơn giản",
+      "Trung bình",
+      "AI có thể gợi ý logic, cấu trúc chương trình và phát hiện lỗi cơ bản, nhưng vẫn cần kỹ sư kiểm tra trên thiết bị thật và đảm bảo an toàn vận hành."
+    ],
+    [
+      "Phân tích dữ liệu vận hành và cảnh báo lỗi",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ phát hiện bất thường, dự báo lỗi và phân tích dữ liệu cảm biến nếu hệ thống thu thập dữ liệu đủ tốt."
+    ],
+    [
+      "Thiết kế giao diện giám sát và báo cáo",
+      "Trung bình",
+      "AI có thể hỗ trợ tạo báo cáo, gợi ý bố cục giao diện và tổng hợp dữ liệu, nhưng cần kỹ sư hiểu quy trình sản xuất để thiết kế đúng nhu cầu vận hành."
+    ],
+    [
+      "Xử lý sự cố hiện trường và chạy thử dây chuyền",
+      "Thấp",
+      "Công việc phụ thuộc vào thiết bị thật, tín hiệu, đấu nối, an toàn, cơ khí, con người và nhiều tình huống khó chuẩn hóa."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Nâng cấp từ lập trình PLC đơn lẻ sang thiết kế hệ thống điều khiển, SCADA, dữ liệu sản xuất và tích hợp nhà máy.",
+      "Học cách dùng AI để hỗ trợ phân tích lỗi, tạo tài liệu, kiểm tra logic và tối ưu báo cáo kỹ thuật.",
+      "Hiểu an toàn máy, an toàn điện, an ninh mạng công nghiệp và quản lý thay đổi chương trình.",
+      "Phát triển năng lực kết nối tự động hóa với sản xuất, bảo trì, chất lượng, dữ liệu và quản trị nhà máy.",
+      "Rèn tiếng Anh kỹ thuật để đọc tài liệu thiết bị, làm việc với chuyên gia nước ngoài và tham gia dự án FDI."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhà máy thông minh làm tăng nhu cầu tự động hóa",
+      "Sản xuất điện tử, bán dẫn, thực phẩm, dược phẩm, logistics, năng lượng và công nghiệp chế tạo đều cần hệ thống điều khiển ổn định, dữ liệu thời gian thực và tự động hóa cao hơn."
+    ],
+    [
+      "Kỹ sư chỉ biết đấu nối hoặc lập trình đơn giản sẽ giảm lợi thế",
+      "Các công cụ AI, phần mềm cấu hình và thư viện chương trình sẽ hỗ trợ mạnh phần việc lặp lại, buộc kỹ sư phải hiểu hệ thống, an toàn, dữ liệu và tối ưu sản xuất."
+    ],
+    [
+      "Tự động hóa gắn chặt với dữ liệu và bán dẫn",
+      "Các nhà máy công nghệ cao cần kỹ sư có nền tảng điều khiển, thiết bị, robot, SCADA, dữ liệu sản xuất và khả năng phối hợp với công nghệ thông tin công nghiệp."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "PLC Engineer",
+      "url": "/nghe-nghiep/plc-engineer",
+      "desc": "Hướng chuyên sâu vào lập trình PLC, điều khiển máy, dây chuyền và hệ thống thiết bị công nghiệp."
+    },
+    {
+      "title": "Robot công nghiệp",
+      "url": "/nghe-nghiep/robot-cong-nghiep",
+      "desc": "Phù hợp người muốn chuyển sang lập trình, vận hành, tích hợp và tối ưu robot trong sản xuất."
+    },
+    {
+      "title": "Kỹ sư cơ điện công trình",
+      "url": "/nghe-nghiep/ky-su-co-dien-cong-trinh",
+      "desc": "Gần với tự động hóa ở phần điện, điều khiển, hệ thống kỹ thuật tòa nhà, BMS và thiết bị cơ điện."
+    }
+  ],
+  "market": [
+    [
+      "Thành phố Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều nhà máy điện tử, trung tâm nghiên cứu, doanh nghiệp tích hợp hệ thống, khu công nghiệp vệ tinh và nhu cầu kỹ sư cho tự động hóa, SCADA, thiết bị công nghiệp."
+    ],
+    [
+      "Thành phố Hồ Chí Minh",
+      "Rất cao",
+      "Nhu cầu lớn từ nhà máy, khu công nghiệp, doanh nghiệp tích hợp hệ thống, thực phẩm, dược phẩm, logistics, bao bì, cơ khí và tự động hóa tòa nhà."
+    ],
+    [
+      "Tỉnh Bắc Ninh mới",
+      "Rất cao",
+      "Cụm công nghiệp điện tử, bán dẫn, linh kiện, lắp ráp và chuỗi cung ứng công nghệ cao tạo nhu cầu mạnh về PLC, SCADA, bảo trì tự động hóa và tích hợp hệ thống."
+    ],
+    [
+      "Tỉnh Thái Nguyên",
+      "Cao",
+      "Mạnh về điện tử, thiết bị, sản xuất công nghệ cao và có thêm tín hiệu mở rộng liên quan đến kiểm thử bán dẫn, giúp tăng nhu cầu kỹ sư thiết bị và tự động hóa."
+    ],
+    [
+      "Thành phố Hải Phòng",
+      "Cao",
+      "Nhu cầu đến từ cảng biển, logistics, ô tô, điện tử, công nghiệp chế tạo, khu kinh tế và các nhà máy FDI cần tự động hóa dây chuyền."
+    ],
+    [
+      "Tỉnh Đồng Nai mới",
+      "Cao",
+      "Tập trung nhiều khu công nghiệp, sản xuất cơ khí, nhựa, điện tử, logistics và nhà máy FDI cần tự động hóa, bảo trì và tích hợp hệ thống."
+    ],
+    [
+      "Tỉnh Tây Ninh mới",
+      "Trung bình – cao",
+      "Sau sắp xếp địa giới, khu vực này có lợi thế công nghiệp cửa ngõ phía Nam, nhu cầu ở sản xuất, chế biến, cơ khí, bao bì và tự động hóa nhà máy."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh khi dây chuyền dừng, máy lỗi, dự án chạy thử trễ hoặc hệ thống cần khôi phục nhanh.",
+        "Sai sót trong chương trình điều khiển, đấu nối hoặc cấu hình có thể ảnh hưởng đến an toàn, sản lượng và chất lượng sản phẩm.",
+        "Giai đoạn lắp đặt, chạy thử, nghiệm thu hoặc nâng cấp nhà máy thường phải làm ngoài giờ, đi công tác hoặc hỗ trợ khẩn cấp."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Làm tại nhà máy ổn định thường có lịch rõ hơn, nhưng vẫn có thể trực sự cố hoặc làm theo ca tùy mô hình sản xuất.",
+        "Làm cho công ty tích hợp hệ thống thường phải đi dự án, đi công tác và theo tiến độ khách hàng nhiều hơn.",
+        "Khi lên cấp quản lý, ít trực tiếp đấu nối hơn nhưng áp lực về tiến độ, ngân sách, nhân sự và hiệu quả hệ thống tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Có thể phải làm việc trong môi trường nhà máy có tiếng ồn, nhiệt, bụi, khu vực điện hoặc máy móc đang vận hành.",
+        "Thời gian chạy thử, xử lý lỗi hoặc hỗ trợ dây chuyền có thể gây thiếu ngủ và căng thẳng tinh thần.",
+        "Cần tuân thủ bảo hộ lao động, an toàn điện, khóa nguồn an toàn và kiểm soát rủi ro khi làm việc với máy."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Kỹ sư tự động hóa giỏi không chỉ lập trình PLC mà còn phải hiểu quy trình sản xuất và con người vận hành.",
+        "Người chỉ biết một hãng PLC hoặc một loại máy sẽ dễ bị giới hạn cơ hội.",
+        "Thu nhập tăng mạnh khi kỹ sư hiểu SCADA, robot, dữ liệu sản xuất, an toàn máy, tiếng Anh và quản lý dự án."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học lập trình PLC trên mô phỏng nhưng không hiểu điện điều khiển, tín hiệu và thiết bị thực tế.",
+    "Không đọc kỹ bản vẽ điện, tài liệu thiết bị và quy trình an toàn trước khi sửa chương trình.",
+    "Không sao lưu chương trình, không ghi nhận thay đổi và không quản lý phiên bản cấu hình.",
+    "Chỉ tập trung vào chạy được máy mà bỏ qua an toàn, khả năng bảo trì và tài liệu bàn giao.",
+    "Không học SCADA, truyền thông công nghiệp, dữ liệu sản xuất, robot và tiếng Anh kỹ thuật."
+  ],
+  "faq": [
+    [
+      "Nghề tự động hóa công nghiệp có dễ xin việc không?",
+      "Có. Nhu cầu khá ổn định trong nhà máy, công ty tích hợp hệ thống, điện tử, bán dẫn, thực phẩm, dược phẩm, logistics, năng lượng và công nghiệp chế tạo. Tuy nhiên, vị trí tốt thường yêu cầu biết PLC, HMI, đọc bản vẽ điện, xử lý sự cố và có kinh nghiệm thiết bị thực tế."
+    ],
+    [
+      "Tự động hóa công nghiệp khác cơ điện tử như thế nào?",
+      "Cơ điện tử là nền tảng rộng kết hợp cơ khí, điện, điều khiển và lập trình. Tự động hóa công nghiệp tập trung hơn vào hệ thống điều khiển nhà máy, PLC, HMI, SCADA, cảm biến, truyền động, robot và dây chuyền sản xuất."
+    ],
+    [
+      "Người mới nên học PLC hãng nào trước?",
+      "Nên bắt đầu với một hệ phổ biến như Siemens, Mitsubishi, Omron hoặc Allen-Bradley tùy thị trường việc làm mục tiêu. Quan trọng hơn là hiểu nguyên lý PLC, tín hiệu vào/ra, liên động an toàn, truyền thông và cách đọc tài liệu thiết bị."
+    ],
+    [
+      "Làm tự động hóa có phải đi công tác nhiều không?",
+      "Có thể có. Nếu làm cho công ty tích hợp hệ thống, kỹ sư thường đi lắp đặt, chạy thử và nghiệm thu tại nhà máy khách hàng. Nếu làm kỹ sư tự động hóa nội bộ nhà máy, lịch thường ổn định hơn nhưng có thể phải trực sự cố hoặc làm theo ca."
+    ],
+    [
+      "AI có thay thế kỹ sư tự động hóa không?",
+      "AI sẽ hỗ trợ viết tài liệu, phân tích lỗi, kiểm tra logic và xử lý dữ liệu vận hành, nhưng khó thay thế hoàn toàn kỹ sư tự động hóa vì công việc liên quan đến thiết bị thật, an toàn, chạy thử, xử lý sự cố và trách nhiệm vận hành."
+    ],
+    [
+      "Muốn lên trưởng phòng hoặc giám đốc tự động hóa cần gì?",
+      "Cần vượt khỏi kỹ năng lập trình để hiểu chiến lược nhà máy, quản lý dự án, ngân sách, an toàn máy, dữ liệu sản xuất, đội ngũ kỹ sư, nhà cung cấp và hiệu quả đầu tư tự động hóa."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về điều khiển – tự động hóa, điện – điện tử, cơ điện tử, hệ thống công nghiệp và nghiên cứu kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng mạnh về tự động hóa, điện – điện tử, cơ điện tử, kỹ thuật điều khiển và kết nối doanh nghiệp sản xuất.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Phù hợp người muốn học thực hành kỹ thuật, điện công nghiệp, điều khiển, cơ điện tử và tự động hóa nhà máy.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp Hà Nội",
+      "strength": "Có thế mạnh đào tạo điện, điện tử, tự động hóa, cơ điện tử và kỹ thuật ứng dụng cho sản xuất công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp TP.HCM",
+      "strength": "Phù hợp với hướng điện công nghiệp, tự động hóa, điều khiển, bảo trì và vận hành hệ thống nhà máy.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Giao thông Vận tải",
+      "strength": "Có nền tảng kỹ thuật điện, điều khiển, tự động hóa và hệ thống kỹ thuật trong hạ tầng, giao thông, năng lượng.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Tự động hóa công nghiệp là nghề có triển vọng tốt trong giai đoạn Việt Nam mở rộng sản xuất công nghệ cao, điện tử, bán dẫn, logistics và nhà máy thông minh. Đây là nghề phù hợp với người thích kỹ thuật thực tế, logic điều khiển, thiết bị và dây chuyền sản xuất. Để đi xa, kỹ sư cần không chỉ biết PLC mà còn phải hiểu SCADA, truyền thông công nghiệp, robot, dữ liệu sản xuất, an toàn máy, tiếng Anh kỹ thuật, quản lý dự án và chiến lược tự động hóa cấp nhà máy."
+}

@@ -1,0 +1,688 @@
+{
+    "context": {
+        "field": "Nh\u00e0 n\u01b0\u1edbc \u2013 C\u00f4ng quy\u1ec1n \u2013 An ninh",
+        "fieldUrl": "/linh-vuc/nha-nuoc-cong-quyen-an-ninh",
+        "type": "H\u1ed3 s\u01a1 ngh\u1ec1 nghi\u1ec7p"
+    },
+    "title": "Ch\u00ednh s\u00e1ch c\u00f4ng",
+    "lead": "Ngh\u1ec1 ch\u00ednh s\u00e1ch c\u00f4ng ph\u00f9 h\u1ee3p v\u1edbi ng\u01b0\u1eddi quan t\u00e2m \u0111\u1ebfn qu\u1ea3n tr\u1ecb x\u00e3 h\u1ed9i, ph\u00e1p lu\u1eadt, d\u1eef li\u1ec7u, ph\u00e1t tri\u1ec3n kinh t\u1ebf \u2013 x\u00e3 h\u1ed9i v\u00e0 t\u00e1c \u0111\u1ed9ng c\u1ee7a quy\u1ebft \u0111\u1ecbnh nh\u00e0 n\u01b0\u1edbc \u0111\u1ebfn ng\u01b0\u1eddi d\u00e2n, doanh nghi\u1ec7p. \u0110\u00e2y l\u00e0 ngh\u1ec1 \u0111\u00f2i h\u1ecfi t\u01b0 duy ph\u00e2n t\u00edch, kh\u1ea3 n\u0103ng vi\u1ebft t\u1ed1t, hi\u1ec3u h\u1ec7 th\u1ed1ng c\u00f4ng quy\u1ec1n v\u00e0 bi\u1ebft c\u00e2n b\u1eb1ng gi\u1eefa m\u1ee5c ti\u00eau ch\u00ednh s\u00e1ch, ngu\u1ed3n l\u1ef1c th\u1ef1c thi, l\u1ee3i \u00edch c\u00e1c b\u00ean v\u00e0 t\u00ednh kh\u1ea3 thi. Trong b\u1ed1i c\u1ea3nh Vi\u1ec7t Nam tinh g\u1ecdn b\u1ed9 m\u00e1y, s\u1eafp x\u1ebfp \u0111\u01a1n v\u1ecb h\u00e0nh ch\u00ednh, \u0111\u1ea9y m\u1ea1nh chuy\u1ec3n \u0111\u1ed5i s\u1ed1 v\u00e0 qu\u1ea3n tr\u1ecb d\u1ef1a tr\u00ean d\u1eef li\u1ec7u, ng\u01b0\u1eddi l\u00e0m ch\u00ednh s\u00e1ch c\u00f4ng c\u1ea7n v\u01b0\u1ee3t kh\u1ecfi vi\u1ec7c so\u1ea1n th\u1ea3o v\u0103n b\u1ea3n, n\u00e2ng c\u1ea5p n\u0103ng l\u1ef1c nghi\u00ean c\u1ee9u, \u0111\u00e1nh gi\u00e1 t\u00e1c \u0111\u1ed9ng, tham v\u1ea5n, ph\u00e2n t\u00edch d\u1eef li\u1ec7u v\u00e0 thi\u1ebft k\u1ebf gi\u1ea3i ph\u00e1p th\u1ef1c thi.",
+    "planUrl": "/cong-cu/ke-hoach-thang-tien",
+    "compareUrl": "/cong-cu/so-sanh-nghe",
+    "metrics": [
+        {
+            "icon": "ci-icon-stability",
+            "value": "8/10",
+            "label": "\u0110\u1ed9 \u1ed5n \u0111\u1ecbnh"
+        },
+        {
+            "icon": "ci-icon-income",
+            "value": "7/10",
+            "label": "Thu nh\u1eadp d\u00e0i h\u1ea1n"
+        },
+        {
+            "icon": "ci-icon-ai",
+            "value": "5/10",
+            "label": "AI \u1ea3nh h\u01b0\u1edfng"
+        },
+        {
+            "icon": "ci-icon-competition",
+            "value": "8/10",
+            "label": "\u00c1p l\u1ef1c c\u00f4ng vi\u1ec7c"
+        }
+    ],
+    "fit": {
+        "chips": [
+            [
+                "Th\u00edch ph\u00e2n t\u00edch x\u00e3 h\u1ed9i",
+                "ci-good"
+            ],
+            [
+                "Vi\u1ebft t\u1ed1t",
+                "ci-good"
+            ],
+            [
+                "Quan t\u00e2m ph\u00e1p lu\u1eadt",
+                "ci-good"
+            ],
+            [
+                "C\u1ea7n ki\u00ean nh\u1eabn v\u1edbi quy tr\u00ecnh",
+                "ci-warn"
+            ],
+            [
+                "Kh\u00f4ng h\u1ee3p ng\u01b0\u1eddi th\u00edch k\u1ebft qu\u1ea3 t\u1ee9c th\u00ec",
+                "ci-risk"
+            ]
+        ],
+        "scores": [
+            [
+                "H\u01b0\u1edbng n\u1ed9i",
+                "Trung b\u00ecnh \u2013 cao"
+            ],
+            [
+                "Logic ch\u00ednh s\u00e1ch",
+                "R\u1ea5t cao"
+            ],
+            [
+                "Giao ti\u1ebfp",
+                "Cao"
+            ],
+            [
+                "S\u00e1ng t\u1ea1o",
+                "Trung b\u00ecnh \u2013 cao"
+            ]
+        ],
+        "success_traits": [
+            "C\u00f3 t\u01b0 duy h\u1ec7 th\u1ed1ng, nh\u00ecn \u0111\u01b0\u1ee3c m\u1ed1i li\u00ean h\u1ec7 gi\u1eefa ph\u00e1p lu\u1eadt, ng\u00e2n s\u00e1ch, t\u1ed5 ch\u1ee9c th\u1ef1c thi v\u00e0 t\u00e1c \u0111\u1ed9ng x\u00e3 h\u1ed9i.",
+            "Vi\u1ebft b\u00e1o c\u00e1o, t\u1edd tr\u00ecnh, \u0111\u1ec1 \u00e1n v\u00e0 b\u1ea3n ghi nh\u1edb ch\u00ednh s\u00e1ch r\u00f5 r\u00e0ng, c\u00f3 l\u1eadp lu\u1eadn v\u00e0 b\u1eb1ng ch\u1ee9ng.",
+            "Bi\u1ebft thu th\u1eadp d\u1eef li\u1ec7u, ph\u00e2n t\u00edch v\u1ea5n \u0111\u1ec1, \u0111\u00e1nh gi\u00e1 ph\u01b0\u01a1ng \u00e1n v\u00e0 d\u1ef1 b\u00e1o r\u1ee7i ro ch\u00ednh s\u00e1ch.",
+            "Ki\u00ean nh\u1eabn v\u1edbi quy tr\u00ecnh h\u00e0nh ch\u00ednh, tham v\u1ea5n nhi\u1ec1u b\u00ean v\u00e0 c\u00e1c v\u00f2ng ch\u1ec9nh s\u1eeda v\u0103n b\u1ea3n."
+        ]
+    },
+    "profile": [
+        [
+            "T\u00ean ngh\u1ec1",
+            "Ch\u00ednh s\u00e1ch c\u00f4ng"
+        ],
+        [
+            "T\u00ean qu\u1ed1c t\u1ebf",
+            "Public Policy"
+        ],
+        [
+            "L\u0129nh v\u1ef1c",
+            "Nh\u00e0 n\u01b0\u1edbc \u2013 c\u00f4ng quy\u1ec1n \u2013 an ninh"
+        ],
+        [
+            "Nh\u00f3m t\u00ednh ch\u1ea5t",
+            "Nghi\u00ean c\u1ee9u, qu\u1ea3n l\u00fd c\u00f4ng, ph\u00e1p lu\u1eadt, ho\u1ea1ch \u0111\u1ecbnh"
+        ],
+        [
+            "Th\u1eddi gian \u1ed5n \u0111\u1ecbnh",
+            "4\u20136 n\u0103m"
+        ],
+        [
+            "\u0110\u1ed9 tu\u1ed5i ph\u00e1t tri\u1ec3n m\u1ea1nh",
+            "27\u201345"
+        ],
+        [
+            "M\u00f4i tr\u01b0\u1eddng",
+            "C\u01a1 quan nh\u00e0 n\u01b0\u1edbc, vi\u1ec7n nghi\u00ean c\u1ee9u, t\u1ed5 ch\u1ee9c qu\u1ed1c t\u1ebf, \u0111\u01a1n v\u1ecb t\u01b0 v\u1ea5n, doanh nghi\u1ec7p c\u00f3 b\u1ed9 ph\u1eadn quan h\u1ec7 ch\u00ednh s\u00e1ch"
+        ],
+        [
+            "M\u1ee9c \u0111\u1ed9 c\u0103ng th\u1eb3ng",
+            "Trung b\u00ecnh \u2013 cao"
+        ],
+        [
+            "C\u1eadp nh\u1eadt ph\u00e1p lu\u1eadt/ch\u00ednh s\u00e1ch",
+            "R\u1ea5t cao"
+        ],
+        [
+            "M\u1ea1ng l\u01b0\u1edbi quan h\u1ec7 c\u1ea7n x\u00e2y d\u1ef1ng",
+            "C\u01a1 quan qu\u1ea3n l\u00fd, vi\u1ec7n nghi\u00ean c\u1ee9u, chuy\u00ean gia ph\u00e1p l\u00fd, chuy\u00ean gia kinh t\u1ebf, \u0111\u1ecba ph\u01b0\u01a1ng, hi\u1ec7p h\u1ed9i ng\u00e0nh ngh\u1ec1, t\u1ed5 ch\u1ee9c ph\u00e1t tri\u1ec3n, doanh nghi\u1ec7p v\u00e0 c\u1ed9ng \u0111\u1ed3ng th\u1ee5 h\u01b0\u1edfng"
+        ]
+    ],
+    "path": [
+        {
+            "key": "public-policy-officer",
+            "title": "Chuy\u00ean vi\u00ean ch\u00ednh s\u00e1ch c\u00f4ng",
+            "income": "10\u201318 tri\u1ec7u/th\u00e1ng",
+            "desc": "C\u1ea5p kh\u1edfi \u0111\u1ea7u trong ngh\u1ec1, th\u01b0\u1eddng tham gia thu th\u1eadp th\u00f4ng tin, t\u1ed5ng h\u1ee3p t\u00e0i li\u1ec7u, vi\u1ebft b\u00e1o c\u00e1o, h\u1ed7 tr\u1ee3 x\u00e2y d\u1ef1ng \u0111\u1ec1 \u00e1n, ch\u01b0\u01a1ng tr\u00ecnh ho\u1eb7c v\u0103n b\u1ea3n ch\u00ednh s\u00e1ch.",
+            "insight": "\u0110\u00e2y l\u00e0 giai \u0111o\u1ea1n x\u00e2y n\u1ec1n t\u1ea3ng. Ng\u01b0\u1eddi m\u1edbi c\u1ea7n h\u1ecdc c\u00e1ch \u0111\u1ecdc v\u0103n b\u1ea3n ph\u00e1p lu\u1eadt, hi\u1ec3u quy tr\u00ecnh ch\u00ednh s\u00e1ch, vi\u1ebft ng\u1eafn g\u1ecdn v\u00e0 d\u00f9ng d\u1eef li\u1ec7u \u0111\u1ec3 ch\u1ee9ng minh v\u1ea5n \u0111\u1ec1 thay v\u00ec ch\u1ec9 m\u00f4 t\u1ea3 chung chung.",
+            "tasks": [
+                "Thu th\u1eadp v\u00e0 t\u1ed5ng h\u1ee3p t\u00e0i li\u1ec7u ch\u00ednh s\u00e1ch",
+                "Ph\u00e2n t\u00edch v\u1ea5n \u0111\u1ec1 v\u00e0 b\u1ed1i c\u1ea3nh th\u1ef1c thi",
+                "So\u1ea1n th\u1ea3o b\u00e1o c\u00e1o, \u0111\u1ec1 c\u01b0\u01a1ng, bi\u00ean b\u1ea3n, b\u1ea3n ghi nh\u1edb",
+                "H\u1ed7 tr\u1ee3 tham v\u1ea5n, h\u1ed9i th\u1ea3o v\u00e0 l\u1ea5y \u00fd ki\u1ebfn c\u00e1c b\u00ean"
+            ],
+            "skills": [
+                "\u0110\u1ecdc hi\u1ec3u v\u0103n b\u1ea3n ph\u00e1p lu\u1eadt",
+                "Vi\u1ebft b\u00e1o c\u00e1o",
+                "Nghi\u00ean c\u1ee9u \u0111\u1ecbnh t\u00ednh",
+                "Excel v\u00e0 x\u1eed l\u00fd d\u1eef li\u1ec7u c\u01a1 b\u1ea3n"
+            ],
+            "next": [
+                "N\u1eafm ch\u1eafc chu tr\u00ecnh ch\u00ednh s\u00e1ch c\u00f4ng",
+                "Vi\u1ebft \u0111\u01b0\u1ee3c b\u00e1o c\u00e1o ph\u00e2n t\u00edch v\u1ea5n \u0111\u1ec1 r\u00f5 r\u00e0ng",
+                "Bi\u1ebft t\u00ecm v\u00e0 ki\u1ec3m ch\u1ee9ng ngu\u1ed3n d\u1eef li\u1ec7u",
+                "Hi\u1ec3u c\u1ea5u tr\u00fac t\u1edd tr\u00ecnh, \u0111\u1ec1 \u00e1n, ngh\u1ecb quy\u1ebft, quy\u1ebft \u0111\u1ecbnh ho\u1eb7c ch\u01b0\u01a1ng tr\u00ecnh h\u00e0nh \u0111\u1ed9ng"
+            ],
+            "fdi": {
+                "salary": "18\u201330 tri\u1ec7u/th\u00e1ng",
+                "english": "C\u1ea7n \u0111\u1ecdc hi\u1ec3u t\u00e0i li\u1ec7u ch\u00ednh s\u00e1ch, b\u00e1o c\u00e1o ph\u00e1t tri\u1ec3n v\u00e0 email b\u1eb1ng ti\u1ebfng Anh; vi\u1ebft ti\u1ebfng Anh l\u00e0 l\u1ee3i th\u1ebf l\u1edbn.",
+                "skills": "Nghi\u00ean c\u1ee9u ch\u00ednh s\u00e1ch, ph\u00e2n t\u00edch d\u1eef li\u1ec7u, vi\u1ebft b\u00e1o c\u00e1o, t\u1ed5ng h\u1ee3p t\u00e0i li\u1ec7u qu\u1ed1c t\u1ebf v\u00e0 l\u00e0m vi\u1ec7c \u0111a b\u00ean.",
+                "discipline": "Y\u00eau c\u1ea7u chu\u1ea9n h\u00f3a ngu\u1ed3n, tr\u00edch d\u1eabn r\u00f5 r\u00e0ng, \u0111\u00fang h\u1ea1n v\u00e0 b\u1ea3o m\u1eadt th\u00f4ng tin cao."
+            }
+        },
+        {
+            "key": "senior-public-policy-specialist",
+            "title": "Chuy\u00ean vi\u00ean c\u1ea5p cao",
+            "income": "18\u201335 tri\u1ec7u/th\u00e1ng",
+            "desc": "V\u1ecb tr\u00ed c\u00f3 kh\u1ea3 n\u0103ng t\u1ef1 ph\u1ee5 tr\u00e1ch m\u1ea3ng ch\u00ednh s\u00e1ch, ph\u00e2n t\u00edch s\u00e2u v\u1ea5n \u0111\u1ec1, \u0111\u1ec1 xu\u1ea5t ph\u01b0\u01a1ng \u00e1n v\u00e0 tham gia x\u00e2y d\u1ef1ng n\u1ed9i dung ch\u00ednh s\u00e1ch quan tr\u1ecdng h\u01a1n.",
+            "insight": "\u1ede c\u1ea5p n\u00e0y, n\u0103ng l\u1ef1c kh\u00e1c bi\u1ec7t n\u1eb1m \u1edf kh\u1ea3 n\u0103ng bi\u1ebfn th\u00f4ng tin ph\u1ee9c t\u1ea1p th\u00e0nh ph\u01b0\u01a1ng \u00e1n r\u00f5 r\u00e0ng, c\u00f3 c\u0103n c\u1ee9, c\u00f3 \u0111\u00e1nh gi\u00e1 t\u00e1c \u0111\u1ed9ng v\u00e0 c\u00f3 l\u1ed9 tr\u00ecnh th\u1ef1c thi.",
+            "tasks": [
+                "Ph\u00e2n t\u00edch ch\u00ednh s\u00e1ch chuy\u00ean s\u00e2u",
+                "X\u00e2y d\u1ef1ng ph\u01b0\u01a1ng \u00e1n v\u00e0 k\u1ecbch b\u1ea3n ch\u00ednh s\u00e1ch",
+                "\u0110\u00e1nh gi\u00e1 t\u00e1c \u0111\u1ed9ng s\u01a1 b\u1ed9",
+                "Ph\u1ed1i h\u1ee3p v\u1edbi chuy\u00ean gia, \u0111\u1ecba ph\u01b0\u01a1ng, \u0111\u01a1n v\u1ecb th\u1ef1c thi v\u00e0 c\u00e1c b\u00ean li\u00ean quan"
+            ],
+            "skills": [
+                "Ph\u00e2n t\u00edch ch\u00ednh s\u00e1ch",
+                "\u0110\u00e1nh gi\u00e1 t\u00e1c \u0111\u1ed9ng",
+                "Vi\u1ebft \u0111\u1ec1 \u00e1n",
+                "Tham v\u1ea5n ch\u00ednh s\u00e1ch"
+            ],
+            "next": [
+                "L\u00e0m ch\u1ee7 m\u1ed9t l\u0129nh v\u1ef1c ch\u00ednh s\u00e1ch c\u1ee5 th\u1ec3",
+                "Bi\u1ebft thi\u1ebft k\u1ebf ch\u1ec9 ti\u00eau, m\u1ee5c ti\u00eau v\u00e0 c\u00f4ng c\u1ee5 th\u1ef1c thi",
+                "C\u00f3 kh\u1ea3 n\u0103ng tr\u00ecnh b\u00e0y ph\u01b0\u01a1ng \u00e1n tr\u01b0\u1edbc l\u00e3nh \u0111\u1ea1o",
+                "R\u00e8n k\u1ef9 n\u0103ng \u0111i\u1ec1u ph\u1ed1i nh\u00f3m chuy\u00ean m\u00f4n nh\u1ecf"
+            ],
+            "fdi": {
+                "salary": "30\u201355 tri\u1ec7u/th\u00e1ng",
+                "english": "C\u1ea7n ti\u1ebfng Anh l\u00e0m vi\u1ec7c t\u1ed1t \u0111\u1ec3 \u0111\u1ecdc b\u00e1o c\u00e1o qu\u1ed1c t\u1ebf, trao \u0111\u1ed5i v\u1edbi chuy\u00ean gia v\u00e0 vi\u1ebft policy brief khi c\u1ea7n.",
+                "skills": "Policy analysis, stakeholder engagement, impact assessment, data analysis, report writing.",
+                "discipline": "Y\u00eau c\u1ea7u cao v\u1ec1 b\u1eb1ng ch\u1ee9ng, minh b\u1ea1ch ph\u01b0\u01a1ng ph\u00e1p, qu\u1ea3n l\u00fd r\u1ee7i ro v\u00e0 chu\u1ea9n m\u1ef1c b\u00e1o c\u00e1o."
+            }
+        },
+        {
+            "key": "policy-team-lead",
+            "title": "Tr\u01b0\u1edfng nh\u00f3m ch\u00ednh s\u00e1ch",
+            "income": "30\u201355 tri\u1ec7u/th\u00e1ng",
+            "desc": "Qu\u1ea3n l\u00fd m\u1ed9t nh\u00f3m nghi\u00ean c\u1ee9u ho\u1eb7c nh\u00f3m x\u00e2y d\u1ef1ng ch\u00ednh s\u00e1ch, ph\u00e2n c\u00f4ng c\u00f4ng vi\u1ec7c, ki\u1ec3m so\u00e1t ch\u1ea5t l\u01b0\u1ee3ng \u0111\u1ea7u ra v\u00e0 ch\u1ecbu tr\u00e1ch nhi\u1ec7m v\u1ec1 ti\u1ebfn \u0111\u1ed9 chuy\u00ean m\u00f4n.",
+            "insight": "\u0110\u00e2y l\u00e0 b\u01b0\u1edbc chuy\u1ec3n t\u1eeb chuy\u00ean vi\u00ean gi\u1ecfi sang ng\u01b0\u1eddi d\u1eabn d\u1eaft ph\u00e2n t\u00edch. Ng\u01b0\u1eddi l\u00e0m t\u1ed1t c\u1ea7n bi\u1ebft \u0111\u1eb7t c\u00e2u h\u1ecfi ch\u00ednh s\u00e1ch \u0111\u00fang, ki\u1ec3m so\u00e1t ch\u1ea5t l\u01b0\u1ee3ng l\u1eadp lu\u1eadn v\u00e0 b\u1ea3o v\u1ec7 khuy\u1ebfn ngh\u1ecb tr\u01b0\u1edbc nhi\u1ec1u b\u00ean.",
+            "tasks": [
+                "D\u1eabn d\u1eaft nh\u00f3m nghi\u00ean c\u1ee9u ch\u00ednh s\u00e1ch",
+                "Ki\u1ec3m duy\u1ec7t b\u00e1o c\u00e1o, \u0111\u1ec1 \u00e1n v\u00e0 khuy\u1ebfn ngh\u1ecb",
+                "T\u1ed5 ch\u1ee9c tham v\u1ea5n v\u00e0 l\u00e0m vi\u1ec7c li\u00ean ng\u00e0nh",
+                "Theo d\u00f5i ti\u1ebfn \u0111\u1ed9, r\u1ee7i ro v\u00e0 ch\u1ea5t l\u01b0\u1ee3ng s\u1ea3n ph\u1ea9m ch\u00ednh s\u00e1ch"
+            ],
+            "skills": [
+                "Qu\u1ea3n l\u00fd nh\u00f3m",
+                "T\u01b0 duy h\u1ec7 th\u1ed1ng",
+                "Ph\u1ea3n bi\u1ec7n ch\u00ednh s\u00e1ch",
+                "\u0110i\u1ec1u ph\u1ed1i li\u00ean ng\u00e0nh"
+            ],
+            "next": [
+                "C\u00f3 n\u0103ng l\u1ef1c qu\u1ea3n l\u00fd nhi\u1ec1u \u0111\u1ea7u vi\u1ec7c ch\u00ednh s\u00e1ch c\u00f9ng l\u00fac",
+                "Bi\u1ebft x\u1eed l\u00fd kh\u00e1c bi\u1ec7t quan \u0111i\u1ec3m gi\u1eefa c\u00e1c b\u00ean",
+                "Hi\u1ec3u ng\u00e2n s\u00e1ch, ph\u00e1p l\u00fd v\u00e0 n\u0103ng l\u1ef1c th\u1ef1c thi c\u1ee7a \u0111\u1ecba ph\u01b0\u01a1ng",
+                "Ph\u00e1t tri\u1ec3n k\u1ef9 n\u0103ng c\u1ed1 v\u1ea5n cho l\u00e3nh \u0111\u1ea1o"
+            ],
+            "fdi": {
+                "salary": "50\u201380 tri\u1ec7u/th\u00e1ng",
+                "english": "C\u1ea7n h\u1ecdp, tr\u00ecnh b\u00e0y, vi\u1ebft b\u00e1o c\u00e1o v\u00e0 l\u00e0m vi\u1ec7c v\u1edbi chuy\u00ean gia qu\u1ed1c t\u1ebf b\u1eb1ng ti\u1ebfng Anh.",
+                "skills": "Team leadership, policy design, monitoring & evaluation, stakeholder management, strategic communication.",
+                "discipline": "\u00c1p l\u1ef1c cao v\u1ec1 th\u1eddi h\u1ea1n, ch\u1ea5t l\u01b0\u1ee3ng b\u1eb1ng ch\u1ee9ng, qu\u1ea3n tr\u1ecb d\u1ef1 \u00e1n v\u00e0 tr\u00e1ch nhi\u1ec7m gi\u1ea3i tr\u00ecnh."
+            }
+        },
+        {
+            "key": "policy-department-head",
+            "title": "Tr\u01b0\u1edfng ph\u00f2ng ch\u00ednh s\u00e1ch",
+            "income": "45\u201390 tri\u1ec7u/th\u00e1ng",
+            "desc": "Qu\u1ea3n l\u00fd ph\u00f2ng ho\u1eb7c \u0111\u01a1n v\u1ecb ch\u00ednh s\u00e1ch, ch\u1ecbu tr\u00e1ch nhi\u1ec7m \u0111\u1ecbnh h\u01b0\u1edbng chuy\u00ean m\u00f4n, k\u1ebf ho\u1ea1ch c\u00f4ng t\u00e1c, ch\u1ea5t l\u01b0\u1ee3ng \u0111\u1ec1 \u00e1n v\u00e0 ph\u1ed1i h\u1ee3p v\u1edbi l\u00e3nh \u0111\u1ea1o, c\u01a1 quan li\u00ean quan ho\u1eb7c \u0111\u1ed1i t\u00e1c b\u00ean ngo\u00e0i.",
+            "insight": "\u1ede c\u1ea5p tr\u01b0\u1edfng ph\u00f2ng, ng\u01b0\u1eddi l\u00e0m ch\u00ednh s\u00e1ch c\u1ea7n t\u01b0 duy qu\u1ea3n tr\u1ecb, hi\u1ec3u \u01b0u ti\u00ean chi\u1ebfn l\u01b0\u1ee3c, bi\u1ebft c\u00e2n b\u1eb1ng m\u1ee5c ti\u00eau ch\u00ednh s\u00e1ch v\u1edbi ngu\u1ed3n l\u1ef1c, ph\u00e1p l\u00fd, ng\u00e2n s\u00e1ch v\u00e0 t\u00ednh kh\u1ea3 thi khi tri\u1ec3n khai.",
+            "tasks": [
+                "X\u00e2y d\u1ef1ng ch\u01b0\u01a1ng tr\u00ecnh v\u00e0 k\u1ebf ho\u1ea1ch ch\u00ednh s\u00e1ch",
+                "Qu\u1ea3n l\u00fd \u0111\u1ed9i ng\u0169 chuy\u00ean vi\u00ean",
+                "L\u00e0m vi\u1ec7c v\u1edbi l\u00e3nh \u0111\u1ea1o, c\u01a1 quan ph\u1ed1i h\u1ee3p, chuy\u00ean gia v\u00e0 \u0111\u1ed1i t\u00e1c",
+                "Ki\u1ec3m so\u00e1t ch\u1ea5t l\u01b0\u1ee3ng \u0111\u1ec1 \u00e1n, b\u00e1o c\u00e1o v\u00e0 v\u0103n b\u1ea3n tr\u00ecnh k\u00fd"
+            ],
+            "skills": [
+                "L\u00e3nh \u0111\u1ea1o ph\u00f2ng ban",
+                "Qu\u1ea3n tr\u1ecb ch\u00ednh s\u00e1ch",
+                "Qu\u1ea3n l\u00fd ch\u01b0\u01a1ng tr\u00ecnh",
+                "Truy\u1ec1n \u0111\u1ea1t v\u00e0 thuy\u1ebft ph\u1ee5c"
+            ],
+            "next": [
+                "N\u1eafm v\u1eefng chi\u1ebfn l\u01b0\u1ee3c ng\u00e0nh ho\u1eb7c l\u0129nh v\u1ef1c ph\u1ee5 tr\u00e1ch",
+                "C\u00f3 kh\u1ea3 n\u0103ng thi\u1ebft k\u1ebf danh m\u1ee5c ch\u00ednh s\u00e1ch \u01b0u ti\u00ean",
+                "Bi\u1ebft ph\u00e2n b\u1ed5 ngu\u1ed3n l\u1ef1c v\u00e0 qu\u1ea3n tr\u1ecb r\u1ee7i ro th\u1ef1c thi",
+                "X\u00e2y d\u1ef1ng m\u1ea1ng l\u01b0\u1edbi chuy\u00ean gia v\u00e0 \u0111\u1ed1i t\u00e1c ch\u00ednh s\u00e1ch"
+            ],
+            "fdi": {
+                "salary": "75\u2013130 tri\u1ec7u/th\u00e1ng",
+                "english": "C\u1ea7n ti\u1ebfng Anh chuy\u00ean nghi\u1ec7p \u0111\u1ec3 l\u00e0m vi\u1ec7c v\u1edbi t\u1ed5 ch\u1ee9c qu\u1ed1c t\u1ebf, t\u1eadp \u0111o\u00e0n, \u0111\u1ea1i s\u1ee9 qu\u00e1n ho\u1eb7c d\u1ef1 \u00e1n ph\u00e1t tri\u1ec3n.",
+                "skills": "Strategic policy planning, governance, institutional reform, partnership management, executive reporting.",
+                "discipline": "Y\u00eau c\u1ea7u t\u00ednh ch\u00ednh x\u00e1c, b\u1ea3o m\u1eadt, qu\u1ea3n tr\u1ecb r\u1ee7i ro v\u00e0 n\u0103ng l\u1ef1c \u0111\u1ea1i di\u1ec7n t\u1ed5 ch\u1ee9c r\u1ea5t cao."
+            }
+        },
+        {
+            "key": "policy-planning-director",
+            "title": "Gi\u00e1m \u0111\u1ed1c ho\u1ea1ch \u0111\u1ecbnh ch\u00ednh s\u00e1ch",
+            "income": "70\u2013180+ tri\u1ec7u/th\u00e1ng",
+            "desc": "C\u1ea5p qu\u1ea3n l\u00fd cao, \u0111\u1ecbnh h\u01b0\u1edbng chi\u1ebfn l\u01b0\u1ee3c ch\u00ednh s\u00e1ch, d\u1eabn d\u1eaft ch\u01b0\u01a1ng tr\u00ecnh c\u1ea3i c\u00e1ch, t\u01b0 v\u1ea5n l\u00e3nh \u0111\u1ea1o v\u00e0 ch\u1ecbu tr\u00e1ch nhi\u1ec7m v\u1ec1 ch\u1ea5t l\u01b0\u1ee3ng khuy\u1ebfn ngh\u1ecb ch\u00ednh s\u00e1ch \u1edf c\u1ea5p t\u1ed5 ch\u1ee9c ho\u1eb7c h\u1ec7 th\u1ed1ng.",
+            "insight": "\u1ede c\u1ea5p n\u00e0y, n\u0103ng l\u1ef1c chuy\u00ean m\u00f4n ch\u1ec9 l\u00e0 n\u1ec1n t\u1ea3ng. \u0110i\u1ec1u quan tr\u1ecdng h\u01a1n l\u00e0 t\u1ea7m nh\u00ecn th\u1ec3 ch\u1ebf, n\u0103ng l\u1ef1c ra quy\u1ebft \u0111\u1ecbnh, \u0111i\u1ec1u ph\u1ed1i quy\u1ec1n l\u1ee3i c\u00e1c b\u00ean, qu\u1ea3n tr\u1ecb r\u1ee7i ro v\u00e0 t\u1ea1o t\u00e1c \u0111\u1ed9ng ch\u00ednh s\u00e1ch d\u00e0i h\u1ea1n.",
+            "tasks": [
+                "\u0110\u1ecbnh h\u01b0\u1edbng chi\u1ebfn l\u01b0\u1ee3c ch\u00ednh s\u00e1ch",
+                "T\u01b0 v\u1ea5n l\u00e3nh \u0111\u1ea1o c\u1ea5p cao",
+                "Ch\u1ee7 tr\u00ec ch\u01b0\u01a1ng tr\u00ecnh c\u1ea3i c\u00e1ch ho\u1eb7c \u0111\u1ec1 \u00e1n l\u1edbn",
+                "Qu\u1ea3n tr\u1ecb quan h\u1ec7 v\u1edbi c\u01a1 quan nh\u00e0 n\u01b0\u1edbc, t\u1ed5 ch\u1ee9c qu\u1ed1c t\u1ebf, doanh nghi\u1ec7p v\u00e0 c\u1ed9ng \u0111\u1ed3ng chuy\u00ean gia"
+            ],
+            "skills": [
+                "T\u01b0 duy chi\u1ebfn l\u01b0\u1ee3c",
+                "Qu\u1ea3n tr\u1ecb th\u1ec3 ch\u1ebf",
+                "\u0110\u00e0m ph\u00e1n ch\u00ednh s\u00e1ch",
+                "L\u00e3nh \u0111\u1ea1o c\u1ea5p cao"
+            ],
+            "next": [
+                "M\u1edf r\u1ed9ng sang qu\u1ea3n tr\u1ecb c\u00f4ng c\u1ea5p cao",
+                "Tham gia h\u1ed9i \u0111\u1ed3ng t\u01b0 v\u1ea5n, vi\u1ec7n nghi\u00ean c\u1ee9u ho\u1eb7c t\u1ed5 ch\u1ee9c ph\u00e1t tri\u1ec3n",
+                "D\u1eabn d\u1eaft ch\u01b0\u01a1ng tr\u00ecnh c\u1ea3i c\u00e1ch th\u1ec3 ch\u1ebf ho\u1eb7c ph\u00e1t tri\u1ec3n v\u00f9ng",
+                "C\u1ed1 v\u1ea5n ch\u00ednh s\u00e1ch cho khu v\u1ef1c c\u00f4ng, t\u01b0 nh\u00e2n ho\u1eb7c t\u1ed5 ch\u1ee9c qu\u1ed1c t\u1ebf"
+            ],
+            "fdi": {
+                "salary": "120\u2013250+ tri\u1ec7u/th\u00e1ng t\u00f9y t\u1ed5 ch\u1ee9c v\u00e0 ph\u1ea1m vi tr\u00e1ch nhi\u1ec7m",
+                "english": "C\u1ea7n ti\u1ebfng Anh chuy\u00ean nghi\u1ec7p \u1edf m\u1ee9c \u0111i\u1ec1u h\u00e0nh, \u0111\u00e0m ph\u00e1n, tr\u00ecnh b\u00e0y ch\u00ednh s\u00e1ch v\u00e0 l\u00e0m vi\u1ec7c v\u1edbi l\u00e3nh \u0111\u1ea1o qu\u1ed1c t\u1ebf.",
+                "skills": "Policy strategy, institutional governance, public affairs, regulatory strategy, high-level negotiation.",
+                "discipline": "\u00c1p l\u1ef1c r\u1ea5t cao v\u1ec1 uy t\u00edn t\u1ed5 ch\u1ee9c, t\u00ednh \u0111\u00fang \u0111\u1eafn c\u1ee7a khuy\u1ebfn ngh\u1ecb, b\u1ea3o m\u1eadt v\u00e0 tr\u00e1ch nhi\u1ec7m gi\u1ea3i tr\u00ecnh."
+            }
+        }
+    ],
+    "jobs": [
+        {
+            "key": "chuyen-vien-nghien-cuu-chinh-sach",
+            "title": "Chuy\u00ean vi\u00ean nghi\u00ean c\u1ee9u ch\u00ednh s\u00e1ch",
+            "short": "Thu th\u1eadp d\u1eef li\u1ec7u, ph\u00e2n t\u00edch v\u1ea5n \u0111\u1ec1 v\u00e0 vi\u1ebft b\u00e1o c\u00e1o ph\u1ee5c v\u1ee5 x\u00e2y d\u1ef1ng ch\u00ednh s\u00e1ch.",
+            "subtitle": "Ph\u00f9 h\u1ee3p ng\u01b0\u1eddi th\u00edch nghi\u00ean c\u1ee9u, vi\u1ebft l\u00e1ch, d\u1eef li\u1ec7u v\u00e0 ph\u00e2n t\u00edch x\u00e3 h\u1ed9i.",
+            "role": "Nghi\u00ean c\u1ee9u b\u1ed1i c\u1ea3nh, v\u1ea5n \u0111\u1ec1, \u0111\u1ed1i t\u01b0\u1ee3ng ch\u1ecbu t\u00e1c \u0111\u1ed9ng v\u00e0 c\u00e1c ph\u01b0\u01a1ng \u00e1n ch\u00ednh s\u00e1ch \u0111\u1ec3 h\u1ed7 tr\u1ee3 c\u01a1 quan ho\u1eb7c t\u1ed5 ch\u1ee9c ra quy\u1ebft \u0111\u1ecbnh.",
+            "responsibilities": [
+                "\u0110\u1ea3m b\u1ea3o khuy\u1ebfn ngh\u1ecb d\u1ef1a tr\u00ean b\u1eb1ng ch\u1ee9ng v\u00e0 ngu\u1ed3n \u0111\u00e1ng tin c\u1eady.",
+                "Ph\u00e2n t\u00edch r\u00f5 nguy\u00ean nh\u00e2n, t\u00e1c \u0111\u1ed9ng v\u00e0 nh\u00f3m li\u00ean quan.",
+                "H\u1ed7 tr\u1ee3 l\u00e3nh \u0111\u1ea1o ho\u1eb7c nh\u00f3m d\u1ef1 \u00e1n c\u00f3 c\u01a1 s\u1edf ra quy\u1ebft \u0111\u1ecbnh."
+            ],
+            "tasks": [
+                "T\u00ecm ki\u1ebfm v\u0103n b\u1ea3n, s\u1ed1 li\u1ec7u v\u00e0 b\u00e1o c\u00e1o li\u00ean quan.",
+                "Ph\u1ecfng v\u1ea5n, kh\u1ea3o s\u00e1t ho\u1eb7c t\u1ed5ng h\u1ee3p \u00fd ki\u1ebfn chuy\u00ean gia.",
+                "Vi\u1ebft b\u00e1o c\u00e1o ph\u00e2n t\u00edch, policy brief v\u00e0 b\u1ea3n tr\u00ecnh b\u00e0y.",
+                "Theo d\u00f5i thay \u0111\u1ed5i ph\u00e1p lu\u1eadt, kinh t\u1ebf \u2013 x\u00e3 h\u1ed9i v\u00e0 xu h\u01b0\u1edbng qu\u1ed1c t\u1ebf."
+            ],
+            "skills": [
+                "Nghi\u00ean c\u1ee9u \u0111\u1ecbnh t\u00ednh",
+                "Ph\u00e2n t\u00edch d\u1eef li\u1ec7u c\u01a1 b\u1ea3n",
+                "Vi\u1ebft b\u00e1o c\u00e1o",
+                "T\u01b0 duy ph\u1ea3n bi\u1ec7n"
+            ],
+            "degree": [
+                "\u0110\u1ea1i h\u1ecdc ch\u00ednh s\u00e1ch c\u00f4ng, qu\u1ea3n l\u00fd c\u00f4ng, lu\u1eadt, kinh t\u1ebf, x\u00e3 h\u1ed9i h\u1ecdc, quan h\u1ec7 qu\u1ed1c t\u1ebf ho\u1eb7c ng\u00e0nh g\u1ea7n.",
+                "B\u1eadc th\u1ea1c s\u0129 l\u00e0 l\u1ee3i th\u1ebf n\u1ebfu mu\u1ed1n v\u00e0o vi\u1ec7n nghi\u00ean c\u1ee9u, t\u1ed5 ch\u1ee9c qu\u1ed1c t\u1ebf ho\u1eb7c v\u1ecb tr\u00ed ph\u00e2n t\u00edch chuy\u00ean s\u00e2u."
+            ],
+            "day": [
+                "S\u00e1ng \u0111\u1ecdc v\u0103n b\u1ea3n, tin ch\u00ednh s\u00e1ch, d\u1eef li\u1ec7u v\u00e0 t\u00e0i li\u1ec7u n\u1ec1n.",
+                "Gi\u1eefa ng\u00e0y ph\u00e2n t\u00edch, trao \u0111\u1ed5i v\u1edbi nh\u00f3m ho\u1eb7c chuy\u00ean gia.",
+                "Chi\u1ec1u vi\u1ebft b\u00e1o c\u00e1o, ch\u1ec9nh s\u1eeda t\u00e0i li\u1ec7u v\u00e0 chu\u1ea9n b\u1ecb n\u1ed9i dung h\u1ecdp."
+            ],
+            "next": "Mu\u1ed1n ph\u00e1t tri\u1ec3n c\u1ea7n h\u1ecdc \u0111\u00e1nh gi\u00e1 t\u00e1c \u0111\u1ed9ng ch\u00ednh s\u00e1ch, ph\u01b0\u01a1ng ph\u00e1p nghi\u00ean c\u1ee9u, ph\u00e2n t\u00edch d\u1eef li\u1ec7u v\u00e0 k\u1ef9 n\u0103ng tr\u00ecnh b\u00e0y khuy\u1ebfn ngh\u1ecb."
+        },
+        {
+            "key": "chuyen-vien-quan-ly-cong",
+            "title": "Chuy\u00ean vi\u00ean qu\u1ea3n l\u00fd c\u00f4ng",
+            "short": "Tham gia qu\u1ea3n l\u00fd ch\u01b0\u01a1ng tr\u00ecnh, c\u1ea3i c\u00e1ch h\u00e0nh ch\u00ednh, d\u1ecbch v\u1ee5 c\u00f4ng v\u00e0 hi\u1ec7u qu\u1ea3 ho\u1ea1t \u0111\u1ed9ng c\u1ee7a khu v\u1ef1c c\u00f4ng.",
+            "subtitle": "Ph\u00f9 h\u1ee3p ng\u01b0\u1eddi quan t\u00e2m \u0111\u1ebfn v\u1eadn h\u00e0nh b\u1ed9 m\u00e1y, c\u1ea3i c\u00e1ch th\u1ee7 t\u1ee5c v\u00e0 ph\u1ee5c v\u1ee5 ng\u01b0\u1eddi d\u00e2n.",
+            "role": "H\u1ed7 tr\u1ee3 x\u00e2y d\u1ef1ng, tri\u1ec3n khai v\u00e0 theo d\u00f5i c\u00e1c ch\u01b0\u01a1ng tr\u00ecnh qu\u1ea3n l\u00fd c\u00f4ng, c\u1ea3i c\u00e1ch h\u00e0nh ch\u00ednh, chuy\u1ec3n \u0111\u1ed5i s\u1ed1 ho\u1eb7c n\u00e2ng cao ch\u1ea5t l\u01b0\u1ee3ng d\u1ecbch v\u1ee5 c\u00f4ng.",
+            "responsibilities": [
+                "\u0110\u1ea3m b\u1ea3o ch\u00ednh s\u00e1ch ho\u1eb7c ch\u01b0\u01a1ng tr\u00ecnh c\u00f3 th\u1ec3 tri\u1ec3n khai trong th\u1ef1c t\u1ebf.",
+                "Theo d\u00f5i ti\u1ebfn \u0111\u1ed9, ch\u1ec9 ti\u00eau v\u00e0 k\u1ebft qu\u1ea3 th\u1ef1c hi\u1ec7n.",
+                "Ph\u1ed1i h\u1ee3p gi\u1eefa nhi\u1ec1u \u0111\u01a1n v\u1ecb, c\u1ea5p ch\u00ednh quy\u1ec1n ho\u1eb7c nh\u00f3m th\u1ee5 h\u01b0\u1edfng."
+            ],
+            "tasks": [
+                "X\u00e2y d\u1ef1ng k\u1ebf ho\u1ea1ch tri\u1ec3n khai ch\u01b0\u01a1ng tr\u00ecnh.",
+                "Theo d\u00f5i ch\u1ec9 s\u1ed1 c\u1ea3i c\u00e1ch, d\u1ecbch v\u1ee5 c\u00f4ng ho\u1eb7c hi\u1ec7u qu\u1ea3 qu\u1ea3n tr\u1ecb.",
+                "T\u1ed5ng h\u1ee3p b\u00e1o c\u00e1o t\u1eeb \u0111\u1ecba ph\u01b0\u01a1ng, ph\u00f2ng ban ho\u1eb7c \u0111\u01a1n v\u1ecb th\u1ef1c hi\u1ec7n.",
+                "\u0110\u1ec1 xu\u1ea5t c\u1ea3i ti\u1ebfn quy tr\u00ecnh v\u00e0 th\u1ee7 t\u1ee5c."
+            ],
+            "skills": [
+                "Qu\u1ea3n l\u00fd ch\u01b0\u01a1ng tr\u00ecnh",
+                "Hi\u1ec3u quy tr\u00ecnh h\u00e0nh ch\u00ednh",
+                "Theo d\u00f5i ch\u1ec9 ti\u00eau",
+                "Giao ti\u1ebfp li\u00ean c\u01a1 quan"
+            ],
+            "degree": [
+                "\u0110\u1ea1i h\u1ecdc qu\u1ea3n l\u00fd c\u00f4ng, h\u00e0nh ch\u00ednh c\u00f4ng, lu\u1eadt, kinh t\u1ebf c\u00f4ng, qu\u1ea3n tr\u1ecb ho\u1eb7c ng\u00e0nh li\u00ean quan.",
+                "C\u00f3 kinh nghi\u1ec7m trong c\u01a1 quan h\u00e0nh ch\u00ednh, d\u1ef1 \u00e1n ph\u00e1t tri\u1ec3n ho\u1eb7c chuy\u1ec3n \u0111\u1ed5i s\u1ed1 khu v\u1ef1c c\u00f4ng l\u00e0 l\u1ee3i th\u1ebf."
+            ],
+            "day": [
+                "S\u00e1ng r\u00e0 so\u00e1t ti\u1ebfn \u0111\u1ed9, v\u0103n b\u1ea3n v\u00e0 ph\u1ea3n h\u1ed3i t\u1eeb c\u00e1c \u0111\u01a1n v\u1ecb.",
+                "Trong ng\u00e0y h\u1ecdp \u0111i\u1ec1u ph\u1ed1i, x\u1eed l\u00fd v\u01b0\u1edbng m\u1eafc v\u00e0 c\u1eadp nh\u1eadt k\u1ebf ho\u1ea1ch.",
+                "Cu\u1ed1i ng\u00e0y t\u1ed5ng h\u1ee3p s\u1ed1 li\u1ec7u, b\u00e1o c\u00e1o v\u00e0 \u0111\u1ea7u vi\u1ec7c ti\u1ebfp theo."
+            ],
+            "next": "C\u00f3 th\u1ec3 ph\u00e1t tri\u1ec3n l\u00ean tr\u01b0\u1edfng nh\u00f3m ch\u00ednh s\u00e1ch, tr\u01b0\u1edfng ph\u00f2ng ch\u00ednh s\u00e1ch ho\u1eb7c chuy\u1ec3n ngang sang h\u00e0nh ch\u00ednh nh\u00e0 n\u01b0\u1edbc."
+        },
+        {
+            "key": "chuyen-vien-hoach-dinh-chinh-sach",
+            "title": "Chuy\u00ean vi\u00ean ho\u1ea1ch \u0111\u1ecbnh ch\u00ednh s\u00e1ch",
+            "short": "Thi\u1ebft k\u1ebf m\u1ee5c ti\u00eau, c\u00f4ng c\u1ee5, ph\u01b0\u01a1ng \u00e1n v\u00e0 l\u1ed9 tr\u00ecnh th\u1ef1c hi\u1ec7n ch\u00ednh s\u00e1ch.",
+            "subtitle": "Vai tr\u00f2 g\u1ea7n v\u1edbi x\u00e2y d\u1ef1ng \u0111\u1ec1 \u00e1n, chi\u1ebfn l\u01b0\u1ee3c v\u00e0 v\u0103n b\u1ea3n ch\u00ednh s\u00e1ch.",
+            "role": "Ph\u00e2n t\u00edch v\u1ea5n \u0111\u1ec1, x\u00e2y d\u1ef1ng ph\u01b0\u01a1ng \u00e1n ch\u00ednh s\u00e1ch, \u0111\u00e1nh gi\u00e1 t\u00e1c \u0111\u1ed9ng v\u00e0 \u0111\u1ec1 xu\u1ea5t l\u1ed9 tr\u00ecnh th\u1ef1c thi cho l\u0129nh v\u1ef1c \u0111\u01b0\u1ee3c giao.",
+            "responsibilities": [
+                "\u0110\u1ea3m b\u1ea3o ch\u00ednh s\u00e1ch c\u00f3 m\u1ee5c ti\u00eau r\u00f5, c\u00f4ng c\u1ee5 ph\u00f9 h\u1ee3p v\u00e0 kh\u1ea3 thi khi tri\u1ec3n khai.",
+                "C\u00e2n b\u1eb1ng l\u1ee3i \u00edch gi\u1eefa nh\u00e0 n\u01b0\u1edbc, ng\u01b0\u1eddi d\u00e2n, doanh nghi\u1ec7p v\u00e0 c\u00e1c nh\u00f3m ch\u1ecbu t\u00e1c \u0111\u1ed9ng.",
+                "D\u1ef1 b\u00e1o r\u1ee7i ro, chi ph\u00ed v\u00e0 \u0111i\u1ec1u ki\u1ec7n th\u1ef1c thi."
+            ],
+            "tasks": [
+                "X\u00e2y d\u1ef1ng \u0111\u1ec1 c\u01b0\u01a1ng ch\u00ednh s\u00e1ch ho\u1eb7c \u0111\u1ec1 \u00e1n.",
+                "So s\u00e1nh ph\u01b0\u01a1ng \u00e1n v\u00e0 \u0111\u00e1nh gi\u00e1 t\u00e1c \u0111\u1ed9ng.",
+                "So\u1ea1n th\u1ea3o n\u1ed9i dung t\u1edd tr\u00ecnh, d\u1ef1 th\u1ea3o v\u0103n b\u1ea3n ho\u1eb7c k\u1ebf ho\u1ea1ch h\u00e0nh \u0111\u1ed9ng.",
+                "T\u1ed5 ch\u1ee9c l\u1ea5y \u00fd ki\u1ebfn, ti\u1ebfp thu v\u00e0 gi\u1ea3i tr\u00ecnh."
+            ],
+            "skills": [
+                "Thi\u1ebft k\u1ebf ch\u00ednh s\u00e1ch",
+                "\u0110\u00e1nh gi\u00e1 t\u00e1c \u0111\u1ed9ng",
+                "So\u1ea1n th\u1ea3o v\u0103n b\u1ea3n",
+                "Tham v\u1ea5n c\u00e1c b\u00ean li\u00ean quan"
+            ],
+            "degree": [
+                "\u0110\u1ea1i h\u1ecdc ho\u1eb7c sau \u0111\u1ea1i h\u1ecdc v\u1ec1 ch\u00ednh s\u00e1ch c\u00f4ng, qu\u1ea3n l\u00fd c\u00f4ng, lu\u1eadt, kinh t\u1ebf, ph\u00e1t tri\u1ec3n, quy ho\u1ea1ch ho\u1eb7c ng\u00e0nh chuy\u00ean m\u00f4n li\u00ean quan.",
+                "C\u1ea7n hi\u1ec3u l\u0129nh v\u1ef1c c\u1ee5 th\u1ec3 nh\u01b0 \u0111\u00f4 th\u1ecb, gi\u00e1o d\u1ee5c, y t\u1ebf, lao \u0111\u1ed9ng, m\u00f4i tr\u01b0\u1eddng, chuy\u1ec3n \u0111\u1ed5i s\u1ed1 ho\u1eb7c an ninh phi truy\u1ec1n th\u1ed1ng."
+            ],
+            "day": [
+                "S\u00e1ng r\u00e0 so\u00e1t m\u1ee5c ti\u00eau, c\u0103n c\u1ee9 ph\u00e1p l\u00fd v\u00e0 d\u1eef li\u1ec7u n\u1ec1n.",
+                "Trong ng\u00e0y l\u00e0m vi\u1ec7c v\u1edbi chuy\u00ean gia, ph\u00f2ng ban ho\u1eb7c \u0111\u1ecba ph\u01b0\u01a1ng \u0111\u1ec3 ki\u1ec3m ch\u1ee9ng ph\u01b0\u01a1ng \u00e1n.",
+                "Chi\u1ec1u vi\u1ebft, ch\u1ec9nh s\u1eeda, gi\u1ea3i tr\u00ecnh v\u00e0 ho\u00e0n thi\u1ec7n t\u00e0i li\u1ec7u tr\u00ecnh l\u00e3nh \u0111\u1ea1o."
+            ],
+            "next": "Mu\u1ed1n l\u00ean c\u1ea5p qu\u1ea3n l\u00fd c\u1ea7n bi\u1ebft \u0111i\u1ec1u ph\u1ed1i nh\u00f3m, qu\u1ea3n tr\u1ecb r\u1ee7i ro ch\u00ednh s\u00e1ch, ng\u00e2n s\u00e1ch, truy\u1ec1n th\u00f4ng ch\u00ednh s\u00e1ch v\u00e0 \u0111\u00e1nh gi\u00e1 sau th\u1ef1c thi."
+        }
+    ],
+    "skills": [
+        {
+            "name": "Ph\u00e2n t\u00edch ch\u00ednh s\u00e1ch",
+            "level": "95%",
+            "percent": "95%",
+            "url": ""
+        },
+        {
+            "name": "Vi\u1ebft b\u00e1o c\u00e1o v\u00e0 v\u0103n b\u1ea3n",
+            "level": "92%",
+            "percent": "92%",
+            "url": ""
+        },
+        {
+            "name": "\u0110\u1ecdc hi\u1ec3u ph\u00e1p lu\u1eadt",
+            "level": "88%",
+            "percent": "88%",
+            "url": ""
+        },
+        {
+            "name": "Ph\u00e2n t\u00edch d\u1eef li\u1ec7u",
+            "level": "78%",
+            "percent": "78%",
+            "url": ""
+        },
+        {
+            "name": "Tham v\u1ea5n v\u00e0 \u0111i\u1ec1u ph\u1ed1i c\u00e1c b\u00ean",
+            "level": "82%",
+            "percent": "82%",
+            "url": ""
+        }
+    ],
+    "tools": [
+        {
+            "label": "C\u00f4ng c\u1ee5",
+            "items": [
+                {
+                    "text": "Excel",
+                    "url": ""
+                },
+                {
+                    "text": "Google Sheets",
+                    "url": ""
+                },
+                {
+                    "text": "Power BI",
+                    "url": ""
+                },
+                {
+                    "text": "SPSS",
+                    "url": ""
+                },
+                {
+                    "text": "R",
+                    "url": ""
+                },
+                {
+                    "text": "Python c\u01a1 b\u1ea3n",
+                    "url": ""
+                }
+            ]
+        },
+        {
+            "label": "Ngu\u1ed3n v\u00e0 n\u1ec1n t\u1ea3ng c\u1ea7n bi\u1ebft",
+            "items": [
+                {
+                    "text": "C\u1ed5ng th\u00f4ng tin v\u0103n b\u1ea3n ph\u00e1p lu\u1eadt",
+                    "url": ""
+                },
+                {
+                    "text": "D\u1eef li\u1ec7u th\u1ed1ng k\u00ea ch\u00ednh th\u1ee9c",
+                    "url": ""
+                },
+                {
+                    "text": "B\u00e1o c\u00e1o ng\u00e2n s\u00e1ch v\u00e0 k\u1ebf ho\u1ea1ch ph\u00e1t tri\u1ec3n",
+                    "url": ""
+                },
+                {
+                    "text": "T\u00e0i li\u1ec7u tham v\u1ea5n ch\u00ednh s\u00e1ch",
+                    "url": ""
+                }
+            ]
+        },
+        {
+            "label": "L\u1ee3i th\u1ebf th\u00eam",
+            "items": [
+                {
+                    "text": "Ti\u1ebfng Anh h\u1ecdc thu\u1eadt v\u00e0 ch\u00ednh s\u00e1ch",
+                    "url": ""
+                },
+                {
+                    "text": "Ph\u01b0\u01a1ng ph\u00e1p nghi\u00ean c\u1ee9u",
+                    "url": ""
+                },
+                {
+                    "text": "\u0110\u00e1nh gi\u00e1 t\u00e1c \u0111\u1ed9ng ch\u00ednh s\u00e1ch",
+                    "url": ""
+                },
+                {
+                    "text": "Truy\u1ec1n th\u00f4ng ch\u00ednh s\u00e1ch",
+                    "url": ""
+                }
+            ]
+        }
+    ],
+    "ai": [
+        [
+            "T\u1ed5ng h\u1ee3p t\u00e0i li\u1ec7u",
+            "Cao",
+            "AI c\u00f3 th\u1ec3 h\u1ed7 tr\u1ee3 \u0111\u1ecdc nhanh v\u0103n b\u1ea3n, t\u00f3m t\u1eaft b\u00e1o c\u00e1o, so s\u00e1nh ch\u00ednh s\u00e1ch v\u00e0 t\u1ea1o b\u1ea3n nh\u00e1p ban \u0111\u1ea7u."
+        ],
+        [
+            "So\u1ea1n th\u1ea3o b\u1ea3n nh\u00e1p b\u00e1o c\u00e1o",
+            "Trung b\u00ecnh \u2013 cao",
+            "AI gi\u00fap l\u00ean c\u1ea5u tr\u00fac, di\u1ec5n \u0111\u1ea1t v\u00e0 ki\u1ec3m tra logic s\u01a1 b\u1ed9, nh\u01b0ng v\u1eabn c\u1ea7n ng\u01b0\u1eddi ch\u1ecbu tr\u00e1ch nhi\u1ec7m v\u1ec1 c\u0103n c\u1ee9 ph\u00e1p l\u00fd, s\u1ed1 li\u1ec7u v\u00e0 t\u00ednh nh\u1ea1y c\u1ea3m ch\u00ednh s\u00e1ch."
+        ],
+        [
+            "Ph\u00e2n t\u00edch d\u1eef li\u1ec7u ch\u00ednh s\u00e1ch",
+            "Trung b\u00ecnh",
+            "AI h\u1ed7 tr\u1ee3 x\u1eed l\u00fd d\u1eef li\u1ec7u, nh\u1eadn di\u1ec7n xu h\u01b0\u1edbng v\u00e0 tr\u1ef1c quan h\u00f3a, nh\u01b0ng c\u1ea7n chuy\u00ean vi\u00ean hi\u1ec3u b\u1ed1i c\u1ea3nh, ph\u01b0\u01a1ng ph\u00e1p v\u00e0 gi\u1edbi h\u1ea1n d\u1eef li\u1ec7u."
+        ],
+        [
+            "Tham v\u1ea5n, \u0111i\u1ec1u ph\u1ed1i v\u00e0 ra khuy\u1ebfn ngh\u1ecb",
+            "Th\u1ea5p \u2013 trung b\u00ecnh",
+            "C\u00e1c quy\u1ebft \u0111\u1ecbnh ch\u00ednh s\u00e1ch li\u00ean quan l\u1ee3i \u00edch, ph\u00e1p l\u00fd, ngu\u1ed3n l\u1ef1c v\u00e0 tr\u00e1ch nhi\u1ec7m c\u00f4ng n\u00ean v\u1eabn c\u1ea7n con ng\u01b0\u1eddi \u0111\u00e1nh gi\u00e1, \u0111\u00e0m ph\u00e1n v\u00e0 ch\u1ecbu tr\u00e1ch nhi\u1ec7m."
+        ]
+    ],
+    "ai_future": {
+        "survival": [
+            "H\u1ecdc c\u00e1ch d\u00f9ng AI \u0111\u1ec3 t\u00f3m t\u1eaft v\u0103n b\u1ea3n, r\u00e0 so\u00e1t l\u1eadp lu\u1eadn, so s\u00e1nh ph\u01b0\u01a1ng \u00e1n v\u00e0 chu\u1ea9n b\u1ecb t\u00e0i li\u1ec7u h\u1ecdp nh\u01b0ng kh\u00f4ng ph\u1ee5 thu\u1ed9c m\u00f9 qu\u00e1ng.",
+            "N\u00e2ng c\u1ea5p n\u0103ng l\u1ef1c ph\u00e2n t\u00edch d\u1eef li\u1ec7u, \u0111\u1ecdc th\u1ed1ng k\u00ea v\u00e0 \u0111\u00e1nh gi\u00e1 t\u00e1c \u0111\u1ed9ng thay v\u00ec ch\u1ec9 t\u1ed5ng h\u1ee3p v\u0103n b\u1ea3n.",
+            "Hi\u1ec3u s\u00e2u ph\u00e1p lu\u1eadt, th\u1ec3 ch\u1ebf, ng\u00e2n s\u00e1ch v\u00e0 n\u0103ng l\u1ef1c th\u1ef1c thi \u0111\u1ec3 ki\u1ec3m ch\u1ee9ng \u0111\u1ea7u ra do AI t\u1ea1o ra.",
+            "Ph\u00e1t tri\u1ec3n k\u1ef9 n\u0103ng tham v\u1ea5n, \u0111i\u1ec1u ph\u1ed1i l\u1ee3i \u00edch v\u00e0 truy\u1ec1n th\u00f4ng ch\u00ednh s\u00e1ch v\u00ec \u0111\u00e2y l\u00e0 ph\u1ea7n AI kh\u00f3 thay th\u1ebf.",
+            "R\u00e8n \u0111\u1ea1o \u0111\u1ee9c c\u00f4ng v\u1ee5, b\u1ea3o m\u1eadt th\u00f4ng tin v\u00e0 kh\u1ea3 n\u0103ng x\u1eed l\u00fd v\u1ea5n \u0111\u1ec1 nh\u1ea1y c\u1ea3m."
+        ]
+    },
+    "forecast": [
+        [
+            "Nhu c\u1ea7u ph\u00e2n t\u00edch ch\u00ednh s\u00e1ch d\u1ef1a tr\u00ean d\u1eef li\u1ec7u t\u0103ng",
+            "Qu\u1ea3n tr\u1ecb c\u00f4ng hi\u1ec7n \u0111\u1ea1i \u0111\u00f2i h\u1ecfi ch\u00ednh s\u00e1ch c\u00f3 c\u0103n c\u1ee9 d\u1eef li\u1ec7u, \u0111\u00e1nh gi\u00e1 t\u00e1c \u0111\u1ed9ng, theo d\u00f5i k\u1ebft qu\u1ea3 v\u00e0 \u0111i\u1ec1u ch\u1ec9nh sau th\u1ef1c thi."
+        ],
+        [
+            "Tinh g\u1ecdn b\u1ed9 m\u00e1y l\u00e0m t\u0103ng y\u00eau c\u1ea7u n\u0103ng l\u1ef1c",
+            "Khu v\u1ef1c c\u00f4ng s\u1ebd c\u1ea7n nh\u00e2n s\u1ef1 ch\u00ednh s\u00e1ch l\u00e0m vi\u1ec7c hi\u1ec7u qu\u1ea3 h\u01a1n, \u0111a k\u1ef9 n\u0103ng h\u01a1n v\u00e0 c\u00f3 kh\u1ea3 n\u0103ng ph\u1ed1i h\u1ee3p li\u00ean ng\u00e0nh."
+        ],
+        [
+            "Ch\u00ednh s\u00e1ch \u0111\u00f4 th\u1ecb, m\u00f4i tr\u01b0\u1eddng, d\u00e2n s\u1ed1 v\u00e0 chuy\u1ec3n \u0111\u1ed5i s\u1ed1 s\u1ebd n\u1ed5i b\u1eadt",
+            "Sau s\u1eafp x\u1ebfp \u0111\u01a1n v\u1ecb h\u00e0nh ch\u00ednh v\u00e0 m\u1edf r\u1ed9ng kh\u00f4ng gian ph\u00e1t tri\u1ec3n v\u00f9ng, nhu c\u1ea7u v\u1ec1 ch\u00ednh s\u00e1ch \u0111\u00f4 th\u1ecb, h\u1ea1 t\u1ea7ng, d\u1eef li\u1ec7u c\u00f4ng, d\u1ecbch v\u1ee5 c\u00f4ng v\u00e0 an sinh s\u1ebd t\u0103ng."
+        ],
+        [
+            "Khu v\u1ef1c t\u01b0 nh\u00e2n c\u0169ng c\u1ea7n nh\u00e2n s\u1ef1 hi\u1ec3u ch\u00ednh s\u00e1ch",
+            "Doanh nghi\u1ec7p, hi\u1ec7p h\u1ed9i, t\u1ed5 ch\u1ee9c nghi\u00ean c\u1ee9u v\u00e0 t\u1ed5 ch\u1ee9c qu\u1ed1c t\u1ebf ng\u00e0y c\u00e0ng c\u1ea7n ng\u01b0\u1eddi theo d\u00f5i ch\u00ednh s\u00e1ch, \u0111\u00e1nh gi\u00e1 r\u1ee7i ro ph\u00e1p l\u00fd v\u00e0 tham gia \u0111\u1ed1i tho\u1ea1i c\u00f4ng \u2013 t\u01b0."
+        ]
+    ],
+    "transitions": [
+        {
+            "title": "H\u00e0nh ch\u00ednh nh\u00e0 n\u01b0\u1edbc",
+            "url": "/nghe-nghiep/hanh-chinh-nha-nuoc",
+            "desc": "Ph\u00f9 h\u1ee3p ng\u01b0\u1eddi mu\u1ed1n chuy\u1ec3n sang v\u1eadn h\u00e0nh b\u1ed9 m\u00e1y, th\u1ee7 t\u1ee5c h\u00e0nh ch\u00ednh, qu\u1ea3n l\u00fd h\u1ed3 s\u01a1, d\u1ecbch v\u1ee5 c\u00f4ng v\u00e0 c\u1ea3i c\u00e1ch h\u00e0nh ch\u00ednh."
+        },
+        {
+            "title": "Quy ho\u1ea1ch \u0111\u00f4 th\u1ecb",
+            "url": "/nghe-nghiep/quy-hoach-do-thi",
+            "desc": "Ph\u00f9 h\u1ee3p ng\u01b0\u1eddi quan t\u00e2m \u0111\u1ebfn ph\u00e1t tri\u1ec3n \u0111\u00f4 th\u1ecb, h\u1ea1 t\u1ea7ng, s\u1eed d\u1ee5ng \u0111\u1ea5t, d\u00e2n c\u01b0, giao th\u00f4ng v\u00e0 ch\u00ednh s\u00e1ch kh\u00f4ng gian v\u00f9ng."
+        }
+    ],
+    "market": [
+        [
+            "H\u00e0 N\u1ed9i",
+            "R\u1ea5t cao",
+            "Trung t\u00e2m ho\u1ea1ch \u0111\u1ecbnh ch\u00ednh s\u00e1ch, c\u01a1 quan trung \u01b0\u01a1ng, vi\u1ec7n nghi\u00ean c\u1ee9u, tr\u01b0\u1eddng \u0111\u1ea1i h\u1ecdc, t\u1ed5 ch\u1ee9c qu\u1ed1c t\u1ebf, \u0111\u1ea1i s\u1ee9 qu\u00e1n v\u00e0 hi\u1ec7p h\u1ed9i."
+        ],
+        [
+            "TP.HCM m\u1edbi",
+            "Cao",
+            "Kh\u00f4ng gian \u0111\u00f4 th\u1ecb \u2013 kinh t\u1ebf l\u1edbn sau s\u1eafp x\u1ebfp, nhu c\u1ea7u cao v\u1ec1 ch\u00ednh s\u00e1ch \u0111\u00f4 th\u1ecb, \u0111\u1ea7u t\u01b0, doanh nghi\u1ec7p, lao \u0111\u1ed9ng, an sinh v\u00e0 qu\u1ea3n tr\u1ecb v\u00f9ng."
+        ],
+        [
+            "\u0110\u00e0 N\u1eb5ng m\u1edbi",
+            "Trung b\u00ecnh \u2013 cao",
+            "Ph\u00f9 h\u1ee3p c\u00e1c m\u1ea3ng ch\u00ednh s\u00e1ch \u0111\u00f4 th\u1ecb, chuy\u1ec3n \u0111\u1ed5i s\u1ed1, du l\u1ecbch, d\u1ecbch v\u1ee5 c\u00f4ng v\u00e0 ph\u00e1t tri\u1ec3n v\u00f9ng mi\u1ec1n Trung."
+        ],
+        [
+            "C\u1ea7n Th\u01a1 m\u1edbi",
+            "Trung b\u00ecnh \u2013 cao",
+            "Trung t\u00e2m v\u00f9ng \u0110\u1ed3ng b\u1eb1ng s\u00f4ng C\u1eedu Long, c\u00f3 nhu c\u1ea7u v\u1ec1 ch\u00ednh s\u00e1ch n\u00f4ng nghi\u1ec7p, bi\u1ebfn \u0111\u1ed5i kh\u00ed h\u1eadu, logistics, \u0111\u00f4 th\u1ecb v\u00e0 an sinh."
+        ],
+        [
+            "Kh\u00e1nh H\u00f2a m\u1edbi",
+            "Trung b\u00ecnh",
+            "C\u00f3 nhu c\u1ea7u v\u1ec1 ch\u00ednh s\u00e1ch bi\u1ec3n, du l\u1ecbch, \u0111\u00f4 th\u1ecb, h\u1ea1 t\u1ea7ng v\u00e0 ph\u00e1t tri\u1ec3n kinh t\u1ebf v\u00f9ng duy\u00ean h\u1ea3i."
+        ],
+        [
+            "L\u00e2m \u0110\u1ed3ng m\u1edbi",
+            "Trung b\u00ecnh",
+            "Ph\u00f9 h\u1ee3p ch\u00ednh s\u00e1ch n\u00f4ng nghi\u1ec7p c\u00f4ng ngh\u1ec7 cao, du l\u1ecbch, m\u00f4i tr\u01b0\u1eddng, \u0111\u00f4 th\u1ecb cao nguy\u00ean v\u00e0 li\u00ean k\u1ebft v\u00f9ng."
+        ],
+        [
+            "C\u00e1c t\u1ec9nh c\u00f4ng nghi\u1ec7p sau s\u1eafp x\u1ebfp",
+            "Trung b\u00ecnh \u2013 cao",
+            "Nh\u1eefng \u0111\u1ecba b\u00e0n nh\u01b0 \u0110\u1ed3ng Nai m\u1edbi, T\u00e2y Ninh m\u1edbi, B\u1eafc Ninh m\u1edbi, H\u1ea3i Ph\u00f2ng m\u1edbi c\u1ea7n nh\u00e2n s\u1ef1 hi\u1ec3u ch\u00ednh s\u00e1ch \u0111\u1ea7u t\u01b0, lao \u0111\u1ed9ng, h\u1ea1 t\u1ea7ng, m\u00f4i tr\u01b0\u1eddng v\u00e0 qu\u1ea3n tr\u1ecb khu c\u00f4ng nghi\u1ec7p."
+        ]
+    ],
+    "career_life": [
+        {
+            "title": "\u00c1p l\u1ef1c c\u00f4ng vi\u1ec7c",
+            "items": [
+                "\u00c1p l\u1ef1c t\u0103ng m\u1ea1nh khi c\u00f3 th\u1eddi h\u1ea1n tr\u00ecnh v\u0103n b\u1ea3n, \u0111\u1ec1 \u00e1n, b\u00e1o c\u00e1o ho\u1eb7c ch\u01b0\u01a1ng tr\u00ecnh h\u00e0nh \u0111\u1ed9ng.",
+                "C\u00f4ng vi\u1ec7c \u0111\u00f2i h\u1ecfi \u0111\u1ed9 ch\u00ednh x\u00e1c cao v\u00ec sai s\u00f3t v\u1ec1 s\u1ed1 li\u1ec7u, c\u0103n c\u1ee9 ph\u00e1p l\u00fd ho\u1eb7c di\u1ec5n \u0111\u1ea1t c\u00f3 th\u1ec3 \u1ea3nh h\u01b0\u1edfng \u0111\u1ebfn quy\u1ebft \u0111\u1ecbnh l\u1edbn.",
+                "Ph\u1ea3i x\u1eed l\u00fd nhi\u1ec1u \u00fd ki\u1ebfn kh\u00e1c nhau t\u1eeb l\u00e3nh \u0111\u1ea1o, chuy\u00ean gia, \u0111\u1ecba ph\u01b0\u01a1ng, doanh nghi\u1ec7p v\u00e0 ng\u01b0\u1eddi d\u00e2n."
+            ]
+        },
+        {
+            "title": "Th\u1eddi gian cho gia \u0111\u00ecnh",
+            "items": [
+                "Nh\u00ecn chung \u1ed5n \u0111\u1ecbnh h\u01a1n nhi\u1ec1u ngh\u1ec1 kinh doanh ho\u1eb7c c\u00f4ng tr\u01b0\u1eddng, nh\u01b0ng c\u00f3 th\u1ec3 b\u1eadn v\u00e0o giai \u0111o\u1ea1n x\u00e2y d\u1ef1ng \u0111\u1ec1 \u00e1n, t\u1ed5ng k\u1ebft, thanh tra, ki\u1ec3m tra ho\u1eb7c chu\u1ea9n b\u1ecb k\u1ef3 h\u1ecdp.",
+                "C\u01a1 quan nh\u00e0 n\u01b0\u1edbc th\u01b0\u1eddng c\u00f3 nh\u1ecbp l\u00e0m vi\u1ec7c t\u01b0\u01a1ng \u0111\u1ed1i \u1ed5n \u0111\u1ecbnh, trong khi t\u1ed5 ch\u1ee9c qu\u1ed1c t\u1ebf, vi\u1ec7n nghi\u00ean c\u1ee9u ho\u1eb7c t\u01b0 v\u1ea5n ch\u00ednh s\u00e1ch c\u00f3 th\u1ec3 l\u00e0m theo d\u1ef1 \u00e1n.",
+                "C\u1ea5p qu\u1ea3n l\u00fd cao th\u01b0\u1eddng ph\u1ea3i tham gia nhi\u1ec1u cu\u1ed9c h\u1ecdp, x\u1eed l\u00fd v\u0103n b\u1ea3n g\u1ea5p v\u00e0 ch\u1ecbu tr\u00e1ch nhi\u1ec7m ngo\u00e0i gi\u1edd h\u00e0nh ch\u00ednh."
+            ]
+        },
+        {
+            "title": "\u1ea2nh h\u01b0\u1edfng s\u1ee9c kh\u1ecfe",
+            "items": [
+                "Ng\u1ed3i nhi\u1ec1u, \u0111\u1ecdc t\u00e0i li\u1ec7u d\u00e0i v\u00e0 l\u00e0m vi\u1ec7c v\u1edbi m\u00e0n h\u00ecnh d\u1ec5 g\u00e2y m\u1ecfi m\u1eaft, \u0111au c\u1ed5 vai g\u00e1y.",
+                "\u00c1p l\u1ef1c tinh th\u1ea7n \u0111\u1ebfn t\u1eeb tr\u00e1ch nhi\u1ec7m, t\u00ednh nh\u1ea1y c\u1ea3m c\u1ee7a n\u1ed9i dung v\u00e0 y\u00eau c\u1ea7u ch\u1ec9nh s\u1eeda nhi\u1ec1u v\u00f2ng.",
+                "C\u1ea7n qu\u1ea3n l\u00fd th\u1eddi gian, ngh\u1ec9 m\u1eaft, v\u1eadn \u0111\u1ed9ng v\u00e0 x\u00e2y d\u1ef1ng th\u00f3i quen ghi ch\u00fa khoa h\u1ecdc \u0111\u1ec3 gi\u1ea3m qu\u00e1 t\u1ea3i th\u00f4ng tin."
+            ]
+        },
+        {
+            "title": "S\u1ef1 th\u1eadt \u00edt ng\u01b0\u1eddi n\u00f3i",
+            "items": [
+                "L\u00e0m ch\u00ednh s\u00e1ch kh\u00f4ng ch\u1ec9 l\u00e0 vi\u1ebft v\u0103n b\u1ea3n; ph\u1ea7n kh\u00f3 nh\u1ea5t l\u00e0 hi\u1ec3u v\u1ea5n \u0111\u1ec1 th\u1eadt, l\u1ee3i \u00edch c\u00e1c b\u00ean v\u00e0 kh\u1ea3 n\u0103ng th\u1ef1c thi.",
+                "Ng\u01b0\u1eddi vi\u1ebft hay nh\u01b0ng thi\u1ebfu d\u1eef li\u1ec7u, ph\u00e1p l\u00fd v\u00e0 t\u01b0 duy h\u1ec7 th\u1ed1ng s\u1ebd kh\u00f3 \u0111i xa.",
+                "Nhi\u1ec1u khuy\u1ebfn ngh\u1ecb t\u1ed1t v\u1eabn c\u00f3 th\u1ec3 kh\u00f4ng \u0111\u01b0\u1ee3c ch\u1ecdn n\u1ebfu ch\u01b0a ph\u00f9 h\u1ee3p ngu\u1ed3n l\u1ef1c, th\u1eddi \u0111i\u1ec3m, \u01b0u ti\u00ean ch\u00ednh tr\u1ecb \u2013 x\u00e3 h\u1ed9i ho\u1eb7c n\u0103ng l\u1ef1c th\u1ef1c thi."
+            ]
+        }
+    ],
+    "mistakes": [
+        "Ch\u1ec9 t\u1ed5ng h\u1ee3p t\u00e0i li\u1ec7u m\u00e0 kh\u00f4ng ph\u00e2n t\u00edch nguy\u00ean nh\u00e2n v\u00e0 t\u00e1c \u0111\u1ed9ng.",
+        "Vi\u1ebft d\u00e0i, nhi\u1ec1u thu\u1eadt ng\u1eef nh\u01b0ng thi\u1ebfu khuy\u1ebfn ngh\u1ecb r\u00f5 r\u00e0ng.",
+        "Kh\u00f4ng ki\u1ec3m ch\u1ee9ng s\u1ed1 li\u1ec7u, ngu\u1ed3n tr\u00edch d\u1eabn v\u00e0 c\u0103n c\u1ee9 ph\u00e1p l\u00fd.",
+        "Kh\u00f4ng hi\u1ec3u b\u1ed1i c\u1ea3nh th\u1ef1c thi t\u1ea1i \u0111\u1ecba ph\u01b0\u01a1ng ho\u1eb7c \u0111\u01a1n v\u1ecb tr\u1ef1c ti\u1ebfp l\u00e0m.",
+        "Thi\u1ebfu k\u1ef9 n\u0103ng tham v\u1ea5n, l\u1eafng nghe v\u00e0 gi\u1ea3i tr\u00ecnh v\u1edbi c\u00e1c b\u00ean li\u00ean quan.",
+        "D\u00f9ng AI \u0111\u1ec3 vi\u1ebft nhanh nh\u01b0ng kh\u00f4ng ki\u1ec3m tra t\u00ednh ch\u00ednh x\u00e1c, b\u1ea3o m\u1eadt v\u00e0 \u0111\u1ed9 nh\u1ea1y c\u1ea3m ch\u00ednh s\u00e1ch."
+    ],
+    "faq": [
+        [
+            "Ngh\u1ec1 ch\u00ednh s\u00e1ch c\u00f4ng c\u00f3 ph\u1ea3i ch\u1ec9 l\u00e0m trong c\u01a1 quan nh\u00e0 n\u01b0\u1edbc kh\u00f4ng?",
+            "Kh\u00f4ng. Ngo\u00e0i c\u01a1 quan nh\u00e0 n\u01b0\u1edbc, ng\u01b0\u1eddi h\u1ecdc ch\u00ednh s\u00e1ch c\u00f4ng c\u00f3 th\u1ec3 l\u00e0m \u1edf vi\u1ec7n nghi\u00ean c\u1ee9u, tr\u01b0\u1eddng \u0111\u1ea1i h\u1ecdc, t\u1ed5 ch\u1ee9c qu\u1ed1c t\u1ebf, t\u1ed5 ch\u1ee9c phi ch\u00ednh ph\u1ee7, hi\u1ec7p h\u1ed9i doanh nghi\u1ec7p, b\u1ed9 ph\u1eadn quan h\u1ec7 ch\u00ednh ph\u1ee7 ho\u1eb7c t\u01b0 v\u1ea5n ch\u00ednh s\u00e1ch."
+        ],
+        [
+            "Ng\u00e0nh n\u00e0y c\u00f3 d\u1ec5 xin vi\u1ec7c kh\u00f4ng?",
+            "Kh\u00f4ng ph\u1ea3i ngh\u1ec1 \u0111\u1ea1i tr\u00e0 nh\u01b0 k\u1ebf to\u00e1n hay b\u00e1n h\u00e0ng, nh\u01b0ng c\u00f3 c\u01a1 h\u1ed9i t\u1ed1t cho ng\u01b0\u1eddi vi\u1ebft t\u1ed1t, t\u01b0 duy ph\u00e2n t\u00edch m\u1ea1nh, hi\u1ec3u ph\u00e1p lu\u1eadt, c\u00f3 d\u1eef li\u1ec7u v\u00e0 ti\u1ebfng Anh. C\u1ea1nh tranh cao \u1edf c\u00e1c v\u1ecb tr\u00ed t\u1ed5 ch\u1ee9c qu\u1ed1c t\u1ebf, vi\u1ec7n nghi\u00ean c\u1ee9u v\u00e0 b\u1ed9 ph\u1eadn ch\u00ednh s\u00e1ch c\u1ee7a doanh nghi\u1ec7p l\u1edbn."
+        ],
+        [
+            "C\u00f3 c\u1ea7n h\u1ecdc lu\u1eadt \u0111\u1ec3 l\u00e0m ch\u00ednh s\u00e1ch c\u00f4ng kh\u00f4ng?",
+            "Kh\u00f4ng b\u1eaft bu\u1ed9c, nh\u01b0ng hi\u1ec3u ph\u00e1p lu\u1eadt l\u00e0 l\u1ee3i th\u1ebf r\u1ea5t l\u1edbn. Ng\u01b0\u1eddi xu\u1ea5t th\u00e2n t\u1eeb kinh t\u1ebf, qu\u1ea3n l\u00fd c\u00f4ng, x\u00e3 h\u1ed9i h\u1ecdc, quan h\u1ec7 qu\u1ed1c t\u1ebf, quy ho\u1ea1ch, m\u00f4i tr\u01b0\u1eddng ho\u1eb7c d\u1eef li\u1ec7u v\u1eabn c\u00f3 th\u1ec3 l\u00e0m t\u1ed1t n\u1ebfu h\u1ecdc th\u00eam quy tr\u00ecnh ph\u00e1p l\u00fd v\u00e0 th\u1ec3 ch\u1ebf."
+        ],
+        [
+            "AI c\u00f3 thay th\u1ebf chuy\u00ean vi\u00ean ch\u00ednh s\u00e1ch c\u00f4ng kh\u00f4ng?",
+            "AI s\u1ebd thay th\u1ebf m\u1ed9t ph\u1ea7n vi\u1ec7c t\u1ed5ng h\u1ee3p t\u00e0i li\u1ec7u, so\u1ea1n nh\u00e1p v\u00e0 x\u1eed l\u00fd d\u1eef li\u1ec7u c\u01a1 b\u1ea3n. Tuy nhi\u00ean, \u0111\u00e1nh gi\u00e1 b\u1ed1i c\u1ea3nh, c\u00e2n b\u1eb1ng l\u1ee3i \u00edch, tham v\u1ea5n, khuy\u1ebfn ngh\u1ecb v\u00e0 ch\u1ecbu tr\u00e1ch nhi\u1ec7m ch\u00ednh s\u00e1ch v\u1eabn c\u1ea7n con ng\u01b0\u1eddi."
+        ],
+        [
+            "Ng\u01b0\u1eddi m\u1edbi n\u00ean h\u1ecdc g\u00ec \u0111\u1ec3 v\u00e0o ngh\u1ec1?",
+            "N\u00ean h\u1ecdc chu tr\u00ecnh ch\u00ednh s\u00e1ch c\u00f4ng, ph\u01b0\u01a1ng ph\u00e1p nghi\u00ean c\u1ee9u, th\u1ed1ng k\u00ea c\u01a1 b\u1ea3n, ph\u00e2n t\u00edch d\u1eef li\u1ec7u, \u0111\u1ecdc v\u0103n b\u1ea3n ph\u00e1p lu\u1eadt, vi\u1ebft b\u00e1o c\u00e1o ch\u00ednh s\u00e1ch v\u00e0 ti\u1ebfng Anh chuy\u00ean ng\u00e0nh."
+        ],
+        [
+            "Thu nh\u1eadp ngh\u1ec1 ch\u00ednh s\u00e1ch c\u00f4ng c\u00f3 cao kh\u00f4ng?",
+            "Trong khu v\u1ef1c nh\u00e0 n\u01b0\u1edbc, thu nh\u1eadp th\u01b0\u1eddng \u1ed5n \u0111\u1ecbnh nh\u01b0ng kh\u00f4ng qu\u00e1 cao \u1edf giai \u0111o\u1ea1n \u0111\u1ea7u. Thu nh\u1eadp c\u00f3 th\u1ec3 t\u1ed1t h\u01a1n \u1edf t\u1ed5 ch\u1ee9c qu\u1ed1c t\u1ebf, t\u01b0 v\u1ea5n, vi\u1ec7n nghi\u00ean c\u1ee9u \u0111\u1ed9c l\u1eadp, doanh nghi\u1ec7p l\u1edbn ho\u1eb7c v\u1ecb tr\u00ed qu\u1ea3n l\u00fd ch\u00ednh s\u00e1ch c\u1ea5p cao."
+        ]
+    ],
+    "schools": [
+        {
+            "name": "H\u1ecdc vi\u1ec7n H\u00e0nh ch\u00ednh v\u00e0 Qu\u1ea3n tr\u1ecb c\u00f4ng",
+            "strength": "Ph\u00f9 h\u1ee3p ng\u01b0\u1eddi mu\u1ed1n theo h\u00e0nh ch\u00ednh c\u00f4ng, qu\u1ea3n l\u00fd nh\u00e0 n\u01b0\u1edbc, ch\u00ednh s\u00e1ch c\u00f4ng v\u00e0 c\u1ea3i c\u00e1ch h\u00e0nh ch\u00ednh.",
+            "url": ""
+        },
+        {
+            "name": "\u0110\u1ea1i h\u1ecdc Kinh t\u1ebf Qu\u1ed1c d\u00e2n",
+            "strength": "C\u00f3 n\u1ec1n t\u1ea3ng m\u1ea1nh v\u1ec1 kinh t\u1ebf, qu\u1ea3n l\u00fd c\u00f4ng, ph\u00e2n t\u00edch ch\u00ednh s\u00e1ch v\u00e0 ph\u00e1t tri\u1ec3n.",
+            "url": ""
+        },
+        {
+            "name": "\u0110\u1ea1i h\u1ecdc Qu\u1ed1c gia H\u00e0 N\u1ed9i",
+            "strength": "Ph\u00f9 h\u1ee3p c\u00e1c h\u01b0\u1edbng ch\u00ednh s\u00e1ch c\u00f4ng, lu\u1eadt, qu\u1ea3n tr\u1ecb, khoa h\u1ecdc x\u00e3 h\u1ed9i, ph\u00e1t tri\u1ec3n v\u00e0 nghi\u00ean c\u1ee9u li\u00ean ng\u00e0nh.",
+            "url": ""
+        },
+        {
+            "name": "H\u1ecdc vi\u1ec7n Ngo\u1ea1i giao",
+            "strength": "L\u1ee3i th\u1ebf v\u1edbi ng\u01b0\u1eddi mu\u1ed1n theo ch\u00ednh s\u00e1ch \u0111\u1ed1i ngo\u1ea1i, quan h\u1ec7 qu\u1ed1c t\u1ebf, t\u1ed5 ch\u1ee9c qu\u1ed1c t\u1ebf v\u00e0 ph\u00e2n t\u00edch chi\u1ebfn l\u01b0\u1ee3c.",
+            "url": ""
+        },
+        {
+            "name": "\u0110\u1ea1i h\u1ecdc Fulbright Vi\u1ec7t Nam",
+            "strength": "C\u00f3 th\u1ebf m\u1ea1nh v\u1ec1 ch\u00ednh s\u00e1ch c\u00f4ng, qu\u1ea3n tr\u1ecb c\u00f4ng, ph\u00e2n t\u00edch th\u1ec3 ch\u1ebf v\u00e0 \u0111\u00e0o t\u1ea1o sau \u0111\u1ea1i h\u1ecdc theo h\u01b0\u1edbng \u1ee9ng d\u1ee5ng.",
+            "url": ""
+        },
+        {
+            "name": "\u0110\u1ea1i h\u1ecdc Lu\u1eadt H\u00e0 N\u1ed9i",
+            "strength": "Ph\u00f9 h\u1ee3p ng\u01b0\u1eddi mu\u1ed1n \u0111i s\u00e2u v\u00e0o ch\u00ednh s\u00e1ch ph\u00e1p lu\u1eadt, x\u00e2y d\u1ef1ng v\u0103n b\u1ea3n quy ph\u1ea1m v\u00e0 ph\u00e2n t\u00edch th\u1ec3 ch\u1ebf.",
+            "url": ""
+        }
+    ],
+    "conclusion": "Ch\u00ednh s\u00e1ch c\u00f4ng l\u00e0 ngh\u1ec1 d\u00e0nh cho ng\u01b0\u1eddi mu\u1ed1n t\u1ea1o t\u00e1c \u0111\u1ed9ng x\u00e3 h\u1ed9i th\u00f4ng qua ph\u00e2n t\u00edch, thi\u1ebft k\u1ebf v\u00e0 c\u1ea3i thi\u1ec7n quy\u1ebft \u0111\u1ecbnh c\u00f4ng. \u0110\u00e2y kh\u00f4ng ph\u1ea3i con \u0111\u01b0\u1eddng t\u0103ng thu nh\u1eadp nhanh \u1edf giai \u0111o\u1ea1n \u0111\u1ea7u, nh\u01b0ng c\u00f3 gi\u00e1 tr\u1ecb d\u00e0i h\u1ea1n l\u1edbn n\u1ebfu ng\u01b0\u1eddi l\u00e0m ph\u00e1t tri\u1ec3n \u0111\u01b0\u1ee3c t\u01b0 duy h\u1ec7 th\u1ed1ng, ph\u00e1p lu\u1eadt, d\u1eef li\u1ec7u, vi\u1ebft b\u00e1o c\u00e1o, tham v\u1ea5n v\u00e0 qu\u1ea3n tr\u1ecb th\u1ef1c thi. Trong b\u1ed1i c\u1ea3nh Vi\u1ec7t Nam tinh g\u1ecdn b\u1ed9 m\u00e1y, s\u1eafp x\u1ebfp \u0111\u01a1n v\u1ecb h\u00e0nh ch\u00ednh v\u00e0 chuy\u1ec3n \u0111\u1ed5i s\u1ed1 qu\u1ea3n tr\u1ecb c\u00f4ng, nh\u00e2n s\u1ef1 ch\u00ednh s\u00e1ch c\u00f4ng gi\u1ecfi s\u1ebd ng\u00e0y c\u00e0ng c\u1ea7n kh\u1ea3 n\u0103ng ph\u00e2n t\u00edch \u0111a ng\u00e0nh, s\u1eed d\u1ee5ng d\u1eef li\u1ec7u v\u00e0 k\u1ebft n\u1ed1i gi\u1eefa nh\u00e0 n\u01b0\u1edbc, th\u1ecb tr\u01b0\u1eddng v\u00e0 x\u00e3 h\u1ed9i."
+}

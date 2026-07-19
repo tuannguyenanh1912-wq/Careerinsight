@@ -1,0 +1,670 @@
+{
+  "context": {
+    "field": "Làm đẹp – Thời trang – Thẩm mỹ",
+    "fieldUrl": "/linh-vuc/lam-dep-thoi-trang-tham-my",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Cắt tóc nam",
+  "lead": "Nghề cắt tóc nam phù hợp với người khéo tay, thích làm đẹp, thích giao tiếp, có gu thẩm mỹ và muốn thấy kết quả công việc ngay trên khách hàng. Đây là nghề có rào cản bằng cấp không quá cao, có thể bắt đầu bằng học nghề thực hành, nhưng để đi xa người thợ cần vượt khỏi việc cắt theo mẫu đơn giản, phát triển kỹ thuật tạo kiểu, tư vấn khuôn mặt, chăm sóc khách hàng, xây dựng thương hiệu cá nhân và năng lực quản lý cửa hàng.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "3/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Khéo tay",
+        "ci-good"
+      ],
+      [
+        "Thích làm đẹp",
+        "ci-good"
+      ],
+      [
+        "Giao tiếp tốt",
+        "ci-good"
+      ],
+      [
+        "Đứng làm việc nhiều",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người thiếu kiên nhẫn với khách",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Thẩm mỹ cá nhân",
+        "Rất cao"
+      ],
+      [
+        "Kỹ năng tay nghề",
+        "Rất cao"
+      ],
+      [
+        "Tư duy kinh doanh",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Có mắt thẩm mỹ, biết nhìn khuôn mặt, chất tóc, phong cách và nhu cầu thật của khách.",
+      "Rèn tay nghề đều đặn, cập nhật kiểu tóc, kỹ thuật cắt, sấy, tạo kiểu và chăm sóc tóc nam.",
+      "Giao tiếp lịch sự, tư vấn rõ ràng, biết giữ khách quay lại thay vì chỉ làm một lần.",
+      "Có kỷ luật vệ sinh dụng cụ, đúng giờ, chăm sóc trải nghiệm khách hàng và xây dựng hình ảnh cá nhân."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Cắt tóc nam"
+    ],
+    [
+      "Tên quốc tế",
+      "Men’s Hair Cutting / Barber"
+    ],
+    [
+      "Lĩnh vực",
+      "Làm đẹp – thời trang – thẩm mỹ"
+    ],
+    [
+      "Nhóm tính chất",
+      "Dịch vụ, tay nghề, thẩm mỹ, chăm sóc khách hàng"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "20–40"
+    ],
+    [
+      "Môi trường",
+      "Tiệm cắt tóc nam, cửa hàng chăm sóc tóc, chuỗi cửa hàng, studio cá nhân"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật xu hướng/thị hiếu",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Khách hàng thân thiết, chủ tiệm, thợ tóc, nhà cung cấp mỹ phẩm tóc, người làm nội dung, nhiếp ảnh, stylist, cộng đồng làm đẹp nam"
+    ]
+  ],
+  "path": [
+    {
+      "key": "tho-cat-toc-nam",
+      "title": "Thợ cắt tóc nam",
+      "income": "7–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, thường thực hiện các kiểu cắt cơ bản, gội sấy, cạo viền, hỗ trợ thợ chính và chăm sóc khách tại tiệm.",
+      "insight": "Đây là giai đoạn xây nền tay nghề. Người mới nên tập trung vào kỹ thuật cơ bản, vệ sinh dụng cụ, thái độ phục vụ và khả năng nghe đúng yêu cầu của khách thay vì chạy theo kiểu tóc phức tạp quá sớm.",
+      "tasks": [
+        "Cắt các kiểu tóc nam cơ bản",
+        "Gội, sấy, tạo kiểu đơn giản",
+        "Vệ sinh dụng cụ và khu vực làm việc",
+        "Hỗ trợ tư vấn kiểu tóc phù hợp cho khách"
+      ],
+      "skills": [
+        "Cầm kéo, tông đơ và lược đúng kỹ thuật",
+        "Cắt tóc cơ bản",
+        "Giao tiếp với khách",
+        "Vệ sinh dụng cụ"
+      ],
+      "next": [
+        "Cắt chắc các kiểu tóc nền tảng như tóc ngắn gọn, tóc học sinh, tóc công sở và tóc hai bên gọn",
+        "Rèn kỹ thuật viền, chuyển lớp và cân đối hai bên đầu",
+        "Biết tư vấn kiểu tóc theo khuôn mặt và chất tóc",
+        "Tạo thói quen sạch sẽ, đúng giờ và chăm sóc khách hàng tốt"
+      ],
+      "fdi": {
+        "salary": "10–20 triệu/tháng tại chuỗi hoặc khu vực đông khách",
+        "english": "Tiếng Anh giao tiếp cơ bản là lợi thế ở khu vực có khách nước ngoài, khách du lịch hoặc khu đô thị quốc tế.",
+        "skills": "Tay nghề ổn định, phục vụ chuyên nghiệp, biết dùng phần mềm đặt lịch hoặc quản lý khách hàng.",
+        "discipline": "Yêu cầu đúng giờ, vệ sinh, quy trình phục vụ và thái độ ổn định hơn tiệm nhỏ tự phát."
+      }
+    },
+    {
+      "key": "tho-cat-toc-nam-cap-cao",
+      "title": "Thợ cắt tóc nam cấp cao",
+      "income": "15–30 triệu/tháng",
+      "desc": "Thợ có tay nghề vững, xử lý được nhiều kiểu tóc, tư vấn cá nhân hóa và có lượng khách quen ổn định.",
+      "insight": "Đây là bước chuyển từ người làm kỹ thuật sang người tạo trải nghiệm. Thu nhập bắt đầu phụ thuộc nhiều vào độ hài lòng, tỷ lệ khách quay lại và khả năng bán thêm dịch vụ phù hợp.",
+      "tasks": [
+        "Cắt và tạo kiểu tóc nam theo yêu cầu cá nhân",
+        "Tư vấn kiểu tóc theo khuôn mặt, nghề nghiệp và phong cách",
+        "Xử lý tóc khó, tóc xoáy, tóc mỏng hoặc form đầu không cân đối",
+        "Hướng dẫn khách chăm sóc và tạo kiểu tại nhà"
+      ],
+      "skills": [
+        "Tạo kiểu tóc nam",
+        "Tư vấn thẩm mỹ",
+        "Chăm sóc khách hàng",
+        "Xây dựng khách quen"
+      ],
+      "next": [
+        "Có danh sách khách quen và tỷ lệ khách quay lại cao",
+        "Cắt tốt nhiều nhóm kiểu tóc từ lịch sự, trẻ trung đến cá tính",
+        "Biết chụp ảnh, lưu mẫu tóc và xây dựng hình ảnh cá nhân",
+        "Học kỹ năng hướng dẫn thợ mới và kiểm soát chất lượng dịch vụ"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng nếu làm tại chuỗi cao cấp, khu trung tâm hoặc khu có khách quốc tế",
+        "english": "Tiếng Anh giao tiếp giúp tư vấn khách nước ngoài, hiểu mẫu tóc quốc tế và tăng cơ hội làm tại khu du lịch hoặc thành phố lớn.",
+        "skills": "Tay nghề cao, tư vấn cá nhân hóa, chăm sóc khách hàng, bán sản phẩm chăm sóc tóc phù hợp.",
+        "discipline": "Cần giữ tiêu chuẩn dịch vụ đồng đều, quản lý lịch hẹn và phản hồi khách chuyên nghiệp."
+      }
+    },
+    {
+      "key": "truong-nhom-cat-toc-nam",
+      "title": "Trưởng nhóm cắt tóc nam",
+      "income": "25–45 triệu/tháng",
+      "desc": "Người phụ trách nhóm thợ trong ca hoặc trong tiệm, vừa làm dịch vụ vừa kiểm soát chất lượng, đào tạo thợ mới và xử lý tình huống khách hàng.",
+      "insight": "Đây là bước chuyển từ thợ giỏi sang người dẫn dắt đội nhóm. Thành công không chỉ nằm ở tay nghề cá nhân mà còn ở khả năng giữ chất lượng đồng đều cho cả nhóm.",
+      "tasks": [
+        "Phân công thợ và hỗ trợ vận hành ca làm",
+        "Kiểm tra chất lượng kiểu tóc và trải nghiệm khách hàng",
+        "Đào tạo thợ mới về kỹ thuật, vệ sinh và quy trình phục vụ",
+        "Xử lý phản hồi, khiếu nại hoặc yêu cầu khó của khách"
+      ],
+      "skills": [
+        "Đào tạo thợ",
+        "Kiểm soát chất lượng",
+        "Quản lý ca làm",
+        "Xử lý tình huống khách hàng"
+      ],
+      "next": [
+        "Biết xây quy trình phục vụ thống nhất",
+        "Có khả năng đào tạo thợ mới đạt chuẩn tay nghề",
+        "Hiểu doanh thu theo ca, tỷ lệ khách quay lại và năng suất từng thợ",
+        "Rèn kỹ năng quản lý tồn kho, lịch hẹn và trải nghiệm khách"
+      ],
+      "fdi": {
+        "salary": "35–60 triệu/tháng tại chuỗi lớn hoặc cửa hàng cao cấp",
+        "english": "Tiếng Anh giao tiếp là lợi thế khi quản lý khách quốc tế hoặc đào tạo theo tài liệu nước ngoài.",
+        "skills": "Quản lý nhóm, đào tạo, kiểm soát chất lượng dịch vụ, sử dụng phần mềm đặt lịch và quản lý khách hàng.",
+        "discipline": "Yêu cầu chuẩn hóa quy trình, giám sát vệ sinh, đồng phục, thái độ và chất lượng dịch vụ."
+      }
+    },
+    {
+      "key": "quan-ly-cua-hang-cat-toc-nam",
+      "title": "Quản lý cửa hàng cắt tóc nam",
+      "income": "30–70 triệu/tháng",
+      "desc": "Vai trò quản lý vận hành một cửa hàng cắt tóc nam, chịu trách nhiệm doanh thu, nhân sự, lịch hẹn, chất lượng dịch vụ, chi phí và trải nghiệm khách hàng.",
+      "insight": "Ở cấp này, tay nghề là nền tảng nhưng tư duy vận hành mới quyết định kết quả. Người quản lý giỏi phải hiểu dịch vụ, con người, doanh thu, chi phí, khách hàng và thương hiệu cửa hàng.",
+      "tasks": [
+        "Quản lý doanh thu, chi phí và hiệu quả vận hành cửa hàng",
+        "Tuyển, đào tạo, phân ca và đánh giá thợ",
+        "Theo dõi lịch hẹn, phản hồi khách và tỷ lệ khách quay lại",
+        "Kiểm soát dụng cụ, mỹ phẩm tóc, vệ sinh và tiêu chuẩn phục vụ"
+      ],
+      "skills": [
+        "Quản lý cửa hàng",
+        "Quản trị nhân sự dịch vụ",
+        "Chăm sóc khách hàng",
+        "Quản lý doanh thu và chi phí"
+      ],
+      "next": [
+        "Biết đọc số liệu vận hành như doanh thu/ngày, doanh thu/thợ, tỷ lệ quay lại và chi phí vật tư",
+        "Xây dựng được đội ngũ thợ ổn định và có tiêu chuẩn phục vụ chung",
+        "Biết triển khai khuyến mãi, chăm sóc khách cũ và xây dựng thương hiệu địa phương",
+        "Chuẩn bị năng lực mở thêm điểm bán hoặc góp vốn kinh doanh"
+      ],
+      "fdi": {
+        "salary": "50–90 triệu/tháng nếu quản lý cửa hàng cao cấp, chuỗi lớn hoặc khu vực có sức mua cao",
+        "english": "Tiếng Anh tốt giúp làm việc với khách quốc tế, nhà cung cấp nước ngoài hoặc mô hình chuỗi tiêu chuẩn cao.",
+        "skills": "Quản lý vận hành, dịch vụ khách hàng, tuyển dụng, đào tạo, kiểm soát chi phí và tiếp thị địa phương.",
+        "discipline": "Áp lực KPI rõ hơn, yêu cầu minh bạch doanh thu, kiểm soát tồn kho, quy trình dịch vụ và đánh giá khách hàng."
+      }
+    },
+    {
+      "key": "chu-chuoi-cua-hang-cat-toc-nam",
+      "title": "Chủ chuỗi cửa hàng cắt tóc nam",
+      "income": "80–300+ triệu/tháng tùy quy mô và hiệu quả kinh doanh",
+      "desc": "Cấp cao nhất trong lộ trình nghề, tập trung vào xây dựng mô hình kinh doanh, thương hiệu, tiêu chuẩn dịch vụ, đào tạo đội ngũ và mở rộng nhiều điểm cửa hàng.",
+      "insight": "Ở cấp chủ chuỗi, tay nghề cá nhân không còn là yếu tố duy nhất. Điều quan trọng hơn là hệ thống hóa dịch vụ, tuyển và giữ người giỏi, kiểm soát tài chính, chọn mặt bằng, xây thương hiệu và vận hành nhiều cửa hàng cùng lúc.",
+      "tasks": [
+        "Xây dựng mô hình kinh doanh và định vị thương hiệu",
+        "Mở rộng điểm cửa hàng, tuyển quản lý và đào tạo đội ngũ",
+        "Kiểm soát tài chính, chi phí, lợi nhuận và dòng tiền",
+        "Phát triển hệ thống chăm sóc khách hàng, tiếp thị và tiêu chuẩn dịch vụ"
+      ],
+      "skills": [
+        "Chiến lược kinh doanh dịch vụ",
+        "Xây dựng thương hiệu",
+        "Quản trị chuỗi cửa hàng",
+        "Quản lý tài chính và con người"
+      ],
+      "next": [
+        "Mở rộng sang học viện đào tạo nghề tóc nam",
+        "Phát triển sản phẩm chăm sóc tóc hoặc mỹ phẩm tóc nam",
+        "Nhượng quyền mô hình cửa hàng nếu hệ thống đủ chuẩn",
+        "Đầu tư vào các dịch vụ làm đẹp nam khác như chăm sóc da, tạo kiểu, thời trang nam hoặc hình ảnh cá nhân"
+      ],
+      "fdi": {
+        "salary": "Không cố định, phụ thuộc biên lợi nhuận, số cửa hàng, năng lực quản trị và sức mạnh thương hiệu",
+        "english": "Tiếng Anh là lợi thế khi học mô hình quốc tế, nhập sản phẩm, làm thương hiệu hoặc phục vụ nhóm khách nước ngoài.",
+        "skills": "Quản trị chuỗi, tài chính, thương hiệu, đào tạo nội bộ, quản lý dữ liệu khách hàng và mở rộng hệ thống.",
+        "discipline": "Áp lực rất cao về dòng tiền, nhân sự, chất lượng đồng đều, thuê mặt bằng, cạnh tranh và giữ khách."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "tho-cat-toc-nam",
+      "title": "Thợ cắt tóc nam",
+      "short": "Cắt, gội, sấy, tạo kiểu cơ bản và phục vụ khách tại tiệm.",
+      "subtitle": "Vị trí khởi đầu phổ biến nhất trong nghề cắt tóc nam.",
+      "role": "Thực hiện dịch vụ cắt tóc nam theo yêu cầu, đảm bảo kiểu tóc gọn, phù hợp và khách hài lòng.",
+      "responsibilities": [
+        "Đảm bảo kiểu tóc được thực hiện đúng yêu cầu và phù hợp với khách.",
+        "Giữ vệ sinh dụng cụ, ghế cắt và khu vực làm việc.",
+        "Giao tiếp lịch sự, lắng nghe và tư vấn trong phạm vi tay nghề."
+      ],
+      "tasks": [
+        "Cắt các kiểu tóc nam cơ bản.",
+        "Gội, sấy, vuốt sáp hoặc tạo kiểu đơn giản.",
+        "Cạo viền, tỉa mai, chỉnh gáy và hoàn thiện kiểu tóc.",
+        "Dọn dẹp dụng cụ, khử khuẩn và chuẩn bị cho khách tiếp theo."
+      ],
+      "skills": [
+        "Cầm kéo và tông đơ",
+        "Cắt tóc cơ bản",
+        "Giao tiếp với khách",
+        "Vệ sinh dụng cụ"
+      ],
+      "degree": [
+        "Không bắt buộc bằng đại học.",
+        "Nên học khóa nghề cắt tóc nam thực hành hoặc học việc tại tiệm uy tín.",
+        "Cần giấy tờ, chứng nhận hoặc đào tạo nội bộ nếu làm ở chuỗi có quy trình chuẩn."
+      ],
+      "day": [
+        "Đầu ngày vệ sinh khu vực làm việc, kiểm tra kéo, tông đơ, lược, áo choàng và sản phẩm tạo kiểu.",
+        "Trong ngày tiếp khách, hỏi nhu cầu, cắt tóc, tạo kiểu và xử lý yêu cầu phát sinh.",
+        "Cuối ngày vệ sinh dụng cụ, tổng kết số lượt khách và chuẩn bị cho ca sau."
+      ],
+      "next": "Muốn lên thợ cấp cao cần cắt chắc tay, biết tư vấn kiểu tóc, có khách quen và giữ chất lượng ổn định."
+    },
+    {
+      "key": "tao-mau-toc-nam",
+      "title": "Tạo mẫu tóc nam",
+      "short": "Tư vấn và thiết kế kiểu tóc nam theo khuôn mặt, chất tóc, phong cách và hoàn cảnh sử dụng.",
+      "subtitle": "Phù hợp người có gu thẩm mỹ, thích sáng tạo và muốn xây dựng thương hiệu cá nhân.",
+      "role": "Tạo kiểu tóc phù hợp với hình ảnh cá nhân của khách, không chỉ cắt ngắn mà còn tư vấn form tóc, cách chăm sóc và tạo kiểu.",
+      "responsibilities": [
+        "Đề xuất kiểu tóc phù hợp với khuôn mặt, chất tóc, nghề nghiệp và phong cách khách.",
+        "Cập nhật xu hướng tóc nam, sản phẩm tạo kiểu và kỹ thuật hoàn thiện.",
+        "Xây dựng hình ảnh chuyên nghiệp để khách tin tưởng và quay lại."
+      ],
+      "tasks": [
+        "Tư vấn kiểu tóc trước khi cắt.",
+        "Thiết kế form tóc theo khuôn mặt và chất tóc.",
+        "Sấy tạo kiểu, hướng dẫn khách chăm sóc tại nhà.",
+        "Chụp ảnh kết quả để lưu mẫu và xây dựng hồ sơ tay nghề."
+      ],
+      "skills": [
+        "Tư vấn thẩm mỹ",
+        "Tạo kiểu tóc",
+        "Nhận diện khuôn mặt",
+        "Cập nhật xu hướng"
+      ],
+      "degree": [
+        "Không bắt buộc bằng đại học.",
+        "Nên học nâng cao về tạo kiểu, chăm sóc tóc, tư vấn hình ảnh và chụp ảnh sản phẩm dịch vụ.",
+        "Kinh nghiệm thực tế và hồ sơ kiểu tóc đã làm quan trọng hơn bằng cấp."
+      ],
+      "day": [
+        "Sáng cập nhật lịch hẹn, kiểm tra mẫu tóc khách yêu cầu và chuẩn bị sản phẩm tạo kiểu.",
+        "Trong ngày tư vấn, cắt, sấy, hoàn thiện kiểu tóc và ghi nhận phản hồi.",
+        "Cuối ngày chọn hình ảnh tốt, lưu hồ sơ khách và cập nhật nội dung truyền thông cá nhân."
+      ],
+      "next": "Có thể phát triển thành thợ cấp cao, trưởng nhóm, chuyên gia tạo mẫu tóc nam hoặc chuyển ngang sang stylist."
+    },
+    {
+      "key": "quan-ly-cua-hang-cat-toc-nam",
+      "title": "Quản lý cửa hàng cắt tóc nam",
+      "short": "Quản lý nhân sự, lịch hẹn, doanh thu, chất lượng dịch vụ và trải nghiệm khách hàng tại cửa hàng.",
+      "subtitle": "Vai trò phù hợp với thợ giỏi muốn chuyển sang vận hành và kinh doanh.",
+      "role": "Điều hành hoạt động hằng ngày của cửa hàng cắt tóc nam, đảm bảo cửa hàng có khách, có doanh thu và chất lượng dịch vụ ổn định.",
+      "responsibilities": [
+        "Đảm bảo cửa hàng vận hành trơn tru, sạch sẽ và đúng tiêu chuẩn dịch vụ.",
+        "Quản lý thợ, phân ca, đào tạo và xử lý phản hồi khách hàng.",
+        "Theo dõi doanh thu, chi phí, vật tư, sản phẩm và hiệu quả từng thợ."
+      ],
+      "tasks": [
+        "Sắp xếp lịch làm việc và lịch hẹn khách.",
+        "Kiểm tra chất lượng phục vụ và vệ sinh cửa hàng.",
+        "Theo dõi doanh thu, số lượt khách, sản phẩm bán thêm và chi phí.",
+        "Xử lý khiếu nại, tuyển thợ mới và đào tạo quy trình."
+      ],
+      "skills": [
+        "Quản lý cửa hàng",
+        "Quản trị nhân sự",
+        "Chăm sóc khách hàng",
+        "Theo dõi doanh thu"
+      ],
+      "degree": [
+        "Không bắt buộc bằng đại học.",
+        "Có lợi thế nếu học thêm quản trị kinh doanh nhỏ, tiếp thị dịch vụ, quản lý nhân sự hoặc tài chính cửa hàng.",
+        "Kinh nghiệm làm thợ và hiểu quy trình tiệm tóc là nền tảng rất quan trọng."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch hẹn, nhân sự, vệ sinh, dụng cụ và tồn kho sản phẩm.",
+        "Trong ngày điều phối thợ, theo dõi khách, xử lý phản hồi và hỗ trợ khi cửa hàng đông.",
+        "Cuối ngày đối soát doanh thu, số lượt khách, tiền mặt, chuyển khoản, chi phí và việc cần cải thiện."
+      ],
+      "next": "Có thể phát triển thành chủ cửa hàng, quản lý nhiều chi nhánh hoặc chủ chuỗi cửa hàng cắt tóc nam."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Kỹ thuật cắt tóc nam",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Tư vấn kiểu tóc và khuôn mặt",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp và chăm sóc khách hàng",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Vệ sinh dụng cụ và an toàn dịch vụ",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Xây dựng khách quen và thương hiệu cá nhân",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Dụng cụ",
+      "items": [
+        {
+          "text": "Kéo cắt tóc",
+          "url": ""
+        },
+        {
+          "text": "Kéo tỉa",
+          "url": ""
+        },
+        {
+          "text": "Tông đơ",
+          "url": ""
+        },
+        {
+          "text": "Lược cắt và lược sấy",
+          "url": ""
+        },
+        {
+          "text": "Máy sấy tóc",
+          "url": ""
+        },
+        {
+          "text": "Dao cạo viền",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Sản phẩm hỗ trợ",
+      "items": [
+        {
+          "text": "Sáp vuốt tóc",
+          "url": ""
+        },
+        {
+          "text": "Gôm xịt tóc",
+          "url": ""
+        },
+        {
+          "text": "Dầu gội và dầu xả",
+          "url": ""
+        },
+        {
+          "text": "Sản phẩm dưỡng tóc",
+          "url": ""
+        },
+        {
+          "text": "Dung dịch khử khuẩn dụng cụ",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Chụp ảnh kiểu tóc",
+          "url": ""
+        },
+        {
+          "text": "Quản lý lịch hẹn",
+          "url": ""
+        },
+        {
+          "text": "Tiếp thị trên mạng xã hội",
+          "url": ""
+        },
+        {
+          "text": "Tư vấn phong cách nam",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Gợi ý kiểu tóc theo khuôn mặt",
+      "Trung bình",
+      "AI có thể hỗ trợ gợi ý mẫu tóc dựa trên ảnh hoặc mô tả, nhưng vẫn cần thợ đánh giá chất tóc, form đầu, thói quen chăm sóc và phong cách thật của khách."
+    ],
+    [
+      "Tạo nội dung quảng bá tiệm",
+      "Cao",
+      "AI có thể hỗ trợ viết bài, tạo ý tưởng video, chỉnh ảnh cơ bản và lên lịch nội dung cho cửa hàng hoặc thương hiệu cá nhân."
+    ],
+    [
+      "Quản lý lịch hẹn và chăm sóc khách cũ",
+      "Trung bình – cao",
+      "Phần mềm và AI có thể nhắc lịch, phân loại khách, gửi tin nhắn chăm sóc và hỗ trợ chương trình khách hàng thân thiết."
+    ],
+    [
+      "Kỹ thuật cắt tóc trực tiếp",
+      "Thấp",
+      "Cắt tóc là công việc tay nghề thực tế, đòi hỏi cảm giác tay, quan sát trực tiếp, giao tiếp và xử lý từng mái tóc cụ thể."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng AI để tham khảo kiểu tóc, tư vấn hình ảnh và chuẩn bị mẫu trước khi khách đến.",
+      "Học quay video, chụp ảnh, viết nội dung và xây dựng thương hiệu cá nhân trên mạng xã hội.",
+      "Sử dụng phần mềm đặt lịch, lưu hồ sơ khách và chăm sóc khách quay lại.",
+      "Nâng cấp từ cắt tóc đơn giản sang tư vấn phong cách, tạo kiểu và trải nghiệm dịch vụ.",
+      "Phát triển kỹ năng kinh doanh, quản lý cửa hàng và đào tạo thợ để không phụ thuộc hoàn toàn vào sức lao động cá nhân."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu làm đẹp nam tiếp tục tăng",
+      "Nam giới ngày càng quan tâm đến ngoại hình, kiểu tóc, phong cách cá nhân và trải nghiệm dịch vụ, đặc biệt ở đô thị, khu văn phòng, trường đại học và khu du lịch."
+    ],
+    [
+      "Chuỗi cửa hàng và đặt lịch số phát triển mạnh hơn",
+      "Khách hàng quen với đặt lịch, đánh giá dịch vụ, xem mẫu tóc trước khi đến và chọn thợ theo hình ảnh cá nhân."
+    ],
+    [
+      "Thợ có thương hiệu cá nhân sẽ có lợi thế rõ rệt",
+      "Người biết tạo nội dung, giữ khách quen, tư vấn tốt và có phong cách riêng sẽ dễ tăng thu nhập hơn thợ chỉ cắt theo yêu cầu cơ bản."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Stylist",
+      "url": "/nghe-nghiep/stylist",
+      "desc": "Phù hợp người muốn mở rộng từ tóc nam sang tư vấn phong cách tổng thể, trang phục, hình ảnh cá nhân và định hình gu thẩm mỹ cho khách."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Khu vực đô thị lớn, đông dân, nhiều văn phòng, trường học, khu công nghiệp, khu du lịch và nhóm khách có nhu cầu làm đẹp nam thường xuyên."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhu cầu ổn định từ sinh viên, nhân viên văn phòng, doanh nhân, khu dân cư đông và các chuỗi dịch vụ làm đẹp nam."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Có lợi thế du lịch, dịch vụ, khách trẻ, khách văn phòng và nhu cầu hình ảnh cá nhân trong lĩnh vực dịch vụ – khách sạn."
+    ],
+    [
+      "Cần Thơ mới",
+      "Cao",
+      "Trung tâm đô thị vùng Tây Nam Bộ, nhu cầu tốt ở nhóm sinh viên, người đi làm, kinh doanh dịch vụ và khách hàng trẻ."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Nhu cầu đến từ đô thị cảng, công nghiệp, dịch vụ, khu dân cư mới và nhóm khách nam đi làm ổn định."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Trung bình – cao",
+      "Có lợi thế du lịch, dịch vụ, khách trẻ, khách quốc tế và nhu cầu chăm sóc hình ảnh trong môi trường dịch vụ."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng vào cuối tuần, ngày lễ, trước Tết, mùa cưới, mùa nhập học và các dịp khách cần làm mới hình ảnh.",
+        "Công việc đòi hỏi đứng nhiều giờ, tập trung liên tục và xử lý nhiều khách với yêu cầu khác nhau.",
+        "Sai sót trong kiểu tóc có thể làm khách không hài lòng ngay, nên thợ cần giao tiếp kỹ trước khi cắt."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Thời gian làm việc thường lệch với giờ nghỉ của nhiều người vì khách hay đi cắt tóc buổi tối, cuối tuần và ngày lễ.",
+        "Thợ làm thuê có lịch ổn định hơn chủ tiệm, nhưng thu nhập có thể giới hạn hơn.",
+        "Chủ cửa hàng hoặc chủ chuỗi có quyền chủ động cao hơn nhưng phải chịu áp lực nhân sự, mặt bằng, doanh thu và khách hàng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Đứng lâu dễ gây đau chân, đau lưng, mỏi vai gáy và căng cơ tay.",
+        "Tiếp xúc thường xuyên với tóc vụn, hóa chất tạo kiểu và bụi tóc nên cần khẩu trang, vệ sinh và thông gió tốt.",
+        "Cần giữ tư thế làm việc đúng, nghỉ tay, khử khuẩn dụng cụ và chăm sóc da tay."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Tay nghề tốt chưa đủ, người giữ được khách mới có thu nhập bền.",
+        "Nghề này nhìn tự do nhưng rất cần kỷ luật: đúng giờ, sạch sẽ, phục vụ ổn định và giao tiếp tốt.",
+        "Muốn mở tiệm không chỉ cần biết cắt tóc mà còn cần hiểu mặt bằng, chi phí, tuyển người, giữ khách và quản lý dòng tiền."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học cắt theo mẫu mà không hiểu khuôn mặt, chất tóc và thói quen chăm sóc của khách.",
+    "Giao tiếp vội vàng, không xác nhận yêu cầu trước khi cắt.",
+    "Không giữ vệ sinh dụng cụ, ghế cắt, khăn choàng và khu vực làm việc.",
+    "Không chụp lại sản phẩm, không xây dựng khách quen và không chăm sóc khách sau dịch vụ.",
+    "Mở tiệm quá sớm khi chưa hiểu chi phí mặt bằng, nhân sự, giá dịch vụ, dòng tiền và tiếp thị địa phương."
+  ],
+  "faq": [
+    [
+      "Nghề cắt tóc nam có cần bằng đại học không?",
+      "Không bắt buộc. Nghề này trọng tay nghề, thái độ phục vụ, vệ sinh, kinh nghiệm thực tế và khả năng giữ khách. Tuy nhiên, học nghề bài bản sẽ giúp đi nhanh và giảm sai sót."
+    ],
+    [
+      "Mất bao lâu để học cắt tóc nam đi làm được?",
+      "Thường cần khoảng 3–6 tháng để nắm kỹ thuật cơ bản nếu học đều và được thực hành nhiều. Để cắt chắc tay, có khách quen và làm được kiểu khó thường cần thêm 1–2 năm rèn nghề."
+    ],
+    [
+      "Thu nhập nghề cắt tóc nam có cao không?",
+      "Giai đoạn đầu thu nhập thường ở mức vừa phải. Khi tay nghề tốt, có khách quen, làm ở khu vực đông khách hoặc lên quản lý, thu nhập có thể tăng mạnh. Mức cao nhất thường đến từ mở cửa hàng hoặc phát triển chuỗi."
+    ],
+    [
+      "AI có thay thế thợ cắt tóc nam không?",
+      "Khó thay thế trực tiếp. AI có thể hỗ trợ tư vấn kiểu tóc, đặt lịch, chăm sóc khách và làm nội dung quảng bá, nhưng kỹ thuật cắt, cảm giác tay, giao tiếp và xử lý tóc thật vẫn cần con người."
+    ],
+    [
+      "Người hướng nội có hợp nghề cắt tóc nam không?",
+      "Có thể hợp nếu khéo tay, kiên nhẫn và giao tiếp lịch sự. Tuy nhiên, nghề này vẫn cần nói chuyện với khách, tư vấn rõ ràng và tạo cảm giác thoải mái trong quá trình phục vụ."
+    ],
+    [
+      "Có nên mở tiệm cắt tóc nam sớm không?",
+      "Không nên mở quá sớm nếu chưa có tay nghề vững, khách quen, hiểu chi phí và chưa biết quản lý vận hành. Nên tích lũy kinh nghiệm, học cách giữ khách và tính toán dòng tiền trước khi mở tiệm."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trung tâm dạy nghề cắt tóc nam tại TP.HCM mở rộng",
+      "strength": "Phù hợp người muốn học thực hành nhanh, tiếp cận thị trường đông khách và nhiều mô hình cửa hàng từ bình dân đến cao cấp.",
+      "url": ""
+    },
+    {
+      "name": "Trung tâm dạy nghề cắt tóc nam tại Hà Nội",
+      "strength": "Có nhiều cơ sở đào tạo, tiệm tóc, chuỗi dịch vụ và môi trường khách hàng đa dạng để thực hành.",
+      "url": ""
+    },
+    {
+      "name": "Học nghề trực tiếp tại tiệm cắt tóc nam uy tín",
+      "strength": "Giúp học viên tiếp xúc khách thật, quan sát quy trình vận hành và rèn tốc độ làm việc thực tế.",
+      "url": ""
+    },
+    {
+      "name": "Các khóa nâng cao về tạo kiểu, chăm sóc tóc và quản lý tiệm",
+      "strength": "Phù hợp thợ đã biết cắt cơ bản muốn nâng cấp lên tạo mẫu tóc nam, quản lý cửa hàng hoặc mở tiệm riêng.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Cắt tóc nam là nghề thực tế, dễ bắt đầu hơn nhiều nghề văn phòng nhưng không hề dễ đi xa nếu thiếu kỷ luật và tư duy dịch vụ. Người thành công thường không chỉ cắt đẹp mà còn biết tư vấn, giao tiếp, giữ khách, xây thương hiệu cá nhân và quản lý cửa hàng. Trong bối cảnh nam giới ngày càng chú trọng ngoại hình, người thợ biết kết hợp tay nghề, trải nghiệm khách hàng, mạng xã hội và quản trị kinh doanh sẽ có cơ hội phát triển bền vững."
+}

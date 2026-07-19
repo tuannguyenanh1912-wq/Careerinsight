@@ -1,0 +1,664 @@
+{
+  "context": {
+    "field": "Y tế – Dược – Chăm sóc sức khỏe",
+    "fieldUrl": "/linh-vuc/y-te-duoc-cham-soc-suc-khoe",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Dinh dưỡng",
+  "lead": "Nghề dinh dưỡng phù hợp với người quan tâm đến sức khỏe, thực phẩm, lối sống và khả năng cải thiện chất lượng sống thông qua ăn uống khoa học. Đây là nghề có nhu cầu tăng trong bệnh viện, phòng khám, trường học, doanh nghiệp thực phẩm, trung tâm chăm sóc sức khỏe, thể thao và y tế dự phòng. Để đi xa, người làm dinh dưỡng cần vượt khỏi tư vấn ăn uống chung chung, phát triển năng lực đánh giá tình trạng dinh dưỡng, xây dựng khẩu phần, tư vấn thay đổi hành vi, phối hợp lâm sàng, bảo đảm an toàn thực phẩm và làm việc dựa trên bằng chứng khoa học.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Quan tâm sức khỏe",
+        "ci-good"
+      ],
+      [
+        "Thích khoa học thực phẩm",
+        "ci-good"
+      ],
+      [
+        "Giao tiếp kiên nhẫn",
+        "ci-good"
+      ],
+      [
+        "Cần cập nhật kiến thức liên tục",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người thích tư vấn cảm tính",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình"
+      ],
+      [
+        "Tư duy khoa học",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Cẩn thận",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Tư vấn dựa trên bằng chứng khoa học, không chạy theo trào lưu ăn kiêng thiếu cơ sở.",
+      "Biết đánh giá tình trạng dinh dưỡng, khẩu phần ăn, bệnh lý nền và thói quen sinh hoạt của từng người.",
+      "Giao tiếp dễ hiểu, kiên nhẫn và có khả năng giúp khách hàng hoặc người bệnh thay đổi hành vi lâu dài.",
+      "Hiểu an toàn thực phẩm, dinh dưỡng theo vòng đời, dinh dưỡng cộng đồng và dinh dưỡng lâm sàng."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Dinh dưỡng"
+    ],
+    [
+      "Tên quốc tế",
+      "Nutritionist / Dietitian"
+    ],
+    [
+      "Lĩnh vực",
+      "Y tế – dược – chăm sóc sức khỏe"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sức khỏe, tư vấn, khoa học thực phẩm, lâm sàng"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Bệnh viện, phòng khám, trung tâm dinh dưỡng, trường học, doanh nghiệp thực phẩm, viện nghiên cứu, cộng đồng"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Bác sĩ, điều dưỡng, dược sĩ, chuyên viên y tế công cộng, chuyên gia công nghệ thực phẩm, bếp ăn, trường học, huấn luyện viên thể thao, doanh nghiệp thực phẩm"
+    ]
+  ],
+  "path": [
+    {
+      "key": "nutrition-specialist",
+      "title": "Chuyên viên dinh dưỡng",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề dinh dưỡng, thường phụ trách tư vấn cơ bản, đánh giá khẩu phần, truyền thông dinh dưỡng, hỗ trợ thực đơn hoặc làm việc trong bệnh viện, phòng khám, trường học, doanh nghiệp thực phẩm.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học cách đánh giá tình trạng dinh dưỡng, tính khẩu phần, hiểu nhóm thực phẩm, an toàn thực phẩm và giao tiếp với người cần tư vấn thay vì chỉ đưa thực đơn mẫu.",
+      "tasks": [
+        "Thu thập thông tin về cân nặng, chiều cao, khẩu phần, thói quen ăn uống và lối sống",
+        "Tư vấn dinh dưỡng cơ bản cho cá nhân hoặc nhóm khách hàng",
+        "Hỗ trợ xây dựng thực đơn, khẩu phần và tài liệu truyền thông",
+        "Theo dõi kết quả thay đổi dinh dưỡng và ghi nhận phản hồi"
+      ],
+      "skills": [
+        "Kiến thức dinh dưỡng cơ bản",
+        "Tính khẩu phần",
+        "Giao tiếp tư vấn",
+        "An toàn thực phẩm"
+      ],
+      "next": [
+        "Nắm chắc dinh dưỡng theo độ tuổi và tình trạng sức khỏe",
+        "Biết đánh giá khẩu phần và nguy cơ thiếu hoặc thừa dinh dưỡng",
+        "Rèn kỹ năng tư vấn dễ hiểu, không phán xét",
+        "Hiểu nguyên tắc bảo mật thông tin sức khỏe và làm việc có đạo đức nghề nghiệp"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Đọc hiểu tài liệu khoa học, nhãn dinh dưỡng, email và thuật ngữ sức khỏe cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Tư vấn khách hàng, Excel, công cụ tính khẩu phần, kiến thức an toàn thực phẩm và khả năng viết tài liệu truyền thông.",
+        "discipline": "Yêu cầu cao về tính chính xác, thái độ chuyên nghiệp, quy trình tư vấn và bảo mật thông tin khách hàng."
+      }
+    },
+    {
+      "key": "senior-nutrition-specialist",
+      "title": "Chuyên viên cấp cao",
+      "income": "15–28 triệu/tháng",
+      "desc": "Vị trí có kinh nghiệm hơn, xử lý các ca tư vấn phức tạp, xây dựng chương trình dinh dưỡng, hướng dẫn nhân sự mới và phối hợp với bác sĩ hoặc các bộ phận liên quan.",
+      "insight": "Đây là bước chuyển từ tư vấn đơn lẻ sang thiết kế giải pháp dinh dưỡng có hệ thống. Người làm tốt cần biết phân tích dữ liệu sức khỏe, theo dõi tiến triển và cá nhân hóa khuyến nghị.",
+      "tasks": [
+        "Đánh giá tình trạng dinh dưỡng chuyên sâu hơn",
+        "Xây dựng kế hoạch dinh dưỡng cá nhân hóa",
+        "Theo dõi tiến triển và điều chỉnh khuyến nghị",
+        "Hướng dẫn chuyên viên mới hoặc hỗ trợ truyền thông chuyên môn"
+      ],
+      "skills": [
+        "Đánh giá dinh dưỡng",
+        "Tư vấn thay đổi hành vi",
+        "Đọc hiểu nghiên cứu khoa học",
+        "Phối hợp liên chuyên môn"
+      ],
+      "next": [
+        "Có khả năng xử lý các nhóm đối tượng đặc thù như trẻ em, người cao tuổi, phụ nữ mang thai, người thừa cân hoặc người có bệnh mạn tính",
+        "Biết xây dựng quy trình tư vấn và theo dõi kết quả",
+        "Rèn năng lực đào tạo nội bộ và kiểm soát chất lượng tư vấn",
+        "Hiểu sâu hơn về dinh dưỡng lâm sàng, y tế công cộng hoặc dinh dưỡng thể thao"
+      ],
+      "fdi": {
+        "salary": "22–40 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên môn, hướng dẫn dinh dưỡng và nghiên cứu quốc tế; giao tiếp tiếng Anh là lợi thế lớn.",
+        "skills": "Tư vấn chuyên sâu, phân tích dữ liệu sức khỏe, xây dựng chương trình dinh dưỡng, trình bày và đào tạo.",
+        "discipline": "Yêu cầu quy trình tư vấn chặt chẽ, ghi chép đầy đủ, kiểm soát thông tin và tránh cam kết quá mức về hiệu quả."
+      }
+    },
+    {
+      "key": "nutrition-team-leader",
+      "title": "Trưởng nhóm dinh dưỡng",
+      "income": "25–45 triệu/tháng",
+      "desc": "Quản lý nhóm chuyên viên dinh dưỡng, chịu trách nhiệm chất lượng tư vấn, kế hoạch chuyên môn, phân công công việc, đào tạo và phối hợp với các bộ phận liên quan.",
+      "insight": "Trưởng nhóm dinh dưỡng cần chuyển từ chuyên môn cá nhân sang quản lý chất lượng dịch vụ. Thành công phụ thuộc vào khả năng chuẩn hóa quy trình, đào tạo đội ngũ và kiểm soát rủi ro tư vấn.",
+      "tasks": [
+        "Phân công và giám sát hoạt động tư vấn dinh dưỡng",
+        "Xây dựng quy trình đánh giá, tư vấn và theo dõi khách hàng hoặc người bệnh",
+        "Đào tạo chuyên viên mới và rà soát chất lượng chuyên môn",
+        "Phối hợp với bác sĩ, điều dưỡng, bếp ăn, truyền thông hoặc kinh doanh"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Kiểm soát chất lượng tư vấn",
+        "Xây dựng quy trình",
+        "Đào tạo chuyên môn"
+      ],
+      "next": [
+        "Biết quản lý dữ liệu tư vấn và chỉ số hiệu quả chương trình",
+        "Có năng lực xử lý khiếu nại, rủi ro truyền thông hoặc sai lệch chuyên môn",
+        "Hiểu quản trị vận hành khoa, phòng hoặc trung tâm dinh dưỡng",
+        "Phát triển năng lực lãnh đạo và làm việc với ban giám đốc"
+      ],
+      "fdi": {
+        "salary": "35–65 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để đọc tài liệu, đào tạo, báo cáo và trao đổi với đối tác hoặc quản lý nước ngoài.",
+        "skills": "Quản lý đội nhóm, thiết kế chương trình, kiểm soát chất lượng, báo cáo dữ liệu và đào tạo.",
+        "discipline": "Áp lực cao hơn về chuẩn hóa dịch vụ, an toàn thông tin, trải nghiệm khách hàng và trách nhiệm chuyên môn."
+      }
+    },
+    {
+      "key": "head-of-nutrition-department",
+      "title": "Trưởng khoa dinh dưỡng",
+      "income": "35–80 triệu/tháng",
+      "desc": "Vai trò quản lý cấp khoa hoặc bộ phận dinh dưỡng, thường thấy trong bệnh viện, trung tâm y tế lớn hoặc hệ thống chăm sóc sức khỏe. Chịu trách nhiệm chuyên môn, nhân sự, quy trình, bữa ăn điều trị, tư vấn và phối hợp lâm sàng.",
+      "insight": "Ở cấp trưởng khoa, dinh dưỡng không chỉ là tư vấn thực đơn. Người quản lý cần bảo đảm hoạt động chuyên môn, an toàn thực phẩm, phối hợp điều trị, quản lý nhân sự và chịu trách nhiệm trước lãnh đạo đơn vị.",
+      "tasks": [
+        "Quản lý hoạt động của khoa hoặc bộ phận dinh dưỡng",
+        "Tổ chức sàng lọc, đánh giá và can thiệp dinh dưỡng cho người bệnh hoặc khách hàng",
+        "Kiểm soát bữa ăn bệnh lý, an toàn thực phẩm và quy trình chuyên môn",
+        "Làm việc với ban giám đốc, bác sĩ, điều dưỡng, bếp ăn và các khoa liên quan"
+      ],
+      "skills": [
+        "Quản trị khoa phòng",
+        "Dinh dưỡng lâm sàng",
+        "An toàn thực phẩm",
+        "Lãnh đạo chuyên môn"
+      ],
+      "next": [
+        "Xây dựng chiến lược phát triển dịch vụ dinh dưỡng",
+        "Nắm vững quản trị chất lượng bệnh viện hoặc trung tâm chăm sóc sức khỏe",
+        "Có năng lực nghiên cứu, đào tạo và truyền thông chuyên môn",
+        "Phát triển tư duy điều hành cấp hệ thống"
+      ],
+      "fdi": {
+        "salary": "60–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để đọc hướng dẫn chuyên môn, báo cáo, đào tạo và trao đổi với hệ thống y tế quốc tế.",
+        "skills": "Quản trị chuyên môn, dinh dưỡng lâm sàng, an toàn thực phẩm, quản lý chất lượng và điều hành đội ngũ.",
+        "discipline": "Yêu cầu cao về tuân thủ quy định y tế, an toàn người bệnh, hồ sơ chuyên môn và trách nhiệm quản lý."
+      }
+    },
+    {
+      "key": "nutrition-director",
+      "title": "Giám đốc dinh dưỡng",
+      "income": "60–180+ triệu/tháng",
+      "desc": "Cấp quản lý cao nhất trong lộ trình dinh dưỡng, chịu trách nhiệm chiến lược chuyên môn, chất lượng dịch vụ, phát triển sản phẩm hoặc chương trình dinh dưỡng, quản trị đội ngũ và hiệu quả hoạt động của hệ thống.",
+      "insight": "Ở cấp giám đốc dinh dưỡng, chuyên môn là nền tảng nhưng chưa đủ. Người giữ vai trò này cần năng lực chiến lược, quản trị hệ thống, phát triển dịch vụ, truyền thông khoa học, kiểm soát rủi ro và làm việc với lãnh đạo cấp cao.",
+      "tasks": [
+        "Xây dựng chiến lược phát triển dịch vụ hoặc chương trình dinh dưỡng",
+        "Quản lý chất lượng chuyên môn trên toàn hệ thống",
+        "Phát triển sản phẩm, tài liệu, quy trình hoặc mô hình chăm sóc dinh dưỡng",
+        "Làm việc với ban lãnh đạo, đối tác y tế, chuyên gia, cơ quan quản lý và truyền thông"
+      ],
+      "skills": [
+        "Chiến lược dinh dưỡng",
+        "Quản trị hệ thống",
+        "Lãnh đạo cấp cao",
+        "Truyền thông khoa học và quản trị rủi ro"
+      ],
+      "next": [
+        "Mở rộng sang quản lý hệ thống chăm sóc sức khỏe",
+        "Tư vấn chiến lược dinh dưỡng cho tổ chức, bệnh viện hoặc doanh nghiệp thực phẩm",
+        "Tham gia nghiên cứu, đào tạo hoặc xây dựng tiêu chuẩn chuyên môn",
+        "Phát triển mô hình kinh doanh sức khỏe dựa trên bằng chứng"
+      ],
+      "fdi": {
+        "salary": "100–250+ triệu/tháng tùy quy mô tổ chức",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với chuyên gia quốc tế, tài liệu khoa học, đối tác và lãnh đạo khu vực.",
+        "skills": "Chiến lược chuyên môn, quản trị chất lượng, phát triển dịch vụ, nghiên cứu ứng dụng, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao về uy tín chuyên môn, đạo đức tư vấn, an toàn người dùng, hiệu quả kinh doanh và trách nhiệm truyền thông."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-dinh-duong",
+      "title": "Chuyên viên dinh dưỡng",
+      "short": "Đánh giá khẩu phần, tư vấn ăn uống lành mạnh và hỗ trợ xây dựng thực đơn cho cá nhân hoặc tổ chức.",
+      "subtitle": "Phù hợp người mới vào nghề, có nền tảng dinh dưỡng và kỹ năng giao tiếp tốt.",
+      "role": "Hỗ trợ khách hàng, người học, người lao động hoặc cộng đồng xây dựng thói quen ăn uống phù hợp với độ tuổi, mục tiêu sức khỏe và điều kiện thực tế.",
+      "responsibilities": [
+        "Đảm bảo nội dung tư vấn dựa trên kiến thức khoa học và phù hợp từng đối tượng.",
+        "Theo dõi thay đổi cân nặng, khẩu phần, thói quen ăn uống và phản hồi của người được tư vấn.",
+        "Hỗ trợ xây dựng tài liệu truyền thông, thực đơn mẫu và chương trình giáo dục dinh dưỡng."
+      ],
+      "tasks": [
+        "Thu thập thông tin về chế độ ăn, cân nặng, chiều cao, mức vận động và mục tiêu sức khỏe.",
+        "Tính toán nhu cầu năng lượng và gợi ý khẩu phần phù hợp.",
+        "Tư vấn cách chọn thực phẩm, đọc nhãn dinh dưỡng và sắp xếp bữa ăn.",
+        "Theo dõi tiến triển và điều chỉnh khuyến nghị khi cần."
+      ],
+      "skills": [
+        "Kiến thức dinh dưỡng cơ bản",
+        "Tính khẩu phần",
+        "Giao tiếp tư vấn",
+        "Viết nội dung sức khỏe dễ hiểu"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành dinh dưỡng, y tế công cộng, công nghệ thực phẩm, điều dưỡng hoặc ngành sức khỏe liên quan.",
+        "Nếu trái ngành, cần học bài bản về dinh dưỡng, an toàn thực phẩm, sinh lý cơ thể và giới hạn chuyên môn khi tư vấn."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch tư vấn, hồ sơ khách hàng hoặc tài liệu cần chuẩn bị.",
+        "Trong ngày tư vấn, ghi nhận khẩu phần, tính toán nhu cầu và giải thích khuyến nghị.",
+        "Cuối ngày cập nhật hồ sơ, theo dõi chỉ số và chuẩn bị nội dung truyền thông hoặc thực đơn."
+      ],
+      "next": "Muốn phát triển cần học sâu đánh giá dinh dưỡng, tư vấn thay đổi hành vi, dinh dưỡng theo bệnh lý và kỹ năng làm việc với dữ liệu sức khỏe."
+    },
+    {
+      "key": "chuyen-vien-tu-van-dinh-duong",
+      "title": "Chuyên viên tư vấn dinh dưỡng",
+      "short": "Tư vấn chế độ ăn, kiểm soát cân nặng, thói quen sinh hoạt và mục tiêu sức khỏe cho khách hàng.",
+      "subtitle": "Phù hợp trong phòng khám, trung tâm chăm sóc sức khỏe, thể hình, mẹ và bé, doanh nghiệp thực phẩm.",
+      "role": "Làm việc trực tiếp với khách hàng để hiểu mục tiêu, rào cản, thói quen ăn uống và xây dựng kế hoạch thay đổi thực tế, an toàn.",
+      "responsibilities": [
+        "Giúp khách hàng hiểu đúng về dinh dưỡng, tránh các trào lưu ăn kiêng cực đoan.",
+        "Cá nhân hóa khuyến nghị theo tuổi, giới, công việc, bệnh sử và điều kiện kinh tế.",
+        "Theo dõi sự tuân thủ, động viên và điều chỉnh kế hoạch khi cần."
+      ],
+      "tasks": [
+        "Phỏng vấn thói quen ăn uống, lịch sinh hoạt và mục tiêu của khách hàng.",
+        "Tư vấn thực đơn, lựa chọn thực phẩm và cách thay đổi hành vi.",
+        "Giải thích các chỉ số cơ bản như cân nặng, vòng eo, chỉ số khối cơ thể, tỷ lệ mỡ nếu có dữ liệu.",
+        "Theo dõi kết quả theo tuần hoặc theo tháng."
+      ],
+      "skills": [
+        "Tư vấn khách hàng",
+        "Giao tiếp đồng cảm",
+        "Dinh dưỡng theo mục tiêu",
+        "Theo dõi và tạo động lực"
+      ],
+      "degree": [
+        "Ưu tiên tốt nghiệp ngành dinh dưỡng, y tế công cộng, điều dưỡng, y học dự phòng hoặc ngành sức khỏe liên quan.",
+        "Cần phân biệt rõ tư vấn dinh dưỡng thông thường với chẩn đoán và điều trị bệnh lý, tránh vượt quá phạm vi chuyên môn."
+      ],
+      "day": [
+        "Sáng rà soát hồ sơ khách hàng và chuẩn bị kế hoạch tư vấn.",
+        "Trong ngày gặp khách hàng, phân tích khẩu phần và thống nhất mục tiêu thay đổi.",
+        "Cuối ngày ghi nhận kết quả, gửi hướng dẫn và lên lịch theo dõi."
+      ],
+      "next": "Có thể phát triển thành chuyên viên cấp cao, trưởng nhóm tư vấn, chuyên viên dinh dưỡng thể thao hoặc chuyên viên dinh dưỡng lâm sàng nếu học thêm chuyên môn phù hợp."
+    },
+    {
+      "key": "chuyen-vien-dinh-duong-lam-sang",
+      "title": "Chuyên viên dinh dưỡng lâm sàng",
+      "short": "Đánh giá và can thiệp dinh dưỡng cho người bệnh, phối hợp với bác sĩ, điều dưỡng và khoa điều trị.",
+      "subtitle": "Vai trò chuyên sâu trong bệnh viện, phòng khám và cơ sở điều trị.",
+      "role": "Thực hiện sàng lọc, đánh giá, tư vấn và theo dõi can thiệp dinh dưỡng cho người bệnh hoặc nhóm có nguy cơ dinh dưỡng cao.",
+      "responsibilities": [
+        "Hỗ trợ phát hiện nguy cơ suy dinh dưỡng, thừa cân, rối loạn chuyển hóa hoặc thiếu vi chất.",
+        "Phối hợp với bác sĩ và điều dưỡng để xây dựng chế độ ăn phù hợp bệnh lý.",
+        "Theo dõi đáp ứng của người bệnh và ghi chép hồ sơ chuyên môn."
+      ],
+      "tasks": [
+        "Sàng lọc nguy cơ dinh dưỡng của người bệnh.",
+        "Đánh giá khẩu phần, tình trạng cơ thể, xét nghiệm liên quan nếu được cung cấp.",
+        "Đề xuất hoặc phối hợp xây dựng chế độ ăn bệnh lý.",
+        "Tư vấn cho người bệnh và người nhà về chế độ ăn sau điều trị."
+      ],
+      "skills": [
+        "Dinh dưỡng lâm sàng",
+        "Đánh giá tình trạng dinh dưỡng",
+        "Phối hợp với bác sĩ",
+        "Ghi chép hồ sơ chuyên môn"
+      ],
+      "degree": [
+        "Ưu tiên tốt nghiệp ngành dinh dưỡng, bác sĩ dinh dưỡng, y học dự phòng, điều dưỡng hoặc ngành sức khỏe có đào tạo chuyên sâu về dinh dưỡng lâm sàng.",
+        "Làm trong bệnh viện cần tuân thủ quy định chuyên môn, quy trình bệnh viện và phạm vi hành nghề theo pháp luật hiện hành."
+      ],
+      "day": [
+        "Sáng tham gia sàng lọc hoặc rà soát danh sách người bệnh cần đánh giá dinh dưỡng.",
+        "Trong ngày trao đổi với khoa lâm sàng, tư vấn người bệnh và theo dõi khẩu phần.",
+        "Cuối ngày cập nhật hồ sơ, đề xuất điều chỉnh chế độ ăn và phối hợp với bếp ăn hoặc khoa điều trị."
+      ],
+      "next": "Muốn lên trưởng nhóm hoặc trưởng khoa cần học sâu dinh dưỡng bệnh lý, quản lý chất lượng, an toàn thực phẩm, đào tạo và quản trị khoa phòng."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Đánh giá tình trạng dinh dưỡng",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Tư vấn dinh dưỡng",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Tính khẩu phần và xây dựng thực đơn",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Dinh dưỡng lâm sàng",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Truyền thông thay đổi hành vi sức khỏe",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ chuyên môn",
+      "items": [
+        {
+          "text": "Bảng thành phần thực phẩm Việt Nam",
+          "url": ""
+        },
+        {
+          "text": "Phiếu hỏi khẩu phần 24 giờ",
+          "url": ""
+        },
+        {
+          "text": "Nhật ký ăn uống",
+          "url": ""
+        },
+        {
+          "text": "Công cụ tính chỉ số khối cơ thể",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm hoặc bảng tính khẩu phần",
+          "url": ""
+        },
+        {
+          "text": "Biểu đồ tăng trưởng trẻ em",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và đào tạo bổ trợ",
+      "items": [
+        {
+          "text": "Dinh dưỡng lâm sàng",
+          "url": ""
+        },
+        {
+          "text": "An toàn thực phẩm",
+          "url": ""
+        },
+        {
+          "text": "Tư vấn thay đổi hành vi sức khỏe",
+          "url": ""
+        },
+        {
+          "text": "Dinh dưỡng tiết chế",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh đọc hiểu tài liệu khoa học",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu sức khỏe cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Truyền thông sức khỏe trên nền tảng số",
+          "url": ""
+        },
+        {
+          "text": "Hiểu nhãn thực phẩm và quy định quảng cáo sản phẩm sức khỏe",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Gợi ý thực đơn mẫu",
+      "Cao",
+      "AI có thể tạo nhanh thực đơn theo mục tiêu chung, nhưng vẫn cần chuyên viên kiểm tra tính phù hợp với bệnh lý, văn hóa ăn uống, ngân sách và khả năng tuân thủ."
+    ],
+    [
+      "Tính toán năng lượng và khẩu phần cơ bản",
+      "Trung bình – cao",
+      "Công cụ số có thể hỗ trợ tính năng lượng, chất đạm, chất béo, chất bột đường và vi chất, nhưng dữ liệu đầu vào thường cần người kiểm tra."
+    ],
+    [
+      "Tư vấn thay đổi hành vi",
+      "Trung bình",
+      "AI có thể hỗ trợ nhắc nhở, theo dõi và giải thích kiến thức, nhưng sự đồng cảm, động viên và xử lý rào cản cá nhân vẫn cần con người."
+    ],
+    [
+      "Dinh dưỡng lâm sàng cho người bệnh",
+      "Thấp – trung bình",
+      "AI có thể hỗ trợ tổng hợp tài liệu và gợi ý theo hướng dẫn, nhưng can thiệp dinh dưỡng liên quan bệnh lý cần chuyên môn, phối hợp lâm sàng và trách nhiệm nghề nghiệp."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách sử dụng AI và công cụ tính khẩu phần để tăng năng suất nhưng luôn kiểm tra lại bằng kiến thức chuyên môn.",
+      "Tập trung vào đánh giá cá nhân hóa, tư vấn thay đổi hành vi và xử lý các tình huống phức tạp mà thực đơn mẫu không giải quyết được.",
+      "Nâng cấp kiến thức dinh dưỡng lâm sàng, dinh dưỡng cộng đồng, an toàn thực phẩm và truyền thông sức khỏe.",
+      "Biết đọc hiểu nghiên cứu khoa học, phân biệt bằng chứng đáng tin cậy với quảng cáo hoặc trào lưu ăn kiêng.",
+      "Phát triển kỹ năng giao tiếp, bảo mật thông tin sức khỏe và đạo đức tư vấn."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu chăm sóc dinh dưỡng tăng",
+      "Già hóa dân số, bệnh mạn tính, thừa cân béo phì, chăm sóc mẹ và bé, thể thao phong trào và sức khỏe học đường làm tăng nhu cầu tư vấn dinh dưỡng có chuyên môn."
+    ],
+    [
+      "Dinh dưỡng trong bệnh viện được chuẩn hóa hơn",
+      "Các bệnh viện ngày càng cần hoạt động dinh dưỡng bài bản, có sàng lọc, đánh giá, tư vấn, bữa ăn bệnh lý, an toàn thực phẩm và phối hợp với khoa lâm sàng."
+    ],
+    [
+      "Thị trường tư vấn dinh dưỡng cạnh tranh mạnh",
+      "Nội dung sức khỏe trên mạng xã hội phát triển nhanh, nhưng cũng tạo rủi ro thông tin sai. Người có bằng cấp, đạo đức nghề nghiệp và tư vấn dựa trên bằng chứng sẽ có lợi thế."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Y tế công cộng",
+      "url": "/nghe-nghiep/y-te-cong-cong",
+      "desc": "Phù hợp người muốn mở rộng từ tư vấn cá nhân sang chương trình sức khỏe cộng đồng, dinh dưỡng học đường, truyền thông sức khỏe và phòng chống bệnh mạn tính."
+    },
+    {
+      "title": "Công nghệ thực phẩm",
+      "url": "/nghe-nghiep/cong-nghe-thuc-pham",
+      "desc": "Phù hợp người quan tâm đến phát triển sản phẩm, an toàn thực phẩm, nhãn dinh dưỡng, kiểm soát chất lượng và nghiên cứu thực phẩm."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Nhu cầu lớn từ bệnh viện, phòng khám, trung tâm chăm sóc sức khỏe, mẹ và bé, thể thao, doanh nghiệp thực phẩm và dịch vụ tư vấn dinh dưỡng."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều bệnh viện trung ương, trường đại học, viện nghiên cứu, phòng khám, doanh nghiệp sức khỏe và tổ chức y tế công cộng."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có nhu cầu ở bệnh viện, phòng khám, dịch vụ chăm sóc sức khỏe, du lịch nghỉ dưỡng và truyền thông sức khỏe cộng đồng."
+    ],
+    [
+      "Cần Thơ",
+      "Cao",
+      "Trung tâm y tế lớn của vùng Đồng bằng sông Cửu Long, có nhu cầu trong bệnh viện, y tế cộng đồng, trường học và dinh dưỡng nông nghiệp – thực phẩm."
+    ],
+    [
+      "Đồng Nai mới",
+      "Trung bình – cao",
+      "Nhu cầu đến từ khu công nghiệp, bếp ăn tập thể, y tế doanh nghiệp, trường học, bệnh viện và dịch vụ chăm sóc sức khỏe cho lực lượng lao động lớn."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ trách nhiệm chuyên môn, kỳ vọng của khách hàng hoặc người bệnh và yêu cầu tư vấn đúng, an toàn, phù hợp từng cá nhân.",
+        "Trong bệnh viện, công việc có thể căng hơn do phải phối hợp với nhiều khoa, xử lý người bệnh có bệnh lý phức tạp và tuân thủ hồ sơ chuyên môn.",
+        "Trong tư vấn thương mại, áp lực có thể đến từ chỉ tiêu dịch vụ, phản hồi khách hàng và rủi ro truyền thông nếu tư vấn thiếu cẩn trọng."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Làm tại bệnh viện hoặc cơ sở y tế thường theo giờ hành chính hoặc ca trực tùy mô hình đơn vị.",
+        "Làm tư vấn cá nhân, phòng khám hoặc trung tâm chăm sóc sức khỏe có thể phải làm buổi tối hoặc cuối tuần theo lịch khách hàng.",
+        "Khi lên quản lý, thời gian linh hoạt hơn nhưng trách nhiệm về chất lượng chuyên môn, nhân sự và vận hành tăng lên."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Công việc ít nặng về thể lực nhưng dễ căng thẳng tinh thần nếu phải tư vấn nhiều ca trong ngày.",
+        "Ngồi máy tính, đọc tài liệu và ghi hồ sơ nhiều có thể gây mỏi mắt, đau cổ vai gáy.",
+        "Người làm nghề cần giữ chính thói quen ăn uống, vận động và nghỉ ngơi tốt để tạo uy tín và sức bền nghề nghiệp."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Tư vấn dinh dưỡng không chỉ là đưa thực đơn mà là giúp con người thay đổi hành vi lâu dài.",
+        "Người làm nghề dễ bị cuốn vào trào lưu giảm cân, thực phẩm chức năng hoặc nội dung mạng xã hội nếu thiếu nền tảng khoa học.",
+        "Muốn đi xa cần biết giới hạn chuyên môn, phối hợp với bác sĩ khi có bệnh lý và tránh hứa hẹn kết quả quá mức."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Tư vấn theo kinh nghiệm cá nhân hoặc trào lưu mạng xã hội thay vì dựa trên bằng chứng khoa học.",
+    "Đưa thực đơn mẫu giống nhau cho mọi người mà không đánh giá bệnh sử, khẩu phần, thói quen và điều kiện thực tế.",
+    "Vượt quá phạm vi chuyên môn, tự ý diễn giải bệnh lý hoặc thay thế chỉ định điều trị của bác sĩ.",
+    "Không cập nhật kiến thức về dinh dưỡng lâm sàng, an toàn thực phẩm, nhãn dinh dưỡng và quy định truyền thông sản phẩm sức khỏe.",
+    "Thiếu kỹ năng giao tiếp, khiến khách hàng hoặc người bệnh cảm thấy bị phán xét và khó duy trì thay đổi."
+  ],
+  "faq": [
+    [
+      "Nghề dinh dưỡng có dễ xin việc không?",
+      "Có cơ hội tốt nếu có nền tảng chuyên môn rõ ràng. Nhu cầu đến từ bệnh viện, phòng khám, trường học, doanh nghiệp thực phẩm, trung tâm chăm sóc sức khỏe, thể thao và y tế cộng đồng. Tuy nhiên, vị trí tốt thường yêu cầu kiến thức vững, kỹ năng tư vấn và đạo đức nghề nghiệp."
+    ],
+    [
+      "Chuyên viên dinh dưỡng khác bác sĩ dinh dưỡng như thế nào?",
+      "Chuyên viên dinh dưỡng thường tập trung đánh giá khẩu phần, tư vấn chế độ ăn, truyền thông và hỗ trợ can thiệp dinh dưỡng trong phạm vi chuyên môn. Bác sĩ dinh dưỡng có nền tảng y khoa và có thể tham gia chẩn đoán, chỉ định điều trị theo phạm vi hành nghề y tế."
+    ],
+    [
+      "Người trái ngành có theo nghề dinh dưỡng được không?",
+      "Có thể học kiến thức dinh dưỡng để làm truyền thông, tư vấn lối sống hoặc hỗ trợ chăm sóc sức khỏe ở mức phù hợp. Tuy nhiên, nếu làm trong bệnh viện hoặc tư vấn liên quan bệnh lý, cần bằng cấp, đào tạo chuyên môn và tuân thủ quy định hành nghề."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm dinh dưỡng?",
+      "Thông thường cần khoảng 4–7 năm nếu có kinh nghiệm tư vấn, đánh giá dinh dưỡng, xây dựng quy trình, đào tạo người mới và kiểm soát chất lượng chuyên môn."
+    ],
+    [
+      "AI có thay thế chuyên viên dinh dưỡng không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các phần việc như tạo thực đơn mẫu, tính khẩu phần và trả lời kiến thức phổ thông. Nhưng đánh giá cá nhân hóa, tư vấn thay đổi hành vi, phối hợp lâm sàng và chịu trách nhiệm chuyên môn vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Y Hà Nội",
+      "strength": "Có nền tảng mạnh về y khoa, dinh dưỡng, y tế công cộng và nghiên cứu sức khỏe.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược TP.HCM",
+      "strength": "Phù hợp người muốn theo khối sức khỏe, dinh dưỡng, y học dự phòng và chăm sóc người bệnh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y tế Công cộng",
+      "strength": "Mạnh về y tế công cộng, dinh dưỡng cộng đồng, dịch tễ, truyền thông sức khỏe và nghiên cứu chính sách.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp TP.HCM",
+      "strength": "Có hướng liên quan dinh dưỡng, công nghệ thực phẩm, an toàn thực phẩm và ứng dụng trong doanh nghiệp thực phẩm.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Nông Lâm TP.HCM",
+      "strength": "Phù hợp người quan tâm đến thực phẩm, công nghệ thực phẩm, an toàn thực phẩm và chuỗi giá trị nông sản.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Dinh dưỡng là nghề có ý nghĩa xã hội cao, nhu cầu tăng và nhiều hướng phát triển trong y tế, giáo dục, thực phẩm, thể thao và chăm sóc sức khỏe. Tuy nhiên, đây không phải nghề chỉ cần biết thực đơn hay mẹo giảm cân. Người muốn đi xa cần nền tảng khoa học vững, kỹ năng tư vấn thay đổi hành vi, hiểu dinh dưỡng lâm sàng, an toàn thực phẩm, đạo đức nghề nghiệp và khả năng làm việc liên chuyên môn."
+}

@@ -1,0 +1,599 @@
+{
+  "context": {
+    "field": "Marketing – Kinh tế số",
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Truyền thông doanh nghiệp",
+  "lead": "Nghề truyền thông doanh nghiệp phù hợp với người có khả năng viết tốt, hiểu tổ chức, biết kể câu chuyện thương hiệu và phối hợp với nhiều phòng ban. Đây là nghề đứng giữa lãnh đạo, nhân sự, marketing, truyền thông đối ngoại và người lao động, giúp doanh nghiệp truyền tải thông tin rõ ràng, xây dựng niềm tin nội bộ, bảo vệ hình ảnh thương hiệu và thu hút nhân tài. Để đi xa, người làm truyền thông doanh nghiệp cần vượt khỏi việc viết tin và tổ chức sự kiện, phát triển năng lực chiến lược truyền thông, quản trị thương hiệu nhà tuyển dụng, xử lý khủng hoảng, đo lường hiệu quả và tư vấn cho lãnh đạo.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Viết tốt",
+        "ci-good"
+      ],
+      [
+        "Hiểu con người",
+        "ci-good"
+      ],
+      [
+        "Thích xây dựng thương hiệu",
+        "ci-good"
+      ],
+      [
+        "Dễ bị cuốn vào nhiều việc nhỏ",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại giao tiếp",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy ngôn ngữ",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Tư duy dữ liệu",
+        "Trung bình"
+      ]
+    ],
+    "success_traits": [
+      "Viết rõ ràng, đúng giọng thương hiệu và phù hợp với từng nhóm người đọc.",
+      "Hiểu văn hóa doanh nghiệp, tâm lý nhân viên và kỳ vọng của lãnh đạo.",
+      "Biết lập kế hoạch truyền thông nội bộ, truyền thông thương hiệu tuyển dụng và đo lường hiệu quả.",
+      "Giữ được sự bình tĩnh khi xử lý thông tin nhạy cảm, thay đổi tổ chức hoặc khủng hoảng truyền thông."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Truyền thông doanh nghiệp"
+    ],
+    [
+      "Tên quốc tế",
+      "Corporate Communications"
+    ],
+    [
+      "Lĩnh vực",
+      "Marketing – truyền thông – kinh tế số"
+    ],
+    [
+      "Nhóm tính chất",
+      "Nội dung, thương hiệu, nội bộ, quan hệ tổ chức"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–40"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, doanh nghiệp, tập đoàn, công ty công nghệ, bán lẻ, tài chính, sản xuất, giáo dục, dịch vụ"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật xu hướng/kênh truyền thông",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Ban lãnh đạo, nhân sự, marketing, PR, pháp chế, các trưởng bộ phận, nhân viên nội bộ, cộng đồng ứng viên, đối tác truyền thông"
+    ]
+  ],
+  "path": [
+    {
+      "key": "corporate-communications-specialist",
+      "title": "Chuyên viên truyền thông doanh nghiệp",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, thường phụ trách viết tin nội bộ, bản tin doanh nghiệp, nội dung kênh truyền thông, hỗ trợ sự kiện nội bộ và truyền thông thương hiệu tuyển dụng.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên học cách hiểu doanh nghiệp, viết đúng thông điệp, phối hợp với nhiều phòng ban và biến thông tin khô thành nội dung dễ hiểu.",
+      "tasks": [
+        "Viết tin nội bộ, thông báo, bài phỏng vấn và nội dung truyền thông doanh nghiệp",
+        "Quản lý một số kênh truyền thông nội bộ hoặc kênh thương hiệu tuyển dụng",
+        "Hỗ trợ tổ chức sự kiện nội bộ, hoạt động gắn kết và chiến dịch truyền thông",
+        "Thu thập thông tin từ các phòng ban để biên tập thành nội dung phù hợp"
+      ],
+      "skills": [
+        "Viết nội dung tiếng Việt",
+        "Biên tập thông điệp",
+        "Tổ chức sự kiện cơ bản",
+        "Giao tiếp nội bộ"
+      ],
+      "next": [
+        "Nắm chắc giọng điệu thương hiệu và văn hóa doanh nghiệp",
+        "Biết lập kế hoạch nội dung theo tháng hoặc theo chiến dịch",
+        "Làm được nhiều định dạng nội dung như bài viết, hình ảnh, video ngắn, bản tin và kịch bản sự kiện",
+        "Rèn kỹ năng làm việc với lãnh đạo, nhân sự, marketing và các phòng ban chuyên môn"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Cần đọc hiểu email, tài liệu nội bộ và có thể viết nội dung cơ bản bằng tiếng Anh nếu làm trong công ty FDI.",
+        "skills": "Viết tốt, quản lý kênh nội bộ, thiết kế cơ bản, sử dụng công cụ số và hiểu văn hóa đa quốc gia.",
+        "discipline": "Yêu cầu cao về tính chính xác, bảo mật thông tin, quy trình phê duyệt và tính nhất quán của thông điệp."
+      }
+    },
+    {
+      "key": "senior-corporate-communications-specialist",
+      "title": "Chuyên viên cấp cao",
+      "income": "18–30 triệu/tháng",
+      "desc": "Phụ trách các chiến dịch truyền thông quan trọng hơn, có khả năng tự lập kế hoạch, quản lý nội dung, phối hợp nhiều bên và xử lý các thông tin nhạy cảm ở mức độ nhất định.",
+      "insight": "Đây là bước chuyển từ người sản xuất nội dung sang người điều phối truyền thông. Người làm tốt cần biết đặt mục tiêu, chọn kênh, kiểm soát thông điệp và đo lường phản hồi.",
+      "tasks": [
+        "Lập kế hoạch truyền thông cho chương trình nội bộ hoặc chiến dịch thương hiệu tuyển dụng",
+        "Biên tập thông điệp cho lãnh đạo, nhân sự và các phòng ban",
+        "Quản lý lịch nội dung, kênh truyền thông và cộng tác viên nội bộ",
+        "Theo dõi phản hồi, chỉ số tương tác và mức độ lan tỏa thông điệp"
+      ],
+      "skills": [
+        "Lập kế hoạch truyền thông",
+        "Quản lý nội dung",
+        "Phân tích người đọc",
+        "Đo lường hiệu quả truyền thông"
+      ],
+      "next": [
+        "Có khả năng thiết kế chiến dịch truyền thông theo mục tiêu cụ thể",
+        "Biết xử lý thông tin nhạy cảm như thay đổi tổ chức, chính sách nhân sự hoặc khủng hoảng nội bộ",
+        "Hiểu thương hiệu tuyển dụng và trải nghiệm nhân viên",
+        "Bắt đầu hướng dẫn nhân sự mới hoặc cộng tác viên nội dung"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá, có thể viết bản tin, thông báo hoặc nội dung truyền thông nội bộ bằng tiếng Anh.",
+        "skills": "Lập kế hoạch truyền thông, quản lý kênh số, phân tích dữ liệu tương tác, phối hợp đa văn hóa.",
+        "discipline": "Tuân thủ quy trình phê duyệt chặt chẽ, quản lý rủi ro thông tin và đảm bảo thông điệp thống nhất giữa các cấp."
+      }
+    },
+    {
+      "key": "communications-team-leader",
+      "title": "Trưởng nhóm truyền thông",
+      "income": "28–45 triệu/tháng",
+      "desc": "Quản lý nhóm truyền thông doanh nghiệp hoặc nhóm nội dung nội bộ, chịu trách nhiệm kế hoạch, phân công công việc, chất lượng thông điệp, kênh truyền thông và hiệu quả chiến dịch.",
+      "insight": "Trưởng nhóm truyền thông cần chuyển từ làm tốt nội dung cá nhân sang quản lý năng lực của cả nhóm. Vai trò này đòi hỏi biết ưu tiên, phối hợp phòng ban và bảo vệ chất lượng thông điệp.",
+      "tasks": [
+        "Xây dựng kế hoạch truyền thông nội bộ, thương hiệu tuyển dụng hoặc truyền thông doanh nghiệp",
+        "Phân công, kiểm tra và biên tập nội dung của nhóm",
+        "Phối hợp với nhân sự, marketing, PR và lãnh đạo các bộ phận",
+        "Báo cáo hiệu quả truyền thông, rủi ro thông tin và đề xuất cải thiện"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Chiến lược nội dung",
+        "Truyền thông nội bộ",
+        "Quản trị kênh truyền thông"
+      ],
+      "next": [
+        "Biết xây dựng hệ thống kênh truyền thông nội bộ bền vững",
+        "Có năng lực quản lý ngân sách nhỏ cho sự kiện, nội dung và chiến dịch",
+        "Hiểu sâu văn hóa doanh nghiệp, thương hiệu nhà tuyển dụng và truyền thông thay đổi",
+        "Rèn kỹ năng tư vấn truyền thông cho quản lý cấp trung và lãnh đạo"
+      ],
+      "fdi": {
+        "salary": "40–70 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, viết kế hoạch, báo cáo và phối hợp với khu vực hoặc tập đoàn mẹ.",
+        "skills": "Quản lý chiến dịch, truyền thông thay đổi, thương hiệu tuyển dụng, đo lường hiệu quả và quản lý nhà cung cấp.",
+        "discipline": "Áp lực cao về tiến độ, ngân sách, phê duyệt đa cấp và tính nhất quán của thông điệp."
+      }
+    },
+    {
+      "key": "communications-manager",
+      "title": "Trưởng phòng truyền thông doanh nghiệp",
+      "income": "40–80+ triệu/tháng",
+      "desc": "Vị trí quản lý phòng ban, chịu trách nhiệm chiến lược truyền thông doanh nghiệp, truyền thông nội bộ, thương hiệu tuyển dụng, truyền thông lãnh đạo, truyền thông thay đổi và phối hợp với PR đối ngoại khi cần.",
+      "insight": "Ở cấp trưởng phòng, người làm truyền thông không chỉ viết hoặc tổ chức sự kiện mà phải tư vấn cho lãnh đạo về niềm tin nội bộ, hình ảnh doanh nghiệp, rủi ro thông tin và chiến lược truyền thông dài hạn.",
+      "tasks": [
+        "Xây dựng chiến lược truyền thông doanh nghiệp theo mục tiêu kinh doanh và văn hóa tổ chức",
+        "Quản lý đội ngũ, ngân sách, kênh truyền thông và nhà cung cấp",
+        "Tư vấn thông điệp cho lãnh đạo trong các chương trình nội bộ, thay đổi tổ chức hoặc tình huống nhạy cảm",
+        "Phối hợp với nhân sự, marketing, PR, pháp chế và các đơn vị kinh doanh để bảo vệ hình ảnh doanh nghiệp"
+      ],
+      "skills": [
+        "Chiến lược truyền thông",
+        "Lãnh đạo phòng ban",
+        "Quản trị thương hiệu nhà tuyển dụng",
+        "Quản trị rủi ro thông tin"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc truyền thông",
+        "Phát triển năng lực tư vấn văn hóa doanh nghiệp và truyền thông thay đổi",
+        "Tham gia hoạch định thương hiệu doanh nghiệp ở cấp lãnh đạo",
+        "Xây dựng hệ thống đo lường tác động truyền thông đến gắn kết nhân viên, tuyển dụng và uy tín doanh nghiệp"
+      ],
+      "fdi": {
+        "salary": "70–150+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với lãnh đạo nước ngoài, khu vực, tập đoàn mẹ và các bên liên quan quốc tế.",
+        "skills": "Chiến lược truyền thông, truyền thông thay đổi, quản trị khủng hoảng, thương hiệu tuyển dụng, lãnh đạo đội ngũ.",
+        "discipline": "Áp lực cao về bảo mật, rủi ro danh tiếng, thông điệp đa văn hóa và trách nhiệm với hình ảnh doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-truyen-thong-noi-bo",
+      "title": "Chuyên viên truyền thông nội bộ",
+      "short": "Truyền tải thông tin trong doanh nghiệp, xây dựng gắn kết nhân viên và hỗ trợ văn hóa tổ chức.",
+      "subtitle": "Phù hợp người viết tốt, hiểu con người và thích làm việc với nhiều phòng ban.",
+      "role": "Phụ trách nội dung, kênh truyền thông và hoạt động truyền thông nhằm giúp nhân viên hiểu mục tiêu, chính sách, văn hóa và các thay đổi trong doanh nghiệp.",
+      "responsibilities": [
+        "Đảm bảo thông tin nội bộ được truyền tải rõ ràng, đúng thời điểm và đúng giọng điệu.",
+        "Tăng mức độ hiểu, tin tưởng và gắn kết của nhân viên với doanh nghiệp.",
+        "Hỗ trợ lãnh đạo và phòng nhân sự trong các chương trình văn hóa, thay đổi tổ chức và hoạt động nội bộ."
+      ],
+      "tasks": [
+        "Viết bản tin nội bộ, thông báo, bài phỏng vấn, câu chuyện nhân viên và nội dung văn hóa.",
+        "Quản lý kênh truyền thông nội bộ như email, mạng nội bộ, nhóm cộng đồng, màn hình văn phòng hoặc bản tin số.",
+        "Hỗ trợ tổ chức sự kiện nội bộ, lễ vinh danh, chương trình gắn kết và hoạt động văn hóa.",
+        "Thu thập phản hồi nhân viên và đề xuất cải thiện cách truyền thông."
+      ],
+      "skills": [
+        "Viết nội dung",
+        "Biên tập thông điệp",
+        "Tổ chức sự kiện nội bộ",
+        "Lắng nghe và giao tiếp"
+      ],
+      "degree": [
+        "Đại học truyền thông, báo chí, marketing, quản trị nhân sự, quản trị kinh doanh hoặc ngành xã hội liên quan.",
+        "Có thể trái ngành nếu viết tốt, hiểu tổ chức và có kinh nghiệm làm nội dung hoặc sự kiện."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch nội dung, thông báo cần phát hành và phản hồi từ các kênh nội bộ.",
+        "Trong ngày phỏng vấn nhân sự, viết bài, phối hợp phòng ban và chuẩn bị hoạt động nội bộ.",
+        "Cuối ngày rà soát nội dung, cập nhật kế hoạch và theo dõi chỉ số tương tác."
+      ],
+      "next": "Muốn phát triển cần học lập kế hoạch truyền thông, truyền thông thay đổi, đo lường hiệu quả và tư vấn thông điệp cho lãnh đạo."
+    },
+    {
+      "key": "chuyen-vien-thuong-hieu-tuyen-dung",
+      "title": "Chuyên viên thương hiệu tuyển dụng",
+      "short": "Xây dựng hình ảnh doanh nghiệp như một nơi làm việc hấp dẫn để thu hút ứng viên phù hợp.",
+      "subtitle": "Nằm giữa truyền thông, marketing và tuyển dụng.",
+      "role": "Phụ trách nội dung, chiến dịch và kênh truyền thông nhằm thể hiện văn hóa, môi trường làm việc, giá trị nhân viên và cơ hội nghề nghiệp của doanh nghiệp.",
+      "responsibilities": [
+        "Tăng nhận diện và sức hút của doanh nghiệp trên thị trường lao động.",
+        "Hỗ trợ tuyển dụng bằng nội dung, sự kiện và chiến dịch truyền thông phù hợp.",
+        "Đảm bảo hình ảnh tuyển dụng nhất quán với văn hóa thực tế và thương hiệu doanh nghiệp."
+      ],
+      "tasks": [
+        "Xây dựng nội dung tuyển dụng, câu chuyện nhân viên, video văn hóa và bài đăng mạng xã hội.",
+        "Quản lý kênh tuyển dụng, trang nghề nghiệp, cộng đồng ứng viên và nội dung trên nền tảng số.",
+        "Phối hợp với tuyển dụng để truyền thông vị trí cần tuyển, sự kiện nghề nghiệp và chương trình thực tập.",
+        "Theo dõi chỉ số tiếp cận, tương tác, hồ sơ ứng viên và hiệu quả chiến dịch."
+      ],
+      "skills": [
+        "Viết nội dung tuyển dụng",
+        "Hiểu hành vi ứng viên",
+        "Truyền thông mạng xã hội",
+        "Phối hợp với tuyển dụng"
+      ],
+      "degree": [
+        "Đại học truyền thông, marketing, quản trị nhân sự, quản trị kinh doanh hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm tuyển dụng, nội dung số, tổ chức sự kiện hoặc truyền thông thương hiệu."
+      ],
+      "day": [
+        "Sáng rà soát các vị trí cần truyền thông, lịch nội dung và phản hồi ứng viên.",
+        "Trong ngày viết bài, làm việc với tuyển dụng, phỏng vấn nhân viên và phối hợp thiết kế hoặc video.",
+        "Cuối ngày cập nhật chỉ số nội dung, hiệu quả chiến dịch và kế hoạch đăng tải."
+      ],
+      "next": "Có thể phát triển lên chuyên viên cấp cao, trưởng nhóm truyền thông, trưởng nhóm thương hiệu tuyển dụng hoặc HRBP nếu hiểu sâu nhân sự."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Viết nội dung tiếng Việt",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Lập kế hoạch truyền thông",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu văn hóa doanh nghiệp",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Tổ chức sự kiện nội bộ",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    },
+    {
+      "name": "Đo lường hiệu quả truyền thông",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Canva",
+          "url": ""
+        },
+        {
+          "text": "CapCut",
+          "url": ""
+        },
+        {
+          "text": "Google Workspace",
+          "url": ""
+        },
+        {
+          "text": "Microsoft 365",
+          "url": ""
+        },
+        {
+          "text": "Meta Business Suite",
+          "url": ""
+        },
+        {
+          "text": "LinkedIn",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ truyền thông nội bộ",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ marketing nội dung",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ thương hiệu tuyển dụng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản trị nhân sự",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh doanh nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng dẫn chương trình nội bộ",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng sản xuất video ngắn",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu truyền thông",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết bản nháp nội dung",
+      "Cao",
+      "AI có thể hỗ trợ tạo bản nháp thông báo, bài viết, kịch bản video, ý tưởng chiến dịch và tiêu đề nhanh hơn."
+    ],
+    [
+      "Biên tập và chuyển giọng văn",
+      "Cao",
+      "AI hỗ trợ rút gọn, diễn đạt lại, chuyển giọng trang trọng hoặc thân thiện, nhưng vẫn cần người kiểm tra bối cảnh và sắc thái tổ chức."
+    ],
+    [
+      "Lập lịch nội dung và gợi ý ý tưởng",
+      "Trung bình – cao",
+      "AI có thể gợi ý kế hoạch nội dung, chủ đề và định dạng, nhưng chiến lược vẫn cần hiểu văn hóa doanh nghiệp và mục tiêu nhân sự."
+    ],
+    [
+      "Tư vấn thông điệp nhạy cảm và xử lý khủng hoảng",
+      "Thấp – trung bình",
+      "AI có thể hỗ trợ chuẩn bị phương án, nhưng quyết định cuối cùng cần con người hiểu bối cảnh, rủi ro và trách nhiệm danh tiếng."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng AI để tăng tốc bản nháp, không phụ thuộc AI để quyết định thông điệp nhạy cảm.",
+      "Nâng cấp từ người viết nội dung sang người lập kế hoạch, tư vấn thông điệp và quản trị kênh truyền thông.",
+      "Hiểu văn hóa doanh nghiệp, tâm lý nhân viên và trải nghiệm ứng viên để tạo nội dung có chiều sâu.",
+      "Biết đo lường hiệu quả bằng dữ liệu như tỷ lệ mở email, tương tác nội dung, mức độ tham gia sự kiện và chất lượng hồ sơ ứng viên.",
+      "Rèn khả năng làm việc với lãnh đạo, nhân sự, PR, marketing và pháp chế trong các tình huống cần kiểm soát rủi ro."
+    ]
+  },
+  "forecast": [
+    [
+      "Nội dung đơn giản sẽ bị tự động hóa mạnh",
+      "Các bản nháp thông báo, bài đăng ngắn, lịch nội dung và ý tưởng chiến dịch sẽ được AI hỗ trợ ngày càng nhiều."
+    ],
+    [
+      "Vai trò tư vấn nội bộ sẽ tăng giá trị",
+      "Doanh nghiệp vẫn cần người hiểu văn hóa, con người, thay đổi tổ chức và biết chọn thông điệp phù hợp trong từng bối cảnh."
+    ],
+    [
+      "Thương hiệu tuyển dụng ngày càng gắn với dữ liệu",
+      "Truyền thông tuyển dụng sẽ phải đo được tác động đến nhận diện nhà tuyển dụng, chất lượng ứng viên, chi phí tuyển dụng và trải nghiệm ứng viên."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "PR – Quan hệ công chúng",
+      "url": "/nghe-nghiep/pr-quan-he-cong-chung",
+      "desc": "Phù hợp người muốn mở rộng từ truyền thông nội bộ sang truyền thông đối ngoại, báo chí, danh tiếng và xử lý khủng hoảng."
+    },
+    {
+      "title": "Content Marketing (Tiếp thị nội dung)",
+      "url": "/nghe-nghiep/content-marketing",
+      "desc": "Gần với truyền thông doanh nghiệp ở kỹ năng viết, kể chuyện thương hiệu, lập kế hoạch nội dung và quản lý kênh số."
+    },
+    {
+      "title": "HRBP – Đối tác nhân sự chiến lược",
+      "url": "/nghe-nghiep/hrbp",
+      "desc": "Phù hợp người hiểu văn hóa doanh nghiệp, con người, trải nghiệm nhân viên và muốn chuyển sâu hơn sang chiến lược nhân sự."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Trung tâm lớn về doanh nghiệp, công nghệ, bán lẻ, tài chính, thương mại điện tử, dịch vụ và tập đoàn đa quốc gia; nhu cầu cao cho truyền thông nội bộ và thương hiệu tuyển dụng."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều tập đoàn, ngân hàng, công ty công nghệ, giáo dục, truyền thông, cơ quan và doanh nghiệp lớn cần truyền thông doanh nghiệp chuyên nghiệp."
+    ],
+    [
+      "TP Đà Nẵng",
+      "Cao",
+      "Sau sắp xếp đơn vị hành chính, Đà Nẵng mở rộng vai trò trung tâm khu vực miền Trung, phù hợp với công nghệ, du lịch, dịch vụ, giáo dục và doanh nghiệp tăng trưởng."
+    ],
+    [
+      "TP Hải Phòng",
+      "Cao",
+      "Thị trường mạnh về cảng biển, logistics, sản xuất, FDI và khu công nghiệp; nhu cầu truyền thông nội bộ tăng ở các doanh nghiệp quy mô lớn."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Mạnh về sản xuất, điện tử, khu công nghiệp và FDI; thương hiệu tuyển dụng và truyền thông nội bộ quan trọng trong cạnh tranh lao động."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng khi doanh nghiệp có thay đổi tổ chức, khủng hoảng nội bộ, sự kiện lớn hoặc chiến dịch tuyển dụng gấp.",
+        "Công việc phải cân bằng giữa mong muốn của lãnh đạo, cảm nhận của nhân viên và hình ảnh thương hiệu.",
+        "Sai một thông điệp có thể gây hiểu nhầm, giảm niềm tin hoặc ảnh hưởng đến danh tiếng doanh nghiệp."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Ngày thường tương đối ổn định hơn các nghề truyền thông sự kiện hoặc báo chí.",
+        "Giai đoạn sự kiện, chiến dịch lớn, truyền thông thay đổi hoặc khủng hoảng có thể phải làm ngoài giờ.",
+        "Khi lên trưởng nhóm hoặc trưởng phòng, số việc viết trực tiếp giảm nhưng áp lực phê duyệt, chiến lược và xử lý rủi ro tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính nhiều, làm nội dung liên tục dễ gây mỏi mắt, đau cổ vai và căng thẳng tinh thần.",
+        "Làm việc với nhiều bên liên quan có thể gây áp lực cảm xúc nếu thông tin nhạy cảm hoặc phản hồi tiêu cực.",
+        "Cần quản lý lịch nội dung, giới hạn thông báo ngoài giờ và giữ nhịp nghỉ sau các sự kiện lớn."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Truyền thông doanh nghiệp không chỉ là viết bài và tổ chức sinh nhật công ty.",
+        "Người làm tốt phải hiểu chiến lược kinh doanh, tâm lý nhân viên, văn hóa tổ chức và rủi ro danh tiếng.",
+        "Nếu không biết đo lường hiệu quả, nghề này dễ bị xem là bộ phận làm màu thay vì tạo giá trị thật."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung viết hay nhưng không hiểu mục tiêu kinh doanh và bối cảnh tổ chức.",
+    "Đăng quá nhiều nội dung một chiều, thiếu lắng nghe phản hồi của nhân viên hoặc ứng viên.",
+    "Dùng giọng truyền thông quá quảng cáo, không phản ánh đúng văn hóa thật của doanh nghiệp.",
+    "Không đo lường hiệu quả truyền thông bằng dữ liệu cụ thể.",
+    "Không học cách xử lý thông tin nhạy cảm, truyền thông thay đổi và phối hợp với lãnh đạo."
+  ],
+  "faq": [
+    [
+      "Truyền thông doanh nghiệp khác PR như thế nào?",
+      "Truyền thông doanh nghiệp bao gồm truyền thông nội bộ, thông điệp lãnh đạo, thương hiệu tuyển dụng và hình ảnh doanh nghiệp với nhiều nhóm liên quan. PR thường thiên về quan hệ báo chí, truyền thông đối ngoại và danh tiếng công chúng."
+    ],
+    [
+      "Nghề truyền thông doanh nghiệp có cần giỏi viết không?",
+      "Có. Viết là kỹ năng nền tảng, nhưng chưa đủ. Người làm nghề còn cần hiểu tổ chức, biết lập kế hoạch, phối hợp phòng ban, đo lường hiệu quả và xử lý thông tin nhạy cảm."
+    ],
+    [
+      "Người học nhân sự có chuyển sang truyền thông doanh nghiệp được không?",
+      "Có thể. Nền tảng nhân sự giúp hiểu văn hóa, chính sách và trải nghiệm nhân viên. Tuy nhiên cần bổ sung kỹ năng viết, truyền thông kênh số, tổ chức sự kiện và quản lý nội dung."
+    ],
+    [
+      "AI có thay thế nghề truyền thông doanh nghiệp không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh phần viết nháp, lên ý tưởng, biên tập và lập lịch nội dung. Nhưng việc hiểu văn hóa, chọn thông điệp nhạy cảm, tư vấn lãnh đạo và xử lý khủng hoảng vẫn cần con người."
+    ],
+    [
+      "Làm thương hiệu tuyển dụng có phải là tuyển dụng không?",
+      "Không hoàn toàn. Tuyển dụng tập trung tìm và chọn ứng viên. Thương hiệu tuyển dụng tập trung xây dựng hình ảnh doanh nghiệp như một nơi làm việc hấp dẫn để thu hút đúng nhóm ứng viên."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Báo chí và Tuyên truyền",
+      "strength": "Mạnh về báo chí, truyền thông, quan hệ công chúng, viết và tư duy thông điệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Xã hội và Nhân văn – ĐHQG TP.HCM",
+      "strength": "Phù hợp với truyền thông, báo chí, quan hệ công chúng, xã hội học và tâm lý con người.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Có nền tảng tốt về marketing, quản trị, kinh doanh và kinh tế số.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Ngoại thương",
+      "strength": "Phù hợp người muốn làm truyền thông doanh nghiệp trong môi trường quốc tế, thương hiệu, kinh doanh và nhân sự.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Truyền thông doanh nghiệp là nghề phù hợp với người viết tốt, hiểu con người, thích xây dựng văn hóa và thương hiệu từ bên trong tổ chức. Nghề này có tiềm năng ổn định trong bối cảnh doanh nghiệp ngày càng chú trọng trải nghiệm nhân viên, thương hiệu tuyển dụng và quản trị danh tiếng. Để đi xa, người làm truyền thông doanh nghiệp cần nâng cấp từ viết nội dung sang lập chiến lược, đo lường hiệu quả, tư vấn thông điệp, truyền thông thay đổi và phối hợp chặt chẽ với nhân sự, marketing, PR và lãnh đạo."
+}

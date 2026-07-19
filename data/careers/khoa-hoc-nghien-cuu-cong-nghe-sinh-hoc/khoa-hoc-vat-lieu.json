@@ -1,0 +1,683 @@
+{
+  "context": {
+    "field": "Nông nghiệp – Thực phẩm – Môi trường",
+    "fieldUrl": "/linh-vuc/nong-nghiep-thuc-pham-moi-truong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Khoa học vật liệu",
+  "lead": "Nghề khoa học vật liệu phù hợp với người thích nghiên cứu, thí nghiệm, phân tích cấu trúc vật chất và phát triển vật liệu mới cho sản xuất, nông nghiệp, thực phẩm, môi trường, năng lượng, điện tử và y sinh. Đây là nghề có tính liên ngành cao, kết nối hóa học, vật lý, sinh học, kỹ thuật và sản xuất công nghiệp. Để đi xa, người làm khoa học vật liệu cần vượt khỏi thao tác phòng thí nghiệm đơn thuần, phát triển năng lực thiết kế vật liệu, kiểm định tính chất, tối ưu quy trình, hiểu tiêu chuẩn chất lượng, thương mại hóa kết quả nghiên cứu và làm việc với doanh nghiệp sản xuất.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích nghiên cứu",
+        "ci-good"
+      ],
+      [
+        "Tư duy khoa học",
+        "ci-good"
+      ],
+      [
+        "Kiên nhẫn với thí nghiệm",
+        "ci-good"
+      ],
+      [
+        "Cần học sâu và cập nhật liên tục",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người muốn kết quả nhanh",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic khoa học",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp học thuật/kỹ thuật",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Có nền tảng tốt về hóa học, vật lý, cấu trúc vật liệu và phương pháp phân tích.",
+      "Kiên nhẫn với thí nghiệm lặp lại, dữ liệu nhiễu và kết quả chưa ổn định.",
+      "Biết kết nối nghiên cứu với nhu cầu sản xuất, chất lượng, chi phí và môi trường.",
+      "Có khả năng đọc tài liệu khoa học, cập nhật công nghệ vật liệu mới và trình bày kết quả rõ ràng."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Khoa học vật liệu"
+    ],
+    [
+      "Tên quốc tế",
+      "Materials Science"
+    ],
+    [
+      "Lĩnh vực",
+      "Nông nghiệp – thực phẩm – môi trường"
+    ],
+    [
+      "Nhóm tính chất",
+      "Nghiên cứu, thí nghiệm, kỹ thuật, phát triển vật liệu"
+    ],
+    [
+      "Thời gian ổn định",
+      "4–6 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Phòng thí nghiệm, trung tâm R&D, nhà máy, viện nghiên cứu, trường đại học"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Viện nghiên cứu, trường đại học, phòng R&D doanh nghiệp, phòng QAQC, nhà máy sản xuất, nhà cung cấp thiết bị, chuyên gia hóa học ứng dụng, bán dẫn, bao bì, polymer, môi trường và nông nghiệp công nghệ cao"
+    ]
+  ],
+  "path": [
+    {
+      "key": "materials-engineer",
+      "title": "Kỹ sư vật liệu",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, thường tham gia thí nghiệm, kiểm tra mẫu, phân tích tính chất vật liệu và hỗ trợ phát triển sản phẩm hoặc quy trình sản xuất.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần nắm chắc hóa lý vật liệu, thao tác phòng thí nghiệm, an toàn hóa chất, đọc tiêu chuẩn kỹ thuật và ghi chép dữ liệu thay vì chỉ làm theo quy trình có sẵn.",
+      "tasks": [
+        "Chuẩn bị mẫu, thực hiện thí nghiệm và kiểm tra tính chất vật liệu",
+        "Ghi nhận, xử lý và báo cáo dữ liệu thí nghiệm",
+        "Hỗ trợ đánh giá lỗi vật liệu trong sản xuất",
+        "Phối hợp với QAQC, sản xuất hoặc nhóm nghiên cứu để cải tiến vật liệu"
+      ],
+      "skills": [
+        "Hóa học vật liệu cơ bản",
+        "Kỹ thuật phòng thí nghiệm",
+        "Excel và xử lý dữ liệu",
+        "Đọc tiêu chuẩn kỹ thuật"
+      ],
+      "next": [
+        "Nắm chắc cấu trúc – tính chất – ứng dụng của vật liệu",
+        "Thành thạo quy trình chuẩn bị mẫu và kiểm tra mẫu",
+        "Hiểu an toàn phòng thí nghiệm và an toàn hóa chất",
+        "Biết đọc tài liệu kỹ thuật và báo cáo kết quả rõ ràng"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, tiêu chuẩn, bảng dữ liệu an toàn hóa chất và email công việc bằng tiếng Anh.",
+        "skills": "Kỹ thuật thí nghiệm, kiểm soát chất lượng, phân tích dữ liệu, hiểu quy trình nhà máy và tiêu chuẩn quốc tế.",
+        "discipline": "Yêu cầu cao về tuân thủ quy trình, an toàn, truy xuất dữ liệu và độ chính xác khi báo cáo kết quả."
+      }
+    },
+    {
+      "key": "senior-materials-engineer",
+      "title": "Kỹ sư vật liệu cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách các bài toán vật liệu phức tạp hơn như lựa chọn vật liệu, tối ưu công thức, cải tiến tính chất sản phẩm và xử lý lỗi trong sản xuất.",
+      "insight": "Đây là giai đoạn chuyển từ làm thí nghiệm sang giải quyết vấn đề kỹ thuật. Người làm tốt cần biết phân tích nguyên nhân, thiết kế thử nghiệm và kết nối kết quả nghiên cứu với hiệu quả sản xuất.",
+      "tasks": [
+        "Thiết kế và triển khai thí nghiệm vật liệu",
+        "Phân tích nguyên nhân lỗi vật liệu hoặc lỗi sản phẩm",
+        "Tối ưu công thức, cấu trúc hoặc quy trình xử lý vật liệu",
+        "Đào tạo kỹ sư mới và chuẩn hóa quy trình kiểm tra"
+      ],
+      "skills": [
+        "Thiết kế thí nghiệm",
+        "Phân tích dữ liệu kỹ thuật",
+        "Kỹ thuật đặc trưng vật liệu",
+        "Giải quyết vấn đề sản xuất"
+      ],
+      "next": [
+        "Làm chủ ít nhất một nhóm vật liệu như polymer, composite, kim loại, gốm, màng phủ, vật liệu sinh học hoặc vật liệu bán dẫn",
+        "Biết thiết kế thí nghiệm có mục tiêu rõ ràng",
+        "Hiểu yêu cầu sản xuất, chi phí, chất lượng và khả năng mở rộng",
+        "Rèn kỹ năng hướng dẫn nhóm nhỏ và trình bày kết quả cho quản lý"
+      ],
+      "fdi": {
+        "salary": "28–55 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên sâu và có thể trao đổi kỹ thuật với chuyên gia nước ngoài.",
+        "skills": "DOE, phân tích lỗi, kiểm soát quy trình, hiểu tiêu chuẩn chất lượng, vật liệu cho sản xuất công nghiệp.",
+        "discipline": "Yêu cầu báo cáo dữ liệu minh bạch, truy xuất thử nghiệm rõ ràng và tuân thủ quy trình R&D hoặc sản xuất nghiêm ngặt."
+      }
+    },
+    {
+      "key": "materials-team-leader",
+      "title": "Trưởng nhóm vật liệu",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm kỹ sư hoặc chuyên viên nghiên cứu vật liệu, chịu trách nhiệm kế hoạch thử nghiệm, kết quả kỹ thuật và phối hợp với các bộ phận liên quan.",
+      "insight": "Đây là bước ngoặt từ chuyên môn cá nhân sang quản lý nhóm nghiên cứu hoặc nhóm kỹ thuật. Người làm tốt cần biết phân bổ nguồn lực, đánh giá rủi ro kỹ thuật và bảo vệ phương án trước sản xuất hoặc ban lãnh đạo.",
+      "tasks": [
+        "Lập kế hoạch nghiên cứu hoặc cải tiến vật liệu",
+        "Phân công thí nghiệm và theo dõi kết quả nhóm",
+        "Làm việc với sản xuất, QAQC, mua hàng và nhà cung cấp",
+        "Đánh giá khả năng ứng dụng, chi phí và rủi ro của vật liệu mới"
+      ],
+      "skills": [
+        "Quản lý nhóm kỹ thuật",
+        "Lập kế hoạch R&D",
+        "Đánh giá rủi ro vật liệu",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Biết xây dựng lộ trình nghiên cứu theo mục tiêu kinh doanh",
+        "Có năng lực quản lý ngân sách thử nghiệm và thiết bị",
+        "Hiểu tiêu chuẩn chất lượng, pháp lý sản phẩm và yêu cầu môi trường",
+        "Rèn năng lực lãnh đạo chuyên môn và huấn luyện nhân sự"
+      ],
+      "fdi": {
+        "salary": "45–80 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt, có thể họp kỹ thuật, viết báo cáo và làm việc với chuyên gia hoặc nhà cung cấp quốc tế.",
+        "skills": "R&D management, material qualification, failure analysis, cost-performance optimization, cross-functional collaboration.",
+        "discipline": "Áp lực cao về tiến độ phát triển sản phẩm, kết quả thử nghiệm, tuân thủ tiêu chuẩn và khả năng chuyển giao sang sản xuất."
+      }
+    },
+    {
+      "key": "materials-rd-manager",
+      "title": "Trưởng phòng nghiên cứu vật liệu",
+      "income": "45–90 triệu/tháng",
+      "desc": "Quản lý phòng nghiên cứu vật liệu, định hướng danh mục dự án, ngân sách, thiết bị, nhân sự và kết quả ứng dụng vật liệu trong sản phẩm hoặc quy trình.",
+      "insight": "Ở cấp này, chuyên môn sâu vẫn quan trọng nhưng chưa đủ. Người quản lý cần biết chọn đúng bài toán R&D, ưu tiên nguồn lực, đánh giá khả năng thương mại hóa và bảo vệ giá trị nghiên cứu trước doanh nghiệp.",
+      "tasks": [
+        "Xây dựng chiến lược nghiên cứu và phát triển vật liệu",
+        "Quản lý ngân sách, thiết bị và nhân sự phòng R&D",
+        "Phối hợp với sản xuất, kinh doanh, QAQC và đối tác nghiên cứu",
+        "Đánh giá khả năng chuyển giao công nghệ và thương mại hóa vật liệu mới"
+      ],
+      "skills": [
+        "Quản trị R&D",
+        "Chiến lược sản phẩm vật liệu",
+        "Quản lý ngân sách nghiên cứu",
+        "Thương mại hóa công nghệ"
+      ],
+      "next": [
+        "Biết quản lý danh mục dự án nghiên cứu theo mức độ ưu tiên",
+        "Có năng lực xây dựng quan hệ với viện, trường, doanh nghiệp và đối tác quốc tế",
+        "Hiểu sở hữu trí tuệ, tiêu chuẩn sản phẩm và kiểm soát rủi ro công nghệ",
+        "Phát triển tư duy điều hành cấp cao trong nghiên cứu và đổi mới sáng tạo"
+      ],
+      "fdi": {
+        "salary": "75–140 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, chuyên gia quốc tế, nhà cung cấp thiết bị và khách hàng kỹ thuật.",
+        "skills": "R&D portfolio, technology transfer, IP awareness, product qualification, regulatory compliance, technical leadership.",
+        "discipline": "Chuẩn mực cao về bảo mật công nghệ, an toàn phòng thí nghiệm, ngân sách, tiến độ dự án và chất lượng dữ liệu."
+      }
+    },
+    {
+      "key": "materials-rd-director",
+      "title": "Giám đốc nghiên cứu vật liệu",
+      "income": "80–220+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình khoa học vật liệu, chịu trách nhiệm chiến lược nghiên cứu, đổi mới công nghệ, năng lực cạnh tranh vật liệu và hợp tác nghiên cứu – sản xuất – thị trường.",
+      "insight": "Ở cấp giám đốc nghiên cứu vật liệu, năng lực phòng thí nghiệm chỉ là nền tảng. Điều quan trọng hơn là chọn đúng hướng công nghệ, xây dựng đội ngũ, quản trị đầu tư R&D, bảo vệ tài sản trí tuệ và đưa vật liệu mới vào sản xuất hoặc thị trường.",
+      "tasks": [
+        "Định hướng chiến lược nghiên cứu vật liệu dài hạn",
+        "Quản lý danh mục công nghệ, ngân sách R&D và đội ngũ chuyên gia",
+        "Thiết lập hợp tác với viện nghiên cứu, trường đại học, doanh nghiệp và đối tác quốc tế",
+        "Ra quyết định về đầu tư thiết bị, chuyển giao công nghệ, sở hữu trí tuệ và thương mại hóa"
+      ],
+      "skills": [
+        "Chiến lược công nghệ",
+        "Lãnh đạo R&D cấp cao",
+        "Quản trị đổi mới sáng tạo",
+        "Hợp tác nghiên cứu và thương mại hóa"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc công nghệ",
+        "Dẫn dắt trung tâm đổi mới sáng tạo hoặc phòng thí nghiệm doanh nghiệp",
+        "Tham gia hội đồng khoa học, tư vấn công nghệ hoặc đầu tư công nghệ sâu",
+        "Xây dựng hệ sinh thái hợp tác giữa nghiên cứu, sản xuất, thị trường và chính sách"
+      ],
+      "fdi": {
+        "salary": "150–350+ triệu/tháng tùy quy mô doanh nghiệp và công nghệ",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành, đàm phán, trình bày chiến lược công nghệ và làm việc với tập đoàn quốc tế.",
+        "skills": "Technology strategy, R&D governance, innovation portfolio, IP strategy, commercialization, advanced materials roadmap.",
+        "discipline": "Áp lực rất cao về kết quả đổi mới, bảo mật công nghệ, hiệu quả đầu tư R&D và năng lực cạnh tranh dài hạn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-vat-lieu",
+      "title": "Kỹ sư vật liệu",
+      "short": "Kiểm tra, phân tích và cải tiến vật liệu dùng trong sản phẩm hoặc quy trình sản xuất.",
+      "subtitle": "Phù hợp người có nền tảng kỹ thuật, thích thí nghiệm và giải quyết vấn đề sản xuất.",
+      "role": "Thực hiện thí nghiệm, kiểm tra tính chất vật liệu, hỗ trợ lựa chọn vật liệu và xử lý các vấn đề liên quan đến chất lượng hoặc hiệu suất vật liệu.",
+      "responsibilities": [
+        "Đảm bảo vật liệu đáp ứng yêu cầu kỹ thuật và tiêu chuẩn chất lượng.",
+        "Hỗ trợ sản xuất xử lý lỗi liên quan đến vật liệu.",
+        "Ghi nhận dữ liệu thí nghiệm đầy đủ, chính xác và có khả năng truy xuất."
+      ],
+      "tasks": [
+        "Chuẩn bị mẫu và thực hiện phép thử cơ lý, hóa lý hoặc nhiệt.",
+        "Đọc bản vẽ, yêu cầu kỹ thuật và tiêu chuẩn kiểm tra vật liệu.",
+        "Phân tích kết quả thí nghiệm và lập báo cáo.",
+        "Phối hợp với QAQC, sản xuất và nhà cung cấp vật liệu."
+      ],
+      "skills": [
+        "Hóa học vật liệu",
+        "Đọc tiêu chuẩn kỹ thuật",
+        "Kỹ năng phòng thí nghiệm",
+        "Phân tích dữ liệu"
+      ],
+      "degree": [
+        "Đại học ngành khoa học vật liệu, kỹ thuật vật liệu, hóa học, hóa học ứng dụng, công nghệ hóa học, vật lý kỹ thuật hoặc ngành liên quan.",
+        "Có thể cần học bổ sung về an toàn phòng thí nghiệm, tiêu chuẩn vật liệu và thiết bị phân tích nếu chuyển ngành."
+      ],
+      "day": [
+        "Sáng kiểm tra kế hoạch thí nghiệm, mẫu, hóa chất, thiết bị và điều kiện an toàn.",
+        "Trong ngày thực hiện thử nghiệm, ghi nhận dữ liệu, trao đổi với sản xuất hoặc QAQC khi có lỗi vật liệu.",
+        "Cuối ngày xử lý dữ liệu, cập nhật báo cáo và chuẩn bị mẫu hoặc kế hoạch thử nghiệm tiếp theo."
+      ],
+      "next": "Muốn phát triển lên kỹ sư vật liệu cấp cao cần làm chủ phương pháp phân tích, hiểu sản xuất thực tế và biết thiết kế thí nghiệm để giải quyết vấn đề."
+    },
+    {
+      "key": "chuyen-vien-nghien-cuu-vat-lieu",
+      "title": "Chuyên viên nghiên cứu vật liệu",
+      "short": "Nghiên cứu cấu trúc, tính chất và ứng dụng của vật liệu trong sản phẩm mới hoặc công nghệ mới.",
+      "subtitle": "Phù hợp người thích R&D, đọc tài liệu khoa học và làm việc sâu với dữ liệu thí nghiệm.",
+      "role": "Thiết kế thí nghiệm, tổng hợp hoặc biến tính vật liệu, đánh giá đặc tính và đề xuất hướng ứng dụng trong nông nghiệp, thực phẩm, môi trường, năng lượng, y sinh hoặc sản xuất công nghiệp.",
+      "responsibilities": [
+        "Đề xuất hướng nghiên cứu có tính ứng dụng.",
+        "Đảm bảo dữ liệu nghiên cứu có độ tin cậy và có thể lặp lại.",
+        "Kết nối kết quả nghiên cứu với nhu cầu sản phẩm, thị trường hoặc bài toán môi trường."
+      ],
+      "tasks": [
+        "Đọc tài liệu khoa học và tổng hợp xu hướng công nghệ.",
+        "Thiết kế công thức vật liệu, quy trình tổng hợp hoặc xử lý bề mặt.",
+        "Đo đạc, phân tích và so sánh tính chất vật liệu.",
+        "Viết báo cáo kỹ thuật, bài nghiên cứu hoặc hồ sơ thử nghiệm."
+      ],
+      "skills": [
+        "Đọc tài liệu khoa học",
+        "Thiết kế thí nghiệm",
+        "Phân tích cấu trúc vật liệu",
+        "Viết báo cáo nghiên cứu"
+      ],
+      "degree": [
+        "Đại học trở lên ngành khoa học vật liệu, hóa học, vật lý, công nghệ nano, công nghệ sinh học vật liệu hoặc ngành liên quan.",
+        "Thạc sĩ hoặc tiến sĩ là lợi thế lớn nếu làm tại viện nghiên cứu, trường đại học hoặc trung tâm R&D chuyên sâu."
+      ],
+      "day": [
+        "Sáng đọc tài liệu, rà soát kế hoạch thí nghiệm và chuẩn bị mẫu.",
+        "Trong ngày tổng hợp, biến tính, đo đặc tính hoặc phân tích dữ liệu vật liệu.",
+        "Cuối ngày ghi chép kết quả, so sánh với giả thuyết nghiên cứu và cập nhật hướng thử nghiệm tiếp theo."
+      ],
+      "next": "Có thể phát triển thành trưởng nhóm vật liệu nếu biết quản lý đề tài, hướng dẫn nhân sự và kết nối nghiên cứu với ứng dụng thực tế."
+    },
+    {
+      "key": "ky-su-vat-lieu-moi",
+      "title": "Kỹ sư vật liệu mới",
+      "short": "Phát triển vật liệu có tính năng mới như vật liệu sinh học, vật liệu phân hủy sinh học, vật liệu nano, composite hoặc vật liệu điện tử.",
+      "subtitle": "Vai trò có tiềm năng cao trong nông nghiệp công nghệ cao, bao bì xanh, môi trường, năng lượng và bán dẫn.",
+      "role": "Tìm kiếm, thử nghiệm, tối ưu và chuyển giao các vật liệu mới có khả năng cải thiện hiệu suất sản phẩm, giảm phát thải, thay thế vật liệu truyền thống hoặc tạo lợi thế công nghệ.",
+      "responsibilities": [
+        "Đánh giá tính khả thi kỹ thuật và kinh tế của vật liệu mới.",
+        "Thử nghiệm khả năng mở rộng từ phòng thí nghiệm sang sản xuất.",
+        "Theo dõi xu hướng công nghệ và tiêu chuẩn liên quan đến vật liệu mới."
+      ],
+      "tasks": [
+        "Khảo sát vật liệu mới, nhà cung cấp và công nghệ thay thế.",
+        "Thiết kế thử nghiệm so sánh vật liệu mới với vật liệu hiện tại.",
+        "Đánh giá độ bền, độ ổn định, an toàn, khả năng phân hủy hoặc tính tương thích.",
+        "Phối hợp với sản xuất, mua hàng, QAQC và kinh doanh để đưa vật liệu mới vào ứng dụng."
+      ],
+      "skills": [
+        "Tư duy đổi mới vật liệu",
+        "Đánh giá công nghệ",
+        "Phân tích chi phí – hiệu năng",
+        "Hiểu tiêu chuẩn môi trường và an toàn sản phẩm"
+      ],
+      "degree": [
+        "Đại học hoặc sau đại học ngành khoa học vật liệu, kỹ thuật vật liệu, hóa học ứng dụng, công nghệ polymer, công nghệ nano, kỹ thuật bán dẫn hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm R&D, sản xuất thử, kiểm định vật liệu hoặc dự án phát triển sản phẩm mới."
+      ],
+      "day": [
+        "Sáng rà soát mục tiêu thử nghiệm, tài liệu kỹ thuật và yêu cầu sản phẩm.",
+        "Trong ngày thử mẫu, đo đặc tính, làm việc với nhà cung cấp hoặc nhóm sản xuất thử.",
+        "Cuối ngày tổng hợp dữ liệu, đánh giá rủi ro và đề xuất bước thử nghiệm tiếp theo."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm vật liệu, trưởng phòng nghiên cứu vật liệu hoặc chuyển ngang sang kỹ thuật bán dẫn, hóa học ứng dụng."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Hóa học và vật lý vật liệu",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế thí nghiệm",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu thí nghiệm",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Kỹ thuật đặc trưng vật liệu",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Đọc tài liệu khoa học và tiêu chuẩn kỹ thuật",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Thiết bị và phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Origin",
+          "url": ""
+        },
+        {
+          "text": "Python cho xử lý dữ liệu",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm thống kê thí nghiệm",
+          "url": ""
+        },
+        {
+          "text": "Máy kéo nén vật liệu",
+          "url": ""
+        },
+        {
+          "text": "Kính hiển vi quang học và kính hiển vi điện tử",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Phương pháp và chứng chỉ",
+      "items": [
+        {
+          "text": "Thiết kế thí nghiệm",
+          "url": ""
+        },
+        {
+          "text": "An toàn phòng thí nghiệm",
+          "url": ""
+        },
+        {
+          "text": "ISO 9001",
+          "url": ""
+        },
+        {
+          "text": "ISO/IEC 17025",
+          "url": ""
+        },
+        {
+          "text": "Quản lý R&D",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh khoa học – kỹ thuật",
+          "url": ""
+        },
+        {
+          "text": "BIM hoặc phần mềm mô phỏng vật liệu nếu làm vật liệu xây dựng",
+          "url": ""
+        },
+        {
+          "text": "Hiểu sở hữu trí tuệ và thương mại hóa công nghệ",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tổng hợp tài liệu khoa học",
+      "Cao",
+      "AI có thể hỗ trợ tìm xu hướng, tóm tắt bài báo, so sánh công nghệ và gợi ý giả thuyết nghiên cứu, nhưng người nghiên cứu vẫn phải kiểm chứng nguồn và tính khả thi."
+    ],
+    [
+      "Xử lý dữ liệu thí nghiệm",
+      "Trung bình – cao",
+      "AI và phần mềm phân tích dữ liệu có thể hỗ trợ phát hiện mẫu hình, tối ưu công thức và dự báo tính chất vật liệu nếu dữ liệu đủ tốt."
+    ],
+    [
+      "Thao tác thí nghiệm và kiểm định mẫu",
+      "Thấp – trung bình",
+      "Một số thao tác có thể tự động hóa bằng thiết bị, nhưng chuẩn bị mẫu, xử lý sai lệch và đánh giá bối cảnh vẫn cần con người."
+    ],
+    [
+      "Định hướng vật liệu mới và thương mại hóa",
+      "Thấp",
+      "AI hỗ trợ phân tích, nhưng quyết định chọn hướng công nghệ, đánh giá rủi ro và đưa vào sản xuất vẫn cần chuyên gia giàu kinh nghiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để tìm tài liệu, phân tích dữ liệu và thiết kế thí nghiệm nhanh hơn nhưng luôn kiểm chứng bằng chuyên môn.",
+      "Nâng cấp kỹ năng xử lý dữ liệu, thống kê thí nghiệm và trực quan hóa kết quả.",
+      "Hiểu sản xuất thực tế, tiêu chuẩn chất lượng, chi phí và yêu cầu môi trường để không chỉ làm nghiên cứu trong phòng thí nghiệm.",
+      "Phát triển năng lực liên ngành giữa vật liệu, hóa học ứng dụng, sinh học, nông nghiệp, thực phẩm, môi trường, năng lượng và bán dẫn.",
+      "Rèn tiếng Anh khoa học – kỹ thuật để đọc tài liệu mới, viết báo cáo và làm việc với đối tác quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "Vật liệu xanh và vật liệu phân hủy sinh học tăng nhu cầu",
+      "Áp lực giảm nhựa khó phân hủy, tối ưu bao bì thực phẩm, xử lý chất thải và phát triển nông nghiệp bền vững sẽ làm tăng nhu cầu với vật liệu sinh học, màng phủ, bao bì thông minh và vật liệu môi trường."
+    ],
+    [
+      "Bán dẫn và điện tử kéo theo nhu cầu vật liệu kỹ thuật cao",
+      "Sự phát triển của chuỗi cung ứng bán dẫn, điện tử, pin, cảm biến và thiết bị công nghệ tại Việt Nam tạo cơ hội cho người có nền tảng vật liệu, hóa học và phân tích bề mặt."
+    ],
+    [
+      "R&D doanh nghiệp sẽ thực dụng hơn",
+      "Doanh nghiệp ngày càng cần nghiên cứu vật liệu gắn với chi phí, chất lượng, khả năng mở rộng sản xuất và tiêu chuẩn môi trường, không chỉ dừng ở kết quả thí nghiệm."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Hóa học ứng dụng",
+      "url": "/nghe-nghiep/hoa-hoc-ung-dung",
+      "desc": "Gần với khoa học vật liệu, phù hợp người mạnh về công thức, phản ứng, hóa chất, polymer, phụ gia, xử lý bề mặt và ứng dụng trong sản xuất."
+    },
+    {
+      "title": "Kỹ thuật bán dẫn",
+      "url": "/nghe-nghiep/ky-thuat-ban-dan",
+      "desc": "Phù hợp người muốn chuyển sang vật liệu điện tử, wafer, màng mỏng, đóng gói chip, kiểm định linh kiện và sản xuất công nghệ cao."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Nhu cầu đến từ doanh nghiệp sản xuất, bao bì, thực phẩm, hóa chất, nhựa, vật liệu xanh, phòng thí nghiệm, trường đại học và trung tâm R&D."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung viện nghiên cứu, trường đại học, doanh nghiệp công nghệ, trung tâm R&D, vật liệu mới, môi trường và liên kết với các cụm công nghiệp phía Bắc."
+    ],
+    [
+      "Bắc Ninh",
+      "Cao",
+      "Sau sắp xếp đơn vị hành chính, khu vực Bắc Ninh tiếp tục là trung tâm công nghiệp điện tử, sản xuất linh kiện và chuỗi cung ứng cần kỹ sư vật liệu, QAQC và R&D."
+    ],
+    [
+      "Thái Nguyên",
+      "Cao",
+      "Có lợi thế về điện tử, sản xuất công nghiệp và chuỗi cung ứng công nghệ cao; phù hợp với vật liệu điện tử, kiểm định linh kiện và vật liệu phục vụ bán dẫn."
+    ],
+    [
+      "Đồng Nai",
+      "Cao",
+      "Nhiều khu công nghiệp, sản xuất nhựa, hóa chất, bao bì, vật liệu xây dựng, thực phẩm và hàng tiêu dùng cần nhân sự vật liệu và kiểm soát chất lượng."
+    ],
+    [
+      "Hải Phòng",
+      "Cao",
+      "Mạnh về công nghiệp, cảng biển, logistics, điện tử, ô tô, vật liệu kỹ thuật và doanh nghiệp FDI."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có tiềm năng ở công nghệ cao, nghiên cứu ứng dụng, môi trường, vật liệu xây dựng, thực phẩm và liên kết đào tạo – doanh nghiệp miền Trung."
+    ],
+    [
+      "Lâm Đồng",
+      "Trung bình – cao",
+      "Phù hợp với hướng vật liệu phục vụ nông nghiệp công nghệ cao, màng phủ, bao bì nông sản, vật liệu nhà kính, bảo quản sau thu hoạch và môi trường."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ kết quả thí nghiệm không ổn định, dữ liệu khó lặp lại, deadline phát triển sản phẩm và yêu cầu kiểm soát chất lượng.",
+        "Làm R&D có thể mất nhiều thời gian trước khi thấy kết quả rõ ràng, nhất là với vật liệu mới hoặc vật liệu cần thử nghiệm độ bền dài hạn.",
+        "Trong doanh nghiệp sản xuất, áp lực tăng khi lỗi vật liệu gây ảnh hưởng đến dây chuyền, khách hàng hoặc chi phí."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Môi trường viện nghiên cứu hoặc phòng thí nghiệm ổn định thường cân bằng hơn sản xuất.",
+        "Doanh nghiệp R&D, nhà máy hoặc dự án vật liệu mới có thể phải làm thêm khi chạy thử, xử lý lỗi hoặc chuẩn bị hồ sơ khách hàng.",
+        "Cấp quản lý R&D có quyền chủ động cao hơn nhưng chịu áp lực về ngân sách, tiến độ và kết quả thương mại hóa."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Có thể tiếp xúc với hóa chất, bụi, nhiệt, dung môi hoặc thiết bị phân tích nên cần tuân thủ an toàn phòng thí nghiệm nghiêm ngặt.",
+        "Công việc phân tích dữ liệu và viết báo cáo kéo dài dễ gây mỏi mắt, căng thẳng và ít vận động.",
+        "Người làm tốt cần duy trì thói quen bảo hộ, ghi nhãn, lưu mẫu, xử lý chất thải và nghỉ ngơi hợp lý."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Không phải nghiên cứu vật liệu nào cũng trở thành sản phẩm; nhiều hướng phải dừng vì chi phí, độ ổn định hoặc khó mở rộng sản xuất.",
+        "Người chỉ giỏi lý thuyết nhưng không hiểu sản xuất thực tế thường khó tạo giá trị trong doanh nghiệp.",
+        "Cơ hội thu nhập cao thường đến khi kết hợp được chuyên môn vật liệu với dữ liệu, sản xuất, chất lượng, tiêu chuẩn, khách hàng và thương mại hóa."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học lý thuyết vật liệu nhưng thiếu kỹ năng thí nghiệm và xử lý dữ liệu thực tế.",
+    "Không ghi chép điều kiện thí nghiệm, mẫu, lô vật liệu và sai lệch nên kết quả khó truy xuất.",
+    "Không cập nhật công nghệ vật liệu mới, tiêu chuẩn môi trường và xu hướng sản xuất xanh.",
+    "Không học tiếng Anh khoa học – kỹ thuật nên khó đọc tài liệu mới và làm việc với chuyên gia quốc tế.",
+    "Nghĩ R&D chỉ là nghiên cứu mà không quan tâm chi phí, khả năng sản xuất, chất lượng và nhu cầu thị trường."
+  ],
+  "faq": [
+    [
+      "Khoa học vật liệu có dễ xin việc không?",
+      "Có cơ hội tốt nếu người học biết gắn chuyên môn với sản xuất, R&D, QAQC, hóa học ứng dụng, bao bì, polymer, vật liệu xanh, điện tử hoặc bán dẫn. Tuy nhiên, vị trí nghiên cứu chuyên sâu thường yêu cầu nền tảng học thuật và kỹ năng thí nghiệm tốt."
+    ],
+    [
+      "Nghề khoa học vật liệu có cần học cao học không?",
+      "Không bắt buộc cho mọi vị trí. Kỹ sư vật liệu trong nhà máy hoặc QAQC có thể bắt đầu từ bậc đại học. Nhưng nếu muốn làm nghiên cứu chuyên sâu, vật liệu mới, công bố khoa học hoặc quản lý R&D công nghệ cao, thạc sĩ hoặc tiến sĩ là lợi thế lớn."
+    ],
+    [
+      "Khoa học vật liệu liên quan gì đến nông nghiệp, thực phẩm và môi trường?",
+      "Nghề này liên quan đến bao bì thực phẩm, màng bảo quản nông sản, vật liệu phân hủy sinh học, vật liệu nhà kính, vật liệu xử lý nước, hấp phụ ô nhiễm, phân bón giải phóng chậm, cảm biến môi trường và vật liệu giảm phát thải."
+    ],
+    [
+      "AI có làm nghề khoa học vật liệu mất việc không?",
+      "AI sẽ hỗ trợ mạnh trong tìm tài liệu, phân tích dữ liệu và dự báo tính chất vật liệu. Nhưng việc thiết kế thí nghiệm, kiểm chứng kết quả, xử lý mẫu, đánh giá khả năng sản xuất và ra quyết định công nghệ vẫn cần chuyên gia."
+    ],
+    [
+      "Người học hóa học có chuyển sang khoa học vật liệu được không?",
+      "Có. Hóa học là nền tảng rất tốt, đặc biệt với polymer, vật liệu sinh học, màng phủ, phụ gia, vật liệu môi trường và vật liệu phân hủy sinh học. Cần học thêm cấu trúc vật liệu, phương pháp đặc trưng, cơ tính, nhiệt tính và ứng dụng sản xuất."
+    ],
+    [
+      "Khoa học vật liệu có thể chuyển sang bán dẫn không?",
+      "Có thể, nhất là các hướng vật liệu điện tử, màng mỏng, wafer, đóng gói chip, vật liệu cách điện, vật liệu dẫn điện, kiểm định bề mặt và phân tích lỗi. Cần bổ sung kiến thức bán dẫn, vi điện tử, phòng sạch và quy trình sản xuất linh kiện."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về khoa học và kỹ thuật vật liệu, kỹ thuật hóa học, vật liệu kim loại, polymer, composite và liên kết công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng kỹ thuật tốt, phù hợp với khoa học vật liệu, công nghệ hóa học, vật liệu polymer, vật liệu xây dựng và R&D doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Khoa học Tự nhiên – Đại học Quốc gia TP.HCM",
+      "strength": "Phù hợp người muốn theo hướng khoa học vật liệu, hóa học, vật lý, vật liệu nano, nghiên cứu cơ bản và ứng dụng.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Khoa học Tự nhiên – Đại học Quốc gia Hà Nội",
+      "strength": "Có nền tảng mạnh về hóa học, vật lý, khoa học vật liệu, công nghệ nano và nghiên cứu liên ngành.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Phenikaa",
+      "strength": "Có định hướng nghiên cứu, công nghệ vật liệu, vật liệu tiên tiến và liên kết giữa đào tạo, phòng thí nghiệm và doanh nghiệp.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Khoa học vật liệu là nghề có tiềm năng dài hạn nhờ nhu cầu vật liệu xanh, vật liệu thông minh, vật liệu phục vụ nông nghiệp – thực phẩm – môi trường, điện tử, năng lượng và bán dẫn. Đây không phải nghề dành cho người muốn kết quả nhanh, nhưng rất phù hợp với người có tư duy khoa học, kiên nhẫn, thích thí nghiệm và muốn tạo ra công nghệ có giá trị ứng dụng. Để đi xa, người làm nghề cần kết hợp chuyên môn vật liệu với dữ liệu, sản xuất, tiêu chuẩn chất lượng, an toàn, môi trường, sở hữu trí tuệ và năng lực thương mại hóa."
+}

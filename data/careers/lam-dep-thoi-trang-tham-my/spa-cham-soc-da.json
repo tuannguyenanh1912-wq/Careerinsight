@@ -1,0 +1,676 @@
+{
+  "context": {
+    "field": "Làm đẹp – Thời trang – Thẩm mỹ",
+    "fieldUrl": "/linh-vuc/lam-dep-thoi-trang-tham-my",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Spa (Chăm sóc da)",
+  "lead": "Nghề spa chăm sóc da phù hợp với người khéo tay, sạch sẽ, kiên nhẫn, thích làm đẹp và có khả năng giao tiếp nhẹ nhàng với khách hàng. Đây là nghề có nhu cầu ổn định tại đô thị, khu du lịch, trung tâm thương mại, thẩm mỹ viện, spa độc lập và chuỗi làm đẹp. Tuy nhiên, để đi xa người làm spa không nên chỉ dừng ở thao tác cơ bản mà cần hiểu da, mỹ phẩm, quy trình vệ sinh, tư vấn khách hàng, bán liệu trình đúng đạo đức và quản lý vận hành dịch vụ.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Khéo tay",
+        "ci-good"
+      ],
+      [
+        "Thích chăm sóc khách hàng",
+        "ci-good"
+      ],
+      [
+        "Sạch sẽ, tỉ mỉ",
+        "ci-good"
+      ],
+      [
+        "Phải đứng/ngồi lâu",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại tiếp xúc cơ thể khách",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình"
+      ],
+      [
+        "Sự tỉ mỉ",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Tư duy bán hàng",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Có đôi tay khéo, thao tác nhẹ, đều lực và tạo cảm giác an toàn cho khách hàng.",
+      "Hiểu kiến thức da cơ bản, nhận biết tình trạng da thường gặp và biết giới hạn chuyên môn.",
+      "Giữ vệ sinh dụng cụ, không gian, khăn, giường và quy trình chăm sóc ở mức cao.",
+      "Biết tư vấn trung thực, không hứa hẹn quá mức và không lạm dụng liệu trình."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Spa (Chăm sóc da)"
+    ],
+    [
+      "Tên quốc tế",
+      "Spa Therapist / Skin Care Specialist"
+    ],
+    [
+      "Lĩnh vực",
+      "Làm đẹp – thời trang – thẩm mỹ"
+    ],
+    [
+      "Nhóm tính chất",
+      "Dịch vụ, chăm sóc khách hàng, kỹ thuật làm đẹp"
+    ],
+    [
+      "Thời gian ổn định",
+      "1–3 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "20–38"
+    ],
+    [
+      "Môi trường",
+      "Spa, thẩm mỹ viện, phòng chăm sóc da, chuỗi làm đẹp, khu nghỉ dưỡng"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Khách hàng thân thiết, chủ spa, bác sĩ da liễu, chuyên viên tư vấn, nhà cung cấp mỹ phẩm, đơn vị đào tạo nghề, chuyên viên trang điểm, chuyên viên phun xăm"
+    ]
+  ],
+  "path": [
+    {
+      "key": "ky-thuat-vien-spa",
+      "title": "Kỹ thuật viên spa",
+      "income": "7–12 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề spa, thường thực hiện các bước chăm sóc da cơ bản, làm sạch, massage mặt, đắp mặt nạ, hỗ trợ trị liệu và chuẩn bị phòng dịch vụ.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên học vệ sinh, thao tác tay, quy trình chăm sóc da và giao tiếp với khách thay vì chỉ học thuộc các bước liệu trình.",
+      "tasks": [
+        "Chuẩn bị phòng, giường, khăn, dụng cụ và mỹ phẩm trước khi làm dịch vụ",
+        "Làm sạch da, tẩy tế bào chết, xông hơi, hút mụn hoặc hỗ trợ lấy nhân mụn theo quy trình cho phép",
+        "Massage mặt, đắp mặt nạ, chăm sóc da cơ bản",
+        "Ghi nhận tình trạng da và phản hồi của khách sau dịch vụ"
+      ],
+      "skills": [
+        "Vệ sinh dụng cụ và phòng dịch vụ",
+        "Thao tác tay cơ bản",
+        "Hiểu loại da và tình trạng da thường gặp",
+        "Giao tiếp lịch sự với khách hàng"
+      ],
+      "next": [
+        "Nắm chắc quy trình chăm sóc da cơ bản",
+        "Rèn thao tác tay đều lực, nhẹ và đúng kỹ thuật",
+        "Biết nhận diện dấu hiệu kích ứng, da nhạy cảm và trường hợp cần chuyển chuyên môn cao hơn",
+        "Học cách ghi hồ sơ khách hàng và tư vấn chăm sóc sau dịch vụ"
+      ],
+      "fdi": {
+        "salary": "9–16 triệu/tháng",
+        "english": "Tiếng Anh giao tiếp cơ bản là lợi thế nếu làm ở khách sạn, khu nghỉ dưỡng hoặc spa phục vụ khách quốc tế.",
+        "skills": "Quy trình dịch vụ chuẩn, vệ sinh nghiêm ngặt, chăm sóc khách hàng tốt, hiểu sản phẩm và liệu trình.",
+        "discipline": "Yêu cầu đúng giờ, tác phong chuyên nghiệp, đồng phục sạch sẽ, tuân thủ quy trình và bảo mật thông tin khách hàng."
+      }
+    },
+    {
+      "key": "ky-thuat-vien-spa-cap-cao",
+      "title": "Kỹ thuật viên spa cấp cao",
+      "income": "12–20 triệu/tháng",
+      "desc": "Vị trí có tay nghề vững, có thể xử lý nhiều loại da, thực hiện các liệu trình chuyên sâu hơn, hướng dẫn kỹ thuật viên mới và hỗ trợ tư vấn dịch vụ.",
+      "insight": "Đây là bước chuyển từ làm đúng quy trình sang hiểu vì sao phải làm như vậy. Kỹ thuật viên cấp cao cần biết đánh giá da, cá nhân hóa liệu trình và xử lý tình huống khi khách không hài lòng.",
+      "tasks": [
+        "Thực hiện chăm sóc da chuyên sâu theo phác đồ của spa",
+        "Hỗ trợ xử lý da dầu, da mụn, da nhạy cảm, da khô hoặc da sau liệu trình",
+        "Hướng dẫn kỹ thuật viên mới về thao tác và quy trình",
+        "Tư vấn chăm sóc tại nhà và giới thiệu liệu trình phù hợp"
+      ],
+      "skills": [
+        "Đánh giá tình trạng da",
+        "Chăm sóc da chuyên sâu",
+        "Tư vấn liệu trình",
+        "Hướng dẫn kỹ thuật viên mới"
+      ],
+      "next": [
+        "Hiểu sâu hơn về mỹ phẩm, hoạt chất chăm sóc da và phản ứng thường gặp",
+        "Biết thiết kế liệu trình phù hợp với mục tiêu của khách",
+        "Rèn kỹ năng bán hàng có đạo đức, không ép khách và không hứa quá mức",
+        "Phát triển khả năng xử lý phàn nàn và giữ khách quay lại"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Cần giao tiếp cơ bản với khách nước ngoài, giải thích dịch vụ, thời lượng, lưu ý và chăm sóc sau liệu trình.",
+        "skills": "Chăm sóc da chuyên sâu, hiểu mỹ phẩm, quy trình dịch vụ, bán liệu trình, ghi hồ sơ khách hàng.",
+        "discipline": "Chuẩn dịch vụ cao, đánh giá hiệu quả qua phản hồi khách hàng, doanh thu dịch vụ và tỷ lệ khách quay lại."
+      }
+    },
+    {
+      "key": "truong-nhom-spa",
+      "title": "Trưởng nhóm spa",
+      "income": "18–30 triệu/tháng",
+      "desc": "Quản lý một nhóm kỹ thuật viên, phân ca, kiểm tra chất lượng dịch vụ, hỗ trợ xử lý khách hàng và đảm bảo quy trình vận hành trong ngày.",
+      "insight": "Trưởng nhóm spa cần chuyển từ làm dịch vụ tốt sang quản lý chất lượng dịch vụ của người khác. Đây là giai đoạn rèn năng lực đào tạo, giám sát, xử lý phàn nàn và phối hợp với tư vấn bán hàng.",
+      "tasks": [
+        "Phân công kỹ thuật viên theo lịch khách và loại dịch vụ",
+        "Kiểm tra vệ sinh, dụng cụ, mỹ phẩm và phòng dịch vụ",
+        "Giám sát chất lượng thao tác và thái độ phục vụ",
+        "Hỗ trợ xử lý khách khó, khách phàn nàn hoặc tình huống phát sinh"
+      ],
+      "skills": [
+        "Quản lý ca làm",
+        "Kiểm soát chất lượng dịch vụ",
+        "Đào tạo nội bộ",
+        "Xử lý phàn nàn khách hàng"
+      ],
+      "next": [
+        "Biết xây dựng tiêu chuẩn thao tác và checklist dịch vụ",
+        "Rèn kỹ năng đào tạo, kèm cặp và đánh giá tay nghề nhân viên",
+        "Hiểu chỉ số vận hành như tỷ lệ khách quay lại, doanh thu liệu trình, công suất phòng dịch vụ",
+        "Phát triển tư duy quản lý chi phí vật tư, mỹ phẩm và nhân sự"
+      ],
+      "fdi": {
+        "salary": "25–40 triệu/tháng",
+        "english": "Tiếng Anh khá là lợi thế khi làm trong chuỗi spa, khách sạn, khu nghỉ dưỡng hoặc môi trường có khách quốc tế.",
+        "skills": "Quản lý nhóm, tiêu chuẩn dịch vụ, đào tạo kỹ thuật viên, kiểm soát chất lượng, chăm sóc khách hàng.",
+        "discipline": "Yêu cầu cao về hình ảnh thương hiệu, quy trình, phản hồi khách hàng, vệ sinh và năng suất vận hành."
+      }
+    },
+    {
+      "key": "quan-ly-spa",
+      "title": "Quản lý spa",
+      "income": "25–50 triệu/tháng",
+      "desc": "Vị trí quản lý cơ sở hoặc chi nhánh spa, chịu trách nhiệm về nhân sự, doanh thu, chất lượng dịch vụ, trải nghiệm khách hàng, lịch hẹn, vật tư và vận hành hằng ngày.",
+      "insight": "Quản lý spa không chỉ biết kỹ thuật mà còn phải hiểu kinh doanh dịch vụ. Người làm tốt cần cân bằng chất lượng, doanh thu, đạo đức tư vấn, chi phí và sự gắn bó của nhân viên.",
+      "tasks": [
+        "Quản lý đội ngũ kỹ thuật viên, tư vấn viên và lễ tân",
+        "Theo dõi doanh thu, lịch hẹn, công suất phòng và tỷ lệ khách quay lại",
+        "Kiểm soát tồn kho mỹ phẩm, vật tư và thiết bị",
+        "Xử lý khiếu nại, đào tạo nhân viên và cải thiện trải nghiệm khách hàng"
+      ],
+      "skills": [
+        "Quản lý vận hành spa",
+        "Quản lý nhân sự dịch vụ",
+        "Chăm sóc khách hàng",
+        "Theo dõi doanh thu và chi phí"
+      ],
+      "next": [
+        "Nắm vững mô hình kinh doanh spa và chuỗi dịch vụ",
+        "Biết xây dựng quy trình vận hành, bán hàng và chăm sóc khách sau dịch vụ",
+        "Có năng lực quản trị nhân sự, đào tạo và giữ chân kỹ thuật viên giỏi",
+        "Phát triển tư duy mở chi nhánh, chuẩn hóa dịch vụ và kiểm soát lợi nhuận"
+      ],
+      "fdi": {
+        "salary": "40–70 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt nếu quản lý spa trong khách sạn, khu nghỉ dưỡng, chuỗi quốc tế hoặc thương hiệu cao cấp.",
+        "skills": "Quản lý vận hành, quản lý doanh thu, tiêu chuẩn dịch vụ, đào tạo đội ngũ, chăm sóc khách hàng cao cấp.",
+        "discipline": "Áp lực cao về doanh thu, đánh giá khách hàng, tiêu chuẩn thương hiệu, kiểm soát chi phí và tuân thủ quy trình."
+      }
+    },
+    {
+      "key": "giam-doc-van-hanh-spa",
+      "title": "Giám đốc vận hành spa",
+      "income": "50–120+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong hệ thống spa hoặc chuỗi làm đẹp, chịu trách nhiệm về chiến lược vận hành, doanh thu, chất lượng dịch vụ, nhân sự, đào tạo, mở rộng chi nhánh và hiệu quả kinh doanh.",
+      "insight": "Ở cấp giám đốc vận hành spa, kỹ thuật chăm sóc da là nền tảng nhưng trọng tâm là quản trị hệ thống. Thành công phụ thuộc vào năng lực xây quy trình, kiểm soát chất lượng, phát triển đội ngũ, tối ưu doanh thu và giữ uy tín thương hiệu.",
+      "tasks": [
+        "Xây dựng tiêu chuẩn vận hành cho nhiều chi nhánh hoặc toàn hệ thống",
+        "Quản lý doanh thu, chi phí, lợi nhuận và trải nghiệm khách hàng",
+        "Phát triển chương trình đào tạo kỹ thuật viên, tư vấn viên và quản lý cơ sở",
+        "Làm việc với nhà cung cấp mỹ phẩm, thiết bị, marketing, nhân sự và ban lãnh đạo"
+      ],
+      "skills": [
+        "Quản trị vận hành chuỗi spa",
+        "Chiến lược dịch vụ làm đẹp",
+        "Quản lý doanh thu và lợi nhuận",
+        "Lãnh đạo cấp cao"
+      ],
+      "next": [
+        "Mở thương hiệu spa riêng hoặc chuỗi spa",
+        "Trở thành giám đốc khối dịch vụ làm đẹp",
+        "Tư vấn vận hành spa cho chủ đầu tư",
+        "Phát triển học viện đào tạo spa hoặc thương hiệu mỹ phẩm/dịch vụ riêng"
+      ],
+      "fdi": {
+        "salary": "80–180+ triệu/tháng tùy quy mô hệ thống",
+        "english": "Cần tiếng Anh chuyên nghiệp nếu làm với thương hiệu quốc tế, đối tác nước ngoài, khách sạn, khu nghỉ dưỡng hoặc nhà cung cấp thiết bị cao cấp.",
+        "skills": "Quản trị hệ thống, chuẩn hóa dịch vụ, đào tạo, quản lý doanh thu, kiểm soát chất lượng, phát triển chi nhánh.",
+        "discipline": "Áp lực rất cao về kết quả kinh doanh, hình ảnh thương hiệu, kiểm soát rủi ro dịch vụ và sự ổn định của đội ngũ."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-thuat-vien-spa",
+      "title": "Kỹ thuật viên spa",
+      "short": "Thực hiện các bước chăm sóc da, massage mặt, hỗ trợ liệu trình và chuẩn bị phòng dịch vụ.",
+      "subtitle": "Vị trí phổ biến nhất cho người mới vào nghề spa.",
+      "role": "Trực tiếp phục vụ khách hàng theo quy trình chăm sóc da của cơ sở spa.",
+      "responsibilities": [
+        "Đảm bảo dịch vụ được thực hiện đúng quy trình, sạch sẽ và an toàn.",
+        "Giữ thái độ nhẹ nhàng, lịch sự và tôn trọng sự riêng tư của khách.",
+        "Báo cáo tình trạng da bất thường hoặc phản ứng không mong muốn cho cấp trên."
+      ],
+      "tasks": [
+        "Chuẩn bị phòng dịch vụ, khăn, dụng cụ, mỹ phẩm.",
+        "Làm sạch da, massage, đắp mặt nạ và chăm sóc da cơ bản.",
+        "Hỗ trợ các bước trị liệu theo hướng dẫn của kỹ thuật viên cấp cao.",
+        "Dọn dẹp, khử khuẩn và sắp xếp lại phòng sau dịch vụ."
+      ],
+      "skills": [
+        "Thao tác tay",
+        "Vệ sinh và khử khuẩn",
+        "Chăm sóc da cơ bản",
+        "Giao tiếp với khách hàng"
+      ],
+      "degree": [
+        "Có thể bắt đầu bằng chứng chỉ hoặc chứng nhận đào tạo nghề chăm sóc da/spa từ cơ sở đào tạo hợp pháp.",
+        "Không nhất thiết phải học đại học, nhưng cần được đào tạo bài bản và không tự ý thực hiện kỹ thuật vượt phạm vi cho phép."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch khách, phòng dịch vụ, mỹ phẩm và dụng cụ.",
+        "Trong ngày thực hiện liệu trình, hỗ trợ khách và cập nhật phản hồi.",
+        "Cuối ca dọn phòng, vệ sinh dụng cụ, bàn giao tình trạng khách hoặc vật tư thiếu."
+      ],
+      "next": "Muốn lên kỹ thuật viên spa cấp cao cần vững thao tác, hiểu da, biết tư vấn chăm sóc tại nhà và xử lý tình huống dịch vụ."
+    },
+    {
+      "key": "chuyen-vien-cham-soc-da",
+      "title": "Chuyên viên chăm sóc da",
+      "short": "Đánh giá tình trạng da, tư vấn liệu trình chăm sóc và theo dõi hiệu quả cải thiện của khách.",
+      "subtitle": "Phù hợp người muốn phát triển sâu về da, mỹ phẩm và tư vấn khách hàng.",
+      "role": "Tư vấn và thực hiện chăm sóc da dựa trên tình trạng da, mục tiêu của khách và quy trình chuyên môn của spa.",
+      "responsibilities": [
+        "Nhận diện loại da, vấn đề da thường gặp và mức độ phù hợp của liệu trình.",
+        "Tư vấn chăm sóc tại nhà, lịch liệu trình và lưu ý sau dịch vụ.",
+        "Không chẩn đoán hoặc điều trị bệnh lý da vượt quá chuyên môn spa."
+      ],
+      "tasks": [
+        "Soi da hoặc quan sát da theo quy trình của cơ sở.",
+        "Tư vấn liệu trình chăm sóc da phù hợp.",
+        "Thực hiện chăm sóc da chuyên sâu theo phác đồ.",
+        "Theo dõi hồ sơ khách và điều chỉnh khuyến nghị khi cần."
+      ],
+      "skills": [
+        "Kiến thức về da",
+        "Kiến thức mỹ phẩm",
+        "Tư vấn liệu trình",
+        "Theo dõi hồ sơ khách hàng"
+      ],
+      "degree": [
+        "Chứng chỉ/chứng nhận đào tạo chăm sóc da, spa hoặc thẩm mỹ là nền tảng quan trọng.",
+        "Nên học thêm kiến thức da liễu cơ bản, mỹ phẩm học ứng dụng, vệ sinh và an toàn dịch vụ."
+      ],
+      "day": [
+        "Sáng rà soát lịch khách cũ, tình trạng da và liệu trình đã sử dụng.",
+        "Trong ngày tư vấn, thực hiện chăm sóc và ghi nhận phản hồi.",
+        "Cuối ngày cập nhật hồ sơ khách, sản phẩm đã dùng và đề xuất chăm sóc tiếp theo."
+      ],
+      "next": "Có thể phát triển lên kỹ thuật viên cấp cao, trưởng nhóm spa hoặc chuyên viên đào tạo nội bộ."
+    },
+    {
+      "key": "chuyen-vien-tri-lieu",
+      "title": "Chuyên viên trị liệu",
+      "short": "Thực hiện các liệu trình chăm sóc chuyên sâu, phục hồi da, thư giãn cơ mặt/cơ thể và hỗ trợ cải thiện trải nghiệm khách hàng.",
+      "subtitle": "Cần tay nghề tốt, hiểu giới hạn chuyên môn và tuân thủ an toàn cao.",
+      "role": "Thực hiện các liệu trình trị liệu trong phạm vi spa, ưu tiên an toàn, vệ sinh, trải nghiệm và hiệu quả cảm nhận của khách.",
+      "responsibilities": [
+        "Thực hiện liệu trình đúng hướng dẫn, đúng lực, đúng thời lượng.",
+        "Theo dõi phản ứng của khách trong quá trình làm dịch vụ.",
+        "Từ chối hoặc chuyển tuyến khi khách có dấu hiệu không phù hợp với dịch vụ spa."
+      ],
+      "tasks": [
+        "Chuẩn bị dụng cụ, tinh chất, máy móc hoặc sản phẩm theo liệu trình.",
+        "Thực hiện massage, chăm sóc phục hồi, hỗ trợ da sau mụn hoặc sau tác động nhẹ theo quy trình.",
+        "Hướng dẫn khách chăm sóc sau liệu trình.",
+        "Báo cáo phản ứng bất thường, kích ứng hoặc phàn nàn."
+      ],
+      "skills": [
+        "Thao tác trị liệu",
+        "Quan sát phản ứng của khách",
+        "Hiểu giới hạn chuyên môn",
+        "Vệ sinh và an toàn dịch vụ"
+      ],
+      "degree": [
+        "Cần chứng chỉ/chứng nhận đào tạo phù hợp với loại dịch vụ thực hiện.",
+        "Các kỹ thuật có yếu tố xâm lấn, dùng thuốc, tiêm, laser y khoa hoặc điều trị bệnh lý da phải thuộc phạm vi cơ sở và nhân sự đủ điều kiện theo quy định."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch liệu trình, tình trạng khách và thiết bị cần dùng.",
+        "Trong ngày thực hiện dịch vụ, quan sát phản ứng và điều chỉnh thao tác trong phạm vi cho phép.",
+        "Cuối ca ghi nhận kết quả, phản hồi và hướng dẫn chăm sóc sau liệu trình."
+      ],
+      "next": "Có thể phát triển lên kỹ thuật viên cấp cao, trưởng nhóm spa, chuyên viên đào tạo hoặc chuyển sang mảng chăm sóc da chuyên sâu."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Thao tác tay và massage mặt",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Vệ sinh, khử khuẩn và an toàn dịch vụ",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Kiến thức da và mỹ phẩm cơ bản",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Tư vấn và chăm sóc khách hàng",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Bán liệu trình có đạo đức",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Dụng cụ và thiết bị",
+      "items": [
+        {
+          "text": "Giường spa",
+          "url": ""
+        },
+        {
+          "text": "Đèn soi da",
+          "url": ""
+        },
+        {
+          "text": "Máy xông hơi da mặt",
+          "url": ""
+        },
+        {
+          "text": "Máy hút mụn/hút dầu dùng trong spa",
+          "url": ""
+        },
+        {
+          "text": "Máy chăm sóc da bằng sóng siêu âm",
+          "url": ""
+        },
+        {
+          "text": "Tủ hấp khăn và dụng cụ khử khuẩn",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và đào tạo",
+      "items": [
+        {
+          "text": "Chứng chỉ/chứng nhận nghề chăm sóc da",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ/chứng nhận nghề spa",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo vệ sinh và an toàn dịch vụ làm đẹp",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo chăm sóc khách hàng trong ngành dịch vụ",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Kiến thức mỹ phẩm học ứng dụng",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh giao tiếp dịch vụ",
+          "url": ""
+        },
+        {
+          "text": "Quản lý lịch hẹn và hồ sơ khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng bán hàng tư vấn",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tư vấn chăm sóc da cơ bản",
+      "Trung bình",
+      "AI có thể hỗ trợ gợi ý quy trình chăm sóc tại nhà hoặc giải thích thành phần mỹ phẩm, nhưng vẫn cần chuyên viên kiểm tra thực tế làn da và tránh tư vấn vượt chuyên môn."
+    ],
+    [
+      "Quản lý lịch hẹn và chăm sóc khách sau dịch vụ",
+      "Cao",
+      "Phần mềm và AI có thể tự động nhắc lịch, gửi hướng dẫn chăm sóc, phân nhóm khách hàng và hỗ trợ chăm sóc khách cũ."
+    ],
+    [
+      "Sáng tạo nội dung quảng bá spa",
+      "Cao",
+      "AI có thể hỗ trợ viết bài, tạo kịch bản video, gợi ý nội dung trước–sau dịch vụ, nhưng cơ sở vẫn cần đảm bảo thông tin trung thực."
+    ],
+    [
+      "Thao tác chăm sóc da trực tiếp",
+      "Thấp",
+      "Các bước chạm trực tiếp vào da, massage, quan sát phản ứng và tạo cảm giác an toàn cho khách vẫn phụ thuộc nhiều vào con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng phần mềm quản lý lịch hẹn, hồ sơ khách hàng và chăm sóc khách sau dịch vụ.",
+      "Biết dùng AI để hỗ trợ nội dung tư vấn, nhưng phải kiểm tra lại bằng kiến thức chuyên môn và không chẩn đoán bệnh lý da.",
+      "Nâng cấp từ kỹ thuật thao tác sang tư vấn cá nhân hóa, giữ khách và xây dựng trải nghiệm dịch vụ.",
+      "Hiểu rõ mỹ phẩm, thành phần hoạt chất, chống chỉ định cơ bản và dấu hiệu cần khuyên khách gặp chuyên môn y tế.",
+      "Rèn kỹ năng bán hàng có đạo đức, xây dựng niềm tin thay vì chỉ chạy theo doanh số liệu trình."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu chăm sóc da cá nhân hóa tiếp tục tăng",
+      "Khách hàng ngày càng quan tâm đến chăm sóc da, chống lão hóa, phục hồi da và trải nghiệm dịch vụ an toàn, sạch sẽ."
+    ],
+    [
+      "Spa nhỏ cạnh tranh mạnh hơn",
+      "Thị trường có nhiều cơ sở mở mới nên kỹ thuật viên cần tay nghề, thái độ dịch vụ và khả năng giữ khách để không bị thay thế."
+    ],
+    [
+      "Chuỗi spa và thẩm mỹ viện chuẩn hóa quy trình",
+      "Các cơ sở lớn sẽ ưu tiên nhân sự có chứng chỉ/chứng nhận nghề, biết quy trình, biết chăm sóc khách hàng và có tác phong chuyên nghiệp."
+    ],
+    [
+      "Ranh giới spa và thẩm mỹ y khoa được chú ý hơn",
+      "Người làm spa cần hiểu giới hạn chuyên môn, không thực hiện kỹ thuật xâm lấn hoặc điều trị y khoa nếu không đủ điều kiện."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Trang điểm",
+      "url": "/nghe-nghiep/trang-diem",
+      "desc": "Phù hợp người khéo tay, có gu thẩm mỹ, hiểu gương mặt và muốn chuyển sang dịch vụ làm đẹp theo sự kiện, cô dâu, chụp ảnh hoặc cá nhân."
+    },
+    {
+      "title": "Phun xăm thẩm mỹ",
+      "url": "/nghe-nghiep/phun-xam-tham-my",
+      "desc": "Gần với spa ở nhóm khách làm đẹp, nhưng yêu cầu tay nghề tỉ mỉ, vệ sinh, hiểu màu sắc, dáng mày/môi và quy định an toàn cao hơn."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Thị trường spa lớn, nhiều chuỗi làm đẹp, thẩm mỹ viện, khách hàng trẻ, khách hàng văn phòng và nhu cầu chăm sóc da thường xuyên."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều spa, phòng chăm sóc da, thẩm mỹ viện, trung tâm thương mại và khách hàng có khả năng chi trả cho dịch vụ định kỳ."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Nhu cầu tốt từ dân cư đô thị, du lịch, khách sạn, khu nghỉ dưỡng và khách quốc tế."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Cao",
+      "Mạnh về du lịch, nghỉ dưỡng, khách sạn, dịch vụ chăm sóc sắc đẹp và trải nghiệm thư giãn."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Trung tâm dịch vụ lớn của khu vực Tây Nam Bộ, có nhu cầu spa, chăm sóc da, làm đẹp và đào tạo nghề."
+    ],
+    [
+      "Quảng Ninh",
+      "Trung bình – cao",
+      "Có lợi thế du lịch, nghỉ dưỡng, khách sạn và dịch vụ làm đẹp cho cư dân đô thị lẫn khách du lịch."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ lịch khách dày, yêu cầu dịch vụ nhẹ nhàng, phàn nàn của khách và mục tiêu bán liệu trình.",
+        "Cuối tuần, buổi tối, dịp lễ và mùa cưới/làm đẹp thường đông khách hơn ngày thường.",
+        "Sai sót trong vệ sinh, thao tác hoặc tư vấn có thể ảnh hưởng trực tiếp đến da, niềm tin và uy tín của cơ sở."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nghề spa thường làm theo ca, có thể làm buổi tối hoặc cuối tuần vì khách rảnh ngoài giờ hành chính.",
+        "Cơ sở nhỏ có thể linh hoạt hơn, nhưng thu nhập phụ thuộc nhiều vào lượng khách và hoa hồng.",
+        "Khi lên quản lý spa, thời gian có thể chủ động hơn nhưng trách nhiệm doanh thu, nhân sự và xử lý sự cố tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Đứng, ngồi cúi người và dùng tay nhiều dễ gây đau cổ, vai, lưng, cổ tay và mỏi chân.",
+        "Tiếp xúc mỹ phẩm, tinh dầu hoặc hóa chất làm đẹp có thể gây kích ứng nếu không dùng bảo hộ đúng cách.",
+        "Cần giữ vệ sinh cá nhân, nghỉ tay, tập giãn cơ và bảo vệ da tay khi làm việc lâu dài."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Tay nghề tốt chưa đủ, kỹ thuật viên spa còn cần thái độ dịch vụ và khả năng tạo cảm giác tin cậy.",
+        "Thu nhập có thể tăng nhanh nếu giữ được khách cũ, nhưng dễ bấp bênh nếu chỉ phụ thuộc khách vãng lai.",
+        "Nghề này cần đạo đức nghề nghiệp cao vì khách thường dễ tin lời tư vấn về da và ngoại hình."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học thao tác tay mà không học kiến thức da, mỹ phẩm và vệ sinh an toàn.",
+    "Tư vấn quá mức, hứa hẹn trị khỏi mụn, nám hoặc vấn đề da vượt chuyên môn spa.",
+    "Không ghi hồ sơ khách hàng, sản phẩm đã dùng và phản ứng sau dịch vụ.",
+    "Không khử khuẩn dụng cụ, khăn, giường và phòng dịch vụ đúng quy trình.",
+    "Chạy theo bán liệu trình mà bỏ qua trải nghiệm, niềm tin và nhu cầu thật của khách."
+  ],
+  "faq": [
+    [
+      "Nghề spa chăm sóc da có dễ xin việc không?",
+      "Có. Nhu cầu tuyển kỹ thuật viên spa, chuyên viên chăm sóc da và chuyên viên trị liệu khá ổn định tại đô thị, khu du lịch, thẩm mỹ viện và chuỗi làm đẹp. Tuy nhiên, vị trí tốt thường yêu cầu tay nghề, tác phong chuyên nghiệp, vệ sinh tốt và biết chăm sóc khách hàng."
+    ],
+    [
+      "Học spa có cần bằng đại học không?",
+      "Không bắt buộc phải học đại học. Người mới có thể bắt đầu bằng khóa đào tạo nghề chăm sóc da/spa tại cơ sở đào tạo hợp pháp. Tuy nhiên, cần học bài bản, có chứng chỉ hoặc chứng nhận phù hợp và không thực hiện kỹ thuật vượt phạm vi chuyên môn."
+    ],
+    [
+      "Mất bao lâu để đi làm spa?",
+      "Nhiều khóa nghề cơ bản có thể giúp người học đi làm sau vài tháng, nhưng để tay nghề vững, giữ khách tốt và lên kỹ thuật viên cấp cao thường cần 1–3 năm thực hành nghiêm túc."
+    ],
+    [
+      "Thu nhập nghề spa có cao không?",
+      "Thu nhập khởi điểm thường ở mức trung bình, nhưng có thể tăng nhờ tay nghề, hoa hồng dịch vụ, bán sản phẩm/liệu trình, khách quen và khả năng lên trưởng nhóm hoặc quản lý spa."
+    ],
+    [
+      "AI có thay thế kỹ thuật viên spa không?",
+      "Khó thay thế phần thao tác trực tiếp, cảm nhận lực tay, quan sát phản ứng khách và tạo trải nghiệm thư giãn. Tuy nhiên, AI sẽ hỗ trợ mạnh ở tư vấn cơ bản, nhắc lịch, chăm sóc khách cũ và nội dung marketing."
+    ],
+    [
+      "Làm spa có phải bán hàng không?",
+      "Có, nhưng nên là tư vấn bán hàng có đạo đức. Kỹ thuật viên cần giới thiệu dịch vụ hoặc sản phẩm phù hợp với tình trạng da và khả năng chi trả của khách, không ép mua và không hứa hẹn quá mức."
+    ],
+    [
+      "Nghề spa có phù hợp với người trái ngành không?",
+      "Có. Người trái ngành có thể học lại từ đầu nếu khéo tay, kiên nhẫn, sạch sẽ và thích dịch vụ khách hàng. Cần đặc biệt chú ý vệ sinh, kiến thức da cơ bản và giới hạn chuyên môn."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Các trường cao đẳng, trung cấp có đào tạo chăm sóc sắc đẹp",
+      "strength": "Phù hợp người muốn học nghề chính quy hơn về chăm sóc da, spa, thẩm mỹ và dịch vụ làm đẹp.",
+      "url": ""
+    },
+    {
+      "name": "Trường nghề, trung tâm giáo dục nghề nghiệp được cấp phép",
+      "strength": "Phù hợp người muốn học nhanh để đi làm, cần chọn đơn vị có chương trình thực hành rõ ràng và chứng nhận hợp lệ.",
+      "url": ""
+    },
+    {
+      "name": "Học viện đào tạo spa của chuỗi làm đẹp/thẩm mỹ viện",
+      "strength": "Có lợi thế thực hành theo quy trình thực tế, dễ kết nối việc làm trong hệ thống nếu học viên đạt yêu cầu.",
+      "url": ""
+    },
+    {
+      "name": "Khóa đào tạo bổ sung về mỹ phẩm, chăm sóc khách hàng và quản lý spa",
+      "strength": "Phù hợp người đã đi làm muốn nâng cấp lên chuyên viên chăm sóc da, trưởng nhóm hoặc quản lý spa.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Spa chăm sóc da là nghề có nhu cầu ổn định, dễ bắt đầu hơn nhiều nghề cần bằng đại học, nhưng không phải nghề chỉ cần học vài thao tác là đủ. Người muốn đi xa cần xây nền tảng về da, mỹ phẩm, vệ sinh, giao tiếp, đạo đức tư vấn, chăm sóc khách hàng và quản lý vận hành. Khi tay nghề vững và biết giữ khách, nghề này có thể phát triển từ kỹ thuật viên lên trưởng nhóm, quản lý spa, giám đốc vận hành hoặc mở cơ sở riêng."
+}

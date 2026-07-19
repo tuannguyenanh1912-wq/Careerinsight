@@ -1,0 +1,685 @@
+{
+  "context": {
+    "field": "Khách sạn – Nhà hàng – Du lịch – Hàng không",
+    "fieldUrl": "/linh-vuc/khach-san-nha-hang-du-lich-hang-khong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Hướng dẫn du lịch",
+  "lead": "Nghề hướng dẫn du lịch phù hợp với người thích giao tiếp, yêu văn hóa – lịch sử – địa lý, có sức bền di chuyển, khả năng kể chuyện và xử lý tình huống tốt. Đây là nghề có tính trải nghiệm cao, thu nhập biến động theo mùa vụ, ngôn ngữ, tuyến tour và chất lượng dịch vụ. Để đi xa, hướng dẫn viên cần vượt khỏi vai trò thuyết minh đơn thuần, phát triển năng lực điều phối đoàn, chăm sóc khách, quản trị rủi ro, xây dựng trải nghiệm, ngoại ngữ, bán hàng tinh tế và hiểu vận hành tour.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích giao tiếp",
+        "ci-good"
+      ],
+      [
+        "Yêu du lịch và văn hóa",
+        "ci-good"
+      ],
+      [
+        "Chịu di chuyển tốt",
+        "ci-good"
+      ],
+      [
+        "Thu nhập theo mùa",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại đám đông",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Rất cao"
+      ],
+      [
+        "Kể chuyện và thuyết trình",
+        "Rất cao"
+      ],
+      [
+        "Ngoại ngữ",
+        "Cao"
+      ],
+      [
+        "Ổn định giờ giấc",
+        "Thấp"
+      ]
+    ],
+    "success_traits": [
+      "Có khả năng kể chuyện hấp dẫn, biến thông tin lịch sử – văn hóa – địa phương thành trải nghiệm dễ nhớ.",
+      "Biết chăm sóc khách, quan sát tâm lý đoàn và xử lý tình huống mềm mại.",
+      "Có sức khỏe, kỷ luật cá nhân và khả năng di chuyển liên tục trong mùa cao điểm.",
+      "Luôn cập nhật tuyến điểm, quy định du lịch, an toàn, thị hiếu khách và kiến thức địa phương."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Hướng dẫn du lịch"
+    ],
+    [
+      "Tên quốc tế",
+      "Tour Guide / Tourist Guide"
+    ],
+    [
+      "Lĩnh vực",
+      "Khách sạn – nhà hàng – du lịch – hàng không"
+    ],
+    [
+      "Nhóm tính chất",
+      "Dịch vụ, giao tiếp, trải nghiệm, di chuyển"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "23–40"
+    ],
+    [
+      "Môi trường",
+      "Tuyến điểm du lịch, xe đoàn, sân bay, khách sạn, điểm tham quan, tour riêng"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Công ty lữ hành, điều hành tour, tài xế, khách sạn, nhà hàng, điểm tham quan, hướng dẫn viên địa phương, hãng vận chuyển, tổ chức sự kiện"
+    ]
+  ],
+  "path": [
+    {
+      "key": "huong-dan-vien",
+      "title": "Hướng dẫn viên",
+      "income": "8–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề hướng dẫn du lịch, thường phụ trách tour nội địa, tour ngắn ngày, tour ghép đoàn hoặc hỗ trợ đoàn theo tuyến được phân công.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên học tuyến điểm, kỹ năng thuyết minh, chăm sóc khách, xử lý tình huống và quy trình vận hành tour thay vì chỉ học thuộc bài giới thiệu.",
+      "tasks": [
+        "Đón đoàn và giới thiệu chương trình tour",
+        "Thuyết minh về điểm đến, văn hóa, lịch sử và trải nghiệm địa phương",
+        "Điều phối lịch trình, bữa ăn, vé tham quan và thời gian di chuyển",
+        "Hỗ trợ khách xử lý vấn đề phát sinh trong chuyến đi"
+      ],
+      "skills": [
+        "Thuyết trình",
+        "Kể chuyện du lịch",
+        "Chăm sóc khách hàng",
+        "Quản lý thời gian"
+      ],
+      "next": [
+        "Nắm chắc quy trình dẫn tour từ đón khách đến kết thúc tour",
+        "Xây dựng bài thuyết minh theo phong cách riêng, không đọc máy móc",
+        "Rèn kỹ năng xử lý khách khó, trễ giờ, thất lạc hành lý, thay đổi lịch trình",
+        "Hoàn thiện thẻ hướng dẫn viên phù hợp với loại hình hành nghề"
+      ],
+      "fdi": {
+        "salary": "12–25 triệu/tháng",
+        "english": "Tiếng Anh giao tiếp là lợi thế; với khách quốc tế cần ngoại ngữ đủ để thuyết minh, xử lý tình huống và chăm sóc khách.",
+        "skills": "Quy trình phục vụ chuẩn, giao tiếp đa văn hóa, xử lý phàn nàn, kiến thức tuyến điểm và kỹ năng an toàn du lịch.",
+        "discipline": "Yêu cầu đúng giờ, hình ảnh chuyên nghiệp, báo cáo rõ ràng, tuân thủ quy trình dịch vụ và bảo mật thông tin khách."
+      }
+    },
+    {
+      "key": "huong-dan-vien-cap-cao",
+      "title": "Hướng dẫn viên cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Hướng dẫn viên có kinh nghiệm, dẫn được tuyến dài ngày, đoàn khó, khách cao cấp, đoàn quốc tế hoặc tour có yêu cầu dịch vụ phức tạp.",
+      "insight": "Đây là bước chuyển từ người dẫn tour theo kịch bản sang người tạo trải nghiệm. Hướng dẫn viên cấp cao cần có vốn hiểu biết rộng, khả năng điều phối tốt và phong cách phục vụ đáng tin cậy.",
+      "tasks": [
+        "Dẫn tour dài ngày, tour chuyên đề hoặc tour khách cao cấp",
+        "Tùy biến cách thuyết minh theo nhóm khách",
+        "Xử lý sự cố về sức khỏe, lịch trình, dịch vụ và phàn nàn của khách",
+        "Phối hợp với điều hành tour, nhà cung cấp và hướng dẫn viên địa phương"
+      ],
+      "skills": [
+        "Kể chuyện nâng cao",
+        "Ngoại ngữ chuyên ngành du lịch",
+        "Xử lý khủng hoảng nhỏ",
+        "Chăm sóc khách cao cấp"
+      ],
+      "next": [
+        "Xây dựng thế mạnh theo tuyến, ngôn ngữ hoặc dòng khách riêng",
+        "Biết đào tạo và kèm cặp hướng dẫn viên mới",
+        "Hiểu chi phí tour, nhà cung cấp và tiêu chuẩn dịch vụ",
+        "Rèn kỹ năng báo cáo, đánh giá chất lượng và tối ưu trải nghiệm khách"
+      ],
+      "fdi": {
+        "salary": "25–50 triệu/tháng",
+        "english": "Cần ngoại ngữ làm việc tốt; ngoài tiếng Anh, các ngôn ngữ như Hàn, Trung, Nhật, Pháp, Đức có thể tạo lợi thế lớn tùy thị trường khách.",
+        "skills": "Giao tiếp đa văn hóa, thuyết minh chuyên sâu, quản lý đoàn, xử lý phàn nàn và tiêu chuẩn dịch vụ quốc tế.",
+        "discipline": "Áp lực cao về đánh giá khách hàng, hình ảnh thương hiệu, đúng lịch trình và chất lượng trải nghiệm."
+      }
+    },
+    {
+      "key": "truong-nhom-huong-dan",
+      "title": "Trưởng nhóm hướng dẫn",
+      "income": "25–45 triệu/tháng",
+      "desc": "Quản lý nhóm hướng dẫn viên, phân công tour, hỗ trợ nghiệp vụ, kiểm soát chất lượng phục vụ và xử lý các vấn đề vượt ngoài phạm vi của từng hướng dẫn viên.",
+      "insight": "Trưởng nhóm hướng dẫn là bước chuyển từ cá nhân dẫn tour giỏi sang quản lý con người và chất lượng dịch vụ. Người làm tốt cần biết đào tạo, đánh giá, điều phối và giữ tiêu chuẩn trải nghiệm đồng đều.",
+      "tasks": [
+        "Phân công hướng dẫn viên theo tuyến, ngôn ngữ và năng lực",
+        "Đào tạo nghiệp vụ, tuyến điểm và tiêu chuẩn phục vụ",
+        "Theo dõi phản hồi khách hàng và chất lượng tour",
+        "Hỗ trợ xử lý sự cố, khiếu nại và thay đổi lịch trình"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Đào tạo nghiệp vụ",
+        "Đánh giá chất lượng dịch vụ",
+        "Giải quyết xung đột"
+      ],
+      "next": [
+        "Xây dựng bộ tiêu chuẩn thuyết minh và phục vụ cho nhóm",
+        "Biết phân tích phản hồi khách để cải thiện tour",
+        "Hiểu vận hành tour, điều phối nhà cung cấp và kiểm soát rủi ro",
+        "Rèn kỹ năng quản lý lịch làm việc, chi phí hướng dẫn và nhân sự thời vụ"
+      ],
+      "fdi": {
+        "salary": "40–70 triệu/tháng",
+        "english": "Cần ngoại ngữ tốt để đào tạo, trao đổi với đối tác và xử lý tình huống cho đoàn khách quốc tế.",
+        "skills": "Quản lý chất lượng dịch vụ, huấn luyện hướng dẫn viên, điều phối nhân sự, báo cáo vận hành và xử lý khủng hoảng.",
+        "discipline": "Yêu cầu chuẩn hóa quy trình, kiểm soát hình ảnh thương hiệu và duy trì chất lượng đồng đều giữa nhiều đoàn."
+      }
+    },
+    {
+      "key": "dieu-hanh-huong-dan",
+      "title": "Điều hành hướng dẫn",
+      "income": "35–70 triệu/tháng",
+      "desc": "Vai trò điều phối nguồn lực hướng dẫn viên cho các tour, đảm bảo đúng người, đúng tuyến, đúng ngôn ngữ, đúng tiêu chuẩn dịch vụ và xử lý thay đổi phát sinh.",
+      "insight": "Ở cấp điều hành hướng dẫn, người làm nghề cần nhìn toàn hệ thống thay vì từng chuyến đi riêng lẻ. Năng lực quan trọng là điều phối nhân sự, quản trị lịch trình, xử lý rủi ro và đảm bảo trải nghiệm khách nhất quán.",
+      "tasks": [
+        "Lập kế hoạch phân bổ hướng dẫn viên cho các đoàn",
+        "Kiểm soát lịch tour, năng lực hướng dẫn và yêu cầu ngôn ngữ",
+        "Làm việc với điều hành tour, bán hàng, nhà cung cấp và khách hàng",
+        "Theo dõi chi phí hướng dẫn, phản hồi khách và sự cố trong tour"
+      ],
+      "skills": [
+        "Điều phối nhân sự",
+        "Quản lý vận hành tour",
+        "Kiểm soát chất lượng dịch vụ",
+        "Xử lý rủi ro"
+      ],
+      "next": [
+        "Nắm vững toàn bộ quy trình vận hành tour",
+        "Biết xây dựng mạng lưới hướng dẫn viên nội bộ và cộng tác viên",
+        "Có khả năng kiểm soát ngân sách, chất lượng và rủi ro đoàn",
+        "Phát triển tư duy điều hành cấp phòng hoặc cấp công ty"
+      ],
+      "fdi": {
+        "salary": "60–100 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để phối hợp đối tác, đoàn quốc tế, khách doanh nghiệp hoặc công ty lữ hành nước ngoài.",
+        "skills": "Điều hành tour, quản lý nguồn lực hướng dẫn, báo cáo chất lượng, kiểm soát chi phí, xử lý khủng hoảng.",
+        "discipline": "Áp lực cao về lịch trình, nhân sự, khiếu nại khách, tiêu chuẩn dịch vụ và hiệu quả vận hành."
+      }
+    },
+    {
+      "key": "giam-doc-dieu-hanh-tour",
+      "title": "Giám đốc điều hành tour",
+      "income": "60–180+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong lữ hành, chịu trách nhiệm vận hành sản phẩm tour, chất lượng dịch vụ, đội ngũ hướng dẫn, nhà cung cấp, chi phí, rủi ro và hiệu quả kinh doanh tour.",
+      "insight": "Ở cấp giám đốc điều hành tour, kinh nghiệm hướng dẫn là nền tảng. Điều quan trọng hơn là năng lực quản trị vận hành, thiết kế trải nghiệm, kiểm soát chi phí, quản lý đội ngũ và ra quyết định trong thị trường du lịch biến động.",
+      "tasks": [
+        "Xây dựng chiến lược vận hành tour",
+        "Quản lý đội ngũ điều hành, hướng dẫn viên và nhà cung cấp",
+        "Kiểm soát chất lượng, chi phí, rủi ro và lợi nhuận tour",
+        "Phối hợp với bán hàng, tiếp thị, sản phẩm, đối tác và ban lãnh đạo"
+      ],
+      "skills": [
+        "Quản trị vận hành lữ hành",
+        "Chiến lược sản phẩm tour",
+        "Lãnh đạo cấp cao",
+        "Kiểm soát chi phí và rủi ro"
+      ],
+      "next": [
+        "Giám đốc lữ hành",
+        "Giám đốc vận hành du lịch",
+        "Tự xây dựng công ty tour riêng",
+        "Tư vấn phát triển sản phẩm du lịch và trải nghiệm điểm đến"
+      ],
+      "fdi": {
+        "salary": "100–250+ triệu/tháng tùy quy mô công ty",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với đối tác quốc tế, hãng lữ hành nước ngoài, khách doanh nghiệp và hệ thống khách sạn – hàng không.",
+        "skills": "Quản trị vận hành, chiến lược sản phẩm, quản lý đối tác, quản lý khủng hoảng, phân tích dữ liệu khách hàng và lãnh đạo đội ngũ.",
+        "discipline": "Áp lực rất cao về doanh thu, chất lượng dịch vụ, an toàn khách, danh tiếng thương hiệu và hiệu quả lợi nhuận."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "huong-dan-vien-noi-dia",
+      "title": "Hướng dẫn viên nội địa",
+      "short": "Dẫn khách Việt Nam đi tour trong nước, thuyết minh tuyến điểm và điều phối lịch trình.",
+      "subtitle": "Phù hợp người mới bắt đầu, yêu văn hóa Việt Nam và thích di chuyển.",
+      "role": "Đồng hành cùng khách nội địa trong suốt chuyến đi, đảm bảo lịch trình, trải nghiệm, an toàn và chất lượng dịch vụ.",
+      "responsibilities": [
+        "Đảm bảo khách hiểu chương trình tour, thời gian, quy định và điểm đến.",
+        "Thuyết minh hấp dẫn về văn hóa, lịch sử, địa lý, ẩm thực và đời sống địa phương.",
+        "Phối hợp với tài xế, nhà hàng, khách sạn, điểm tham quan và điều hành tour."
+      ],
+      "tasks": [
+        "Đón khách, điểm danh và phổ biến lịch trình.",
+        "Thuyết minh trên xe và tại điểm tham quan.",
+        "Điều phối bữa ăn, vé tham quan, nhận phòng và trả phòng.",
+        "Ghi nhận phản hồi, xử lý sự cố và báo cáo sau tour."
+      ],
+      "skills": [
+        "Thuyết minh tiếng Việt",
+        "Kể chuyện",
+        "Tổ chức đoàn",
+        "Chăm sóc khách hàng"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học du lịch, lữ hành, văn hóa, ngoại ngữ, Việt Nam học là lợi thế.",
+        "Cần đáp ứng điều kiện hành nghề và thẻ hướng dẫn viên phù hợp theo quy định."
+      ],
+      "day": [
+        "Sáng kiểm tra danh sách khách, giờ đón, vé, bữa ăn và thông tin điểm đến.",
+        "Trong ngày thuyết minh, điều phối lịch trình, chăm sóc khách và xử lý phát sinh.",
+        "Cuối tour tổng kết đoàn, hỗ trợ khách, bàn giao chứng từ và báo cáo điều hành."
+      ],
+      "next": "Muốn phát triển cần mở rộng tuyến điểm, nâng cấp kỹ năng kể chuyện, xử lý tình huống, ngoại ngữ và năng lực dẫn đoàn dài ngày."
+    },
+    {
+      "key": "huong-dan-vien-quoc-te",
+      "title": "Hướng dẫn viên quốc tế",
+      "short": "Dẫn khách nước ngoài tại Việt Nam hoặc hỗ trợ đoàn ra nước ngoài tùy loại hình công ty và chương trình tour.",
+      "subtitle": "Thu nhập tốt hơn nếu ngoại ngữ mạnh và hiểu văn hóa đa quốc gia.",
+      "role": "Thuyết minh, chăm sóc và điều phối tour cho khách quốc tế, đảm bảo trải nghiệm chuyên nghiệp, đúng văn hóa và an toàn.",
+      "responsibilities": [
+        "Truyền tải văn hóa Việt Nam bằng ngoại ngữ chính xác, dễ hiểu và hấp dẫn.",
+        "Xử lý khác biệt văn hóa, yêu cầu ăn uống, sức khỏe, tôn giáo và thói quen dịch vụ.",
+        "Phối hợp với điều hành tour, khách sạn, nhà hàng, sân bay, điểm tham quan và đối tác quốc tế."
+      ],
+      "tasks": [
+        "Đón khách tại sân bay, khách sạn hoặc điểm hẹn.",
+        "Thuyết minh bằng ngoại ngữ về lịch sử, văn hóa, địa lý, đời sống và điểm đến.",
+        "Hỗ trợ thủ tục, đổi lịch, xử lý phàn nàn và sự cố cá nhân của khách.",
+        "Báo cáo chất lượng tour và phản hồi khách cho công ty."
+      ],
+      "skills": [
+        "Ngoại ngữ",
+        "Giao tiếp đa văn hóa",
+        "Thuyết minh chuyên sâu",
+        "Xử lý tình huống"
+      ],
+      "degree": [
+        "Đại học, cao đẳng du lịch, lữ hành, ngoại ngữ, quốc tế học, văn hóa hoặc ngành liên quan là lợi thế.",
+        "Cần đáp ứng điều kiện thẻ hướng dẫn viên quốc tế và năng lực ngoại ngữ theo quy định."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch trình, thông tin khách, yêu cầu đặc biệt và điểm đón.",
+        "Trong ngày thuyết minh bằng ngoại ngữ, chăm sóc khách, điều phối dịch vụ và xử lý khác biệt văn hóa.",
+        "Cuối ngày xác nhận lịch trình tiếp theo, kiểm tra phản hồi khách và báo cáo điều hành."
+      ],
+      "next": "Có thể phát triển thành hướng dẫn viên cấp cao, trưởng nhóm hướng dẫn, điều hành khách quốc tế hoặc thiết kế tour chuyên đề."
+    },
+    {
+      "key": "huong-dan-vien-tour-rieng",
+      "title": "Hướng dẫn viên tour riêng",
+      "short": "Dẫn tour cá nhân, gia đình, khách cao cấp hoặc nhóm nhỏ với lịch trình linh hoạt và yêu cầu cá nhân hóa cao.",
+      "subtitle": "Phù hợp người có phong cách phục vụ tinh tế, ngoại ngữ tốt và hiểu trải nghiệm cao cấp.",
+      "role": "Thiết kế và dẫn dắt trải nghiệm du lịch riêng theo nhu cầu của khách, đảm bảo sự linh hoạt, riêng tư và chất lượng dịch vụ cao.",
+      "responsibilities": [
+        "Hiểu nhu cầu, sở thích, ngân sách và giới hạn thời gian của khách.",
+        "Điều chỉnh lịch trình linh hoạt mà vẫn đảm bảo an toàn và chất lượng.",
+        "Giữ hình ảnh chuyên nghiệp, bảo mật thông tin và tạo trải nghiệm đáng nhớ."
+      ],
+      "tasks": [
+        "Trao đổi trước tour để hiểu nhu cầu khách.",
+        "Gợi ý điểm đến, nhà hàng, hoạt động và trải nghiệm địa phương.",
+        "Điều phối xe riêng, vé, đặt chỗ, thời gian và các yêu cầu đặc biệt.",
+        "Theo dõi cảm xúc khách và điều chỉnh nhịp tour phù hợp."
+      ],
+      "skills": [
+        "Cá nhân hóa trải nghiệm",
+        "Giao tiếp tinh tế",
+        "Ngoại ngữ",
+        "Dịch vụ khách cao cấp"
+      ],
+      "degree": [
+        "Không nhất thiết giới hạn ở một ngành học, nhưng nền tảng du lịch, ngoại ngữ, văn hóa, khách sạn hoặc dịch vụ cao cấp là lợi thế.",
+        "Cần đáp ứng điều kiện hành nghề hướng dẫn viên nếu trực tiếp hướng dẫn theo quy định."
+      ],
+      "day": [
+        "Trước tour xác nhận nhu cầu, lịch trình, điểm đón, phương tiện và yêu cầu riêng.",
+        "Trong tour dẫn khách theo nhịp linh hoạt, gợi ý trải nghiệm, xử lý đặt chỗ và chăm sóc chi tiết.",
+        "Sau tour gửi lời cảm ơn, ghi nhận phản hồi và duy trì quan hệ khách hàng."
+      ],
+      "next": "Có thể phát triển thành hướng dẫn viên cao cấp, chuyên gia tour riêng, điều hành tour riêng hoặc tự xây dựng thương hiệu cá nhân."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Thuyết minh và kể chuyện",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Chăm sóc khách hàng",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Xử lý tình huống",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Ngoại ngữ",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Kiến thức văn hóa – lịch sử – địa lý",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ làm việc",
+      "items": [
+        {
+          "text": "Google Maps",
+          "url": ""
+        },
+        {
+          "text": "Google Dịch",
+          "url": ""
+        },
+        {
+          "text": "Zalo",
+          "url": ""
+        },
+        {
+          "text": "Bảng tính Excel hoặc Google Sheets",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng đặt xe và theo dõi chuyến bay",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng quản lý lịch trình tour",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và điều kiện hành nghề",
+      "items": [
+        {
+          "text": "Thẻ hướng dẫn viên du lịch nội địa",
+          "url": ""
+        },
+        {
+          "text": "Thẻ hướng dẫn viên du lịch quốc tế",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ nghiệp vụ hướng dẫn du lịch",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ ngoại ngữ phù hợp với thị trường khách",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Sơ cứu cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng chụp ảnh và quay video ngắn",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức ẩm thực, văn hóa địa phương và du lịch bền vững",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tra cứu thông tin điểm đến",
+      "Cao",
+      "AI có thể hỗ trợ tìm nhanh thông tin lịch sử, văn hóa, địa lý, gợi ý bài thuyết minh và dịch thuật cơ bản."
+    ],
+    [
+      "Dịch ngôn ngữ cơ bản",
+      "Cao",
+      "Công cụ dịch tự động ngày càng tốt, đặc biệt với giao tiếp thông dụng, nhưng vẫn dễ sai sắc thái văn hóa, tên riêng và ngữ cảnh chuyên sâu."
+    ],
+    [
+      "Lập lịch trình mẫu",
+      "Trung bình",
+      "AI có thể gợi ý lịch trình, điểm ăn uống, tuyến đường và thời lượng, nhưng cần người địa phương kiểm tra tính khả thi, mùa vụ và chất lượng nhà cung cấp."
+    ],
+    [
+      "Tạo trải nghiệm và xử lý cảm xúc khách",
+      "Thấp",
+      "Khả năng quan sát tâm lý khách, kể chuyện sống động, ứng biến và tạo niềm tin trong chuyến đi vẫn phụ thuộc nhiều vào con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng AI để chuẩn bị bài thuyết minh, kiểm tra thông tin, dịch thuật và cá nhân hóa nội dung theo nhóm khách.",
+      "Không phụ thuộc hoàn toàn vào AI; luôn kiểm chứng thông tin lịch sử, văn hóa, chính sách vé, giờ mở cửa và tuyến đường.",
+      "Phát triển phong cách kể chuyện riêng, khả năng tương tác trực tiếp và xử lý cảm xúc khách.",
+      "Học thêm ngoại ngữ, kỹ năng quay video ngắn, xây dựng thương hiệu cá nhân và bán trải nghiệm riêng.",
+      "Nâng cấp từ hướng dẫn viên sang điều phối tour, thiết kế trải nghiệm, đào tạo hướng dẫn hoặc quản lý vận hành."
+    ]
+  },
+  "forecast": [
+    [
+      "Du lịch Việt Nam tiếp tục phục hồi và cạnh tranh mạnh",
+      "Lượng khách quốc tế và nội địa tăng tạo thêm cơ hội cho hướng dẫn viên, đặc biệt ở các tuyến có sản phẩm văn hóa, thiên nhiên, ẩm thực và trải nghiệm địa phương."
+    ],
+    [
+      "Khách ngày càng thích trải nghiệm cá nhân hóa",
+      "Tour riêng, tour nhóm nhỏ, tour ẩm thực, tour đi bộ, tour văn hóa, tour chụp ảnh và tour trải nghiệm địa phương sẽ tạo cơ hội cho hướng dẫn viên có thương hiệu cá nhân."
+    ],
+    [
+      "Ngoại ngữ và chất lượng dịch vụ quyết định thu nhập",
+      "Người chỉ dẫn tour theo kịch bản dễ bị cạnh tranh giá, còn người giỏi ngoại ngữ, kể chuyện, chăm sóc khách và xử lý tình huống sẽ có thu nhập tốt hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Điều hành tour",
+      "url": "/nghe-nghiep/dieu-hanh-tour",
+      "desc": "Phù hợp người đã hiểu tuyến điểm, nhà cung cấp, lịch trình và muốn chuyển sang điều phối tour từ văn phòng."
+    },
+    {
+      "title": "Tổ chức sự kiện",
+      "url": "/nghe-nghiep/to-chuc-su-kien",
+      "desc": "Phù hợp người mạnh về điều phối, giao tiếp, quản lý đám đông, xử lý tình huống và chăm sóc khách."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Sau sắp xếp đơn vị hành chính, TP.HCM mới có lợi thế lớn về khách quốc tế, du lịch đô thị, MICE, tàu biển, Côn Đảo, Vũng Tàu, tour ngắn ngày và cửa ngõ hàng không."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Trung tâm đón khách quốc tế và nội địa lớn, mạnh về tour văn hóa, lịch sử, phố cổ, bảo tàng, ẩm thực, tour miền Bắc và kết nối vùng."
+    ],
+    [
+      "Đà Nẵng",
+      "Rất cao",
+      "Điểm đến biển, nghỉ dưỡng, hội nghị, tour miền Trung và kết nối Huế, Hội An, Bà Nà, Sơn Trà, phù hợp hướng dẫn viên nội địa và quốc tế."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Cao",
+      "Mạnh về du lịch biển đảo, nghỉ dưỡng, tàu biển, khách quốc tế và tour cao cấp; nhu cầu tốt với hướng dẫn viên ngoại ngữ."
+    ],
+    [
+      "Lâm Đồng mới",
+      "Cao",
+      "Sau sắp xếp, địa bàn mới có lợi thế kết hợp Đà Lạt, không gian cao nguyên, biển Phan Thiết – Mũi Né và sản phẩm nghỉ dưỡng – trải nghiệm."
+    ],
+    [
+      "An Giang mới",
+      "Cao",
+      "Có lợi thế từ Phú Quốc, Hà Tiên, Châu Đốc, du lịch biển đảo, tâm linh, sinh thái và khách quốc tế qua đường hàng không – đường biển."
+    ],
+    [
+      "Quảng Ninh",
+      "Cao",
+      "Mạnh về Hạ Long, Yên Tử, du lịch tàu biển, biên giới và tuyến Đông Bắc; phù hợp hướng dẫn viên văn hóa, biển đảo và khách quốc tế."
+    ],
+    [
+      "Huế",
+      "Trung bình – cao",
+      "Mạnh về di sản, văn hóa, ẩm thực, lịch sử và tour chuyên đề; phù hợp hướng dẫn viên có kiến thức sâu và khả năng kể chuyện tốt."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ giờ giấc, sự an toàn của khách, thay đổi lịch trình, thời tiết, kẹt xe, trễ chuyến bay và phàn nàn dịch vụ.",
+        "Hướng dẫn viên gần như luôn phải giữ năng lượng tích cực trước khách, kể cả khi mệt hoặc gặp sự cố.",
+        "Mùa cao điểm có thể dẫn tour liên tục, ít ngày nghỉ và phải xử lý nhiều tình huống ngoài kế hoạch."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nghề này thường đi sớm về muộn, đi xa nhiều ngày hoặc làm cuối tuần, ngày lễ, Tết.",
+        "Hướng dẫn viên tour riêng có thể chủ động lịch hơn nếu có thương hiệu cá nhân và nguồn khách ổn định.",
+        "Khi chuyển lên điều hành hướng dẫn hoặc giám đốc điều hành tour, thời gian di chuyển giảm nhưng áp lực quản lý và trách nhiệm tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Di chuyển nhiều, nói nhiều, ngủ không đều và ăn uống thất thường có thể ảnh hưởng đến giọng nói, tiêu hóa và sức bền.",
+        "Cần chú ý giày dép, nước uống, thuốc cơ bản, bảo hiểm, giấc ngủ và kỹ năng sơ cứu.",
+        "Sức khỏe tinh thần cũng quan trọng vì hướng dẫn viên thường phải hấp thụ cảm xúc và phàn nàn của khách."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Hướng dẫn viên giỏi không chỉ nói hay mà còn phải biết im lặng đúng lúc, quan sát khách và điều chỉnh nhịp tour.",
+        "Thu nhập có thể cao nhưng không đều; phụ thuộc mùa vụ, thị trường khách, ngoại ngữ, tuyến tour và uy tín cá nhân.",
+        "Người không học thêm điều hành tour, bán hàng, ngoại ngữ hoặc xây dựng thương hiệu cá nhân dễ bị kẹt ở các tour giá thấp."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học thuộc bài thuyết minh mà không hiểu sâu câu chuyện, bối cảnh và nhu cầu của khách.",
+    "Không kiểm tra trước giờ mở cửa, vé, thời tiết, tuyến đường, bữa ăn và yêu cầu đặc biệt của đoàn.",
+    "Thiếu kỹ năng xử lý khách khó, khách trễ giờ, thất lạc đồ, say xe, ốm đau hoặc thay đổi lịch trình.",
+    "Không cập nhật quy định hành nghề, thẻ hướng dẫn viên, bảo hiểm, an toàn và tiêu chuẩn dịch vụ.",
+    "Phụ thuộc vào công ty lữ hành mà không xây dựng ngoại ngữ, thương hiệu cá nhân và mạng lưới đối tác."
+  ],
+  "faq": [
+    [
+      "Nghề hướng dẫn du lịch có dễ xin việc không?",
+      "Có, đặc biệt khi du lịch phục hồi mạnh và các công ty lữ hành cần người dẫn tour nội địa, quốc tế, tour riêng, tour trải nghiệm. Tuy nhiên, việc tốt thường yêu cầu thẻ hướng dẫn viên phù hợp, ngoại ngữ, kỹ năng chăm sóc khách và kinh nghiệm tuyến điểm."
+    ],
+    [
+      "Muốn làm hướng dẫn viên có bắt buộc cần thẻ không?",
+      "Khi hành nghề hướng dẫn du lịch theo quy định, hướng dẫn viên cần có thẻ phù hợp với phạm vi hoạt động như thẻ hướng dẫn viên nội địa hoặc quốc tế. Người học trái ngành cần tìm hiểu kỹ điều kiện cấp thẻ, chứng chỉ nghiệp vụ và yêu cầu ngoại ngữ."
+    ],
+    [
+      "Hướng dẫn viên nội địa và quốc tế khác nhau thế nào?",
+      "Hướng dẫn viên nội địa chủ yếu dẫn khách Việt Nam trong phạm vi trong nước. Hướng dẫn viên quốc tế làm việc với khách quốc tế hoặc chương trình có yếu tố quốc tế, nên yêu cầu ngoại ngữ, giao tiếp đa văn hóa và kiến thức sâu hơn về hình ảnh Việt Nam trong mắt khách nước ngoài."
+    ],
+    [
+      "Thu nhập hướng dẫn viên du lịch có ổn định không?",
+      "Thu nhập không hoàn toàn ổn định vì phụ thuộc mùa du lịch, số tour, tiền công theo tour, thưởng, tiền tip, ngoại ngữ và chất lượng phục vụ. Người có thị trường khách tốt, ngoại ngữ mạnh và thương hiệu cá nhân thường có thu nhập cao hơn."
+    ],
+    [
+      "AI có làm hướng dẫn viên du lịch mất việc không?",
+      "AI có thể hỗ trợ dịch thuật, tra cứu thông tin, gợi ý lịch trình và tạo bài thuyết minh. Nhưng trải nghiệm trực tiếp, cảm xúc, sự tin cậy, xử lý sự cố và khả năng kết nối với khách vẫn là lợi thế lớn của con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Đại học Khoa học Xã hội và Nhân văn – Đại học Quốc gia Hà Nội",
+      "strength": "Mạnh về du lịch học, văn hóa, lịch sử, Việt Nam học và nền tảng nghiên cứu xã hội.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Khoa học Xã hội và Nhân văn – Đại học Quốc gia TP.HCM",
+      "strength": "Phù hợp người muốn theo du lịch, văn hóa, truyền thông, quan hệ quốc tế và Việt Nam học.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Hà Nội",
+      "strength": "Có lợi thế về ngoại ngữ, du lịch và môi trường học tập phù hợp với hướng dẫn viên quốc tế.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Văn hóa Hà Nội",
+      "strength": "Mạnh về văn hóa, du lịch, di sản, quản lý văn hóa và nghiệp vụ hướng dẫn.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp người muốn kết hợp du lịch, quản trị dịch vụ, kinh doanh và điều hành.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Du lịch Hà Nội",
+      "strength": "Đào tạo thực hành về hướng dẫn du lịch, lữ hành, khách sạn và nghiệp vụ dịch vụ.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Du lịch Sài Gòn",
+      "strength": "Phù hợp người muốn học thực hành hướng dẫn, điều hành tour, nhà hàng – khách sạn và dịch vụ du lịch.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Hướng dẫn du lịch là nghề giàu trải nghiệm, có cơ hội thu nhập tốt và phù hợp với người yêu giao tiếp, văn hóa, di chuyển và phục vụ khách hàng. Tuy nhiên, nghề này không chỉ là nói hay hay đi nhiều; để đi xa, hướng dẫn viên cần có thẻ hành nghề phù hợp, ngoại ngữ, kiến thức tuyến điểm, kỹ năng xử lý tình huống, sức khỏe, phong cách dịch vụ chuyên nghiệp và khả năng nâng cấp sang điều hành tour, đào tạo hướng dẫn hoặc quản lý vận hành lữ hành."
+}

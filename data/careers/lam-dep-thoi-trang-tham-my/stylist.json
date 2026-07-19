@@ -1,0 +1,706 @@
+{
+  "context": {
+    "field": "Làm đẹp – Thời trang – Thẩm mỹ",
+    "fieldUrl": "/linh-vuc/lam-dep-thoi-trang-tham-my",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Stylist",
+  "lead": "Nghề Stylist phù hợp với người có gu thẩm mỹ tốt, nhạy với hình ảnh, hiểu trang phục, màu sắc, phom dáng, bối cảnh và cá tính con người. Đây là nghề quan trọng trong thời trang, truyền thông, làm đẹp, thương mại điện tử, giải trí, chụp ảnh, quảng cáo và xây dựng hình ảnh cá nhân. Để đi xa, Stylist cần vượt khỏi việc chọn đồ đẹp, phát triển năng lực xây dựng concept, kể chuyện bằng hình ảnh, làm việc với thương hiệu, quản lý đội nhóm, kiểm soát ngân sách và định hướng sáng tạo.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "6/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực cạnh tranh"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Gu thẩm mỹ tốt",
+        "ci-good"
+      ],
+      [
+        "Thích thời trang và hình ảnh",
+        "ci-good"
+      ],
+      [
+        "Giao tiếp linh hoạt",
+        "ci-good"
+      ],
+      [
+        "Thu nhập giai đoạn đầu không đều",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại thay đổi và di chuyển",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Cảm quan thẩm mỹ",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Tư duy kinh doanh cá nhân",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Có gu thẩm mỹ riêng nhưng vẫn hiểu mục tiêu thương hiệu, khách hàng và bối cảnh sử dụng.",
+      "Biết phối đồ theo vóc dáng, màu sắc, chất liệu, ánh sáng, máy ảnh và thông điệp hình ảnh.",
+      "Giao tiếp tốt với khách hàng, người mẫu, nhiếp ảnh gia, trang điểm, làm tóc, thương hiệu và đội sản xuất.",
+      "Luôn cập nhật xu hướng thời trang nhưng không chạy theo xu hướng một cách máy móc.",
+      "Có khả năng chuẩn bị kỹ, quản lý đồ, phụ kiện, ngân sách, lịch chụp và rủi ro phát sinh."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Stylist"
+    ],
+    [
+      "Tên tiếng Việt gần nghĩa",
+      "Chuyên viên tạo dựng phong cách / chuyên viên định hình hình ảnh thời trang"
+    ],
+    [
+      "Tên quốc tế",
+      "Stylist / Fashion Stylist / Image Stylist / Personal Stylist"
+    ],
+    [
+      "Lĩnh vực",
+      "Làm đẹp – thời trang – thẩm mỹ"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sáng tạo, hình ảnh, thời trang, dịch vụ cá nhân"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–6 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "23–40"
+    ],
+    [
+      "Môi trường",
+      "Studio, sự kiện, cửa hàng thời trang, thương hiệu, phim trường, văn phòng sáng tạo, làm việc tự do"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật xu hướng/thị trường",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Nhãn hàng thời trang, nhà thiết kế, nhiếp ảnh gia, chuyên viên trang điểm, làm tóc, người mẫu, nghệ sĩ, nhà sản xuất, truyền thông, cửa hàng, khách hàng cá nhân"
+    ]
+  ],
+  "path": [
+    {
+      "key": "stylist",
+      "title": "Stylist",
+      "income": "8–20 triệu/tháng hoặc theo dự án",
+      "desc": "Cấp khởi đầu trong nghề, thường hỗ trợ chuẩn bị trang phục, phụ kiện, bảng ý tưởng, phối đồ và làm việc trong các buổi chụp, sự kiện hoặc tư vấn cá nhân.",
+      "insight": "Đây là giai đoạn xây gu, xây hồ sơ năng lực và hiểu thực tế sản xuất hình ảnh. Người mới nên học cách chuẩn bị đồ, đọc yêu cầu khách hàng, phối hợp với đội chụp và xử lý sự cố thay vì chỉ tập trung vào phối đồ đẹp.",
+      "tasks": [
+        "Nghiên cứu phong cách, xu hướng và yêu cầu hình ảnh",
+        "Chuẩn bị trang phục, phụ kiện và bảng ý tưởng",
+        "Hỗ trợ phối đồ cho buổi chụp, sự kiện hoặc khách hàng cá nhân",
+        "Quản lý đồ mượn, đồ trả, hóa đơn và tình trạng trang phục"
+      ],
+      "skills": [
+        "Phối đồ cơ bản",
+        "Cảm quan màu sắc",
+        "Hiểu phom dáng cơ thể",
+        "Giao tiếp với khách hàng và đội sản xuất"
+      ],
+      "next": [
+        "Xây được hồ sơ năng lực hình ảnh rõ ràng",
+        "Hiểu quy trình chụp ảnh, quay video, sự kiện và tư vấn cá nhân",
+        "Biết làm bảng ý tưởng, bảng phối đồ và danh sách trang phục",
+        "Rèn kỹ năng quản lý đồ, ngân sách nhỏ và lịch làm việc",
+        "Tạo quan hệ với nhiếp ảnh gia, chuyên viên trang điểm, cửa hàng và thương hiệu"
+      ],
+      "fdi": {
+        "salary": "12–25 triệu/tháng hoặc thù lao theo dự án",
+        "english": "Tiếng Anh thời trang cơ bản là lợi thế khi đọc tài liệu xu hướng, làm việc với thương hiệu quốc tế hoặc khách hàng nước ngoài.",
+        "skills": "Biết dùng Canva, Pinterest, công cụ quản lý hình ảnh, hồ sơ năng lực số và có khả năng trình bày ý tưởng rõ ràng.",
+        "discipline": "Yêu cầu đúng giờ, giữ đồ cẩn thận, làm việc có quy trình và tôn trọng tiêu chuẩn hình ảnh của thương hiệu."
+      }
+    },
+    {
+      "key": "senior-stylist",
+      "title": "Stylist cấp cao",
+      "income": "20–45 triệu/tháng hoặc theo dự án",
+      "desc": "Phụ trách trực tiếp concept, phối đồ, định hướng hình ảnh và làm việc với khách hàng, thương hiệu hoặc đội sản xuất ở mức độc lập hơn.",
+      "insight": "Stylist cấp cao không chỉ biết phối đồ mà phải hiểu mục tiêu hình ảnh, đối tượng người xem, tinh thần thương hiệu và tính khả thi khi sản xuất.",
+      "tasks": [
+        "Xây dựng concept hình ảnh cho bộ ảnh, chiến dịch hoặc khách hàng",
+        "Lựa chọn trang phục, phụ kiện, màu sắc và phong cách phù hợp",
+        "Làm việc trực tiếp với thương hiệu, khách hàng, nhiếp ảnh gia và đội trang điểm",
+        "Kiểm soát trang phục trong quá trình chụp, quay hoặc sự kiện"
+      ],
+      "skills": [
+        "Xây dựng concept",
+        "Định hình phong cách",
+        "Hiểu thương hiệu thời trang",
+        "Xử lý tình huống trong buổi chụp hoặc sự kiện"
+      ],
+      "next": [
+        "Có phong cách cá nhân rõ nhưng vẫn linh hoạt theo brief",
+        "Biết quản lý ngân sách trang phục, phụ kiện và nguồn cung",
+        "Có khả năng dẫn dắt trợ lý hoặc cộng tác viên",
+        "Hiểu định vị thương hiệu, đối tượng khách hàng và hiệu quả truyền thông",
+        "Mở rộng quan hệ với nhà thiết kế, nhãn hàng, nghệ sĩ và đội sản xuất"
+      ],
+      "fdi": {
+        "salary": "30–60 triệu/tháng hoặc theo dự án lớn",
+        "english": "Cần đọc hiểu brief, tài liệu thương hiệu và xu hướng quốc tế; giao tiếp tiếng Anh là lợi thế lớn.",
+        "skills": "Tư duy hình ảnh, quản lý concept, hiểu chất liệu, phom dáng, văn hóa thương hiệu và quy trình sản xuất chuyên nghiệp.",
+        "discipline": "Yêu cầu bảo mật concept, đúng timeline, chuẩn hóa hồ sơ, tôn trọng bản quyền hình ảnh và tài sản thương hiệu."
+      }
+    },
+    {
+      "key": "stylist-team-leader",
+      "title": "Trưởng nhóm stylist",
+      "income": "35–70 triệu/tháng hoặc theo dự án",
+      "desc": "Quản lý nhóm stylist, trợ lý, cộng tác viên và phối hợp nhiều bên để triển khai hình ảnh cho chiến dịch, thương hiệu, nghệ sĩ hoặc chuỗi nội dung.",
+      "insight": "Đây là bước chuyển từ làm sáng tạo cá nhân sang quản lý sáng tạo. Người làm tốt cần biết phân công, kiểm soát chất lượng hình ảnh, ngân sách, lịch trình và kỳ vọng của khách hàng.",
+      "tasks": [
+        "Phân công công việc cho stylist, trợ lý và cộng tác viên",
+        "Kiểm duyệt bảng ý tưởng, phối đồ và danh sách trang phục",
+        "Quản lý ngân sách, nguồn đồ, lịch chụp và tiến độ chuẩn bị",
+        "Làm việc với khách hàng, thương hiệu, đội sản xuất và bộ phận truyền thông"
+      ],
+      "skills": [
+        "Quản lý nhóm sáng tạo",
+        "Kiểm soát chất lượng hình ảnh",
+        "Quản lý ngân sách styling",
+        "Giao tiếp và điều phối đa bên"
+      ],
+      "next": [
+        "Biết xây dựng quy trình làm việc cho nhóm stylist",
+        "Có khả năng bảo vệ ý tưởng trước khách hàng và ban lãnh đạo",
+        "Hiểu kế hoạch hình ảnh theo mùa, chiến dịch hoặc định vị thương hiệu",
+        "Rèn kỹ năng thương lượng với nhãn hàng, nhà cung cấp và nhân sự sáng tạo",
+        "Phát triển tư duy quản trị hình ảnh ở cấp thương hiệu"
+      ],
+      "fdi": {
+        "salary": "50–90 triệu/tháng hoặc cao hơn theo dự án",
+        "english": "Cần tiếng Anh làm việc khá để đọc brief, trao đổi với thương hiệu, khách hàng hoặc đội sản xuất quốc tế.",
+        "skills": "Quản lý đội nhóm, lập kế hoạch hình ảnh, quản lý ngân sách, kiểm soát rủi ro và báo cáo tiến độ.",
+        "discipline": "Áp lực cao về deadline, tính nhất quán hình ảnh, quản lý tài sản và trách nhiệm với cả đội."
+      }
+    },
+    {
+      "key": "image-director",
+      "title": "Giám đốc hình ảnh",
+      "income": "60–150 triệu/tháng hoặc theo hợp đồng dự án",
+      "desc": "Vai trò quản lý cấp cao phụ trách định hướng hình ảnh tổng thể cho cá nhân, nghệ sĩ, thương hiệu, chiến dịch hoặc sản phẩm truyền thông.",
+      "insight": "Ở cấp giám đốc hình ảnh, năng lực phối đồ chỉ là một phần. Điều quan trọng hơn là xây dựng bản sắc hình ảnh, quản trị nhận diện, truyền thông, câu chuyện thương hiệu và tác động tới công chúng.",
+      "tasks": [
+        "Xây dựng chiến lược hình ảnh cho cá nhân, thương hiệu hoặc chiến dịch",
+        "Định hướng phong cách trang phục, màu sắc, bối cảnh và ngôn ngữ thị giác",
+        "Phối hợp với truyền thông, sản xuất, nhiếp ảnh, trang điểm, làm tóc và thương hiệu",
+        "Kiểm duyệt hình ảnh trước khi công bố hoặc sử dụng trong chiến dịch"
+      ],
+      "skills": [
+        "Chiến lược hình ảnh",
+        "Quản trị thương hiệu cá nhân",
+        "Định hướng thẩm mỹ",
+        "Lãnh đạo đội sáng tạo"
+      ],
+      "next": [
+        "Mở rộng từ hình ảnh cá nhân sang chiến lược thương hiệu thời trang",
+        "Hiểu truyền thông, người hâm mộ, khách hàng và rủi ro hình ảnh",
+        "Biết làm việc với lãnh đạo thương hiệu, nghệ sĩ, nhà sản xuất và đối tác lớn",
+        "Phát triển năng lực quản trị sáng tạo, ngân sách và hiệu quả chiến dịch",
+        "Xây dựng đội ngũ sáng tạo có phong cách và tiêu chuẩn rõ ràng"
+      ],
+      "fdi": {
+        "salary": "100–220 triệu/tháng tùy quy mô thương hiệu hoặc dự án",
+        "english": "Cần tiếng Anh chuyên nghiệp nếu làm với thương hiệu quốc tế, nghệ sĩ nước ngoài, tạp chí hoặc chiến dịch khu vực.",
+        "skills": "Chiến lược hình ảnh, quản trị nhận diện, truyền thông thương hiệu, lãnh đạo sáng tạo và xử lý khủng hoảng hình ảnh.",
+        "discipline": "Yêu cầu bảo mật cao, chuẩn mực làm việc chuyên nghiệp, chịu trách nhiệm với uy tín thương hiệu và hiệu quả truyền thông."
+      }
+    },
+    {
+      "key": "fashion-creative-director",
+      "title": "Giám đốc sáng tạo thời trang",
+      "income": "100–300+ triệu/tháng hoặc theo hợp đồng thương hiệu",
+      "desc": "Cấp cao trong lộ trình sáng tạo thời trang, định hướng thẩm mỹ, câu chuyện thương hiệu, chiến dịch hình ảnh, bộ sưu tập, trình diễn, truyền thông và trải nghiệm khách hàng.",
+      "insight": "Giám đốc sáng tạo thời trang không chỉ chọn phong cách đẹp mà quyết định ngôn ngữ thẩm mỹ và vị thế thương hiệu. Đây là vai trò cần tư duy nghệ thuật, kinh doanh, văn hóa, truyền thông và lãnh đạo sáng tạo.",
+      "tasks": [
+        "Xây dựng định hướng sáng tạo dài hạn cho thương hiệu hoặc dự án thời trang",
+        "Định hình concept bộ sưu tập, chiến dịch, trình diễn và nội dung hình ảnh",
+        "Lãnh đạo các nhóm stylist, thiết kế, nhiếp ảnh, truyền thông, sản xuất và bán lẻ",
+        "Làm việc với ban lãnh đạo, đối tác, nghệ sĩ, tạp chí, thương hiệu và nhà tài trợ"
+      ],
+      "skills": [
+        "Lãnh đạo sáng tạo",
+        "Chiến lược thương hiệu thời trang",
+        "Tư duy văn hóa và xu hướng",
+        "Quản trị kinh doanh sáng tạo"
+      ],
+      "next": [
+        "Mở rộng sang điều hành thương hiệu thời trang",
+        "Tư vấn chiến lược hình ảnh cho thương hiệu, nghệ sĩ hoặc doanh nghiệp",
+        "Sáng lập thương hiệu thời trang hoặc studio sáng tạo",
+        "Tham gia sản xuất trình diễn, chiến dịch, nội dung thời trang cấp cao",
+        "Xây dựng ảnh hưởng chuyên môn trong ngành thời trang và làm đẹp"
+      ],
+      "fdi": {
+        "salary": "180–500+ triệu/tháng tùy quy mô thương hiệu, thị trường và hợp đồng",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với thương hiệu, đối tác, truyền thông và đội ngũ quốc tế.",
+        "skills": "Chiến lược sáng tạo, định vị thương hiệu, quản trị đội ngũ, truyền thông thời trang, kinh doanh sáng tạo và hiểu thị trường.",
+        "discipline": "Áp lực rất cao về bản sắc thương hiệu, doanh thu gián tiếp, phản ứng công chúng, tính mới và khả năng dẫn dắt đội ngũ."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "stylist-thoi-trang",
+      "title": "Stylist thời trang",
+      "short": "Phối trang phục, phụ kiện và phong cách cho bộ ảnh, video, trình diễn, chiến dịch hoặc sản phẩm thời trang.",
+      "subtitle": "Phù hợp người yêu thời trang, có gu thẩm mỹ và thích làm việc trong môi trường sáng tạo.",
+      "role": "Xây dựng hình ảnh trang phục cho người mẫu, nghệ sĩ, thương hiệu, bộ ảnh, video hoặc chiến dịch thời trang.",
+      "responsibilities": [
+        "Đảm bảo trang phục thể hiện đúng concept, tinh thần thương hiệu và mục tiêu hình ảnh.",
+        "Phối hợp với nhiếp ảnh gia, trang điểm, làm tóc, người mẫu, thiết kế và đội sản xuất.",
+        "Quản lý trang phục, phụ kiện, đồ mượn, đồ trả và rủi ro hư hỏng hoặc thất lạc."
+      ],
+      "tasks": [
+        "Nghiên cứu xu hướng, thương hiệu, đối tượng khách hàng và concept.",
+        "Lập bảng ý tưởng, bảng phối đồ và danh sách trang phục.",
+        "Liên hệ mượn, thuê hoặc chuẩn bị trang phục, phụ kiện.",
+        "Có mặt tại buổi chụp, quay hoặc sự kiện để chỉnh trang phục và xử lý phát sinh."
+      ],
+      "skills": [
+        "Phối đồ",
+        "Cảm quan màu sắc",
+        "Hiểu chất liệu và phom dáng",
+        "Làm việc với đội sản xuất"
+      ],
+      "degree": [
+        "Có thể học thiết kế thời trang, mỹ thuật ứng dụng, truyền thông, làm đẹp hoặc các khóa styling chuyên sâu.",
+        "Không bắt buộc bằng đại học nếu có hồ sơ năng lực tốt, kinh nghiệm thực tế và quan hệ nghề nghiệp."
+      ],
+      "day": [
+        "Sáng kiểm tra concept, lịch chụp, trang phục, phụ kiện và danh sách đồ.",
+        "Trong ngày làm việc với đội chụp, người mẫu, trang điểm, làm tóc và thương hiệu.",
+        "Cuối ngày kiểm kê đồ, ghi nhận tình trạng trang phục, trả đồ và lưu hình ảnh làm hồ sơ năng lực."
+      ],
+      "next": "Muốn lên Stylist cấp cao cần có phong cách rõ, hồ sơ năng lực tốt, hiểu thương hiệu và làm được concept độc lập."
+    },
+    {
+      "key": "stylist-hinh-anh",
+      "title": "Stylist hình ảnh",
+      "short": "Định hình tổng thể trang phục, màu sắc, phong cách và cảm nhận thị giác cho cá nhân, nghệ sĩ, thương hiệu hoặc chiến dịch.",
+      "subtitle": "Không chỉ phối đồ mà còn xây dựng thông điệp hình ảnh.",
+      "role": "Tạo dựng hình ảnh phù hợp với mục tiêu truyền thông, thương hiệu cá nhân, tính cách nhân vật hoặc định vị sản phẩm.",
+      "responsibilities": [
+        "Đảm bảo hình ảnh nhất quán với thông điệp và định vị.",
+        "Kiểm soát trang phục, màu sắc, phụ kiện, kiểu tóc, trang điểm và bối cảnh ở mức tổng thể.",
+        "Phối hợp với truyền thông, sản xuất nội dung, nhiếp ảnh và quản lý nghệ sĩ hoặc thương hiệu."
+      ],
+      "tasks": [
+        "Phân tích tính cách, mục tiêu hình ảnh và đối tượng người xem.",
+        "Xây dựng bảng định hướng phong cách.",
+        "Đề xuất trang phục, màu sắc, phụ kiện và cách xuất hiện.",
+        "Kiểm duyệt hình ảnh trước khi đăng tải hoặc công bố."
+      ],
+      "skills": [
+        "Định vị hình ảnh",
+        "Tư duy thương hiệu cá nhân",
+        "Cảm quan thị giác",
+        "Giao tiếp tư vấn"
+      ],
+      "degree": [
+        "Có thể học thời trang, truyền thông, mỹ thuật, làm đẹp, thiết kế hoặc xây dựng thương hiệu.",
+        "Kinh nghiệm thực tế và hồ sơ hình ảnh thường quan trọng hơn bằng cấp."
+      ],
+      "day": [
+        "Sáng phân tích lịch xuất hiện, nội dung truyền thông hoặc yêu cầu khách hàng.",
+        "Trong ngày chuẩn bị phương án hình ảnh, phối hợp với các bên và chỉnh sửa chi tiết.",
+        "Cuối ngày rà soát hình ảnh đã dùng, phản hồi của khách hàng và bài học cho lần sau."
+      ],
+      "next": "Có thể phát triển lên giám đốc hình ảnh nếu hiểu sâu thương hiệu, truyền thông, công chúng và quản lý đội sáng tạo."
+    },
+    {
+      "key": "stylist-ca-nhan",
+      "title": "Stylist cá nhân",
+      "short": "Tư vấn phong cách ăn mặc, tủ đồ, màu sắc, phom dáng và hình ảnh cá nhân cho khách hàng.",
+      "subtitle": "Phù hợp với thị trường chuyên gia, doanh nhân, người nổi tiếng, người đi làm và khách hàng muốn nâng cấp hình ảnh.",
+      "role": "Giúp khách hàng xây dựng phong cách phù hợp với vóc dáng, nghề nghiệp, lối sống, ngân sách và mục tiêu hình ảnh.",
+      "responsibilities": [
+        "Đảm bảo phong cách đề xuất phù hợp với cá tính, nhu cầu và đời sống thật của khách hàng.",
+        "Tư vấn mua sắm, sắp xếp tủ đồ, phối đồ và hình ảnh khi xuất hiện.",
+        "Giữ sự riêng tư, tôn trọng cơ thể, ngân sách và cảm xúc của khách hàng."
+      ],
+      "tasks": [
+        "Phỏng vấn khách hàng về mục tiêu, công việc, thói quen và ngân sách.",
+        "Phân tích dáng người, màu da, phong cách sống và tủ đồ hiện tại.",
+        "Đề xuất danh sách trang phục, cách phối và kế hoạch mua sắm.",
+        "Hướng dẫn khách hàng sử dụng tủ đồ hiệu quả theo từng hoàn cảnh."
+      ],
+      "skills": [
+        "Tư vấn cá nhân",
+        "Phân tích vóc dáng",
+        "Phối màu và phối đồ ứng dụng",
+        "Dịch vụ khách hàng"
+      ],
+      "degree": [
+        "Không bắt buộc bằng cấp cố định; có thể học thời trang, hình ảnh cá nhân, tư vấn phong cách, làm đẹp hoặc bán lẻ thời trang.",
+        "Uy tín cá nhân, phản hồi khách hàng và hình ảnh trước – sau rất quan trọng."
+      ],
+      "day": [
+        "Sáng chuẩn bị hồ sơ khách hàng, bảng gợi ý phong cách và lịch mua sắm hoặc thử đồ.",
+        "Trong ngày tư vấn trực tiếp, khảo sát tủ đồ, đi mua sắm hoặc phối đồ theo nhu cầu.",
+        "Cuối ngày gửi tổng hợp gợi ý, danh sách món nên mua, cách phối và lưu ý chăm sóc trang phục."
+      ],
+      "next": "Có thể phát triển thành stylist hình ảnh, tư vấn thương hiệu cá nhân hoặc mở dịch vụ styling riêng."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Cảm quan thẩm mỹ",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Phối đồ và phối màu",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu phom dáng, chất liệu và vóc dáng cơ thể",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Xây dựng concept hình ảnh",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp và tư vấn khách hàng",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ làm việc",
+      "items": [
+        {
+          "text": "Canva",
+          "url": ""
+        },
+        {
+          "text": "Pinterest",
+          "url": ""
+        },
+        {
+          "text": "Instagram",
+          "url": ""
+        },
+        {
+          "text": "TikTok",
+          "url": ""
+        },
+        {
+          "text": "Google Drive",
+          "url": ""
+        },
+        {
+          "text": "Notion",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Kiến thức nên học",
+      "items": [
+        {
+          "text": "Phối màu thời trang",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dáng người",
+          "url": ""
+        },
+        {
+          "text": "Chất liệu vải và phom dáng",
+          "url": ""
+        },
+        {
+          "text": "Lịch sử thời trang",
+          "url": ""
+        },
+        {
+          "text": "Xây dựng thương hiệu cá nhân",
+          "url": ""
+        },
+        {
+          "text": "Sản xuất hình ảnh thời trang",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh thời trang",
+          "url": ""
+        },
+        {
+          "text": "Chụp ảnh cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Biên tập hình ảnh",
+          "url": ""
+        },
+        {
+          "text": "Quan hệ với thương hiệu và cửa hàng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Gợi ý phối đồ cơ bản",
+      "Cao",
+      "Công cụ trí tuệ nhân tạo có thể tạo gợi ý phối đồ, bảng màu, phong cách và hình ảnh tham khảo rất nhanh, nhất là với nhu cầu phổ thông."
+    ],
+    [
+      "Tạo bảng ý tưởng hình ảnh",
+      "Cao",
+      "Trí tuệ nhân tạo có thể hỗ trợ tạo moodboard, gợi ý concept, hình minh họa và biến thể phong cách, giúp giảm thời gian chuẩn bị."
+    ],
+    [
+      "Tư vấn phong cách cá nhân chuyên sâu",
+      "Trung bình",
+      "Công cụ số có thể hỗ trợ gợi ý, nhưng vẫn khó thay thế việc quan sát trực tiếp vóc dáng, tính cách, ngân sách, tâm lý và hoàn cảnh sống của khách hàng."
+    ],
+    [
+      "Định hướng hình ảnh thương hiệu hoặc nghệ sĩ",
+      "Thấp – trung bình",
+      "Trí tuệ nhân tạo hỗ trợ nghiên cứu và mô phỏng, nhưng quyết định hình ảnh cần kinh nghiệm văn hóa, truyền thông, thẩm mỹ và trách nhiệm con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng trí tuệ nhân tạo như công cụ hỗ trợ nghiên cứu xu hướng, bảng ý tưởng và phương án phối đồ, không phụ thuộc hoàn toàn vào gợi ý tự động.",
+      "Phát triển gu thẩm mỹ riêng, khả năng kể chuyện bằng hình ảnh và hiểu bối cảnh văn hóa Việt Nam.",
+      "Học cách tư vấn cá nhân, lắng nghe khách hàng và xử lý tâm lý hình ảnh, vì đây là phần máy móc khó thay thế.",
+      "Xây dựng hồ sơ năng lực số, hình ảnh trước – sau, quy trình làm việc và kênh cá nhân để tạo niềm tin.",
+      "Kết hợp styling với trang điểm, chụp ảnh, truyền thông, thương hiệu cá nhân hoặc thiết kế thời trang để tăng giá trị."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu hình ảnh cá nhân tăng",
+      "Sự phát triển của mạng xã hội, thương mại điện tử, livestream, nghệ sĩ độc lập, chuyên gia và doanh nhân khiến nhu cầu xây dựng hình ảnh cá nhân tăng rõ."
+    ],
+    [
+      "Stylist phổ thông chịu cạnh tranh mạnh",
+      "Các công cụ gợi ý phối đồ, nội dung thời trang ngắn và mua sắm trực tuyến khiến người mới phải có gu riêng, dịch vụ tốt và kết quả thực tế rõ ràng."
+    ],
+    [
+      "Thị trường dịch chuyển sang dịch vụ trọn gói",
+      "Khách hàng ngày càng cần không chỉ phối đồ mà còn trang điểm, làm tóc, chụp ảnh, truyền thông cá nhân và định vị hình ảnh."
+    ],
+    [
+      "Thương hiệu cần hình ảnh nhất quán hơn",
+      "Các nhãn hàng thời trang, làm đẹp, nội thất, du lịch, giải trí và bán lẻ cần stylist để tạo hình ảnh đồng bộ trên nhiều kênh."
+    ],
+    [
+      "Tỉnh thành mới tạo thị trường rộng hơn",
+      "Sau sắp xếp đơn vị hành chính cấp tỉnh năm 2025, các vùng đô thị và kinh tế lớn như TP.HCM mở rộng, Đà Nẵng mới, Cần Thơ mới, Khánh Hòa mới có thể tạo cụm nhu cầu rộng hơn cho dịch vụ thời trang – hình ảnh."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Trang điểm",
+      "url": "/nghe-nghiep/trang-diem",
+      "desc": "Gần với stylist ở phần làm đẹp, hình ảnh cá nhân, chụp ảnh, sự kiện và dịch vụ cô dâu, nghệ sĩ, khách hàng cá nhân."
+    },
+    {
+      "title": "Thiết kế thời trang",
+      "url": "/nghe-nghiep/thiet-ke-thoi-trang",
+      "desc": "Phù hợp người muốn đi sâu vào sáng tạo trang phục, chất liệu, phom dáng, bộ sưu tập và thương hiệu thời trang."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Trung tâm lớn về thời trang, giải trí, truyền thông, thương mại điện tử, sự kiện, người nổi tiếng, studio và dịch vụ hình ảnh cá nhân; sau sáp nhập còn mở rộng không gian thị trường về phía Bình Dương và Bà Rịa – Vũng Tàu cũ."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhu cầu mạnh từ thương hiệu thời trang, truyền thông, nghệ sĩ, doanh nhân, chuyên gia, ảnh cưới, sự kiện và dịch vụ hình ảnh cá nhân."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Có lợi thế về du lịch, sự kiện, cưới hỏi, thương hiệu địa phương, khách sạn, nội dung hình ảnh và thị trường miền Trung mở rộng sau sáp nhập với Quảng Nam cũ."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Thị trường dịch vụ làm đẹp, cưới hỏi, sự kiện, bán lẻ thời trang và hình ảnh cá nhân tại trung tâm vùng Tây Nam Bộ mở rộng."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Trung bình – cao",
+      "Nhu cầu gắn với du lịch, nghỉ dưỡng, ảnh cưới, sự kiện, thời trang resort, khách sạn và nội dung hình ảnh tại khu vực ven biển."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Thị trường đô thị, dịch vụ, cưới hỏi, bán lẻ, sự kiện và thời trang có dư địa phát triển cùng cụm kinh tế phía Bắc mở rộng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ deadline gấp, thay đổi concept, thiếu đồ, sai size, hỏng trang phục hoặc yêu cầu khó từ khách hàng.",
+        "Buổi chụp, sự kiện hoặc ngày diễn có thể kéo dài nhiều giờ và cần xử lý sự cố ngay tại chỗ.",
+        "Người làm tự do phải tự tìm khách, báo giá, chốt hợp đồng, quản lý lịch và chăm sóc quan hệ."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Lịch làm việc không cố định, thường bận vào cuối tuần, mùa cưới, mùa sự kiện, mùa ra mắt bộ sưu tập hoặc chiến dịch thương hiệu.",
+        "Người làm văn phòng cho thương hiệu có lịch ổn định hơn nhưng vẫn có giai đoạn cao điểm theo chiến dịch.",
+        "Khi lên cấp quản lý hình ảnh hoặc sáng tạo, thời gian linh hoạt hơn nhưng trách nhiệm và áp lực quyết định cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Di chuyển nhiều, mang vác đồ, đứng lâu trong buổi chụp hoặc sự kiện có thể gây mệt mỏi thể chất.",
+        "Áp lực thẩm mỹ, phản hồi công chúng và yêu cầu hoàn hảo có thể gây căng thẳng tinh thần.",
+        "Cần chú ý nghỉ ngơi, quản lý lịch, bảo vệ giọng nói, lưng, vai gáy và cảm xúc khi làm dịch vụ cá nhân."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Stylist không chỉ là người phối đồ đẹp mà còn là người quản lý rất nhiều chi tiết hậu trường.",
+        "Gu thẩm mỹ tốt chưa đủ; cần đúng giờ, giữ đồ kỹ, giao tiếp khéo và biết làm khách hàng tin tưởng.",
+        "Thu nhập có thể cao nhưng thường không đều nếu chưa có thương hiệu cá nhân, mạng lưới khách hàng và quy trình làm việc tốt.",
+        "Người đi xa thường biết kết hợp thẩm mỹ với truyền thông, kinh doanh, thương hiệu và tâm lý khách hàng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ chạy theo xu hướng mà không hiểu cá tính, vóc dáng và mục tiêu hình ảnh của khách hàng.",
+    "Không chuẩn bị phương án dự phòng cho trang phục, phụ kiện, size, thời tiết hoặc thay đổi lịch.",
+    "Thiếu kỹ năng quản lý đồ mượn, đồ thuê, hóa đơn, tình trạng trang phục và trách nhiệm bồi thường.",
+    "Không xây hồ sơ năng lực rõ ràng nên khó thuyết phục khách hàng hoặc thương hiệu.",
+    "Dùng quá nhiều hình ảnh tham khảo nhưng không tạo được góc nhìn và phong cách riêng.",
+    "Không biết báo giá, chốt phạm vi công việc, đặt cọc và điều khoản hủy lịch khi làm tự do.",
+    "Giao tiếp thiếu tinh tế khiến khách hàng cảm thấy bị chê bai vóc dáng hoặc gu cá nhân."
+  ],
+  "faq": [
+    [
+      "Nghề Stylist có cần bằng đại học không?",
+      "Không bắt buộc trong nhiều trường hợp. Bằng cấp về thời trang, mỹ thuật, truyền thông hoặc làm đẹp là lợi thế, nhưng hồ sơ năng lực, gu thẩm mỹ, kinh nghiệm thực tế, quan hệ nghề nghiệp và phản hồi khách hàng thường quan trọng hơn."
+    ],
+    [
+      "Người mới nên bắt đầu nghề Stylist như thế nào?",
+      "Nên bắt đầu bằng học phối đồ, phối màu, phom dáng, chất liệu, xu hướng, cách làm moodboard, hỗ trợ các buổi chụp và xây hồ sơ năng lực từ dự án nhỏ. Có thể làm trợ lý stylist, cộng tác viên cho studio, cửa hàng thời trang hoặc đội chụp ảnh."
+    ],
+    [
+      "Stylist khác thiết kế thời trang như thế nào?",
+      "Stylist chọn, phối và định hướng hình ảnh từ trang phục, phụ kiện, bối cảnh và con người. Thiết kế thời trang tập trung tạo ra trang phục, phom dáng, chất liệu, bộ sưu tập và sản phẩm thời trang."
+    ],
+    [
+      "Stylist cá nhân có thị trường không?",
+      "Có. Nhu cầu đến từ người đi làm, doanh nhân, chuyên gia, người bán hàng cá nhân, cô dâu chú rể, nghệ sĩ, người làm nội dung và khách hàng muốn nâng cấp hình ảnh trên mạng xã hội hoặc trong công việc."
+    ],
+    [
+      "AI có làm nghề Stylist mất việc không?",
+      "Trí tuệ nhân tạo sẽ thay thế hoặc hỗ trợ mạnh phần gợi ý phối đồ phổ thông và tạo bảng ý tưởng. Nhưng stylist giỏi vẫn cần khả năng quan sát con người thật, xử lý cảm xúc, hiểu văn hóa, thương hiệu, bối cảnh và chịu trách nhiệm cho hình ảnh cuối cùng."
+    ],
+    [
+      "Thu nhập nghề Stylist có ổn định không?",
+      "Giai đoạn đầu thường chưa ổn định, nhất là khi làm tự do. Thu nhập ổn định hơn khi làm cho thương hiệu, studio, công ty truyền thông hoặc khi đã có tệp khách hàng, thương hiệu cá nhân và dịch vụ rõ ràng."
+    ],
+    [
+      "Nam giới có làm Stylist được không?",
+      "Có. Nghề này không giới hạn giới tính. Điều quan trọng là gu thẩm mỹ, khả năng hiểu con người, giao tiếp, cập nhật xu hướng, xử lý chi tiết và xây dựng uy tín nghề nghiệp."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kiến trúc TP.HCM",
+      "strength": "Phù hợp người muốn học nền tảng mỹ thuật, thiết kế, tạo hình và tư duy thẩm mỹ ứng dụng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Mỹ thuật Công nghiệp",
+      "strength": "Có thế mạnh về mỹ thuật ứng dụng, thiết kế, màu sắc, bố cục và tư duy thị giác.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp Dệt May Hà Nội",
+      "strength": "Phù hợp người muốn học thời trang, chất liệu, may mặc, sản phẩm và ngành công nghiệp thời trang.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Văn Lang",
+      "strength": "Có các hướng đào tạo liên quan đến mỹ thuật, thiết kế, truyền thông và sáng tạo hình ảnh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Hoa Sen",
+      "strength": "Phù hợp người quan tâm đến thời trang, thiết kế, truyền thông, dịch vụ và môi trường sáng tạo.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Stylist là nghề giàu tính sáng tạo, phù hợp với người có gu thẩm mỹ, thích thời trang, hình ảnh và làm việc với con người. Nghề này có cơ hội tốt trong bối cảnh mạng xã hội, thương mại điện tử, giải trí, làm đẹp và thương hiệu cá nhân phát triển mạnh. Tuy nhiên, để đi xa, người làm Stylist cần vượt khỏi việc phối đồ đẹp, nâng cấp lên tư duy hình ảnh, concept, thương hiệu, truyền thông, dịch vụ khách hàng, quản lý đội nhóm và định hướng sáng tạo."
+}

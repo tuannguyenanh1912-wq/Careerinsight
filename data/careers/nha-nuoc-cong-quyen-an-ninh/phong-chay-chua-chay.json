@@ -1,0 +1,740 @@
+{
+  "context": {
+    "field": "Nhà nước – Công quyền – An ninh",
+    "fieldUrl": "/linh-vuc/nha-nuoc-cong-quyen-an-ninh",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Phòng cháy chữa cháy",
+  "lead": "Nghề phòng cháy chữa cháy phù hợp với người có tinh thần kỷ luật, sức khỏe tốt, dũng cảm, thích phục vụ cộng đồng và chịu được áp lực nguy hiểm thực tế. Đây là nghề thuộc nhóm công quyền – an ninh, gắn với bảo vệ tính mạng, tài sản, an toàn xã hội và trật tự đô thị. Sau khi Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ số 55/2024/QH15 có hiệu lực từ ngày 01/07/2025, yêu cầu về chuyên môn, kiểm tra an toàn PCCC, cứu nạn cứu hộ, tuyên truyền, thẩm duyệt, huấn luyện và quản lý rủi ro cháy nổ ngày càng cao. Người muốn đi xa trong nghề không chỉ cần bản lĩnh hiện trường mà còn phải hiểu pháp luật, kỹ thuật hệ thống PCCC, chỉ huy tác chiến, quản lý lực lượng và phối hợp đa cơ quan.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "2/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "10/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Kỷ luật cao",
+        "ci-good"
+      ],
+      [
+        "Dũng cảm",
+        "ci-good"
+      ],
+      [
+        "Thể lực tốt",
+        "ci-good"
+      ],
+      [
+        "Chịu nguy hiểm thực tế",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người sợ môi trường rủi ro",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Tinh thần phục vụ cộng đồng",
+        "Rất cao"
+      ],
+      [
+        "Sức khỏe – thể lực",
+        "Rất cao"
+      ],
+      [
+        "Tư duy kỷ luật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp tuyên truyền",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Có ý thức kỷ luật, chấp hành mệnh lệnh và quy trình nghiêm ngặt.",
+      "Giữ bình tĩnh trong tình huống khẩn cấp, cháy nổ, tai nạn hoặc cứu nạn cứu hộ.",
+      "Có thể lực, sức bền, phản xạ nhanh và tinh thần đồng đội tốt.",
+      "Hiểu pháp luật PCCC, quy chuẩn kỹ thuật, phương án chữa cháy và kỹ năng tuyên truyền an toàn.",
+      "Biết phối hợp với công an địa phương, chính quyền, cơ sở sản xuất, tòa nhà, khu công nghiệp và lực lượng dân phòng."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Phòng cháy chữa cháy"
+    ],
+    [
+      "Tên quốc tế",
+      "Fire Prevention, Firefighting and Rescue"
+    ],
+    [
+      "Lĩnh vực",
+      "Nhà nước – công quyền – an ninh"
+    ],
+    [
+      "Nhóm tính chất",
+      "Công quyền, an toàn cộng đồng, hiện trường nguy hiểm, kỹ thuật và chỉ huy"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–45"
+    ],
+    [
+      "Môi trường",
+      "Đơn vị PCCC, công trường, nhà xưởng, khu dân cư, tòa nhà, hiện trường cháy nổ và cứu nạn cứu hộ"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Rất cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Công an địa phương, chính quyền, ban quản lý tòa nhà, khu công nghiệp, doanh nghiệp, HSE, y tế, cấp cứu, điện lực, đô thị, lực lượng dân phòng và PCCC cơ sở"
+    ]
+  ],
+  "path": [
+    {
+      "key": "can-bo-pccc",
+      "title": "Cán bộ PCCC",
+      "income": "8–15 triệu/tháng tùy cấp bậc, thâm niên, phụ cấp và địa bàn",
+      "desc": "Cấp khởi đầu trong lực lượng PCCC, tham gia công tác phòng cháy, chữa cháy, cứu nạn cứu hộ, tuyên truyền, kiểm tra cơ sở hoặc trực chiến theo phân công.",
+      "insight": "Đây là giai đoạn xây nền tảng về kỷ luật lực lượng, thể lực, nghiệp vụ chữa cháy, cứu nạn cứu hộ, pháp luật PCCC và cách làm việc với người dân, doanh nghiệp, cơ sở có nguy cơ cháy nổ.",
+      "tasks": [
+        "Tham gia trực ban, trực chiến và sẵn sàng xuất động khi có sự cố",
+        "Thực hiện nhiệm vụ chữa cháy, cứu nạn cứu hộ theo phân công",
+        "Hỗ trợ kiểm tra, hướng dẫn an toàn PCCC tại cơ sở",
+        "Tham gia tuyên truyền, huấn luyện kỹ năng PCCC cho cộng đồng",
+        "Bảo quản phương tiện, thiết bị, đồ bảo hộ và hồ sơ nghiệp vụ"
+      ],
+      "skills": [
+        "Thể lực và sức bền",
+        "Nghiệp vụ PCCC cơ bản",
+        "Kỹ năng cứu nạn cứu hộ",
+        "Kỷ luật lực lượng",
+        "Giao tiếp với người dân và cơ sở"
+      ],
+      "next": [
+        "Nắm chắc quy trình xuất động, đội hình chữa cháy và cứu nạn cứu hộ",
+        "Hiểu các nhóm nguy cơ cháy nổ phổ biến trong nhà dân, chung cư, kho xưởng, cơ sở kinh doanh",
+        "Rèn kỹ năng sử dụng phương tiện chữa cháy, mặt nạ, dây cứu nạn, máy bơm và thiết bị bảo hộ",
+        "Học cách lập biên bản, ghi nhận hiện trường và báo cáo nghiệp vụ",
+        "Giữ nền tảng thể lực, tâm lý ổn định và tác phong kỷ luật"
+      ],
+      "fdi": {
+        "salary": "15–30 triệu/tháng nếu chuyển sang bộ phận an toàn, PCCC hoặc HSE trong khu công nghiệp/nhà máy FDI",
+        "english": "Tiếng Anh giao tiếp và thuật ngữ an toàn, PCCC, cứu hộ là lợi thế khi làm với nhà máy, nhà thầu hoặc chuyên gia nước ngoài.",
+        "skills": "Hiểu hệ thống báo cháy, chữa cháy, sơ tán, huấn luyện PCCC, kiểm tra an toàn và báo cáo sự cố.",
+        "discipline": "Môi trường FDI yêu cầu tuân thủ quy trình, hồ sơ, diễn tập, báo cáo và kiểm tra định kỳ rất chặt chẽ."
+      }
+    },
+    {
+      "key": "can-bo-pccc-cap-cao",
+      "title": "Cán bộ cấp cao",
+      "income": "12–22 triệu/tháng tùy cấp bậc, thâm niên, phụ cấp và vị trí công tác",
+      "desc": "Cán bộ có kinh nghiệm hơn, có thể phụ trách nhóm nhiệm vụ chuyên môn như kiểm tra an toàn PCCC, tuyên truyền huấn luyện, thẩm định hồ sơ cơ sở hoặc chỉ huy tổ công tác nhỏ.",
+      "insight": "Giai đoạn này người làm PCCC cần chuyển từ thực hiện nhiệm vụ sang hướng dẫn, kiểm tra, đánh giá rủi ro và hỗ trợ chỉ huy trong tình huống phức tạp.",
+      "tasks": [
+        "Hướng dẫn cơ sở xây dựng và thực tập phương án chữa cháy",
+        "Tham gia kiểm tra điều kiện an toàn PCCC",
+        "Phối hợp xử lý vi phạm, kiến nghị khắc phục nguy cơ cháy nổ",
+        "Hỗ trợ chỉ huy khi chữa cháy hoặc cứu nạn cứu hộ",
+        "Tổng hợp báo cáo, hồ sơ nghiệp vụ và dữ liệu cơ sở"
+      ],
+      "skills": [
+        "Pháp luật PCCC và CNCH",
+        "Đánh giá nguy cơ cháy nổ",
+        "Tuyên truyền và huấn luyện",
+        "Viết báo cáo nghiệp vụ",
+        "Phối hợp liên ngành"
+      ],
+      "next": [
+        "Hiểu sâu Luật PCCC và CNCH, nghị định, thông tư, tiêu chuẩn và quy chuẩn liên quan",
+        "Có năng lực đánh giá rủi ro tại cơ sở sản xuất, chung cư, chợ, kho bãi, công trình công cộng",
+        "Rèn kỹ năng chỉ huy tổ đội nhỏ trong tình huống khẩn cấp",
+        "Biết tổ chức diễn tập, huấn luyện và tuyên truyền cho nhiều nhóm đối tượng",
+        "Tăng năng lực phân tích nguyên nhân sự cố và đề xuất biện pháp phòng ngừa"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng nếu chuyển sang chuyên viên an toàn PCCC, HSE hoặc quản lý an ninh – an toàn nhà máy",
+        "english": "Cần đọc hiểu quy trình an toàn, tài liệu thiết bị và báo cáo sự cố bằng tiếng Anh.",
+        "skills": "Risk assessment, emergency response, fire safety inspection, training, permit-to-work là lợi thế.",
+        "discipline": "Yêu cầu quản lý hồ sơ, tuân thủ tiêu chuẩn nội bộ, diễn tập và audit định kỳ."
+      }
+    },
+    {
+      "key": "doi-pho-pccc",
+      "title": "Đội phó PCCC",
+      "income": "18–30 triệu/tháng tùy cấp bậc, phụ cấp trách nhiệm, thâm niên và địa bàn",
+      "desc": "Cấp quản lý trực tiếp hỗ trợ đội trưởng điều hành lực lượng, phân công nhiệm vụ, theo dõi huấn luyện, kiểm tra và tham gia chỉ huy hiện trường.",
+      "insight": "Đội phó là bước ngoặt từ chuyên môn cá nhân sang quản lý lực lượng. Người ở cấp này cần biết tổ chức ca trực, duy trì kỷ luật, huấn luyện đội hình và hỗ trợ chỉ huy tác chiến an toàn.",
+      "tasks": [
+        "Phân công ca trực, nhiệm vụ và lực lượng trong đội",
+        "Kiểm tra tình trạng phương tiện, thiết bị và quân số",
+        "Tổ chức huấn luyện nghiệp vụ, diễn tập và rèn luyện thể lực",
+        "Tham gia chỉ huy tại hiện trường theo phân cấp",
+        "Phối hợp kiểm tra, tuyên truyền và hướng dẫn PCCC tại địa bàn hoặc cơ sở"
+      ],
+      "skills": [
+        "Quản lý đội nhóm",
+        "Chỉ huy hiện trường",
+        "Huấn luyện nghiệp vụ",
+        "Kiểm soát kỷ luật",
+        "Giao tiếp với cơ sở và chính quyền địa phương"
+      ],
+      "next": [
+        "Làm chủ kỹ năng chỉ huy đội hình chữa cháy và cứu nạn cứu hộ",
+        "Biết đánh giá nguy cơ tại hiện trường và bảo vệ an toàn cho lực lượng",
+        "Quản lý tốt hồ sơ, phương tiện, nhân sự, lịch trực và kế hoạch huấn luyện",
+        "Rèn kỹ năng xử lý khủng hoảng, truyền đạt mệnh lệnh rõ ràng",
+        "Xây dựng uy tín với cấp dưới, cấp trên và đơn vị phối hợp"
+      ],
+      "fdi": {
+        "salary": "35–60 triệu/tháng nếu chuyển sang trưởng nhóm HSE, trưởng nhóm ứng phó khẩn cấp hoặc quản lý an toàn nhà máy",
+        "english": "Cần giao tiếp công việc, hướng dẫn diễn tập và báo cáo sự cố cơ bản bằng tiếng Anh.",
+        "skills": "Emergency response team leadership, safety training, incident command, fire system coordination.",
+        "discipline": "Áp lực cao về diễn tập, kiểm tra nội bộ, điều tra sự cố và chuẩn hóa quy trình ứng phó."
+      }
+    },
+    {
+      "key": "doi-truong-pccc",
+      "title": "Đội trưởng PCCC",
+      "income": "25–45 triệu/tháng tùy cấp bậc, phụ cấp trách nhiệm, thâm niên và quy mô đơn vị",
+      "desc": "Người chịu trách nhiệm quản lý đội PCCC, tổ chức lực lượng, chỉ huy nhiệm vụ chữa cháy, cứu nạn cứu hộ, kiểm tra an toàn và phối hợp địa bàn.",
+      "insight": "Đội trưởng không chỉ ra hiện trường mà còn phải quản lý con người, kế hoạch, phương tiện, địa bàn, cơ sở nguy cơ cao và chất lượng huấn luyện của toàn đội.",
+      "tasks": [
+        "Điều hành hoạt động của đội PCCC",
+        "Chỉ huy hoặc tham gia chỉ huy chữa cháy, cứu nạn cứu hộ",
+        "Quản lý kế hoạch kiểm tra, tuyên truyền, huấn luyện và diễn tập",
+        "Phối hợp với chính quyền, công an địa phương, doanh nghiệp và lực lượng PCCC cơ sở",
+        "Báo cáo tình hình, đề xuất phương án bảo đảm an toàn PCCC trên địa bàn"
+      ],
+      "skills": [
+        "Lãnh đạo lực lượng",
+        "Chỉ huy tác chiến",
+        "Quản lý địa bàn và cơ sở nguy cơ",
+        "Phân tích rủi ro cháy nổ",
+        "Ra quyết định trong khẩn cấp"
+      ],
+      "next": [
+        "Nắm vững chiến lược phòng ngừa cháy nổ trên địa bàn",
+        "Có năng lực điều phối nhiều lực lượng trong sự cố lớn",
+        "Hiểu quản trị nhân sự, huấn luyện, phương tiện và ngân sách đơn vị",
+        "Biết làm việc với lãnh đạo địa phương, doanh nghiệp lớn và cơ quan truyền thông khi cần",
+        "Phát triển tư duy quản lý cấp phòng và chính sách an toàn công cộng"
+      ],
+      "fdi": {
+        "salary": "50–90 triệu/tháng nếu chuyển sang quản lý HSE, quản lý an ninh – an toàn hoặc quản lý ứng phó khẩn cấp trong tập đoàn lớn",
+        "english": "Cần tiếng Anh làm việc khá tốt nếu quản lý an toàn tại nhà máy, khu công nghiệp hoặc dự án quốc tế.",
+        "skills": "Crisis management, fire safety management, audit, contractor safety, emergency planning.",
+        "discipline": "Yêu cầu cao về năng lực lãnh đạo, hồ sơ pháp lý, đào tạo định kỳ và trách nhiệm khi xảy ra sự cố."
+      }
+    },
+    {
+      "key": "truong-phong-pccc",
+      "title": "Trưởng phòng PCCC",
+      "income": "35–70+ triệu/tháng tùy cấp bậc, chức vụ, phụ cấp, thâm niên và quy mô địa bàn",
+      "desc": "Cấp quản lý cao trong lộ trình PCCC, chịu trách nhiệm định hướng, quản lý lực lượng, tổ chức công tác phòng ngừa, chữa cháy, cứu nạn cứu hộ, kiểm tra và tham mưu chính sách trên địa bàn hoặc đơn vị.",
+      "insight": "Ở cấp trưởng phòng, năng lực hiện trường chỉ là nền tảng. Điều quan trọng hơn là quản trị lực lượng, tham mưu chiến lược, quản lý rủi ro hệ thống, phối hợp liên ngành và xây dựng năng lực phòng ngừa cháy nổ cho toàn địa bàn.",
+      "tasks": [
+        "Quản lý và chỉ đạo công tác PCCC và CNCH của phòng hoặc địa bàn",
+        "Tham mưu kế hoạch, phương án, quy trình và chương trình phòng ngừa cháy nổ",
+        "Điều phối các đội, bộ phận nghiệp vụ và lực lượng liên quan",
+        "Chỉ đạo kiểm tra an toàn PCCC, huấn luyện, tuyên truyền và diễn tập quy mô lớn",
+        "Làm việc với lãnh đạo địa phương, cơ quan chức năng, doanh nghiệp, khu công nghiệp và đơn vị trọng điểm"
+      ],
+      "skills": [
+        "Quản trị lực lượng",
+        "Tham mưu chính sách",
+        "Quản lý rủi ro công cộng",
+        "Lãnh đạo cấp cao",
+        "Phối hợp liên ngành và truyền thông khủng hoảng"
+      ],
+      "next": [
+        "Mở rộng vai trò quản lý an toàn công cộng ở cấp cao hơn",
+        "Tham gia xây dựng chính sách, tiêu chuẩn, chương trình huấn luyện hoặc quản lý nhà nước về PCCC",
+        "Phát triển năng lực điều hành liên ngành trong khủng hoảng lớn",
+        "Đóng góp vào đào tạo, nghiên cứu, cải tiến quy trình và chuyển đổi số trong PCCC",
+        "Sau khi rời lực lượng có thể chuyển sang tư vấn an toàn, HSE cấp cao hoặc quản lý rủi ro doanh nghiệp"
+      ],
+      "fdi": {
+        "salary": "80–150+ triệu/tháng nếu chuyển sang giám đốc HSE, giám đốc an ninh – an toàn hoặc cố vấn quản lý rủi ro trong tập đoàn lớn",
+        "english": "Cần tiếng Anh chuyên nghiệp nếu làm việc với tập đoàn quốc tế, audit khu vực hoặc tiêu chuẩn an toàn toàn cầu.",
+        "skills": "Enterprise risk management, crisis leadership, safety governance, emergency management, compliance.",
+        "discipline": "Yêu cầu trách nhiệm rất cao, minh bạch, quản trị hệ thống, chuẩn hóa hồ sơ và năng lực ra quyết định cấp chiến lược."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "can-bo-pccc",
+      "title": "Cán bộ PCCC",
+      "short": "Thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn cứu hộ, tuyên truyền và hướng dẫn an toàn PCCC.",
+      "subtitle": "Vai trò nền tảng trong lực lượng PCCC và CNCH.",
+      "role": "Tham gia bảo đảm an toàn PCCC cho cộng đồng, cơ sở, khu dân cư, nhà xưởng, tòa nhà và hiện trường sự cố.",
+      "responsibilities": [
+        "Sẵn sàng xuất động khi có cháy, nổ, tai nạn hoặc yêu cầu cứu nạn cứu hộ.",
+        "Hỗ trợ kiểm tra, hướng dẫn và tuyên truyền an toàn PCCC.",
+        "Duy trì kỷ luật, thể lực, phương tiện, thiết bị và hồ sơ nghiệp vụ."
+      ],
+      "tasks": [
+        "Trực ban, trực chiến và kiểm tra phương tiện.",
+        "Tham gia chữa cháy, cứu người, cứu tài sản và bảo vệ hiện trường.",
+        "Hướng dẫn cơ sở sử dụng bình chữa cháy, lối thoát nạn và phương án sơ tán.",
+        "Ghi nhận thông tin, lập báo cáo và tham gia rút kinh nghiệm sau sự cố."
+      ],
+      "skills": [
+        "Nghiệp vụ PCCC",
+        "Kỹ năng cứu nạn cứu hộ",
+        "Thể lực",
+        "Kỷ luật",
+        "Giao tiếp cộng đồng"
+      ],
+      "degree": [
+        "Phù hợp với người theo hệ đào tạo trong lực lượng Công an nhân dân, đặc biệt chuyên ngành PCCC và CNCH.",
+        "Một số vị trí nghiệp vụ, nghĩa vụ hoặc hỗ trợ có thể yêu cầu điều kiện tuyển chọn riêng theo quy định từng năm.",
+        "Cần đáp ứng yêu cầu sức khỏe, lý lịch, phẩm chất chính trị, kỷ luật và tiêu chuẩn tuyển dụng của ngành."
+      ],
+      "day": [
+        "Sáng kiểm tra quân số, phương tiện, thiết bị và kế hoạch công tác.",
+        "Trong ngày trực chiến, huấn luyện, kiểm tra cơ sở hoặc tuyên truyền PCCC.",
+        "Khi có sự cố phải xuất động nhanh, phối hợp chữa cháy, cứu nạn cứu hộ và báo cáo sau nhiệm vụ."
+      ],
+      "next": "Muốn phát triển cần vững nghiệp vụ, thể lực, pháp luật PCCC, kỹ năng hiện trường và khả năng báo cáo, phối hợp."
+    },
+    {
+      "key": "chien-si-cuu-ho-cuu-nan",
+      "title": "Chiến sĩ cứu hộ cứu nạn",
+      "short": "Tham gia cứu người, cứu nạn, cứu hộ trong cháy nổ, tai nạn, sự cố công trình, nước, độ cao hoặc không gian hạn chế.",
+      "subtitle": "Vị trí đòi hỏi thể lực, tâm lý vững và kỹ năng hiện trường rất cao.",
+      "role": "Thực hiện nhiệm vụ cứu người, hỗ trợ thoát nạn, tiếp cận nạn nhân và xử lý tình huống nguy hiểm theo mệnh lệnh chỉ huy.",
+      "responsibilities": [
+        "Bảo vệ tính mạng người dân và đồng đội trong tình huống nguy hiểm.",
+        "Sử dụng đúng thiết bị cứu nạn, cứu hộ và bảo hộ cá nhân.",
+        "Tuân thủ mệnh lệnh, quy trình an toàn và phương án tác chiến."
+      ],
+      "tasks": [
+        "Tiếp cận hiện trường cháy, sập đổ, tai nạn hoặc mắc kẹt.",
+        "Sử dụng dây, thang, thiết bị cắt phá, mặt nạ, bình dưỡng khí và thiết bị cứu nạn.",
+        "Hỗ trợ sơ cứu ban đầu và đưa nạn nhân ra khỏi vùng nguy hiểm.",
+        "Tham gia huấn luyện leo dây, cứu hộ dưới nước, không gian hạn chế hoặc tình huống phức tạp."
+      ],
+      "skills": [
+        "Thể lực và sức bền",
+        "Bình tĩnh trong khẩn cấp",
+        "Kỹ thuật cứu nạn cứu hộ",
+        "Làm việc đội nhóm",
+        "Tuân thủ quy trình an toàn"
+      ],
+      "degree": [
+        "Ưu tiên đào tạo trong lực lượng PCCC và CNCH hoặc các chương trình huấn luyện nghiệp vụ cứu nạn cứu hộ.",
+        "Cần đáp ứng tiêu chuẩn sức khỏe, tâm lý, kỹ luật và kỹ năng sử dụng thiết bị chuyên dụng.",
+        "Các chứng chỉ sơ cấp cứu, bơi cứu hộ, làm việc trên cao hoặc cứu hộ chuyên biệt là lợi thế trong môi trường liên quan."
+      ],
+      "day": [
+        "Huấn luyện thể lực, kỹ năng cứu nạn và sử dụng thiết bị.",
+        "Kiểm tra phương tiện, đồ bảo hộ, bình khí, dây, thang và dụng cụ chuyên dụng.",
+        "Xuất động khi có sự cố và tham gia rút kinh nghiệm sau nhiệm vụ."
+      ],
+      "next": "Có thể phát triển thành cán bộ chỉ huy tổ cứu nạn, đội phó, đội trưởng hoặc chuyển ngang sang HSE ứng phó khẩn cấp."
+    },
+    {
+      "key": "kiem-tra-an-toan-pccc",
+      "title": "Kiểm tra an toàn PCCC",
+      "short": "Kiểm tra điều kiện an toàn cháy nổ, hồ sơ, phương tiện, lối thoát nạn và việc chấp hành quy định PCCC tại cơ sở.",
+      "subtitle": "Vai trò thiên về pháp luật, rủi ro, hồ sơ và hướng dẫn cơ sở phòng ngừa cháy nổ.",
+      "role": "Đánh giá nguy cơ cháy nổ, hướng dẫn cơ sở tuân thủ quy định, kiến nghị khắc phục thiếu sót và góp phần phòng ngừa sự cố.",
+      "responsibilities": [
+        "Kiểm tra việc duy trì điều kiện an toàn PCCC.",
+        "Phát hiện nguy cơ cháy nổ, sai phạm hoặc thiếu sót trong vận hành.",
+        "Hướng dẫn cơ sở lập hồ sơ, phương án, diễn tập và khắc phục rủi ro."
+      ],
+      "tasks": [
+        "Kiểm tra bình chữa cháy, hệ thống báo cháy, chữa cháy, lối thoát nạn và nguồn nước.",
+        "Rà soát hồ sơ quản lý PCCC, phương án chữa cháy và biên bản diễn tập.",
+        "Làm việc với chủ cơ sở, ban quản lý tòa nhà, nhà xưởng hoặc khu công nghiệp.",
+        "Lập biên bản, báo cáo, kiến nghị và theo dõi việc khắc phục."
+      ],
+      "skills": [
+        "Pháp luật PCCC",
+        "Đọc hồ sơ kỹ thuật",
+        "Đánh giá rủi ro cháy nổ",
+        "Giao tiếp và hướng dẫn cơ sở",
+        "Lập biên bản và báo cáo"
+      ],
+      "degree": [
+        "Phù hợp với người có nền tảng PCCC và CNCH, kỹ thuật an toàn, xây dựng, cơ điện hoặc quản lý nhà nước về an toàn.",
+        "Trong lực lượng công an cần đáp ứng tiêu chuẩn chức danh và phân công nghiệp vụ.",
+        "Nếu làm ở doanh nghiệp, cần hiểu quy định PCCC, hệ thống kỹ thuật tòa nhà/nhà máy và hồ sơ pháp lý."
+      ],
+      "day": [
+        "Sáng chuẩn bị kế hoạch kiểm tra, hồ sơ cơ sở và danh mục cần rà soát.",
+        "Trong ngày kiểm tra hiện trường, làm việc với đại diện cơ sở và ghi nhận rủi ro.",
+        "Chiều lập biên bản, tổng hợp kiến nghị và theo dõi việc khắc phục."
+      ],
+      "next": "Có thể phát triển lên cán bộ cấp cao, đội phó phụ trách kiểm tra hoặc chuyển sang HSE, an toàn nhà máy, quản lý tòa nhà."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Nghiệp vụ PCCC và CNCH",
+      "level": "96%",
+      "percent": "96%",
+      "url": ""
+    },
+    {
+      "name": "Thể lực và tâm lý hiện trường",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Pháp luật, tiêu chuẩn và quy chuẩn PCCC",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Chỉ huy, phối hợp và làm việc đội nhóm",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Tuyên truyền, huấn luyện và kiểm tra an toàn",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phương tiện và thiết bị",
+      "items": [
+        {
+          "text": "Xe chữa cháy",
+          "url": ""
+        },
+        {
+          "text": "Máy bơm chữa cháy",
+          "url": ""
+        },
+        {
+          "text": "Bình chữa cháy",
+          "url": ""
+        },
+        {
+          "text": "Bình dưỡng khí",
+          "url": ""
+        },
+        {
+          "text": "Mặt nạ phòng độc",
+          "url": ""
+        },
+        {
+          "text": "Dây cứu nạn, thang, thiết bị cắt phá",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị thông tin liên lạc",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Kiến thức/chứng chỉ",
+      "items": [
+        {
+          "text": "Nghiệp vụ phòng cháy chữa cháy",
+          "url": ""
+        },
+        {
+          "text": "Nghiệp vụ cứu nạn cứu hộ",
+          "url": ""
+        },
+        {
+          "text": "Huấn luyện an toàn lao động",
+          "url": ""
+        },
+        {
+          "text": "Sơ cấp cứu",
+          "url": ""
+        },
+        {
+          "text": "Chỉ huy chữa cháy và cứu nạn cứu hộ",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh kỹ thuật an toàn",
+          "url": ""
+        },
+        {
+          "text": "Hiểu hệ thống báo cháy và chữa cháy tự động",
+          "url": ""
+        },
+        {
+          "text": "Đánh giá rủi ro cháy nổ",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng huấn luyện cộng đồng",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng bản đồ số, camera, drone và dữ liệu hiện trường",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Phân tích hồ sơ, văn bản và báo cáo PCCC",
+      "Trung bình",
+      "AI có thể hỗ trợ tóm tắt quy định, rà soát hồ sơ, lập báo cáo và chuẩn hóa biểu mẫu, nhưng vẫn cần cán bộ chịu trách nhiệm pháp lý và kiểm tra thực tế."
+    ],
+    [
+      "Giám sát nguy cơ cháy nổ bằng cảm biến, camera và dữ liệu",
+      "Trung bình",
+      "Công nghệ có thể cảnh báo sớm, phân tích hình ảnh, nhiệt độ, khói hoặc bất thường, nhưng quyết định xử lý và chỉ huy vẫn cần con người."
+    ],
+    [
+      "Chữa cháy, cứu người và cứu nạn hiện trường",
+      "Thấp",
+      "Đây là công việc nguy hiểm, nhiều biến động, phụ thuộc vào địa hình, con người, khói, nhiệt, cấu trúc công trình và mệnh lệnh chỉ huy."
+    ],
+    [
+      "Tuyên truyền, huấn luyện PCCC",
+      "Trung bình",
+      "AI có thể hỗ trợ tạo tài liệu, mô phỏng tình huống và cá nhân hóa nội dung huấn luyện, nhưng tương tác thực tế vẫn cần cán bộ có kinh nghiệm."
+    ],
+    [
+      "Chỉ huy, phối hợp lực lượng và xử lý khủng hoảng",
+      "Thấp",
+      "AI chỉ đóng vai trò hỗ trợ thông tin; năng lực ra quyết định, chịu trách nhiệm, điều phối lực lượng và xử lý áp lực vẫn thuộc về con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách sử dụng dữ liệu, bản đồ số, camera, cảm biến, phần mềm quản lý cơ sở và báo cáo điện tử trong công tác PCCC.",
+      "Nắm chắc Luật PCCC và CNCH 2024, các văn bản hướng dẫn có hiệu lực từ 01/07/2025 và các tiêu chuẩn, quy chuẩn kỹ thuật liên quan.",
+      "Tăng năng lực đánh giá rủi ro tại chung cư, nhà ở kết hợp kinh doanh, nhà xưởng, kho bãi, khu công nghiệp và công trình đông người.",
+      "Rèn kỹ năng chỉ huy, giao tiếp khủng hoảng, truyền đạt mệnh lệnh và phối hợp liên ngành.",
+      "Phát triển kỹ năng huấn luyện cộng đồng, truyền thông an toàn và hướng dẫn cơ sở tự phòng ngừa.",
+      "Nếu có định hướng chuyển sang doanh nghiệp, nên học thêm HSE, an toàn lao động, quản lý rủi ro và tiếng Anh kỹ thuật."
+    ]
+  },
+  "forecast": [
+    [
+      "Phòng ngừa sẽ quan trọng hơn phản ứng sau cháy",
+      "Luật PCCC và CNCH mới nhấn mạnh trách nhiệm của cơ quan, tổ chức, hộ gia đình và cá nhân; nhu cầu kiểm tra, hướng dẫn, huấn luyện và quản trị rủi ro sẽ tăng."
+    ],
+    [
+      "Đô thị, chung cư, nhà ở kết hợp kinh doanh và khu công nghiệp tiếp tục là trọng điểm",
+      "Sau sắp xếp đơn vị hành chính cấp tỉnh năm 2025, các địa phương lớn và vùng công nghiệp mới cần tổ chức lại mạng lưới quản lý, kiểm tra và ứng cứu PCCC theo địa bàn rộng hơn."
+    ],
+    [
+      "Công nghệ hiện trường phát triển nhanh",
+      "Camera, cảm biến, hệ thống báo cháy thông minh, drone, bản đồ số và phần mềm quản lý cơ sở sẽ hỗ trợ mạnh cho phòng ngừa và chỉ huy."
+    ],
+    [
+      "Yêu cầu về kỹ năng cứu nạn cứu hộ tăng",
+      "Ngoài cháy nổ, lực lượng PCCC còn phải xử lý tai nạn, mắc kẹt, ngập nước, sự cố công trình, sự cố giao thông và các tình huống khẩn cấp khác."
+    ],
+    [
+      "Nhu cầu nhân sự PCCC/HSE trong doanh nghiệp tăng",
+      "Khu công nghiệp, nhà máy, tòa nhà, logistics, năng lượng và xây dựng cần người hiểu PCCC để vận hành an toàn, diễn tập, kiểm tra và đáp ứng yêu cầu pháp lý."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "HSE công trình",
+      "url": "/nghe-nghiep/hse-cong-trinh",
+      "desc": "Phù hợp người có nền tảng an toàn, PCCC, cứu nạn cứu hộ, kiểm tra rủi ro và muốn chuyển sang môi trường xây dựng, nhà máy hoặc dự án doanh nghiệp."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Sau sáp nhập Bà Rịa – Vũng Tàu, Bình Dương và TP.HCM, địa bàn có mật độ dân cư, cảng biển, khu công nghiệp, chung cư, logistics, năng lượng và dịch vụ rất lớn."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Trung tâm hành chính, dân cư, chung cư, cơ sở thương mại, công trình công cộng và hạ tầng đô thị lớn, nhu cầu kiểm tra và ứng cứu PCCC cao."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Sau sáp nhập Hải Dương và Hải Phòng, khu vực cảng biển, công nghiệp, logistics, kho bãi và sản xuất tạo nhu cầu PCCC lớn."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Sau sáp nhập Bình Phước và Đồng Nai, địa bàn có nhiều khu công nghiệp, nhà máy, logistics và dự án hạ tầng cần quản lý an toàn cháy nổ."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Sau sáp nhập Bắc Giang và Bắc Ninh, vùng công nghiệp điện tử, sản xuất và chuỗi cung ứng cần kiểm tra, huấn luyện và quản lý PCCC chặt chẽ."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Trung bình – cao",
+      "Sau sáp nhập Quảng Nam và Đà Nẵng, nhu cầu đến từ đô thị, du lịch, khách sạn, khu công nghiệp, cảng biển và hạ tầng."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Sau sáp nhập Sóc Trăng, Hậu Giang và Cần Thơ, địa bàn trung tâm vùng Tây Nam Bộ có nhu cầu PCCC ở đô thị, chợ, kho bãi, logistics và cơ sở sản xuất."
+    ],
+    [
+      "Lâm Đồng mới",
+      "Trung bình – cao",
+      "Sau sáp nhập Đắk Nông, Bình Thuận và Lâm Đồng, địa bàn rộng, có du lịch, năng lượng, nông nghiệp công nghệ cao, đô thị và rừng, cần năng lực ứng cứu đa dạng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực rất cao vì nhiệm vụ có thể liên quan trực tiếp đến tính mạng người dân, đồng đội và tài sản lớn.",
+        "Công việc có tính bất ngờ, phải sẵn sàng xuất động cả ban đêm, ngày nghỉ hoặc thời điểm thời tiết xấu.",
+        "Tình huống hiện trường có thể nguy hiểm: khói, nhiệt, điện, hóa chất, sập đổ, ngạt khí, hoảng loạn đám đông."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Lịch trực, trực chiến, huấn luyện và xuất động khẩn cấp có thể ảnh hưởng đến thời gian cá nhân.",
+        "Ở các địa bàn đô thị, công nghiệp hoặc mùa cao điểm nắng nóng, lễ tết, nhu cầu trực và kiểm tra có thể tăng.",
+        "Khi lên vị trí chỉ huy, thời gian chủ động hơn nhưng trách nhiệm, báo cáo và áp lực quản lý lớn hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Nghề đòi hỏi thể lực bền bỉ, khả năng chịu nóng, chịu khói, mang thiết bị nặng và làm việc trong môi trường nguy hiểm.",
+        "Áp lực tâm lý sau các vụ cháy, tai nạn hoặc cứu nạn phức tạp có thể kéo dài nếu không được hỗ trợ và rèn luyện đúng cách.",
+        "Cần duy trì rèn luyện thể lực, phục hồi sau nhiệm vụ, ngủ đủ khi có thể và tuân thủ bảo hộ cá nhân."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "PCCC không chỉ là chữa cháy; phần phòng ngừa, kiểm tra, tuyên truyền, hồ sơ và huấn luyện chiếm vai trò rất lớn.",
+        "Cán bộ giỏi phải vừa có bản lĩnh hiện trường vừa hiểu pháp luật, kỹ thuật công trình, hệ thống điện, vật liệu và hành vi con người khi hoảng loạn.",
+        "Sai sót nhỏ trong kiểm tra, chỉ huy hoặc sử dụng thiết bị có thể gây hậu quả lớn, vì vậy kỷ luật và quy trình là nền tảng sống còn.",
+        "Người có nền tảng PCCC tốt có thể chuyển sang HSE, an toàn nhà máy, quản lý tòa nhà hoặc tư vấn an toàn sau này."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ chú trọng sức khỏe mà xem nhẹ pháp luật, hồ sơ, quy chuẩn và kỹ thuật hệ thống PCCC.",
+    "Thiếu rèn luyện tâm lý trong môi trường khói, nóng, nguy hiểm và áp lực đám đông.",
+    "Không cập nhật Luật PCCC và CNCH, nghị định, thông tư, tiêu chuẩn và quy chuẩn mới.",
+    "Xem nhẹ tuyên truyền, huấn luyện và phòng ngừa, trong khi đây là phần giúp giảm thiểu sự cố từ gốc.",
+    "Không rèn kỹ năng giao tiếp với người dân, chủ cơ sở, doanh nghiệp và lực lượng phối hợp.",
+    "Không ghi chép, báo cáo, lưu hồ sơ và rút kinh nghiệm đầy đủ sau kiểm tra hoặc sự cố.",
+    "Nếu muốn chuyển sang doanh nghiệp nhưng không học thêm HSE, an toàn lao động, tiếng Anh và hệ thống quản lý rủi ro."
+  ],
+  "faq": [
+    [
+      "Nghề phòng cháy chữa cháy có ổn định không?",
+      "Có. Đây là nhóm nghề thuộc công quyền – an ninh, gắn với nhu cầu bảo vệ an toàn xã hội lâu dài. Tuy nhiên, ổn định không có nghĩa là nhẹ nhàng; nghề này có yêu cầu cao về kỷ luật, sức khỏe, trách nhiệm và sẵn sàng ứng phó khẩn cấp."
+    ],
+    [
+      "Muốn làm PCCC cần học ngành gì?",
+      "Con đường phù hợp nhất là đào tạo trong lực lượng Công an nhân dân, đặc biệt chuyên ngành phòng cháy, chữa cháy và cứu nạn, cứu hộ. Ngoài ra, người làm ở doanh nghiệp có thể học kỹ thuật an toàn, HSE, cơ điện, xây dựng hoặc quản lý tòa nhà kết hợp chứng chỉ PCCC theo yêu cầu công việc."
+    ],
+    [
+      "PCCC có chỉ là đi chữa cháy không?",
+      "Không. Nghề này gồm phòng ngừa, tuyên truyền, kiểm tra an toàn, huấn luyện, thẩm định/hướng dẫn hồ sơ, chữa cháy, cứu nạn cứu hộ, quản lý phương tiện, diễn tập và phối hợp nhiều lực lượng."
+    ],
+    [
+      "AI có thay thế nghề PCCC không?",
+      "Khó thay thế. AI và công nghệ có thể hỗ trợ cảnh báo sớm, phân tích dữ liệu, lập báo cáo và quản lý cơ sở, nhưng chữa cháy, cứu người, chỉ huy hiện trường và chịu trách nhiệm pháp lý vẫn cần con người."
+    ],
+    [
+      "Làm PCCC có nguy hiểm không?",
+      "Có. Đây là nghề có rủi ro cao do tiếp xúc với cháy, khói, nhiệt, điện, hóa chất, sập đổ và tình huống hoảng loạn. Vì vậy người làm nghề cần huấn luyện liên tục, tuân thủ quy trình và sử dụng đúng phương tiện bảo hộ."
+    ],
+    [
+      "Có thể chuyển từ PCCC sang HSE công trình không?",
+      "Có. Nền tảng PCCC, cứu nạn cứu hộ, kiểm tra an toàn và ứng phó khẩn cấp rất phù hợp với HSE công trình. Tuy nhiên cần học thêm an toàn lao động, quản lý nhà thầu, đánh giá rủi ro, giấy phép làm việc, báo cáo sự cố và tiêu chuẩn doanh nghiệp."
+    ],
+    [
+      "Mất bao lâu để lên đội trưởng PCCC?",
+      "Thời gian phụ thuộc vào biên chế, cấp bậc, năng lực, thâm niên, kết quả công tác và yêu cầu tổ chức. Thông thường cần nhiều năm tích lũy nghiệp vụ, chỉ huy hiện trường, quản lý đội nhóm và uy tín trong đơn vị."
+    ],
+    [
+      "Nghề này phù hợp với nữ không?",
+      "Có thể phù hợp ở một số mảng như tuyên truyền, kiểm tra an toàn, hồ sơ nghiệp vụ, nghiên cứu, đào tạo, quản lý rủi ro hoặc kỹ thuật PCCC. Các nhiệm vụ hiện trường nặng có yêu cầu sức khỏe và phân công riêng theo quy định của lực lượng hoặc đơn vị."
+    ],
+    [
+      "Sau sáp nhập tỉnh thành năm 2025, cơ hội nghề PCCC thay đổi thế nào?",
+      "Cơ hội và nhu cầu không giảm mà có xu hướng tổ chức lại theo địa bàn lớn hơn. Các tỉnh, thành mới có quy mô dân cư, công nghiệp, đô thị và hạ tầng lớn hơn cần tăng năng lực quản lý rủi ro, kiểm tra, huấn luyện và ứng cứu PCCC."
+    ],
+    [
+      "Người làm PCCC cần phẩm chất quan trọng nhất là gì?",
+      "Kỷ luật, dũng cảm, bình tĩnh, thể lực tốt, tinh thần phục vụ cộng đồng và khả năng làm việc đồng đội. Khi lên cấp quản lý, cần thêm năng lực chỉ huy, pháp luật, quản trị rủi ro và phối hợp liên ngành."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Đại học Phòng cháy chữa cháy",
+      "strength": "Cơ sở đào tạo chuyên ngành phòng cháy, chữa cháy và cứu nạn, cứu hộ trong lực lượng Công an nhân dân.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Cảnh sát nhân dân",
+      "strength": "Phù hợp với người muốn theo nhóm ngành công an, quản lý nhà nước về an ninh, trật tự và các lĩnh vực nghiệp vụ liên quan.",
+      "url": ""
+    },
+    {
+      "name": "Các trung tâm huấn luyện nghiệp vụ PCCC và CNCH theo quy định",
+      "strength": "Phù hợp với người làm PCCC cơ sở, doanh nghiệp, bảo vệ tòa nhà, nhà máy, khu công nghiệp hoặc bộ phận an toàn.",
+      "url": ""
+    },
+    {
+      "name": "Các chương trình đào tạo HSE, an toàn lao động và sơ cấp cứu",
+      "strength": "Phù hợp với người muốn chuyển ngang sang HSE công trình, an toàn nhà máy, quản lý rủi ro hoặc ứng phó khẩn cấp trong doanh nghiệp.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Phòng cháy chữa cháy là nghề có ý nghĩa xã hội lớn, độ ổn định cao và khó bị thay thế bởi AI, nhưng đi kèm áp lực, nguy hiểm và yêu cầu kỷ luật rất cao. Từ sau 01/07/2025, khi Luật PCCC và CNCH mới có hiệu lực, nghề này ngày càng đòi hỏi sự kết hợp giữa bản lĩnh hiện trường, pháp luật, kỹ thuật, dữ liệu, tuyên truyền, huấn luyện và quản trị rủi ro. Người muốn phát triển lâu dài cần không ngừng rèn thể lực, cập nhật quy định mới, học kỹ thuật hệ thống PCCC, nâng năng lực chỉ huy và mở rộng hiểu biết sang HSE, an toàn lao động, quản lý tòa nhà, nhà máy và khu công nghiệp."
+}

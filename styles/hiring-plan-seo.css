@@ -1,0 +1,148 @@
+#ci-hiring-career-page{
+  max-width:1180px;
+  margin:0 auto;
+  padding:20px;
+  color:#334155;
+  font-family:"Be Vietnam Pro","Inter","Segoe UI",Roboto,Arial,sans-serif;
+}
+
+#ci-hiring-career-page *{box-sizing:border-box}
+#ci-hiring-career-page a{text-decoration:none}
+#ci-hiring-career-page h1,
+#ci-hiring-career-page h2,
+#ci-hiring-career-page h3{color:#182233;letter-spacing:-.026em}
+
+.ci-hiring-seo-hero,
+.ci-hiring-seo-section,
+.ci-hiring-tool-shell,
+.ci-hiring-related-links{
+  margin-bottom:30px;
+  padding:30px;
+  border:1px solid #ead8e2;
+  border-radius:30px;
+  background:#fff;
+  box-shadow:0 14px 36px rgba(15,23,42,.035);
+}
+
+.ci-hiring-seo-hero{background:linear-gradient(135deg,#fff,#fff8fb 62%,#fff)}
+.ci-hiring-seo-hero h1{max-width:900px;margin:14px 0 16px;font-size:44px;line-height:1.1}
+.ci-hiring-seo-hero>p{max-width:1020px;margin:0;color:#64748b;font-size:17px;line-height:1.75}
+.ci-hiring-seo-eyebrow,.ci-hiring-seo-heading>span{color:#9f2958;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.ci-hiring-seo-breadcrumb{display:flex;align-items:center;gap:9px;flex-wrap:wrap;color:#64748b;font-size:14px;font-weight:600}
+.ci-hiring-seo-breadcrumb a{color:#9f2958}
+.ci-hiring-seo-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.ci-hiring-seo-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:12px 18px;border:1px solid #f1d6e3;border-radius:999px;color:#9f2958;font-weight:700}
+.ci-hiring-seo-actions a:first-child{border:none;background:linear-gradient(135deg,#cf3f74,#9f2958);color:#fff}
+.ci-hiring-seo-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}
+.ci-hiring-seo-facts>div{padding:16px;border:1px solid #f1d6e3;border-radius:18px;background:#fff}
+.ci-hiring-seo-facts span{display:block;margin-bottom:7px;color:#7c8698;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+.ci-hiring-seo-facts b{display:block;color:#182233;font-size:15px;line-height:1.5}
+
+.ci-hiring-seo-heading{max-width:850px;margin-bottom:20px}
+.ci-hiring-seo-heading h2{margin:6px 0 8px;font-size:31px;line-height:1.2}
+.ci-hiring-seo-heading p{margin:0;color:#64748b;line-height:1.72}
+.ci-hiring-seo-grid-2,.ci-hiring-seo-grid-3{display:grid;gap:16px}
+.ci-hiring-seo-grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ci-hiring-seo-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ci-hiring-seo-card{padding:20px;border:1px solid #e7ecf3;border-radius:22px;background:#fff}
+.ci-hiring-seo-card h3{margin:0 0 12px;font-size:19px}
+.ci-hiring-seo-card ul,.ci-hiring-seo-card ol{margin:0;padding-left:21px}
+.ci-hiring-seo-card li{margin:7px 0;line-height:1.58}
+.ci-hiring-seo-card li::marker{color:#cf3f74;font-weight:700}
+
+.ci-hiring-level-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ci-hiring-level-grid article{padding:20px;border:1px solid #e7ecf3;border-radius:22px;background:#fbfcfe}
+.ci-hiring-level-grid article>span{display:inline-flex;margin-bottom:10px;padding:6px 10px;border-radius:999px;background:#fff4f8;color:#9f2958;font-size:12px;font-weight:700}
+.ci-hiring-level-grid h3{margin:0 0 8px;font-size:19px}
+.ci-hiring-level-grid p{margin:0;color:#64748b;line-height:1.65}
+.ci-hiring-level-grid ul{margin:12px 0 0;padding-left:20px}
+.ci-hiring-level-grid li{margin:6px 0;line-height:1.55}
+.ci-hiring-level-grid li::marker{color:#cf3f74}
+
+.ci-hiring-tool-shell>#ci-hiring-plan{max-width:none;padding:0}
+.ci-hiring-tool-shell>#ci-hiring-plan .ci-tool-panel{box-shadow:none}
+.ci-hiring-tool-tags{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:18px;padding-top:18px;border-top:1px solid #eef0f3}
+.ci-hiring-tool-tags span{padding:6px 10px;border:1px solid #e7ecf3;border-radius:999px;background:#f8fafc;font-size:13px;font-weight:600}
+
+.ci-hiring-faq-list{display:grid;gap:10px}
+.ci-hiring-faq-list details{padding:17px 18px;border:1px solid #e7ecf3;border-radius:18px;background:#fff}
+.ci-hiring-faq-list summary{cursor:pointer;color:#182233;font-weight:700}
+.ci-hiring-faq-list p{margin:12px 0 0;color:#64748b;line-height:1.7}
+
+.ci-hiring-related-links h2{margin:0 0 16px;font-size:26px}
+.ci-hiring-related-links>div{display:flex;gap:10px;flex-wrap:wrap}
+.ci-hiring-related-links a{padding:10px 14px;border:1px solid #f1d6e3;border-radius:999px;color:#9f2958;font-weight:700}
+.ci-hiring-not-found{max-width:760px;margin:60px auto;padding:30px;text-align:center}
+.ci-hiring-not-found a{display:inline-flex;margin-top:15px;padding:12px 18px;border-radius:999px;background:#9f2958;color:#fff;font-weight:700}
+
+@media(max-width:1000px){
+  .ci-hiring-seo-facts,.ci-hiring-seo-grid-3,.ci-hiring-level-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  #ci-hiring-career-page{padding:14px}
+  .ci-hiring-seo-hero,.ci-hiring-seo-section,.ci-hiring-tool-shell,.ci-hiring-related-links{padding:22px;border-radius:24px}
+  .ci-hiring-seo-hero h1{font-size:34px}
+  .ci-hiring-seo-heading h2{font-size:26px}
+  .ci-hiring-seo-facts,.ci-hiring-seo-grid-2,.ci-hiring-seo-grid-3,.ci-hiring-level-grid{grid-template-columns:1fr}
+  .ci-hiring-seo-actions{flex-direction:column}
+  .ci-hiring-seo-actions a{width:100%}
+}
+
+/* Refinements for career-specific static pages */
+.ci-hiring-seo-eyebrow{
+  display:block;
+  margin-top:18px;
+}
+
+.ci-hiring-seo-card ul,
+.ci-hiring-level-grid ul{
+  list-style:disc outside;
+}
+
+.ci-hiring-seo-card ol{
+  list-style:decimal outside;
+}
+
+.ci-hiring-seo-card li,
+.ci-hiring-level-grid li{
+  padding-left:2px;
+}
+
+.ci-hiring-tool-tags{
+  color:#475569;
+}
+
+.ci-hiring-tool-tags b{
+  color:#182233;
+}
+
+.ci-hiring-related-heading{
+  max-width:760px;
+  margin-bottom:18px;
+}
+
+.ci-hiring-related-heading>span{
+  display:block;
+  margin-bottom:6px;
+  color:#9f2958;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+
+.ci-hiring-related-heading h2{
+  margin:0 0 8px;
+}
+
+.ci-hiring-related-heading p{
+  margin:0;
+  color:#64748b;
+  line-height:1.7;
+}
+
+.ci-hiring-related-actions{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}

@@ -1,0 +1,650 @@
+{
+  "context": {
+    "field": "Cơ khí – Chế tạo – Sản xuất công nghiệp",
+    "fieldUrl": "/linh-vuc/co-khi-che-tao-san-xuat-cong-nghiep",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Kỹ thuật ô tô",
+  "lead": "Kỹ thuật ô tô là nghề phù hợp với người yêu thích máy móc, động cơ, công nghệ xe hơi và có tư duy phân tích kỹ thuật tốt. Người làm trong lĩnh vực này chịu trách nhiệm kiểm tra, bảo dưỡng, sửa chữa, chẩn đoán và tối ưu hiệu suất vận hành của các hệ thống trên ô tô. Trong bối cảnh xe điện, xe thông minh và công nghệ tự động hóa phát triển mạnh, kỹ thuật ô tô đang chuyển dịch từ sửa chữa cơ khí truyền thống sang kết hợp cơ khí, điện, điện tử, phần mềm và dữ liệu chẩn đoán. Để phát triển lâu dài, người làm nghề cần liên tục cập nhật công nghệ mới, tiêu chuẩn hãng và khả năng sử dụng các công cụ chẩn đoán hiện đại.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Yêu thích máy móc",
+        "ci-good"
+      ],
+      [
+        "Tư duy kỹ thuật",
+        "ci-good"
+      ],
+      [
+        "Kiên nhẫn xử lý lỗi",
+        "ci-good"
+      ],
+      [
+        "Thường xuyên cập nhật công nghệ",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại thực hành",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Tư duy kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Khá cao"
+      ],
+      [
+        "Khả năng học công nghệ mới",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu nguyên lý hoạt động của động cơ, hệ truyền động, điện và điện tử ô tô.",
+      "Có khả năng phân tích nguyên nhân lỗi thay vì chỉ thay thế linh kiện.",
+      "Kiên trì kiểm tra và chẩn đoán các lỗi phức tạp.",
+      "Liên tục cập nhật công nghệ mới như xe điện, ADAS, hệ thống kết nối và phần mềm điều khiển."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Kỹ thuật ô tô"
+    ],
+    [
+      "Tên quốc tế",
+      "Automotive Engineer"
+    ],
+    [
+      "Lĩnh vực",
+      "Cơ khí – chế tạo – sản xuất công nghiệp"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, bảo trì, chẩn đoán, dịch vụ kỹ thuật"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Xưởng dịch vụ, gara, đại lý chính hãng, nhà máy sản xuất ô tô"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Cố vấn dịch vụ, kỹ sư hãng, kỹ thuật viên, nhà cung cấp phụ tùng, khách hàng doanh nghiệp, chuyên gia chẩn đoán"
+    ]
+  ],
+  "path": [
+    {
+      "key": "ky-thuat-vien-o-to",
+      "title": "Kỹ thuật viên ô tô",
+      "income": "8–15 triệu/tháng",
+      "desc": "Vị trí khởi đầu phổ biến, trực tiếp thực hiện bảo dưỡng, sửa chữa và thay thế các chi tiết cơ khí, điện cơ bản trên xe.",
+      "insight": "Giai đoạn này tập trung xây dựng tay nghề thực tế, hiểu cấu tạo xe và quy trình sửa chữa theo tiêu chuẩn.",
+      "tasks": [
+        "Bảo dưỡng định kỳ",
+        "Kiểm tra tình trạng xe",
+        "Sửa chữa các lỗi cơ bản",
+        "Thay thế phụ tùng và vật tư"
+      ],
+      "skills": [
+        "Đọc tài liệu kỹ thuật",
+        "Sử dụng dụng cụ sửa chữa",
+        "Kiểm tra cơ khí",
+        "Kỹ năng thực hành"
+      ],
+      "next": [
+        "Nắm chắc nguyên lý hệ thống trên xe",
+        "Hiểu quy trình bảo dưỡng chuẩn",
+        "Rèn kỹ năng chẩn đoán lỗi",
+        "Làm quen với thiết bị chẩn đoán điện tử"
+      ],
+      "fdi": {
+        "salary": "12–20 triệu/tháng",
+        "english": "Đọc hiểu tài liệu kỹ thuật và hướng dẫn sửa chữa bằng tiếng Anh.",
+        "skills": "Thiết bị chẩn đoán, tiêu chuẩn dịch vụ hãng, quy trình bảo dưỡng.",
+        "discipline": "Tuân thủ nghiêm ngặt quy trình sửa chữa và an toàn lao động."
+      }
+    },
+    {
+      "key": "ky-su-o-to",
+      "title": "Kỹ sư ô tô",
+      "income": "15–25 triệu/tháng",
+      "desc": "Phụ trách phân tích kỹ thuật, hỗ trợ xử lý lỗi phức tạp, cải tiến quy trình dịch vụ và đào tạo kỹ thuật viên.",
+      "insight": "Đây là giai đoạn chuyển từ người sửa chữa sang người giải quyết vấn đề kỹ thuật.",
+      "tasks": [
+        "Phân tích nguyên nhân lỗi",
+        "Hỗ trợ kỹ thuật viên",
+        "Xử lý khiếu nại kỹ thuật",
+        "Đề xuất giải pháp cải tiến"
+      ],
+      "skills": [
+        "Chẩn đoán kỹ thuật",
+        "Đọc dữ liệu ECU",
+        "Phân tích nguyên nhân gốc",
+        "Giao tiếp kỹ thuật"
+      ],
+      "next": [
+        "Nâng cao năng lực chẩn đoán",
+        "Hiểu sâu điện - điện tử ô tô",
+        "Tham gia đào tạo kỹ thuật",
+        "Phát triển tư duy quản lý kỹ thuật"
+      ],
+      "fdi": {
+        "salary": "20–40 triệu/tháng",
+        "english": "Làm việc với tài liệu kỹ thuật và hệ thống hỗ trợ của hãng.",
+        "skills": "Chẩn đoán điện tử, CAN Bus, hệ thống điều khiển động cơ.",
+        "discipline": "Yêu cầu báo cáo và xử lý lỗi theo tiêu chuẩn quốc tế."
+      }
+    },
+    {
+      "key": "ky-su-o-to-cap-cao",
+      "title": "Kỹ sư ô tô cấp cao",
+      "income": "25–40 triệu/tháng",
+      "desc": "Chuyên gia kỹ thuật chịu trách nhiệm các lỗi khó, đào tạo đội ngũ kỹ thuật và hỗ trợ các dự án kỹ thuật quan trọng.",
+      "insight": "Người ở cấp này thường là chuyên gia trong một hoặc nhiều hệ thống xe.",
+      "tasks": [
+        "Xử lý lỗi phức tạp",
+        "Đào tạo kỹ thuật viên",
+        "Làm việc với hãng sản xuất",
+        "Đề xuất giải pháp kỹ thuật"
+      ],
+      "skills": [
+        "Chẩn đoán chuyên sâu",
+        "Đào tạo kỹ thuật",
+        "Quản lý kiến thức",
+        "Phân tích dữ liệu kỹ thuật"
+      ],
+      "next": [
+        "Rèn kỹ năng quản lý nhóm",
+        "Hiểu vận hành dịch vụ",
+        "Phát triển kỹ năng lãnh đạo",
+        "Xây dựng uy tín chuyên môn"
+      ],
+      "fdi": {
+        "salary": "35–60 triệu/tháng",
+        "english": "Giao tiếp kỹ thuật trực tiếp với chuyên gia nước ngoài.",
+        "skills": "Hệ thống điện tử nâng cao, xe hybrid, xe điện.",
+        "discipline": "Chịu trách nhiệm cao về chất lượng sửa chữa."
+      }
+    },
+    {
+      "key": "quan-doc-dich-vu",
+      "title": "Quản đốc dịch vụ",
+      "income": "35–60 triệu/tháng",
+      "desc": "Quản lý hoạt động kỹ thuật của xưởng dịch vụ, nhân sự kỹ thuật và chất lượng dịch vụ khách hàng.",
+      "insight": "Đây là bước chuyển từ chuyên gia kỹ thuật sang quản lý vận hành.",
+      "tasks": [
+        "Quản lý đội ngũ kỹ thuật",
+        "Theo dõi năng suất xưởng",
+        "Kiểm soát chất lượng dịch vụ",
+        "Phối hợp với bộ phận kinh doanh và chăm sóc khách hàng"
+      ],
+      "skills": [
+        "Quản lý nhân sự",
+        "Điều phối công việc",
+        "Kiểm soát chất lượng",
+        "Quản lý hiệu suất"
+      ],
+      "next": [
+        "Hiểu tài chính dịch vụ",
+        "Phát triển kỹ năng lãnh đạo",
+        "Quản lý ngân sách",
+        "Xây dựng chiến lược kỹ thuật"
+      ],
+      "fdi": {
+        "salary": "50–90 triệu/tháng",
+        "english": "Làm việc với quản lý khu vực và hãng.",
+        "skills": "Quản trị dịch vụ, KPI, quản lý đội ngũ.",
+        "discipline": "Áp lực cao về doanh thu và chất lượng."
+      }
+    },
+    {
+      "key": "giam-doc-ky-thuat-o-to",
+      "title": "Giám đốc kỹ thuật ô tô",
+      "income": "60–150+ triệu/tháng",
+      "desc": "Chịu trách nhiệm chiến lược kỹ thuật, tiêu chuẩn dịch vụ và năng lực kỹ thuật của toàn hệ thống.",
+      "insight": "Ở cấp này, khả năng lãnh đạo, chiến lược và quản trị quan trọng hơn kỹ năng sửa chữa trực tiếp.",
+      "tasks": [
+        "Xây dựng chiến lược kỹ thuật",
+        "Quản lý đội ngũ kỹ thuật toàn hệ thống",
+        "Làm việc với hãng sản xuất",
+        "Kiểm soát chất lượng dịch vụ"
+      ],
+      "skills": [
+        "Lãnh đạo kỹ thuật",
+        "Quản trị dịch vụ",
+        "Chiến lược vận hành",
+        "Quản lý thay đổi"
+      ],
+      "next": [
+        "Giám đốc dịch vụ",
+        "Giám đốc vận hành",
+        "Chuyên gia kỹ thuật khu vực",
+        "Tư vấn kỹ thuật cấp cao"
+      ],
+      "fdi": {
+        "salary": "100–250+ triệu/tháng",
+        "english": "Tiếng Anh chuyên nghiệp để làm việc với hãng và tập đoàn quốc tế.",
+        "skills": "Quản trị kỹ thuật, chiến lược dịch vụ, chuyển đổi công nghệ.",
+        "discipline": "Chịu trách nhiệm về toàn bộ năng lực kỹ thuật của doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-thuat-vien-o-to",
+      "title": "Kỹ thuật viên ô tô",
+      "short": "Trực tiếp bảo dưỡng và sửa chữa xe.",
+      "subtitle": "Vị trí phổ biến nhất cho người mới vào nghề.",
+      "role": "Thực hiện các công việc kiểm tra, bảo dưỡng và sửa chữa theo tiêu chuẩn kỹ thuật.",
+      "responsibilities": [
+        "Đảm bảo xe được sửa chữa đúng kỹ thuật.",
+        "Tuân thủ quy trình an toàn.",
+        "Báo cáo tình trạng xe chính xác."
+      ],
+      "tasks": [
+        "Bảo dưỡng định kỳ.",
+        "Kiểm tra lỗi cơ khí.",
+        "Thay thế phụ tùng.",
+        "Hỗ trợ chẩn đoán lỗi."
+      ],
+      "skills": [
+        "Sửa chữa cơ khí",
+        "Đọc tài liệu kỹ thuật",
+        "Sử dụng dụng cụ chuyên dụng",
+        "Kỷ luật lao động"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học ngành công nghệ kỹ thuật ô tô.",
+        "Ưu tiên có kinh nghiệm thực hành tại gara hoặc đại lý."
+      ],
+      "day": [
+        "Nhận xe và kiểm tra tình trạng.",
+        "Thực hiện bảo dưỡng hoặc sửa chữa.",
+        "Kiểm tra lại chất lượng trước khi bàn giao."
+      ],
+      "next": "Có thể phát triển lên kỹ sư ô tô hoặc chuyên gia chẩn đoán."
+    },
+    {
+      "key": "ky-su-dich-vu-o-to",
+      "title": "Kỹ sư dịch vụ ô tô",
+      "short": "Giải quyết các vấn đề kỹ thuật và hỗ trợ vận hành dịch vụ.",
+      "subtitle": "Cầu nối giữa kỹ thuật viên, khách hàng và hãng sản xuất.",
+      "role": "Phân tích, xử lý các vấn đề kỹ thuật phức tạp và đảm bảo chất lượng dịch vụ.",
+      "responsibilities": [
+        "Hỗ trợ kỹ thuật viên xử lý lỗi khó.",
+        "Làm việc với hãng sản xuất.",
+        "Đảm bảo tuân thủ tiêu chuẩn kỹ thuật."
+      ],
+      "tasks": [
+        "Phân tích lỗi kỹ thuật.",
+        "Đọc dữ liệu chẩn đoán.",
+        "Đào tạo kỹ thuật viên.",
+        "Lập báo cáo kỹ thuật."
+      ],
+      "skills": [
+        "Chẩn đoán kỹ thuật",
+        "Điện - điện tử ô tô",
+        "Phân tích dữ liệu",
+        "Giao tiếp kỹ thuật"
+      ],
+      "degree": [
+        "Đại học công nghệ kỹ thuật ô tô hoặc ngành liên quan."
+      ],
+      "day": [
+        "Kiểm tra các ca sửa chữa phức tạp.",
+        "Làm việc với kỹ thuật viên và cố vấn dịch vụ.",
+        "Báo cáo các vấn đề kỹ thuật."
+      ],
+      "next": "Có thể phát triển thành kỹ sư ô tô cấp cao hoặc quản đốc dịch vụ."
+    },
+    {
+      "key": "ky-su-chan-doan-o-to",
+      "title": "Kỹ sư chẩn đoán ô tô",
+      "short": "Chuyên gia xác định nguyên nhân lỗi và giải pháp kỹ thuật.",
+      "subtitle": "Một trong những vị trí có giá trị chuyên môn cao nhất trong xưởng dịch vụ.",
+      "role": "Phân tích các lỗi phức tạp liên quan đến động cơ, điện, điện tử và hệ thống điều khiển.",
+      "responsibilities": [
+        "Xác định nguyên nhân gốc của sự cố.",
+        "Đưa ra phương án sửa chữa tối ưu.",
+        "Đào tạo đội ngũ kỹ thuật."
+      ],
+      "tasks": [
+        "Sử dụng máy chẩn đoán.",
+        "Đọc dữ liệu ECU.",
+        "Kiểm tra tín hiệu cảm biến.",
+        "Phân tích lỗi điện tử."
+      ],
+      "skills": [
+        "Chẩn đoán điện tử",
+        "CAN Bus",
+        "ECU",
+        "Phân tích dữ liệu kỹ thuật"
+      ],
+      "degree": [
+        "Đại học công nghệ kỹ thuật ô tô hoặc cơ điện tử."
+      ],
+      "day": [
+        "Phân tích các ca lỗi khó.",
+        "Tra cứu dữ liệu kỹ thuật hãng.",
+        "Đề xuất giải pháp sửa chữa."
+      ],
+      "next": "Có thể trở thành kỹ sư ô tô cấp cao hoặc chuyên gia kỹ thuật hãng."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Chẩn đoán lỗi ô tô",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Hệ thống động cơ",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Điện - điện tử ô tô",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Đọc tài liệu kỹ thuật",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp kỹ thuật",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "GDS",
+          "url": ""
+        },
+        {
+          "text": "Techstream",
+          "url": ""
+        },
+        {
+          "text": "Xentry",
+          "url": ""
+        },
+        {
+          "text": "Autel MaxiSys",
+          "url": ""
+        },
+        {
+          "text": "Bosch ESI",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ kỹ thuật viên hãng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ chẩn đoán điện tử ô tô",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn điện xe điện",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh kỹ thuật ô tô",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức xe điện",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức ADAS",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng đào tạo kỹ thuật"
+          ,
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Chẩn đoán lỗi ban đầu",
+      "Trung bình",
+      "AI có thể hỗ trợ phân tích dữ liệu cảm biến và mã lỗi nhưng vẫn cần kỹ sư xác nhận nguyên nhân thực tế."
+    ],
+    [
+      "Dự báo bảo trì",
+      "Cao",
+      "Xe hiện đại có thể dự báo hỏng hóc dựa trên dữ liệu vận hành."
+    ],
+    [
+      "Tư vấn sửa chữa",
+      "Trung bình",
+      "AI hỗ trợ đề xuất phương án nhưng không thể thay thế thao tác thực tế."
+    ],
+    [
+      "Sửa chữa thực tế",
+      "Thấp",
+      "Các thao tác cơ khí và xử lý hiện trường vẫn phụ thuộc vào con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học sâu về xe điện và hệ thống điện áp cao.",
+      "Nâng cao năng lực chẩn đoán điện tử.",
+      "Làm chủ dữ liệu kỹ thuật và phần mềm hãng.",
+      "Phát triển kỹ năng phân tích thay vì chỉ sửa chữa.",
+      "Cập nhật công nghệ xe tự hành và hệ thống hỗ trợ lái."
+    ]
+  },
+  "forecast": [
+    [
+      "Xe điện tạo nhu cầu nhân lực mới",
+      "Nhu cầu kỹ sư hiểu pin, động cơ điện và hệ thống điều khiển sẽ tăng mạnh."
+    ],
+    [
+      "Chẩn đoán điện tử ngày càng quan trọng",
+      "Tỷ trọng lỗi phần mềm và điện tử ngày càng cao trên xe hiện đại."
+    ],
+    [
+      "Dịch vụ kỹ thuật chất lượng cao được ưu tiên",
+      "Khách hàng yêu cầu trải nghiệm dịch vụ chuyên nghiệp và minh bạch hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kỹ sư cơ khí",
+      "url": "/nghe-nghiep/ky-su-co-khi",
+      "desc": "Phù hợp với người muốn mở rộng sang thiết kế, chế tạo và hệ thống cơ khí công nghiệp."
+    },
+    {
+      "title": "Kỹ thuật xe điện",
+      "url": "/nghe-nghiep/ky-thuat-xe-dien",
+      "desc": "Hướng phát triển mới tập trung vào pin, động cơ điện và hệ thống điều khiển xe điện."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Tập trung nhiều đại lý chính hãng, gara lớn và doanh nghiệp vận tải."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhu cầu lớn về dịch vụ kỹ thuật và sửa chữa ô tô."
+    ],
+    [
+      "Bình Dương",
+      "Cao",
+      "Nhiều doanh nghiệp logistics và phương tiện vận tải."
+    ],
+    [
+      "Đồng Nai",
+      "Cao",
+      "Phát triển mạnh về công nghiệp và vận tải."
+    ],
+    [
+      "Hải Phòng",
+      "Cao",
+      "Có các nhà máy sản xuất và lắp ráp ô tô lớn."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Khách hàng thường mong muốn sửa chữa nhanh và chính xác.",
+        "Các lỗi điện tử hiện đại ngày càng phức tạp.",
+        "Áp lực từ KPI dịch vụ và chất lượng sửa chữa."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Có thể làm thêm giờ vào mùa cao điểm.",
+        "Lịch làm việc thường ổn định hơn ngành xây dựng.",
+        "Cấp quản lý có thời gian linh hoạt hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Tiếp xúc với dầu mỡ, hóa chất và tiếng ồn.",
+        "Đứng và vận động nhiều trong xưởng.",
+        "Cần tuân thủ nghiêm ngặt an toàn lao động."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Thu nhập cao thường đến từ kỹ năng chẩn đoán chứ không phải sửa chữa đơn thuần.",
+        "Người giỏi điện - điện tử thường có lợi thế lớn hơn người chỉ mạnh cơ khí.",
+        "Xe điện đang thay đổi nhanh yêu cầu kỹ năng của nghề."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học sửa chữa cơ khí mà bỏ qua điện - điện tử.",
+    "Không cập nhật công nghệ xe mới.",
+    "Quá phụ thuộc vào máy chẩn đoán mà thiếu tư duy phân tích.",
+    "Thiếu kỹ năng giao tiếp với khách hàng.",
+    "Không học tiếng Anh kỹ thuật."
+  ],
+  "faq": [
+    [
+      "Ngành kỹ thuật ô tô có dễ xin việc không?",
+      "Có. Nhu cầu nhân lực luôn cao tại gara, đại lý chính hãng, doanh nghiệp vận tải và nhà máy sản xuất ô tô."
+    ],
+    [
+      "Làm kỹ thuật ô tô có cần đại học không?",
+      "Không bắt buộc ở mọi vị trí. Nhiều kỹ thuật viên xuất phát từ trung cấp hoặc cao đẳng, nhưng vị trí kỹ sư thường yêu cầu bằng đại học."
+    ],
+    [
+      "Xe điện có làm nghề này thay đổi không?",
+      "Có. Người làm nghề cần học thêm về pin, động cơ điện, điện áp cao và phần mềm điều khiển."
+    ],
+    [
+      "Mất bao lâu để lên quản đốc dịch vụ?",
+      "Thông thường khoảng 7–12 năm tùy năng lực chuyên môn và khả năng quản lý."
+    ],
+    [
+      "AI có thay thế kỹ thuật ô tô không?",
+      "Khó thay thế hoàn toàn vì sửa chữa thực tế và trách nhiệm kỹ thuật vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về công nghệ kỹ thuật ô tô và cơ khí động lực.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Đào tạo kỹ thuật ô tô với nền tảng kỹ thuật mạnh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp Hà Nội",
+      "strength": "Mạnh về kỹ thuật ô tô và thực hành công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Có hệ thống phòng thực hành và liên kết doanh nghiệp tốt.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Kỹ thuật ô tô là nghề có nhu cầu ổn định, cơ hội việc làm rộng và khả năng phát triển tốt trong thời đại xe điện và xe thông minh. Nghề phù hợp với người yêu thích kỹ thuật, thích tìm hiểu nguyên lý vận hành của phương tiện và sẵn sàng học hỏi công nghệ mới. Để phát triển lâu dài, người làm nghề cần kết hợp vững cơ khí, điện - điện tử, chẩn đoán dữ liệu và kỹ năng quản lý kỹ thuật."
+}

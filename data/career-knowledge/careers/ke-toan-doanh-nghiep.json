@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "careerSlug": "ke-toan-doanh-nghiep",
+  "careerTitle": "Kế toán doanh nghiệp",
+  "fieldSlug": "tai-chinh-ke-toan-ngan-hang",
+  "status": "review",
+  "positioning": "Vai trò bảo đảm ghi nhận chính xác, kiểm soát chứng từ, tuân thủ và cung cấp số liệu đáng tin cậy cho doanh nghiệp.",
+  "employerExpectations": [
+    "Hiểu rõ nhiệm vụ cốt lõi của nghề Kế toán doanh nghiệp",
+    "Phân tích số liệu",
+    "Kiểm soát",
+    "Nghiệp vụ chuyên môn",
+    "Tuân thủ",
+    "Có bằng chứng năng lực phù hợp với cấp độ ứng tuyển"
+  ],
+  "fitSignals": [
+    "Quan tâm đến công việc thực tế của nghề Kế toán doanh nghiệp",
+    "Quan tâm đến phân tích số liệu",
+    "Sẵn sàng phát triển kiểm soát",
+    "Có trách nhiệm với chất lượng đầu ra",
+    "Chủ động học từ phản hồi thực tế"
+  ],
+  "avoidSignals": [
+    "Chỉ quan tâm chức danh Kế toán doanh nghiệp nhưng chưa hiểu công việc",
+    "Chỉ quan tâm chức danh nhưng chưa hiểu công việc",
+    "Không muốn cập nhật kỹ năng",
+    "Ngại nhận phản hồi hoặc chịu trách nhiệm"
+  ],
+  "keySkills": [
+    {
+      "key": "ke-toan-doanh-nghiep-skill-1",
+      "title": "Hạch toán",
+      "summary": "Hạch toán là năng lực quan trọng để thực hiện công việc Kế toán doanh nghiệp và cần được chứng minh bằng tình huống hoặc đầu ra thực tế.",
+      "examples": [
+        "Ví dụ thực tế về hạch toán",
+        "Kết quả hoặc sản phẩm thể hiện hạch toán"
+      ]
+    },
+    {
+      "key": "ke-toan-doanh-nghiep-skill-2",
+      "title": "Đối chiếu",
+      "summary": "Đối chiếu là năng lực quan trọng để thực hiện công việc Kế toán doanh nghiệp và cần được chứng minh bằng tình huống hoặc đầu ra thực tế.",
+      "examples": [
+        "Ví dụ thực tế về đối chiếu",
+        "Kết quả hoặc sản phẩm thể hiện đối chiếu"
+      ]
+    },
+    {
+      "key": "ke-toan-doanh-nghiep-skill-3",
+      "title": "Thuế",
+      "summary": "Thuế là năng lực quan trọng để thực hiện công việc Kế toán doanh nghiệp và cần được chứng minh bằng tình huống hoặc đầu ra thực tế.",
+      "examples": [
+        "Ví dụ thực tế về thuế",
+        "Kết quả hoặc sản phẩm thể hiện thuế"
+      ]
+    },
+    {
+      "key": "ke-toan-doanh-nghiep-skill-4",
+      "title": "Excel/ERP",
+      "summary": "Excel/ERP là năng lực quan trọng để thực hiện công việc Kế toán doanh nghiệp và cần được chứng minh bằng tình huống hoặc đầu ra thực tế.",
+      "examples": [
+        "Ví dụ thực tế về excel/erp",
+        "Kết quả hoặc sản phẩm thể hiện excel/erp"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "title": "Bộ chứng từ và bút toán mẫu",
+      "whyItMatters": "Giúp nhà tuyển dụng đánh giá mức độ sẵn sàng thực tế cho nghề Kế toán doanh nghiệp.",
+      "strongExample": "Trình bày bối cảnh, vai trò cá nhân, cách thực hiện và kết quả liên quan đến bộ chứng từ và bút toán mẫu.",
+      "weakExample": "Chỉ liệt kê kỹ năng hoặc nhiệm vụ mà không có bằng chứng."
+    },
+    {
+      "title": "Báo cáo đối chiếu",
+      "whyItMatters": "Giúp nhà tuyển dụng đánh giá mức độ sẵn sàng thực tế cho nghề Kế toán doanh nghiệp.",
+      "strongExample": "Trình bày bối cảnh, vai trò cá nhân, cách thực hiện và kết quả liên quan đến báo cáo đối chiếu.",
+      "weakExample": "Chỉ liệt kê kỹ năng hoặc nhiệm vụ mà không có bằng chứng."
+    },
+    {
+      "title": "Case xử lý sai lệch hoặc khóa sổ",
+      "whyItMatters": "Giúp nhà tuyển dụng đánh giá mức độ sẵn sàng thực tế cho nghề Kế toán doanh nghiệp.",
+      "strongExample": "Trình bày bối cảnh, vai trò cá nhân, cách thực hiện và kết quả liên quan đến case xử lý sai lệch hoặc khóa sổ.",
+      "weakExample": "Chỉ liệt kê kỹ năng hoặc nhiệm vụ mà không có bằng chứng."
+    }
+  ],
+  "interview": [
+    {
+      "question": "Bạn xử lý chênh lệch đối chiếu thế nào?",
+      "employerIntent": "Kiểm tra chiều sâu chuyên môn và vai trò cá nhân.",
+      "preparationAdvice": "Chuẩn bị câu trả lời theo bối cảnh, hành động, kết quả và bài học; dùng ví dụ thật thay vì nhận xét chung."
+    },
+    {
+      "question": "Quy trình khóa sổ của bạn?",
+      "employerIntent": "Đánh giá khả năng giải quyết vấn đề và ra quyết định.",
+      "preparationAdvice": "Chuẩn bị câu trả lời theo bối cảnh, hành động, kết quả và bài học; dùng ví dụ thật thay vì nhận xét chung."
+    },
+    {
+      "question": "Bạn kiểm soát chứng từ ra sao?",
+      "employerIntent": "Kiểm tra khả năng giao tiếp và học từ trải nghiệm.",
+      "preparationAdvice": "Chuẩn bị câu trả lời theo bối cảnh, hành động, kết quả và bài học; dùng ví dụ thật thay vì nhận xét chung."
+    }
+  ],
+  "commonFailures": [
+    "CV Kế toán doanh nghiệp chỉ liệt kê nhiệm vụ mà không nêu kết quả",
+    "Sai số cơ bản",
+    "Không hiểu bản chất bút toán",
+    "Thiếu kỷ luật lưu trữ chứng từ",
+    "Ứng tuyển sai cấp độ so với kinh nghiệm hiện tại"
+  ],
+  "portfolioGuidance": {
+    "priority": "low",
+    "summary": "Với nghề Kế toán doanh nghiệp, portfolio hoặc bằng chứng năng lực nên tập trung vào quy trình, vai trò cá nhân và chất lượng đầu ra. mỗi sản phẩm nên làm rõ bối cảnh, vai trò, quy trình và kết quả liên quan đến nghiệp vụ, độ chính xác, tuân thủ và phân tích số liệu.",
+    "recommendedContents": [
+      "Bài thực hành hoặc dự án",
+      "Case study có bối cảnh và kết quả",
+      "Sản phẩm hoặc tài liệu minh họa",
+      "Case study có bài học",
+      "Bằng chứng vai trò cá nhân"
+    ]
+  },
+  "certificateGuidance": {
+    "priority": "high",
+    "summary": "Đối với Kế toán doanh nghiệp, chứng chỉ chỉ có giá trị khi hỗ trợ đúng yêu cầu nghề và đi kèm khả năng áp dụng thực tế. chỉ nên ưu tiên chứng chỉ xuất hiện thường xuyên trong jd và có thể áp dụng vào công việc."
+  },
+  "englishGuidance": {
+    "priority": "medium",
+    "summary": "Đối với Kế toán doanh nghiệp, tiếng anh giúp đọc tài liệu, sử dụng công cụ và mở rộng cơ hội ở doanh nghiệp có yếu tố quốc tế. nên luyện từ vựng và tình huống giao tiếp thực tế của lĩnh vực."
+  },
+  "networkingGuidance": {
+    "priority": "medium",
+    "summary": "Đối với Kế toán doanh nghiệp, networking nên được dùng để hiểu thị trường và tiếp cận cơ hội phù hợp, không thay thế năng lực thực tế. nên xây quan hệ bằng cách chia sẻ giá trị và tham gia cộng đồng chuyên môn."
+  },
+  "aiGuidance": {
+    "priority": "high",
+    "impact": "Trong nghề Kế toán doanh nghiệp, ai đang thay đổi cách thực hiện các nhiệm vụ lặp lại và nâng yêu cầu về tư duy, kiểm tra và ra quyết định.",
+    "preparation": [
+      "Học cách dùng AI để hỗ trợ nghiên cứu và chuẩn bị",
+      "Kiểm tra đầu ra thay vì phụ thuộc hoàn toàn",
+      "Phát triển năng lực khó tự động hóa",
+      "Ghi rõ phần nào do AI hỗ trợ và phần nào do bạn chịu trách nhiệm",
+      "Không đưa dữ liệu nhạy cảm vào công cụ công cộng"
+    ]
+  },
+  "careerSwitchGuidance": [
+    "Xác định kỹ năng hiện tại có thể chuyển sang nghề Kế toán doanh nghiệp",
+    "Chọn cấp độ Kế toán doanh nghiệp phù hợp với kinh nghiệm liên quan",
+    "Tạo ít nhất một bằng chứng hoặc dự án gần với công việc Kế toán doanh nghiệp",
+    "Chuẩn bị câu chuyện chuyển nghề nhất quán và thực tế"
+  ],
+  "first90DaysFocus": [
+    "Hiểu quy trình và tiêu chuẩn đầu ra của vị trí Kế toán doanh nghiệp",
+    "Nắm công cụ, dữ liệu và đầu mối phối hợp chính",
+    "Hoàn thành một đầu việc có kết quả rõ ràng",
+    "Xin phản hồi và điều chỉnh cách làm"
+  ],
+  "sourceNotes": [
+    "Field Knowledge Pack: Tài chính – Kế toán – Ngân hàng",
+    "Job Plan nghề Kế toán doanh nghiệp trên CareerInsight.vn",
+    "Mẫu yêu cầu thường gặp trong mô tả công việc"
+  ],
+  "reviewedAt": "2026-07-15"
+}

@@ -1,0 +1,727 @@
+{
+  "context": {
+    "field": "Khách sạn – Nhà hàng – Du lịch – Hàng không",
+    "fieldUrl": "/linh-vuc/khach-san-nha-hang-du-lich-hang-khong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Điều hành tour",
+  "lead": "Nghề điều hành tour phù hợp với người thích tổ chức, giao tiếp, xử lý tình huống và điều phối nhiều dịch vụ cùng lúc. Đây là vị trí đứng sau chất lượng của một chuyến đi: từ lịch trình, xe, khách sạn, nhà hàng, vé tham quan, hướng dẫn viên, bảo hiểm, chi phí đến xử lý sự cố khi khách đang đi tour. Trong bối cảnh du lịch Việt Nam phục hồi mạnh, điều hành tour vẫn là nghề có nhu cầu tốt, nhưng để đi xa người làm nghề cần vượt khỏi việc đặt dịch vụ đơn lẻ, phát triển năng lực thiết kế sản phẩm, kiểm soát chi phí, quản trị nhà cung cấp, chăm sóc khách hàng và ứng dụng công nghệ trong vận hành.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích tổ chức lịch trình",
+        "ci-good"
+      ],
+      [
+        "Giao tiếp tốt",
+        "ci-good"
+      ],
+      [
+        "Xử lý tình huống nhanh",
+        "ci-good"
+      ],
+      [
+        "Áp lực mùa cao điểm",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại điện thoại và phát sinh",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Tư duy tổ chức",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Sáng tạo sản phẩm",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Biết xây dựng lịch trình hợp lý, cân bằng trải nghiệm, thời gian, chi phí và độ an toàn.",
+      "Giỏi phối hợp với hướng dẫn viên, lái xe, khách sạn, nhà hàng, điểm tham quan và đối tác địa phương.",
+      "Bình tĩnh xử lý phát sinh như trễ chuyến, thay đổi thời tiết, khách ốm, thiếu phòng, đổi lịch trình hoặc khiếu nại.",
+      "Có tư duy dịch vụ, biết đặt trải nghiệm của khách hàng làm trung tâm nhưng vẫn kiểm soát lợi nhuận tour.",
+      "Cập nhật điểm đến, chính sách vé, quy định xuất nhập cảnh, mùa vụ du lịch và thay đổi hành chính địa phương."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Điều hành tour"
+    ],
+    [
+      "Tên quốc tế",
+      "Tour Operator / Tour Operations Executive"
+    ],
+    [
+      "Lĩnh vực",
+      "Khách sạn – nhà hàng – du lịch – hàng không"
+    ],
+    [
+      "Nhóm tính chất",
+      "Dịch vụ, điều phối, vận hành, chăm sóc khách hàng"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–40"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng lữ hành, công ty du lịch, điểm đến, đối tác dịch vụ, làm việc ngoài giờ khi tour đang chạy"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Hướng dẫn viên, khách sạn, nhà hàng, hãng xe, hãng hàng không, điểm tham quan, đối tác địa phương, bảo hiểm du lịch, cơ quan quản lý du lịch, đội bán hàng và chăm sóc khách hàng"
+    ]
+  ],
+  "path": [
+    {
+      "key": "tour-operator",
+      "title": "Điều hành tour",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề điều hành, thường phụ trách đặt dịch vụ, xác nhận lịch trình, làm việc với hướng dẫn viên và theo dõi tour đang chạy.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học quy trình tour, cách đặt dịch vụ, kiểm tra chi phí, giao tiếp với đối tác và xử lý tình huống cơ bản thay vì chỉ làm việc theo mẫu có sẵn.",
+      "tasks": [
+        "Đặt xe, khách sạn, nhà hàng, vé tham quan và các dịch vụ trong tour",
+        "Xác nhận lịch trình với hướng dẫn viên, đối tác và bộ phận bán hàng",
+        "Theo dõi tour đang chạy và hỗ trợ xử lý phát sinh",
+        "Lưu hồ sơ tour, chi phí, hóa đơn, phản hồi khách hàng và báo cáo sau tour"
+      ],
+      "skills": [
+        "Tổ chức công việc",
+        "Giao tiếp qua điện thoại và tin nhắn",
+        "Excel cơ bản",
+        "Hiểu tuyến điểm du lịch",
+        "Xử lý tình huống"
+      ],
+      "next": [
+        "Nắm chắc quy trình điều hành một tour từ trước chuyến đi đến sau khi kết thúc",
+        "Hiểu cách tính giá tour, kiểm soát chi phí và biên lợi nhuận cơ bản",
+        "Xây dựng danh sách nhà cung cấp đáng tin cậy theo từng tuyến",
+        "Rèn kỹ năng xử lý khiếu nại và phát sinh khẩn cấp",
+        "Biết cập nhật thay đổi về điểm đến, mùa vụ, thời tiết, giao thông và quy định địa phương"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Cần đọc hiểu email, xác nhận dịch vụ và trao đổi cơ bản bằng tiếng Anh khi làm tour quốc tế hoặc khách nước ngoài.",
+        "skills": "Excel, phần mềm quản lý tour, đặt dịch vụ trực tuyến, giao tiếp đa bên và tuân thủ quy trình.",
+        "discipline": "Yêu cầu phản hồi nhanh, lưu vết thông tin rõ ràng, đúng cam kết dịch vụ và xử lý vấn đề theo quy trình."
+      }
+    },
+    {
+      "key": "senior-tour-operator",
+      "title": "Điều hành tour cấp cao",
+      "income": "15–25 triệu/tháng",
+      "desc": "Phụ trách các tour phức tạp hơn, nhóm khách lớn hơn hoặc tuyến quốc tế, có trách nhiệm kiểm soát chất lượng dịch vụ, chi phí, rủi ro và trải nghiệm khách hàng.",
+      "insight": "Đây là bước chuyển từ đặt dịch vụ sang quản trị vận hành tour. Người làm tốt cần biết dự báo rủi ro, tối ưu chi phí và xử lý phát sinh mà không làm giảm trải nghiệm khách.",
+      "tasks": [
+        "Điều phối nhiều tour hoặc nhiều đoàn cùng lúc",
+        "Kiểm tra chất lượng nhà cung cấp và lịch trình",
+        "Xử lý phát sinh phức tạp trong quá trình tour diễn ra",
+        "Theo dõi chi phí thực tế, công nợ, phản hồi khách hàng và hiệu quả tour"
+      ],
+      "skills": [
+        "Quản lý nhà cung cấp",
+        "Kiểm soát chi phí tour",
+        "Xử lý khủng hoảng dịch vụ",
+        "Chăm sóc khách hàng",
+        "Tiếng Anh hoặc ngoại ngữ theo thị trường"
+      ],
+      "next": [
+        "Có khả năng quản lý nhiều tuyến hoặc nhiều nhóm khách cùng lúc",
+        "Biết đánh giá nhà cung cấp theo chất lượng, giá, độ ổn định và khả năng hỗ trợ khẩn cấp",
+        "Hiểu điều kiện hủy, hoàn, đổi dịch vụ và rủi ro hợp đồng",
+        "Rèn kỹ năng hướng dẫn nhân sự mới và phối hợp với bộ phận bán hàng",
+        "Biết phân tích phản hồi khách hàng để cải thiện sản phẩm tour"
+      ],
+      "fdi": {
+        "salary": "22–40 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt nếu điều hành tour quốc tế, tour khách nước ngoài hoặc làm với đối tác nước ngoài.",
+        "skills": "Quản lý chất lượng dịch vụ, điều phối đa quốc gia, phần mềm quản lý khách hàng, báo cáo chi phí và xử lý sự cố.",
+        "discipline": "Yêu cầu tính chính xác cao, phản hồi nhanh ngoài giờ, quy trình an toàn khách hàng và quản lý dữ liệu khách rõ ràng."
+      }
+    },
+    {
+      "key": "tour-operations-team-leader",
+      "title": "Trưởng nhóm điều hành",
+      "income": "25–40 triệu/tháng",
+      "desc": "Quản lý một nhóm điều hành tour, phân công công việc, kiểm soát chất lượng vận hành, đào tạo nhân sự và phối hợp với bán hàng, sản phẩm, kế toán và chăm sóc khách hàng.",
+      "insight": "Trưởng nhóm điều hành không chỉ xử lý tour tốt mà còn phải xây được quy trình, kiểm soát rủi ro và giúp cả nhóm làm việc ổn định trong mùa cao điểm.",
+      "tasks": [
+        "Phân công và giám sát công việc của nhóm điều hành",
+        "Kiểm tra kế hoạch vận hành, chi phí, nhà cung cấp và lịch trình",
+        "Hỗ trợ xử lý các sự cố vượt quyền của điều hành viên",
+        "Đào tạo nhân sự mới và chuẩn hóa quy trình điều hành"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Chuẩn hóa quy trình",
+        "Kiểm soát chất lượng tour",
+        "Báo cáo vận hành",
+        "Giải quyết xung đột"
+      ],
+      "next": [
+        "Xây dựng quy trình điều hành trước tour, trong tour và sau tour",
+        "Biết thiết lập tiêu chuẩn nhà cung cấp và tiêu chuẩn phản hồi khách hàng",
+        "Quản lý năng suất, sai sót và rủi ro của nhóm",
+        "Phối hợp chặt với phòng kinh doanh, kế toán, sản phẩm và chăm sóc khách hàng",
+        "Rèn kỹ năng lập kế hoạch mùa cao điểm và phân bổ nhân sự"
+      ],
+      "fdi": {
+        "salary": "35–60 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá tốt để báo cáo, trao đổi với đối tác và xử lý tình huống với khách hoặc nhà cung cấp quốc tế.",
+        "skills": "Quản lý nhóm vận hành, kiểm soát chất lượng dịch vụ, quản lý rủi ro, dữ liệu khách hàng và báo cáo hiệu quả tour.",
+        "discipline": "Áp lực cao về sai sót dịch vụ, chi phí, khiếu nại khách hàng và tính nhất quán trong quy trình."
+      }
+    },
+    {
+      "key": "tour-operations-manager",
+      "title": "Trưởng phòng điều hành",
+      "income": "40–80 triệu/tháng",
+      "desc": "Quản lý toàn bộ hoạt động điều hành tour của doanh nghiệp hoặc một mảng thị trường, chịu trách nhiệm về chất lượng vận hành, chi phí, nhà cung cấp, quy trình và sự phối hợp giữa các phòng ban.",
+      "insight": "Ở cấp trưởng phòng, điều hành tour trở thành bài toán quản trị hệ thống: làm sao tour chạy ổn định, ít lỗi, giữ trải nghiệm khách tốt và vẫn đảm bảo lợi nhuận.",
+      "tasks": [
+        "Quản lý phòng điều hành tour",
+        "Xây dựng quy trình vận hành và kiểm soát chất lượng dịch vụ",
+        "Đàm phán với nhà cung cấp chiến lược",
+        "Phối hợp với kinh doanh, sản phẩm, kế toán, chăm sóc khách hàng và ban lãnh đạo"
+      ],
+      "skills": [
+        "Quản lý vận hành du lịch",
+        "Đàm phán nhà cung cấp",
+        "Quản trị chi phí",
+        "Quản lý rủi ro",
+        "Lãnh đạo phòng ban"
+      ],
+      "next": [
+        "Nắm vững chiến lược sản phẩm và thị trường khách mục tiêu",
+        "Biết xây dựng mạng lưới nhà cung cấp chiến lược theo vùng",
+        "Có năng lực kiểm soát lợi nhuận, chất lượng và rủi ro toàn bộ danh mục tour",
+        "Phát triển tư duy sản phẩm du lịch, định vị trải nghiệm và năng lực cạnh tranh",
+        "Rèn năng lực điều hành liên phòng ban và báo cáo cho ban lãnh đạo"
+      ],
+      "fdi": {
+        "salary": "60–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để đàm phán, họp, báo cáo và xử lý quan hệ với đối tác quốc tế.",
+        "skills": "Quản trị vận hành, quản lý nhà cung cấp, quản trị chi phí, kiểm soát rủi ro, hệ thống dữ liệu khách hàng và lãnh đạo phòng ban.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm rõ ràng về chất lượng dịch vụ, khiếu nại, chi phí và hiệu quả vận hành."
+      }
+    },
+    {
+      "key": "tourism-product-director",
+      "title": "Giám đốc sản phẩm du lịch",
+      "income": "70–180+ triệu/tháng",
+      "desc": "Cấp quản lý cao, chịu trách nhiệm chiến lược sản phẩm du lịch, danh mục tour, định vị thị trường, trải nghiệm khách hàng, hiệu quả tài chính và năng lực cạnh tranh của doanh nghiệp.",
+      "insight": "Ở cấp giám đốc sản phẩm du lịch, kinh nghiệm điều hành là nền tảng. Điều quan trọng hơn là tư duy thị trường, thiết kế trải nghiệm, quản trị danh mục sản phẩm, dữ liệu khách hàng và khả năng tạo lợi thế cạnh tranh dài hạn.",
+      "tasks": [
+        "Xây dựng chiến lược sản phẩm du lịch",
+        "Quản lý danh mục tour theo thị trường, mùa vụ và phân khúc khách",
+        "Phối hợp với kinh doanh, tiếp thị, điều hành, tài chính và đối tác chiến lược",
+        "Ra quyết định về tuyến điểm, giá, trải nghiệm, chất lượng và lợi nhuận"
+      ],
+      "skills": [
+        "Chiến lược sản phẩm du lịch",
+        "Phân tích thị trường khách",
+        "Thiết kế trải nghiệm",
+        "Quản trị lợi nhuận",
+        "Lãnh đạo cấp cao"
+      ],
+      "next": [
+        "Giám đốc kinh doanh du lịch",
+        "Giám đốc vận hành công ty lữ hành",
+        "Tư vấn phát triển sản phẩm du lịch",
+        "Khởi nghiệp công ty du lịch hoặc nền tảng đặt dịch vụ",
+        "Tham gia quản lý điểm đến, khu du lịch hoặc hệ sinh thái dịch vụ du lịch"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với đối tác quốc tế, hãng lữ hành nước ngoài, khách sạn, hãng hàng không và ban lãnh đạo khu vực.",
+        "skills": "Chiến lược sản phẩm, quản trị danh mục tour, phân tích dữ liệu khách hàng, đàm phán đối tác, quản trị thương hiệu điểm đến và lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu tư duy thị trường, khả năng đổi mới sản phẩm, kiểm soát lợi nhuận và trách nhiệm với tăng trưởng dài hạn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "dieu-hanh-tour-noi-dia",
+      "title": "Điều hành tour nội địa",
+      "short": "Tổ chức và theo dõi tour trong nước, làm việc với xe, khách sạn, nhà hàng, điểm tham quan và hướng dẫn viên.",
+      "subtitle": "Phù hợp người hiểu tuyến điểm Việt Nam, giao tiếp nhanh và xử lý phát sinh tốt.",
+      "role": "Điều phối dịch vụ cho các tour trong nước, đảm bảo lịch trình, chất lượng, chi phí và trải nghiệm khách hàng.",
+      "responsibilities": [
+        "Đảm bảo tour nội địa chạy đúng lịch trình, đúng dịch vụ đã bán.",
+        "Kiểm soát nhà cung cấp, chi phí, hồ sơ đoàn và phản hồi khách.",
+        "Hỗ trợ hướng dẫn viên và khách hàng khi phát sinh sự cố."
+      ],
+      "tasks": [
+        "Đặt xe, phòng, bữa ăn, vé tham quan và dịch vụ địa phương.",
+        "Xác nhận lịch trình với hướng dẫn viên, lái xe và nhà cung cấp.",
+        "Theo dõi tour đang chạy qua điện thoại, tin nhắn hoặc hệ thống nội bộ.",
+        "Tổng hợp chi phí, hóa đơn, phản hồi và báo cáo sau tour."
+      ],
+      "skills": [
+        "Hiểu tuyến điểm Việt Nam",
+        "Giao tiếp nhanh",
+        "Tổ chức lịch trình",
+        "Excel",
+        "Xử lý khiếu nại"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học du lịch, lữ hành, quản trị dịch vụ, ngoại ngữ, khách sạn hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có kinh nghiệm chăm sóc khách hàng, bán tour, hướng dẫn viên hoặc điều phối dịch vụ."
+      ],
+      "day": [
+        "Sáng kiểm tra các đoàn đang chạy, đoàn sắp khởi hành và xác nhận dịch vụ.",
+        "Trong ngày xử lý đặt dịch vụ, cập nhật thay đổi, hỗ trợ hướng dẫn viên và khách.",
+        "Cuối ngày rà soát chi phí, việc tồn, phản hồi khách và kế hoạch ngày tiếp theo."
+      ],
+      "next": "Muốn lên điều hành tour cấp cao cần hiểu sâu nhiều tuyến, kiểm soát chi phí tốt, có mạng lưới nhà cung cấp ổn định và xử lý được đoàn lớn hoặc đoàn khó."
+    },
+    {
+      "key": "dieu-hanh-tour-quoc-te",
+      "title": "Điều hành tour quốc tế",
+      "short": "Tổ chức tour nước ngoài hoặc tour khách quốc tế vào Việt Nam, cần ngoại ngữ, hiểu visa, vé máy bay, khách sạn và đối tác nước ngoài.",
+      "subtitle": "Áp lực cao hơn tour nội địa nhưng cơ hội thu nhập và phát triển tốt hơn.",
+      "role": "Điều phối dịch vụ xuyên biên giới, làm việc với đối tác nước ngoài, kiểm soát lịch trình, hồ sơ khách, rủi ro và trải nghiệm tour.",
+      "responsibilities": [
+        "Đảm bảo tour quốc tế đúng lịch trình, đúng hồ sơ và đúng cam kết dịch vụ.",
+        "Theo dõi thông tin hộ chiếu, thị thực, vé máy bay, bảo hiểm và điều kiện nhập cảnh.",
+        "Phối hợp với đối tác nước ngoài, trưởng đoàn, hướng dẫn viên và khách hàng."
+      ],
+      "tasks": [
+        "Làm việc với đối tác nước ngoài để xác nhận dịch vụ.",
+        "Kiểm tra lịch bay, khách sạn, bữa ăn, vé tham quan, bảo hiểm và hồ sơ khách.",
+        "Theo dõi đoàn trong suốt hành trình và xử lý sự cố lệch múi giờ, trễ chuyến, mất hành lý hoặc thay đổi lịch.",
+        "Tổng hợp chi phí, công nợ, phản hồi và báo cáo sau tour."
+      ],
+      "skills": [
+        "Ngoại ngữ",
+        "Điều phối quốc tế",
+        "Hiểu hồ sơ du lịch",
+        "Quản lý rủi ro",
+        "Giao tiếp đa văn hóa"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng du lịch, lữ hành, ngoại ngữ, quan hệ quốc tế, hàng không, khách sạn hoặc ngành liên quan.",
+        "Ngoại ngữ là lợi thế rất lớn, đặc biệt tiếng Anh, tiếng Trung, tiếng Hàn, tiếng Nhật hoặc ngôn ngữ theo thị trường."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch bay, xác nhận dịch vụ và trạng thái hồ sơ đoàn.",
+        "Trong ngày trao đổi với đối tác nước ngoài, khách, hướng dẫn viên và bộ phận bán hàng.",
+        "Ngoài giờ có thể phải xử lý phát sinh do chênh lệch múi giờ hoặc đoàn đang ở nước ngoài."
+      ],
+      "next": "Có thể phát triển lên điều hành tour cấp cao, trưởng nhóm điều hành, quản lý thị trường outbound, inbound hoặc sản phẩm quốc tế."
+    },
+    {
+      "key": "dieu-phoi-tour",
+      "title": "Điều phối tour",
+      "short": "Theo dõi nhiều đoàn, phân bổ hướng dẫn viên, xe, dịch vụ và nhắc việc để tour vận hành đúng kế hoạch.",
+      "subtitle": "Vai trò kết nối giữa bán hàng, điều hành, hướng dẫn viên và nhà cung cấp.",
+      "role": "Điều phối lịch tour, nguồn lực, thông tin đoàn và các đầu việc vận hành để hạn chế sai sót trong quá trình tour diễn ra.",
+      "responsibilities": [
+        "Đảm bảo thông tin tour được cập nhật đúng và đầy đủ cho các bên liên quan.",
+        "Phân bổ hướng dẫn viên, xe, dịch vụ và nhắc việc theo lịch khởi hành.",
+        "Theo dõi tiến độ xử lý hồ sơ, đặt dịch vụ và phản hồi khách."
+      ],
+      "tasks": [
+        "Cập nhật lịch khởi hành, danh sách khách và tình trạng dịch vụ.",
+        "Sắp xếp hướng dẫn viên, xe, phòng, bữa ăn và đầu mối hỗ trợ.",
+        "Nhắc việc điều hành viên, bán hàng, hướng dẫn viên và nhà cung cấp.",
+        "Tổng hợp thông tin phát sinh, việc tồn và báo cáo cho trưởng nhóm."
+      ],
+      "skills": [
+        "Điều phối lịch",
+        "Quản lý thông tin",
+        "Tin học văn phòng",
+        "Giao tiếp nội bộ",
+        "Theo dõi deadline"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học du lịch, quản trị dịch vụ, hành chính, ngoại ngữ hoặc ngành liên quan.",
+        "Phù hợp người cẩn thận, thích sắp xếp, làm việc nhanh và chịu được nhiều đầu việc cùng lúc."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch tour, danh sách đoàn và các việc cần xác nhận.",
+        "Trong ngày cập nhật thay đổi, nhắc việc và điều phối nguồn lực.",
+        "Cuối ngày tổng hợp việc hoàn thành, việc tồn và rủi ro cần xử lý."
+      ],
+      "next": "Có thể phát triển thành điều hành tour, điều hành tour cấp cao hoặc trưởng nhóm điều hành nếu hiểu sâu quy trình và chi phí tour."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tổ chức lịch trình",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Xử lý tình huống",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp và chăm sóc khách hàng",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý nhà cung cấp",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm soát chi phí tour",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Google Sheets",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý tour",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống đặt phòng trực tuyến",
+          "url": ""
+        },
+        {
+          "text": "Công cụ quản lý công việc như Trello, Notion hoặc Asana",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Nghiệp vụ điều hành du lịch",
+          "url": ""
+        },
+        {
+          "text": "Nghiệp vụ hướng dẫn du lịch",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ ngoại ngữ",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ sơ cứu cơ bản",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh du lịch",
+          "url": ""
+        },
+        {
+          "text": "Ngoại ngữ theo thị trường khách",
+          "url": ""
+        },
+        {
+          "text": "Hiểu thị thực, vé máy bay và bảo hiểm du lịch",
+          "url": ""
+        },
+        {
+          "text": "Tư duy dữ liệu khách hàng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Soạn lịch trình mẫu",
+      "Cao",
+      "AI có thể hỗ trợ tạo lịch trình tham khảo, gợi ý điểm đến, mô tả tour và phân bổ thời gian ban đầu."
+    ],
+    [
+      "Trả lời câu hỏi cơ bản của khách",
+      "Cao",
+      "Chatbot và trợ lý AI có thể hỗ trợ trả lời thông tin phổ biến về lịch trình, điểm đến, dịch vụ, điều kiện hủy và chuẩn bị hành lý."
+    ],
+    [
+      "Tổng hợp báo cáo và phản hồi sau tour",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ phân loại phản hồi, tóm tắt khiếu nại, phát hiện vấn đề lặp lại và gợi ý cải thiện dịch vụ."
+    ],
+    [
+      "Đàm phán nhà cung cấp và xử lý khủng hoảng",
+      "Thấp – trung bình",
+      "AI có thể gợi ý phương án, nhưng các quyết định liên quan đến khách, đối tác, chi phí, uy tín và an toàn vẫn cần người điều hành chịu trách nhiệm."
+    ],
+    [
+      "Thiết kế sản phẩm du lịch khác biệt",
+      "Trung bình",
+      "AI hỗ trợ nghiên cứu và gợi ý ý tưởng, nhưng trải nghiệm thực tế, văn hóa địa phương, quan hệ đối tác và định vị sản phẩm vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để soạn lịch trình, kiểm tra thông tin điểm đến, viết mô tả tour và chuẩn bị kịch bản chăm sóc khách.",
+      "Nâng cấp từ đặt dịch vụ thủ công sang quản lý chất lượng, chi phí, rủi ro và trải nghiệm khách hàng.",
+      "Biết sử dụng dữ liệu phản hồi khách để cải thiện lịch trình, nhà cung cấp và sản phẩm tour.",
+      "Phát triển ngoại ngữ, giao tiếp đa văn hóa và kỹ năng xử lý khủng hoảng dịch vụ.",
+      "Hiểu thị trường khách, mùa vụ, tỉnh thành sau sáp nhập, tuyến điểm mới và xu hướng du lịch xanh, du lịch trải nghiệm, du lịch cá nhân hóa."
+    ]
+  },
+  "forecast": [
+    [
+      "Du lịch phục hồi mạnh và cạnh tranh chất lượng cao hơn",
+      "Sau giai đoạn phục hồi, khách hàng có nhiều lựa chọn hơn, kỳ vọng cao hơn và dễ so sánh dịch vụ. Điều hành tour phải kiểm soát trải nghiệm tốt hơn, không chỉ chạy đúng lịch trình."
+    ],
+    [
+      "Tour đại trà chịu áp lực từ nền tảng đặt dịch vụ trực tuyến",
+      "Khách có thể tự đặt vé, phòng và lịch trình dễ hơn. Doanh nghiệp lữ hành cần tạo giá trị bằng tư vấn, thiết kế trải nghiệm, đảm bảo an toàn và xử lý phát sinh."
+    ],
+    [
+      "Điều hành tour quốc tế và tour chuyên đề có nhiều cơ hội",
+      "Các thị trường khách quốc tế, tour giáo dục, tour doanh nghiệp, tour nghỉ dưỡng cao cấp, tour trải nghiệm địa phương và tour cá nhân hóa tạo nhu cầu nhân sự điều hành có ngoại ngữ và hiểu sản phẩm."
+    ],
+    [
+      "Công nghệ sẽ thay đổi cách điều hành",
+      "Phần mềm quản lý tour, dữ liệu khách hàng, tự động hóa xác nhận dịch vụ và AI sẽ làm giảm việc lặp lại, nhưng tăng yêu cầu về kiểm soát chất lượng và xử lý vấn đề thực tế."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Hướng dẫn du lịch",
+      "url": "/nghe-nghiep/huong-dan-du-lich",
+      "desc": "Phù hợp người thích đi thực tế, giao tiếp trực tiếp với khách, thuyết minh tuyến điểm và xử lý tình huống trên hành trình."
+    },
+    {
+      "title": "Tổ chức sự kiện",
+      "url": "/nghe-nghiep/to-chuc-su-kien",
+      "desc": "Gần với điều hành tour ở năng lực điều phối, quản lý lịch trình, nhà cung cấp, khách mời, chi phí và xử lý phát sinh."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Là trung tâm lớn về lữ hành, khách quốc tế, du lịch doanh nghiệp, du lịch nghỉ dưỡng cuối tuần, tour outbound và kết nối sân bay – cảng biển – dịch vụ sau sáp nhập vùng đô thị mở rộng."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Trung tâm điều hành tour miền Bắc, inbound, outbound, tour di sản, tour học sinh, tour doanh nghiệp và kết nối các tuyến Đông Bắc, Tây Bắc, Ninh Bình, Hạ Long, Sa Pa."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Sau sắp xếp hành chính, không gian du lịch gắn mạnh với Đà Nẵng, Hội An, di sản, biển, nghỉ dưỡng, MICE và tour miền Trung."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Cao",
+      "Mạnh về du lịch biển đảo, nghỉ dưỡng, khách quốc tế, tàu biển, du lịch cao cấp và tuyến kết nối Nam Trung Bộ."
+    ],
+    [
+      "Quảng Ninh",
+      "Cao",
+      "Có lợi thế Hạ Long, di sản, du thuyền, biên giới, khách quốc tế và tour kết nối với Hà Nội, Hải Phòng, Ninh Bình."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Có tiềm năng từ Cát Bà, Đồ Sơn, cảng biển, du lịch cuối tuần, logistics du lịch và kết nối Đông Bắc sau sáp nhập."
+    ],
+    [
+      "Lâm Đồng mới",
+      "Trung bình – cao",
+      "Có lợi thế du lịch cao nguyên, nghỉ dưỡng, thiên nhiên, trải nghiệm, tuyến Đà Lạt – biển – Tây Nguyên sau mở rộng không gian phát triển."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh vào mùa cao điểm, dịp lễ, Tết, hè, mùa đoàn công ty và thời điểm nhiều tour khởi hành cùng lúc.",
+        "Điều hành tour phải xử lý nhiều biến số: thời tiết, giao thông, vé, phòng, bữa ăn, sức khỏe khách, khiếu nại và thay đổi lịch trình.",
+        "Một sai sót nhỏ như nhầm giờ, thiếu phòng, đặt sai bữa ăn hoặc chậm xác nhận dịch vụ có thể ảnh hưởng trực tiếp đến trải nghiệm khách hàng."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Dù làm văn phòng, người điều hành tour vẫn thường phải trực điện thoại ngoài giờ khi đoàn đang chạy.",
+        "Mùa cao điểm có thể phải làm tối, cuối tuần hoặc ngày lễ để xử lý tour, xác nhận dịch vụ và hỗ trợ khách.",
+        "Khi lên vị trí quản lý, thời gian chủ động hơn nhưng trách nhiệm với nhiều đoàn, nhiều tuyến và nhiều nhân sự cũng cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Áp lực tin nhắn, cuộc gọi và sự cố ngoài giờ dễ gây căng thẳng kéo dài.",
+        "Ngồi máy tính nhiều, xử lý nhiều đầu việc cùng lúc và thiếu ngủ trong mùa cao điểm có thể ảnh hưởng tinh thần.",
+        "Cần rèn thói quen ghi chú, phân quyền, trực ca hợp lý và thiết lập quy trình khẩn cấp để tránh quá tải."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Điều hành tour thường là người đứng sau thành công của chuyến đi nhưng ít được khách nhìn thấy trực tiếp.",
+        "Quan hệ tốt với nhà cung cấp có thể cứu cả một đoàn khi xảy ra phát sinh.",
+        "Người chỉ biết đặt dịch vụ theo mẫu sẽ khó tăng thu nhập; người hiểu sản phẩm, chi phí, khách hàng và thị trường sẽ đi xa hơn.",
+        "Kỹ năng bình tĩnh dưới áp lực quan trọng không kém kiến thức tuyến điểm."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ sao chép lịch trình cũ mà không kiểm tra tình trạng điểm đến, thời gian di chuyển, mùa vụ và thay đổi địa phương.",
+    "Không xác nhận lại dịch vụ quan trọng trước ngày khởi hành.",
+    "Không lưu vết thỏa thuận với nhà cung cấp, dẫn đến khó xử lý khi có tranh chấp.",
+    "Không tính đủ chi phí phát sinh, chi phí dự phòng, điều kiện hủy và biên lợi nhuận.",
+    "Giao tiếp thiếu rõ ràng với hướng dẫn viên, lái xe, khách sạn, nhà hàng hoặc bộ phận bán hàng.",
+    "Không cập nhật tỉnh thành sau sáp nhập, tên điểm đến, tuyến đường, quy định vé và đầu mối quản lý mới.",
+    "Xử lý khiếu nại cảm tính, thiếu quy trình và thiếu bằng chứng."
+  ],
+  "faq": [
+    [
+      "Nghề điều hành tour có dễ xin việc không?",
+      "Có. Các công ty lữ hành, đại lý du lịch, đơn vị tổ chức đoàn, công ty sự kiện du lịch, khách sạn và doanh nghiệp du lịch đều cần nhân sự điều hành. Tuy nhiên, vị trí tốt thường yêu cầu kinh nghiệm thực tế, giao tiếp tốt, biết tuyến điểm, kiểm soát chi phí và chịu được áp lực mùa cao điểm."
+    ],
+    [
+      "Điều hành tour có phải đi tour nhiều không?",
+      "Không nhiều như hướng dẫn viên. Phần lớn thời gian làm ở văn phòng hoặc văn phòng dự án, nhưng có thể cần đi khảo sát tuyến, kiểm tra dịch vụ, hỗ trợ đoàn lớn hoặc xử lý sự cố tại điểm đến."
+    ],
+    [
+      "Người trái ngành có làm điều hành tour được không?",
+      "Có thể. Người trái ngành nên bắt đầu từ điều phối tour, chăm sóc khách hàng, bán tour hoặc trợ lý điều hành, sau đó học tuyến điểm, quy trình đặt dịch vụ, tính giá tour, ngoại ngữ và xử lý tình huống."
+    ],
+    [
+      "Điều hành tour nội địa và quốc tế khác nhau thế nào?",
+      "Điều hành tour nội địa tập trung vào tuyến điểm trong nước, nhà cung cấp địa phương và lịch trình trong Việt Nam. Điều hành tour quốc tế cần thêm ngoại ngữ, hiểu hồ sơ khách, thị thực, vé máy bay, bảo hiểm, múi giờ, đối tác nước ngoài và rủi ro xuyên biên giới."
+    ],
+    [
+      "AI có làm nghề điều hành tour mất việc không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các việc lặp lại như soạn lịch trình mẫu, trả lời câu hỏi cơ bản, tổng hợp phản hồi và tạo nội dung tour. Nhưng điều phối thực tế, xử lý khủng hoảng, đàm phán nhà cung cấp, chăm sóc khách khó và thiết kế trải nghiệm khác biệt vẫn cần con người."
+    ],
+    [
+      "Mất bao lâu để lên trưởng phòng điều hành?",
+      "Thông thường cần khoảng 6–10 năm nếu có kinh nghiệm nhiều tuyến, nhiều loại khách, quản lý nhóm, kiểm soát chi phí, xử lý sự cố lớn và xây dựng được mạng lưới nhà cung cấp ổn định."
+    ],
+    [
+      "Điều hành tour cần ngoại ngữ không?",
+      "Với tour nội địa, ngoại ngữ là lợi thế. Với tour quốc tế, inbound hoặc outbound, ngoại ngữ gần như là yêu cầu quan trọng, đặc biệt tiếng Anh và ngôn ngữ theo thị trường khách như Trung, Hàn, Nhật, Pháp hoặc Đức."
+    ],
+    [
+      "Nghề này có phù hợp với người hướng nội không?",
+      "Có thể phù hợp nếu người đó cẩn thận, tổ chức tốt và giao tiếp rõ ràng qua điện thoại, tin nhắn, email. Tuy nhiên, nghề này không phù hợp với người ngại trao đổi, ngại xử lý phát sinh hoặc dễ căng thẳng khi bị gọi ngoài giờ."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Đại học Khoa học Xã hội và Nhân văn – Đại học Quốc gia Hà Nội",
+      "strength": "Có nền tảng về du lịch học, văn hóa, tuyến điểm, nghiên cứu thị trường và kỹ năng ngành du lịch.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Khoa học Xã hội và Nhân văn – Đại học Quốc gia TP.HCM",
+      "strength": "Phù hợp người muốn theo du lịch, lữ hành, văn hóa, truyền thông điểm đến và dịch vụ khách hàng.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng về quản trị du lịch, kinh tế dịch vụ, kinh doanh lữ hành và quản lý doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Thương mại",
+      "strength": "Phù hợp người muốn học quản trị dịch vụ, du lịch, khách sạn, thương mại và vận hành kinh doanh.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Văn hóa Hà Nội",
+      "strength": "Có lợi thế về văn hóa, điểm đến, hướng dẫn du lịch và phát triển sản phẩm du lịch văn hóa.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Tôn Đức Thắng",
+      "strength": "Phù hợp người muốn theo du lịch, khách sạn, quản trị dịch vụ và môi trường doanh nghiệp hiện đại.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Du lịch Hà Nội",
+      "strength": "Thiên về thực hành nghiệp vụ du lịch, lữ hành, hướng dẫn, khách sạn và dịch vụ.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Du lịch Sài Gòn",
+      "strength": "Phù hợp người muốn học nhanh nghiệp vụ điều hành, hướng dẫn, lữ hành và kỹ năng thực tế.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Điều hành tour là nghề vận hành cốt lõi trong ngành lữ hành, phù hợp với người có tư duy tổ chức, giao tiếp tốt, chịu được áp lực và thích tạo ra trải nghiệm du lịch trọn vẹn cho khách hàng. Nghề này có cơ hội ổn định trong bối cảnh du lịch Việt Nam phục hồi mạnh và mở rộng theo các tuyến điểm mới sau sắp xếp hành chính. Tuy nhiên, để đi xa, người làm điều hành tour cần nâng cấp từ đặt dịch vụ sang quản lý sản phẩm, chi phí, nhà cung cấp, dữ liệu khách hàng, ngoại ngữ, công nghệ và năng lực xử lý khủng hoảng dịch vụ."
+}

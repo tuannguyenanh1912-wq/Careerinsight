@@ -1,0 +1,692 @@
+{
+  "context": {
+    "field": "Khách sạn – Nhà hàng – Du lịch – Hàng không",
+    "fieldUrl": "/linh-vuc/khach-san-nha-hang-du-lich-hang-khong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Đầu bếp",
+  "lead": "Nghề đầu bếp phù hợp với người yêu ẩm thực, chịu được áp lực phục vụ, có sức bền tốt, gu vị giác ổn định và tinh thần kỷ luật cao. Đây là nghề có nhu cầu bền vững trong nhà hàng, khách sạn, khu nghỉ dưỡng, bếp ăn công nghiệp, du thuyền, hàng không và dịch vụ tiệc. Để đi xa, đầu bếp cần vượt khỏi việc nấu món theo công thức, phát triển năng lực quản lý bếp, xây dựng thực đơn, kiểm soát chi phí thực phẩm, an toàn vệ sinh, đào tạo đội ngũ và phối hợp với bộ phận kinh doanh ẩm thực.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "3/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Yêu ẩm thực",
+        "ci-good"
+      ],
+      [
+        "Chịu áp lực phục vụ",
+        "ci-good"
+      ],
+      [
+        "Khéo tay và sạch sẽ",
+        "ci-good"
+      ],
+      [
+        "Làm ca, cuối tuần, lễ Tết",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại nóng, đứng lâu",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Cảm nhận hương vị",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp nội bộ",
+        "Cao"
+      ],
+      [
+        "Sáng tạo",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Giữ kỷ luật vệ sinh, an toàn thực phẩm và tiêu chuẩn món ăn trong mọi ca làm.",
+      "Có sức bền thể chất, chịu được nóng, đứng lâu, nhịp phục vụ nhanh và áp lực giờ cao điểm.",
+      "Biết học công thức, kỹ thuật chế biến, cách trình bày món và kiểm soát khẩu vị ổn định.",
+      "Phối hợp tốt với phụ bếp, phục vụ, quản lý nhà hàng, kho, mua hàng và bộ phận kinh doanh ẩm thực."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Đầu bếp"
+    ],
+    [
+      "Tên quốc tế",
+      "Chef / Cook"
+    ],
+    [
+      "Lĩnh vực",
+      "Khách sạn – nhà hàng – du lịch – hàng không"
+    ],
+    [
+      "Nhóm tính chất",
+      "Ẩm thực, tay nghề, dịch vụ, vận hành bếp"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–45"
+    ],
+    [
+      "Môi trường",
+      "Bếp nhà hàng, khách sạn, khu nghỉ dưỡng, bếp tiệc, bếp công nghiệp, suất ăn hàng không"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Nhà cung cấp thực phẩm, quản lý nhà hàng, quản lý F&B, bếp trưởng, chuyên gia ẩm thực, trường nghề, khách sạn, khu nghỉ dưỡng, đơn vị tiệc và suất ăn"
+    ]
+  ],
+  "path": [
+    {
+      "key": "kitchen-helper",
+      "title": "Phụ bếp",
+      "income": "6–10 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề bếp, phụ trách sơ chế, chuẩn bị nguyên liệu, hỗ trợ đầu bếp chính, vệ sinh khu vực làm việc và học quy trình vận hành bếp.",
+      "insight": "Đây là giai đoạn xây nền về tốc độ, vệ sinh, dao thớt, sơ chế, nhận biết nguyên liệu và kỷ luật ca làm. Người mới nên học cách làm đúng và sạch trước khi muốn nấu món phức tạp.",
+      "tasks": [
+        "Sơ chế rau củ, thịt cá và nguyên liệu",
+        "Chuẩn bị dụng cụ, gia vị và khu vực nấu",
+        "Hỗ trợ đầu bếp chính trong giờ phục vụ",
+        "Dọn rửa, bảo quản nguyên liệu và giữ vệ sinh khu bếp"
+      ],
+      "skills": [
+        "Sơ chế cơ bản",
+        "Vệ sinh an toàn thực phẩm",
+        "Kỷ luật ca làm",
+        "Làm việc nhanh và cẩn thận"
+      ],
+      "next": [
+        "Nắm vững quy trình vệ sinh và bảo quản thực phẩm",
+        "Biết sử dụng dao, dụng cụ bếp và thiết bị cơ bản an toàn",
+        "Học các nền tảng nấu ăn như luộc, hấp, chiên, xào, nướng, hầm",
+        "Rèn tốc độ chuẩn bị nguyên liệu trong giờ cao điểm"
+      ],
+      "fdi": {
+        "salary": "8–13 triệu/tháng",
+        "english": "Biết thuật ngữ bếp cơ bản bằng tiếng Anh là lợi thế, nhất là trong khách sạn quốc tế hoặc khu nghỉ dưỡng.",
+        "skills": "Tuân thủ quy trình vệ sinh, sơ chế chuẩn, làm việc đúng phân khu và biết ghi nhãn nguyên liệu.",
+        "discipline": "Yêu cầu đúng giờ, sạch sẽ, kiểm tra nhiệt độ, bảo quản nguyên liệu và tuân thủ tiêu chuẩn bếp nghiêm ngặt."
+      }
+    },
+    {
+      "key": "cook",
+      "title": "Đầu bếp",
+      "income": "10–18 triệu/tháng",
+      "desc": "Vị trí trực tiếp chế biến món ăn theo thực đơn, tiêu chuẩn định lượng, khẩu vị và cách trình bày của nhà hàng, khách sạn hoặc bếp dịch vụ.",
+      "insight": "Đầu bếp giỏi không chỉ nấu ngon mà còn phải giữ món ổn định qua nhiều ca, biết canh thời gian ra món, kiểm soát nguyên liệu và phối hợp với các vị trí khác trong bếp.",
+      "tasks": [
+        "Chế biến món theo công thức và tiêu chuẩn",
+        "Kiểm tra chất lượng nguyên liệu trước khi nấu",
+        "Ra món đúng thời gian và đúng trình bày",
+        "Hướng dẫn phụ bếp trong phần việc được giao"
+      ],
+      "skills": [
+        "Kỹ thuật nấu ăn",
+        "Cảm nhận hương vị",
+        "Quản lý thời gian",
+        "Trình bày món ăn"
+      ],
+      "next": [
+        "Làm chủ một nhóm món hoặc một khu vực bếp",
+        "Hiểu định lượng, khẩu phần và hao hụt nguyên liệu",
+        "Biết xử lý lỗi món và phản hồi từ khách",
+        "Rèn kỹ năng hướng dẫn phụ bếp và phối hợp với phục vụ"
+      ],
+      "fdi": {
+        "salary": "14–25 triệu/tháng",
+        "english": "Cần đọc hiểu công thức, thực đơn, nhãn nguyên liệu và giao tiếp nội bộ cơ bản bằng tiếng Anh.",
+        "skills": "Kỹ thuật chế biến ổn định, làm việc theo tiêu chuẩn khách sạn, hiểu vệ sinh an toàn thực phẩm và kiểm soát định lượng.",
+        "discipline": "Áp lực cao về tốc độ, tiêu chuẩn món, vệ sinh, đồng phục, quy trình và kiểm tra chất lượng."
+      }
+    },
+    {
+      "key": "head-chef",
+      "title": "Bếp trưởng",
+      "income": "20–45 triệu/tháng",
+      "desc": "Người quản lý chính một bếp hoặc một nhà hàng, chịu trách nhiệm chất lượng món ăn, phân công nhân sự, kiểm soát nguyên liệu, vệ sinh, chi phí và hiệu quả vận hành bếp.",
+      "insight": "Đây là bước chuyển từ tay nghề cá nhân sang quản lý bếp. Bếp trưởng cần giữ chất lượng món, kiểm soát chi phí thực phẩm, đào tạo người mới và xử lý áp lực vận hành hằng ngày.",
+      "tasks": [
+        "Quản lý đội ngũ bếp trong ca làm",
+        "Kiểm soát chất lượng món ăn và tốc độ ra món",
+        "Lên kế hoạch nguyên liệu, định lượng và tồn kho",
+        "Đào tạo phụ bếp, đầu bếp và giám sát vệ sinh bếp"
+      ],
+      "skills": [
+        "Lãnh đạo bếp",
+        "Kiểm soát chi phí thực phẩm",
+        "Xây dựng thực đơn",
+        "Đào tạo nhân sự bếp"
+      ],
+      "next": [
+        "Hiểu sâu giá vốn món ăn, hao hụt và tồn kho",
+        "Biết xây dựng thực đơn theo khách hàng mục tiêu",
+        "Có năng lực tuyển dụng, đào tạo và giữ người trong bếp",
+        "Phối hợp tốt với quản lý nhà hàng, mua hàng, kế toán và F&B"
+      ],
+      "fdi": {
+        "salary": "35–70 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá nếu ở khách sạn, khu nghỉ dưỡng hoặc nhà hàng quốc tế.",
+        "skills": "Quản lý bếp, xây dựng thực đơn, kiểm soát giá vốn, đào tạo đội ngũ, an toàn thực phẩm và tiêu chuẩn dịch vụ.",
+        "discipline": "Chịu trách nhiệm rõ về chất lượng món, chi phí, vệ sinh, khiếu nại khách và hiệu quả vận hành."
+      }
+    },
+    {
+      "key": "executive-chef",
+      "title": "Bếp trưởng điều hành",
+      "income": "40–100 triệu/tháng",
+      "desc": "Vị trí quản lý cấp cao trong khối bếp, thường phụ trách nhiều bếp, nhiều nhà hàng, bếp tiệc hoặc toàn bộ hoạt động ẩm thực của khách sạn, khu nghỉ dưỡng, chuỗi nhà hàng.",
+      "insight": "Bếp trưởng điều hành không chỉ nấu giỏi mà phải quản trị hệ thống bếp. Năng lực quan trọng là chiến lược thực đơn, kiểm soát lợi nhuận, tiêu chuẩn hóa vận hành và phát triển đội ngũ kế thừa.",
+      "tasks": [
+        "Quản lý toàn bộ hệ thống bếp và các bếp trưởng bộ phận",
+        "Thiết kế thực đơn, chương trình ẩm thực và tiêu chuẩn món",
+        "Kiểm soát chi phí thực phẩm, nhân sự, hao hụt và chất lượng",
+        "Làm việc với nhà cung cấp, F&B, kinh doanh, sự kiện và ban quản lý"
+      ],
+      "skills": [
+        "Quản trị hệ thống bếp",
+        "Chiến lược thực đơn",
+        "Kiểm soát lợi nhuận ẩm thực",
+        "Lãnh đạo nhiều đội nhóm"
+      ],
+      "next": [
+        "Nắm vững quản trị F&B, doanh thu và lợi nhuận",
+        "Biết xây dựng thương hiệu ẩm thực cho nhà hàng hoặc khách sạn",
+        "Có năng lực làm việc với ban giám đốc, chủ đầu tư và đối tác",
+        "Phát triển tư duy điều hành cấp khối dịch vụ"
+      ],
+      "fdi": {
+        "salary": "70–160 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để họp, trình bày thực đơn, làm việc với tổng quản lý, chủ đầu tư, khách quốc tế và nhà cung cấp.",
+        "skills": "Quản trị bếp đa điểm, kiểm soát giá vốn, tiêu chuẩn an toàn thực phẩm, phát triển thực đơn, đào tạo đội ngũ và quản lý trải nghiệm khách.",
+        "discipline": "Áp lực rất cao về chất lượng, chi phí, đánh giá khách hàng, tiêu chuẩn thương hiệu và hiệu quả kinh doanh."
+      }
+    },
+    {
+      "key": "food-and-beverage-director",
+      "title": "Giám đốc ẩm thực",
+      "income": "70–200+ triệu/tháng",
+      "desc": "Cấp điều hành cao trong mảng ẩm thực, chịu trách nhiệm chiến lược kinh doanh đồ ăn – thức uống, doanh thu, lợi nhuận, trải nghiệm khách, thương hiệu, vận hành và đội ngũ quản lý.",
+      "insight": "Ở cấp giám đốc ẩm thực, nền tảng bếp là lợi thế nhưng trọng tâm chuyển sang kinh doanh. Người thành công cần hiểu thị trường, khách hàng, vận hành nhà hàng, tài chính, nhân sự và trải nghiệm dịch vụ.",
+      "tasks": [
+        "Xây dựng chiến lược kinh doanh ẩm thực",
+        "Quản lý doanh thu, chi phí, lợi nhuận và ngân sách",
+        "Định hướng thực đơn, thương hiệu, sự kiện và trải nghiệm khách",
+        "Lãnh đạo bếp trưởng điều hành, quản lý nhà hàng, bar, tiệc và các bộ phận liên quan"
+      ],
+      "skills": [
+        "Quản trị F&B",
+        "Chiến lược kinh doanh ẩm thực",
+        "Tài chính vận hành",
+        "Lãnh đạo cấp cao"
+      ],
+      "next": [
+        "Mở rộng sang tổng quản lý khách sạn hoặc khu nghỉ dưỡng",
+        "Điều hành chuỗi nhà hàng hoặc thương hiệu ẩm thực",
+        "Tư vấn vận hành F&B cấp cao",
+        "Đầu tư, nhượng quyền hoặc phát triển mô hình ẩm thực riêng"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô hệ thống",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành, làm việc với chủ đầu tư, tập đoàn quản lý khách sạn, khách quốc tế và đối tác chiến lược.",
+        "skills": "Chiến lược F&B, quản trị doanh thu, kiểm soát chi phí, vận hành đa điểm, trải nghiệm khách hàng, thương hiệu và lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao về doanh thu, lợi nhuận, chất lượng dịch vụ, đánh giá khách hàng và tiêu chuẩn thương hiệu."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "phu-bep",
+      "title": "Phụ bếp",
+      "short": "Sơ chế, chuẩn bị nguyên liệu, hỗ trợ đầu bếp và giữ vệ sinh khu bếp.",
+      "subtitle": "Vị trí khởi đầu phổ biến nhất cho người mới vào nghề bếp.",
+      "role": "Hỗ trợ vận hành bếp hằng ngày, chuẩn bị nguyên liệu, dụng cụ và khu vực làm việc để đầu bếp chế biến món đúng tiến độ.",
+      "responsibilities": [
+        "Đảm bảo nguyên liệu được sơ chế sạch, đúng cách và đúng định lượng.",
+        "Giữ khu vực bếp gọn gàng, an toàn và vệ sinh.",
+        "Hỗ trợ đầu bếp trong giờ cao điểm và học kỹ thuật nền tảng."
+      ],
+      "tasks": [
+        "Rửa, cắt, sơ chế rau củ, thịt, cá và hải sản.",
+        "Chuẩn bị gia vị, dụng cụ, khay, nồi, chảo và khu vực làm việc.",
+        "Dọn vệ sinh bếp, bảo quản nguyên liệu, ghi nhãn và sắp xếp kho mát.",
+        "Hỗ trợ ra món đơn giản theo hướng dẫn của đầu bếp."
+      ],
+      "skills": [
+        "Sơ chế",
+        "Vệ sinh an toàn thực phẩm",
+        "Nhanh nhẹn",
+        "Kỷ luật"
+      ],
+      "degree": [
+        "Không bắt buộc đại học; ưu tiên trung cấp, cao đẳng nghề bếp, quản trị nhà hàng – khách sạn hoặc chứng chỉ nghề bếp.",
+        "Có thể bắt đầu từ thực tập, học việc hoặc phụ bếp nếu có thái độ tốt và chịu học."
+      ],
+      "day": [
+        "Đầu ca kiểm tra khu vực bếp, dụng cụ, nguyên liệu và danh sách chuẩn bị.",
+        "Trong ca sơ chế, bổ sung nguyên liệu, hỗ trợ đầu bếp và giữ vệ sinh liên tục.",
+        "Cuối ca dọn bếp, kiểm kê nguyên liệu, ghi nhãn, bảo quản và bàn giao cho ca sau."
+      ],
+      "next": "Muốn lên đầu bếp cần học kỹ thuật chế biến cơ bản, định lượng, khẩu vị, an toàn dao thớt, tốc độ ra món và cách làm việc trong giờ cao điểm."
+    },
+    {
+      "key": "dau-bep-chinh",
+      "title": "Đầu bếp chính",
+      "short": "Trực tiếp chế biến món ăn, kiểm soát chất lượng món và hướng dẫn phụ bếp trong khu vực phụ trách.",
+      "subtitle": "Vai trò tay nghề nòng cốt trong bếp nhà hàng, khách sạn và bếp dịch vụ.",
+      "role": "Chế biến món ăn theo thực đơn, tiêu chuẩn định lượng, hương vị và trình bày; đảm bảo món ra đúng thời gian, đúng chất lượng.",
+      "responsibilities": [
+        "Đảm bảo món ăn đúng công thức, đúng khẩu vị và đúng hình thức trình bày.",
+        "Kiểm tra chất lượng nguyên liệu trước khi chế biến.",
+        "Phối hợp với phục vụ, bếp trưởng bộ phận và phụ bếp để vận hành ca hiệu quả."
+      ],
+      "tasks": [
+        "Chuẩn bị và chế biến món theo khu vực phụ trách.",
+        "Nêm nếm, kiểm tra hương vị, nhiệt độ và trình bày món.",
+        "Theo dõi nguyên liệu, cảnh báo thiếu hàng hoặc hàng kém chất lượng.",
+        "Hướng dẫn phụ bếp chuẩn bị nguyên liệu và giữ vệ sinh khu vực."
+      ],
+      "skills": [
+        "Kỹ thuật nấu ăn",
+        "Cảm nhận hương vị",
+        "Tốc độ ra món",
+        "Trình bày món"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng nghề bếp, quản trị nhà hàng – khách sạn hoặc chứng chỉ nghề bếp là lợi thế.",
+        "Có thể đi lên từ phụ bếp nếu có tay nghề, thái độ tốt và kinh nghiệm thực tế."
+      ],
+      "day": [
+        "Đầu ca kiểm tra nguyên liệu, công thức, số lượng đặt bàn hoặc dự báo khách.",
+        "Trong ca chế biến món, phối hợp ra món và xử lý yêu cầu đặc biệt của khách.",
+        "Cuối ca vệ sinh khu vực, kiểm tra tồn nguyên liệu và ghi chú món cần chuẩn bị cho ca sau."
+      ],
+      "next": "Muốn lên bếp trưởng bộ phận hoặc bếp trưởng cần biết quản lý khu vực bếp, kiểm soát định lượng, giá vốn món ăn và hướng dẫn nhân sự mới."
+    },
+    {
+      "key": "bep-truong-bo-phan",
+      "title": "Bếp trưởng bộ phận",
+      "short": "Quản lý một khu vực bếp như bếp nóng, bếp lạnh, bếp bánh, bếp Á, bếp Âu hoặc bếp tiệc.",
+      "subtitle": "Bước chuyển từ đầu bếp tay nghề sang quản lý nhóm nhỏ trong bếp.",
+      "role": "Chịu trách nhiệm chất lượng món, nhân sự, chuẩn bị nguyên liệu, vệ sinh và tiến độ phục vụ trong bộ phận bếp được giao.",
+      "responsibilities": [
+        "Đảm bảo khu vực bếp phụ trách vận hành đúng tiêu chuẩn.",
+        "Phân công phụ bếp và đầu bếp trong ca làm.",
+        "Kiểm soát nguyên liệu, định lượng, hao hụt và vệ sinh của bộ phận."
+      ],
+      "tasks": [
+        "Lập danh sách chuẩn bị nguyên liệu cho khu vực bếp.",
+        "Kiểm tra món trước khi ra phục vụ.",
+        "Phân công, kèm cặp và đánh giá nhân sự trong bộ phận.",
+        "Báo cáo thiếu hụt, lỗi món, phát sinh và đề xuất cải tiến thực đơn."
+      ],
+      "skills": [
+        "Quản lý khu vực bếp",
+        "Kiểm soát định lượng",
+        "Đào tạo nhân sự",
+        "Giải quyết sự cố trong ca"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng nghề bếp, quản trị nhà hàng – khách sạn hoặc chứng chỉ chuyên sâu theo dòng bếp là lợi thế.",
+        "Cần kinh nghiệm thực tế ở nhiều ca làm và nhiều nhóm món."
+      ],
+      "day": [
+        "Đầu ca họp nhanh với bếp trưởng, kiểm tra nhân sự, nguyên liệu và kế hoạch phục vụ.",
+        "Trong ca giám sát chất lượng món, phân công đội nhóm và xử lý vướng mắc.",
+        "Cuối ca tổng hợp hao hụt, lỗi món, tồn kho và bàn giao cho ca sau."
+      ],
+      "next": "Có thể phát triển lên bếp trưởng nếu làm chủ chất lượng món, quản lý nhân sự, kiểm soát chi phí và phối hợp tốt với quản lý nhà hàng."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Kỹ thuật chế biến món ăn",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Vệ sinh an toàn thực phẩm",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Cảm nhận hương vị",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý thời gian trong giờ cao điểm",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm soát chi phí thực phẩm",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Dụng cụ và thiết bị",
+      "items": [
+        {
+          "text": "Dao bếp chuyên dụng",
+          "url": ""
+        },
+        {
+          "text": "Thớt phân màu theo nhóm thực phẩm",
+          "url": ""
+        },
+        {
+          "text": "Lò nướng, bếp Âu, bếp Á",
+          "url": ""
+        },
+        {
+          "text": "Máy trộn, máy xay, máy cắt lát",
+          "url": ""
+        },
+        {
+          "text": "Tủ mát, tủ đông, thiết bị giữ nóng",
+          "url": ""
+        },
+        {
+          "text": "Nhiệt kế thực phẩm",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ nghề bếp",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ vệ sinh an toàn thực phẩm",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ nghiệp vụ nhà hàng – khách sạn",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý bếp hoặc quản lý F&B",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh nghề bếp",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức dinh dưỡng",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng xây dựng thực đơn",
+          "url": ""
+        },
+        {
+          "text": "Kiểm soát giá vốn món ăn",
+          "url": ""
+        },
+        {
+          "text": "Chụp ảnh và trình bày món ăn",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Gợi ý công thức và biến tấu món",
+      "Trung bình",
+      "AI có thể gợi ý công thức, khẩu vị, cách thay thế nguyên liệu và ý tưởng trình bày, nhưng vẫn cần đầu bếp kiểm tra hương vị thực tế."
+    ],
+    [
+      "Lập thực đơn mẫu",
+      "Trung bình",
+      "AI có thể hỗ trợ lên thực đơn theo mùa, ngân sách hoặc nhóm khách, nhưng cần người có kinh nghiệm điều chỉnh theo nguồn nguyên liệu, vận hành bếp và thị hiếu địa phương."
+    ],
+    [
+      "Kiểm soát tồn kho và định lượng",
+      "Trung bình",
+      "Phần mềm và AI có thể hỗ trợ dự báo nhu cầu, hao hụt và đặt hàng, nhưng dữ liệu đầu vào phải chính xác và vẫn cần người kiểm tra thực tế."
+    ],
+    [
+      "Chế biến và điều phối bếp trong giờ cao điểm",
+      "Thấp",
+      "Công việc nấu, nêm, xử lý lỗi món, phối hợp ca và đáp ứng phản hồi khách vẫn phụ thuộc nhiều vào con người, cảm quan và kinh nghiệm hiện trường."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để gợi ý thực đơn, chuẩn hóa công thức, tính định lượng và kiểm soát chi phí, nhưng không phụ thuộc hoàn toàn vào máy.",
+      "Phát triển cảm nhận hương vị, tay nghề chế biến, hiểu nguyên liệu và kỹ năng xử lý món trong tình huống thực tế.",
+      "Nâng cấp từ nấu món sang quản lý bếp, đào tạo đội ngũ, kiểm soát giá vốn và vận hành dịch vụ.",
+      "Biết đọc dữ liệu bán món, phản hồi khách, hao hụt nguyên liệu và lợi nhuận để cải tiến thực đơn.",
+      "Rèn tiếng Anh nghề bếp và tư duy dịch vụ để làm việc trong khách sạn, khu nghỉ dưỡng, du thuyền hoặc môi trường quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu đầu bếp vẫn ổn định",
+      "Du lịch, nhà hàng, khách sạn, tiệc, bếp ăn công nghiệp, suất ăn hàng không và dịch vụ giao đồ ăn tiếp tục tạo nhu cầu cho nghề bếp."
+    ],
+    [
+      "Bếp chuyên nghiệp sẽ chuẩn hóa hơn",
+      "Nhà hàng và khách sạn ngày càng chú trọng an toàn thực phẩm, định lượng, kiểm soát giá vốn, quy trình vận hành và trải nghiệm khách."
+    ],
+    [
+      "Ẩm thực địa phương và trải nghiệm bản địa tăng giá trị",
+      "Du khách ngày càng quan tâm trải nghiệm ẩm thực địa phương, món Việt, nguyên liệu bản địa và câu chuyện văn hóa sau món ăn."
+    ],
+    [
+      "Người chỉ biết nấu theo lệnh sẽ khó tăng thu nhập mạnh",
+      "Đầu bếp muốn đi xa cần biết xây dựng thực đơn, kiểm soát chi phí, quản lý con người, đào tạo đội ngũ và phối hợp với kinh doanh ẩm thực."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Quản trị F&B",
+      "url": "/nghe-nghiep/quan-tri-fb",
+      "desc": "Phù hợp đầu bếp muốn mở rộng từ kỹ thuật nấu ăn sang quản lý nhà hàng, doanh thu, chi phí, dịch vụ và trải nghiệm khách."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Trung tâm lớn về nhà hàng, khách sạn, tiệc, du lịch đô thị, chuỗi F&B, bếp trung tâm và dịch vụ suất ăn; sau sáp nhập từ tháng 7/2025, không gian thị trường mở rộng thêm các khu công nghiệp, đô thị biển và du lịch nghỉ dưỡng."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhu cầu lớn từ khách sạn, nhà hàng, trung tâm hội nghị, bếp tiệc, bếp văn phòng, bếp trường học, bệnh viện và dịch vụ du lịch."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Mạnh về du lịch biển, khách sạn, khu nghỉ dưỡng, nhà hàng, sự kiện và dịch vụ ăn uống phục vụ khách nội địa lẫn quốc tế."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Cao",
+      "Thị trường nổi bật về du lịch biển, khu nghỉ dưỡng, khách sạn, nhà hàng hải sản, tiệc và dịch vụ ẩm thực du lịch."
+    ],
+    [
+      "Lâm Đồng mới",
+      "Trung bình – cao",
+      "Có nhu cầu từ du lịch nghỉ dưỡng, nhà hàng, khách sạn, nông sản, cà phê, ẩm thực bản địa và mô hình du lịch trải nghiệm."
+    ],
+    [
+      "Quảng Ninh",
+      "Cao",
+      "Nhu cầu tốt từ du lịch vịnh, khách sạn, khu nghỉ dưỡng, nhà hàng hải sản, du thuyền và dịch vụ tiệc."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Phát triển nhà hàng, khách sạn, bếp công nghiệp, logistics, khu công nghiệp và dịch vụ đô thị – cảng biển."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Nhu cầu từ du lịch miền Tây, nhà hàng địa phương, khách sạn, tiệc, bếp ăn công nghiệp và dịch vụ ẩm thực vùng sông nước."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh vào giờ cao điểm, cuối tuần, lễ Tết, mùa du lịch và các sự kiện lớn.",
+        "Một lỗi nhỏ về hương vị, nhiệt độ, vệ sinh hoặc ra món chậm có thể ảnh hưởng trực tiếp đến trải nghiệm khách.",
+        "Bếp là môi trường nhịp nhanh, nóng, nhiều tiếng ồn và cần phối hợp liên tục."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nghề bếp thường làm ca, làm tối, cuối tuần và ngày lễ nên khó theo giờ hành chính.",
+        "Nhà hàng, khách sạn và khu nghỉ dưỡng cao cấp thường có lịch làm việc chặt chẽ nhưng quy trình rõ hơn.",
+        "Khi lên bếp trưởng hoặc quản lý cao hơn, thời gian có thể chủ động hơn nhưng trách nhiệm và áp lực tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Đứng lâu, nóng, hơi dầu, dao sắc và thiết bị nhiệt có thể ảnh hưởng đến lưng, chân, da và nguy cơ chấn thương.",
+        "Làm ca muộn hoặc ăn uống thất thường dễ gây mệt mỏi, rối loạn giấc ngủ và căng thẳng.",
+        "Cần chú ý giày bếp, bảo hộ, tư thế đứng, nghỉ ngơi, dinh dưỡng và kiểm soát căng thẳng."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Nấu ngon ở nhà chưa đủ để làm đầu bếp chuyên nghiệp; bếp nhà hàng cần tốc độ, ổn định, vệ sinh và phối hợp đội nhóm.",
+        "Người chỉ biết nấu mà không biết kiểm soát giá vốn thường khó lên quản lý cao.",
+        "Bếp trưởng giỏi phải biết dạy người khác, giữ tiêu chuẩn và phối hợp với kinh doanh, không chỉ tự tay nấu món ngon."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung học món mà xem nhẹ vệ sinh an toàn thực phẩm.",
+    "Không rèn kỹ năng dao thớt, sơ chế, bảo quản và kiểm soát nhiệt độ.",
+    "Nấu theo cảm tính nhưng không ghi công thức, định lượng và quy trình chuẩn.",
+    "Không học kiểm soát chi phí thực phẩm, hao hụt và tồn kho.",
+    "Thiếu kỹ năng phối hợp với phục vụ, quản lý nhà hàng và bộ phận mua hàng.",
+    "Ngại học tiếng Anh nghề bếp nên khó vào khách sạn, khu nghỉ dưỡng hoặc môi trường quốc tế.",
+    "Không giữ sức khỏe, dễ kiệt sức sau vài năm làm ca và đứng bếp cường độ cao."
+  ],
+  "faq": [
+    [
+      "Nghề đầu bếp có cần bằng đại học không?",
+      "Không bắt buộc. Nghề này coi trọng tay nghề, kỷ luật, kinh nghiệm thực tế và chứng chỉ nghề. Tuy nhiên, học trung cấp, cao đẳng nghề bếp hoặc quản trị nhà hàng – khách sạn sẽ giúp có nền tảng tốt hơn."
+    ],
+    [
+      "Mất bao lâu để từ phụ bếp lên đầu bếp?",
+      "Thông thường mất khoảng 1–3 năm nếu chăm học, được làm trong bếp có quy trình tốt và rèn đều kỹ thuật sơ chế, nấu món, ra món và vệ sinh."
+    ],
+    [
+      "Mất bao lâu để lên bếp trưởng?",
+      "Thường cần khoảng 5–8 năm hoặc lâu hơn, tùy môi trường, dòng bếp, năng lực quản lý và khả năng kiểm soát chất lượng, chi phí, nhân sự."
+    ],
+    [
+      "Nghề đầu bếp có vất vả không?",
+      "Có. Công việc thường nóng, đứng lâu, làm ca, áp lực giờ cao điểm và có thể làm cuối tuần, lễ Tết. Bù lại, nghề có tính thực tế cao, dễ thấy thành quả và có cơ hội phát triển nếu tay nghề tốt."
+    ],
+    [
+      "AI có thay thế đầu bếp không?",
+      "Khó thay thế hoàn toàn. AI có thể hỗ trợ ý tưởng món, thực đơn, định lượng và tồn kho, nhưng nấu, nêm, cảm nhận hương vị, xử lý ca bếp và phục vụ trải nghiệm khách vẫn cần con người."
+    ],
+    [
+      "Đầu bếp muốn tăng thu nhập nên học gì?",
+      "Nên học dòng bếp chuyên sâu, kiểm soát giá vốn món ăn, xây dựng thực đơn, quản lý bếp, tiếng Anh nghề bếp, an toàn thực phẩm và kỹ năng đào tạo đội ngũ."
+    ],
+    [
+      "Có thể chuyển từ đầu bếp sang quản lý F&B không?",
+      "Có. Đây là hướng chuyển tốt nếu đầu bếp muốn mở rộng sang quản lý nhà hàng, doanh thu, chi phí, dịch vụ, trải nghiệm khách và vận hành kinh doanh ẩm thực."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Cao đẳng Du lịch Sài Gòn",
+      "strength": "Phù hợp người muốn học kỹ thuật chế biến món ăn, quản trị nhà hàng – khách sạn và nghiệp vụ du lịch dịch vụ.",
+      "url": ""
+    },
+    {
+      "name": "Trường Trung cấp Du lịch và Khách sạn Saigontourist",
+      "strength": "Có thế mạnh về đào tạo nghề bếp, nhà hàng, khách sạn và thực hành dịch vụ.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Du lịch Hà Nội",
+      "strength": "Phù hợp người muốn theo nghề bếp, khách sạn, nhà hàng và du lịch tại khu vực phía Bắc.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Công nghiệp Thực phẩm TP.HCM",
+      "strength": "Có nền tảng về công nghệ thực phẩm, dinh dưỡng, chế biến và quản lý chất lượng thực phẩm.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng nghề Du lịch Huế",
+      "strength": "Phù hợp người muốn học nghề bếp, nhà hàng, khách sạn gắn với du lịch và ẩm thực miền Trung.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Đầu bếp là nghề thực tế, giàu tính tay nghề và có nhu cầu ổn định trong hệ sinh thái khách sạn – nhà hàng – du lịch – hàng không. Nghề này vất vả, áp lực và đòi hỏi kỷ luật cao, nhưng người có tay nghề, sạch sẽ, bền bỉ, biết quản lý bếp, kiểm soát chi phí, xây dựng thực đơn và phát triển đội ngũ có thể tiến xa đến bếp trưởng điều hành, giám đốc ẩm thực hoặc tự xây dựng mô hình kinh doanh ẩm thực riêng."
+}

@@ -1,0 +1,669 @@
+{
+  "context": {
+    "field": "Tài chính – Kế toán – Ngân hàng",
+    "fieldUrl": "/linh-vuc/tai-chinh-ke-toan-ngan-hang",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Thuế",
+  "lead": "Nghề thuế phù hợp với người cẩn thận, thích luật, số liệu, hồ sơ và có khả năng phân tích rủi ro. Đây là nghề có nhu cầu ổn định vì hầu hết doanh nghiệp đều phải kê khai, quyết toán, giải trình và tối ưu tuân thủ thuế. Để đi xa, người làm thuế cần vượt khỏi việc nhập tờ khai, nắm vững thuế giá trị gia tăng, thuế thu nhập doanh nghiệp, thuế thu nhập cá nhân, hóa đơn điện tử, giao dịch liên kết, hồ sơ giải trình và tư duy tư vấn cho lãnh đạo hoặc khách hàng.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích luật và số liệu",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Giỏi kiểm tra hồ sơ",
+        "ci-good"
+      ],
+      [
+        "Áp lực mùa quyết toán",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ghét cập nhật quy định",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Cao"
+      ],
+      [
+        "Logic số liệu",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy pháp lý",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Chủ động cập nhật chính sách thuế, hóa đơn, chứng từ và quy định quản lý thuế mới.",
+      "Không chỉ kê khai theo mẫu mà biết phát hiện rủi ro, thiếu chứng từ và sai lệch số liệu.",
+      "Giỏi Excel, phần mềm kế toán, phần mềm kê khai thuế và có khả năng đọc hồ sơ kế toán.",
+      "Biết giải thích quy định thuế bằng ngôn ngữ dễ hiểu cho kế toán, lãnh đạo hoặc khách hàng."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Thuế"
+    ],
+    [
+      "Tên quốc tế",
+      "Tax Specialist / Tax Consultant"
+    ],
+    [
+      "Lĩnh vực",
+      "Tài chính – kế toán – ngân hàng"
+    ],
+    [
+      "Nhóm tính chất",
+      "Văn phòng, pháp lý thuế, số liệu, kiểm soát rủi ro"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–42"
+    ],
+    [
+      "Môi trường",
+      "Doanh nghiệp, công ty dịch vụ kế toán, công ty tư vấn thuế, kiểm toán, tập đoàn FDI"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kế toán, kiểm toán, pháp chế, nhân sự, ngân hàng, cơ quan thuế, tư vấn luật, bộ phận kinh doanh và vận hành"
+    ]
+  ],
+  "path": [
+    {
+      "key": "tax-specialist",
+      "title": "Chuyên viên thuế",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề thuế, thường phụ trách kê khai thuế, kiểm tra hóa đơn, chuẩn bị hồ sơ thuế và hỗ trợ kế toán tổng hợp hoặc trưởng nhóm thuế.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên hiểu bản chất từng sắc thuế, chứng từ hợp lệ, thời hạn kê khai và rủi ro thường gặp thay vì chỉ thao tác trên phần mềm.",
+      "tasks": [
+        "Kiểm tra hóa đơn đầu vào, đầu ra",
+        "Lập tờ khai thuế giá trị gia tăng, thuế thu nhập cá nhân và các báo cáo liên quan",
+        "Lưu trữ hồ sơ thuế, chứng từ và biên bản giải trình",
+        "Hỗ trợ chuẩn bị hồ sơ quyết toán thuế"
+      ],
+      "skills": [
+        "Hiểu thuế cơ bản",
+        "Excel",
+        "Kiểm tra chứng từ",
+        "Phần mềm kế toán và kê khai thuế"
+      ],
+      "next": [
+        "Nắm chắc thuế giá trị gia tăng, thuế thu nhập doanh nghiệp và thuế thu nhập cá nhân cơ bản",
+        "Hiểu hóa đơn điện tử, chứng từ thanh toán và điều kiện chi phí được trừ",
+        "Biết đối chiếu số liệu giữa sổ kế toán, tờ khai và báo cáo tài chính",
+        "Rèn kỹ năng ghi chú hồ sơ, lưu vết và giải trình số liệu"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Đọc hiểu chứng từ, email và thuật ngữ thuế cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Excel tốt, phần mềm kế toán, phần mềm kê khai thuế, hiểu quy trình kiểm soát nội bộ.",
+        "discipline": "Yêu cầu cao về đúng hạn, lưu trữ hồ sơ, tuân thủ quy trình và tính chính xác."
+      }
+    },
+    {
+      "key": "senior-tax-specialist",
+      "title": "Chuyên viên thuế cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách các hồ sơ thuế phức tạp hơn, rà soát rủi ro, chuẩn bị quyết toán và hỗ trợ tư vấn phương án xử lý thuế cho doanh nghiệp hoặc khách hàng.",
+      "insight": "Đây là bước chuyển từ người kê khai sang người kiểm soát rủi ro thuế. Người làm tốt cần hiểu mối liên hệ giữa kế toán, hợp đồng, hóa đơn, dòng tiền và chính sách thuế.",
+      "tasks": [
+        "Rà soát tờ khai và số liệu thuế",
+        "Chuẩn bị hồ sơ quyết toán thuế",
+        "Kiểm tra rủi ro chi phí, doanh thu, hóa đơn và chứng từ",
+        "Hỗ trợ giải trình với cơ quan thuế hoặc tư vấn cho khách hàng"
+      ],
+      "skills": [
+        "Rà soát rủi ro thuế",
+        "Quyết toán thuế",
+        "Phân tích số liệu kế toán",
+        "Giao tiếp và giải trình"
+      ],
+      "next": [
+        "Có kinh nghiệm xử lý quyết toán thuế thực tế",
+        "Hiểu sâu chi phí được trừ, doanh thu tính thuế và hồ sơ chứng minh",
+        "Biết kiểm tra rủi ro thuế trong hợp đồng và giao dịch doanh nghiệp",
+        "Bắt đầu hướng dẫn nhân sự thuế cấp dưới"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần đọc hiểu báo cáo, chính sách nội bộ và trao đổi công việc bằng tiếng Anh ở mức khá.",
+        "skills": "Excel nâng cao, hiểu hệ thống ERP, báo cáo thuế nội bộ, giao dịch liên kết là lợi thế.",
+        "discipline": "Chuẩn mực hồ sơ cao, yêu cầu giải trình rõ ràng và phối hợp nhiều bộ phận."
+      }
+    },
+    {
+      "key": "tax-team-leader",
+      "title": "Trưởng nhóm thuế",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm chuyên viên thuế, phân công công việc, kiểm tra hồ sơ, kiểm soát deadline và chịu trách nhiệm chất lượng tư vấn hoặc kê khai thuế.",
+      "insight": "Trưởng nhóm thuế cần chuyển từ làm đúng phần việc cá nhân sang xây quy trình kiểm soát, hướng dẫn đội nhóm và chịu trách nhiệm về rủi ro hồ sơ.",
+      "tasks": [
+        "Phân công và kiểm tra công việc của nhóm thuế",
+        "Rà soát hồ sơ kê khai, quyết toán và giải trình",
+        "Làm việc với kế toán, kiểm toán, pháp chế và cơ quan thuế",
+        "Báo cáo rủi ro thuế cho quản lý hoặc khách hàng"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Kiểm soát hồ sơ thuế",
+        "Tư vấn thuế",
+        "Đào tạo nhân sự"
+      ],
+      "next": [
+        "Xây dựng checklist kiểm soát rủi ro thuế",
+        "Có khả năng xử lý nhiều hồ sơ hoặc nhiều khách hàng cùng lúc",
+        "Hiểu quản lý thuế, thanh tra, kiểm tra và xử phạt vi phạm thuế",
+        "Rèn kỹ năng tư vấn, trình bày và bảo vệ quan điểm chuyên môn"
+      ],
+      "fdi": {
+        "salary": "50–85 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, viết báo cáo và giải thích rủi ro thuế với quản lý nước ngoài.",
+        "skills": "Quản lý tuân thủ thuế, giao dịch liên kết, kiểm soát nội bộ, ERP, báo cáo tập đoàn.",
+        "discipline": "Áp lực cao về hạn nộp, chất lượng hồ sơ, chuẩn mực báo cáo và trách nhiệm chuyên môn."
+      }
+    },
+    {
+      "key": "tax-manager",
+      "title": "Trưởng phòng thuế",
+      "income": "45–100 triệu/tháng",
+      "desc": "Người chịu trách nhiệm chính về chiến lược tuân thủ thuế, quản lý rủi ro, quyết toán, thanh tra kiểm tra và tư vấn thuế cho doanh nghiệp hoặc khách hàng.",
+      "insight": "Ở cấp trưởng phòng, thuế không còn là việc kê khai mà là quản trị rủi ro và hỗ trợ quyết định kinh doanh. Người làm tốt cần hiểu tài chính, pháp lý, vận hành và chiến lược doanh nghiệp.",
+      "tasks": [
+        "Quản lý toàn bộ hoạt động thuế của doanh nghiệp hoặc nhóm khách hàng",
+        "Xây dựng chính sách tuân thủ và kiểm soát rủi ro thuế",
+        "Làm việc với cơ quan thuế, kiểm toán, pháp chế và ban lãnh đạo",
+        "Tư vấn cấu trúc giao dịch, hợp đồng và phương án thuế"
+      ],
+      "skills": [
+        "Quản trị rủi ro thuế",
+        "Lãnh đạo phòng ban",
+        "Tư vấn chiến lược thuế",
+        "Làm việc với cơ quan quản lý"
+      ],
+      "next": [
+        "Có năng lực hoạch định chính sách thuế nội bộ",
+        "Hiểu tài chính doanh nghiệp, dòng tiền và tác động thuế đến lợi nhuận",
+        "Biết quản lý tranh chấp, thanh tra kiểm tra và hồ sơ giải trình phức tạp",
+        "Mở rộng năng lực tư vấn cấp cao hoặc quản lý dịch vụ tư vấn thuế"
+      ],
+      "fdi": {
+        "salary": "80–160 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, tư vấn quốc tế, kiểm toán và ban lãnh đạo nước ngoài.",
+        "skills": "Hoạch định thuế, giao dịch liên kết, quản trị rủi ro, kiểm soát nội bộ, lãnh đạo đa phòng ban.",
+        "discipline": "Yêu cầu minh bạch, chuẩn hóa, chịu trách nhiệm lớn về rủi ro tài chính và pháp lý."
+      }
+    },
+    {
+      "key": "tax-advisory-director",
+      "title": "Giám đốc tư vấn thuế",
+      "income": "80–250+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình nghề thuế, tập trung vào chiến lược tư vấn, quản lý khách hàng lớn, giải pháp thuế phức tạp, phát triển dịch vụ và quản trị đội ngũ chuyên môn.",
+      "insight": "Ở cấp giám đốc tư vấn thuế, chuyên môn là nền tảng nhưng giá trị lớn hơn nằm ở năng lực tư vấn chiến lược, quản lý quan hệ khách hàng, bảo vệ quan điểm và dẫn dắt đội ngũ.",
+      "tasks": [
+        "Tư vấn chiến lược thuế cho doanh nghiệp lớn hoặc tập đoàn",
+        "Quản lý khách hàng, dự án tư vấn và đội ngũ chuyên môn",
+        "Xử lý hồ sơ phức tạp về giao dịch liên kết, tái cấu trúc, sáp nhập hoặc tranh chấp thuế",
+        "Phát triển dịch vụ tư vấn thuế và đào tạo đội ngũ kế thừa"
+      ],
+      "skills": [
+        "Tư vấn thuế cấp cao",
+        "Quan hệ khách hàng",
+        "Lãnh đạo chuyên môn",
+        "Chiến lược dịch vụ"
+      ],
+      "next": [
+        "Mở rộng sang quản lý công ty tư vấn",
+        "Tham gia vai trò đối tác tư vấn thuế",
+        "Tư vấn độc lập cho doanh nghiệp lớn",
+        "Phát triển năng lực quản trị tổng thể về tài chính, pháp lý và tuân thủ"
+      ],
+      "fdi": {
+        "salary": "150–350+ triệu/tháng tùy quy mô công ty và danh mục khách hàng",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức tư vấn, đàm phán, trình bày và xử lý tài liệu quốc tế.",
+        "skills": "Chiến lược thuế, giao dịch liên kết, tư vấn tái cấu trúc, quản lý khách hàng lớn, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu uy tín chuyên môn, trách nhiệm pháp lý, bảo mật thông tin và chất lượng tư vấn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-thue",
+      "title": "Chuyên viên thuế",
+      "short": "Kê khai thuế, kiểm tra hóa đơn, đối chiếu số liệu và lưu trữ hồ sơ thuế hằng kỳ.",
+      "subtitle": "Phù hợp người mới vào nghề kế toán – thuế hoặc muốn chuyên sâu mảng tuân thủ thuế.",
+      "role": "Thực hiện các công việc kê khai, kiểm tra, đối chiếu và hỗ trợ hồ sơ thuế cho doanh nghiệp.",
+      "responsibilities": [
+        "Đảm bảo tờ khai thuế được lập đúng hạn và đúng số liệu.",
+        "Kiểm tra hóa đơn, chứng từ và điều kiện khấu trừ hoặc tính chi phí.",
+        "Hỗ trợ kế toán tổng hợp, kế toán trưởng hoặc trưởng nhóm thuế khi có phát sinh."
+      ],
+      "tasks": [
+        "Kiểm tra hóa đơn đầu vào, đầu ra.",
+        "Lập tờ khai thuế định kỳ.",
+        "Đối chiếu số liệu thuế với sổ kế toán.",
+        "Lưu trữ hồ sơ, chứng từ và công văn liên quan."
+      ],
+      "skills": [
+        "Thuế cơ bản",
+        "Excel",
+        "Phần mềm kê khai thuế",
+        "Kiểm tra chứng từ"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học kế toán, kiểm toán, tài chính, thuế hoặc luật kinh tế.",
+        "Người trái ngành có thể bắt đầu nếu học nghiệp vụ kế toán, thuế và thực hành chứng từ thực tế."
+      ],
+      "day": [
+        "Sáng kiểm tra hóa đơn, chứng từ và các việc đến hạn.",
+        "Trong ngày lập hoặc rà soát tờ khai, đối chiếu số liệu với kế toán.",
+        "Cuối ngày cập nhật hồ sơ, ghi chú rủi ro và chuẩn bị việc cần xử lý tiếp."
+      ],
+      "next": "Muốn phát triển cần học sâu thuế giá trị gia tăng, thuế thu nhập doanh nghiệp, thuế thu nhập cá nhân, hóa đơn điện tử và hồ sơ quyết toán."
+    },
+    {
+      "key": "chuyen-vien-tu-van-thue",
+      "title": "Chuyên viên tư vấn thuế",
+      "short": "Tư vấn quy định thuế, rà soát rủi ro, hỗ trợ doanh nghiệp xử lý hồ sơ và phương án tuân thủ.",
+      "subtitle": "Phù hợp người vừa thích luật thuế vừa có khả năng giao tiếp và giải thích vấn đề.",
+      "role": "Phân tích tình huống thuế, đưa ra khuyến nghị tuân thủ và hỗ trợ khách hàng hoặc doanh nghiệp xử lý vấn đề thuế.",
+      "responsibilities": [
+        "Giải thích quy định thuế rõ ràng và có căn cứ.",
+        "Phát hiện rủi ro trong giao dịch, hợp đồng, hóa đơn và hồ sơ kế toán.",
+        "Chuẩn bị ý kiến tư vấn, báo cáo rà soát hoặc phương án xử lý."
+      ],
+      "tasks": [
+        "Đọc quy định, công văn và hồ sơ khách hàng.",
+        "Rà soát giao dịch, hợp đồng, hóa đơn và chứng từ.",
+        "Soạn ý kiến tư vấn hoặc báo cáo rủi ro thuế.",
+        "Trao đổi với khách hàng, kế toán, pháp chế hoặc cơ quan liên quan."
+      ],
+      "skills": [
+        "Tư vấn thuế",
+        "Đọc hiểu văn bản pháp luật",
+        "Viết báo cáo",
+        "Giao tiếp chuyên nghiệp"
+      ],
+      "degree": [
+        "Đại học kế toán, kiểm toán, tài chính, thuế, luật kinh tế hoặc quản trị kinh doanh.",
+        "Ưu tiên người có kinh nghiệm kế toán, kiểm toán hoặc từng làm hồ sơ quyết toán thuế."
+      ],
+      "day": [
+        "Sáng đọc yêu cầu tư vấn, hồ sơ và quy định liên quan.",
+        "Trong ngày phân tích tình huống, trao đổi thêm thông tin và soạn khuyến nghị.",
+        "Cuối ngày cập nhật báo cáo, kiểm tra căn cứ và gửi bản nháp cho cấp quản lý."
+      ],
+      "next": "Có thể phát triển lên chuyên viên thuế cấp cao, trưởng nhóm thuế hoặc giám đốc tư vấn thuế nếu mạnh về chuyên môn và khách hàng."
+    },
+    {
+      "key": "chuyen-vien-quyet-toan-thue",
+      "title": "Chuyên viên quyết toán thuế",
+      "short": "Chuẩn bị hồ sơ quyết toán, rà soát số liệu, giải trình và hỗ trợ làm việc với cơ quan thuế.",
+      "subtitle": "Áp lực cao nhưng có giá trị nghề nghiệp lớn vì gắn trực tiếp với rủi ro doanh nghiệp.",
+      "role": "Rà soát toàn bộ số liệu và chứng từ trước, trong và sau kỳ quyết toán thuế để giảm rủi ro truy thu, phạt và điều chỉnh.",
+      "responsibilities": [
+        "Đảm bảo hồ sơ quyết toán đầy đủ, nhất quán và có căn cứ.",
+        "Phát hiện rủi ro doanh thu, chi phí, hóa đơn, lương, tài sản, công nợ và giao dịch liên kết.",
+        "Hỗ trợ giải trình số liệu với cơ quan thuế hoặc đơn vị kiểm toán."
+      ],
+      "tasks": [
+        "Rà soát sổ sách kế toán và báo cáo tài chính.",
+        "Kiểm tra chi phí được trừ, doanh thu tính thuế và hồ sơ chứng minh.",
+        "Chuẩn bị bảng đối chiếu, biên bản, hợp đồng, hóa đơn và chứng từ thanh toán.",
+        "Hỗ trợ giải trình khi có yêu cầu kiểm tra, thanh tra hoặc quyết toán."
+      ],
+      "skills": [
+        "Quyết toán thuế",
+        "Phân tích báo cáo tài chính",
+        "Kiểm tra hồ sơ",
+        "Giải trình số liệu"
+      ],
+      "degree": [
+        "Đại học kế toán, kiểm toán, tài chính hoặc thuế là lợi thế lớn.",
+        "Cần kinh nghiệm kế toán tổng hợp, thuế hoặc kiểm toán để xử lý hồ sơ phức tạp."
+      ],
+      "day": [
+        "Sáng rà soát danh sách hồ sơ cần bổ sung và các rủi ro trọng yếu.",
+        "Trong ngày đối chiếu số liệu, kiểm tra chứng từ và làm việc với các bộ phận liên quan.",
+        "Giai đoạn cao điểm tập trung chuẩn bị giải trình, bảng tính và hồ sơ chứng minh."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm thuế, trưởng phòng thuế hoặc chuyển sang tư vấn thuế chuyên sâu."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Luật thuế và quản lý thuế",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Quyết toán thuế",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Excel",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm tra hóa đơn, chứng từ",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Giải trình và tư vấn rủi ro",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm kế toán MISA",
+          "url": ""
+        },
+        {
+          "text": "FAST",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm hóa đơn điện tử",
+          "url": ""
+        },
+        {
+          "text": "Cổng thuế điện tử",
+          "url": ""
+        },
+        {
+          "text": "ERP",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ đại lý thuế",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ kế toán trưởng",
+          "url": ""
+        },
+        {
+          "text": "ACCA",
+          "url": ""
+        },
+        {
+          "text": "CPA Việt Nam",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành thuế",
+          "url": ""
+        },
+        {
+          "text": "Giao dịch liên kết",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng viết báo cáo tư vấn",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Lập tờ khai thuế đơn giản",
+      "Trung bình – cao",
+      "Phần mềm và AI có thể hỗ trợ nhập, kiểm tra công thức, đối chiếu số liệu và nhắc hạn nộp nếu dữ liệu đầu vào chuẩn."
+    ],
+    [
+      "Kiểm tra hóa đơn, chứng từ cơ bản",
+      "Trung bình – cao",
+      "Công cụ số có thể phát hiện thiếu thông tin, sai định dạng hoặc bất thường, nhưng vẫn cần người đánh giá bản chất giao dịch."
+    ],
+    [
+      "Tra cứu quy định và soạn nháp ý kiến tư vấn",
+      "Trung bình",
+      "AI hỗ trợ tìm quy định và tạo bản nháp, nhưng người làm thuế phải kiểm tra căn cứ, thời điểm hiệu lực và bối cảnh cụ thể."
+    ],
+    [
+      "Quyết toán, giải trình và tư vấn rủi ro",
+      "Thấp – trung bình",
+      "Các tình huống quyết toán phụ thuộc hồ sơ thực tế, lập luận chuyên môn và trao đổi với nhiều bên nên khó tự động hóa hoàn toàn."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Nâng cấp từ kê khai sang rà soát rủi ro, quyết toán, giải trình và tư vấn phương án thuế.",
+      "Biết dùng phần mềm kế toán, hóa đơn điện tử, cổng thuế điện tử, Excel nâng cao và công cụ AI để kiểm tra hồ sơ nhanh hơn.",
+      "Hiểu bản chất giao dịch, hợp đồng, dòng tiền và chứng từ thay vì chỉ nhìn tờ khai.",
+      "Theo dõi sát các thay đổi về thuế giá trị gia tăng, thuế thu nhập doanh nghiệp, hóa đơn điện tử và định danh thuế.",
+      "Rèn kỹ năng viết báo cáo, trình bày rủi ro và giải thích quy định cho người không chuyên."
+    ]
+  },
+  "forecast": [
+    [
+      "Kê khai đơn giản sẽ tự động hóa nhiều hơn",
+      "Hóa đơn điện tử, phần mềm kế toán, cổng thuế điện tử và AI sẽ giảm nhu cầu với các công việc chỉ nhập liệu hoặc lập tờ khai cơ bản."
+    ],
+    [
+      "Nhu cầu chuyên gia thuế vẫn cao",
+      "Doanh nghiệp vẫn cần người hiểu quy định, kiểm soát hồ sơ, quyết toán, giải trình và xử lý rủi ro thuế trong bối cảnh chính sách thay đổi liên tục."
+    ],
+    [
+      "Thuế gắn chặt hơn với dữ liệu và tuân thủ số",
+      "Từ năm 2025, các thay đổi về thuế giá trị gia tăng, thuế thu nhập doanh nghiệp, hóa đơn điện tử và định danh thuế làm tăng yêu cầu cập nhật và kiểm soát dữ liệu."
+    ],
+    [
+      "Tư vấn thuế cho doanh nghiệp FDI và giao dịch liên kết có giá trị cao",
+      "Người có tiếng Anh, hiểu giao dịch liên kết, hợp đồng quốc tế và báo cáo tập đoàn sẽ có lợi thế thu nhập rõ rệt."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kế toán doanh nghiệp",
+      "url": "/nghe-nghiep/ke-toan-doanh-nghiep",
+      "desc": "Gần với thuế vì cùng làm việc với chứng từ, sổ sách, báo cáo tài chính và hồ sơ doanh nghiệp."
+    },
+    {
+      "title": "Kiểm toán",
+      "url": "/nghe-nghiep/kiem-toan",
+      "desc": "Phù hợp người muốn mở rộng sang kiểm tra báo cáo tài chính, hệ thống kiểm soát và rủi ro số liệu."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Trung tâm doanh nghiệp, dịch vụ, thương mại, tài chính, xuất nhập khẩu, FDI và tư vấn thuế lớn nhất phía Nam."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung cơ quan quản lý, tập đoàn, ngân hàng, công ty tư vấn, kiểm toán và nhiều doanh nghiệp dịch vụ."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Nhu cầu lớn từ sản xuất, điện tử, khu công nghiệp, FDI và chuỗi cung ứng sau sắp xếp đơn vị hành chính."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về công nghiệp, logistics, cảng, sân bay, sản xuất và doanh nghiệp FDI cần nhân sự thuế – kế toán."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Nhu cầu tốt từ cảng biển, logistics, sản xuất, xuất nhập khẩu và các khu công nghiệp."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Phù hợp với dịch vụ, du lịch, công nghệ, bất động sản, doanh nghiệp vừa và nhỏ, cùng nhu cầu tư vấn tuân thủ thuế."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh vào kỳ kê khai, quyết toán năm, thanh tra kiểm tra và khi doanh nghiệp có phát sinh lớn.",
+        "Sai sót nhỏ trong thuế có thể dẫn đến truy thu, phạt, điều chỉnh báo cáo và ảnh hưởng uy tín doanh nghiệp.",
+        "Người làm tư vấn thuế còn chịu áp lực từ nhiều khách hàng, thời hạn gấp và yêu cầu căn cứ pháp lý rõ ràng."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Công việc thường ổn định hơn nhiều nghề phải đi công trường hoặc đi thị trường.",
+        "Mùa quyết toán, kiểm tra thuế hoặc hạn nộp hồ sơ có thể phải làm thêm giờ.",
+        "Khi lên trưởng phòng hoặc giám đốc tư vấn, thời gian linh hoạt hơn nhưng trách nhiệm và áp lực khách hàng tăng cao."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính nhiều dễ gây mỏi mắt, đau cổ, đau lưng và căng thẳng tinh thần.",
+        "Áp lực deadline và rủi ro pháp lý có thể gây stress kéo dài trong mùa cao điểm.",
+        "Cần quản lý thời gian, lưu hồ sơ khoa học và nghỉ ngơi hợp lý để tránh kiệt sức."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Người chỉ biết kê khai thường khó tăng thu nhập mạnh.",
+        "Người hiểu kế toán, hợp đồng, dòng tiền và biết giải trình rủi ro thuế sẽ đi xa hơn.",
+        "Tư vấn thuế giỏi phải vừa chắc luật, vừa hiểu hoạt động kinh doanh, vừa biết nói chuyện với lãnh đạo và khách hàng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học tờ khai mà không hiểu bản chất giao dịch và chứng từ.",
+    "Không cập nhật luật thuế, nghị định, thông tư, công văn và thời điểm hiệu lực.",
+    "Không lưu hồ sơ, căn cứ và giải trình cho từng khoản mục rủi ro.",
+    "Không giỏi Excel và không biết đối chiếu số liệu giữa tờ khai, sổ kế toán và báo cáo tài chính.",
+    "Tư vấn theo kinh nghiệm truyền miệng nhưng thiếu căn cứ pháp lý rõ ràng."
+  ],
+  "faq": [
+    [
+      "Nghề thuế có dễ xin việc không?",
+      "Có. Doanh nghiệp nào cũng phát sinh nghĩa vụ thuế nên nhu cầu tuyển dụng ổn định. Tuy nhiên, vị trí tốt thường yêu cầu kinh nghiệm thực tế, hiểu kế toán, biết kê khai, quyết toán và cập nhật chính sách mới."
+    ],
+    [
+      "Thuế khác kế toán doanh nghiệp như thế nào?",
+      "Kế toán doanh nghiệp ghi nhận và lập báo cáo tài chính toàn diện hơn, còn nghề thuế tập trung vào kê khai, tuân thủ, quyết toán, giải trình và rủi ro thuế. Hai nghề liên quan rất chặt chẽ và có thể chuyển ngang cho nhau."
+    ],
+    [
+      "Mất bao lâu để lên trưởng phòng thuế?",
+      "Thông thường cần khoảng 6–10 năm nếu có kinh nghiệm quyết toán, xử lý rủi ro, quản lý nhóm, làm việc với cơ quan thuế và tư vấn cho lãnh đạo hoặc khách hàng."
+    ],
+    [
+      "Người trái ngành có học thuế được không?",
+      "Có thể, nhưng nên học nền tảng kế toán trước, sau đó học thuế giá trị gia tăng, thuế thu nhập doanh nghiệp, thuế thu nhập cá nhân, hóa đơn điện tử, Excel và thực hành hồ sơ thực tế."
+    ],
+    [
+      "AI có làm nghề thuế mất việc không?",
+      "AI sẽ ảnh hưởng nhiều đến việc tra cứu, lập tờ khai đơn giản, kiểm tra công thức và soạn nháp báo cáo. Nhưng quyết toán, tư vấn rủi ro, giải trình, tranh chấp và hoạch định thuế vẫn cần chuyên gia có trách nhiệm chuyên môn."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Tài chính",
+      "strength": "Mạnh về thuế, kế toán, kiểm toán, tài chính công và chính sách tài chính.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về kế toán, kiểm toán, tài chính, luật kinh doanh và quản trị doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về kế toán, kiểm toán, thuế, tài chính doanh nghiệp và môi trường doanh nghiệp phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Thương mại",
+      "strength": "Phù hợp người muốn theo kế toán, thuế, thương mại, dịch vụ và quản trị kinh doanh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Luật Hà Nội / Đại học Luật TP.HCM",
+      "strength": "Phù hợp người muốn đi sâu tư vấn thuế, pháp lý thuế, hợp đồng và tranh chấp thuế.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Thuế là nghề ổn định, có nhu cầu dài hạn và có giá trị cao trong bối cảnh doanh nghiệp ngày càng phải tuân thủ dữ liệu, hóa đơn điện tử và quy định thuế thay đổi liên tục. Người mới có thể bắt đầu từ kê khai và kiểm tra chứng từ, nhưng để đi xa cần nâng cấp lên quyết toán, giải trình, tư vấn rủi ro, giao dịch liên kết, tiếng Anh chuyên ngành và tư duy kinh doanh. Đây là hướng nghề phù hợp với người cẩn thận, thích luật, số liệu và muốn phát triển thành chuyên gia tư vấn hoặc quản lý tuân thủ thuế."
+}

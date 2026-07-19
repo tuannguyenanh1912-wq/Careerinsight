@@ -1,0 +1,677 @@
+{
+  "context": {
+    "field": "Cơ khí – Chế tạo – Sản xuất công nghiệp",
+    "fieldUrl": "/linh-vuc/co-khi-che-tao-san-xuat-cong-nghiep",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Quản lý sản xuất",
+  "lead": "Quản lý sản xuất là nghề phù hợp với người có tư duy tổ chức, hiểu vận hành nhà máy, chịu được áp lực sản lượng, chất lượng, chi phí và con người. Đây là nhóm nghề giữ vai trò trung tâm trong việc biến kế hoạch sản xuất thành sản phẩm thực tế đúng tiến độ, đúng tiêu chuẩn, đúng năng suất và đúng chi phí. Để đi xa, người làm quản lý sản xuất cần vượt khỏi việc đôn đốc công nhân hoặc xử lý sự cố từng ngày, phát triển năng lực lập kế hoạch, quản trị năng suất, cải tiến quy trình, kiểm soát chất lượng, phối hợp chuỗi cung ứng, lãnh đạo đội ngũ và quản trị toàn bộ hoạt động nhà máy.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Kỷ luật",
+        "ci-good"
+      ],
+      [
+        "Giỏi tổ chức công việc",
+        "ci-good"
+      ],
+      [
+        "Chịu áp lực sản lượng",
+        "ci-good"
+      ],
+      [
+        "Làm việc với nhiều bộ phận",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại va chạm và ngại số liệu",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Tư duy hệ thống",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Tính kỷ luật",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Biết tổ chức ca kíp, phân bổ nhân lực, máy móc, vật tư và tiến độ sản xuất hợp lý.",
+      "Đọc hiểu chỉ tiêu sản xuất, năng suất, tỷ lệ lỗi, thời gian dừng máy, chi phí và dữ liệu vận hành.",
+      "Có khả năng xử lý xung đột giữa sản lượng, chất lượng, an toàn, bảo trì, kế hoạch và giao hàng.",
+      "Biết lãnh đạo tổ trưởng, công nhân, kỹ thuật viên và phối hợp hiệu quả với QAQC, bảo trì, kho, kế hoạch, mua hàng và chuỗi cung ứng."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Quản lý sản xuất"
+    ],
+    [
+      "Tên quốc tế",
+      "Production Management / Manufacturing Operations Management"
+    ],
+    [
+      "Lĩnh vực",
+      "Cơ khí – chế tạo – sản xuất công nghiệp"
+    ],
+    [
+      "Nhóm tính chất",
+      "Vận hành, điều phối, quản lý con người, năng suất, chất lượng và cải tiến"
+    ],
+    [
+      "Thời gian ổn định",
+      "4–7 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "28–50"
+    ],
+    [
+      "Môi trường",
+      "Nhà máy, xưởng sản xuất, khu công nghiệp, văn phòng sản xuất, dây chuyền chế tạo"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật công nghệ/quy trình",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kế hoạch sản xuất, QAQC, bảo trì, kho, mua hàng, supply chain, kỹ thuật, nhân sự, an toàn lao động, tài chính, khách hàng, nhà cung cấp, ban giám đốc nhà máy"
+    ]
+  ],
+  "path": [
+    {
+      "key": "giam-sat-san-xuat",
+      "title": "Giám sát sản xuất",
+      "income": "12–25 triệu/tháng",
+      "desc": "Cấp khởi đầu trong lộ trình quản lý sản xuất, phụ trách theo dõi một khu vực, một dây chuyền hoặc một ca sản xuất để đảm bảo công việc diễn ra đúng kế hoạch, đúng tiêu chuẩn chất lượng và đúng quy định an toàn.",
+      "insight": "Đây là giai đoạn học cách quản người và quản ca. Người mới không chỉ cần đôn đốc sản lượng mà phải hiểu tiêu chuẩn thao tác, nguyên nhân lỗi, điểm nghẽn dây chuyền và cách báo cáo vấn đề bằng số liệu.",
+      "tasks": [
+        "Phân công công việc cho công nhân trong ca hoặc khu vực phụ trách",
+        "Theo dõi sản lượng, chất lượng, tiến độ và tình trạng máy móc",
+        "Xử lý sự cố ban đầu về nhân sự, vật tư, lỗi sản phẩm hoặc dừng chuyền",
+        "Ghi nhận báo cáo sản xuất, lỗi phát sinh, thời gian dừng máy và vấn đề an toàn"
+      ],
+      "skills": [
+        "Quản lý ca sản xuất",
+        "Đọc chỉ tiêu sản lượng",
+        "Giao tiếp với công nhân",
+        "Kỷ luật vận hành"
+      ],
+      "next": [
+        "Hiểu rõ quy trình sản xuất của từng công đoạn",
+        "Biết đọc kế hoạch sản xuất và chuyển thành phân công ca kíp",
+        "Nắm các chỉ số cơ bản như sản lượng, tỷ lệ lỗi, năng suất, thời gian dừng máy",
+        "Rèn kỹ năng xử lý công nhân, tổ trưởng và tình huống phát sinh tại xưởng"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng",
+        "english": "Tiếng Anh cơ bản giúp đọc hướng dẫn thao tác, quy trình chất lượng, báo cáo sản xuất và trao đổi với quản lý nước ngoài.",
+        "skills": "Excel, hệ thống ERP/MES cơ bản, 5S, Kaizen, an toàn lao động, kiểm soát chất lượng tại chuyền.",
+        "discipline": "Yêu cầu cao về đúng giờ, đúng quy trình, báo cáo chính xác, tuân thủ an toàn và phản ứng nhanh với sự cố."
+      }
+    },
+    {
+      "key": "quan-doc-phan-xuong",
+      "title": "Quản đốc phân xưởng",
+      "income": "25–45 triệu/tháng",
+      "desc": "Quản lý một phân xưởng hoặc khu vực sản xuất lớn hơn, chịu trách nhiệm điều phối nhân sự, máy móc, vật tư, tiến độ, chất lượng và an toàn trong phạm vi được giao.",
+      "insight": "Đây là bước chuyển từ quản lý một ca sang quản lý cả hệ thống phân xưởng. Người làm tốt cần biết cân bằng giữa sản lượng, chất lượng, con người và chi phí thay vì chỉ chạy theo số lượng sản phẩm.",
+      "tasks": [
+        "Lập kế hoạch nhân sự, ca kíp và năng lực sản xuất cho phân xưởng",
+        "Theo dõi hiệu suất dây chuyền, năng suất lao động và tỷ lệ lỗi",
+        "Phối hợp với bảo trì, QAQC, kho và kế hoạch sản xuất để xử lý điểm nghẽn",
+        "Đào tạo, đánh giá và kỷ luật tổ trưởng, công nhân, kỹ thuật viên trong phân xưởng"
+      ],
+      "skills": [
+        "Điều phối phân xưởng",
+        "Quản lý năng suất",
+        "Giải quyết vấn đề sản xuất",
+        "Lãnh đạo tổ đội"
+      ],
+      "next": [
+        "Biết lập kế hoạch sản xuất ngắn hạn cho phân xưởng",
+        "Hiểu sâu nguyên nhân lỗi, dừng máy, thiếu vật tư và chậm tiến độ",
+        "Có khả năng phối hợp với QAQC, bảo trì, kho và kế hoạch bằng số liệu",
+        "Rèn năng lực huấn luyện tổ trưởng và xây dựng kỷ luật vận hành"
+      ],
+      "fdi": {
+        "salary": "35–65 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc ở mức khá để đọc quy trình, viết báo cáo, tham gia họp sản xuất và trao đổi với chuyên gia nước ngoài.",
+        "skills": "ERP/MES, Excel nâng cao, Lean Manufacturing, 5S, Kaizen, OEE, phân tích nguyên nhân gốc rễ.",
+        "discipline": "Áp lực cao về sản lượng, tỷ lệ lỗi, kỷ luật nhà máy, an toàn, tuân thủ quy trình và cải tiến liên tục."
+      }
+    },
+    {
+      "key": "truong-phong-san-xuat",
+      "title": "Trưởng phòng sản xuất",
+      "income": "45–80 triệu/tháng",
+      "desc": "Quản lý toàn bộ hoạt động sản xuất của nhiều phân xưởng, dây chuyền hoặc nhóm sản phẩm, chịu trách nhiệm về sản lượng, chất lượng, tiến độ giao hàng, năng suất, chi phí và nhân sự sản xuất.",
+      "insight": "Trưởng phòng sản xuất không còn chỉ xử lý vấn đề trong xưởng mà phải quản trị hiệu quả vận hành tổng thể. Vị trí này cần tư duy dữ liệu, khả năng phối hợp liên phòng ban và năng lực cải tiến hệ thống.",
+      "tasks": [
+        "Xây dựng kế hoạch sản xuất tuần, tháng theo năng lực nhà máy và nhu cầu đơn hàng",
+        "Quản lý sản lượng, năng suất, tỷ lệ lỗi, chi phí nhân công và hiệu suất thiết bị",
+        "Điều phối các quản đốc, giám sát, tổ trưởng và phối hợp với kế hoạch, QAQC, bảo trì, supply chain",
+        "Dẫn dắt các chương trình cải tiến năng suất, giảm lỗi, giảm lãng phí và chuẩn hóa quy trình"
+      ],
+      "skills": [
+        "Quản trị sản xuất",
+        "Phân tích dữ liệu vận hành",
+        "Lean Manufacturing",
+        "Quản lý liên phòng ban"
+      ],
+      "next": [
+        "Nắm chắc hệ thống KPI sản xuất và cách liên kết với tài chính, chất lượng, giao hàng",
+        "Có năng lực xây dựng quy trình, tiêu chuẩn thao tác và cơ chế báo cáo sản xuất",
+        "Biết dẫn dắt cải tiến liên tục, giảm lãng phí và tăng năng suất",
+        "Phát triển tư duy quản trị nhà máy, ngân sách, nhân sự và rủi ro vận hành"
+      ],
+      "fdi": {
+        "salary": "70–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để báo cáo với ban giám đốc, tham gia audit khách hàng, họp khu vực và làm việc với chuyên gia quốc tế.",
+        "skills": "Lean, Six Sigma, OEE, ERP/MES, quản lý KPI, quản lý ngân sách sản xuất, phân tích dữ liệu và cải tiến quy trình.",
+        "discipline": "Yêu cầu rất cao về minh bạch số liệu, đạt KPI, tuân thủ audit, kiểm soát chi phí, an toàn và ổn định vận hành."
+      }
+    },
+    {
+      "key": "giam-doc-san-xuat",
+      "title": "Giám đốc sản xuất",
+      "income": "80–160 triệu/tháng",
+      "desc": "Cấp lãnh đạo sản xuất chịu trách nhiệm chiến lược về năng lực sản xuất, hiệu quả vận hành, chất lượng đầu ra, chi phí, nhân sự, cải tiến và khả năng đáp ứng đơn hàng của nhà máy.",
+      "insight": "Ở cấp giám đốc sản xuất, trọng tâm chuyển từ điều hành hằng ngày sang thiết kế hệ thống vận hành. Người làm tốt phải kết nối sản xuất với kinh doanh, tài chính, chuỗi cung ứng, chất lượng và chiến lược nhà máy.",
+      "tasks": [
+        "Xây dựng chiến lược sản xuất theo mục tiêu kinh doanh và năng lực nhà máy",
+        "Quản lý các trưởng phòng, quản đốc và hệ thống KPI sản xuất",
+        "Tối ưu chi phí sản xuất, năng suất, năng lực thiết bị, nhân sự và dòng chảy vật tư",
+        "Làm việc với ban giám đốc, khách hàng, audit, supply chain và các bộ phận hỗ trợ"
+      ],
+      "skills": [
+        "Chiến lược sản xuất",
+        "Quản trị hiệu quả vận hành",
+        "Quản lý ngân sách",
+        "Lãnh đạo cấp trung và cấp cao"
+      ],
+      "next": [
+        "Hiểu sâu tài chính sản xuất, cost per unit, năng lực nhà máy và hiệu quả đầu tư thiết bị",
+        "Xây dựng đội ngũ quản lý kế cận và hệ thống quản trị vận hành ổn định",
+        "Nâng cao năng lực làm việc với khách hàng, audit, ban giám đốc và tập đoàn",
+        "Phát triển tư duy quản trị nhà máy toàn diện để chuẩn bị cho vai trò giám đốc nhà máy"
+      ],
+      "fdi": {
+        "salary": "120–220+ triệu/tháng tùy quy mô nhà máy và ngành hàng",
+        "english": "Cần tiếng Anh chuyên nghiệp để báo cáo vùng/tập đoàn, làm việc với khách hàng quốc tế, audit và các dự án cải tiến liên quốc gia.",
+        "skills": "Quản trị sản xuất cấp chiến lược, P&L liên quan sản xuất, Lean/Six Sigma, chuyển đổi số nhà máy, quản lý thay đổi và lãnh đạo đa cấp.",
+        "discipline": "Áp lực rất cao về chỉ tiêu sản lượng, chi phí, chất lượng, giao hàng, an toàn, audit và ổn định nhân sự."
+      }
+    },
+    {
+      "key": "giam-doc-nha-may",
+      "title": "Giám đốc nhà máy",
+      "income": "150–350+ triệu/tháng",
+      "desc": "Cấp điều hành cao nhất tại nhà máy, chịu trách nhiệm toàn diện về sản xuất, chất lượng, nhân sự, tài chính vận hành, an toàn, chuỗi cung ứng nội bộ, tuân thủ và kết quả kinh doanh của nhà máy.",
+      "insight": "Giám đốc nhà máy là vai trò điều hành tổng thể, không chỉ là người giỏi sản xuất. Năng lực quan trọng nhất là quản trị hệ thống, con người, tài chính, rủi ro, văn hóa vận hành và chiến lược phát triển nhà máy.",
+      "tasks": [
+        "Điều hành toàn bộ hoạt động nhà máy theo mục tiêu chiến lược và ngân sách",
+        "Quản lý các phòng ban sản xuất, kỹ thuật, QAQC, bảo trì, kho, nhân sự, an toàn và cải tiến",
+        "Ra quyết định về năng lực sản xuất, đầu tư thiết bị, tổ chức nhân sự, rủi ro và tuân thủ",
+        "Làm việc với tập đoàn, khách hàng lớn, cơ quan quản lý, nhà cung cấp chiến lược và các bên liên quan"
+      ],
+      "skills": [
+        "Quản trị nhà máy",
+        "Lãnh đạo tổ chức",
+        "Tài chính vận hành",
+        "Quản trị rủi ro và tuân thủ"
+      ],
+      "next": [
+        "Mở rộng sang vai trò Tổng giám đốc vận hành",
+        "Phụ trách cụm nhà máy hoặc chuỗi nhà máy",
+        "Tham gia điều hành doanh nghiệp sản xuất ở cấp vùng hoặc tập đoàn",
+        "Phát triển năng lực chiến lược, M&A, mở rộng công suất và chuyển đổi số công nghiệp"
+      ],
+      "fdi": {
+        "salary": "250–500+ triệu/tháng tùy quy mô, ngành hàng, vốn đầu tư và trách nhiệm P&L",
+        "english": "Cần tiếng Anh điều hành ở mức chuyên nghiệp để làm việc với hội đồng quản trị, tập đoàn, khách hàng toàn cầu và các cơ quan kiểm toán.",
+        "skills": "Quản trị P&L, chiến lược nhà máy, vận hành đa phòng ban, quản trị nhân sự lớn, tuân thủ, ESG, chuyển đổi số và quản lý khủng hoảng.",
+        "discipline": "Áp lực rất cao về kết quả kinh doanh, năng lực giao hàng, an toàn, tuân thủ, văn hóa tổ chức và uy tín của toàn bộ nhà máy."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "giam-sat-san-xuat",
+      "title": "Giám sát sản xuất",
+      "short": "Theo dõi ca sản xuất, phân công công nhân, kiểm soát sản lượng, chất lượng, tiến độ và kỷ luật tại xưởng.",
+      "subtitle": "Vị trí khởi đầu phổ biến cho người muốn đi theo lộ trình quản lý sản xuất.",
+      "role": "Đảm bảo hoạt động sản xuất trong ca hoặc khu vực được giao diễn ra đúng kế hoạch, đúng tiêu chuẩn thao tác, đúng chất lượng và an toàn.",
+      "responsibilities": [
+        "Đảm bảo sản lượng trong ca đạt kế hoạch được giao.",
+        "Theo dõi chất lượng, lỗi sản phẩm, tình trạng máy móc và nhân sự.",
+        "Báo cáo vấn đề phát sinh cho quản đốc, trưởng phòng sản xuất hoặc các bộ phận liên quan."
+      ],
+      "tasks": [
+        "Nhận kế hoạch sản xuất và phân công công việc cho tổ trưởng, công nhân.",
+        "Kiểm tra tình trạng vật tư, máy móc, khuôn gá, công cụ và điều kiện sản xuất.",
+        "Theo dõi sản lượng theo giờ, ghi nhận lỗi, dừng máy và nguyên nhân chậm tiến độ.",
+        "Nhắc nhở tuân thủ 5S, an toàn lao động, tiêu chuẩn thao tác và kỷ luật nhà máy."
+      ],
+      "skills": [
+        "Quản lý ca kíp",
+        "Theo dõi sản lượng",
+        "Giao tiếp với công nhân",
+        "Xử lý sự cố tại xưởng"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học các ngành cơ khí, công nghiệp, kỹ thuật sản xuất, quản lý công nghiệp, tự động hóa hoặc ngành liên quan.",
+        "Người đi lên từ tổ trưởng, kỹ thuật viên hoặc công nhân tay nghề cao vẫn có thể phát triển nếu có năng lực quản lý và hiểu quy trình."
+      ],
+      "day": [
+        "Đầu ca nhận kế hoạch, kiểm tra nhân sự, máy móc, vật tư và các điểm cần lưu ý từ ca trước.",
+        "Trong ca theo dõi sản lượng, chất lượng, tiến độ, lỗi phát sinh, dừng máy và kỷ luật lao động.",
+        "Cuối ca tổng hợp báo cáo, bàn giao vấn đề tồn và đề xuất xử lý cho quản đốc hoặc ca tiếp theo."
+      ],
+      "next": "Muốn lên quản đốc phân xưởng cần nắm chắc quy trình sản xuất, biết quản lý nhiều tổ nhóm, đọc số liệu vận hành và phối hợp hiệu quả với QAQC, bảo trì, kho và kế hoạch sản xuất."
+    },
+    {
+      "key": "quan-doc-phan-xuong",
+      "title": "Quản đốc phân xưởng",
+      "short": "Quản lý phân xưởng, điều phối ca kíp, máy móc, vật tư, nhân sự, năng suất, chất lượng và an toàn.",
+      "subtitle": "Vai trò cầu nối giữa chiến lược sản xuất của phòng ban và vận hành thực tế tại xưởng.",
+      "role": "Chịu trách nhiệm vận hành một phân xưởng hoặc khu vực sản xuất lớn, đảm bảo hoàn thành kế hoạch với năng suất, chất lượng, chi phí và an toàn phù hợp.",
+      "responsibilities": [
+        "Đảm bảo phân xưởng đạt chỉ tiêu sản lượng, chất lượng, giao hàng và an toàn.",
+        "Quản lý giám sát sản xuất, tổ trưởng, công nhân và kỹ thuật viên trong phạm vi phụ trách.",
+        "Phối hợp với các bộ phận hỗ trợ để xử lý điểm nghẽn vật tư, máy móc, chất lượng và nhân sự."
+      ],
+      "tasks": [
+        "Lập phương án nhân sự, ca kíp và phân bổ máy móc theo kế hoạch sản xuất.",
+        "Theo dõi KPI phân xưởng như năng suất, tỷ lệ lỗi, OEE, phế phẩm, dừng máy và hiệu suất lao động.",
+        "Tổ chức họp đầu ca, họp xử lý lỗi, họp cải tiến và đào tạo nhân sự.",
+        "Phối hợp với bảo trì, QAQC, kế hoạch, kho và kỹ thuật để ổn định dòng sản xuất."
+      ],
+      "skills": [
+        "Quản lý phân xưởng",
+        "Điều phối nguồn lực",
+        "Phân tích nguyên nhân lỗi",
+        "Huấn luyện tổ đội"
+      ],
+      "degree": [
+        "Ưu tiên cao đẳng hoặc đại học ngành cơ khí, chế tạo, kỹ thuật công nghiệp, quản lý công nghiệp, tự động hóa hoặc ngành sản xuất liên quan.",
+        "Kinh nghiệm thực tế tại xưởng, hiểu thiết bị, quy trình và văn hóa công nhân thường quan trọng không kém bằng cấp."
+      ],
+      "day": [
+        "Sáng rà soát kế hoạch sản xuất, năng lực máy móc, nhân sự, vật tư và vấn đề tồn từ ngày trước.",
+        "Trong ngày đi xưởng, kiểm tra điểm nghẽn, xử lý lỗi, làm việc với QAQC, bảo trì, kho và giám sát.",
+        "Cuối ngày cập nhật KPI, đánh giá tiến độ, chuẩn bị kế hoạch ca/ngày tiếp theo và báo cáo cho trưởng phòng sản xuất."
+      ],
+      "next": "Có thể phát triển lên trưởng phòng sản xuất khi quản lý tốt nhiều dây chuyền, hiểu KPI, biết cải tiến năng suất và phối hợp liên phòng ban bằng dữ liệu."
+    },
+    {
+      "key": "dieu-phoi-san-xuat",
+      "title": "Điều phối sản xuất",
+      "short": "Theo dõi kế hoạch, vật tư, tiến độ, năng lực chuyền và phối hợp giữa sản xuất với kho, kế hoạch, QAQC, bảo trì.",
+      "subtitle": "Vị trí phù hợp với người có tư duy hệ thống, giao tiếp tốt và mạnh về theo dõi tiến độ.",
+      "role": "Đảm bảo kế hoạch sản xuất được triển khai thông suốt giữa các bộ phận, hạn chế thiếu vật tư, nghẽn công đoạn, trễ tiến độ hoặc sai lệch thông tin.",
+      "responsibilities": [
+        "Theo dõi tiến độ sản xuất so với kế hoạch và đơn hàng.",
+        "Điều phối thông tin giữa sản xuất, kế hoạch, kho, mua hàng, QAQC, bảo trì và giao hàng.",
+        "Cảnh báo sớm rủi ro thiếu vật tư, quá tải chuyền, chậm công đoạn hoặc thay đổi ưu tiên sản xuất."
+      ],
+      "tasks": [
+        "Cập nhật kế hoạch sản xuất ngày, tuần và tình trạng từng đơn hàng.",
+        "Kiểm tra vật tư, bán thành phẩm, năng lực máy móc và thứ tự ưu tiên sản xuất.",
+        "Theo dõi tiến độ từng công đoạn, tổng hợp tồn đọng và báo cáo nguy cơ trễ hẹn.",
+        "Phối hợp xử lý thay đổi kế hoạch, đơn hàng gấp, thiếu vật tư hoặc vấn đề chất lượng."
+      ],
+      "skills": [
+        "Theo dõi kế hoạch",
+        "Điều phối liên phòng ban",
+        "Excel và ERP",
+        "Quản lý tiến độ"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành quản lý công nghiệp, kỹ thuật sản xuất, logistics, supply chain, cơ khí hoặc ngành liên quan.",
+        "Phù hợp cả với người xuất thân từ kế hoạch sản xuất, kho, sản xuất hoặc kỹ thuật nếu hiểu dòng chảy vật tư và tiến độ."
+      ],
+      "day": [
+        "Sáng cập nhật kế hoạch, kiểm tra vật tư, năng lực chuyền và thứ tự ưu tiên đơn hàng.",
+        "Trong ngày theo dõi tiến độ, nhắc việc các bộ phận, xử lý thay đổi và cảnh báo chậm trễ.",
+        "Cuối ngày tổng hợp trạng thái đơn hàng, công đoạn tồn, rủi ro ngày mai và đề xuất điều chỉnh kế hoạch."
+      ],
+      "next": "Có thể phát triển sang kế hoạch sản xuất, trưởng nhóm điều phối, quản lý sản xuất hoặc supply chain nếu mạnh về dữ liệu, tiến độ và phối hợp liên phòng ban."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Quản lý sản lượng và tiến độ sản xuất",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Điều phối nhân sự, máy móc và vật tư",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Lean Manufacturing, 5S và Kaizen",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu sản xuất và KPI vận hành",
+      "level": "86%",
+      "percent": "86%",
+      "url": ""
+    },
+    {
+      "name": "Lãnh đạo đội nhóm và xử lý xung đột tại xưởng",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "ERP",
+          "url": ""
+        },
+        {
+          "text": "MES",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm lập kế hoạch sản xuất",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý bảo trì CMMS",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Lean Manufacturing",
+          "url": ""
+        },
+        {
+          "text": "Six Sigma Green Belt",
+          "url": ""
+        },
+        {
+          "text": "5S và Kaizen",
+          "url": ""
+        },
+        {
+          "text": "Quản lý sản xuất",
+          "url": ""
+        },
+        {
+          "text": "An toàn lao động trong nhà máy",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh sản xuất",
+          "url": ""
+        },
+        {
+          "text": "Hiểu supply chain",
+          "url": ""
+        },
+        {
+          "text": "Hiểu QAQC và hệ thống ISO",
+          "url": ""
+        },
+        {
+          "text": "Tư duy cải tiến liên tục",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu vận hành",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Lập báo cáo sản xuất và dashboard KPI",
+      "Cao",
+      "AI và công cụ BI có thể hỗ trợ tổng hợp sản lượng, tỷ lệ lỗi, dừng máy, năng suất, tiến độ và tạo báo cáo quản trị nhanh hơn."
+    ],
+    [
+      "Dự báo nhu cầu nhân lực, vật tư và năng lực sản xuất",
+      "Trung bình – cao",
+      "Các mô hình dự báo có thể hỗ trợ lập kế hoạch, nhận diện nguy cơ quá tải hoặc thiếu vật tư, nhưng dữ liệu đầu vào và quyết định điều chỉnh vẫn cần quản lý sản xuất."
+    ],
+    [
+      "Phân tích nguyên nhân lỗi và đề xuất cải tiến",
+      "Trung bình",
+      "AI có thể gợi ý mẫu phân tích, tổng hợp dữ liệu lỗi và phát hiện xu hướng bất thường, nhưng cần người hiểu hiện trường để xác nhận nguyên nhân thực tế."
+    ],
+    [
+      "Quản lý con người, kỷ luật, xung đột và văn hóa xưởng",
+      "Thấp",
+      "Các quyết định liên quan đến con người, động lực làm việc, xung đột ca kíp và văn hóa nhà máy vẫn phụ thuộc lớn vào năng lực lãnh đạo trực tiếp."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học sử dụng ERP, MES, Power BI, dashboard sản xuất và công cụ phân tích dữ liệu vận hành.",
+      "Nâng cấp từ quản lý bằng kinh nghiệm sang quản lý bằng số liệu, quy trình, KPI và bằng chứng thực tế.",
+      "Hiểu Lean, 5S, Kaizen, OEE, phân tích nguyên nhân gốc rễ và quản lý cải tiến liên tục.",
+      "Phát triển năng lực phối hợp liên phòng ban giữa sản xuất, QAQC, bảo trì, kế hoạch, kho và supply chain.",
+      "Rèn kỹ năng lãnh đạo con người, quản lý thay đổi, đào tạo đội ngũ kế cận và xây dựng kỷ luật nhà máy."
+    ]
+  },
+  "forecast": [
+    [
+      "Quản lý sản xuất sẽ ngày càng dựa vào dữ liệu",
+      "Nhà máy hiện đại sẽ dùng ERP, MES, cảm biến, dashboard và dữ liệu thời gian thực để theo dõi sản lượng, lỗi, dừng máy, năng suất và chi phí."
+    ],
+    [
+      "Vai trò quản lý con người vẫn rất khó thay thế",
+      "Dù tự động hóa tăng, nhà máy vẫn cần người điều phối, xử lý tình huống, đào tạo đội ngũ, giữ kỷ luật và đưa ra quyết định khi thực tế thay đổi."
+    ],
+    [
+      "Người hiểu cả sản xuất, chất lượng và chuỗi cung ứng sẽ có lợi thế",
+      "Áp lực giao hàng, chi phí và chất lượng khiến quản lý sản xuất phải phối hợp chặt với kế hoạch, kho, mua hàng, QAQC, bảo trì và supply chain."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kế hoạch sản xuất",
+      "url": "/nghe-nghiep/ke-hoach-san-xuat",
+      "desc": "Phù hợp người muốn chuyển từ điều hành xưởng sang lập kế hoạch, tính năng lực sản xuất, theo dõi đơn hàng, vật tư và tiến độ giao hàng."
+    },
+    {
+      "title": "Supply Chain – Quản lý chuỗi cung ứng",
+      "url": "/nghe-nghiep/supply-chain-quan-ly-chuoi-cung-ung",
+      "desc": "Phù hợp người có tư duy hệ thống, muốn mở rộng sang quản lý dòng vật tư, tồn kho, mua hàng, logistics, kế hoạch và giao hàng."
+    },
+    {
+      "title": "QAQC nhà máy",
+      "url": "/nghe-nghiep/qaqc-nha-may",
+      "desc": "Gần với quản lý sản xuất ở phần tiêu chuẩn chất lượng, kiểm soát lỗi, cải tiến quy trình, audit và xử lý vấn đề tại dây chuyền."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Tập trung nhiều nhà máy cơ khí, chế tạo, bao bì, thực phẩm, nhựa, điện tử, hàng tiêu dùng và khu công nghiệp cần quản lý sản xuất."
+    ],
+    [
+      "Bình Dương mới",
+      "Rất cao",
+      "Là trung tâm sản xuất công nghiệp lớn, nhiều nhà máy FDI, cơ khí, gỗ, điện tử, hàng tiêu dùng, logistics và khu công nghiệp."
+    ],
+    [
+      "Đồng Nai mới",
+      "Rất cao",
+      "Mạnh về sản xuất công nghiệp, cơ khí, ô tô, linh kiện, thực phẩm, hóa chất, logistics và chuỗi cung ứng."
+    ],
+    [
+      "Hà Nội",
+      "Cao",
+      "Có nhu cầu từ các khu công nghiệp, nhà máy phụ trợ, cơ khí, điện tử, in ấn, thực phẩm và sản xuất hàng tiêu dùng."
+    ],
+    [
+      "Hải Phòng",
+      "Cao",
+      "Phát triển mạnh về công nghiệp, cảng biển, logistics, ô tô, điện tử, cơ khí và sản xuất xuất khẩu."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực lớn nhất đến từ việc phải đạt sản lượng trong khi vẫn giữ chất lượng, an toàn, chi phí và tiến độ giao hàng.",
+        "Quản lý sản xuất thường phải xử lý xung đột giữa kế hoạch, QAQC, bảo trì, kho, mua hàng, khách hàng và đội ngũ công nhân.",
+        "Khi đơn hàng gấp, thiếu vật tư, máy hỏng hoặc lỗi chất lượng hàng loạt, người quản lý sản xuất thường là người chịu áp lực trực tiếp."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Các vị trí giám sát hoặc quản đốc có thể phải làm theo ca, trực cuối tuần hoặc xử lý sự cố ngoài giờ.",
+        "Khi lên trưởng phòng hoặc giám đốc sản xuất, thời gian có thể bớt theo ca nhưng áp lực quyết định và trách nhiệm KPI cao hơn.",
+        "Nhà máy vận hành nhiều ca, mùa cao điểm hoặc giai đoạn audit khách hàng thường làm giảm khả năng cân bằng cuộc sống."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Môi trường nhà máy có thể có tiếng ồn, nhiệt, bụi, dầu mỡ, hóa chất nhẹ hoặc yêu cầu di chuyển nhiều trong xưởng.",
+        "Áp lực sản lượng, lỗi chất lượng, nhân sự nghỉ việc và ca kíp có thể gây căng thẳng tinh thần kéo dài.",
+        "Cần chú ý an toàn lao động, giấc ngủ, sức bền, quản lý cảm xúc và kỹ năng giao tiếp để tránh kiệt sức."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Quản lý sản xuất giỏi không phải chỉ biết thúc ép công nhân mà phải biết thiết kế hệ thống để công nhân làm đúng ngay từ đầu.",
+        "Nếu không biết đọc số liệu, người quản lý rất dễ bị cuốn vào chữa cháy hằng ngày mà không giải quyết được nguyên nhân gốc rễ.",
+        "Muốn lên cao phải hiểu tài chính vận hành, chất lượng, bảo trì, supply chain và con người chứ không chỉ hiểu quy trình trong xưởng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ chạy theo sản lượng mà bỏ qua chất lượng, an toàn và chi phí dài hạn.",
+    "Quản lý bằng cảm tính, la mắng hoặc kinh nghiệm cá nhân nhưng không dựa trên số liệu và quy trình.",
+    "Không phối hợp tốt với QAQC, bảo trì, kho, kế hoạch và supply chain nên vấn đề lặp lại nhiều lần.",
+    "Không đào tạo tổ trưởng, giám sát và đội ngũ kế cận, khiến mọi việc phụ thuộc vào một cá nhân.",
+    "Không cập nhật Lean, 5S, Kaizen, OEE, ERP, MES và các phương pháp quản trị sản xuất hiện đại."
+  ],
+  "faq": [
+    [
+      "Nghề quản lý sản xuất có dễ xin việc không?",
+      "Có. Nhu cầu ổn định vì hầu hết nhà máy đều cần người quản lý ca, phân xưởng, dây chuyền, kế hoạch sản xuất và đội ngũ vận hành. Tuy nhiên, vị trí tốt thường yêu cầu kinh nghiệm thực tế tại xưởng, khả năng quản người, đọc số liệu và phối hợp liên phòng ban."
+    ],
+    [
+      "Quản lý sản xuất khác kế hoạch sản xuất như thế nào?",
+      "Quản lý sản xuất tập trung điều hành hoạt động thực tế tại xưởng để hoàn thành sản lượng, chất lượng và tiến độ. Kế hoạch sản xuất tập trung lập lịch, tính năng lực, theo dõi đơn hàng, vật tư và thời hạn giao hàng."
+    ],
+    [
+      "Muốn làm quản lý sản xuất có bắt buộc học cơ khí không?",
+      "Không bắt buộc trong mọi ngành, nhưng nền tảng cơ khí, kỹ thuật công nghiệp, quản lý công nghiệp, tự động hóa hoặc sản xuất giúp hiểu quy trình, máy móc, công đoạn và vấn đề kỹ thuật tốt hơn."
+    ],
+    [
+      "Mất bao lâu để lên giám đốc sản xuất?",
+      "Thông thường cần khoảng 8–15 năm, tùy quy mô nhà máy, ngành hàng, năng lực lãnh đạo, khả năng cải tiến, tiếng Anh, thành tích KPI và kinh nghiệm quản lý nhiều phân xưởng."
+    ],
+    [
+      "AI có thay thế quản lý sản xuất không?",
+      "Khó thay thế hoàn toàn. AI có thể hỗ trợ báo cáo, dự báo, phân tích dữ liệu và cảnh báo bất thường, nhưng quản lý con người, xử lý xung đột, quyết định ưu tiên và chịu trách nhiệm vận hành vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về cơ khí, kỹ thuật công nghiệp, tự động hóa, quản lý sản xuất và nền tảng kỹ thuật cho nhà máy.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Phù hợp với cơ khí, kỹ thuật hệ thống công nghiệp, quản lý công nghiệp, tự động hóa và sản xuất hiện đại.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Mạnh về cơ khí, chế tạo máy, công nghệ kỹ thuật, tự động hóa và đào tạo thực hành gần với môi trường sản xuất.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp TP.HCM",
+      "strength": "Có các ngành kỹ thuật, công nghiệp, quản lý sản xuất và môi trường học phù hợp với nhu cầu nhà máy.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Kỹ thuật Công nghiệp",
+      "strength": "Phù hợp người muốn học kết hợp giữa kỹ thuật, quản lý công nghiệp, sản xuất và vận hành doanh nghiệp.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Quản lý sản xuất là nghề có nhu cầu ổn định, áp lực cao và vai trò rất quan trọng trong các doanh nghiệp cơ khí, chế tạo và sản xuất công nghiệp. Nghề này phù hợp với người kỷ luật, thực tế, có tư duy hệ thống, biết quản lý con người và sẵn sàng chịu trách nhiệm về sản lượng, chất lượng, chi phí, tiến độ và an toàn. Để đi xa, người làm quản lý sản xuất cần nâng cấp từ điều hành ca kíp sang quản trị hệ thống sản xuất, dữ liệu vận hành, cải tiến liên tục, phối hợp supply chain, tài chính sản xuất, lãnh đạo đội ngũ và quản trị nhà máy ở cấp chiến lược."
+}

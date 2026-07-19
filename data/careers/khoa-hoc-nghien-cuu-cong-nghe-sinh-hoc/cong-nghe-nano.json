@@ -1,0 +1,665 @@
+{
+  "context": {
+    "field": "Khoa học – Nghiên cứu – Công nghệ sinh học",
+    "fieldUrl": "/linh-vuc/khoa-hoc-nghien-cuu-cong-nghe-sinh-hoc",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Công nghệ nano",
+  "lead": "Nghề công nghệ nano phù hợp với người có nền tảng khoa học tự nhiên vững, thích nghiên cứu vật liệu ở quy mô rất nhỏ, kiên nhẫn với thí nghiệm và muốn tham gia các hướng công nghệ có giá trị cao như vật liệu mới, y sinh, dược phẩm, cảm biến, môi trường, năng lượng, điện tử và bán dẫn. Đây là nghề có tiềm năng dài hạn nhưng không phải nghề đại trà; để đi xa, người làm công nghệ nano cần kết hợp kiến thức vật lý, hóa học, sinh học, khoa học vật liệu, thiết bị phân tích, dữ liệu thí nghiệm và tư duy nghiên cứu ứng dụng.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực chuyên môn"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích nghiên cứu",
+        "ci-good"
+      ],
+      [
+        "Giỏi khoa học tự nhiên",
+        "ci-good"
+      ],
+      [
+        "Kiên nhẫn với thí nghiệm",
+        "ci-good"
+      ],
+      [
+        "Cần học dài hạn",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người muốn lộ trình nhanh, dễ",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Cao"
+      ],
+      [
+        "Tư duy khoa học",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp học thuật",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo nghiên cứu",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Có nền tảng tốt về vật lý, hóa học, sinh học, toán và khoa học vật liệu.",
+      "Kiên nhẫn với quy trình thí nghiệm, đo kiểm, lặp lại và tối ưu điều kiện chế tạo.",
+      "Biết đọc tài liệu khoa học, phân tích dữ liệu thí nghiệm và viết báo cáo nghiên cứu.",
+      "Có tư duy liên ngành, vì công nghệ nano thường nằm giữa vật liệu, y sinh, môi trường, năng lượng và điện tử."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Công nghệ nano"
+    ],
+    [
+      "Tên quốc tế",
+      "Nanotechnology"
+    ],
+    [
+      "Lĩnh vực",
+      "Khoa học – nghiên cứu – công nghệ sinh học"
+    ],
+    [
+      "Nhóm tính chất",
+      "Nghiên cứu, phòng thí nghiệm, vật liệu, công nghệ cao"
+    ],
+    [
+      "Thời gian ổn định",
+      "4–7 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Phòng thí nghiệm, viện nghiên cứu, trung tâm R&D, doanh nghiệp công nghệ cao, trường đại học"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật khoa học/công nghệ",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Viện nghiên cứu, trường đại học, phòng thí nghiệm, doanh nghiệp vật liệu, công nghệ sinh học, dược phẩm, môi trường, điện tử, bán dẫn, quỹ nghiên cứu và đối tác quốc tế"
+    ]
+  ],
+  "path": [
+    {
+      "key": "nanotechnology-engineer",
+      "title": "Kỹ sư công nghệ nano",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, thường tham gia chuẩn bị mẫu, vận hành thiết bị thí nghiệm, hỗ trợ chế tạo vật liệu nano, đo kiểm tính chất và ghi nhận dữ liệu nghiên cứu.",
+      "insight": "Đây là giai đoạn xây nền rất quan trọng. Người mới cần học quy trình phòng thí nghiệm, an toàn hóa chất, phương pháp tổng hợp vật liệu, thiết bị đo phân tích và cách đọc tài liệu khoa học thay vì chỉ làm thao tác kỹ thuật.",
+      "tasks": [
+        "Chuẩn bị hóa chất, mẫu thử và điều kiện thí nghiệm",
+        "Thực hiện quy trình tổng hợp hoặc xử lý vật liệu nano theo hướng dẫn",
+        "Vận hành thiết bị cơ bản trong phòng thí nghiệm",
+        "Ghi chép dữ liệu, lập báo cáo thí nghiệm và hỗ trợ phân tích kết quả"
+      ],
+      "skills": [
+        "An toàn phòng thí nghiệm",
+        "Hóa học và vật liệu cơ bản",
+        "Đọc tài liệu khoa học",
+        "Ghi chép và xử lý dữ liệu thí nghiệm"
+      ],
+      "next": [
+        "Nắm chắc nguyên lý tổng hợp và đặc trưng hóa vật liệu nano",
+        "Biết sử dụng các thiết bị đo phân tích cơ bản",
+        "Đọc hiểu bài báo khoa học chuyên ngành",
+        "Rèn kỹ năng viết báo cáo thí nghiệm có cấu trúc và có dữ liệu"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, quy trình thí nghiệm, bài báo khoa học và email chuyên môn bằng tiếng Anh.",
+        "skills": "Kỹ năng phòng thí nghiệm chuẩn hóa, phân tích dữ liệu, kiểm soát chất lượng mẫu và tuân thủ quy trình nghiên cứu.",
+        "discipline": "Yêu cầu rất cao về an toàn, độ chính xác, truy xuất dữ liệu và tuân thủ quy trình."
+      }
+    },
+    {
+      "key": "senior-nanotechnology-engineer",
+      "title": "Kỹ sư cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách sâu hơn về thiết kế thí nghiệm, tối ưu quy trình chế tạo vật liệu nano, phân tích dữ liệu và hỗ trợ chuyển kết quả nghiên cứu sang ứng dụng thực tế.",
+      "insight": "Đây là giai đoạn chuyển từ làm theo quy trình sang làm chủ phương pháp. Người làm tốt cần biết đặt giả thuyết, thiết kế thí nghiệm, kiểm soát sai số và giải thích kết quả.",
+      "tasks": [
+        "Thiết kế và tối ưu thí nghiệm",
+        "Phân tích cấu trúc, kích thước, bề mặt và tính chất vật liệu",
+        "So sánh kết quả với tài liệu khoa học và tiêu chuẩn kỹ thuật",
+        "Hướng dẫn kỹ sư mới hoặc kỹ thuật viên phòng thí nghiệm"
+      ],
+      "skills": [
+        "Thiết kế thí nghiệm",
+        "Phân tích dữ liệu khoa học",
+        "Vận hành thiết bị phân tích nâng cao",
+        "Viết báo cáo nghiên cứu"
+      ],
+      "next": [
+        "Có năng lực đề xuất hướng nghiên cứu nhỏ",
+        "Biết đánh giá tính lặp lại và độ tin cậy của dữ liệu",
+        "Hiểu yêu cầu ứng dụng trong y sinh, môi trường, năng lượng, vật liệu hoặc điện tử",
+        "Bắt đầu rèn kỹ năng quản lý nhóm nghiên cứu nhỏ"
+      ],
+      "fdi": {
+        "salary": "28–55 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên môn tốt để đọc bài báo, viết báo cáo, trao đổi với chuyên gia và trình bày kết quả.",
+        "skills": "Thiết kế thí nghiệm, xử lý dữ liệu, báo cáo kỹ thuật, kiểm soát chất lượng và chuyển giao quy trình.",
+        "discipline": "Yêu cầu chuẩn hóa dữ liệu, lưu mẫu, quản lý hồ sơ thí nghiệm và bảo mật công nghệ."
+      }
+    },
+    {
+      "key": "nanotechnology-team-lead",
+      "title": "Trưởng nhóm công nghệ nano",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý một nhóm nghiên cứu hoặc nhóm phát triển ứng dụng nano, chịu trách nhiệm về kế hoạch thí nghiệm, phân công nhân sự, chất lượng dữ liệu và tiến độ đề tài hoặc dự án.",
+      "insight": "Đây là bước ngoặt từ chuyên môn cá nhân sang quản lý khoa học. Người làm tốt phải biết dẫn dắt nhóm, quản lý ngân sách thí nghiệm, bảo vệ hướng nghiên cứu và phối hợp với đối tác ứng dụng.",
+      "tasks": [
+        "Xây dựng kế hoạch nghiên cứu hoặc phát triển sản phẩm",
+        "Phân công công việc cho kỹ sư, chuyên viên và kỹ thuật viên",
+        "Kiểm tra dữ liệu, báo cáo và tiến độ thí nghiệm",
+        "Phối hợp với bộ phận sản xuất thử, kiểm nghiệm, pháp chế hoặc đối tác doanh nghiệp"
+      ],
+      "skills": [
+        "Quản lý nhóm nghiên cứu",
+        "Lập kế hoạch R&D",
+        "Quản lý ngân sách thí nghiệm",
+        "Trình bày và bảo vệ kết quả nghiên cứu"
+      ],
+      "next": [
+        "Có năng lực xây dựng đề cương nghiên cứu hoặc dự án R&D",
+        "Biết đánh giá tính ứng dụng và khả năng thương mại hóa",
+        "Hiểu quản lý sở hữu trí tuệ và công bố khoa học",
+        "Phát triển kỹ năng quản trị nhân sự chuyên môn cao"
+      ],
+      "fdi": {
+        "salary": "45–85 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt, có thể họp kỹ thuật, trình bày kết quả và làm việc với nhóm quốc tế.",
+        "skills": "Quản lý dự án R&D, phân tích dữ liệu, kiểm soát chất lượng, chuyển giao công nghệ và quản lý sở hữu trí tuệ.",
+        "discipline": "Áp lực cao về tiến độ nghiên cứu, tính bảo mật, tiêu chuẩn phòng thí nghiệm và kết quả ứng dụng."
+      }
+    },
+    {
+      "key": "nanotechnology-department-manager",
+      "title": "Trưởng phòng công nghệ nano",
+      "income": "50–90 triệu/tháng",
+      "desc": "Quản lý phòng công nghệ nano hoặc bộ phận R&D liên quan đến vật liệu nano, y sinh nano, cảm biến, môi trường, năng lượng hoặc điện tử.",
+      "insight": "Ở cấp này, chuyên môn sâu cần đi cùng năng lực quản trị danh mục dự án, tuyển dụng nhân sự, hợp tác nghiên cứu, quản lý ngân sách và định hướng ứng dụng.",
+      "tasks": [
+        "Xây dựng chiến lược nghiên cứu và phát triển công nghệ",
+        "Quản lý nhiều nhóm hoặc nhiều dự án R&D",
+        "Làm việc với ban lãnh đạo, đối tác nghiên cứu, khách hàng công nghiệp hoặc cơ quan tài trợ",
+        "Kiểm soát ngân sách, thiết bị, nhân sự và kết quả đầu ra"
+      ],
+      "skills": [
+        "Quản trị R&D",
+        "Chiến lược công nghệ",
+        "Quản lý danh mục dự án",
+        "Hợp tác nghiên cứu và thương mại hóa"
+      ],
+      "next": [
+        "Xây dựng năng lực công nghệ lõi cho tổ chức",
+        "Phát triển mạng lưới viện – trường – doanh nghiệp",
+        "Quản lý sở hữu trí tuệ, tiêu chuẩn và rủi ro công nghệ",
+        "Rèn tư duy điều hành ở cấp công nghệ và sản phẩm"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, chuyên gia, đối tác nghiên cứu và hồ sơ công nghệ quốc tế.",
+        "skills": "R&D Strategy, Technology Roadmap, IP Management, Product Development, Lab Governance.",
+        "discipline": "Yêu cầu cao về quản trị phòng thí nghiệm, tuân thủ tiêu chuẩn, bảo mật công nghệ và hiệu quả đầu tư R&D."
+      }
+    },
+    {
+      "key": "nanotechnology-director",
+      "title": "Giám đốc công nghệ nano",
+      "income": "80–200+ triệu/tháng",
+      "desc": "Cấp lãnh đạo cao trong lộ trình công nghệ nano, chịu trách nhiệm định hướng công nghệ, danh mục nghiên cứu, hợp tác chiến lược, thương mại hóa và năng lực cạnh tranh công nghệ của tổ chức.",
+      "insight": "Ở cấp giám đốc, năng lực nghiên cứu chỉ là nền tảng. Điều quan trọng hơn là lựa chọn đúng hướng công nghệ, xây hệ sinh thái đối tác, quản trị đầu tư R&D và biến kết quả nghiên cứu thành giá trị kinh tế hoặc tác động xã hội.",
+      "tasks": [
+        "Xây dựng tầm nhìn và chiến lược công nghệ nano",
+        "Quản trị danh mục nghiên cứu, ngân sách và nhân sự cấp cao",
+        "Làm việc với viện nghiên cứu, trường đại học, doanh nghiệp, nhà đầu tư và cơ quan quản lý",
+        "Dẫn dắt thương mại hóa công nghệ, chuyển giao công nghệ hoặc phát triển sản phẩm mới"
+      ],
+      "skills": [
+        "Lãnh đạo công nghệ",
+        "Chiến lược R&D",
+        "Thương mại hóa công nghệ",
+        "Quản trị đổi mới sáng tạo"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc công nghệ hoặc giám đốc đổi mới sáng tạo",
+        "Tham gia hội đồng khoa học, hội đồng công nghệ hoặc cố vấn chiến lược",
+        "Xây dựng doanh nghiệp công nghệ sâu",
+        "Dẫn dắt liên minh nghiên cứu – công nghiệp trong vật liệu, y sinh, môi trường, năng lượng hoặc bán dẫn"
+      ],
+      "fdi": {
+        "salary": "150–300+ triệu/tháng tùy quy mô tổ chức và mức độ công nghệ lõi",
+        "english": "Cần tiếng Anh ở cấp lãnh đạo, đàm phán, thuyết trình công nghệ và hợp tác quốc tế.",
+        "skills": "Technology Leadership, Deep Tech Commercialization, R&D Portfolio, Strategic Partnership, Regulatory Strategy.",
+        "discipline": "Áp lực rất cao về hiệu quả đầu tư nghiên cứu, bảo mật công nghệ, sở hữu trí tuệ và kết quả thương mại hóa."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-cong-nghe-nano",
+      "title": "Kỹ sư công nghệ nano",
+      "short": "Tham gia chế tạo, xử lý, đo kiểm và tối ưu vật liệu hoặc hệ nano trong phòng thí nghiệm và môi trường R&D.",
+      "subtitle": "Phù hợp người có nền tảng kỹ thuật, vật liệu, hóa học, vật lý hoặc công nghệ sinh học.",
+      "role": "Thực hiện các quy trình kỹ thuật liên quan đến vật liệu nano, thiết bị nano hoặc ứng dụng nano theo kế hoạch nghiên cứu và phát triển.",
+      "responsibilities": [
+        "Đảm bảo thí nghiệm được thực hiện đúng quy trình và an toàn.",
+        "Ghi nhận dữ liệu đầy đủ, có khả năng truy xuất và kiểm tra lại.",
+        "Hỗ trợ tối ưu quy trình chế tạo, xử lý hoặc ứng dụng vật liệu nano."
+      ],
+      "tasks": [
+        "Chuẩn bị mẫu, hóa chất, dung dịch và điều kiện thí nghiệm.",
+        "Thực hiện tổng hợp, phủ, biến tính hoặc xử lý vật liệu nano.",
+        "Vận hành thiết bị thí nghiệm và thiết bị đo phân tích cơ bản.",
+        "Tổng hợp số liệu và viết báo cáo kỹ thuật."
+      ],
+      "skills": [
+        "An toàn phòng thí nghiệm",
+        "Hóa học vật liệu",
+        "Kỹ thuật thí nghiệm",
+        "Xử lý dữ liệu"
+      ],
+      "degree": [
+        "Đại học ngành vật lý kỹ thuật, hóa học, công nghệ vật liệu, công nghệ sinh học, kỹ thuật y sinh, khoa học vật liệu hoặc ngành liên quan.",
+        "Bậc thạc sĩ là lợi thế nếu muốn đi sâu nghiên cứu hoặc làm R&D chuyên sâu."
+      ],
+      "day": [
+        "Sáng kiểm tra kế hoạch thí nghiệm, thiết bị, hóa chất và mẫu.",
+        "Trong ngày thực hiện quy trình chế tạo hoặc đo kiểm vật liệu.",
+        "Cuối ngày ghi chép dữ liệu, lưu mẫu, vệ sinh khu vực thí nghiệm và báo cáo kết quả."
+      ],
+      "next": "Muốn lên kỹ sư cấp cao cần làm chủ thiết kế thí nghiệm, thiết bị phân tích, đọc bài báo khoa học và giải thích được dữ liệu."
+    },
+    {
+      "key": "chuyen-vien-nghien-cuu-nano",
+      "title": "Chuyên viên nghiên cứu nano",
+      "short": "Tập trung vào nghiên cứu cơ chế, thiết kế thí nghiệm, phân tích kết quả và công bố hoặc chuyển giao kết quả nghiên cứu.",
+      "subtitle": "Phù hợp người muốn đi sâu học thuật, viện nghiên cứu, trường đại học hoặc R&D công nghệ cao.",
+      "role": "Nghiên cứu vật liệu, cấu trúc, tính chất và ứng dụng nano trong y sinh, môi trường, năng lượng, cảm biến, điện tử hoặc vật liệu tiên tiến.",
+      "responsibilities": [
+        "Đề xuất giả thuyết nghiên cứu và thiết kế thí nghiệm phù hợp.",
+        "Đảm bảo dữ liệu nghiên cứu đáng tin cậy và có khả năng lặp lại.",
+        "Đóng góp vào bài báo khoa học, đề tài, bằng sáng chế hoặc hồ sơ chuyển giao công nghệ."
+      ],
+      "tasks": [
+        "Tìm và đọc tài liệu khoa học liên quan.",
+        "Thiết kế thí nghiệm và kiểm soát biến số.",
+        "Phân tích dữ liệu đo đạc, hình ảnh và phổ.",
+        "Viết báo cáo, bản thảo công bố hoặc thuyết minh đề tài."
+      ],
+      "skills": [
+        "Đọc tài liệu khoa học tiếng Anh",
+        "Thiết kế thí nghiệm",
+        "Phân tích dữ liệu",
+        "Viết học thuật"
+      ],
+      "degree": [
+        "Thạc sĩ hoặc tiến sĩ là lợi thế lớn, đặc biệt với vị trí nghiên cứu độc lập.",
+        "Nền tảng phù hợp gồm vật liệu nano, hóa học, vật lý, sinh học phân tử, kỹ thuật y sinh, môi trường hoặc năng lượng."
+      ],
+      "day": [
+        "Sáng đọc tài liệu, rà soát dữ liệu cũ và lên kế hoạch thí nghiệm.",
+        "Trong ngày thực hiện hoặc giám sát thí nghiệm, đo mẫu và phân tích kết quả.",
+        "Cuối ngày cập nhật dữ liệu, trao đổi với nhóm và viết báo cáo nghiên cứu."
+      ],
+      "next": "Có thể phát triển thành trưởng nhóm công nghệ nano, nhà khoa học R&D hoặc giảng viên/nghiên cứu viên chuyên sâu."
+    },
+    {
+      "key": "chuyen-vien-vat-lieu-nano",
+      "title": "Chuyên viên vật liệu nano",
+      "short": "Chuyên sâu về tổng hợp, đặc trưng hóa, tối ưu và ứng dụng vật liệu nano.",
+      "subtitle": "Quan trọng trong vật liệu mới, y sinh, môi trường, năng lượng, mỹ phẩm, sơn phủ, điện tử và bán dẫn.",
+      "role": "Phát triển hoặc tối ưu vật liệu nano để đáp ứng yêu cầu về kích thước, cấu trúc, bề mặt, độ bền, tính dẫn, tính kháng khuẩn, tính tương thích sinh học hoặc hiệu suất ứng dụng.",
+      "responsibilities": [
+        "Đảm bảo vật liệu đạt đặc tính kỹ thuật theo mục tiêu nghiên cứu hoặc sản phẩm.",
+        "Kiểm soát chất lượng mẫu qua các lần tổng hợp.",
+        "Phối hợp với nhóm ứng dụng, kiểm nghiệm, sản xuất thử hoặc khách hàng kỹ thuật."
+      ],
+      "tasks": [
+        "Tổng hợp hạt nano, màng mỏng, vật liệu composite hoặc vật liệu xốp nano.",
+        "Biến tính bề mặt vật liệu để phù hợp với ứng dụng.",
+        "Phân tích kích thước, hình thái, cấu trúc và tính chất vật liệu.",
+        "Tối ưu công thức hoặc quy trình để tăng độ ổn định và hiệu suất."
+      ],
+      "skills": [
+        "Khoa học vật liệu",
+        "Hóa lý bề mặt",
+        "Đặc trưng hóa vật liệu",
+        "Tối ưu quy trình"
+      ],
+      "degree": [
+        "Đại học hoặc sau đại học ngành khoa học vật liệu, công nghệ vật liệu, hóa học, vật lý kỹ thuật, kỹ thuật hóa học hoặc ngành liên quan.",
+        "Kinh nghiệm với thiết bị phân tích vật liệu là lợi thế lớn."
+      ],
+      "day": [
+        "Sáng chuẩn bị mẫu, kiểm tra công thức và điều kiện tổng hợp.",
+        "Trong ngày tổng hợp, xử lý, đo đạc và so sánh các mẫu vật liệu.",
+        "Cuối ngày phân tích dữ liệu, đánh giá mẫu đạt/chưa đạt và đề xuất lần thử tiếp theo."
+      ],
+      "next": "Có thể phát triển lên kỹ sư cấp cao, trưởng nhóm vật liệu nano, R&D manager hoặc chuyển ngang sang khoa học vật liệu."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Khoa học vật liệu",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế thí nghiệm",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu thí nghiệm",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "An toàn phòng thí nghiệm",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Đọc tài liệu khoa học tiếng Anh",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Thiết bị / phần mềm",
+      "items": [
+        {
+          "text": "Kính hiển vi điện tử quét SEM",
+          "url": ""
+        },
+        {
+          "text": "Kính hiển vi điện tử truyền qua TEM",
+          "url": ""
+        },
+        {
+          "text": "Nhiễu xạ tia X XRD",
+          "url": ""
+        },
+        {
+          "text": "Phổ hồng ngoại FTIR",
+          "url": ""
+        },
+        {
+          "text": "Phân tích kích thước hạt DLS",
+          "url": ""
+        },
+        {
+          "text": "Origin, Python hoặc R cho xử lý dữ liệu",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ / học thuật",
+      "items": [
+        {
+          "text": "Chứng chỉ an toàn hóa chất và phòng thí nghiệm",
+          "url": ""
+        },
+        {
+          "text": "Thạc sĩ khoa học vật liệu hoặc công nghệ nano",
+          "url": ""
+        },
+        {
+          "text": "Tiến sĩ vật liệu nano, y sinh nano hoặc lĩnh vực liên quan",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo quản lý dự án nghiên cứu",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "BIM không bắt buộc; ưu tiên dữ liệu thí nghiệm và mô phỏng vật liệu",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh khoa học",
+          "url": ""
+        },
+        {
+          "text": "Sở hữu trí tuệ và chuyển giao công nghệ",
+          "url": ""
+        },
+        {
+          "text": "Hiểu tiêu chuẩn sản phẩm trong y sinh, môi trường, mỹ phẩm hoặc vật liệu",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tìm kiếm và tóm tắt tài liệu khoa học",
+      "Cao",
+      "AI có thể hỗ trợ tìm tài liệu, tóm tắt bài báo, gợi ý hướng đọc và so sánh kết quả nghiên cứu, nhưng người nghiên cứu vẫn phải kiểm chứng nguồn và hiểu bản chất khoa học."
+    ],
+    [
+      "Phân tích dữ liệu thí nghiệm cơ bản",
+      "Trung bình – cao",
+      "AI và phần mềm thống kê có thể hỗ trợ xử lý dữ liệu, nhận dạng xu hướng và phát hiện bất thường, nhưng cần chuyên gia đánh giá sai số và ý nghĩa khoa học."
+    ],
+    [
+      "Thiết kế thí nghiệm và tối ưu công thức",
+      "Trung bình",
+      "AI có thể gợi ý tổ hợp điều kiện thí nghiệm hoặc mô hình dự báo, nhưng dữ liệu phòng thí nghiệm, thiết bị và điều kiện thực tế vẫn quyết định kết quả."
+    ],
+    [
+      "Vận hành phòng thí nghiệm và xử lý mẫu",
+      "Thấp",
+      "Phần lớn thao tác mẫu, kiểm soát an toàn, xử lý phát sinh và đánh giá chất lượng mẫu vẫn cần con người có chuyên môn."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để đọc tài liệu, lập bản đồ nghiên cứu và tổng hợp xu hướng công nghệ nhưng không phụ thuộc mù quáng.",
+      "Nâng cao năng lực thiết kế thí nghiệm, phân tích dữ liệu và kiểm chứng kết quả.",
+      "Biết dùng Python, R hoặc phần mềm xử lý dữ liệu khoa học để phân tích kết quả đo.",
+      "Hiểu ứng dụng thực tế của vật liệu nano trong y sinh, môi trường, năng lượng, điện tử, bán dẫn hoặc nông nghiệp.",
+      "Phát triển kỹ năng viết đề tài, công bố khoa học, bảo hộ sở hữu trí tuệ và chuyển giao công nghệ."
+    ]
+  },
+  "forecast": [
+    [
+      "Công nghệ nano tiếp tục là hướng công nghệ sâu",
+      "Nhu cầu không bùng nổ đại trà như công nghệ thông tin, nhưng có giá trị cao trong vật liệu mới, y sinh, dược phẩm, môi trường, năng lượng, cảm biến, điện tử và bán dẫn."
+    ],
+    [
+      "R&D liên ngành sẽ quan trọng hơn",
+      "Cơ hội tốt thường nằm ở giao điểm giữa công nghệ nano với công nghệ sinh học, khoa học vật liệu, kỹ thuật y sinh, môi trường, nông nghiệp công nghệ cao và bán dẫn."
+    ],
+    [
+      "Người chỉ biết làm thí nghiệm lặp lại sẽ khó tăng thu nhập",
+      "Thu nhập và cơ hội thăng tiến tốt hơn thuộc về người biết thiết kế thí nghiệm, phân tích dữ liệu, viết đề tài, quản lý R&D và chuyển kết quả nghiên cứu thành sản phẩm hoặc công nghệ."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Công nghệ sinh học",
+      "url": "/nghe-nghiep/cong-nghe-sinh-hoc",
+      "desc": "Phù hợp người muốn ứng dụng nano trong y sinh, dược phẩm, cảm biến sinh học, vật liệu sinh học, nông nghiệp và môi trường."
+    },
+    {
+      "title": "Khoa học vật liệu",
+      "url": "/nghe-nghiep/khoa-hoc-vat-lieu",
+      "desc": "Hướng chuyển gần nhất, phù hợp người mạnh về cấu trúc vật liệu, tổng hợp, đặc trưng hóa, vật liệu mới, vật liệu thông minh và vật liệu bán dẫn."
+    }
+  ],
+  "market": [
+    [
+      "Hà Nội",
+      "Cao",
+      "Tập trung nhiều trường đại học, viện nghiên cứu, phòng thí nghiệm, chương trình sau đại học và nhóm nghiên cứu về vật liệu, vật lý kỹ thuật, công nghệ nano, y sinh và môi trường."
+    ],
+    [
+      "TP.HCM mở rộng",
+      "Cao",
+      "Có hệ sinh thái đại học, khu công nghệ cao, viện nghiên cứu, doanh nghiệp R&D, công nghệ sinh học, vật liệu, dược – mỹ phẩm, môi trường và sản xuất công nghệ cao."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Trung bình – cao",
+      "Có tiềm năng ở nghiên cứu ứng dụng, công nghệ cao, môi trường, vật liệu và kết nối với các trung tâm đào tạo – đổi mới sáng tạo miền Trung."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Trung bình – cao",
+      "Gắn với công nghiệp điện tử, sản xuất công nghệ cao và chuỗi cung ứng; cơ hội phù hợp hơn cho người kết hợp nano với vật liệu điện tử, kiểm nghiệm, chất lượng hoặc R&D ứng dụng."
+    ],
+    [
+      "Cần Thơ",
+      "Trung bình",
+      "Phù hợp hướng nano ứng dụng trong nông nghiệp, môi trường, thực phẩm, vật liệu sinh học và công nghệ sinh học khu vực Đồng bằng sông Cửu Long."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ kết quả thí nghiệm không ổn định, thời gian nghiên cứu dài và yêu cầu dữ liệu chính xác.",
+        "Các dự án R&D thường có deadline đề tài, báo cáo, nghiệm thu, công bố hoặc chuyển giao.",
+        "Khi làm trong doanh nghiệp, áp lực tăng vì kết quả nghiên cứu cần gắn với sản phẩm, chi phí và khả năng sản xuất."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Môi trường viện, trường thường ổn định hơn nhưng thu nhập ban đầu có thể không cao.",
+        "Doanh nghiệp R&D hoặc dự án quốc tế có thể bận theo tiến độ sản phẩm, kiểm nghiệm và báo cáo.",
+        "Người học tiếp thạc sĩ, tiến sĩ hoặc làm nghiên cứu chuyên sâu cần chấp nhận giai đoạn đầu tư dài hạn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc với hóa chất, dung môi, hạt nano và thiết bị phân tích cần tuân thủ bảo hộ nghiêm ngặt.",
+        "Ngồi phân tích dữ liệu và đọc tài liệu nhiều có thể gây mỏi mắt, đau lưng và căng thẳng tinh thần.",
+        "Cần chú ý an toàn phòng thí nghiệm, thông gió, khẩu trang chuyên dụng, găng tay, kính bảo hộ và quy trình xử lý chất thải."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Công nghệ nano nghe rất hiện đại nhưng vị trí việc làm thuần nano ở Việt Nam chưa nhiều như các ngành phổ thông.",
+        "Nhiều cơ hội thực tế nằm dưới tên gọi khác như R&D vật liệu, kỹ sư phòng thí nghiệm, chuyên viên phân tích, kỹ sư hóa vật liệu, R&D mỹ phẩm, R&D dược, cảm biến hoặc môi trường.",
+        "Người có bằng cấp cao nhưng thiếu kỹ năng dữ liệu, tiếng Anh, thiết bị phân tích và tư duy ứng dụng vẫn khó cạnh tranh."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chọn nghề vì tên nghe hiện đại nhưng không hiểu đây là hướng học dài và cần nền tảng khoa học rất chắc.",
+    "Chỉ làm thí nghiệm theo hướng dẫn mà không hiểu cơ chế, biến số và sai số.",
+    "Không đọc tài liệu khoa học tiếng Anh thường xuyên.",
+    "Không học xử lý dữ liệu, thống kê và trình bày kết quả nghiên cứu.",
+    "Bỏ qua an toàn phòng thí nghiệm khi làm việc với hóa chất, hạt nano, dung môi hoặc thiết bị có rủi ro.",
+    "Không gắn nghiên cứu với ứng dụng thực tế, sản phẩm, tiêu chuẩn hoặc nhu cầu doanh nghiệp."
+  ],
+  "faq": [
+    [
+      "Nghề công nghệ nano có dễ xin việc không?",
+      "Không dễ theo kiểu đại trà. Đây là nghề chuyên sâu, cơ hội tốt thường nằm ở viện nghiên cứu, trường đại học, trung tâm R&D, doanh nghiệp vật liệu, công nghệ sinh học, dược – mỹ phẩm, môi trường, năng lượng, điện tử và bán dẫn. Người có kỹ năng liên ngành sẽ dễ tìm hướng hơn."
+    ],
+    [
+      "Học công nghệ nano có cần học lên thạc sĩ hoặc tiến sĩ không?",
+      "Nếu muốn làm nghiên cứu chuyên sâu, trưởng nhóm R&D hoặc giảng dạy – nghiên cứu lâu dài thì thạc sĩ, tiến sĩ là lợi thế lớn. Nếu làm kỹ sư phòng thí nghiệm hoặc R&D ứng dụng, bằng đại học vẫn có thể bắt đầu nhưng cần kỹ năng thực hành tốt."
+    ],
+    [
+      "Công nghệ nano khác gì khoa học vật liệu?",
+      "Khoa học vật liệu là nền rộng nghiên cứu cấu trúc, tính chất và ứng dụng vật liệu. Công nghệ nano tập trung vào vật liệu, cấu trúc hoặc hệ ở kích thước nano, nơi tính chất có thể khác đáng kể so với vật liệu thông thường."
+    ],
+    [
+      "AI có thay thế người làm công nghệ nano không?",
+      "AI sẽ hỗ trợ mạnh trong đọc tài liệu, phân tích dữ liệu, mô phỏng và gợi ý thí nghiệm. Tuy nhiên, thiết kế nghiên cứu, kiểm chứng kết quả, thao tác phòng thí nghiệm, đánh giá rủi ro và chuyển giao công nghệ vẫn cần chuyên gia."
+    ],
+    [
+      "Người học công nghệ sinh học có chuyển sang công nghệ nano được không?",
+      "Có, đặc biệt ở các hướng y sinh nano, vật liệu sinh học, cảm biến sinh học, dẫn truyền thuốc, xử lý môi trường và nông nghiệp công nghệ cao. Tuy nhiên cần bổ sung kiến thức vật liệu, hóa lý bề mặt và thiết bị phân tích."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Đại học Công nghệ – Đại học Quốc gia Hà Nội",
+      "strength": "Có nền tảng mạnh về vật lý kỹ thuật, công nghệ nano, vật liệu nano, thiết bị nano và nghiên cứu sau đại học.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Khoa học và Công nghệ Hà Nội",
+      "strength": "Phù hợp với hướng khoa học vật liệu tiên tiến, công nghệ nano, môi trường nghiên cứu quốc tế và chương trình sau đại học.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về kỹ thuật vật liệu, hóa học, vật lý kỹ thuật, điện tử, bán dẫn và các hướng công nghệ cao liên quan.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Khoa học Tự nhiên – Đại học Quốc gia TP.HCM",
+      "strength": "Có nền tảng tốt về vật liệu, hóa học, vật lý, công nghệ sinh học và nghiên cứu khoa học cơ bản – ứng dụng.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Bách khoa – Đại học Quốc gia TP.HCM",
+      "strength": "Phù hợp với hướng vật liệu, hóa học, kỹ thuật y sinh, môi trường, công nghệ cao và R&D công nghiệp.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Công nghệ nano là nghề chuyên sâu, không dành cho người muốn lộ trình nhanh nhưng rất phù hợp với người có nền tảng khoa học mạnh, kiên nhẫn nghiên cứu và muốn đi vào công nghệ cao. Cơ hội tốt nhất nằm ở hướng liên ngành: công nghệ nano kết hợp công nghệ sinh học, khoa học vật liệu, y sinh, môi trường, năng lượng, điện tử hoặc bán dẫn. Để phát triển dài hạn, người làm nghề cần vượt khỏi thao tác phòng thí nghiệm, nâng cấp lên thiết kế thí nghiệm, phân tích dữ liệu, quản lý R&D, sở hữu trí tuệ và thương mại hóa công nghệ."
+}

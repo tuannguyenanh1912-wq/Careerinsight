@@ -1,0 +1,687 @@
+{
+  "context": {
+    "field": "Tài chính – Kế toán – Ngân hàng",
+    "fieldUrl": "/linh-vuc/tai-chinh-ke-toan-ngan-hang",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Bảo hiểm",
+  "lead": "Nghề bảo hiểm phù hợp với người có khả năng tư vấn, giao tiếp, xây dựng niềm tin và theo đuổi khách hàng dài hạn. Đây là nhóm nghề thuộc tài chính dịch vụ, liên quan trực tiếp đến quản trị rủi ro cho cá nhân, gia đình và doanh nghiệp. Sau giai đoạn thị trường được siết chặt về minh bạch và chất lượng tư vấn, người làm bảo hiểm muốn đi xa cần vượt khỏi cách bán hàng ngắn hạn, phát triển năng lực phân tích nhu cầu, tư vấn đúng quyền lợi, chăm sóc sau bán, xử lý bồi thường, tuân thủ pháp luật và quản lý đội ngũ kinh doanh.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích tư vấn",
+        "ci-good"
+      ],
+      [
+        "Giỏi xây dựng niềm tin",
+        "ci-good"
+      ],
+      [
+        "Kiên trì theo đuổi khách hàng",
+        "ci-good"
+      ],
+      [
+        "Áp lực doanh số cao",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại giao tiếp",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Logic tài chính",
+        "Trung bình – cao"
+      ],
+      [
+        "Khả năng chịu từ chối",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Tư vấn dựa trên nhu cầu và khả năng tài chính thực tế của khách hàng, không bán bằng cảm tính hoặc phóng đại quyền lợi.",
+      "Hiểu rõ sản phẩm, điều khoản loại trừ, quy trình bồi thường và nghĩa vụ công bố thông tin.",
+      "Kiên trì xây dựng mạng lưới khách hàng, chăm sóc sau bán và tạo niềm tin dài hạn.",
+      "Tuân thủ quy định pháp luật, đạo đức nghề nghiệp và quy trình nội bộ của doanh nghiệp bảo hiểm."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Bảo hiểm"
+    ],
+    [
+      "Tên quốc tế",
+      "Insurance"
+    ],
+    [
+      "Lĩnh vực",
+      "Tài chính – kế toán – ngân hàng"
+    ],
+    [
+      "Nhóm tính chất",
+      "Tư vấn tài chính, quản trị rủi ro, bán hàng dịch vụ"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, chi nhánh, kênh ngân hàng, gặp khách hàng, làm việc linh hoạt"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Khách hàng cá nhân, doanh nghiệp, ngân hàng, môi giới bảo hiểm, bệnh viện, gara, giám định, phòng bồi thường, phòng pháp chế, đối tác bán hàng"
+    ]
+  ],
+  "path": [
+    {
+      "key": "insurance-specialist",
+      "title": "Chuyên viên bảo hiểm",
+      "income": "8–18 triệu/tháng, có thể cao hơn nếu có hoa hồng",
+      "desc": "Cấp khởi đầu trong nghề bảo hiểm, thường phụ trách tư vấn sản phẩm, chăm sóc khách hàng, hỗ trợ hồ sơ hợp đồng hoặc xử lý yêu cầu cơ bản.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần hiểu sản phẩm, quy trình tư vấn, quyền lợi – loại trừ, hồ sơ yêu cầu bảo hiểm và cách giải thích minh bạch cho khách hàng.",
+      "tasks": [
+        "Tìm kiếm và tiếp cận khách hàng tiềm năng",
+        "Tư vấn sản phẩm bảo hiểm phù hợp nhu cầu",
+        "Hỗ trợ khách hàng hoàn thiện hồ sơ tham gia bảo hiểm",
+        "Chăm sóc khách hàng sau khi phát hành hợp đồng"
+      ],
+      "skills": [
+        "Giao tiếp",
+        "Hiểu sản phẩm bảo hiểm",
+        "Tư vấn nhu cầu",
+        "Quản lý khách hàng"
+      ],
+      "next": [
+        "Nắm rõ sản phẩm, quyền lợi, phí, điều khoản loại trừ và quy trình bồi thường",
+        "Biết phân tích nhu cầu tài chính cơ bản của khách hàng",
+        "Rèn kỹ năng xây dựng niềm tin và xử lý từ chối",
+        "Tuân thủ đúng quy trình tư vấn và lưu trữ hồ sơ"
+      ],
+      "fdi": {
+        "salary": "12–25 triệu/tháng, chưa tính thưởng hoặc hoa hồng",
+        "english": "Tiếng Anh là lợi thế khi làm tại doanh nghiệp bảo hiểm nước ngoài hoặc phục vụ khách hàng doanh nghiệp.",
+        "skills": "Tư vấn tài chính cá nhân, quản lý khách hàng, sử dụng hệ thống quản lý hợp đồng và công cụ bán hàng số.",
+        "discipline": "Yêu cầu cao về tuân thủ, minh bạch tư vấn, bảo mật thông tin và báo cáo hoạt động."
+      }
+    },
+    {
+      "key": "senior-insurance-specialist",
+      "title": "Chuyên viên bảo hiểm cấp cao",
+      "income": "15–35 triệu/tháng, có thể cao hơn theo hiệu quả kinh doanh",
+      "desc": "Vị trí có kinh nghiệm, xử lý khách hàng phức tạp hơn, doanh số cao hơn và có thể hướng dẫn người mới.",
+      "insight": "Ở giai đoạn này, người làm bảo hiểm cần chuyển từ bán sản phẩm sang tư vấn giải pháp. Thu nhập phụ thuộc nhiều vào chất lượng tệp khách hàng, tỷ lệ duy trì hợp đồng và uy tín cá nhân.",
+      "tasks": [
+        "Tư vấn các gói bảo hiểm có giá trị cao hơn",
+        "Chăm sóc và khai thác lại tệp khách hàng hiện hữu",
+        "Hỗ trợ xử lý hồ sơ yêu cầu bồi thường hoặc quyền lợi",
+        "Đào tạo hoặc kèm cặp chuyên viên mới"
+      ],
+      "skills": [
+        "Tư vấn chuyên sâu",
+        "Chăm sóc khách hàng",
+        "Xử lý phản đối",
+        "Phân tích nhu cầu tài chính"
+      ],
+      "next": [
+        "Xây dựng tệp khách hàng ổn định và tỷ lệ duy trì hợp đồng tốt",
+        "Nắm chắc quy trình bồi thường và xử lý khiếu nại cơ bản",
+        "Biết tổ chức hội thảo, giới thiệu khách hàng và mở rộng mạng lưới",
+        "Rèn kỹ năng kèm cặp và quản lý nhóm nhỏ"
+      ],
+      "fdi": {
+        "salary": "25–50 triệu/tháng, có thể cao hơn theo thưởng kinh doanh",
+        "english": "Tiếng Anh giúp làm việc với hệ thống, tài liệu sản phẩm và khách hàng nước ngoài.",
+        "skills": "Tư vấn giải pháp, phân tích rủi ro cá nhân hoặc doanh nghiệp, quản lý danh mục khách hàng.",
+        "discipline": "Bị đánh giá chặt về chất lượng tư vấn, tỷ lệ duy trì hợp đồng, khiếu nại và tuân thủ."
+      }
+    },
+    {
+      "key": "insurance-team-leader",
+      "title": "Trưởng nhóm bảo hiểm",
+      "income": "25–60 triệu/tháng, phụ thuộc quy mô nhóm và kết quả kinh doanh",
+      "desc": "Quản lý nhóm chuyên viên bảo hiểm, chịu trách nhiệm tuyển dụng, huấn luyện, phân bổ chỉ tiêu, theo dõi doanh số và chất lượng tư vấn.",
+      "insight": "Đây là bước chuyển từ cá nhân bán tốt sang người biết tạo ra đội nhóm bán tốt. Trưởng nhóm giỏi cần giữ được đạo đức tư vấn và chất lượng đội ngũ, không chỉ chạy doanh số ngắn hạn.",
+      "tasks": [
+        "Tuyển dụng và huấn luyện chuyên viên bảo hiểm",
+        "Theo dõi chỉ tiêu doanh số và tỷ lệ duy trì hợp đồng",
+        "Hỗ trợ nhóm xử lý ca tư vấn khó hoặc khiếu nại",
+        "Tổ chức hoạt động bán hàng, hội thảo và chăm sóc khách hàng"
+      ],
+      "skills": [
+        "Quản lý đội nhóm",
+        "Huấn luyện bán hàng",
+        "Theo dõi chỉ tiêu",
+        "Kiểm soát chất lượng tư vấn"
+      ],
+      "next": [
+        "Xây dựng quy trình đào tạo và kèm cặp nhân sự mới",
+        "Biết phân tích dữ liệu bán hàng, tỷ lệ chuyển đổi và tỷ lệ duy trì",
+        "Kiểm soát rủi ro tư vấn sai, khiếu nại và hủy hợp đồng",
+        "Rèn năng lực lập kế hoạch kinh doanh theo tháng, quý và năm"
+      ],
+      "fdi": {
+        "salary": "45–90 triệu/tháng tùy quy mô nhóm và kết quả kinh doanh",
+        "english": "Tiếng Anh là lợi thế khi làm việc với doanh nghiệp bảo hiểm nước ngoài, tài liệu đào tạo và báo cáo khu vực.",
+        "skills": "Quản lý kênh bán hàng, huấn luyện đội ngũ, phân tích dữ liệu khách hàng, tuân thủ và quản trị rủi ro tư vấn.",
+        "discipline": "Áp lực cao về doanh số, chất lượng tư vấn, tuyển dụng, duy trì đội ngũ và kiểm soát khiếu nại."
+      }
+    },
+    {
+      "key": "insurance-manager",
+      "title": "Trưởng phòng bảo hiểm",
+      "income": "40–100 triệu/tháng, tùy kênh bán hàng và quy mô phòng",
+      "desc": "Quản lý phòng kinh doanh hoặc phòng nghiệp vụ bảo hiểm, chịu trách nhiệm về doanh thu, chất lượng dịch vụ, nhân sự, quy trình và kết quả vận hành.",
+      "insight": "Trưởng phòng bảo hiểm cần cân bằng giữa tăng trưởng kinh doanh, tuân thủ pháp luật, chất lượng tư vấn và trải nghiệm khách hàng. Đây là vai trò đòi hỏi năng lực quản lý hệ thống.",
+      "tasks": [
+        "Xây dựng kế hoạch kinh doanh và chỉ tiêu cho phòng",
+        "Quản lý đội ngũ trưởng nhóm và chuyên viên",
+        "Theo dõi doanh thu, tỷ lệ duy trì, bồi thường, khiếu nại và chất lượng dịch vụ",
+        "Phối hợp với các bộ phận sản phẩm, bồi thường, pháp chế và đối tác kênh bán"
+      ],
+      "skills": [
+        "Quản lý kinh doanh",
+        "Quản trị vận hành",
+        "Tuân thủ bảo hiểm",
+        "Lãnh đạo phòng ban"
+      ],
+      "next": [
+        "Nắm vững chiến lược kênh bán bảo hiểm",
+        "Biết quản trị rủi ro danh mục khách hàng và chất lượng tư vấn",
+        "Có khả năng làm việc với ngân hàng, đối tác doanh nghiệp và ban điều hành",
+        "Phát triển tư duy điều hành kinh doanh cấp vùng hoặc cấp công ty"
+      ],
+      "fdi": {
+        "salary": "80–160 triệu/tháng tùy doanh nghiệp và kênh phân phối",
+        "english": "Cần tiếng Anh làm việc tốt nếu báo cáo cho quản lý nước ngoài hoặc tham gia dự án khu vực.",
+        "skills": "Quản lý kênh phân phối, quản trị hiệu suất, tuân thủ, quản lý rủi ro, xây dựng đội ngũ.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm về kết quả kinh doanh, khiếu nại, tuân thủ và uy tín thương hiệu."
+      }
+    },
+    {
+      "key": "insurance-sales-director",
+      "title": "Giám đốc kinh doanh bảo hiểm",
+      "income": "80–250+ triệu/tháng tùy quy mô doanh nghiệp, vùng và kết quả kinh doanh",
+      "desc": "Cấp quản lý cao, chịu trách nhiệm chiến lược kinh doanh bảo hiểm, phát triển kênh bán, doanh thu, đội ngũ, đối tác và chất lượng tăng trưởng.",
+      "insight": "Ở cấp giám đốc kinh doanh, năng lực bán hàng cá nhân chỉ là nền tảng. Điều quan trọng hơn là chiến lược kênh phân phối, quản trị đội ngũ lớn, kiểm soát tuân thủ, xây dựng thương hiệu và tăng trưởng bền vững.",
+      "tasks": [
+        "Xây dựng chiến lược kinh doanh bảo hiểm theo vùng hoặc toàn công ty",
+        "Phát triển kênh đại lý, kênh ngân hàng, kênh doanh nghiệp hoặc kênh số",
+        "Quản lý doanh thu, chi phí bán hàng, hiệu suất và chất lượng tư vấn",
+        "Làm việc với ban điều hành, đối tác chiến lược và các bộ phận quản trị rủi ro"
+      ],
+      "skills": [
+        "Chiến lược kinh doanh",
+        "Quản lý kênh phân phối",
+        "Lãnh đạo cấp cao",
+        "Quản trị tăng trưởng bền vững"
+      ],
+      "next": [
+        "Mở rộng sang điều hành kinh doanh tài chính",
+        "Phát triển thành giám đốc vùng hoặc giám đốc khối phân phối",
+        "Tham gia quản trị chiến lược sản phẩm và trải nghiệm khách hàng",
+        "Chuyển sang tư vấn chiến lược bảo hiểm, ngân hàng hoặc tài chính cá nhân cao cấp"
+      ],
+      "fdi": {
+        "salary": "150–400+ triệu/tháng tùy quy mô và hiệu quả kinh doanh",
+        "english": "Cần tiếng Anh chuyên nghiệp khi làm việc với tập đoàn, báo cáo khu vực, đối tác quốc tế hoặc dự án chuyển đổi số.",
+        "skills": "Chiến lược phân phối, quản trị đội ngũ lớn, quản trị rủi ro, dữ liệu khách hàng, xây dựng văn hóa tuân thủ.",
+        "discipline": "Áp lực rất cao về tăng trưởng, thị phần, chất lượng tư vấn, tỷ lệ duy trì, khiếu nại và trách nhiệm thương hiệu."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-bao-hiem",
+      "title": "Chuyên viên bảo hiểm",
+      "short": "Tư vấn sản phẩm, hỗ trợ hồ sơ hợp đồng và chăm sóc khách hàng bảo hiểm.",
+      "subtitle": "Vị trí nền tảng trong doanh nghiệp bảo hiểm, môi giới bảo hiểm hoặc kênh phân phối.",
+      "role": "Giúp khách hàng hiểu nhu cầu bảo vệ, lựa chọn sản phẩm phù hợp và hoàn thiện hồ sơ tham gia bảo hiểm.",
+      "responsibilities": [
+        "Đảm bảo khách hàng được tư vấn đúng nhu cầu và khả năng tài chính.",
+        "Giải thích rõ quyền lợi, nghĩa vụ, thời hạn đóng phí và điều khoản loại trừ.",
+        "Theo dõi hợp đồng, nhắc phí, chăm sóc và hỗ trợ khách hàng sau bán."
+      ],
+      "tasks": [
+        "Tìm kiếm khách hàng tiềm năng.",
+        "Tư vấn sản phẩm bảo hiểm nhân thọ, sức khỏe, tài sản hoặc phi nhân thọ tùy doanh nghiệp.",
+        "Hỗ trợ hoàn thiện hồ sơ yêu cầu bảo hiểm.",
+        "Cập nhật thông tin khách hàng và chăm sóc định kỳ."
+      ],
+      "skills": [
+        "Giao tiếp",
+        "Tư vấn nhu cầu",
+        "Quản lý khách hàng",
+        "Hiểu sản phẩm bảo hiểm"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học tài chính, ngân hàng, bảo hiểm, quản trị kinh doanh, kinh tế, marketing là lợi thế.",
+        "Có thể trái ngành nếu có kỹ năng bán hàng, giao tiếp tốt và hoàn thành đào tạo/chứng chỉ theo quy định của doanh nghiệp."
+      ],
+      "day": [
+        "Sáng rà soát danh sách khách hàng, lịch hẹn và hợp đồng cần chăm sóc.",
+        "Trong ngày gọi điện, gặp khách hàng, tư vấn nhu cầu và xử lý hồ sơ.",
+        "Cuối ngày cập nhật hệ thống, theo dõi việc tồn và chuẩn bị kế hoạch tiếp cận mới."
+      ],
+      "next": "Muốn phát triển cần xây dựng tệp khách hàng ổn định, hiểu sâu sản phẩm, quy trình bồi thường và nâng cao kỹ năng tư vấn tài chính."
+    },
+    {
+      "key": "chuyen-vien-tu-van-bao-hiem",
+      "title": "Chuyên viên tư vấn bảo hiểm",
+      "short": "Phân tích nhu cầu, tư vấn giải pháp bảo vệ tài chính và đồng hành với khách hàng dài hạn.",
+      "subtitle": "Vai trò gần với bán hàng tư vấn, đòi hỏi uy tín cá nhân và khả năng xây dựng niềm tin.",
+      "role": "Tư vấn giải pháp bảo hiểm phù hợp cho cá nhân, gia đình hoặc doanh nghiệp dựa trên rủi ro, ngân sách và mục tiêu tài chính.",
+      "responsibilities": [
+        "Phân tích nhu cầu bảo vệ, sức khỏe, tài sản, thu nhập hoặc trách nhiệm của khách hàng.",
+        "Tư vấn minh bạch quyền lợi, phí, điều kiện, loại trừ và rủi ro khi hủy hợp đồng.",
+        "Duy trì quan hệ dài hạn, hỗ trợ khách hàng khi có sự kiện bảo hiểm."
+      ],
+      "tasks": [
+        "Khảo sát nhu cầu và tình hình tài chính của khách hàng.",
+        "Thiết kế phương án bảo hiểm phù hợp.",
+        "Trình bày quyền lợi và giải đáp thắc mắc.",
+        "Theo dõi hợp đồng, nhắc phí và chăm sóc sau bán."
+      ],
+      "skills": [
+        "Tư vấn tài chính cá nhân",
+        "Thuyết trình",
+        "Xử lý phản đối",
+        "Đạo đức nghề nghiệp"
+      ],
+      "degree": [
+        "Không bắt buộc một chuyên ngành duy nhất, nhưng tài chính, ngân hàng, bảo hiểm, kinh tế, quản trị kinh doanh hoặc marketing là lợi thế.",
+        "Cần hoàn thành đào tạo sản phẩm, quy trình và chứng nhận phù hợp theo quy định của doanh nghiệp và pháp luật."
+      ],
+      "day": [
+        "Sáng chuẩn bị hồ sơ khách hàng, kịch bản tư vấn và tài liệu sản phẩm.",
+        "Trong ngày gặp khách hàng, phân tích nhu cầu, trình bày giải pháp và xử lý phản đối.",
+        "Tối hoặc cuối ngày chăm sóc khách hàng cũ, xin giới thiệu và cập nhật dữ liệu bán hàng."
+      ],
+      "next": "Có thể phát triển lên chuyên viên cấp cao, trưởng nhóm bảo hiểm hoặc tư vấn tài chính cá nhân chuyên sâu."
+    },
+    {
+      "key": "chuyen-vien-boi-thuong",
+      "title": "Chuyên viên bồi thường",
+      "short": "Tiếp nhận, kiểm tra và xử lý hồ sơ yêu cầu bồi thường hoặc chi trả quyền lợi bảo hiểm.",
+      "subtitle": "Phù hợp người cẩn thận, thích hồ sơ, quy trình, kiểm tra chứng từ và xử lý quyền lợi khách hàng.",
+      "role": "Đánh giá hồ sơ yêu cầu bồi thường, kiểm tra điều kiện hợp đồng và phối hợp các bên để chi trả đúng quy định.",
+      "responsibilities": [
+        "Đảm bảo hồ sơ bồi thường được xử lý đúng quy trình, đúng điều khoản và đúng thời hạn.",
+        "Phát hiện rủi ro gian lận, thiếu chứng từ hoặc thông tin chưa nhất quán.",
+        "Giải thích kết quả xử lý quyền lợi rõ ràng cho khách hàng và kênh bán."
+      ],
+      "tasks": [
+        "Tiếp nhận hồ sơ yêu cầu bồi thường.",
+        "Kiểm tra hợp đồng, quyền lợi, loại trừ và chứng từ liên quan.",
+        "Phối hợp với bệnh viện, gara, giám định, pháp chế hoặc bộ phận nghiệp vụ.",
+        "Đề xuất chi trả, từ chối hoặc yêu cầu bổ sung hồ sơ."
+      ],
+      "skills": [
+        "Kiểm tra hồ sơ",
+        "Hiểu điều khoản bảo hiểm",
+        "Giao tiếp xử lý tình huống",
+        "Tư duy rủi ro"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng bảo hiểm, tài chính, luật, y tế, kỹ thuật ô tô, hàng hải hoặc ngành liên quan tùy loại hình bảo hiểm.",
+        "Ưu tiên người cẩn thận, chịu được áp lực khiếu nại và có khả năng giải thích chính sách rõ ràng."
+      ],
+      "day": [
+        "Sáng phân loại hồ sơ mới, hồ sơ cần bổ sung và hồ sơ đến hạn xử lý.",
+        "Trong ngày kiểm tra chứng từ, trao đổi với khách hàng, đối tác giám định hoặc bộ phận liên quan.",
+        "Cuối ngày cập nhật trạng thái hồ sơ, đề xuất kết quả và ghi nhận rủi ro cần theo dõi."
+      ],
+      "next": "Có thể phát triển lên chuyên viên bồi thường cấp cao, quản lý bồi thường, kiểm soát rủi ro hoặc nghiệp vụ bảo hiểm."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tư vấn khách hàng",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu sản phẩm và điều khoản bảo hiểm",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Chăm sóc và duy trì khách hàng",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Tuân thủ và đạo đức nghề nghiệp",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Xử lý hồ sơ và bồi thường",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Hệ thống quản lý khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống quản lý hợp đồng bảo hiểm",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng tư vấn bảo hiểm của doanh nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Công cụ họp trực tuyến",
+          "url": ""
+        },
+        {
+          "text": "Chữ ký điện tử và hồ sơ điện tử",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ đại lý bảo hiểm",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ môi giới bảo hiểm",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ bảo hiểm nhân thọ hoặc phi nhân thọ theo chương trình đào tạo của doanh nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ tư vấn tài chính cá nhân",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Kiến thức tài chính cá nhân",
+          "url": ""
+        },
+        {
+          "text": "Hiểu biết pháp luật kinh doanh bảo hiểm",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh chuyên ngành bảo hiểm",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng phân tích dữ liệu khách hàng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tìm kiếm và phân loại khách hàng tiềm năng",
+      "Cao",
+      "AI có thể hỗ trợ lọc tệp khách hàng, chấm điểm nhu cầu, nhắc lịch chăm sóc và cá nhân hóa nội dung tiếp cận."
+    ],
+    [
+      "Soạn nội dung tư vấn và chăm sóc khách hàng",
+      "Trung bình – cao",
+      "AI hỗ trợ viết kịch bản gọi điện, email, tin nhắn và tài liệu giải thích sản phẩm, nhưng nội dung phải được kiểm soát để không sai điều khoản."
+    ],
+    [
+      "Tư vấn nhu cầu và xây dựng niềm tin",
+      "Trung bình",
+      "AI có thể hỗ trợ phân tích nhu cầu, nhưng niềm tin, đạo đức tư vấn và trách nhiệm giải thích vẫn phụ thuộc vào con người."
+    ],
+    [
+      "Xử lý bồi thường phức tạp",
+      "Thấp – trung bình",
+      "Hệ thống tự động có thể kiểm tra hồ sơ đơn giản, nhưng các ca có tranh chấp, nghi ngờ gian lận hoặc yếu tố nhân văn vẫn cần chuyên viên có kinh nghiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng công cụ số để quản lý khách hàng, nhắc lịch chăm sóc, theo dõi hợp đồng và phân tích tỷ lệ duy trì.",
+      "Nâng cấp từ bán sản phẩm sang tư vấn giải pháp bảo vệ tài chính phù hợp từng giai đoạn cuộc sống.",
+      "Hiểu rõ pháp luật, điều khoản, loại trừ, quy trình bồi thường để kiểm soát rủi ro tư vấn sai.",
+      "Rèn năng lực xây dựng thương hiệu cá nhân minh bạch, uy tín và có trách nhiệm.",
+      "Học dữ liệu khách hàng, kênh bán số và kỹ năng tư vấn từ xa để thích nghi với hành vi khách hàng mới."
+    ]
+  },
+  "forecast": [
+    [
+      "Thị trường phục hồi nhưng chọn lọc hơn",
+      "Sau giai đoạn niềm tin bị thử thách, thị trường bảo hiểm có xu hướng tăng trưởng thận trọng hơn, chú trọng minh bạch tư vấn, chất lượng hợp đồng và tỷ lệ duy trì."
+    ],
+    [
+      "Kênh ngân hàng và kênh số tiếp tục quan trọng",
+      "Bán bảo hiểm qua ngân hàng, nền tảng số và hệ sinh thái tài chính sẽ tiếp tục là hướng phát triển, nhưng yêu cầu tuân thủ và bảo vệ khách hàng cao hơn."
+    ],
+    [
+      "Nhân sự tư vấn kém chất lượng sẽ bị đào thải",
+      "Người chỉ chạy doanh số, tư vấn thiếu minh bạch hoặc không chăm sóc sau bán sẽ khó tồn tại lâu dài trong môi trường bị quản lý chặt hơn."
+    ],
+    [
+      "Bảo hiểm phi nhân thọ và sức khỏe có nhiều cơ hội",
+      "Nhu cầu bảo hiểm sức khỏe, xe, tài sản, trách nhiệm, hàng hóa và doanh nghiệp tăng cùng đô thị hóa, sản xuất, logistics và nhận thức rủi ro."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Ngân hàng thương mại",
+      "url": "/nghe-nghiep/ngan-hang-thuong-mai",
+      "desc": "Phù hợp người có kinh nghiệm tư vấn tài chính, chăm sóc khách hàng, bán chéo sản phẩm và làm việc với chỉ tiêu kinh doanh."
+    },
+    {
+      "title": "Bán hàng doanh nghiệp (B2B Sales)",
+      "url": "/nghe-nghiep/ban-hang-doanh-nghiep-b2b",
+      "desc": "Phù hợp người mạnh về bán hàng, xây dựng quan hệ, đàm phán và phát triển khách hàng doanh nghiệp."
+    }
+  ],
+  "market": [
+    [
+      "Thành phố Hồ Chí Minh mới",
+      "Rất cao",
+      "Trung tâm tài chính, thương mại, dịch vụ, ngân hàng và bảo hiểm lớn; nhu cầu cao ở bảo hiểm nhân thọ, sức khỏe, xe, tài sản, doanh nghiệp và kênh ngân hàng."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung trụ sở doanh nghiệp bảo hiểm, ngân hàng, môi giới, khách hàng doanh nghiệp và nhóm khách hàng thu nhập trung bình – cao."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Thị trường dịch vụ, du lịch, thương mại và đô thị phát triển; có nhu cầu ở bảo hiểm sức khỏe, tài sản, xe, doanh nghiệp và khách hàng cá nhân."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Mạnh về cảng biển, logistics, sản xuất và thương mại; có cơ hội ở bảo hiểm hàng hóa, tài sản, trách nhiệm, xe và doanh nghiệp."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Tập trung khu công nghiệp, logistics, lao động đô thị và doanh nghiệp sản xuất; nhu cầu bảo hiểm sức khỏe, tai nạn, tài sản, xe và doanh nghiệp khá lớn."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Khu vực công nghiệp, điện tử, chuỗi cung ứng và lao động có thu nhập ổn định; phù hợp bảo hiểm cá nhân, sức khỏe và nhóm doanh nghiệp."
+    ],
+    [
+      "Cần Thơ",
+      "Trung bình – cao",
+      "Trung tâm vùng Đồng bằng sông Cửu Long, có nhu cầu ở bảo hiểm cá nhân, xe, tài sản, nông nghiệp, thương mại và doanh nghiệp vừa."
+    ],
+    [
+      "Lâm Đồng mới",
+      "Trung bình – cao",
+      "Thị trường mở rộng nhờ du lịch, nông nghiệp công nghệ cao, bất động sản nghỉ dưỡng và thương mại dịch vụ."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực lớn nhất đến từ chỉ tiêu doanh số, duy trì hợp đồng, tìm khách hàng mới và xử lý từ chối.",
+        "Người làm tư vấn bảo hiểm phải chịu trách nhiệm cao về thông tin đã tư vấn, đặc biệt với quyền lợi, loại trừ và thời hạn đóng phí.",
+        "Chuyên viên bồi thường chịu áp lực từ thời hạn xử lý hồ sơ, cảm xúc khách hàng và rủi ro tranh chấp."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Công việc có thể linh hoạt về thời gian nhưng thường phải gặp khách hàng ngoài giờ hành chính.",
+        "Người làm kinh doanh bảo hiểm có thể chủ động lịch làm việc hơn khi đã có tệp khách hàng ổn định.",
+        "Ở cấp quản lý, thời gian dành cho tuyển dụng, đào tạo, họp và xử lý vấn đề đội nhóm tăng đáng kể."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Áp lực doanh số và thu nhập biến động có thể gây căng thẳng tinh thần.",
+        "Lịch gặp khách hàng không ổn định dễ ảnh hưởng giấc ngủ, ăn uống và thời gian nghỉ ngơi.",
+        "Người làm bồi thường hoặc chăm sóc khách hàng thường xuyên xử lý cảm xúc tiêu cực, cần kỹ năng giữ cân bằng tâm lý."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Bán được hợp đồng đầu tiên chưa phải thành công; duy trì hợp đồng và giữ niềm tin khách hàng mới là giá trị dài hạn.",
+        "Thu nhập có thể rất cao nhưng không đều, đặc biệt với người phụ thuộc nhiều vào hoa hồng.",
+        "Một tư vấn sai hoặc phóng đại quyền lợi có thể làm mất uy tín cá nhân và ảnh hưởng lâu dài đến sự nghiệp."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Tư vấn quá tập trung vào doanh số mà không phân tích đúng nhu cầu và khả năng tài chính của khách hàng.",
+    "Không giải thích rõ điều khoản loại trừ, thời gian chờ, nghĩa vụ đóng phí và rủi ro khi hủy hợp đồng.",
+    "Không chăm sóc sau bán, chỉ liên hệ khách hàng khi cần đóng phí hoặc bán thêm sản phẩm.",
+    "Không cập nhật quy định pháp luật, quy trình nội bộ và yêu cầu tuân thủ mới.",
+    "Dựa quá nhiều vào quan hệ cá nhân ban đầu mà không xây dựng thương hiệu tư vấn chuyên nghiệp và nguồn khách hàng bền vững."
+  ],
+  "faq": [
+    [
+      "Nghề bảo hiểm có dễ xin việc không?",
+      "Có. Nhu cầu tuyển dụng trong bảo hiểm khá thường xuyên, đặc biệt ở mảng tư vấn, kinh doanh, chăm sóc khách hàng và bồi thường. Tuy nhiên, để trụ lâu cần kỹ năng tư vấn, kỷ luật bán hàng, đạo đức nghề nghiệp và khả năng chịu áp lực doanh số."
+    ],
+    [
+      "Làm bảo hiểm có thu nhập cao không?",
+      "Có thể cao, nhất là ở mảng kinh doanh và quản lý đội nhóm. Tuy nhiên thu nhập thường biến động theo doanh số, hoa hồng, tỷ lệ duy trì hợp đồng và chính sách thưởng của từng doanh nghiệp."
+    ],
+    [
+      "Bảo hiểm nhân thọ và phi nhân thọ khác nhau thế nào?",
+      "Bảo hiểm nhân thọ thường liên quan đến bảo vệ tài chính dài hạn cho con người như tử vong, bệnh hiểm nghèo, sức khỏe hoặc tích lũy. Bảo hiểm phi nhân thọ thường liên quan đến tài sản, xe, hàng hóa, trách nhiệm, tai nạn, sức khỏe ngắn hạn và rủi ro doanh nghiệp."
+    ],
+    [
+      "Người trái ngành có làm bảo hiểm được không?",
+      "Có. Nhiều người trái ngành có thể bắt đầu nếu có giao tiếp tốt, tư duy dịch vụ, khả năng học sản phẩm và tuân thủ đào tạo bắt buộc. Nền tảng tài chính, ngân hàng, bán hàng, chăm sóc khách hàng hoặc luật là lợi thế."
+    ],
+    [
+      "AI có thay thế chuyên viên bảo hiểm không?",
+      "AI sẽ hỗ trợ mạnh trong tìm khách hàng, chăm sóc tự động, phân tích dữ liệu, soạn nội dung và xử lý hồ sơ đơn giản. Tuy nhiên, tư vấn niềm tin, giải thích điều khoản, xử lý cảm xúc khách hàng và quản lý quan hệ dài hạn vẫn cần con người."
+    ],
+    [
+      "Chuyên viên bồi thường có phải bán hàng không?",
+      "Thường không phải vai trò bán hàng trực tiếp. Công việc tập trung vào tiếp nhận, kiểm tra và xử lý hồ sơ quyền lợi bảo hiểm, nhưng vẫn cần giao tiếp tốt vì thường làm việc với khách hàng trong tình huống nhạy cảm."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về bảo hiểm, tài chính, ngân hàng, kinh tế và quản trị kinh doanh.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Tài chính",
+      "strength": "Phù hợp người muốn theo bảo hiểm, tài chính, kế toán, thuế và quản lý tài chính.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về tài chính, ngân hàng, kinh doanh, dữ liệu và thị trường dịch vụ tại phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Ngoại thương",
+      "strength": "Có lợi thế về kinh doanh quốc tế, tài chính, thương mại, tiếng Anh và tư duy thị trường.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Ngân hàng",
+      "strength": "Phù hợp người muốn theo kênh ngân hàng, tài chính cá nhân, bảo hiểm liên kết ngân hàng và dịch vụ tài chính.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Bảo hiểm là nghề có cơ hội thu nhập cao và lộ trình phát triển rõ, nhưng không phù hợp với tư duy bán hàng ngắn hạn. Người đi xa trong nghề cần xây dựng niềm tin, tư vấn minh bạch, hiểu sản phẩm – pháp luật – bồi thường, biết quản lý khách hàng và phát triển đội ngũ. Trong bối cảnh thị trường ngày càng coi trọng chất lượng tư vấn và tuân thủ, lợi thế sẽ thuộc về những người chuyên nghiệp, có đạo đức, biết dùng công nghệ và tạo giá trị dài hạn cho khách hàng."
+}

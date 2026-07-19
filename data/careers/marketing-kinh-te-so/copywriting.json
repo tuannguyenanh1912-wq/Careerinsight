@@ -1,0 +1,664 @@
+{
+  "context": {
+    "field": "Marketing – Kinh tế số",
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Copywriting (Viết nội dung quảng cáo)",
+  "lead": "Copywriting là nghề viết nội dung thuyết phục nhằm bán hàng, xây dựng thương hiệu, thúc đẩy hành động hoặc tạo ảnh hưởng trong truyền thông. Nghề này phù hợp với người nhạy ngôn ngữ, hiểu tâm lý khách hàng, thích sáng tạo nhưng vẫn chịu được áp lực hiệu quả. Trong bối cảnh trí tuệ nhân tạo hỗ trợ viết ngày càng mạnh, Copywriter muốn đi xa cần vượt khỏi việc viết câu chữ đơn thuần, phát triển năng lực chiến lược thông điệp, tư duy thương hiệu, nghiên cứu khách hàng, viết chuyển đổi và phối hợp với đội ngũ thiết kế, quảng cáo, sản phẩm, kinh doanh.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "8/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Giỏi ngôn ngữ",
+        "ci-good"
+      ],
+      [
+        "Hiểu tâm lý khách hàng",
+        "ci-good"
+      ],
+      [
+        "Thích sáng tạo có mục tiêu",
+        "ci-good"
+      ],
+      [
+        "Áp lực ý tưởng và hiệu quả",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại sửa bài nhiều lần",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy ngôn ngữ",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Sáng tạo",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Viết rõ, đúng mục tiêu và biết điều chỉnh giọng điệu theo thương hiệu.",
+      "Hiểu khách hàng, nỗi đau, mong muốn, rào cản mua hàng và hành vi ra quyết định.",
+      "Biết biến thông tin sản phẩm thành thông điệp dễ hiểu, có sức thuyết phục.",
+      "Chịu được việc sửa nhiều vòng, phản hồi từ khách hàng, quản lý và dữ liệu quảng cáo."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Copywriting"
+    ],
+    [
+      "Tên quốc tế",
+      "Copywriter"
+    ],
+    [
+      "Lĩnh vực",
+      "Marketing – truyền thông – kinh tế số"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sáng tạo, ngôn ngữ, quảng cáo, thương hiệu, chuyển đổi"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–40"
+    ],
+    [
+      "Môi trường",
+      "Công ty quảng cáo, phòng marketing, thương mại điện tử, công ty công nghệ, doanh nghiệp dịch vụ, làm tự do"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật xu hướng/nền tảng",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Marketing, thiết kế, quảng cáo số, thương hiệu, quan hệ công chúng, kinh doanh, sản phẩm, khách hàng, nhà sáng tạo nội dung"
+    ]
+  ],
+  "path": [
+    {
+      "key": "copywriter",
+      "title": "Copywriter",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề viết quảng cáo, thường phụ trách nội dung mạng xã hội, bài quảng cáo, tiêu đề, mô tả sản phẩm, kịch bản ngắn hoặc nội dung truyền thông theo hướng dẫn.",
+      "insight": "Đây là giai đoạn xây nền. Người mới không nên chỉ tập viết hay mà cần học cách viết đúng mục tiêu, đúng khách hàng, đúng giọng thương hiệu và đúng định dạng kênh truyền thông.",
+      "tasks": [
+        "Viết nội dung quảng cáo, bài đăng mạng xã hội, tiêu đề và mô tả sản phẩm",
+        "Chỉnh sửa câu chữ theo phản hồi của quản lý hoặc khách hàng",
+        "Nghiên cứu thông tin sản phẩm, đối thủ và khách hàng mục tiêu",
+        "Phối hợp với thiết kế, quảng cáo và nội dung để hoàn thiện sản phẩm truyền thông"
+      ],
+      "skills": [
+        "Viết tiếng Việt rõ ràng",
+        "Tư duy thông điệp",
+        "Nghiên cứu khách hàng cơ bản",
+        "Hiểu các kênh mạng xã hội"
+      ],
+      "next": [
+        "Nắm chắc cấu trúc bài quảng cáo và lời kêu gọi hành động",
+        "Hiểu giọng thương hiệu và cách viết theo từng nhóm khách hàng",
+        "Biết đọc phản hồi cơ bản từ quảng cáo, tương tác và bình luận",
+        "Xây dựng hồ sơ bài viết thực tế thay vì chỉ viết theo cảm hứng"
+      ],
+      "fdi": {
+        "salary": "15–25 triệu/tháng",
+        "english": "Đọc hiểu tài liệu thương hiệu, yêu cầu chiến dịch và nội dung tham khảo bằng tiếng Anh là lợi thế.",
+        "skills": "Viết quảng cáo, nghiên cứu khách hàng, hiểu mạng xã hội, biết dùng công cụ trí tuệ nhân tạo để hỗ trợ nháp và chỉnh sửa.",
+        "discipline": "Yêu cầu đúng hạn, đúng hướng dẫn thương hiệu, phối hợp tốt và sửa bài theo quy trình rõ ràng."
+      }
+    },
+    {
+      "key": "senior-copywriter",
+      "title": "Copywriter cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách các nội dung quan trọng hơn như ý tưởng chiến dịch, thông điệp chủ đạo, nội dung quảng cáo chuyển đổi, trang bán hàng, kịch bản video và nội dung thương hiệu.",
+      "insight": "Đây là bước chuyển từ người viết nội dung sang người xây dựng thông điệp. Copywriter cấp cao cần biết vì sao câu chữ thuyết phục, không chỉ viết nghe hay.",
+      "tasks": [
+        "Xây dựng thông điệp chính cho chiến dịch",
+        "Viết nội dung quảng cáo có mục tiêu chuyển đổi",
+        "Viết kịch bản video, trang bán hàng và nội dung thương hiệu",
+        "Hướng dẫn Copywriter mới và góp ý sản phẩm sáng tạo"
+      ],
+      "skills": [
+        "Viết thuyết phục",
+        "Tư duy chiến dịch",
+        "Hiểu hành vi khách hàng",
+        "Phân tích hiệu quả nội dung"
+      ],
+      "next": [
+        "Biết xây dựng hệ thống thông điệp cho nhiều kênh",
+        "Hiểu định vị thương hiệu và lợi thế cạnh tranh",
+        "Đọc được dữ liệu quảng cáo cơ bản để cải thiện nội dung",
+        "Rèn kỹ năng trình bày ý tưởng và bảo vệ phương án sáng tạo"
+      ],
+      "fdi": {
+        "salary": "25–50 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu thương hiệu, nghiên cứu thị trường và có thể viết hoặc chỉnh nội dung tiếng Anh ở mức cơ bản nếu làm trong môi trường quốc tế.",
+        "skills": "Chiến lược thông điệp, viết chuyển đổi, viết thương hiệu, phối hợp với thiết kế và quảng cáo hiệu suất.",
+        "discipline": "Yêu cầu cao về chất lượng ý tưởng, tính nhất quán thương hiệu, trách nhiệm với kết quả chiến dịch và khả năng sửa nhanh."
+      }
+    },
+    {
+      "key": "advertising-content-team-lead",
+      "title": "Trưởng nhóm nội dung quảng cáo",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm viết nội dung quảng cáo, phân công công việc, kiểm soát chất lượng câu chữ, định hướng thông điệp và phối hợp với đội quảng cáo, thiết kế, thương hiệu.",
+      "insight": "Ở cấp này, năng lực viết tốt chưa đủ. Người trưởng nhóm cần biết nâng chất lượng cả nhóm, giữ giọng thương hiệu, tối ưu quy trình sản xuất nội dung và liên kết nội dung với mục tiêu kinh doanh.",
+      "tasks": [
+        "Phân công và kiểm tra nội dung của nhóm Copywriter",
+        "Xây dựng hướng thông điệp cho chiến dịch quảng cáo",
+        "Phối hợp với quảng cáo, thiết kế, thương hiệu và kinh doanh",
+        "Đánh giá hiệu quả nội dung và đề xuất tối ưu"
+      ],
+      "skills": [
+        "Quản lý nhóm sáng tạo",
+        "Biên tập và phản hồi bài viết",
+        "Lập kế hoạch nội dung quảng cáo",
+        "Đọc dữ liệu hiệu quả chiến dịch"
+      ],
+      "next": [
+        "Xây dựng quy trình sản xuất nội dung hiệu quả",
+        "Nắm vững chiến lược thương hiệu và phễu chuyển đổi",
+        "Biết quản lý lịch nội dung, nguồn lực và chất lượng đầu ra",
+        "Rèn kỹ năng làm việc với quản lý cấp cao và khách hàng lớn"
+      ],
+      "fdi": {
+        "salary": "45–80 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để đọc tài liệu chiến dịch, tham gia họp và phối hợp với đội khu vực hoặc khách hàng quốc tế.",
+        "skills": "Quản lý nhóm nội dung, chiến lược thông điệp, tối ưu nội dung quảng cáo, quản lý quy trình sáng tạo.",
+        "discipline": "Áp lực cao về hạn chót, hiệu quả quảng cáo, chất lượng ý tưởng và khả năng phối hợp đa bộ phận."
+      }
+    },
+    {
+      "key": "content-creative-manager",
+      "title": "Trưởng phòng sáng tạo nội dung",
+      "income": "45–90 triệu/tháng",
+      "desc": "Quản lý định hướng sáng tạo nội dung cho thương hiệu hoặc nhiều chiến dịch, chịu trách nhiệm về ý tưởng, thông điệp, giọng thương hiệu, chất lượng nội dung và hiệu quả truyền thông.",
+      "insight": "Đây là giai đoạn chuyển từ quản lý câu chữ sang quản lý hệ thống sáng tạo. Người làm tốt cần kết hợp tư duy thương hiệu, nội dung, quảng cáo, khách hàng và kinh doanh.",
+      "tasks": [
+        "Xây dựng định hướng sáng tạo nội dung cho thương hiệu",
+        "Quản lý đội ngũ viết, biên tập, kịch bản và nội dung số",
+        "Phê duyệt ý tưởng, thông điệp và nội dung chiến dịch",
+        "Làm việc với ban lãnh đạo, khách hàng, đối tác và các phòng ban liên quan"
+      ],
+      "skills": [
+        "Chiến lược nội dung",
+        "Quản trị thương hiệu",
+        "Lãnh đạo đội ngũ sáng tạo",
+        "Trình bày và bảo vệ ý tưởng"
+      ],
+      "next": [
+        "Mở rộng năng lực sang chiến lược thương hiệu và truyền thông tích hợp",
+        "Quản lý ngân sách, nguồn lực và chất lượng sáng tạo",
+        "Phát triển năng lực ra quyết định dựa trên dữ liệu và hiểu biết khách hàng",
+        "Xây dựng đội ngũ sáng tạo có khả năng tạo tác động kinh doanh"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để trình bày ý tưởng, đọc tài liệu thương hiệu, phối hợp với đội quốc tế và làm việc với khách hàng nước ngoài.",
+        "skills": "Chiến lược nội dung, quản trị thương hiệu, quản lý sáng tạo, phối hợp truyền thông đa kênh.",
+        "discipline": "Chuẩn mực cao về chiến lược, tính nhất quán thương hiệu, tốc độ ra quyết định và trách nhiệm với kết quả truyền thông."
+      }
+    },
+    {
+      "key": "creative-director",
+      "title": "Giám đốc sáng tạo",
+      "income": "80–200+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình sáng tạo, chịu trách nhiệm định hướng sáng tạo tổng thể, ý tưởng lớn, hệ thống thông điệp, tiêu chuẩn sáng tạo và tác động thương hiệu.",
+      "insight": "Ở cấp Giám đốc sáng tạo, viết chỉ là nền tảng. Điều quan trọng hơn là năng lực nhìn chiến lược, dẫn dắt đội ngũ, tạo ý tưởng có sức lan tỏa và kết nối sáng tạo với mục tiêu kinh doanh.",
+      "tasks": [
+        "Xây dựng định hướng sáng tạo cấp thương hiệu hoặc cấp công ty",
+        "Dẫn dắt các chiến dịch truyền thông lớn",
+        "Quản lý đội ngũ sáng tạo, nội dung, thiết kế, video và ý tưởng",
+        "Làm việc với lãnh đạo, khách hàng lớn, đối tác truyền thông và đội kinh doanh"
+      ],
+      "skills": [
+        "Tư duy sáng tạo cấp chiến lược",
+        "Lãnh đạo cấp cao",
+        "Chiến lược thương hiệu",
+        "Định hướng truyền thông tích hợp"
+      ],
+      "next": [
+        "Mở rộng sang vai trò Giám đốc thương hiệu",
+        "Điều hành công ty sáng tạo hoặc truyền thông",
+        "Tư vấn chiến lược thương hiệu và sáng tạo",
+        "Xây dựng tài sản trí tuệ, cộng đồng chuyên môn hoặc sản phẩm truyền thông riêng"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô công ty và thị trường",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với thương hiệu quốc tế, đội khu vực, khách hàng toàn cầu và tài liệu chiến lược.",
+        "skills": "Chiến lược sáng tạo, lãnh đạo đội ngũ, xây dựng thương hiệu, truyền thông tích hợp, quản trị khách hàng cấp cao.",
+        "discipline": "Áp lực rất cao về ý tưởng, hiệu quả thương hiệu, chất lượng đội ngũ, ngân sách và trách nhiệm với hình ảnh doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "copywriter-quang-cao",
+      "title": "Copywriter quảng cáo",
+      "short": "Viết nội dung quảng cáo cho mạng xã hội, trang bán hàng, video ngắn, biểu ngữ và chiến dịch truyền thông.",
+      "subtitle": "Phù hợp người thích viết ngắn, mạnh, rõ ý và có khả năng tạo hành động nhanh.",
+      "role": "Tạo câu chữ quảng cáo nhằm thu hút chú ý, truyền đạt lợi ích sản phẩm và thúc đẩy người đọc thực hiện hành động.",
+      "responsibilities": [
+        "Đảm bảo nội dung quảng cáo đúng mục tiêu chiến dịch.",
+        "Viết thông điệp ngắn gọn, dễ hiểu và có sức thuyết phục.",
+        "Phối hợp với thiết kế, quảng cáo số và kinh doanh để tối ưu hiệu quả."
+      ],
+      "tasks": [
+        "Viết tiêu đề, nội dung quảng cáo và lời kêu gọi hành động.",
+        "Viết nội dung cho mạng xã hội, trang đích và video ngắn.",
+        "Tạo nhiều phiên bản nội dung để thử nghiệm.",
+        "Chỉnh sửa nội dung dựa trên phản hồi và dữ liệu hiệu quả."
+      ],
+      "skills": [
+        "Viết ngắn gọn",
+        "Tư duy quảng cáo",
+        "Hiểu khách hàng mục tiêu",
+        "Thử nghiệm thông điệp"
+      ],
+      "degree": [
+        "Đại học marketing, truyền thông, báo chí, ngôn ngữ, kinh tế hoặc ngành liên quan là lợi thế.",
+        "Có thể trái ngành nếu có hồ sơ bài viết tốt, hiểu quảng cáo và có khả năng tự học nhanh."
+      ],
+      "day": [
+        "Sáng đọc yêu cầu chiến dịch, sản phẩm, khách hàng mục tiêu và nội dung đối thủ.",
+        "Trong ngày viết nhiều phiên bản quảng cáo, phối hợp với thiết kế và người chạy quảng cáo.",
+        "Cuối ngày chỉnh sửa nội dung, cập nhật kết quả thử nghiệm và chuẩn bị ý tưởng mới."
+      ],
+      "next": "Muốn phát triển cần học thêm viết chuyển đổi, phân tích dữ liệu quảng cáo, xây dựng thông điệp và chiến lược chiến dịch."
+    },
+    {
+      "key": "copywriter-thuong-hieu",
+      "title": "Copywriter thương hiệu",
+      "short": "Viết nội dung thể hiện giọng thương hiệu, câu chuyện thương hiệu, thông điệp chiến dịch và tài liệu truyền thông.",
+      "subtitle": "Phù hợp người có gu ngôn ngữ, hiểu hình ảnh thương hiệu và thích xây dựng cảm xúc dài hạn.",
+      "role": "Xây dựng câu chữ giúp thương hiệu có cá tính, nhất quán, dễ nhớ và tạo kết nối với khách hàng.",
+      "responsibilities": [
+        "Đảm bảo nội dung đúng giọng thương hiệu.",
+        "Xây dựng thông điệp nhất quán trên nhiều kênh.",
+        "Phối hợp với đội thương hiệu, thiết kế, truyền thông và sản phẩm."
+      ],
+      "tasks": [
+        "Viết câu khẩu hiệu, thông điệp chiến dịch và nội dung giới thiệu thương hiệu.",
+        "Viết nội dung website, hồ sơ năng lực, tài liệu bán hàng và kịch bản thương hiệu.",
+        "Biên tập giọng văn cho các kênh truyền thông.",
+        "Tham gia xây dựng quy chuẩn ngôn ngữ thương hiệu."
+      ],
+      "skills": [
+        "Giọng thương hiệu",
+        "Kể chuyện thương hiệu",
+        "Biên tập ngôn ngữ",
+        "Tư duy truyền thông"
+      ],
+      "degree": [
+        "Đại học marketing, truyền thông, báo chí, quan hệ công chúng, ngôn ngữ hoặc ngành xã hội nhân văn là lợi thế.",
+        "Quan trọng nhất là năng lực viết, tư duy thương hiệu và hồ sơ dự án thực tế."
+      ],
+      "day": [
+        "Sáng rà soát định vị, giọng thương hiệu và yêu cầu nội dung.",
+        "Trong ngày viết, biên tập, trao đổi với thiết kế, thương hiệu và quản lý chiến dịch.",
+        "Cuối ngày kiểm tra tính nhất quán, sửa câu chữ và cập nhật tài liệu thương hiệu."
+      ],
+      "next": "Có thể phát triển lên Copywriter cấp cao, chiến lược nội dung, thương hiệu hoặc trưởng nhóm nội dung quảng cáo."
+    },
+    {
+      "key": "copywriter-chuyen-doi",
+      "title": "Copywriter chuyển đổi",
+      "short": "Viết nội dung nhằm tạo hành động cụ thể như mua hàng, đăng ký, để lại thông tin, tải tài liệu hoặc đặt lịch tư vấn.",
+      "subtitle": "Phù hợp người thích kết hợp viết, tâm lý khách hàng, dữ liệu và mục tiêu kinh doanh.",
+      "role": "Tối ưu câu chữ theo hành trình khách hàng để tăng tỷ lệ hành động trên quảng cáo, trang đích, email, tin nhắn và kịch bản bán hàng.",
+      "responsibilities": [
+        "Đảm bảo nội dung gắn với mục tiêu chuyển đổi.",
+        "Phân tích rào cản mua hàng và lý do khách hàng chưa hành động.",
+        "Phối hợp với quảng cáo, bán hàng, sản phẩm và phân tích dữ liệu."
+      ],
+      "tasks": [
+        "Viết trang đích, email, tin nhắn chăm sóc và kịch bản bán hàng.",
+        "Tạo nhiều phiên bản tiêu đề, lợi ích, lời chứng thực và lời kêu gọi hành động.",
+        "Phân tích phản hồi khách hàng, câu hỏi thường gặp và dữ liệu chuyển đổi.",
+        "Tối ưu nội dung theo từng giai đoạn trong phễu bán hàng."
+      ],
+      "skills": [
+        "Viết thuyết phục",
+        "Tâm lý khách hàng",
+        "Tối ưu tỷ lệ chuyển đổi",
+        "Phân tích dữ liệu cơ bản"
+      ],
+      "degree": [
+        "Đại học marketing, kinh tế, truyền thông, thương mại điện tử hoặc ngành liên quan là lợi thế.",
+        "Có thể trái ngành nếu hiểu bán hàng, hành vi khách hàng và có khả năng viết thực chiến."
+      ],
+      "day": [
+        "Sáng xem dữ liệu chiến dịch, phản hồi khách hàng và mục tiêu chuyển đổi.",
+        "Trong ngày viết hoặc chỉnh trang đích, email, quảng cáo và kịch bản tin nhắn.",
+        "Cuối ngày so sánh phiên bản nội dung, ghi nhận kết quả và đề xuất thử nghiệm mới."
+      ],
+      "next": "Có thể phát triển lên Copywriter cấp cao, trưởng nhóm nội dung quảng cáo, chuyên gia tối ưu chuyển đổi hoặc chiến lược nội dung bán hàng."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Viết thuyết phục",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Nghiên cứu khách hàng",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Tư duy thông điệp",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Giọng thương hiệu",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích hiệu quả nội dung",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Google Docs",
+          "url": ""
+        },
+        {
+          "text": "Notion",
+          "url": ""
+        },
+        {
+          "text": "Figma",
+          "url": ""
+        },
+        {
+          "text": "Canva",
+          "url": ""
+        },
+        {
+          "text": "Google Analytics",
+          "url": ""
+        },
+        {
+          "text": "Công cụ trí tuệ nhân tạo hỗ trợ viết",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ marketing nội dung",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quảng cáo số",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ phân tích dữ liệu marketing cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ xây dựng thương hiệu",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh marketing",
+          "url": ""
+        },
+        {
+          "text": "Tư duy bán hàng",
+          "url": ""
+        },
+        {
+          "text": "Hiểu tối ưu tìm kiếm (SEO)",
+          "url": ""
+        },
+        {
+          "text": "Hiểu quảng cáo hiệu suất",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết bản nháp nội dung đơn giản",
+      "Rất cao",
+      "Trí tuệ nhân tạo có thể tạo nhanh bản nháp quảng cáo, bài đăng, tiêu đề và nhiều phiên bản câu chữ nếu có yêu cầu rõ."
+    ],
+    [
+      "Chỉnh sửa câu chữ cơ bản",
+      "Cao",
+      "Công cụ viết có thể rút gọn, viết lại, sửa giọng văn và đề xuất nhiều cách diễn đạt."
+    ],
+    [
+      "Nghiên cứu ý tưởng ban đầu",
+      "Trung bình – cao",
+      "Trí tuệ nhân tạo hỗ trợ tổng hợp ý tưởng, phân tích đối thủ và gợi ý góc nhìn, nhưng vẫn cần người kiểm tra bối cảnh, văn hóa và tính đúng đắn."
+    ],
+    [
+      "Chiến lược thông điệp và ý tưởng lớn",
+      "Thấp – trung bình",
+      "Công cụ có thể hỗ trợ gợi ý, nhưng thông điệp sắc, đúng thương hiệu, đúng thị trường và có sức lan tỏa vẫn cần con người dẫn dắt."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng trí tuệ nhân tạo để tăng tốc nghiên cứu, nháp nội dung và tạo nhiều phương án, nhưng không phụ thuộc hoàn toàn vào nội dung máy tạo.",
+      "Nâng cấp từ viết câu chữ sang xây dựng chiến lược thông điệp, giọng thương hiệu và ý tưởng chiến dịch.",
+      "Hiểu dữ liệu quảng cáo, tỷ lệ chuyển đổi, hành vi khách hàng và phản hồi bán hàng.",
+      "Rèn năng lực phỏng vấn khách hàng, phân tích nỗi đau, lợi ích, rào cản và ngôn ngữ thật của thị trường.",
+      "Xây dựng phong cách viết riêng, tư duy sáng tạo và khả năng trình bày ý tưởng mà công cụ khó thay thế."
+    ]
+  },
+  "forecast": [
+    [
+      "Viết nội dung phổ thông bị cạnh tranh mạnh",
+      "Các bài viết ngắn, mô tả sản phẩm đơn giản, tiêu đề cơ bản và nội dung mạng xã hội lặp lại sẽ ngày càng bị tự động hóa hoặc giảm giá trị."
+    ],
+    [
+      "Copywriter chiến lược vẫn có nhu cầu",
+      "Doanh nghiệp vẫn cần người hiểu khách hàng, thương hiệu, sản phẩm, thị trường và biết tạo thông điệp có sức thuyết phục."
+    ],
+    [
+      "Dữ liệu và sáng tạo phải đi cùng nhau",
+      "Copywriter biết đọc dữ liệu, hiểu quảng cáo, tối ưu chuyển đổi và phối hợp với đội kinh doanh sẽ có lợi thế rõ rệt."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Content Marketing (Tiếp thị nội dung)",
+      "url": "/nghe-nghiep/content-marketing",
+      "desc": "Gần với Copywriting nhưng rộng hơn về chiến lược nội dung, nuôi dưỡng khách hàng, giáo dục thị trường và xây dựng tài sản nội dung dài hạn."
+    },
+    {
+      "title": "Branding (Xây dựng thương hiệu)",
+      "url": "/nghe-nghiep/branding",
+      "desc": "Phù hợp người mạnh về giọng thương hiệu, định vị, thông điệp, câu chuyện thương hiệu và hệ thống nhận diện bằng ngôn ngữ."
+    },
+    {
+      "title": "PR – Quan hệ công chúng",
+      "url": "/nghe-nghiep/pr-quan-he-cong-chung",
+      "desc": "Phù hợp người viết tốt, hiểu truyền thông, biết xử lý thông điệp, quan hệ báo chí, hình ảnh doanh nghiệp và truyền thông khủng hoảng."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Trung tâm lớn về thương mại điện tử, công nghệ, bán lẻ, giáo dục, tài chính, bất động sản, làm đẹp, giải trí và công ty quảng cáo."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều tập đoàn, công ty truyền thông, giáo dục, tài chính, công nghệ, thương mại điện tử, cơ quan và thương hiệu lớn."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Thị trường phát triển về du lịch, dịch vụ, công nghệ, bất động sản, giáo dục và các doanh nghiệp hướng đến khách hàng trẻ."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Nhu cầu tăng từ logistics, công nghiệp, bất động sản, bán lẻ, dịch vụ và các doanh nghiệp mở rộng truyền thông số."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Trung tâm vùng Đồng bằng sông Cửu Long, có nhu cầu về thương mại, giáo dục, dịch vụ, nông sản, du lịch và truyền thông địa phương."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực thường đến từ hạn chót chiến dịch, yêu cầu sửa nhiều vòng và kỳ vọng phải có ý tưởng mới liên tục.",
+        "Nội dung có thể bị đánh giá chủ quan bởi quản lý, khách hàng hoặc nhiều phòng ban khác nhau.",
+        "Với Copywriter chuyển đổi, áp lực còn đến từ số liệu như tỷ lệ nhấp, tỷ lệ để lại thông tin, đơn hàng hoặc doanh thu."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Môi trường thương hiệu nội bộ thường cân bằng hơn công ty quảng cáo hoặc giai đoạn chạy chiến dịch lớn.",
+        "Các đợt ra mắt sản phẩm, khuyến mãi, sự kiện hoặc nộp ý tưởng cho khách hàng có thể phải làm ngoài giờ.",
+        "Khi lên vị trí quản lý sáng tạo, thời gian linh hoạt hơn nhưng áp lực trách nhiệm và số cuộc họp tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau cổ, đau lưng và giảm tập trung.",
+        "Áp lực ý tưởng liên tục có thể gây cạn năng lượng sáng tạo nếu không biết quản lý nhịp làm việc.",
+        "Cần chủ động nghỉ mắt, đọc nhiều, quan sát đời sống và tách thời gian sáng tạo khỏi thời gian xử lý việc vụn."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Viết hay chưa đủ; Copywriter giỏi phải viết đúng mục tiêu kinh doanh.",
+        "Nhiều nội dung bị sửa không phải vì dở mà vì chưa đúng khách hàng, chưa đúng thương hiệu hoặc chưa đúng kênh.",
+        "Người chỉ viết theo cảm hứng rất dễ bị trí tuệ nhân tạo cạnh tranh; người hiểu chiến lược, khách hàng và chuyển đổi sẽ đi xa hơn."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập viết câu chữ đẹp mà không hiểu khách hàng và mục tiêu kinh doanh.",
+    "Không nghiên cứu sản phẩm, đối thủ, thị trường và ngôn ngữ thật của khách hàng.",
+    "Viết một kiểu cho mọi kênh, không phân biệt quảng cáo, mạng xã hội, trang bán hàng, email và nội dung thương hiệu.",
+    "Không biết đọc dữ liệu hiệu quả nội dung nên khó tối ưu sau khi đăng.",
+    "Phụ thuộc quá nhiều vào trí tuệ nhân tạo, làm nội dung giống nhau, thiếu cá tính và thiếu góc nhìn."
+  ],
+  "faq": [
+    [
+      "Copywriting có phải chỉ là viết quảng cáo không?",
+      "Không chỉ vậy. Copywriting có thể bao gồm viết quảng cáo, thông điệp thương hiệu, trang bán hàng, kịch bản video, email, nội dung chuyển đổi và nhiều dạng câu chữ thuyết phục khác."
+    ],
+    [
+      "Người trái ngành có làm Copywriter được không?",
+      "Có. Nghề này không bắt buộc bằng cấp cố định, nhưng cần năng lực viết, tư duy marketing, hiểu khách hàng, khả năng sửa bài và hồ sơ sản phẩm thực tế."
+    ],
+    [
+      "Copywriter có bị trí tuệ nhân tạo thay thế không?",
+      "Các phần việc viết đơn giản, lặp lại và thiếu chiến lược sẽ bị ảnh hưởng mạnh. Tuy nhiên, người biết xây dựng thông điệp, hiểu thương hiệu, phân tích khách hàng, viết chuyển đổi và dẫn dắt ý tưởng vẫn có giá trị cao."
+    ],
+    [
+      "Mất bao lâu để lên Copywriter cấp cao?",
+      "Thông thường cần khoảng 2–4 năm nếu có nhiều dự án thực tế, viết được nhiều định dạng, hiểu khách hàng, biết phân tích hiệu quả và có khả năng tự đề xuất ý tưởng."
+    ],
+    [
+      "Copywriter nên học thêm gì để tăng thu nhập?",
+      "Nên học chiến lược thương hiệu, quảng cáo hiệu suất, tối ưu chuyển đổi, nghiên cứu khách hàng, kể chuyện thương hiệu, phân tích dữ liệu marketing và tiếng Anh chuyên ngành."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Báo chí và Tuyên truyền",
+      "strength": "Mạnh về báo chí, truyền thông, quan hệ công chúng, quảng cáo và tư duy nội dung.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng tốt về marketing, kinh doanh, hành vi khách hàng và quản trị thương hiệu.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp người muốn theo marketing, truyền thông số, thương mại điện tử và kinh tế số.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Xã hội và Nhân văn TP.HCM",
+      "strength": "Có lợi thế về ngôn ngữ, báo chí, truyền thông, văn hóa và tư duy xã hội.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Copywriting là nghề có sức hấp dẫn lớn trong marketing, truyền thông và kinh tế số, nhưng cũng là nghề chịu tác động mạnh từ trí tuệ nhân tạo. Người mới vẫn có cơ hội nếu viết tốt, hiểu khách hàng và chịu khó xây hồ sơ thực tế. Người muốn đi xa cần nâng cấp từ viết câu chữ sang tư duy thông điệp, thương hiệu, chuyển đổi, dữ liệu, chiến lược sáng tạo và khả năng dẫn dắt đội ngũ."
+}

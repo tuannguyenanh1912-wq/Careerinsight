@@ -1,0 +1,672 @@
+{
+  "context": {
+    "field": "Marketing – Kinh tế số",
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Kinh doanh online",
+  "lead": "Kinh doanh online phù hợp với người thích bán hàng, hiểu hành vi khách hàng, nhanh nhạy với nền tảng số và chịu được áp lực doanh thu. Đây là nghề có rào cản gia nhập thấp nhưng cạnh tranh rất cao: ai cũng có thể mở shop, nhưng không phải ai cũng xây được hệ thống bán hàng bền vững. Để đi xa, người làm kinh doanh online cần vượt khỏi cách bán tự phát, biết chọn sản phẩm, vận hành gian hàng, tối ưu nội dung, quảng cáo, chăm sóc khách hàng, quản lý tồn kho, dòng tiền và dữ liệu bán hàng.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "7/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực cạnh tranh"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích bán hàng",
+        "ci-good"
+      ],
+      [
+        "Nhanh nhạy thị trường",
+        "ci-good"
+      ],
+      [
+        "Biết phân tích số liệu",
+        "ci-good"
+      ],
+      [
+        "Áp lực doanh thu cao",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người thiếu kỷ luật vận hành",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy thương mại",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Sáng tạo nội dung",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu sản phẩm, khách hàng mục tiêu và lý do khách mua hàng.",
+      "Biết đọc số liệu bán hàng, tỷ lệ chuyển đổi, chi phí quảng cáo và lợi nhuận thực.",
+      "Có kỷ luật vận hành đơn hàng, tồn kho, phản hồi khách và xử lý khiếu nại.",
+      "Liên tục thử nghiệm nội dung, giá, chương trình khuyến mãi và kênh bán."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Kinh doanh online"
+    ],
+    [
+      "Tên quốc tế",
+      "Online Business / Online Sales"
+    ],
+    [
+      "Lĩnh vực",
+      "Marketing – truyền thông – kinh tế số"
+    ],
+    [
+      "Nhóm tính chất",
+      "Bán hàng, vận hành, nội dung, dữ liệu, thương mại điện tử"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–40"
+    ],
+    [
+      "Môi trường",
+      "Làm việc trực tuyến, kho hàng, văn phòng nhỏ, sàn thương mại điện tử, mạng xã hội"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật nền tảng/chính sách",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Nhà cung cấp, đơn vị vận chuyển, cộng tác viên nội dung, người bán cùng ngành, nền tảng thương mại điện tử, đối tác quảng cáo, kế toán, kho vận"
+    ]
+  ],
+  "path": [
+    {
+      "key": "online-sales-specialist",
+      "title": "Chuyên viên kinh doanh online",
+      "income": "8–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, thường phụ trách đăng sản phẩm, tư vấn khách, xử lý đơn hàng, chăm sóc gian hàng hoặc hỗ trợ chiến dịch bán hàng online.",
+      "insight": "Đây là giai đoạn học thực chiến. Người mới cần hiểu sản phẩm, quy trình đơn hàng, phản hồi khách, nội dung bán hàng và số liệu cơ bản thay vì chỉ đăng bài hoặc chốt đơn theo hướng dẫn.",
+      "tasks": [
+        "Đăng và cập nhật sản phẩm trên kênh bán",
+        "Tư vấn khách hàng qua tin nhắn, điện thoại hoặc bình luận",
+        "Theo dõi đơn hàng, tồn kho và tình trạng giao hàng",
+        "Hỗ trợ chương trình khuyến mãi, nội dung bán hàng và báo cáo doanh thu"
+      ],
+      "skills": [
+        "Tư vấn bán hàng",
+        "Viết nội dung sản phẩm",
+        "Quản lý đơn hàng",
+        "Excel hoặc Google Sheets cơ bản"
+      ],
+      "next": [
+        "Hiểu hành trình mua hàng online từ xem sản phẩm đến thanh toán",
+        "Biết đọc các chỉ số cơ bản như lượt xem, đơn hàng, tỷ lệ chốt và tỷ lệ hoàn",
+        "Nắm quy trình xử lý đơn hàng, đổi trả và khiếu nại",
+        "Rèn kỹ năng viết mô tả sản phẩm, tiêu đề và phản hồi khách hàng"
+      ],
+      "fdi": {
+        "salary": "12–25 triệu/tháng",
+        "english": "Đọc hiểu thông tin sản phẩm, email, hướng dẫn nền tảng và thuật ngữ bán hàng cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Quản lý gian hàng, chăm sóc khách hàng, báo cáo bán hàng, dùng công cụ quản lý đơn hàng.",
+        "discipline": "Yêu cầu đúng quy trình, phản hồi nhanh, báo cáo rõ ràng và tuân thủ tiêu chuẩn dịch vụ khách hàng."
+      }
+    },
+    {
+      "key": "online-operations-manager",
+      "title": "Quản lý vận hành online",
+      "income": "15–35 triệu/tháng",
+      "desc": "Phụ trách vận hành kênh bán online, kiểm soát sản phẩm, tồn kho, đơn hàng, chăm sóc khách hàng, chương trình bán hàng và phối hợp quảng cáo.",
+      "insight": "Đây là bước chuyển từ làm việc theo tác vụ sang quản lý hệ thống bán hàng. Người làm tốt phải biết tối ưu quy trình, giảm lỗi đơn hàng và cải thiện trải nghiệm khách.",
+      "tasks": [
+        "Quản lý gian hàng và lịch bán hàng",
+        "Theo dõi tồn kho, đơn hàng, giao hàng và hoàn hàng",
+        "Phối hợp nội dung, quảng cáo và chăm sóc khách hàng",
+        "Phân tích doanh thu, chi phí, tỷ lệ chuyển đổi và lợi nhuận"
+      ],
+      "skills": [
+        "Vận hành gian hàng online",
+        "Phân tích số liệu bán hàng",
+        "Quản lý tồn kho",
+        "Tối ưu quy trình"
+      ],
+      "next": [
+        "Xây dựng quy trình vận hành đơn hàng rõ ràng",
+        "Biết kiểm soát tỷ lệ hoàn, tỷ lệ hủy và đánh giá xấu",
+        "Có khả năng phối hợp với quảng cáo, nội dung, kho và vận chuyển",
+        "Bắt đầu rèn kỹ năng quản lý nhóm nhỏ"
+      ],
+      "fdi": {
+        "salary": "25–50 triệu/tháng",
+        "english": "Cần đọc hiểu báo cáo, tài liệu nền tảng và trao đổi công việc cơ bản bằng tiếng Anh.",
+        "skills": "Quản lý sàn thương mại điện tử, hệ thống quản lý đơn hàng, báo cáo vận hành, chăm sóc khách hàng đa kênh.",
+        "discipline": "Yêu cầu cao về chỉ số vận hành, tốc độ xử lý, chất lượng dịch vụ và kiểm soát dữ liệu."
+      }
+    },
+    {
+      "key": "online-sales-team-leader",
+      "title": "Trưởng nhóm kinh doanh online",
+      "income": "25–55 triệu/tháng",
+      "desc": "Quản lý nhóm bán hàng online, chịu trách nhiệm doanh thu theo kênh, hiệu quả tư vấn, vận hành đơn hàng, nội dung bán hàng và phối hợp chiến dịch.",
+      "insight": "Trưởng nhóm kinh doanh online phải chuyển từ người bán giỏi sang người xây đội nhóm bán hàng. Thành công phụ thuộc vào đào tạo nhân sự, thiết lập chỉ số và kiểm soát hiệu quả từng kênh.",
+      "tasks": [
+        "Quản lý đội tư vấn, vận hành hoặc chăm sóc khách hàng online",
+        "Theo dõi doanh thu, tỷ lệ chốt, tỷ lệ hoàn và hiệu quả chương trình bán hàng",
+        "Phân công công việc, đào tạo nhân sự và kiểm tra chất lượng tư vấn",
+        "Phối hợp với nội dung, quảng cáo, kho vận và kế toán"
+      ],
+      "skills": [
+        "Quản lý đội nhóm",
+        "Đọc số liệu bán hàng",
+        "Huấn luyện nhân sự",
+        "Tối ưu kênh bán"
+      ],
+      "next": [
+        "Biết lập mục tiêu doanh thu theo kênh và theo nhóm",
+        "Có khả năng xây quy trình tư vấn, chăm sóc khách và xử lý khiếu nại",
+        "Hiểu lợi nhuận gộp, chi phí quảng cáo, chi phí vận hành và dòng tiền",
+        "Rèn kỹ năng lập kế hoạch kinh doanh theo tháng, quý và mùa cao điểm"
+      ],
+      "fdi": {
+        "salary": "45–80 triệu/tháng",
+        "english": "Cần tiếng Anh khá nếu làm với thương hiệu quốc tế, nền tảng nước ngoài hoặc báo cáo cho quản lý khu vực.",
+        "skills": "Quản lý đội nhóm, phân tích dữ liệu bán hàng, tối ưu vận hành, phối hợp tiếp thị số và thương mại điện tử.",
+        "discipline": "Áp lực cao về doanh thu, chỉ số dịch vụ, hiệu quả vận hành và tuân thủ quy trình."
+      }
+    },
+    {
+      "key": "online-sales-director",
+      "title": "Giám đốc bán hàng trực tuyến",
+      "income": "50–120 triệu/tháng",
+      "desc": "Vai trò quản lý cấp cao, chịu trách nhiệm chiến lược doanh thu trực tuyến, hệ thống kênh bán, ngân sách quảng cáo, đội ngũ, chính sách giá, tồn kho và lợi nhuận.",
+      "insight": "Ở cấp này, kinh doanh online không còn là đăng sản phẩm và chạy chương trình. Người làm tốt phải quản trị tăng trưởng, lợi nhuận, thương hiệu, dữ liệu khách hàng và hiệu quả đa kênh.",
+      "tasks": [
+        "Xây dựng chiến lược bán hàng trực tuyến",
+        "Quản lý doanh thu, ngân sách, chi phí và lợi nhuận theo kênh",
+        "Điều phối đội bán hàng, vận hành, nội dung, quảng cáo và kho vận",
+        "Phát triển mô hình bán hàng đa kênh và dữ liệu khách hàng"
+      ],
+      "skills": [
+        "Chiến lược bán hàng trực tuyến",
+        "Quản trị doanh thu và lợi nhuận",
+        "Lãnh đạo đa bộ phận",
+        "Phân tích dữ liệu khách hàng"
+      ],
+      "next": [
+        "Nắm vững chiến lược tăng trưởng trực tuyến",
+        "Biết quản trị danh mục sản phẩm, giá, khuyến mãi và vòng đời khách hàng",
+        "Có khả năng làm việc với đối tác nền tảng, nhà cung cấp và đơn vị vận chuyển",
+        "Phát triển tư duy điều hành doanh nghiệp online"
+      ],
+      "fdi": {
+        "salary": "80–180 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày kế hoạch, đọc báo cáo và phối hợp với khu vực hoặc tập đoàn.",
+        "skills": "Quản trị kênh bán trực tuyến, phân tích dữ liệu, quản trị ngân sách, quản lý đội ngũ và chiến lược khách hàng.",
+        "discipline": "Chuẩn mực làm việc cao, chịu áp lực doanh thu, lợi nhuận, tăng trưởng và chất lượng vận hành."
+      }
+    },
+    {
+      "key": "online-business-owner",
+      "title": "Chủ doanh nghiệp online",
+      "income": "30–300+ triệu/tháng hoặc cao hơn tùy mô hình",
+      "desc": "Cấp phát triển độc lập, tự xây dựng thương hiệu, sản phẩm, kênh bán, đội ngũ, hệ thống vận hành và dòng tiền của doanh nghiệp online.",
+      "insight": "Làm chủ doanh nghiệp online không chỉ là bán được hàng. Điều quan trọng hơn là chọn sản phẩm đúng, kiểm soát biên lợi nhuận, xây hệ thống vận hành, giữ khách hàng và quản trị rủi ro pháp lý, thuế, hàng hóa.",
+      "tasks": [
+        "Lựa chọn sản phẩm, thị trường và mô hình kinh doanh",
+        "Xây dựng thương hiệu, kênh bán và hệ thống vận hành",
+        "Quản lý dòng tiền, tồn kho, nhà cung cấp và đội ngũ",
+        "Ra quyết định về tăng trưởng, mở rộng sản phẩm và kiểm soát rủi ro"
+      ],
+      "skills": [
+        "Tư duy kinh doanh",
+        "Quản trị dòng tiền",
+        "Xây dựng thương hiệu",
+        "Lãnh đạo và ra quyết định"
+      ],
+      "next": [
+        "Mở rộng thương hiệu riêng",
+        "Phát triển hệ thống bán hàng đa kênh",
+        "Xây đội ngũ vận hành, nội dung, quảng cáo và chăm sóc khách hàng",
+        "Chuẩn hóa pháp lý, thuế, kế toán và quản trị tài chính doanh nghiệp"
+      ],
+      "fdi": {
+        "salary": "Không cố định, phụ thuộc doanh thu, biên lợi nhuận, quy mô đội ngũ và khả năng mở rộng.",
+        "english": "Tiếng Anh là lợi thế lớn nếu nhập hàng, làm thương hiệu xuyên biên giới, bán hàng quốc tế hoặc làm với nền tảng nước ngoài.",
+        "skills": "Quản trị sản phẩm, thương hiệu, chuỗi cung ứng, dữ liệu khách hàng, tài chính và hệ thống vận hành.",
+        "discipline": "Áp lực rất cao vì phải chịu trách nhiệm toàn bộ về doanh thu, chi phí, tồn kho, nhân sự, thuế và rủi ro thị trường."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chu-shop-online",
+      "title": "Chủ shop online",
+      "short": "Tự kinh doanh sản phẩm qua sàn thương mại điện tử, mạng xã hội, website hoặc kênh bán riêng.",
+      "subtitle": "Phù hợp người muốn tự chủ, chấp nhận rủi ro và chịu trách nhiệm toàn bộ kết quả kinh doanh.",
+      "role": "Lựa chọn sản phẩm, tìm nguồn hàng, xây kênh bán, quản lý đơn hàng, chăm sóc khách, kiểm soát chi phí và lợi nhuận.",
+      "responsibilities": [
+        "Đảm bảo sản phẩm có nhu cầu và biên lợi nhuận đủ tốt.",
+        "Kiểm soát tồn kho, dòng tiền, giá bán, khuyến mãi và chi phí quảng cáo.",
+        "Xây dựng uy tín shop, đánh giá khách hàng và tỷ lệ mua lại."
+      ],
+      "tasks": [
+        "Tìm nguồn hàng và kiểm tra chất lượng sản phẩm.",
+        "Đăng sản phẩm, viết nội dung, chụp ảnh hoặc quay video bán hàng.",
+        "Theo dõi tin nhắn, đơn hàng, giao hàng, đổi trả và đánh giá.",
+        "Tính lợi nhuận, dòng tiền, tồn kho và kế hoạch nhập hàng."
+      ],
+      "skills": [
+        "Chọn sản phẩm",
+        "Bán hàng online",
+        "Quản lý dòng tiền",
+        "Chăm sóc khách hàng"
+      ],
+      "degree": [
+        "Không bắt buộc bằng cấp cụ thể.",
+        "Có nền tảng marketing, thương mại điện tử, quản trị kinh doanh, kế toán hoặc logistics là lợi thế."
+      ],
+      "day": [
+        "Sáng kiểm tra đơn hàng, tin nhắn, tồn kho và tình trạng vận chuyển.",
+        "Trong ngày đăng nội dung, xử lý khách hàng, theo dõi quảng cáo hoặc chương trình khuyến mãi.",
+        "Cuối ngày đối soát doanh thu, chi phí, đơn hoàn và kế hoạch ngày hôm sau."
+      ],
+      "next": "Muốn phát triển bền vững cần chuẩn hóa sản phẩm, kênh bán, vận hành, kế toán, thuế và xây đội ngũ hỗ trợ."
+    },
+    {
+      "key": "chuyen-vien-van-hanh-ban-hang-online",
+      "title": "Chuyên viên vận hành bán hàng online",
+      "short": "Quản lý đơn hàng, sản phẩm, tồn kho, chăm sóc khách và vận hành gian hàng online.",
+      "subtitle": "Vị trí phù hợp để bắt đầu trong doanh nghiệp bán hàng trực tuyến.",
+      "role": "Đảm bảo hoạt động bán hàng online diễn ra trơn tru từ đăng sản phẩm, nhận đơn, xử lý đơn, giao hàng đến chăm sóc sau bán.",
+      "responsibilities": [
+        "Đảm bảo thông tin sản phẩm, giá, tồn kho và chương trình bán hàng được cập nhật đúng.",
+        "Giảm lỗi đơn hàng, chậm giao, hủy đơn, hoàn hàng và đánh giá xấu.",
+        "Phối hợp với kho, vận chuyển, chăm sóc khách hàng và bộ phận nội dung."
+      ],
+      "tasks": [
+        "Cập nhật sản phẩm, giá bán, hình ảnh và mô tả.",
+        "Theo dõi đơn hàng, xác nhận đơn, giao hàng và hoàn hàng.",
+        "Tổng hợp phản hồi khách hàng và lỗi vận hành.",
+        "Lập báo cáo doanh thu, đơn hàng, tồn kho và tỷ lệ hoàn."
+      ],
+      "skills": [
+        "Quản lý đơn hàng",
+        "Excel hoặc Google Sheets",
+        "Chăm sóc khách hàng",
+        "Tư duy quy trình"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành marketing, thương mại điện tử, quản trị kinh doanh, logistics hoặc ngành liên quan là lợi thế.",
+        "Người trái ngành có thể bắt đầu nếu chịu khó học nền tảng bán hàng và vận hành."
+      ],
+      "day": [
+        "Sáng kiểm tra đơn mới, đơn lỗi, tồn kho và tin nhắn khách hàng.",
+        "Trong ngày xử lý đơn, cập nhật sản phẩm, phối hợp kho và hỗ trợ chương trình bán hàng.",
+        "Cuối ngày tổng hợp số liệu, đơn hoàn, lỗi vận hành và việc cần xử lý."
+      ],
+      "next": "Có thể phát triển lên quản lý vận hành online hoặc trưởng nhóm kinh doanh online nếu biết đọc số liệu và tối ưu quy trình."
+    },
+    {
+      "key": "quan-ly-kenh-online",
+      "title": "Quản lý kênh online",
+      "short": "Quản lý doanh thu, nội dung, chương trình bán hàng và hiệu quả của từng kênh online.",
+      "subtitle": "Vai trò trung gian giữa bán hàng, vận hành, nội dung và quảng cáo.",
+      "role": "Chịu trách nhiệm tăng trưởng doanh thu và hiệu quả vận hành trên một hoặc nhiều kênh bán trực tuyến.",
+      "responsibilities": [
+        "Đảm bảo kênh bán đạt mục tiêu doanh thu, đơn hàng và lợi nhuận.",
+        "Tối ưu hiển thị sản phẩm, nội dung, chương trình bán hàng và tỷ lệ chuyển đổi.",
+        "Phối hợp với quảng cáo, nội dung, kho vận, chăm sóc khách hàng và tài chính."
+      ],
+      "tasks": [
+        "Lập kế hoạch bán hàng theo tuần, tháng và mùa cao điểm.",
+        "Theo dõi doanh thu, chi phí, tỷ lệ chuyển đổi, tỷ lệ hoàn và đánh giá khách.",
+        "Tối ưu sản phẩm, giá, khuyến mãi, nội dung và lịch bán.",
+        "Đề xuất chương trình tăng trưởng và cải thiện lợi nhuận."
+      ],
+      "skills": [
+        "Quản lý kênh bán",
+        "Phân tích số liệu",
+        "Lập kế hoạch doanh thu",
+        "Tối ưu nội dung và chuyển đổi"
+      ],
+      "degree": [
+        "Đại học marketing, thương mại điện tử, quản trị kinh doanh, kinh tế số hoặc ngành liên quan là lợi thế.",
+        "Kinh nghiệm thực chiến trên sàn thương mại điện tử, mạng xã hội hoặc website bán hàng quan trọng hơn bằng cấp."
+      ],
+      "day": [
+        "Sáng xem số liệu doanh thu, đơn hàng, quảng cáo, tồn kho và vấn đề khách hàng.",
+        "Trong ngày điều chỉnh sản phẩm, khuyến mãi, nội dung, lịch bán và phối hợp các bộ phận.",
+        "Cuối ngày đánh giá hiệu quả kênh, cập nhật kế hoạch và báo cáo cho quản lý."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm kinh doanh online, quản lý vận hành online hoặc giám đốc bán hàng trực tuyến."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tư duy bán hàng",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Vận hành kênh online",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích số liệu bán hàng",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Nội dung bán hàng",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý dòng tiền và tồn kho",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Nền tảng và công cụ",
+      "items": [
+        {
+          "text": "Shopee",
+          "url": ""
+        },
+        {
+          "text": "Lazada",
+          "url": ""
+        },
+        {
+          "text": "TikTok Shop",
+          "url": ""
+        },
+        {
+          "text": "Facebook",
+          "url": ""
+        },
+        {
+          "text": "Zalo",
+          "url": ""
+        },
+        {
+          "text": "Website bán hàng",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Công cụ vận hành",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Google Sheets",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý bán hàng",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý kho",
+          "url": ""
+        },
+        {
+          "text": "Công cụ chăm sóc khách hàng đa kênh",
+          "url": ""
+        },
+        {
+          "text": "Công cụ phân tích dữ liệu bán hàng",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Quảng cáo trên nền tảng số",
+          "url": ""
+        },
+        {
+          "text": "Sản xuất video ngắn",
+          "url": ""
+        },
+        {
+          "text": "Tối ưu gian hàng thương mại điện tử",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức kế toán và thuế hộ kinh doanh/doanh nghiệp",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết mô tả sản phẩm và nội dung bán hàng",
+      "Cao",
+      "AI có thể hỗ trợ viết tiêu đề, mô tả, kịch bản video, tin nhắn chăm sóc khách và ý tưởng chương trình bán hàng."
+    ],
+    [
+      "Trả lời khách hàng cơ bản",
+      "Cao",
+      "Chatbot và AI có thể trả lời câu hỏi lặp lại về giá, kích thước, vận chuyển, đổi trả và tình trạng đơn hàng."
+    ],
+    [
+      "Phân tích số liệu bán hàng",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ tổng hợp doanh thu, sản phẩm bán chạy, tỷ lệ chuyển đổi, tỷ lệ hoàn và gợi ý tối ưu."
+    ],
+    [
+      "Chọn sản phẩm, đàm phán nguồn hàng và xây thương hiệu",
+      "Thấp – trung bình",
+      "AI hỗ trợ nghiên cứu và phân tích, nhưng quyết định sản phẩm, nguồn hàng, định vị thương hiệu và quản trị rủi ro vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng AI để tăng tốc viết nội dung, phân tích dữ liệu, chăm sóc khách và tạo ý tưởng bán hàng, nhưng không phụ thuộc hoàn toàn vào nội dung máy móc.",
+      "Nâng cấp từ bán hàng tự phát sang vận hành có số liệu: doanh thu, lợi nhuận, chi phí quảng cáo, tỷ lệ hoàn, tồn kho và vòng quay vốn.",
+      "Xây năng lực chọn sản phẩm, kiểm soát chất lượng, nguồn hàng và biên lợi nhuận.",
+      "Học sản xuất video ngắn, bán hàng qua nội dung và xây cộng đồng khách hàng.",
+      "Hiểu quy định về thuế, hóa đơn, bảo vệ người tiêu dùng, hàng giả, hàng nhái và trách nhiệm với sản phẩm."
+    ]
+  },
+  "forecast": [
+    [
+      "Bán hàng online tiếp tục tăng nhưng cạnh tranh khốc liệt hơn",
+      "Thị trường thương mại điện tử Việt Nam tăng nhanh, nhưng người bán nhỏ lẻ sẽ chịu áp lực lớn hơn từ phí nền tảng, chi phí quảng cáo, yêu cầu vận hành và cạnh tranh giá."
+    ],
+    [
+      "Nội dung bán hàng và video ngắn ngày càng quan trọng",
+      "Người bán không chỉ cần sản phẩm tốt mà còn phải biết tạo nội dung, kể câu chuyện sản phẩm, livestream, video ngắn và giữ khách hàng quay lại."
+    ],
+    [
+      "Quản lý dữ liệu và lợi nhuận quyết định sống còn",
+      "Doanh thu cao không đồng nghĩa có lãi. Người làm kinh doanh online cần biết tính đủ giá vốn, phí sàn, quảng cáo, vận chuyển, hoàn hàng, khuyến mãi, thuế và chi phí nhân sự."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Thương mại điện tử",
+      "url": "/nghe-nghiep/thuong-mai-dien-tu",
+      "desc": "Gần nhất với kinh doanh online, phù hợp người muốn chuyên sâu về sàn, gian hàng, tăng trưởng kênh bán và vận hành thương mại điện tử."
+    },
+    {
+      "title": "Livestream bán hàng",
+      "url": "/nghe-nghiep/livestream-ban-hang",
+      "desc": "Phù hợp người có khả năng giao tiếp, trình bày sản phẩm, tạo niềm tin và chốt đơn trực tiếp qua video."
+    },
+    {
+      "title": "Digital Marketing (Tiếp thị số)",
+      "url": "/nghe-nghiep/digital-marketing",
+      "desc": "Phù hợp người muốn chuyển sâu sang quảng cáo, nội dung, phễu bán hàng, dữ liệu khách hàng và tăng trưởng trực tuyến."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Trung tâm lớn về bán lẻ, thương mại điện tử, kho vận, thương hiệu tiêu dùng, nhà bán hàng và dịch vụ hỗ trợ kinh doanh online."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Thị trường tiêu dùng lớn, nhiều doanh nghiệp bán lẻ, thương hiệu nội địa, đơn vị vận hành sàn và dịch vụ tiếp thị số."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Có lợi thế về dịch vụ, du lịch, công nghệ, sáng tạo nội dung và kết nối thị trường miền Trung sau sáp nhập."
+    ],
+    [
+      "Cần Thơ mới",
+      "Cao",
+      "Đầu mối tiêu dùng, nông sản, đặc sản vùng và kinh doanh online tại khu vực Tây Nam Bộ sau sáp nhập."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Có lợi thế logistics, cảng biển, công nghiệp và tiêu dùng đô thị, phù hợp bán hàng online kết hợp kho vận."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ doanh thu, tin nhắn khách hàng, đơn hàng, đánh giá xấu, hoàn hàng và cạnh tranh giá.",
+        "Các mùa cao điểm như lễ, Tết, ngày đôi, sinh nhật sàn hoặc chiến dịch khuyến mãi thường phải làm việc với cường độ cao.",
+        "Người làm chủ shop chịu áp lực lớn hơn vì phải tự quyết định sản phẩm, dòng tiền, tồn kho và chi phí quảng cáo."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Kinh doanh online có vẻ linh hoạt nhưng thực tế dễ bị cuốn vào tin nhắn, đơn hàng và xử lý khách ngoài giờ.",
+        "Khi chưa có đội ngũ, chủ shop thường phải làm nhiều vai trò cùng lúc: bán hàng, đóng gói, chăm sóc khách, nội dung và tài chính.",
+        "Khi hệ thống vận hành ổn định, có thể chủ động thời gian hơn so với công việc văn phòng truyền thống."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính và điện thoại nhiều dễ gây mỏi mắt, đau cổ, đau lưng và căng thẳng.",
+        "Áp lực doanh thu, tồn kho và phản hồi khách hàng có thể gây stress kéo dài.",
+        "Nếu tự đóng gói và vận hành kho, công việc có thể mệt về thể lực trong mùa cao điểm."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Bán được nhiều chưa chắc có lãi nếu không tính đủ phí sàn, quảng cáo, vận chuyển, hoàn hàng và chi phí nhân sự.",
+        "Sản phẩm kém hoặc nguồn hàng không ổn định có thể phá hỏng toàn bộ kênh bán dù quảng cáo tốt.",
+        "Nhiều shop thất bại không phải vì thiếu khách mà vì quản lý tồn kho, dòng tiền và vận hành yếu."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chọn sản phẩm theo cảm tính mà không kiểm tra nhu cầu, biên lợi nhuận và mức độ cạnh tranh.",
+    "Chạy quảng cáo hoặc khuyến mãi mạnh nhưng không tính đủ giá vốn, phí nền tảng, vận chuyển, hoàn hàng và thuế.",
+    "Chỉ tập trung kéo đơn mới mà bỏ qua chăm sóc khách hàng cũ và tỷ lệ mua lại.",
+    "Không kiểm soát tồn kho, dẫn đến đọng vốn, hết hàng đúng lúc cao điểm hoặc nhập sai sản phẩm.",
+    "Sao chép nội dung, hình ảnh, giá bán của đối thủ mà không có lợi thế riêng."
+  ],
+  "faq": [
+    [
+      "Kinh doanh online có cần bằng cấp không?",
+      "Không bắt buộc. Tuy nhiên, kiến thức về bán hàng, marketing, thương mại điện tử, tài chính cơ bản, chăm sóc khách hàng và vận hành sẽ giúp đi nhanh và bền vững hơn."
+    ],
+    [
+      "Người mới nên bắt đầu kinh doanh online từ đâu?",
+      "Nên bắt đầu từ một nhóm sản phẩm hẹp, có nhu cầu rõ, vốn vừa phải, dễ kiểm soát chất lượng và dễ tạo nội dung. Sau đó thử nghiệm kênh bán, đo số liệu và tối ưu dần."
+    ],
+    [
+      "Kinh doanh online có dễ giàu không?",
+      "Không dễ. Rào cản bắt đầu thấp nhưng cạnh tranh rất cao. Người thành công thường có sản phẩm tốt, hiểu khách hàng, biết vận hành, kiểm soát chi phí và kiên trì tối ưu trong thời gian dài."
+    ],
+    [
+      "AI có thay thế người kinh doanh online không?",
+      "AI sẽ thay thế nhiều việc lặp lại như viết mô tả, trả lời câu hỏi cơ bản, gợi ý nội dung và phân tích số liệu. Nhưng chọn sản phẩm, xây thương hiệu, đàm phán nguồn hàng, xử lý khủng hoảng và ra quyết định kinh doanh vẫn cần con người."
+    ],
+    [
+      "Nên bán trên sàn thương mại điện tử hay mạng xã hội?",
+      "Nên chọn theo sản phẩm, khách hàng và nguồn lực. Sàn phù hợp khi cần lượng truy cập sẵn có và quy trình đơn hàng rõ. Mạng xã hội phù hợp khi sản phẩm cần tư vấn, xây niềm tin, nội dung và cộng đồng."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về marketing, kinh doanh, thương mại điện tử, phân tích dữ liệu và quản trị doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng tốt về quản trị kinh doanh, marketing, kinh tế số và thương mại điện tử.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Thương mại",
+      "strength": "Phù hợp người muốn học thương mại điện tử, bán lẻ, marketing và quản trị kênh phân phối.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Có lợi thế về kinh doanh số, thương mại điện tử, truyền thông số và ứng dụng công nghệ.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Kinh doanh online là nghề có cơ hội thu nhập lớn nhưng cũng là một trong những mảng cạnh tranh mạnh nhất trong kinh tế số. Người mới có thể bắt đầu nhanh, nhưng để tồn tại lâu dài cần biết chọn sản phẩm, kiểm soát dòng tiền, vận hành đơn hàng, chăm sóc khách hàng, làm nội dung, đọc số liệu và tuân thủ pháp lý. Người đi xa trong nghề không chỉ bán hàng giỏi mà phải xây được hệ thống kinh doanh online có lợi nhuận, có thương hiệu và có khả năng mở rộng."
+}

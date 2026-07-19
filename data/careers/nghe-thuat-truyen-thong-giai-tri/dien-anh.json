@@ -1,0 +1,669 @@
+{
+  "context": {
+    "field": "Nghệ thuật – Truyền thông – Giải trí",
+    "fieldUrl": "/linh-vuc/nghe-thuat-truyen-thong-giai-tri",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Điện ảnh",
+  "lead": "Nghề điện ảnh phù hợp với người yêu kể chuyện bằng hình ảnh, chịu được áp lực dự án, làm việc nhóm tốt và có sức bền với lịch quay dài ngày. Đây là lĩnh vực có nhiều vai trò khác nhau, từ trợ lý đoàn phim, điều phối sản xuất, đạo diễn hình ảnh đến quản lý sản xuất phim. Thị trường phim Việt đang tăng sức hút, doanh thu phòng vé và số lượng dự án nội địa cải thiện rõ, nhưng để đi xa người làm điện ảnh cần vượt khỏi đam mê đơn thuần, phát triển năng lực tổ chức đoàn phim, quản lý ngân sách, lịch quay, nhân sự, bản quyền, hậu kỳ, phát hành và quan hệ với nhà đầu tư.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "6/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Yêu hình ảnh và kể chuyện",
+        "ci-good"
+      ],
+      [
+        "Làm việc nhóm tốt",
+        "ci-good"
+      ],
+      [
+        "Chịu được lịch quay dài",
+        "ci-good"
+      ],
+      [
+        "Thu nhập không đều giai đoạn đầu",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại áp lực dự án",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy hình ảnh",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Sáng tạo",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Có tư duy kể chuyện bằng hình ảnh, hiểu nhịp phim, cảm xúc khán giả và ngôn ngữ điện ảnh.",
+      "Làm việc nhóm tốt với đạo diễn, sản xuất, quay phim, âm thanh, ánh sáng, mỹ thuật, diễn viên và hậu kỳ.",
+      "Chịu được áp lực tiến độ, ngân sách, lịch quay, thời tiết, bối cảnh và phát sinh trong đoàn phim.",
+      "Biết biến ý tưởng sáng tạo thành kế hoạch sản xuất khả thi, có người chịu trách nhiệm, có thời hạn và có ngân sách rõ ràng."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Điện ảnh"
+    ],
+    [
+      "Tên quốc tế",
+      "Film Production / Cinema"
+    ],
+    [
+      "Lĩnh vực",
+      "Nghệ thuật – media – giải trí"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sáng tạo, sản xuất, tổ chức dự án, hình ảnh"
+    ],
+    [
+      "Thời gian ổn định",
+      "4–7 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–45"
+    ],
+    [
+      "Môi trường",
+      "Đoàn phim, phim trường, bối cảnh ngoài trời, văn phòng sản xuất, phòng hậu kỳ, sự kiện phát hành"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Đạo diễn, biên kịch, nhà sản xuất, diễn viên, quay phim, thiết kế mỹ thuật, âm thanh, ánh sáng, dựng phim, nhà phát hành, nền tảng chiếu phim, truyền thông, tài trợ, địa phương cấp phép bối cảnh"
+    ]
+  ],
+  "path": [
+    {
+      "key": "film-crew-assistant",
+      "title": "Trợ lý đoàn phim",
+      "income": "7–15 triệu/tháng hoặc tính theo dự án",
+      "desc": "Cấp khởi đầu trong đoàn phim, thường hỗ trợ điều phối hiện trường, chuẩn bị lịch quay, gọi diễn viên, theo dõi đạo cụ, bối cảnh, giấy tờ và các nhu cầu vận hành cơ bản của đoàn.",
+      "insight": "Đây là giai đoạn học nghề thực chiến. Người mới nên ưu tiên hiểu cách một đoàn phim vận hành, ai quyết định việc gì, lịch quay thay đổi ra sao và vì sao kỷ luật hiện trường quan trọng không kém sáng tạo.",
+      "tasks": [
+        "Hỗ trợ chuẩn bị lịch quay, danh sách nhân sự và thông tin bối cảnh",
+        "Liên lạc với diễn viên, bộ phận kỹ thuật, phục trang, đạo cụ và hậu cần",
+        "Theo dõi việc có mặt đúng giờ của các bộ phận trong ngày quay",
+        "Ghi nhận phát sinh và hỗ trợ điều phối theo yêu cầu của trợ lý đạo diễn hoặc sản xuất"
+      ],
+      "skills": [
+        "Giao tiếp đoàn phim",
+        "Quản lý thời gian",
+        "Tổ chức công việc",
+        "Chịu áp lực hiện trường"
+      ],
+      "next": [
+        "Hiểu vai trò của từng bộ phận trong đoàn phim",
+        "Biết đọc lịch quay, kịch bản phân cảnh và yêu cầu bối cảnh",
+        "Rèn thói quen ghi chép, nhắc việc và bàn giao rõ ràng",
+        "Học cách xử lý phát sinh mà không làm gián đoạn nhịp quay"
+      ],
+      "fdi": {
+        "salary": "12–25 triệu/tháng hoặc theo dự án quốc tế",
+        "english": "Tiếng Anh giao tiếp là lợi thế lớn khi làm với ê-kíp nước ngoài, nhà sản xuất quốc tế hoặc đoàn quay quảng cáo.",
+        "skills": "Tổ chức hiện trường, giao tiếp đa văn hóa, hiểu quy trình đoàn phim, sử dụng bảng tính và công cụ quản lý lịch.",
+        "discipline": "Yêu cầu đúng giờ, giữ bí mật nội dung, tuân thủ kỷ luật hiện trường và giao tiếp chuyên nghiệp."
+      }
+    },
+    {
+      "key": "film-production-specialist",
+      "title": "Chuyên viên sản xuất phim",
+      "income": "12–25 triệu/tháng hoặc theo dự án",
+      "desc": "Vị trí phụ trách các mảng sản xuất cụ thể như kế hoạch quay, hậu cần, bối cảnh, ngân sách phần việc, hợp đồng dịch vụ, điều phối nhà cung cấp và hỗ trợ quản lý đoàn phim.",
+      "insight": "Đây là bước chuyển từ hỗ trợ sang chịu trách nhiệm một phần việc rõ ràng. Người làm tốt cần biết biến yêu cầu sáng tạo thành danh sách việc, ngân sách, nhân sự, thời hạn và phương án dự phòng.",
+      "tasks": [
+        "Lập kế hoạch sản xuất cho từng phần việc hoặc từng giai đoạn",
+        "Điều phối bối cảnh, đạo cụ, phục trang, thiết bị, xe cộ và hậu cần",
+        "Theo dõi chi phí, hóa đơn, hợp đồng dịch vụ và tiến độ thực hiện",
+        "Phối hợp với trợ lý đạo diễn, đạo diễn hình ảnh, mỹ thuật, âm thanh và hậu kỳ"
+      ],
+      "skills": [
+        "Lập kế hoạch sản xuất",
+        "Quản lý ngân sách cơ bản",
+        "Điều phối nhà cung cấp",
+        "Giao tiếp và xử lý vấn đề"
+      ],
+      "next": [
+        "Biết lập kế hoạch quay thực tế theo nguồn lực",
+        "Hiểu cách dự trù ngân sách và kiểm soát chi phí nhỏ",
+        "Có khả năng làm việc với nhà cung cấp, bối cảnh và chính quyền địa phương",
+        "Rèn tư duy rủi ro: thời tiết, diễn viên, thiết bị, giấy phép, lịch quay và hậu cần"
+      ],
+      "fdi": {
+        "salary": "20–40 triệu/tháng hoặc theo dự án",
+        "english": "Cần đọc hiểu tài liệu sản xuất, email, lịch quay và có thể trao đổi với đối tác nước ngoài.",
+        "skills": "Lập lịch, điều phối sản xuất, theo dõi ngân sách, quản lý giấy tờ và báo cáo tiến độ.",
+        "discipline": "Yêu cầu hồ sơ rõ ràng, chi phí minh bạch, phản hồi nhanh và tuân thủ quy trình sản xuất."
+      }
+    },
+    {
+      "key": "production-team-leader",
+      "title": "Trưởng nhóm sản xuất",
+      "income": "25–45 triệu/tháng hoặc theo dự án",
+      "desc": "Quản lý một nhóm sản xuất hoặc một cụm công việc lớn trong phim, chịu trách nhiệm phân công nhân sự, theo dõi tiến độ, kiểm soát chi phí và xử lý phát sinh trước, trong và sau quay.",
+      "insight": "Ở cấp này, năng lực quan trọng là quản lý người và quản lý rủi ro. Trưởng nhóm sản xuất không chỉ chạy việc nhanh mà phải biết dự báo điểm nghẽn, giữ nhịp đoàn và bảo vệ ngân sách.",
+      "tasks": [
+        "Phân công công việc cho nhóm sản xuất và trợ lý",
+        "Theo dõi tiến độ chuẩn bị bối cảnh, thiết bị, nhân sự, hậu cần và giấy phép",
+        "Kiểm soát chi phí theo nhóm việc được giao",
+        "Báo cáo tình trạng sản xuất, rủi ro và đề xuất phương án xử lý"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Kiểm soát tiến độ",
+        "Quản lý ngân sách sản xuất",
+        "Giải quyết xung đột"
+      ],
+      "next": [
+        "Có khả năng điều phối nhiều bộ phận cùng lúc",
+        "Biết kiểm soát chi phí theo ngày quay và hạng mục",
+        "Hiểu mối quan hệ giữa sáng tạo, thời gian, ngân sách và chất lượng hình ảnh",
+        "Rèn kỹ năng thương lượng với nhà cung cấp, bối cảnh và nhân sự tự do"
+      ],
+      "fdi": {
+        "salary": "40–70 triệu/tháng hoặc theo dự án",
+        "english": "Cần tiếng Anh làm việc khá để họp sản xuất, báo cáo tiến độ và xử lý yêu cầu từ đối tác quốc tế.",
+        "skills": "Quản lý đội sản xuất, kiểm soát chi phí, lịch quay, giấy phép, an toàn hiện trường và phối hợp hậu kỳ.",
+        "discipline": "Áp lực cao về thời gian, ngân sách, tính bảo mật, hồ sơ chi phí và cam kết với nhà sản xuất."
+      }
+    },
+    {
+      "key": "line-producer",
+      "title": "Đạo diễn sản xuất",
+      "income": "40–80 triệu/tháng hoặc theo dự án",
+      "desc": "Vai trò quản lý sản xuất cấp cao, chịu trách nhiệm biến kịch bản và tầm nhìn sáng tạo thành kế hoạch quay khả thi trong giới hạn ngân sách, lịch trình, nhân sự và nguồn lực.",
+      "insight": "Đạo diễn sản xuất là cầu nối giữa sáng tạo và vận hành. Người làm tốt phải hiểu nghệ thuật, nhưng quyết định hằng ngày lại xoay quanh ngân sách, tiến độ, nhân sự, rủi ro và hiệu quả sản xuất.",
+      "tasks": [
+        "Xây dựng kế hoạch sản xuất tổng thể cho dự án phim",
+        "Quản lý ngân sách, lịch quay, nhân sự chủ chốt và nguồn lực",
+        "Phối hợp với đạo diễn, nhà sản xuất, đạo diễn hình ảnh, mỹ thuật và hậu kỳ",
+        "Ra quyết định khi có phát sinh lớn về lịch, bối cảnh, diễn viên, thiết bị hoặc chi phí"
+      ],
+      "skills": [
+        "Quản trị sản xuất phim",
+        "Lập ngân sách",
+        "Quản lý rủi ro",
+        "Đàm phán và ra quyết định"
+      ],
+      "next": [
+        "Nắm vững toàn bộ vòng đời sản xuất phim từ phát triển dự án đến phát hành",
+        "Biết làm việc với nhà đầu tư, đơn vị phát hành, nền tảng chiếu phim và đối tác truyền thông",
+        "Có năng lực quản lý nhiều dự án hoặc nhiều ê-kíp",
+        "Phát triển tư duy kinh doanh nội dung, doanh thu và danh mục dự án"
+      ],
+      "fdi": {
+        "salary": "70–140 triệu/tháng hoặc theo quy mô dự án",
+        "english": "Cần tiếng Anh làm việc tốt để trao đổi với nhà sản xuất, đạo diễn, quay phim, hãng dịch vụ và đoàn quốc tế.",
+        "skills": "Quản lý sản xuất, ngân sách, lịch quay, hợp đồng, bảo hiểm, giấy phép, an toàn và quy trình làm việc quốc tế.",
+        "discipline": "Chuẩn mực cao về minh bạch ngân sách, bảo mật dự án, an toàn đoàn phim và trách nhiệm tiến độ."
+      }
+    },
+    {
+      "key": "film-production-director",
+      "title": "Giám đốc sản xuất phim",
+      "income": "70–200+ triệu/tháng hoặc theo doanh thu/dự án",
+      "desc": "Cấp quản lý cao trong lộ trình sản xuất phim, chịu trách nhiệm chiến lược sản xuất, danh mục dự án, ngân sách lớn, nhân sự chủ chốt, đối tác đầu tư, phát hành và hiệu quả kinh doanh nội dung.",
+      "insight": "Ở cấp giám đốc sản xuất phim, kinh nghiệm đoàn phim chỉ là nền tảng. Điều quan trọng hơn là năng lực phát triển dự án, gọi vốn, quản trị danh mục, kiểm soát rủi ro pháp lý, phân phối và tạo mô hình sản xuất bền vững.",
+      "tasks": [
+        "Xây dựng chiến lược sản xuất và danh mục dự án phim",
+        "Làm việc với nhà đầu tư, đạo diễn, biên kịch, phát hành, truyền thông và nền tảng chiếu phim",
+        "Quản lý ngân sách lớn, hợp đồng, bản quyền, nhân sự chủ chốt và rủi ro dự án",
+        "Định hướng tiêu chuẩn sản xuất, hiệu quả thương mại và vị thế của hãng phim hoặc đơn vị sản xuất"
+      ],
+      "skills": [
+        "Chiến lược sản xuất phim",
+        "Quản trị danh mục dự án",
+        "Gọi vốn và làm việc với nhà đầu tư",
+        "Lãnh đạo cấp cao"
+      ],
+      "next": [
+        "Sáng lập hoặc điều hành hãng phim",
+        "Mở rộng sang sản xuất phim truyền hình, phim nền tảng số hoặc nội dung thương mại",
+        "Tham gia đầu tư, phát hành hoặc quản lý bản quyền nội dung",
+        "Xây dựng hệ sinh thái sáng tạo gồm biên kịch, đạo diễn, sản xuất, hậu kỳ và truyền thông"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng hoặc theo dự án, doanh thu và quyền lợi sản xuất",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với quỹ đầu tư, liên hoan phim, đơn vị phát hành, nền tảng quốc tế và đối tác đồng sản xuất.",
+        "skills": "Phát triển dự án, gọi vốn, chiến lược phát hành, quản lý bản quyền, pháp lý sản xuất, lãnh đạo và quản trị rủi ro.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch tài chính, năng lực ra quyết định, bảo vệ thương hiệu và chịu trách nhiệm với hiệu quả dự án."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "tro-ly-dao-dien",
+      "title": "Trợ lý đạo diễn",
+      "short": "Hỗ trợ đạo diễn và đoàn phim trong việc triển khai lịch quay, phân cảnh, diễn viên, nhịp hiện trường và thông tin sáng tạo.",
+      "subtitle": "Vai trò cầu nối giữa đạo diễn, sản xuất và các bộ phận trong ngày quay.",
+      "role": "Đảm bảo ý đồ đạo diễn được truyền đạt đúng cho các bộ phận và ngày quay diễn ra theo kế hoạch.",
+      "responsibilities": [
+        "Hỗ trợ đạo diễn theo dõi phân cảnh, diễn viên, bối cảnh và tiến độ quay.",
+        "Phối hợp với sản xuất, quay phim, âm thanh, mỹ thuật, phục trang và diễn viên.",
+        "Nhắc lịch, gọi diễn viên, kiểm tra sự sẵn sàng của hiện trường và ghi nhận thay đổi trong ngày quay."
+      ],
+      "tasks": [
+        "Đọc kịch bản, phân tích phân cảnh và chuẩn bị thông tin cho ngày quay.",
+        "Theo dõi lịch quay, thứ tự cảnh quay và tình trạng diễn viên.",
+        "Truyền đạt yêu cầu của đạo diễn đến các bộ phận liên quan.",
+        "Hỗ trợ kiểm soát nhịp làm việc tại hiện trường."
+      ],
+      "skills": [
+        "Đọc kịch bản",
+        "Giao tiếp hiện trường",
+        "Tổ chức cảnh quay",
+        "Bình tĩnh dưới áp lực"
+      ],
+      "degree": [
+        "Đại học, cao đẳng hoặc khóa đào tạo về đạo diễn, điện ảnh, truyền thông, sân khấu, báo chí hoặc ngành liên quan.",
+        "Có thể đi lên từ kinh nghiệm thực tế ở đoàn phim, phim ngắn, quảng cáo, video ca nhạc hoặc dự án sinh viên."
+      ],
+      "day": [
+        "Trước ca quay kiểm tra lịch, phân cảnh, diễn viên, đạo cụ và yêu cầu đạo diễn.",
+        "Trong ca phối hợp các bộ phận, theo dõi tiến độ và hỗ trợ xử lý phát sinh.",
+        "Sau ca ghi nhận cảnh đã quay, cảnh còn tồn, thay đổi và việc cần chuẩn bị cho hôm sau."
+      ],
+      "next": "Có thể phát triển theo hướng trợ lý đạo diễn cấp cao, đạo diễn, điều phối đoàn phim hoặc sản xuất nếu mạnh về tổ chức."
+    },
+    {
+      "key": "dieu-phoi-doan-phim",
+      "title": "Điều phối đoàn phim",
+      "short": "Điều phối lịch quay, nhân sự, bối cảnh, thiết bị, hậu cần và thông tin giữa các bộ phận trong đoàn phim.",
+      "subtitle": "Vai trò vận hành quan trọng giúp đoàn phim chạy đúng kế hoạch.",
+      "role": "Kết nối các bộ phận để lịch quay, con người, thiết bị, bối cảnh và hậu cần được chuẩn bị đúng thời điểm.",
+      "responsibilities": [
+        "Đảm bảo các bộ phận nhận đúng thông tin và có mặt đúng giờ.",
+        "Theo dõi tiến độ chuẩn bị trước ngày quay và phát sinh trong ngày quay.",
+        "Phối hợp với sản xuất, trợ lý đạo diễn, bối cảnh, thiết bị, vận chuyển, hậu cần và an toàn."
+      ],
+      "tasks": [
+        "Lập và cập nhật lịch làm việc cho các bộ phận.",
+        "Điều phối xe cộ, bữa ăn, địa điểm, thiết bị và thông tin liên lạc.",
+        "Nhắc việc, theo dõi người phụ trách và tổng hợp tình trạng chuẩn bị.",
+        "Bàn giao thông tin giữa ngày quay, hậu kỳ và bộ phận sản xuất."
+      ],
+      "skills": [
+        "Điều phối lịch",
+        "Quản lý danh sách việc",
+        "Giao tiếp liên bộ phận",
+        "Xử lý phát sinh"
+      ],
+      "degree": [
+        "Phù hợp với người học điện ảnh, truyền thông, tổ chức sự kiện, quản trị dự án, du lịch, khách sạn hoặc ngành dịch vụ.",
+        "Kinh nghiệm làm đoàn phim, sự kiện, sản xuất nội dung hoặc quảng cáo là lợi thế."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch quay, danh sách nhân sự, bối cảnh, phương tiện và thiết bị.",
+        "Trong ngày theo dõi tiến độ, nhắc việc, cập nhật thay đổi và hỗ trợ các bộ phận.",
+        "Cuối ngày tổng hợp việc đã xong, việc tồn và kế hoạch ngày tiếp theo."
+      ],
+      "next": "Có thể phát triển lên chuyên viên sản xuất phim, trưởng nhóm sản xuất hoặc đạo diễn sản xuất."
+    },
+    {
+      "key": "dao-dien-hinh-anh",
+      "title": "Đạo diễn hình ảnh",
+      "short": "Chịu trách nhiệm ngôn ngữ hình ảnh, ánh sáng, khung hình, chuyển động máy và cảm xúc thị giác của bộ phim.",
+      "subtitle": "Vai trò sáng tạo chủ chốt, làm việc sát với đạo diễn và bộ phận quay – ánh sáng.",
+      "role": "Biến ý đồ câu chuyện thành phong cách hình ảnh cụ thể, kiểm soát chất lượng hình ảnh từ tiền kỳ đến quay và phối hợp hậu kỳ màu sắc.",
+      "responsibilities": [
+        "Xây dựng phong cách hình ảnh phù hợp với kịch bản và ý đồ đạo diễn.",
+        "Lựa chọn góc máy, ống kính, ánh sáng, chuyển động máy và bố cục.",
+        "Phối hợp với quay phim, ánh sáng, mỹ thuật, phục trang và hậu kỳ để giữ tính nhất quán hình ảnh."
+      ],
+      "tasks": [
+        "Đọc kịch bản và xây dựng định hướng hình ảnh.",
+        "Khảo sát bối cảnh cùng đạo diễn, mỹ thuật và sản xuất.",
+        "Thiết kế ánh sáng, khung hình, chuyển động máy cho từng cảnh quan trọng.",
+        "Làm việc với hậu kỳ màu sắc để hoàn thiện cảm xúc thị giác."
+      ],
+      "skills": [
+        "Ngôn ngữ hình ảnh",
+        "Ánh sáng điện ảnh",
+        "Bố cục khung hình",
+        "Phối hợp sáng tạo"
+      ],
+      "degree": [
+        "Đại học hoặc khóa đào tạo về quay phim, điện ảnh, nhiếp ảnh, mỹ thuật, truyền thông hình ảnh hoặc ngành liên quan.",
+        "Portfolio, kinh nghiệm phim ngắn, quảng cáo, video ca nhạc và khả năng kể chuyện bằng hình ảnh quan trọng hơn bằng cấp đơn thuần."
+      ],
+      "day": [
+        "Tiền kỳ đọc kịch bản, họp với đạo diễn, khảo sát bối cảnh và thử phong cách hình ảnh.",
+        "Trong ngày quay kiểm soát ánh sáng, khung hình, máy quay và phối hợp với các bộ phận.",
+        "Hậu kỳ trao đổi với dựng phim và chỉnh màu để giữ đúng tinh thần hình ảnh."
+      ],
+      "next": "Có thể phát triển thành đạo diễn hình ảnh cấp cao, đạo diễn phim, giám đốc hình ảnh cho hãng sản xuất hoặc chuyển sang quảng cáo cao cấp."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tổ chức sản xuất",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp đoàn phim",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý lịch quay",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý ngân sách",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Tư duy hình ảnh",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm và công cụ",
+      "items": [
+        {
+          "text": "Excel hoặc Google Sheets",
+          "url": ""
+        },
+        {
+          "text": "Công cụ quản lý dự án",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm lập lịch quay",
+          "url": ""
+        },
+        {
+          "text": "Adobe Premiere Pro",
+          "url": ""
+        },
+        {
+          "text": "DaVinci Resolve",
+          "url": ""
+        },
+        {
+          "text": "Frame.io",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và đào tạo",
+      "items": [
+        {
+          "text": "Đào tạo sản xuất phim",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo đạo diễn hoặc trợ lý đạo diễn",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo quay phim và ánh sáng",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo quản lý dự án sáng tạo",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành điện ảnh",
+          "url": ""
+        },
+        {
+          "text": "Hiểu bản quyền và hợp đồng sản xuất",
+          "url": ""
+        },
+        {
+          "text": "Mạng lưới diễn viên, bối cảnh và nhà cung cấp",
+          "url": ""
+        },
+        {
+          "text": "Kinh nghiệm phim ngắn, quảng cáo hoặc video ca nhạc",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Lên ý tưởng hình ảnh và tham khảo phong cách",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ tạo hình tham khảo, bảng tâm trạng, gợi ý cảnh quay và phong cách ánh sáng, nhưng vẫn cần con người kiểm soát ngôn ngữ điện ảnh và cảm xúc."
+    ],
+    [
+      "Viết bản nháp kế hoạch sản xuất",
+      "Trung bình",
+      "AI có thể giúp tạo danh sách việc, bảng lịch quay mẫu, dự trù rủi ro và tóm tắt kịch bản, nhưng cần người sản xuất kiểm tra thực tế ngân sách, bối cảnh và nhân sự."
+    ],
+    [
+      "Dựng thử và xử lý hậu kỳ cơ bản",
+      "Trung bình – cao",
+      "Công cụ AI có thể hỗ trợ cắt thô, lọc âm, tạo phụ đề, chỉnh màu tham khảo và xử lý hình ảnh, làm giảm thời gian cho tác vụ lặp lại."
+    ],
+    [
+      "Điều phối đoàn phim và ra quyết định hiện trường",
+      "Thấp – trung bình",
+      "Các quyết định liên quan đến con người, thời tiết, bối cảnh, diễn viên, ngân sách và rủi ro pháp lý vẫn cần người có kinh nghiệm chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI như công cụ tiền kỳ, tham khảo hình ảnh, lập kế hoạch và hậu kỳ thay vì xem AI là đối thủ.",
+      "Nâng cấp từ làm tác vụ đơn lẻ sang quản lý dự án, ngân sách, lịch quay, nhân sự, bản quyền và phát hành.",
+      "Xây dựng tư duy kể chuyện, gu thẩm mỹ, khả năng chỉ đạo con người và hiểu khán giả.",
+      "Biết phối hợp giữa sản xuất truyền thống, nội dung số, nền tảng chiếu phim và truyền thông mạng xã hội.",
+      "Phát triển hồ sơ dự án thực tế, mạng lưới trong ngành và năng lực gọi vốn hoặc tìm tài trợ."
+    ]
+  },
+  "forecast": [
+    [
+      "Phim Việt tăng sức hút phòng vé",
+      "Năm 2025 ghi nhận nhiều phim Việt đạt doanh thu cao, cho thấy khán giả nội địa ngày càng sẵn sàng trả tiền cho nội dung trong nước khi chất lượng đủ tốt."
+    ],
+    [
+      "Sản xuất nội dung mở rộng ngoài phim rạp",
+      "Ngoài điện ảnh chiếu rạp, nhu cầu nhân sự còn đến từ phim nền tảng số, phim ngắn, quảng cáo, video ca nhạc, nội dung thương hiệu và truyền thông mạng xã hội."
+    ],
+    [
+      "AI làm thay đổi tiền kỳ và hậu kỳ",
+      "Các công cụ AI sẽ hỗ trợ mạnh ở giai đoạn ý tưởng, hình ảnh tham khảo, phụ đề, dựng thử và xử lý hậu kỳ, nhưng năng lực kể chuyện, điều phối đoàn phim và sản xuất vẫn là lợi thế của con người."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Producer",
+      "url": "/nghe-nghiep/producer",
+      "desc": "Phù hợp người muốn chuyển sâu sang vai trò phát triển dự án, gọi vốn, tổ chức sản xuất, làm việc với đạo diễn, nhà đầu tư, phát hành và truyền thông."
+    },
+    {
+      "title": "Quay dựng video",
+      "url": "/nghe-nghiep/quay-dung-video",
+      "desc": "Phù hợp người muốn chuyển sang sản xuất nội dung linh hoạt hơn cho quảng cáo, mạng xã hội, doanh nghiệp, video ca nhạc hoặc nội dung thương hiệu."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Trung tâm lớn về sản xuất phim, quảng cáo, truyền hình, nội dung số, nghệ sĩ, hãng sản xuất, hậu kỳ và truyền thông giải trí."
+    ],
+    [
+      "Hà Nội",
+      "Cao",
+      "Có nhiều đơn vị truyền hình, truyền thông, quảng cáo, sản xuất nội dung, trường đào tạo nghệ thuật và dự án phim độc lập."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Trung bình – cao",
+      "Sau sáp nhập với Quảng Nam, khu vực có lợi thế bối cảnh biển, đô thị, di sản, du lịch và sự kiện, phù hợp quay phim, quảng cáo và dự án nội dung du lịch."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Trung bình – cao",
+      "Khu vực Nha Trang – Cam Ranh có lợi thế bối cảnh biển, nghỉ dưỡng, du lịch, phù hợp phim, quảng cáo, video ca nhạc và nội dung thương hiệu."
+    ],
+    [
+      "Huế mới",
+      "Trung bình",
+      "Có bối cảnh di sản, văn hóa, kiến trúc cổ và tiềm năng cho phim lịch sử, phim nghệ thuật, tài liệu và nội dung du lịch văn hóa."
+    ],
+    [
+      "Lâm Đồng mới",
+      "Trung bình",
+      "Khu vực có Đà Lạt và nhiều bối cảnh thiên nhiên, khí hậu, nghỉ dưỡng; phù hợp phim độc lập, quảng cáo, video ca nhạc và nội dung du lịch."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao theo dự án, đặc biệt trong giai đoạn tiền kỳ, quay chính, sát hạn hậu kỳ hoặc gần ngày phát hành.",
+        "Lịch quay có thể kéo dài từ sáng sớm đến khuya, làm cuối tuần, quay xa nhà hoặc thay đổi liên tục theo thời tiết, diễn viên và bối cảnh.",
+        "Sai sót nhỏ về lịch, giấy phép, thiết bị, bối cảnh hoặc ngân sách có thể gây chậm cả đoàn và phát sinh chi phí lớn."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Giai đoạn giữa các dự án có thể linh hoạt, nhưng khi vào đoàn phim thường rất khó giữ lịch sinh hoạt ổn định.",
+        "Người mới thường phải nhận nhiều việc nhỏ, thời gian thất thường và thu nhập chưa đều.",
+        "Khi lên quản lý sản xuất, quyền chủ động tăng nhưng trách nhiệm với ngân sách, nhân sự và tiến độ cũng lớn hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Lịch quay dài, thiếu ngủ, di chuyển nhiều và áp lực cảm xúc có thể ảnh hưởng sức khỏe thể chất lẫn tinh thần.",
+        "Làm ngoài trời, bối cảnh khó, đêm khuya hoặc môi trường đông người cần chú ý an toàn và sức bền.",
+        "Cần rèn thể lực, ngủ bù hợp lý, ăn uống đúng và biết quản lý căng thẳng trong giai đoạn cao điểm."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Điện ảnh không chỉ là sáng tạo; phần lớn công việc là tổ chức, thương lượng, chờ đợi, xử lý lỗi và quản lý con người.",
+        "Người không có mạng lưới quan hệ và hồ sơ dự án thực tế sẽ khó có cơ hội tốt dù học đúng ngành.",
+        "Thu nhập có thể cao ở dự án lớn, nhưng giai đoạn đầu thường không đều và cần tích lũy uy tín qua từng dự án."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung vào đam mê sáng tạo mà xem nhẹ ngân sách, lịch quay, hợp đồng và kỷ luật đoàn phim.",
+    "Không xây dựng hồ sơ dự án thực tế như phim ngắn, quảng cáo, video ca nhạc hoặc nội dung thương hiệu.",
+    "Không ghi chép, bàn giao và lưu trữ thông tin sản xuất rõ ràng.",
+    "Thiếu kỹ năng giao tiếp với nhiều nhóm tính cách khác nhau trong đoàn phim.",
+    "Không cập nhật công cụ hậu kỳ, AI, nền tảng phát hành và xu hướng khán giả mới."
+  ],
+  "faq": [
+    [
+      "Nghề điện ảnh có dễ xin việc không?",
+      "Không dễ theo kiểu tuyển dụng đại trà, vì cơ hội thường đến qua dự án, mạng lưới quan hệ và hồ sơ thực tế. Tuy nhiên, nếu mở rộng sang quảng cáo, nội dung số, video ca nhạc và truyền thông thương hiệu thì cơ hội việc làm rộng hơn."
+    ],
+    [
+      "Muốn làm điện ảnh có bắt buộc học đúng trường điện ảnh không?",
+      "Không bắt buộc tuyệt đối, nhưng học đúng ngành giúp có nền tảng, mạng lưới và môi trường thực hành. Người trái ngành vẫn có thể vào nghề nếu có kỹ năng, thái độ tốt, portfolio và kinh nghiệm dự án."
+    ],
+    [
+      "Trợ lý đoàn phim có thể lên giám đốc sản xuất phim không?",
+      "Có thể, nhưng thường cần nhiều năm làm dự án, hiểu quy trình sản xuất, ngân sách, nhân sự, pháp lý, hậu kỳ, phát hành và có uy tín với đạo diễn, nhà sản xuất, nhà đầu tư."
+    ],
+    [
+      "Đạo diễn hình ảnh có thuộc lộ trình sản xuất phim không?",
+      "Đạo diễn hình ảnh là hướng chuyên môn sáng tạo về hình ảnh, không hoàn toàn cùng trục với quản lý sản xuất. Tuy nhiên, trong ngành điện ảnh, hiểu vai trò này rất quan trọng vì sản xuất phải phối hợp chặt với quay phim, ánh sáng, mỹ thuật và hậu kỳ."
+    ],
+    [
+      "AI có thay thế người làm điện ảnh không?",
+      "AI sẽ thay đổi mạnh cách làm ý tưởng, hình ảnh tham khảo, dựng thử, phụ đề và hậu kỳ. Nhưng kể chuyện, chỉ đạo diễn viên, điều phối đoàn phim, quản lý ngân sách, đàm phán và chịu trách nhiệm dự án vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Đại học Sân khấu – Điện ảnh Hà Nội",
+      "strength": "Phù hợp người muốn học đạo diễn, quay phim, biên kịch, sản xuất và các chuyên ngành điện ảnh chính quy.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Sân khấu – Điện ảnh TP.HCM",
+      "strength": "Có môi trường gần trung tâm sản xuất giải trí phía Nam, phù hợp người muốn tham gia đoàn phim, sân khấu, truyền hình và nội dung giải trí.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Văn Lang",
+      "strength": "Có các hướng đào tạo truyền thông, mỹ thuật, thiết kế, điện ảnh và sản xuất nội dung gần với nhu cầu thị trường.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Hoa Sen",
+      "strength": "Phù hợp người quan tâm truyền thông, quản trị sáng tạo, sản xuất nội dung và môi trường thực hành dự án.",
+      "url": ""
+    },
+    {
+      "name": "Đại học RMIT Việt Nam",
+      "strength": "Có lợi thế về truyền thông, sản xuất nội dung, tiếng Anh, tư duy quốc tế và kết nối ngành sáng tạo.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Điện ảnh là nghề giàu sức hút nhưng cạnh tranh cao, thu nhập giai đoạn đầu không ổn định và đòi hỏi sức bền dự án rất lớn. Người phù hợp không chỉ có đam mê hình ảnh mà còn cần kỷ luật, khả năng làm việc nhóm, quản lý lịch quay, ngân sách, nhân sự và rủi ro. Trong bối cảnh phim Việt tăng trưởng, nội dung số mở rộng và AI thay đổi quy trình sáng tạo, người đi xa sẽ là người biết kết hợp gu nghệ thuật, năng lực sản xuất, công nghệ, mạng lưới ngành và tư duy kinh doanh nội dung."
+}

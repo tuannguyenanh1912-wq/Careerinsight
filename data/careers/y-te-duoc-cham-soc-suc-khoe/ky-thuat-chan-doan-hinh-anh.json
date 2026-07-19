@@ -1,0 +1,654 @@
+{
+  "context": {
+    "field": "Y tế – Dược – Chăm sóc sức khỏe",
+    "fieldUrl": "/linh-vuc/y-te-duoc-cham-soc-suc-khoe",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Kỹ thuật chẩn đoán hình ảnh",
+  "lead": "Kỹ thuật chẩn đoán hình ảnh phù hợp với người cẩn thận, có nền tảng khoa học tự nhiên, thích công nghệ y tế và muốn làm việc trong môi trường bệnh viện, phòng khám hoặc trung tâm chẩn đoán. Nghề này trực tiếp vận hành các thiết bị như X-quang, chụp cắt lớp vi tính CT và cộng hưởng từ MRI để tạo hình ảnh phục vụ bác sĩ chẩn đoán, điều trị và theo dõi bệnh. Để đi xa, kỹ thuật viên không chỉ biết bấm máy mà cần hiểu giải phẫu, tư thế chụp, an toàn bức xạ, quy trình kiểm soát chất lượng hình ảnh, giao tiếp với người bệnh và phối hợp chặt chẽ với bác sĩ chẩn đoán hình ảnh.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Thích công nghệ y tế",
+        "ci-good"
+      ],
+      [
+        "Chịu được môi trường bệnh viện",
+        "ci-good"
+      ],
+      [
+        "Ca trực và áp lực người bệnh",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người thiếu kiên nhẫn",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic kỹ thuật",
+        "Cao"
+      ],
+      [
+        "Giao tiếp với người bệnh",
+        "Cao"
+      ],
+      [
+        "Tập trung chi tiết",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Cẩn thận trong kiểm tra thông tin người bệnh, chỉ định chụp, vùng chụp và quy trình an toàn.",
+      "Hiểu giải phẫu hình ảnh, tư thế chụp và các yếu tố ảnh hưởng đến chất lượng phim.",
+      "Biết trấn an, hướng dẫn và hỗ trợ người bệnh trong quá trình chụp.",
+      "Có ý thức cao về an toàn bức xạ, chống nhiễm khuẩn, bảo mật dữ liệu y tế và đạo đức nghề nghiệp."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Kỹ thuật chẩn đoán hình ảnh"
+    ],
+    [
+      "Tên quốc tế",
+      "Medical Imaging Technologist / Radiologic Technologist"
+    ],
+    [
+      "Lĩnh vực",
+      "Y tế – dược – chăm sóc sức khỏe"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật y học, thiết bị y tế, chăm sóc người bệnh"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–40"
+    ],
+    [
+      "Môi trường",
+      "Bệnh viện, phòng khám, trung tâm chẩn đoán hình ảnh, đơn vị tầm soát sức khỏe"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Bác sĩ chẩn đoán hình ảnh, bác sĩ lâm sàng, điều dưỡng, kỹ sư thiết bị y tế, bộ phận kiểm soát nhiễm khuẩn, quản lý chất lượng, an toàn bức xạ"
+    ]
+  ],
+  "path": [
+    {
+      "key": "ky-thuat-vien-chan-doan-hinh-anh",
+      "title": "Kỹ thuật viên chẩn đoán hình ảnh",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, thường thực hiện các kỹ thuật chụp cơ bản, chuẩn bị người bệnh, kiểm tra chỉ định và hỗ trợ bác sĩ trong quy trình tạo hình ảnh.",
+      "insight": "Giai đoạn này quan trọng nhất là xây nền tảng đúng: nhận diện người bệnh, chọn tư thế chụp, tuân thủ quy trình an toàn và tạo hình ảnh đủ chất lượng để bác sĩ đọc kết quả.",
+      "tasks": [
+        "Tiếp nhận người bệnh và kiểm tra chỉ định chụp",
+        "Chuẩn bị phòng chụp, thiết bị và vật tư cần thiết",
+        "Hướng dẫn tư thế người bệnh và thực hiện kỹ thuật chụp theo quy trình",
+        "Kiểm tra chất lượng hình ảnh trước khi chuyển bác sĩ đọc kết quả"
+      ],
+      "skills": [
+        "Giải phẫu hình ảnh cơ bản",
+        "Tư thế chụp X-quang",
+        "Giao tiếp với người bệnh",
+        "An toàn bức xạ cơ bản"
+      ],
+      "next": [
+        "Nắm chắc quy trình chụp X-quang thường quy",
+        "Hiểu chỉ định, chống chỉ định và lưu ý an toàn cơ bản",
+        "Rèn kỹ năng xử lý người bệnh đau, yếu, cao tuổi hoặc khó hợp tác",
+        "Biết phát hiện ảnh lỗi và chụp lại đúng cách khi cần"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Đọc hiểu thuật ngữ thiết bị, hướng dẫn vận hành và hồ sơ kỹ thuật bằng tiếng Anh là lợi thế.",
+        "skills": "Vận hành thiết bị số, lưu trữ hình ảnh y tế, quy trình an toàn, kiểm soát nhiễm khuẩn và giao tiếp chuẩn dịch vụ.",
+        "discipline": "Yêu cầu cao về đúng quy trình, đúng người bệnh, đúng chỉ định, bảo mật thông tin và tuân thủ chuẩn chất lượng bệnh viện."
+      }
+    },
+    {
+      "key": "ky-thuat-vien-cap-cao",
+      "title": "Kỹ thuật viên cấp cao",
+      "income": "15–25 triệu/tháng",
+      "desc": "Thành thạo nhiều kỹ thuật chụp hơn, có thể phụ trách CT, MRI hoặc các ca khó, đồng thời hướng dẫn kỹ thuật viên mới và hỗ trợ kiểm soát chất lượng hình ảnh.",
+      "insight": "Đây là giai đoạn chuyển từ làm đúng quy trình sang làm chủ chất lượng hình ảnh. Người giỏi cần hiểu sâu thông số kỹ thuật, giải phẫu, an toàn và phối hợp tốt với bác sĩ.",
+      "tasks": [
+        "Thực hiện các kỹ thuật chụp phức tạp hơn",
+        "Điều chỉnh thông số để tối ưu chất lượng hình ảnh",
+        "Hỗ trợ xử lý sự cố kỹ thuật thông thường",
+        "Hướng dẫn kỹ thuật viên mới và kiểm tra tuân thủ quy trình"
+      ],
+      "skills": [
+        "Kỹ thuật CT hoặc MRI",
+        "Kiểm soát chất lượng hình ảnh",
+        "Xử lý tình huống người bệnh",
+        "Hướng dẫn nghiệp vụ"
+      ],
+      "next": [
+        "Thành thạo ít nhất một mảng chuyên sâu như X-quang, CT hoặc MRI",
+        "Biết nhận diện lỗi kỹ thuật, ảnh nhiễu, sai tư thế hoặc sai vùng chụp",
+        "Hiểu quy trình cấp cứu, chụp có thuốc cản quang và theo dõi phản ứng bất lợi",
+        "Rèn kỹ năng đào tạo nội bộ và phối hợp nhóm"
+      ],
+      "fdi": {
+        "salary": "20–35 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu thiết bị, quy trình chất lượng và có thể giao tiếp cơ bản với người bệnh hoặc chuyên gia nước ngoài.",
+        "skills": "CT, MRI, hệ thống lưu trữ và truyền hình ảnh y tế, kiểm soát chất lượng, an toàn bức xạ và an toàn cộng hưởng từ.",
+        "discipline": "Áp lực cao hơn về chuẩn hóa hình ảnh, thời gian phục vụ, trải nghiệm người bệnh và báo cáo sự cố."
+      }
+    },
+    {
+      "key": "truong-nhom-chan-doan-hinh-anh",
+      "title": "Trưởng nhóm chẩn đoán hình ảnh",
+      "income": "22–40 triệu/tháng",
+      "desc": "Quản lý nhóm kỹ thuật viên trong một ca, một khu vực máy hoặc một đơn vị kỹ thuật; chịu trách nhiệm phân công, kiểm soát quy trình, hỗ trợ ca khó và báo cáo vận hành.",
+      "insight": "Trưởng nhóm cần giỏi chuyên môn nhưng đồng thời phải biết tổ chức ca trực, điều phối người bệnh, giảm thời gian chờ và giữ chất lượng hình ảnh ổn định.",
+      "tasks": [
+        "Phân công kỹ thuật viên theo ca và theo máy",
+        "Theo dõi lưu lượng người bệnh và thời gian chờ",
+        "Kiểm tra tuân thủ an toàn, quy trình và chất lượng hình ảnh",
+        "Phối hợp với bác sĩ, điều dưỡng, tiếp đón và kỹ sư thiết bị"
+      ],
+      "skills": [
+        "Quản lý ca trực",
+        "Điều phối quy trình chụp",
+        "Kiểm soát chất lượng",
+        "Giao tiếp liên khoa"
+      ],
+      "next": [
+        "Biết xây dựng quy trình thao tác chuẩn cho từng kỹ thuật",
+        "Có khả năng đào tạo, đánh giá và kèm cặp kỹ thuật viên",
+        "Hiểu chỉ số vận hành như thời gian chờ, số ca chụp, tỷ lệ chụp lại và sự cố",
+        "Rèn năng lực báo cáo, cải tiến quy trình và quản lý chất lượng"
+      ],
+      "fdi": {
+        "salary": "35–55 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để đọc quy trình, trao đổi với hãng thiết bị và hỗ trợ tiêu chuẩn bệnh viện quốc tế.",
+        "skills": "Quản lý vận hành phòng chụp, kiểm soát chất lượng hình ảnh, an toàn người bệnh, đào tạo nội bộ và báo cáo số liệu.",
+        "discipline": "Yêu cầu cao về tính kỷ luật, chuẩn hóa quy trình, ghi nhận sự cố và cải tiến liên tục."
+      }
+    },
+    {
+      "key": "truong-khoa-chan-doan-hinh-anh",
+      "title": "Trưởng khoa chẩn đoán hình ảnh",
+      "income": "35–70 triệu/tháng",
+      "desc": "Vị trí quản lý cấp khoa hoặc đơn vị kỹ thuật hình ảnh, chịu trách nhiệm vận hành nhân sự, thiết bị, quy trình, an toàn, chất lượng dịch vụ và phối hợp chuyên môn với bác sĩ.",
+      "insight": "Ở cấp trưởng khoa, năng lực kỹ thuật chỉ là nền tảng. Điều quan trọng hơn là quản trị con người, quy trình, thiết bị, an toàn, ngân sách và chất lượng phục vụ người bệnh.",
+      "tasks": [
+        "Quản lý nhân sự kỹ thuật và lịch vận hành thiết bị",
+        "Kiểm soát quy trình an toàn bức xạ, an toàn MRI và kiểm soát nhiễm khuẩn",
+        "Phối hợp với bác sĩ để nâng chất lượng chẩn đoán",
+        "Đề xuất mua sắm, bảo trì, nâng cấp thiết bị và đào tạo nhân sự"
+      ],
+      "skills": [
+        "Quản lý khoa phòng",
+        "Quản lý thiết bị y tế",
+        "An toàn người bệnh",
+        "Cải tiến chất lượng dịch vụ"
+      ],
+      "next": [
+        "Nắm vững quản trị vận hành khoa chẩn đoán hình ảnh",
+        "Hiểu tài chính thiết bị, công suất máy và hiệu quả đầu tư",
+        "Biết xây dựng quy trình chất lượng, đào tạo và đánh giá năng lực",
+        "Phát triển tư duy quản lý hệ thống và chuẩn hóa dịch vụ"
+      ],
+      "fdi": {
+        "salary": "60–100 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để xử lý tài liệu thiết bị, tiêu chuẩn chất lượng, họp với chuyên gia và làm việc trong hệ thống bệnh viện quốc tế.",
+        "skills": "Quản trị vận hành, kiểm soát chất lượng, quản lý rủi ro, quản lý thiết bị, dữ liệu y tế và trải nghiệm người bệnh.",
+        "discipline": "Áp lực cao về công suất, chất lượng, sự cố an toàn, nhân sự và tuân thủ tiêu chuẩn."
+      }
+    },
+    {
+      "key": "giam-doc-ky-thuat-hinh-anh",
+      "title": "Giám đốc kỹ thuật hình ảnh",
+      "income": "60–150+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong hệ thống chẩn đoán hình ảnh, phụ trách chiến lược kỹ thuật, tiêu chuẩn vận hành, đầu tư thiết bị, nhân sự, chất lượng hình ảnh và chuyển đổi số hình ảnh y tế.",
+      "insight": "Ở cấp này, người làm nghề cần nhìn vượt khỏi từng phòng chụp để quản trị toàn bộ hệ thống hình ảnh: công suất, chất lượng, chi phí, an toàn, dữ liệu, thiết bị và trải nghiệm người bệnh.",
+      "tasks": [
+        "Xây dựng chiến lược phát triển hệ thống kỹ thuật hình ảnh",
+        "Quản lý tiêu chuẩn kỹ thuật, chất lượng, an toàn và dữ liệu hình ảnh",
+        "Tham gia quyết định đầu tư, mua sắm, bảo trì và nâng cấp thiết bị",
+        "Phát triển đội ngũ kỹ thuật viên, trưởng nhóm và quản lý khoa phòng"
+      ],
+      "skills": [
+        "Chiến lược kỹ thuật hình ảnh",
+        "Quản trị hệ thống y tế",
+        "Quản lý đầu tư thiết bị",
+        "Lãnh đạo cấp cao"
+      ],
+      "next": [
+        "Mở rộng sang quản lý vận hành bệnh viện",
+        "Tư vấn triển khai trung tâm chẩn đoán hình ảnh",
+        "Quản lý chất lượng hoặc chuyển đổi số y tế",
+        "Làm việc với hãng thiết bị, chuỗi phòng khám hoặc hệ thống bệnh viện"
+      ],
+      "fdi": {
+        "salary": "100–250+ triệu/tháng tùy quy mô hệ thống",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn y tế, hãng thiết bị, chuyên gia quốc tế và đội ngũ đa quốc gia.",
+        "skills": "Quản trị chiến lược, đầu tư thiết bị, tiêu chuẩn chất lượng, an toàn người bệnh, dữ liệu hình ảnh y tế và lãnh đạo hệ thống.",
+        "discipline": "Áp lực rất cao về hiệu quả đầu tư, an toàn, uy tín chuyên môn, năng suất vận hành và chuẩn hóa toàn hệ thống."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-thuat-vien-x-quang",
+      "title": "Kỹ thuật viên X-quang",
+      "short": "Thực hiện các kỹ thuật chụp X-quang thường quy, hỗ trợ bác sĩ tạo hình ảnh phục vụ chẩn đoán.",
+      "subtitle": "Vị trí nền tảng và phổ biến nhất trong kỹ thuật chẩn đoán hình ảnh.",
+      "role": "Chuẩn bị người bệnh, chọn tư thế chụp, vận hành máy X-quang và kiểm tra chất lượng phim trước khi chuyển bác sĩ đọc kết quả.",
+      "responsibilities": [
+        "Đảm bảo chụp đúng người bệnh, đúng chỉ định và đúng vùng cần khảo sát.",
+        "Tuân thủ nguyên tắc an toàn bức xạ cho người bệnh, nhân viên và người đi kèm.",
+        "Tạo hình ảnh rõ, đúng tư thế, hạn chế chụp lại không cần thiết."
+      ],
+      "tasks": [
+        "Kiểm tra thông tin người bệnh và phiếu chỉ định.",
+        "Hướng dẫn người bệnh thay đồ, tháo vật kim loại nếu cần.",
+        "Đặt tư thế chụp và điều chỉnh thông số phù hợp.",
+        "Kiểm tra chất lượng ảnh, lưu trữ và chuyển hình ảnh lên hệ thống."
+      ],
+      "skills": [
+        "Tư thế chụp X-quang",
+        "An toàn bức xạ",
+        "Giao tiếp với người bệnh",
+        "Kiểm tra chất lượng ảnh"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành kỹ thuật hình ảnh y học, kỹ thuật xét nghiệm và hình ảnh y học hoặc ngành phù hợp theo quy định tuyển dụng của cơ sở y tế.",
+        "Cần được đào tạo và phân công đúng phạm vi chuyên môn, đặc biệt với thiết bị phát tia X."
+      ],
+      "day": [
+        "Sáng kiểm tra máy, phòng chụp, danh sách người bệnh và vật tư bảo hộ.",
+        "Trong ngày thực hiện chụp theo chỉ định, hướng dẫn tư thế và kiểm tra hình ảnh.",
+        "Cuối ca bàn giao tình trạng máy, số ca, sự cố nếu có và hồ sơ liên quan."
+      ],
+      "next": "Muốn phát triển cần học thêm CT, MRI, an toàn bức xạ nâng cao, kiểm soát chất lượng và quy trình cấp cứu."
+    },
+    {
+      "key": "ky-thuat-vien-mri",
+      "title": "Kỹ thuật viên MRI",
+      "short": "Vận hành máy cộng hưởng từ MRI, chuẩn bị người bệnh, chọn chuỗi chụp và đảm bảo an toàn từ trường.",
+      "subtitle": "Mảng chuyên sâu, đòi hỏi kiến thức kỹ thuật, an toàn và khả năng hướng dẫn người bệnh tốt.",
+      "role": "Thực hiện kỹ thuật chụp cộng hưởng từ theo chỉ định, kiểm tra chống chỉ định, hướng dẫn người bệnh và tối ưu chất lượng hình ảnh.",
+      "responsibilities": [
+        "Sàng lọc an toàn MRI trước khi đưa người bệnh vào phòng chụp.",
+        "Lựa chọn chương trình chụp phù hợp với vùng khảo sát và chỉ định.",
+        "Theo dõi người bệnh trong quá trình chụp, đặc biệt với người sợ không gian kín hoặc cần nằm lâu."
+      ],
+      "tasks": [
+        "Kiểm tra vật kim loại, thiết bị cấy ghép và các yếu tố nguy cơ.",
+        "Giải thích quy trình chụp và hướng dẫn người bệnh giữ yên.",
+        "Chọn chuỗi chụp, mặt phẳng chụp và thông số phù hợp.",
+        "Kiểm tra ảnh nhiễu, ảnh mờ, sai vùng hoặc cần bổ sung chuỗi chụp."
+      ],
+      "skills": [
+        "An toàn cộng hưởng từ",
+        "Giải phẫu hình ảnh MRI",
+        "Lựa chọn chuỗi chụp",
+        "Hỗ trợ người bệnh lo lắng hoặc khó hợp tác"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành kỹ thuật hình ảnh y học hoặc ngành phù hợp, sau đó được đào tạo thực hành MRI tại cơ sở y tế.",
+        "Ưu tiên người có kinh nghiệm X-quang hoặc CT trước khi chuyển sang MRI."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch chụp, bảng sàng lọc an toàn và tình trạng máy.",
+        "Trong ngày tiếp nhận người bệnh, thực hiện sàng lọc, chụp và theo dõi quá trình chụp.",
+        "Cuối ngày kiểm tra dữ liệu hình ảnh, báo cáo sự cố và bàn giao ca."
+      ],
+      "next": "Có thể phát triển thành kỹ thuật viên cấp cao, phụ trách mảng MRI hoặc trưởng nhóm chẩn đoán hình ảnh."
+    },
+    {
+      "key": "ky-thuat-vien-ct",
+      "title": "Kỹ thuật viên CT",
+      "short": "Vận hành máy chụp cắt lớp vi tính CT, thực hiện chụp thường quy, chụp cấp cứu và chụp có thuốc cản quang theo quy trình.",
+      "subtitle": "Mảng có áp lực cao vì thường liên quan đến cấp cứu, chấn thương, đột quỵ và bệnh lý phức tạp.",
+      "role": "Chuẩn bị người bệnh, vận hành máy CT, phối hợp dùng thuốc cản quang khi có chỉ định và đảm bảo hình ảnh đủ chất lượng cho bác sĩ chẩn đoán.",
+      "responsibilities": [
+        "Đảm bảo chụp đúng vùng, đúng kỹ thuật và đúng thời điểm theo chỉ định.",
+        "Theo dõi người bệnh khi chụp có thuốc cản quang và phối hợp xử trí khi có phản ứng bất lợi.",
+        "Kiểm soát liều tia và hạn chế chụp lại không cần thiết."
+      ],
+      "tasks": [
+        "Kiểm tra chỉ định, thông tin người bệnh và lưu ý lâm sàng.",
+        "Chuẩn bị đường truyền hoặc phối hợp điều dưỡng khi chụp có thuốc cản quang.",
+        "Cài đặt chương trình chụp, vùng quét và thông số phù hợp.",
+        "Tái tạo hình ảnh, kiểm tra chất lượng và chuyển dữ liệu cho bác sĩ."
+      ],
+      "skills": [
+        "Kỹ thuật CT",
+        "An toàn bức xạ",
+        "Theo dõi thuốc cản quang",
+        "Xử lý ca cấp cứu"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành kỹ thuật hình ảnh y học hoặc ngành phù hợp, được đào tạo vận hành CT theo quy trình của cơ sở y tế.",
+        "Ưu tiên người chịu được áp lực cấp cứu và làm việc theo ca."
+      ],
+      "day": [
+        "Sáng kiểm tra máy, thuốc cản quang, vật tư và danh sách ca chụp.",
+        "Trong ngày thực hiện chụp thường quy, chụp cấp cứu, tái tạo hình ảnh và phối hợp bác sĩ.",
+        "Cuối ca bàn giao tình trạng máy, thuốc, sự cố và các ca cần theo dõi."
+      ],
+      "next": "Có thể phát triển lên kỹ thuật viên cấp cao, trưởng nhóm CT hoặc quản lý vận hành phòng chụp."
+    }
+  ],
+  "skills": [
+    {
+      "name": "An toàn bức xạ",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Tư thế chụp và giải phẫu hình ảnh",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Vận hành thiết bị chẩn đoán hình ảnh",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp với người bệnh",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm soát chất lượng hình ảnh",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Thiết bị và hệ thống",
+      "items": [
+        {
+          "text": "Máy X-quang kỹ thuật số",
+          "url": ""
+        },
+        {
+          "text": "Máy CT",
+          "url": ""
+        },
+        {
+          "text": "Máy MRI",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống lưu trữ và truyền hình ảnh y tế PACS",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống thông tin chẩn đoán hình ảnh RIS",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị bảo hộ và đo liều bức xạ",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và đào tạo",
+      "items": [
+        {
+          "text": "Đào tạo an toàn bức xạ",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo vận hành CT",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo an toàn MRI",
+          "url": ""
+        },
+        {
+          "text": "Kiểm soát nhiễm khuẩn trong cơ sở y tế",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành hình ảnh y học",
+          "url": ""
+        },
+        {
+          "text": "Tin học y tế",
+          "url": ""
+        },
+        {
+          "text": "Quản lý chất lượng bệnh viện",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Hỗ trợ phát hiện bất thường trên hình ảnh",
+      "Cao",
+      "AI có thể hỗ trợ bác sĩ và kỹ thuật viên nhận diện dấu hiệu bất thường, ưu tiên ca nghi ngờ và giảm bỏ sót, nhưng không thay thế trách nhiệm chuyên môn của con người."
+    ],
+    [
+      "Tối ưu quy trình chụp và chất lượng ảnh",
+      "Trung bình – cao",
+      "Phần mềm có thể gợi ý thông số, giảm nhiễu, tái tạo ảnh và hỗ trợ kiểm tra chất lượng hình ảnh."
+    ],
+    [
+      "Tự động hóa lưu trữ, phân loại và báo cáo kỹ thuật",
+      "Cao",
+      "Hệ thống số có thể tự động hóa nhiều phần việc hành chính như lưu ảnh, chuyển ảnh, mã hóa dữ liệu và tạo báo cáo vận hành."
+    ],
+    [
+      "Hướng dẫn, trấn an và theo dõi người bệnh trực tiếp",
+      "Thấp",
+      "Người bệnh vẫn cần kỹ thuật viên trực tiếp hướng dẫn, quan sát, hỗ trợ tư thế, xử lý lo lắng và phản ứng bất thường."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách làm việc với hệ thống hình ảnh số, PACS, RIS và các công cụ hỗ trợ bằng AI.",
+      "Nâng cấp từ vận hành máy đơn thuần sang kiểm soát chất lượng hình ảnh, an toàn và trải nghiệm người bệnh.",
+      "Hiểu nguyên lý ảnh, lỗi kỹ thuật, nhiễu ảnh và cách tối ưu thông số thay vì chỉ làm theo mẫu.",
+      "Phát triển kỹ năng giao tiếp, xử lý người bệnh khó hợp tác, người bệnh cấp cứu và người bệnh lo lắng.",
+      "Cập nhật quy định an toàn bức xạ, an toàn MRI, bảo mật dữ liệu y tế và tiêu chuẩn chất lượng bệnh viện."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu chẩn đoán hình ảnh tiếp tục tăng",
+      "Dân số già hóa, tầm soát bệnh, khám sức khỏe định kỳ, cấp cứu và điều trị chuyên sâu làm tăng nhu cầu X-quang, CT, MRI tại bệnh viện và phòng khám."
+    ],
+    [
+      "Thiết bị ngày càng số hóa và chuyên sâu",
+      "Kỹ thuật viên cần làm quen với hệ thống hình ảnh số, lưu trữ dữ liệu, tái tạo ảnh, giảm liều tia và quy trình vận hành chuẩn."
+    ],
+    [
+      "AI làm thay đổi cách làm việc nhưng không xóa vai trò kỹ thuật viên",
+      "AI hỗ trợ phân tích ảnh và tối ưu quy trình, nhưng kỹ thuật viên vẫn cần trực tiếp chuẩn bị người bệnh, vận hành thiết bị, đảm bảo an toàn và xử lý tình huống tại phòng chụp."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Y tế công cộng",
+      "url": "/nghe-nghiep/y-te-cong-cong",
+      "desc": "Phù hợp người muốn chuyển từ kỹ thuật bệnh viện sang phòng ngừa bệnh, quản lý chương trình sức khỏe, truyền thông y tế, dữ liệu sức khỏe cộng đồng và cải thiện hệ thống chăm sóc sức khỏe."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Tập trung nhiều bệnh viện tuyến cuối, bệnh viện tư, phòng khám đa khoa, trung tâm tầm soát và hệ thống y tế chất lượng cao sau sắp xếp đơn vị hành chính."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Là trung tâm y tế lớn với nhiều bệnh viện trung ương, bệnh viện chuyên khoa, trường y và cơ sở chẩn đoán hình ảnh hiện đại."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Đóng vai trò trung tâm y tế khu vực miền Trung, nhu cầu đến từ bệnh viện công, tư nhân, du lịch y tế và các cơ sở khám sức khỏe."
+    ],
+    [
+      "Cần Thơ mới",
+      "Cao",
+      "Là trung tâm y tế vùng Đồng bằng sông Cửu Long, có nhu cầu kỹ thuật viên cho bệnh viện tuyến vùng, phòng khám và cơ sở chẩn đoán."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Nhu cầu đến từ hệ thống bệnh viện, khu công nghiệp, khám sức khỏe doanh nghiệp và các cơ sở y tế khu vực duyên hải phía Bắc."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng vào giờ cao điểm, ca cấp cứu, ca chụp CT, MRI phức tạp hoặc khi người bệnh đông.",
+        "Sai sót trong nhận diện người bệnh, vùng chụp hoặc quy trình an toàn có thể ảnh hưởng trực tiếp đến kết quả chẩn đoán.",
+        "Công việc yêu cầu tập trung cao, giao tiếp tốt và tuân thủ quy trình nghiêm ngặt."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Bệnh viện lớn có thể có ca trực, làm cuối tuần hoặc trực cấp cứu.",
+        "Phòng khám tư và trung tâm chẩn đoán có lịch ổn định hơn nhưng có thể làm ngoài giờ theo nhu cầu người bệnh.",
+        "Khi lên quản lý, lịch làm việc có thể chủ động hơn nhưng trách nhiệm về nhân sự, thiết bị và chất lượng tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Cần tuân thủ nghiêm an toàn bức xạ, sử dụng bảo hộ và theo dõi liều chiếu xạ nghề nghiệp khi làm với thiết bị phát tia.",
+        "Công việc đứng, di chuyển, hỗ trợ người bệnh và trực ca có thể gây mệt mỏi thể chất.",
+        "Áp lực giao tiếp với người bệnh đau, lo lắng hoặc cấp cứu có thể gây căng thẳng tinh thần."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Kỹ thuật viên giỏi không chỉ biết vận hành máy mà còn phải biết làm người bệnh hợp tác để hình ảnh đạt chất lượng.",
+        "Một ảnh chụp tốt phụ thuộc nhiều vào tư thế, hướng dẫn, thông số và sự cẩn thận của kỹ thuật viên.",
+        "Muốn tăng thu nhập và vị trí, cần học mảng chuyên sâu như CT, MRI, quản lý chất lượng, an toàn và vận hành hệ thống."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học cách vận hành máy mà không hiểu giải phẫu và tư thế chụp.",
+    "Không kiểm tra kỹ thông tin người bệnh, chỉ định, vùng chụp và chống chỉ định.",
+    "Xem nhẹ an toàn bức xạ, an toàn MRI và kiểm soát nhiễm khuẩn.",
+    "Không rèn kỹ năng giao tiếp với người bệnh, đặc biệt người bệnh đau, già yếu hoặc lo lắng.",
+    "Không cập nhật công nghệ hình ảnh số, hệ thống lưu trữ hình ảnh, AI hỗ trợ và quy trình chất lượng."
+  ],
+  "faq": [
+    [
+      "Kỹ thuật chẩn đoán hình ảnh có dễ xin việc không?",
+      "Có nhu cầu khá ổn định vì bệnh viện, phòng khám và trung tâm chẩn đoán đều cần nhân sự vận hành X-quang, CT, MRI. Tuy nhiên, vị trí tốt thường yêu cầu bằng cấp phù hợp, kỹ năng thực hành tốt, tuân thủ an toàn và có khả năng làm việc theo ca."
+    ],
+    [
+      "Nghề này có nguy hiểm vì tia X không?",
+      "Nếu làm đúng quy trình, dùng bảo hộ, kiểm soát liều và tuân thủ quy định an toàn thì rủi ro được kiểm soát. Nghề này đòi hỏi ý thức an toàn rất cao, đặc biệt với X-quang và CT."
+    ],
+    [
+      "MRI có dùng tia X không?",
+      "MRI không dùng tia X như X-quang hoặc CT, nhưng có yêu cầu an toàn rất nghiêm ngặt về từ trường, vật kim loại, thiết bị cấy ghép và theo dõi người bệnh trong quá trình chụp."
+    ],
+    [
+      "Mất bao lâu để lên kỹ thuật viên cấp cao?",
+      "Thông thường cần khoảng 3–5 năm nếu làm thực tế đều, thành thạo nhiều kỹ thuật, hiểu kiểm soát chất lượng hình ảnh và có khả năng hướng dẫn người mới."
+    ],
+    [
+      "AI có làm kỹ thuật viên chẩn đoán hình ảnh mất việc không?",
+      "AI sẽ hỗ trợ mạnh trong phân tích ảnh, kiểm tra chất lượng và quản lý dữ liệu. Tuy nhiên, kỹ thuật viên vẫn rất cần trong chuẩn bị người bệnh, vận hành thiết bị, đảm bảo an toàn, xử lý tình huống và phối hợp lâm sàng."
+    ],
+    [
+      "Người mới nên học gì để theo nghề này?",
+      "Nên học giải phẫu, sinh lý, vật lý hình ảnh, tư thế chụp, an toàn bức xạ, kiểm soát nhiễm khuẩn, giao tiếp với người bệnh và kỹ năng sử dụng hệ thống hình ảnh số."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kỹ thuật Y tế Hải Dương",
+      "strength": "Có thế mạnh đào tạo các ngành kỹ thuật y học, trong đó có kỹ thuật hình ảnh y học và thực hành bệnh viện.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược TP.HCM",
+      "strength": "Môi trường y khoa lớn, phù hợp người muốn học nền tảng y học, kỹ thuật hình ảnh và làm việc trong hệ thống bệnh viện.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Hà Nội",
+      "strength": "Có nền tảng y khoa mạnh, gần nhiều bệnh viện tuyến cuối và môi trường thực hành chuyên sâu.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược Cần Thơ",
+      "strength": "Phù hợp người muốn học và làm việc trong hệ thống y tế vùng Đồng bằng sông Cửu Long.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Kỹ thuật chẩn đoán hình ảnh là nghề ổn định, có vai trò quan trọng trong y học hiện đại và phù hợp với người cẩn thận, yêu công nghệ y tế, có trách nhiệm với người bệnh. Nghề này chịu ảnh hưởng rõ từ số hóa và AI, nhưng không dễ bị thay thế vì vẫn cần con người trực tiếp chuẩn bị người bệnh, vận hành thiết bị, đảm bảo an toàn và kiểm soát chất lượng hình ảnh. Để đi xa, kỹ thuật viên cần nâng cấp từ thao tác máy sang chuyên sâu CT, MRI, an toàn, quản lý chất lượng, vận hành khoa phòng và dữ liệu hình ảnh y tế."
+}

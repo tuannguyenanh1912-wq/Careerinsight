@@ -1,0 +1,674 @@
+{
+  "context": {
+    "field": "Nhân sự – Hành chính – Pháp lý doanh nghiệp",
+    "fieldUrl": "/linh-vuc/nhan-su-hanh-chinh-phap-ly-doanh-nghiep",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Tuyển dụng – Talent Acquisition",
+  "lead": "Nghề tuyển dụng – Talent Acquisition phù hợp với người thích làm việc với con người, có khả năng giao tiếp, đánh giá ứng viên, hiểu nhu cầu nhân sự của doanh nghiệp và chịu được áp lực chỉ tiêu tuyển dụng. Đây là nghề giữ vai trò quan trọng trong tăng trưởng doanh nghiệp, đặc biệt ở các ngành công nghệ, sản xuất, bán lẻ, tài chính, dịch vụ và các công ty có tốc độ mở rộng nhanh. Để đi xa, người làm tuyển dụng cần vượt khỏi việc đăng tin và lọc hồ sơ, phát triển năng lực thu hút nhân tài, phân tích thị trường lao động, xây dựng thương hiệu tuyển dụng, phỏng vấn theo năng lực, tư vấn tuyển dụng cho quản lý và sử dụng dữ liệu trong tuyển dụng.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích giao tiếp",
+        "ci-good"
+      ],
+      [
+        "Nhạy với con người",
+        "ci-good"
+      ],
+      [
+        "Chịu áp lực chỉ tiêu",
+        "ci-good"
+      ],
+      [
+        "Nhiều việc gấp và thay đổi",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại bị từ chối",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Đọc hiểu con người",
+        "Rất cao"
+      ],
+      [
+        "Logic dữ liệu",
+        "Trung bình – cao"
+      ],
+      [
+        "Thuyết phục",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu nhu cầu tuyển dụng thật sự của doanh nghiệp, không chỉ nhận yêu cầu tuyển người.",
+      "Biết tìm kiếm, tiếp cận và nuôi dưỡng ứng viên phù hợp trước khi họ chủ động ứng tuyển.",
+      "Có khả năng phỏng vấn, đánh giá động lực, năng lực, mức độ phù hợp văn hóa và rủi ro nghỉ việc.",
+      "Biết làm việc với quản lý tuyển dụng, thương lượng lương, quản lý dữ liệu và cải thiện trải nghiệm ứng viên."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Tuyển dụng – Talent Acquisition"
+    ],
+    [
+      "Tên quốc tế",
+      "Recruiter / Talent Acquisition Specialist"
+    ],
+    [
+      "Lĩnh vực",
+      "Nhân sự – hành chính – pháp lý doanh nghiệp"
+    ],
+    [
+      "Nhóm tính chất",
+      "Con người, giao tiếp, dữ liệu, tư vấn nội bộ"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–40"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, doanh nghiệp, công ty tuyển dụng, môi trường trực tuyến"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Ứng viên, quản lý tuyển dụng, cộng đồng nghề nghiệp, trường đại học, đơn vị đào tạo, công ty săn đầu người, bộ phận nhân sự, truyền thông nội bộ, pháp chế lao động"
+    ]
+  ],
+  "path": [
+    {
+      "key": "recruitment-specialist",
+      "title": "Chuyên viên tuyển dụng",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề tuyển dụng, thường phụ trách đăng tin, lọc hồ sơ, gọi ứng viên, sắp xếp phỏng vấn và theo dõi quy trình tuyển dụng cho các vị trí phổ thông hoặc chuyên môn cơ bản.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên học cách hiểu yêu cầu tuyển dụng, viết tin tuyển dụng rõ ràng, lọc hồ sơ đúng tiêu chí, giao tiếp chuyên nghiệp và cập nhật dữ liệu ứng viên đầy đủ.",
+      "tasks": [
+        "Đăng tin tuyển dụng trên các kênh phù hợp",
+        "Tìm kiếm và sàng lọc hồ sơ ứng viên",
+        "Gọi điện, nhắn tin, đặt lịch phỏng vấn",
+        "Theo dõi tiến độ tuyển dụng và cập nhật dữ liệu ứng viên"
+      ],
+      "skills": [
+        "Giao tiếp ứng viên",
+        "Sàng lọc hồ sơ",
+        "Viết tin tuyển dụng",
+        "Quản lý dữ liệu cơ bản"
+      ],
+      "next": [
+        "Hiểu rõ quy trình tuyển dụng từ nhận yêu cầu đến nhận việc",
+        "Biết phân tích mô tả công việc và tiêu chí tuyển dụng",
+        "Rèn kỹ năng phỏng vấn sơ bộ và đánh giá động lực ứng viên",
+        "Quản lý dữ liệu ứng viên chính xác, có thể báo cáo nguồn ứng viên và tỷ lệ chuyển đổi cơ bản"
+      ],
+      "fdi": {
+        "salary": "15–25 triệu/tháng",
+        "english": "Cần đọc hiểu mô tả công việc, hồ sơ ứng viên và email bằng tiếng Anh; giao tiếp tiếng Anh là lợi thế rõ.",
+        "skills": "Tìm kiếm ứng viên, sàng lọc hồ sơ, quản lý hệ thống tuyển dụng, giao tiếp chuyên nghiệp và báo cáo dữ liệu.",
+        "discipline": "Yêu cầu quy trình rõ ràng, phản hồi ứng viên đúng hạn, bảo mật thông tin và tuân thủ quy định nội bộ cao hơn."
+      }
+    },
+    {
+      "key": "senior-recruitment-specialist",
+      "title": "Chuyên viên tuyển dụng cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách các vị trí khó hơn, có khả năng tự xây dựng nguồn ứng viên, tư vấn cho quản lý tuyển dụng, xử lý nhiều vị trí cùng lúc và cải thiện hiệu quả tuyển dụng.",
+      "insight": "Đây là bước chuyển từ làm quy trình tuyển dụng sang tư vấn tuyển dụng. Người làm tốt cần hiểu thị trường nhân sự, mức lương, hành vi ứng viên và cách thuyết phục cả ứng viên lẫn quản lý tuyển dụng.",
+      "tasks": [
+        "Tìm kiếm ứng viên chủ động cho các vị trí khó",
+        "Phỏng vấn sơ bộ và đánh giá mức độ phù hợp",
+        "Tư vấn tiêu chí tuyển dụng cho quản lý",
+        "Theo dõi chỉ số tuyển dụng và cải thiện nguồn ứng viên"
+      ],
+      "skills": [
+        "Tìm kiếm ứng viên chủ động",
+        "Phỏng vấn theo năng lực",
+        "Tư vấn tuyển dụng",
+        "Phân tích thị trường lương"
+      ],
+      "next": [
+        "Có khả năng xây dựng nguồn ứng viên dài hạn",
+        "Biết làm việc với quản lý tuyển dụng khó tính",
+        "Hiểu dữ liệu tuyển dụng như thời gian tuyển, tỷ lệ đạt phỏng vấn và tỷ lệ nhận việc",
+        "Bắt đầu hướng dẫn chuyên viên tuyển dụng mới"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt nếu tuyển vị trí chuyên môn, công nghệ, quản lý hoặc làm việc với quản lý nước ngoài.",
+        "skills": "Tìm kiếm ứng viên chủ động, phỏng vấn theo năng lực, quản lý dữ liệu tuyển dụng, xây dựng nguồn ứng viên.",
+        "discipline": "Yêu cầu báo cáo minh bạch, quy trình phê duyệt chặt chẽ và khả năng phối hợp với nhiều phòng ban."
+      }
+    },
+    {
+      "key": "recruitment-team-leader",
+      "title": "Trưởng nhóm tuyển dụng",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý một nhóm tuyển dụng, phân bổ chỉ tiêu, theo dõi tiến độ, hỗ trợ xử lý vị trí khó và đảm bảo chất lượng tuyển dụng cho một khối hoặc nhiều phòng ban.",
+      "insight": "Trưởng nhóm tuyển dụng cần chuyển từ tuyển tốt cá nhân sang quản lý năng suất đội nhóm. Điểm khác biệt nằm ở khả năng lập kế hoạch, huấn luyện đội ngũ, ưu tiên vị trí quan trọng và xử lý xung đột giữa nhu cầu kinh doanh và thực tế thị trường.",
+      "tasks": [
+        "Lập kế hoạch tuyển dụng theo tuần, tháng hoặc quý",
+        "Phân công vị trí cho các thành viên trong nhóm",
+        "Theo dõi chỉ số tuyển dụng và chất lượng ứng viên",
+        "Hỗ trợ xử lý vị trí khó, thương lượng đề nghị nhận việc và cải thiện quy trình"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Lập kế hoạch tuyển dụng",
+        "Phân tích dữ liệu tuyển dụng",
+        "Huấn luyện chuyên viên tuyển dụng"
+      ],
+      "next": [
+        "Biết dự báo nhu cầu tuyển dụng theo kế hoạch kinh doanh",
+        "Xây dựng quy trình tuyển dụng thống nhất cho nhóm",
+        "Có khả năng quản lý thương hiệu tuyển dụng ở cấp phòng ban",
+        "Rèn kỹ năng báo cáo với lãnh đạo và làm việc với nhiều quản lý tuyển dụng"
+      ],
+      "fdi": {
+        "salary": "45–75 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, báo cáo và phối hợp với quản lý nước ngoài hoặc khu vực.",
+        "skills": "Quản lý đội tuyển dụng, phân tích dữ liệu, xây dựng nguồn ứng viên, cải thiện trải nghiệm ứng viên và chuẩn hóa quy trình.",
+        "discipline": "Áp lực cao về chỉ tiêu, thời gian tuyển, chất lượng tuyển và tuân thủ quy trình tuyển dụng công bằng."
+      }
+    },
+    {
+      "key": "recruitment-manager",
+      "title": "Trưởng phòng tuyển dụng",
+      "income": "45–90 triệu/tháng",
+      "desc": "Quản lý toàn bộ hoạt động tuyển dụng của doanh nghiệp hoặc một đơn vị kinh doanh lớn, chịu trách nhiệm kế hoạch nhân sự đầu vào, ngân sách tuyển dụng, thương hiệu tuyển dụng, dữ liệu và hiệu quả tuyển dụng.",
+      "insight": "Ở cấp trưởng phòng, tuyển dụng không còn là xử lý vị trí trống mà là năng lực giúp doanh nghiệp có đúng người đúng lúc. Người làm tốt phải kết nối kế hoạch kinh doanh, ngân sách nhân sự, thương hiệu nhà tuyển dụng, dữ liệu thị trường và năng lực đội ngũ tuyển dụng.",
+      "tasks": [
+        "Xây dựng chiến lược và kế hoạch tuyển dụng",
+        "Quản lý ngân sách, kênh tuyển dụng và đối tác tuyển dụng",
+        "Thiết kế quy trình tuyển dụng và tiêu chuẩn đánh giá ứng viên",
+        "Báo cáo dữ liệu tuyển dụng, rủi ro nhân sự và năng lực đáp ứng của thị trường"
+      ],
+      "skills": [
+        "Chiến lược tuyển dụng",
+        "Quản lý ngân sách tuyển dụng",
+        "Thương hiệu nhà tuyển dụng",
+        "Quản trị quy trình và dữ liệu"
+      ],
+      "next": [
+        "Nắm vững kế hoạch nhân sự theo chiến lược kinh doanh",
+        "Có năng lực xây dựng thương hiệu tuyển dụng dài hạn",
+        "Biết tối ưu chi phí tuyển dụng và chất lượng tuyển",
+        "Phát triển tư duy lãnh đạo nhân sự và quản trị tổ chức"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với lãnh đạo, vùng hoặc tập đoàn mẹ.",
+        "skills": "Hoạch định tuyển dụng, quản lý thương hiệu nhà tuyển dụng, dữ liệu tuyển dụng, quản lý đối tác, quản lý đội nhóm.",
+        "discipline": "Chuẩn mực cao về bảo mật thông tin, tuyển dụng công bằng, báo cáo số liệu và trách nhiệm với kế hoạch nhân sự."
+      }
+    },
+    {
+      "key": "talent-acquisition-director",
+      "title": "Giám đốc tuyển dụng",
+      "income": "80–200+ triệu/tháng",
+      "desc": "Cấp lãnh đạo cao trong mảng tuyển dụng, chịu trách nhiệm chiến lược thu hút nhân tài, năng lực nhân sự đầu vào, thương hiệu nhà tuyển dụng, hệ sinh thái nguồn ứng viên và khả năng đáp ứng nhu cầu tăng trưởng của doanh nghiệp.",
+      "insight": "Ở cấp giám đốc tuyển dụng, kỹ năng tuyển từng vị trí chỉ là nền tảng. Điều quan trọng hơn là xây dựng hệ thống thu hút nhân tài, dự báo nhu cầu nhân lực, cạnh tranh trên thị trường lao động, quản lý rủi ro nhân tài và đồng hành với chiến lược tăng trưởng.",
+      "tasks": [
+        "Xây dựng chiến lược thu hút nhân tài cấp doanh nghiệp",
+        "Quản lý hệ thống tuyển dụng, dữ liệu, ngân sách và đội ngũ",
+        "Làm việc với ban lãnh đạo về kế hoạch nhân sự, năng lực tổ chức và rủi ro thiếu hụt nhân tài",
+        "Phát triển thương hiệu nhà tuyển dụng, nguồn ứng viên chiến lược và mô hình tuyển dụng dài hạn"
+      ],
+      "skills": [
+        "Chiến lược nhân tài",
+        "Lãnh đạo cấp cao",
+        "Phân tích thị trường lao động",
+        "Quản trị hệ thống tuyển dụng"
+      ],
+      "next": [
+        "Mở rộng sang Giám đốc nhân sự",
+        "Lãnh đạo chiến lược nhân tài cấp tập đoàn",
+        "Tư vấn nhân sự hoặc săn đầu người cấp cao",
+        "Tham gia hoạch định tổ chức, kế nhiệm và năng lực lãnh đạo"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với lãnh đạo tập đoàn, đối tác quốc tế và thị trường nhân tài khu vực.",
+        "skills": "Chiến lược nhân tài, phân tích dữ liệu nhân sự, thương hiệu nhà tuyển dụng, quản trị thay đổi, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, bảo mật, tốc độ ra quyết định và trách nhiệm lớn với năng lực tăng trưởng của doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-tuyen-dung",
+      "title": "Chuyên viên tuyển dụng",
+      "short": "Tìm kiếm, sàng lọc, liên hệ ứng viên và điều phối quy trình phỏng vấn.",
+      "subtitle": "Vị trí nền tảng, phổ biến trong hầu hết doanh nghiệp có bộ phận nhân sự.",
+      "role": "Thực hiện quy trình tuyển dụng từ đăng tin, tìm hồ sơ, gọi ứng viên, sắp xếp phỏng vấn đến hỗ trợ nhận việc.",
+      "responsibilities": [
+        "Đảm bảo có đủ ứng viên phù hợp cho các vị trí được giao.",
+        "Duy trì trải nghiệm ứng viên chuyên nghiệp trong quá trình tuyển dụng.",
+        "Cập nhật dữ liệu ứng viên, tiến độ phỏng vấn và kết quả tuyển dụng đầy đủ."
+      ],
+      "tasks": [
+        "Đăng tin tuyển dụng và cập nhật thông tin vị trí.",
+        "Tìm kiếm, lọc hồ sơ và liên hệ ứng viên.",
+        "Sắp xếp lịch phỏng vấn với quản lý tuyển dụng.",
+        "Theo dõi kết quả phỏng vấn, đề nghị nhận việc và ngày đi làm."
+      ],
+      "skills": [
+        "Giao tiếp",
+        "Sàng lọc hồ sơ",
+        "Viết tin tuyển dụng",
+        "Quản lý thời gian"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành quản trị nhân lực, quản trị kinh doanh, tâm lý học, truyền thông, kinh tế hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có kỹ năng giao tiếp, học nhanh và hiểu thị trường lao động."
+      ],
+      "day": [
+        "Sáng kiểm tra vị trí cần tuyển, hồ sơ mới và lịch phỏng vấn.",
+        "Trong ngày tìm kiếm, liên hệ ứng viên, đặt lịch và cập nhật dữ liệu.",
+        "Cuối ngày báo cáo tiến độ, số lượng ứng viên phù hợp và các vị trí đang gặp khó."
+      ],
+      "next": "Muốn lên chuyên viên tuyển dụng cấp cao cần giỏi tìm kiếm ứng viên chủ động, phỏng vấn sơ bộ, tư vấn quản lý tuyển dụng và đọc dữ liệu tuyển dụng."
+    },
+    {
+      "key": "chuyen-vien-thu-hut-nhan-tai",
+      "title": "Chuyên viên thu hút nhân tài",
+      "short": "Xây dựng nguồn ứng viên, tiếp cận nhân sự tiềm năng và phát triển thương hiệu nhà tuyển dụng.",
+      "subtitle": "Phù hợp doanh nghiệp cạnh tranh nhân tài cao hoặc cần tuyển các vị trí khó.",
+      "role": "Chủ động tìm kiếm, xây dựng quan hệ và nuôi dưỡng nhóm ứng viên tiềm năng trước khi doanh nghiệp có nhu cầu tuyển gấp.",
+      "responsibilities": [
+        "Tạo nguồn ứng viên chất lượng cho các vị trí chiến lược.",
+        "Duy trì quan hệ với ứng viên tiềm năng và cộng đồng nghề nghiệp.",
+        "Hỗ trợ xây dựng hình ảnh doanh nghiệp như một nơi làm việc hấp dẫn."
+      ],
+      "tasks": [
+        "Tìm kiếm ứng viên qua mạng nghề nghiệp, cộng đồng ngành và giới thiệu nội bộ.",
+        "Xây dựng danh sách ứng viên tiềm năng theo nhóm kỹ năng.",
+        "Gửi thông tin, trao đổi cơ hội và duy trì quan hệ với ứng viên.",
+        "Phối hợp truyền thông tuyển dụng, sự kiện nghề nghiệp và chương trình giới thiệu ứng viên."
+      ],
+      "skills": [
+        "Tìm kiếm ứng viên chủ động",
+        "Xây dựng quan hệ",
+        "Truyền thông tuyển dụng",
+        "Hiểu thị trường nhân tài"
+      ],
+      "degree": [
+        "Quản trị nhân lực, truyền thông, marketing, quản trị kinh doanh, tâm lý học hoặc ngành liên quan.",
+        "Ưu tiên người có kỹ năng viết, giao tiếp và xây dựng cộng đồng."
+      ],
+      "day": [
+        "Sáng rà soát nhóm vị trí ưu tiên và nguồn ứng viên cần phát triển.",
+        "Trong ngày tìm kiếm, nhắn tin, gọi trao đổi và cập nhật hồ sơ ứng viên tiềm năng.",
+        "Cuối ngày phân loại ứng viên, cập nhật dữ liệu và đề xuất kênh thu hút mới."
+      ],
+      "next": "Có thể phát triển lên tuyển dụng cấp cao, trưởng nhóm tuyển dụng, thương hiệu nhà tuyển dụng hoặc nhân sự đối tác kinh doanh."
+    },
+    {
+      "key": "chuyen-vien-tuyen-dung-cong-nghe",
+      "title": "Chuyên viên tuyển dụng công nghệ",
+      "short": "Tuyển dụng lập trình viên, kỹ sư dữ liệu, kiểm thử, sản phẩm và các vị trí công nghệ.",
+      "subtitle": "Mảng có thu nhập tốt hơn mặt bằng tuyển dụng nếu hiểu kỹ năng công nghệ và thị trường nhân sự kỹ thuật.",
+      "role": "Tìm kiếm, đánh giá sơ bộ và thu hút ứng viên công nghệ phù hợp với yêu cầu kỹ thuật, văn hóa đội ngũ và mức lương thị trường.",
+      "responsibilities": [
+        "Đảm bảo nguồn ứng viên công nghệ phù hợp cho các vị trí khó.",
+        "Hiểu yêu cầu kỹ thuật đủ để trao đổi với ứng viên và quản lý tuyển dụng.",
+        "Theo dõi thị trường lương, kỹ năng và mức độ cạnh tranh nhân sự công nghệ."
+      ],
+      "tasks": [
+        "Phân tích yêu cầu tuyển dụng của vị trí công nghệ.",
+        "Tìm kiếm ứng viên qua mạng nghề nghiệp, cộng đồng kỹ thuật và giới thiệu nội bộ.",
+        "Trao đổi sơ bộ về kinh nghiệm, kỹ năng, mong muốn và mức lương.",
+        "Phối hợp với quản lý kỹ thuật trong phỏng vấn và đề nghị nhận việc."
+      ],
+      "skills": [
+        "Hiểu thuật ngữ công nghệ cơ bản",
+        "Tìm kiếm ứng viên chủ động",
+        "Phỏng vấn sơ bộ",
+        "Thương lượng lương"
+      ],
+      "degree": [
+        "Quản trị nhân lực, công nghệ thông tin, quản trị kinh doanh, truyền thông hoặc ngành liên quan.",
+        "Không bắt buộc học công nghệ thông tin nhưng cần tự học nền tảng kỹ thuật và thị trường nhân sự công nghệ."
+      ],
+      "day": [
+        "Sáng làm rõ yêu cầu kỹ thuật, mức lương và độ ưu tiên của từng vị trí.",
+        "Trong ngày tìm kiếm ứng viên, gửi lời mời, trao đổi sơ bộ và cập nhật phản hồi.",
+        "Cuối ngày báo cáo nguồn ứng viên, tỷ lệ phản hồi và khó khăn về yêu cầu hoặc mức lương."
+      ],
+      "next": "Có thể phát triển lên tuyển dụng cấp cao, trưởng nhóm tuyển dụng công nghệ, săn đầu người công nghệ hoặc nhân sự đối tác kinh doanh trong công ty công nghệ."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Giao tiếp và thuyết phục",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Tìm kiếm ứng viên chủ động",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Phỏng vấn và đánh giá ứng viên",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu tuyển dụng",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    },
+    {
+      "name": "Thương hiệu nhà tuyển dụng",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Nền tảng và phần mềm",
+      "items": [
+        {
+          "text": "LinkedIn",
+          "url": ""
+        },
+        {
+          "text": "VietnamWorks",
+          "url": ""
+        },
+        {
+          "text": "TopCV",
+          "url": ""
+        },
+        {
+          "text": "CareerViet",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống quản lý tuyển dụng ATS",
+          "url": ""
+        },
+        {
+          "text": "Excel / Google Sheets",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ quản trị nhân sự",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ phỏng vấn theo năng lực",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ phân tích dữ liệu nhân sự",
+          "url": ""
+        },
+        {
+          "text": "SHRM hoặc HRCI",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh tuyển dụng",
+          "url": ""
+        },
+        {
+          "text": "Tìm kiếm Boolean",
+          "url": ""
+        },
+        {
+          "text": "Hiểu luật lao động cơ bản",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết tin tuyển dụng",
+      "Cao",
+      "AI có thể hỗ trợ viết mô tả công việc, tin tuyển dụng, email mời phỏng vấn và nội dung truyền thông tuyển dụng nhanh hơn."
+    ],
+    [
+      "Lọc hồ sơ ban đầu",
+      "Cao",
+      "Hệ thống tuyển dụng và AI có thể hỗ trợ lọc hồ sơ theo từ khóa, kinh nghiệm và tiêu chí cơ bản, nhưng vẫn cần con người kiểm tra bối cảnh."
+    ],
+    [
+      "Tìm kiếm ứng viên",
+      "Trung bình – cao",
+      "AI có thể gợi ý nguồn ứng viên, từ khóa tìm kiếm và cách tiếp cận, nhưng hiệu quả vẫn phụ thuộc vào hiểu biết thị trường và kỹ năng thuyết phục."
+    ],
+    [
+      "Phỏng vấn, đánh giá và thương lượng",
+      "Thấp – trung bình",
+      "AI có thể hỗ trợ câu hỏi phỏng vấn và ghi chú, nhưng đánh giá động lực, mức độ phù hợp và thương lượng vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để viết tin tuyển dụng, tạo câu hỏi phỏng vấn, tổng hợp ghi chú và báo cáo dữ liệu nhanh hơn.",
+      "Không chỉ đăng tin và lọc hồ sơ; cần phát triển năng lực tìm kiếm ứng viên chủ động và tư vấn tuyển dụng.",
+      "Hiểu dữ liệu tuyển dụng như thời gian tuyển, chi phí tuyển, tỷ lệ phản hồi, tỷ lệ qua phỏng vấn và tỷ lệ nhận việc.",
+      "Nâng cấp kỹ năng phỏng vấn theo năng lực, đánh giá động lực và mức độ phù hợp văn hóa.",
+      "Phát triển thương hiệu nhà tuyển dụng, xây dựng cộng đồng ứng viên và kỹ năng làm việc với quản lý tuyển dụng."
+    ]
+  },
+  "forecast": [
+    [
+      "Tuyển dụng vận hành sẽ được tự động hóa nhiều hơn",
+      "Các việc như viết tin, gửi email, lọc hồ sơ cơ bản, đặt lịch và báo cáo mẫu sẽ được hỗ trợ mạnh bởi hệ thống tuyển dụng và AI."
+    ],
+    [
+      "Nhu cầu tuyển dụng chất lượng vẫn cao",
+      "Doanh nghiệp vẫn cần người hiểu thị trường lao động, biết thu hút nhân tài, đánh giá ứng viên và tư vấn cho quản lý tuyển dụng."
+    ],
+    [
+      "Tuyển dụng ngày càng dựa vào dữ liệu",
+      "Người biết phân tích nguồn ứng viên, tỷ lệ chuyển đổi, chi phí tuyển dụng và chất lượng tuyển sẽ có lợi thế rõ rệt."
+    ],
+    [
+      "Thương hiệu nhà tuyển dụng quan trọng hơn",
+      "Ứng viên ngày càng quan tâm văn hóa, lộ trình phát triển, mức lương minh bạch, linh hoạt và trải nghiệm trong quá trình tuyển dụng."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Headhunter (Săn nhân tài)",
+      "url": "/nghe-nghiep/headhunter",
+      "desc": "Phù hợp người mạnh về tìm kiếm ứng viên, bán cơ hội nghề nghiệp, tư vấn khách hàng và săn nhân sự cấp trung – cấp cao."
+    },
+    {
+      "title": "HRBP",
+      "url": "/nghe-nghiep/hrbp",
+      "desc": "Hướng chuyển tốt cho người muốn mở rộng từ tuyển dụng sang tư vấn nhân sự cho đơn vị kinh doanh, giữ chân nhân tài và phát triển tổ chức."
+    },
+    {
+      "title": "L&D – Đào tạo & phát triển",
+      "url": "/nghe-nghiep/ld-dao-tao-phat-trien",
+      "desc": "Phù hợp người thích phát triển năng lực nhân viên, thiết kế chương trình đào tạo và xây dựng lộ trình học tập nội bộ."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Trung tâm lớn về công nghệ, tài chính, bán lẻ, dịch vụ, sản xuất, logistics và FDI; nhu cầu tuyển dụng mạnh ở cả khối văn phòng, công nghệ và vận hành."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều tập đoàn, ngân hàng, công ty công nghệ, giáo dục, dịch vụ, cơ quan và doanh nghiệp lớn cần đội ngũ tuyển dụng chuyên nghiệp."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Mạnh về sản xuất, điện tử, công nghiệp hỗ trợ và FDI; nhu cầu cao với tuyển dụng công nhân kỹ thuật, kỹ sư, quản lý sản xuất và nhân sự nhà máy."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Có lợi thế cảng biển, logistics, khu công nghiệp, sản xuất và chuỗi cung ứng; cần tuyển dụng số lượng lớn và tuyển dụng kỹ thuật."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về công nghiệp, logistics, hạ tầng và sản xuất; nhu cầu tuyển dụng tập trung vào nhà máy, kỹ thuật, vận hành, nhân sự và quản lý."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Trung bình – cao",
+      "Có nhu cầu ở công nghệ, du lịch, dịch vụ, giáo dục, bất động sản và doanh nghiệp mở rộng tại miền Trung."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng rõ khi doanh nghiệp mở rộng nhanh, cần tuyển gấp hoặc có nhiều vị trí khó cùng lúc.",
+        "Tuyển dụng thường chịu áp lực từ cả hai phía: quản lý cần người nhanh, ứng viên thay đổi quyết định hoặc nhận đề nghị từ nơi khác.",
+        "Chỉ tiêu tuyển dụng, thời gian tuyển và chất lượng ứng viên là các yếu tố tạo áp lực lớn."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Công việc văn phòng thường cân bằng hơn các nghề phải đi công tác nhiều, nhưng vẫn có thể phải gọi ứng viên ngoài giờ.",
+        "Mùa tuyển dụng cao điểm, mở rộng chi nhánh, tuyển số lượng lớn hoặc tuyển công nghệ có thể kéo dài thời gian làm việc.",
+        "Khi lên quản lý, áp lực chiến lược và chỉ tiêu tăng nhưng quyền chủ động và thu nhập cũng tốt hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Gọi điện, phỏng vấn, xử lý từ chối và thay đổi liên tục có thể gây mệt mỏi tinh thần.",
+        "Ngồi máy tính nhiều dễ gây mỏi mắt, đau cổ, đau lưng và căng thẳng.",
+        "Cần quản lý cảm xúc tốt vì nghề này thường xuyên gặp từ chối, hủy lịch, thay đổi yêu cầu và phản hồi khó."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Tuyển dụng không chỉ là đăng tin; phần khó nhất là hiểu đúng người, đúng nhu cầu và đúng thời điểm.",
+        "Người tuyển dụng giỏi phải biết tư vấn ngược lại cho quản lý khi yêu cầu tuyển dụng không thực tế.",
+        "Ứng viên có thể từ chối vào phút cuối, vì vậy người làm tuyển dụng cần luôn có phương án dự phòng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ đăng tin và chờ hồ sơ mà không biết tìm kiếm ứng viên chủ động.",
+    "Không hiểu kỹ vị trí cần tuyển nên lọc hồ sơ sai hoặc gửi ứng viên không phù hợp.",
+    "Không cập nhật dữ liệu ứng viên, gây mất kiểm soát quy trình và trải nghiệm ứng viên kém.",
+    "Quá phụ thuộc vào cảm tính khi phỏng vấn, không có tiêu chí đánh giá rõ ràng.",
+    "Không học dữ liệu tuyển dụng, thương hiệu nhà tuyển dụng, luật lao động cơ bản và kỹ năng làm việc với quản lý tuyển dụng."
+  ],
+  "faq": [
+    [
+      "Nghề tuyển dụng có dễ xin việc không?",
+      "Có. Hầu hết doanh nghiệp đang phát triển đều cần tuyển dụng, đặc biệt trong các ngành công nghệ, sản xuất, bán lẻ, tài chính, giáo dục, dịch vụ và FDI. Tuy nhiên, vị trí tốt thường yêu cầu kỹ năng tìm kiếm ứng viên, phỏng vấn, giao tiếp và sử dụng dữ liệu."
+    ],
+    [
+      "Tuyển dụng – Talent Acquisition khác nhân sự tổng hợp như thế nào?",
+      "Nhân sự tổng hợp thường xử lý nhiều mảng như hồ sơ, chấm công, lương, bảo hiểm, hành chính và quan hệ lao động. Tuyển dụng – Talent Acquisition tập trung vào thu hút, tìm kiếm, đánh giá và đưa đúng người vào doanh nghiệp."
+    ],
+    [
+      "Người hướng nội có làm tuyển dụng được không?",
+      "Có thể, nếu có khả năng lắng nghe, phân tích, giao tiếp rõ ràng và kiên trì. Tuy nhiên, nghề này vẫn cần liên hệ nhiều với ứng viên và quản lý tuyển dụng nên người quá ngại giao tiếp sẽ gặp khó."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm tuyển dụng?",
+      "Thông thường cần khoảng 3–6 năm nếu có kinh nghiệm tuyển nhiều loại vị trí, biết tìm kiếm ứng viên chủ động, quản lý dữ liệu, hướng dẫn người mới và làm việc tốt với quản lý tuyển dụng."
+    ],
+    [
+      "AI có làm nghề tuyển dụng mất việc không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các phần việc lặp lại như viết tin, lọc hồ sơ cơ bản, đặt lịch và tạo báo cáo. Nhưng các phần việc cần đánh giá con người, thuyết phục ứng viên, tư vấn quản lý và xây dựng chiến lược nhân tài vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về quản trị nhân lực, quản trị kinh doanh, kinh tế và quản trị tổ chức.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp người muốn theo quản trị nhân sự, kinh doanh, dữ liệu nhân sự và môi trường doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Lao động – Xã hội",
+      "strength": "Có thế mạnh về quản trị nhân lực, lao động, tiền lương và chính sách nhân sự.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Thương mại",
+      "strength": "Phù hợp người muốn theo nhân sự trong doanh nghiệp thương mại, dịch vụ, bán lẻ và vận hành.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Xã hội và Nhân văn",
+      "strength": "Có nền tảng tốt về tâm lý học, xã hội học, truyền thông và hiểu hành vi con người.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Tuyển dụng – Talent Acquisition là nghề có nhu cầu ổn định, phù hợp với người thích con người, giao tiếp, thị trường lao động và tốc độ thay đổi của doanh nghiệp. Nhưng để đi xa, người làm tuyển dụng cần vượt khỏi việc đăng tin và lọc hồ sơ, nâng cấp lên tìm kiếm ứng viên chủ động, phỏng vấn theo năng lực, dữ liệu tuyển dụng, thương hiệu nhà tuyển dụng, tư vấn tuyển dụng và chiến lược nhân tài. Đây là một trong những hướng nghề tốt để phát triển sang săn đầu người, nhân sự đối tác kinh doanh, đào tạo – phát triển hoặc các vai trò lãnh đạo nhân sự."
+}

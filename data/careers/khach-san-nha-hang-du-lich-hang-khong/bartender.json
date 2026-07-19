@@ -1,0 +1,664 @@
+{
+  "context": {
+    "field": "Khách sạn – Nhà hàng – Du lịch – Hàng không",
+    "fieldUrl": "/linh-vuc/khach-san-nha-hang-du-lich-hang-khong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Bartender",
+  "lead": "Nghề bartender phù hợp với người thích pha chế đồ uống, giao tiếp với khách, làm việc trong môi trường dịch vụ năng động và có gu thẩm mỹ về hương vị, trình bày, không khí quầy bar. Đây là nghề có cơ hội tốt trong khách sạn, nhà hàng, quán bar, khu nghỉ dưỡng, du thuyền, sự kiện và mô hình đồ uống cao cấp. Để đi xa, bartender không chỉ biết pha chế công thức có sẵn mà cần hiểu nguyên liệu, kỹ thuật, kiểm soát chi phí, bán hàng, trải nghiệm khách hàng, quản lý tồn kho, đào tạo đội ngũ và vận hành quầy bar.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "3/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích giao tiếp",
+        "ci-good"
+      ],
+      [
+        "Có gu hương vị",
+        "ci-good"
+      ],
+      [
+        "Khéo tay",
+        "ci-good"
+      ],
+      [
+        "Làm ca tối và cuối tuần",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại môi trường ồn và áp lực dịch vụ",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Cảm nhận hương vị",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Kỷ luật vận hành",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Có khả năng ghi nhớ công thức, thao tác nhanh và giữ chất lượng đồ uống ổn định trong giờ cao điểm.",
+      "Giao tiếp tự nhiên, biết lắng nghe khách và tạo trải nghiệm tích cực tại quầy bar.",
+      "Hiểu nguyên liệu, rượu nền, siro, trái cây, đá, ly, dụng cụ và cách cân bằng hương vị.",
+      "Biết kiểm soát vệ sinh, tồn kho, thất thoát, chi phí nguyên liệu và tiêu chuẩn phục vụ."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Bartender"
+    ],
+    [
+      "Tên tiếng Việt",
+      "Nhân viên pha chế đồ uống có cồn và đồ uống sáng tạo tại quầy bar"
+    ],
+    [
+      "Lĩnh vực",
+      "Khách sạn – nhà hàng – du lịch – hàng không"
+    ],
+    [
+      "Nhóm tính chất",
+      "Dịch vụ, pha chế, giao tiếp, vận hành quầy bar"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–38"
+    ],
+    [
+      "Môi trường",
+      "Khách sạn, nhà hàng, quán bar, khu nghỉ dưỡng, câu lạc bộ, sự kiện, du thuyền"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Làm ca tối/cuối tuần/ngày lễ",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Bếp, phục vụ, quản lý nhà hàng, quản lý đồ uống, nhà cung cấp rượu và nguyên liệu, khách quen, đơn vị tổ chức sự kiện, cộng đồng pha chế"
+    ]
+  ],
+  "path": [
+    {
+      "key": "bartender",
+      "title": "Bartender",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề pha chế tại quầy bar, phụ trách chuẩn bị nguyên liệu, pha chế đồ uống theo công thức, phục vụ khách và giữ quầy bar sạch, gọn, đúng tiêu chuẩn.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học kỹ thuật nền tảng, vệ sinh quầy bar, tên nguyên liệu, công thức cơ bản và cách giao tiếp với khách thay vì chỉ học vài món biểu diễn đẹp mắt.",
+      "tasks": [
+        "Chuẩn bị nguyên liệu, đá, ly, dụng cụ và khu vực quầy bar",
+        "Pha chế đồ uống theo công thức tiêu chuẩn",
+        "Phục vụ khách tại quầy và phối hợp với nhân viên phục vụ",
+        "Vệ sinh quầy, kiểm tra tồn kho và ghi nhận hao hụt cơ bản"
+      ],
+      "skills": [
+        "Kỹ thuật pha chế cơ bản",
+        "Giao tiếp với khách",
+        "Vệ sinh an toàn thực phẩm",
+        "Ghi nhớ công thức và thao tác nhanh"
+      ],
+      "next": [
+        "Nắm chắc nhóm đồ uống phổ biến trong khách sạn, nhà hàng và quán bar",
+        "Hiểu cách cân bằng vị ngọt, chua, đắng, cay, thơm và độ mạnh của đồ uống",
+        "Biết kiểm soát vệ sinh, dụng cụ, nguyên liệu và quy trình phục vụ",
+        "Rèn khả năng giao tiếp, bán thêm món và xử lý khách trong giờ cao điểm"
+      ],
+      "fdi": {
+        "salary": "10–18 triệu/tháng chưa tính tiền thưởng, phí phục vụ hoặc tiền boa",
+        "english": "Cần giao tiếp tiếng Anh cơ bản với khách nước ngoài, hiểu tên đồ uống, nguyên liệu và yêu cầu phục vụ thường gặp.",
+        "skills": "Pha chế đúng công thức, tác phong dịch vụ, vệ sinh, kiểm soát quầy và phối hợp với đội phục vụ.",
+        "discipline": "Yêu cầu đúng quy trình, đúng định lượng, đồng nhất chất lượng và tuân thủ tiêu chuẩn thương hiệu cao hơn."
+      }
+    },
+    {
+      "key": "senior-bartender",
+      "title": "Bartender cấp cao",
+      "income": "15–25 triệu/tháng",
+      "desc": "Bartender có kinh nghiệm, xử lý tốt giờ cao điểm, pha chế ổn định nhiều nhóm đồ uống, hướng dẫn nhân viên mới và hỗ trợ kiểm soát nguyên liệu tại quầy.",
+      "insight": "Đây là bước chuyển từ người pha chế theo công thức sang người kiểm soát chất lượng đồ uống và trải nghiệm khách. Bartender cấp cao cần hiểu khẩu vị khách, chi phí nguyên liệu và cách vận hành quầy hiệu quả.",
+      "tasks": [
+        "Pha chế các món phức tạp và điều chỉnh theo khẩu vị khách",
+        "Hướng dẫn nhân viên mới về công thức, dụng cụ và quy trình",
+        "Kiểm tra chất lượng đồ uống trước khi phục vụ",
+        "Hỗ trợ kiểm kê, đặt hàng và giảm thất thoát nguyên liệu"
+      ],
+      "skills": [
+        "Kỹ thuật pha chế nâng cao",
+        "Cảm nhận hương vị",
+        "Đào tạo nhân viên mới",
+        "Bán hàng và chăm sóc khách"
+      ],
+      "next": [
+        "Tự tin xử lý nhiều nhóm đồ uống: rượu pha, đồ uống không cồn, rượu vang, bia, đồ uống sáng tạo",
+        "Biết xây dựng món mới dựa trên khẩu vị khách và định hướng thương hiệu",
+        "Hiểu giá vốn đồ uống, định lượng và hao hụt",
+        "Rèn kỹ năng ca trưởng, phân công việc và xử lý phàn nàn của khách"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng chưa tính tiền thưởng, phí phục vụ hoặc tiền boa",
+        "english": "Cần giao tiếp tiếng Anh khá để giới thiệu món, tư vấn đồ uống và xử lý yêu cầu của khách quốc tế.",
+        "skills": "Kỹ thuật pha chế ổn định, kiến thức rượu nền, rượu vang, bia, đồ uống không cồn, kỹ năng bán thêm món.",
+        "discipline": "Yêu cầu chất lượng đồng nhất, tốc độ phục vụ cao, ghi nhận tồn kho và xử lý khách theo chuẩn dịch vụ."
+      }
+    },
+    {
+      "key": "bar-supervisor",
+      "title": "Trưởng quầy bar",
+      "income": "22–35 triệu/tháng",
+      "desc": "Người phụ trách ca hoặc khu vực quầy bar, quản lý lịch làm việc, chất lượng đồ uống, vệ sinh, tồn kho, phục vụ khách và hiệu quả vận hành trong ca.",
+      "insight": "Trưởng quầy bar cần chuyển từ làm giỏi cá nhân sang quản lý ca vận hành. Thành công phụ thuộc vào khả năng giữ chất lượng ổn định, kiểm soát nhân sự, nguyên liệu và trải nghiệm khách.",
+      "tasks": [
+        "Phân công nhân sự trong ca làm việc",
+        "Kiểm soát chất lượng đồ uống và tốc độ phục vụ",
+        "Theo dõi tồn kho, hao hụt, dụng cụ và vệ sinh quầy",
+        "Xử lý phàn nàn của khách và phối hợp với quản lý nhà hàng"
+      ],
+      "skills": [
+        "Quản lý ca làm việc",
+        "Kiểm soát chất lượng",
+        "Kiểm kê và quản lý tồn kho",
+        "Xử lý tình huống dịch vụ"
+      ],
+      "next": [
+        "Biết lập lịch làm việc, phân ca và kiểm soát hiệu suất nhân viên",
+        "Nắm được giá vốn, định lượng, tồn kho và thất thoát",
+        "Có khả năng đào tạo đội ngũ theo tiêu chuẩn quầy bar",
+        "Rèn tư duy quản lý doanh thu, bán hàng và trải nghiệm khách"
+      ],
+      "fdi": {
+        "salary": "30–50 triệu/tháng tùy quy mô khách sạn, nhà hàng hoặc khu nghỉ dưỡng",
+        "english": "Cần tiếng Anh làm việc tốt để quản lý ca, trao đổi với khách, nhân sự nước ngoài hoặc quản lý cấp trên.",
+        "skills": "Quản lý ca, đào tạo đội ngũ, kiểm soát tồn kho, tiêu chuẩn phục vụ, xử lý khiếu nại.",
+        "discipline": "Áp lực cao về chất lượng dịch vụ, kiểm soát thất thoát, đánh giá khách hàng và tiêu chuẩn thương hiệu."
+      }
+    },
+    {
+      "key": "bar-manager",
+      "title": "Quản lý bar",
+      "income": "35–70 triệu/tháng",
+      "desc": "Vị trí quản lý toàn bộ hoạt động quầy bar, bao gồm nhân sự, thực đơn đồ uống, doanh thu, chi phí, tồn kho, nhà cung cấp, trải nghiệm khách và tiêu chuẩn vận hành.",
+      "insight": "Ở cấp quản lý bar, kỹ thuật pha chế chỉ là nền tảng. Người làm tốt phải biết vận hành kinh doanh, quản lý chi phí, phát triển thực đơn, đào tạo đội ngũ và tạo không khí bán hàng.",
+      "tasks": [
+        "Quản lý nhân sự, lịch làm việc và đào tạo bartender",
+        "Xây dựng hoặc cập nhật thực đơn đồ uống",
+        "Kiểm soát doanh thu, giá vốn, tồn kho và thất thoát",
+        "Làm việc với nhà cung cấp và phối hợp với bộ phận nhà hàng, bếp, sự kiện"
+      ],
+      "skills": [
+        "Quản lý vận hành quầy bar",
+        "Kiểm soát chi phí đồ uống",
+        "Xây dựng thực đơn",
+        "Lãnh đạo đội ngũ dịch vụ"
+      ],
+      "next": [
+        "Nắm vững quản trị doanh thu và lợi nhuận quầy bar",
+        "Biết xây dựng phong cách thương hiệu và trải nghiệm khách hàng",
+        "Có khả năng đàm phán với nhà cung cấp và kiểm soát mua hàng",
+        "Phát triển năng lực quản trị nhiều điểm bán hoặc nhiều bộ phận dịch vụ"
+      ],
+      "fdi": {
+        "salary": "50–100 triệu/tháng tùy quy mô và phân khúc",
+        "english": "Cần tiếng Anh làm việc tốt để báo cáo, đào tạo, làm việc với khách quốc tế, nhà cung cấp và quản lý nước ngoài.",
+        "skills": "Quản lý doanh thu, kiểm soát giá vốn, quản lý nhân sự, phát triển thực đơn, chăm sóc khách hàng cao cấp.",
+        "discipline": "Yêu cầu minh bạch số liệu, kiểm soát chi phí, tiêu chuẩn dịch vụ và khả năng chịu áp lực doanh thu."
+      }
+    },
+    {
+      "key": "bar-operations-director",
+      "title": "Giám đốc vận hành bar",
+      "income": "60–150+ triệu/tháng",
+      "desc": "Cấp quản lý cao phụ trách chiến lược vận hành một hoặc nhiều quầy bar, chuỗi bar, khu vực đồ uống trong khách sạn, nhà hàng, khu nghỉ dưỡng hoặc mô hình giải trí.",
+      "insight": "Ở cấp giám đốc vận hành bar, năng lực pha chế chỉ còn là nền tảng. Trọng tâm là chiến lược kinh doanh, mô hình vận hành, thương hiệu, trải nghiệm khách, lợi nhuận, nhân sự cấp quản lý và mở rộng hệ thống.",
+      "tasks": [
+        "Xây dựng chiến lược vận hành và tiêu chuẩn dịch vụ cho hệ thống bar",
+        "Quản lý doanh thu, lợi nhuận, chi phí, mua hàng và hiệu quả nhiều điểm bán",
+        "Phát triển đội ngũ quản lý bar, trưởng quầy và bartender chủ chốt",
+        "Định hướng thương hiệu, trải nghiệm khách, sự kiện và sản phẩm đồ uống"
+      ],
+      "skills": [
+        "Chiến lược vận hành dịch vụ",
+        "Quản trị doanh thu và lợi nhuận",
+        "Xây dựng thương hiệu đồ uống",
+        "Lãnh đạo cấp cao"
+      ],
+      "next": [
+        "Mở rộng sang giám đốc vận hành nhà hàng – quầy bar",
+        "Phát triển mô hình kinh doanh đồ uống hoặc chuỗi bar riêng",
+        "Tư vấn vận hành quầy bar cho khách sạn, nhà hàng, khu nghỉ dưỡng",
+        "Tham gia quản trị cấp cao trong lĩnh vực dịch vụ ăn uống và giải trí"
+      ],
+      "fdi": {
+        "salary": "100–250+ triệu/tháng tùy chuỗi, khách sạn hoặc tập đoàn dịch vụ",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, chủ đầu tư, khách quốc tế, nhà cung cấp và đội ngũ đa quốc tịch.",
+        "skills": "Quản trị vận hành, tài chính bộ phận đồ uống, xây dựng thương hiệu, đào tạo quản lý, phát triển hệ thống.",
+        "discipline": "Áp lực rất cao về doanh thu, lợi nhuận, tiêu chuẩn dịch vụ, kiểm soát rủi ro và trải nghiệm khách hàng."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "bartender",
+      "title": "Bartender",
+      "short": "Pha chế đồ uống, phục vụ khách tại quầy bar và giữ chất lượng đồ uống ổn định.",
+      "subtitle": "Vị trí nền tảng trong quầy bar khách sạn, nhà hàng, quán bar và khu nghỉ dưỡng.",
+      "role": "Chuẩn bị nguyên liệu, pha chế đồ uống theo công thức, giao tiếp với khách và duy trì khu vực quầy bar sạch, gọn, đúng tiêu chuẩn.",
+      "responsibilities": [
+        "Đảm bảo đồ uống được pha đúng công thức, đúng định lượng và đúng chất lượng.",
+        "Tạo trải nghiệm tốt cho khách tại quầy bar.",
+        "Giữ vệ sinh, an toàn thực phẩm và kiểm soát nguyên liệu trong ca làm việc."
+      ],
+      "tasks": [
+        "Chuẩn bị trái cây, siro, đá, ly, dụng cụ và nguyên liệu trước ca.",
+        "Pha chế đồ uống theo đơn hoặc theo yêu cầu của khách.",
+        "Tư vấn đồ uống phù hợp với khẩu vị khách.",
+        "Dọn dẹp quầy, kiểm kê cơ bản và bàn giao ca."
+      ],
+      "skills": [
+        "Kỹ thuật pha chế",
+        "Giao tiếp dịch vụ",
+        "Ghi nhớ công thức",
+        "Tác phong nhanh và sạch"
+      ],
+      "degree": [
+        "Có thể bắt đầu từ trung cấp, cao đẳng, đại học ngành nhà hàng – khách sạn, du lịch hoặc học nghề pha chế thực hành.",
+        "Người trái ngành có thể vào nghề nếu học kỹ thuật pha chế, vệ sinh an toàn thực phẩm và có thái độ dịch vụ tốt."
+      ],
+      "day": [
+        "Đầu ca kiểm tra nguyên liệu, dụng cụ, đá, ly và vệ sinh quầy.",
+        "Trong ca pha chế, phục vụ khách, phối hợp với phục vụ và xử lý yêu cầu phát sinh.",
+        "Cuối ca kiểm kê, vệ sinh, ghi nhận hao hụt và bàn giao cho ca sau."
+      ],
+      "next": "Muốn lên bartender cấp cao cần nắm chắc công thức nền tảng, kỹ thuật pha chế, giao tiếp tiếng Anh cơ bản và khả năng xử lý giờ cao điểm."
+    },
+    {
+      "key": "bartender-bieu-dien",
+      "title": "Bartender biểu diễn",
+      "short": "Kết hợp pha chế với kỹ thuật biểu diễn chai, ly, dụng cụ để tạo điểm nhấn giải trí cho khách.",
+      "subtitle": "Phù hợp môi trường bar, sự kiện, tiệc, khu nghỉ dưỡng và mô hình giải trí.",
+      "role": "Pha chế đồ uống kết hợp biểu diễn an toàn, đẹp mắt và phù hợp không khí sự kiện hoặc quầy bar.",
+      "responsibilities": [
+        "Tạo trải nghiệm thị giác và cảm xúc cho khách mà vẫn đảm bảo chất lượng đồ uống.",
+        "Biểu diễn an toàn, không ảnh hưởng đến khách, đồng nghiệp và tài sản.",
+        "Hỗ trợ truyền thông, sự kiện và hình ảnh thương hiệu quầy bar."
+      ],
+      "tasks": [
+        "Luyện kỹ thuật tung chai, xoay chai, thao tác với ly và dụng cụ biểu diễn.",
+        "Chuẩn bị tiết mục phù hợp với không gian, nhạc và đối tượng khách.",
+        "Pha chế đồ uống trong lúc biểu diễn hoặc sau phần biểu diễn.",
+        "Tham gia sự kiện, cuộc thi, tiệc và hoạt động quảng bá thương hiệu."
+      ],
+      "skills": [
+        "Kỹ thuật biểu diễn quầy bar",
+        "Kiểm soát an toàn",
+        "Cảm nhạc và trình diễn",
+        "Pha chế ổn định"
+      ],
+      "degree": [
+        "Không bắt buộc bằng đại học; ưu tiên người có nền tảng bartender và được đào tạo biểu diễn chuyên biệt.",
+        "Cần luyện tập nghiêm túc, có kỷ luật và ý thức an toàn cao."
+      ],
+      "day": [
+        "Trước ca kiểm tra dụng cụ biểu diễn, không gian và mức độ an toàn.",
+        "Trong ca biểu diễn theo khung giờ hoặc khi có yêu cầu sự kiện.",
+        "Sau ca vệ sinh dụng cụ, đánh giá tiết mục và luyện thêm kỹ thuật mới."
+      ],
+      "next": "Có thể phát triển thành bartender cấp cao, trưởng quầy bar, huấn luyện viên pha chế hoặc gương mặt biểu diễn cho sự kiện đồ uống."
+    },
+    {
+      "key": "quan-ly-quay-bar",
+      "title": "Quản lý quầy bar",
+      "short": "Quản lý nhân sự, doanh thu, tồn kho, chất lượng đồ uống và trải nghiệm khách tại quầy bar.",
+      "subtitle": "Vị trí dành cho người đã có kinh nghiệm pha chế và năng lực vận hành.",
+      "role": "Điều hành hoạt động quầy bar hằng ngày, đảm bảo đồ uống, dịch vụ, chi phí, nhân sự và tiêu chuẩn vận hành đạt mục tiêu.",
+      "responsibilities": [
+        "Đảm bảo quầy bar hoạt động hiệu quả, sạch, an toàn và có doanh thu tốt.",
+        "Quản lý đội bartender, lịch làm việc, đào tạo và chất lượng phục vụ.",
+        "Kiểm soát tồn kho, thất thoát, giá vốn và quan hệ với nhà cung cấp."
+      ],
+      "tasks": [
+        "Lập lịch làm việc và phân công nhân sự.",
+        "Kiểm tra chất lượng đồ uống, quy trình phục vụ và vệ sinh quầy.",
+        "Theo dõi doanh thu, tồn kho, hao hụt và chi phí nguyên liệu.",
+        "Đề xuất món mới, chương trình bán hàng và cải thiện trải nghiệm khách."
+      ],
+      "skills": [
+        "Quản lý vận hành",
+        "Kiểm soát chi phí",
+        "Đào tạo nhân viên",
+        "Chăm sóc khách hàng"
+      ],
+      "degree": [
+        "Ưu tiên người học nhà hàng – khách sạn, quản trị du lịch, quản trị kinh doanh hoặc có kinh nghiệm thực tế tại quầy bar.",
+        "Chứng chỉ pha chế, quản lý đồ uống hoặc vệ sinh an toàn thực phẩm là lợi thế."
+      ],
+      "day": [
+        "Đầu ngày hoặc đầu ca kiểm tra lịch nhân sự, tồn kho, đặt hàng và tiêu chuẩn quầy.",
+        "Trong ca theo dõi chất lượng phục vụ, doanh thu, khách hàng và vấn đề phát sinh.",
+        "Cuối ca kiểm tra báo cáo bán hàng, hao hụt, phản hồi khách và kế hoạch ngày tiếp theo."
+      ],
+      "next": "Có thể phát triển lên quản lý bar, giám đốc vận hành bar hoặc chuyển sang quản trị dịch vụ ăn uống."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Kỹ thuật pha chế",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp dịch vụ",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Cảm nhận hương vị",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm soát nguyên liệu và tồn kho",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    },
+    {
+      "name": "Tiếng Anh giao tiếp ngành dịch vụ",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Dụng cụ và phần mềm",
+      "items": [
+        {
+          "text": "Bình lắc pha chế",
+          "url": ""
+        },
+        {
+          "text": "Ly đong định lượng",
+          "url": ""
+        },
+        {
+          "text": "Muỗng khuấy quầy bar",
+          "url": ""
+        },
+        {
+          "text": "Dụng cụ lọc, nghiền, vắt, mở rượu",
+          "url": ""
+        },
+        {
+          "text": "Máy bán hàng và quản lý đơn",
+          "url": ""
+        },
+        {
+          "text": "Bảng tính kiểm kê và giá vốn",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ pha chế",
+          "url": ""
+        },
+        {
+          "text": "Chứng nhận vệ sinh an toàn thực phẩm",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ nghiệp vụ nhà hàng – khách sạn",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý dịch vụ ăn uống",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh giao tiếp với khách quốc tế",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức rượu vang, bia, rượu mạnh và đồ uống không cồn",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng bán thêm món và chăm sóc khách quen",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Gợi ý công thức đồ uống",
+      "Trung bình",
+      "AI có thể gợi ý công thức, biến tấu hương vị và ý tưởng thực đơn, nhưng bartender vẫn cần thử vị, điều chỉnh và kiểm soát chất lượng thực tế."
+    ],
+    [
+      "Lập thực đơn và mô tả món",
+      "Trung bình",
+      "AI hỗ trợ viết mô tả món, gợi ý đặt tên, phân nhóm thực đơn và nội dung quảng bá, nhưng cần người hiểu thương hiệu và khẩu vị khách."
+    ],
+    [
+      "Kiểm kê và dự báo nguyên liệu",
+      "Trung bình",
+      "Phần mềm và AI có thể hỗ trợ dự báo bán hàng, tồn kho và hao hụt, nhưng dữ liệu đầu vào và kiểm soát thực tế vẫn cần con người."
+    ],
+    [
+      "Giao tiếp, tạo không khí và xử lý khách",
+      "Thấp",
+      "Trải nghiệm tại quầy bar phụ thuộc nhiều vào cảm xúc, sự tinh tế, ngôn ngữ cơ thể và khả năng xử lý tình huống của bartender."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng AI để tham khảo ý tưởng món mới, nhưng phải tự thử vị, điều chỉnh công thức và kiểm soát chất lượng.",
+      "Học quản lý tồn kho, giá vốn, doanh thu và dữ liệu bán hàng thay vì chỉ pha chế theo cảm tính.",
+      "Phát triển kỹ năng giao tiếp, kể chuyện về đồ uống, bán thêm món và chăm sóc khách quen.",
+      "Nâng cấp kiến thức về đồ uống không cồn, đồ uống ít cồn, xu hướng sức khỏe và trải nghiệm cá nhân hóa.",
+      "Rèn tiếng Anh giao tiếp và tác phong dịch vụ để làm việc trong khách sạn, khu nghỉ dưỡng, du thuyền hoặc môi trường quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "Đồ uống không cồn và ít cồn tăng trưởng",
+      "Khách hàng ngày càng quan tâm sức khỏe, trải nghiệm hương vị và lựa chọn phù hợp lối sống, khiến bartender cần biết pha chế cả đồ uống có cồn và không cồn chất lượng cao."
+    ],
+    [
+      "Trải nghiệm tại quầy bar quan trọng hơn công thức",
+      "Công thức có thể học nhanh, nhưng khả năng tạo không khí, kể chuyện, ghi nhớ khách quen và xử lý tình huống sẽ quyết định giá trị nghề nghiệp."
+    ],
+    [
+      "Quản lý chi phí trở thành năng lực bắt buộc",
+      "Giá nguyên liệu, chi phí vận hành và cạnh tranh trong ngành dịch vụ khiến bartender muốn lên quản lý phải hiểu giá vốn, định lượng, tồn kho và lợi nhuận."
+    ],
+    [
+      "Du lịch phục hồi tạo thêm nhu cầu nhân lực dịch vụ",
+      "Khách sạn, nhà hàng, khu nghỉ dưỡng, du thuyền, sự kiện và mô hình giải trí tiếp tục cần nhân sự pha chế có kỹ năng, ngoại ngữ và tác phong chuyên nghiệp."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Quản trị F&B",
+      "url": "/nghe-nghiep/quan-tri-fb",
+      "desc": "Hướng chuyển phù hợp cho bartender muốn mở rộng sang quản lý nhà hàng, quầy bar, thực đơn, doanh thu, chi phí và đội ngũ dịch vụ."
+    },
+    {
+      "title": "Barista",
+      "url": "/nghe-nghiep/barista",
+      "desc": "Gần với bartender ở kỹ năng pha chế, cảm nhận hương vị và phục vụ khách, nhưng tập trung vào cà phê, đồ uống không cồn và mô hình quán cà phê."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Nhu cầu lớn từ khách sạn, nhà hàng, quán bar, câu lạc bộ, sự kiện, trung tâm thương mại, khu đô thị, du lịch biển và mô hình giải trí cao cấp."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều khách sạn, nhà hàng, quán bar, khu phố du lịch, sự kiện doanh nghiệp và khách quốc tế."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Sau sắp xếp đơn vị hành chính, khu vực Đà Nẵng mới có lợi thế du lịch biển, nghỉ dưỡng, khách quốc tế, phố cổ Hội An và dịch vụ về đêm."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Cao",
+      "Mạnh về du lịch biển, nghỉ dưỡng, khách sạn, khu vui chơi và nhóm khách quốc tế tại Nha Trang, Cam Ranh và các điểm đến ven biển."
+    ],
+    [
+      "Lâm Đồng mới",
+      "Trung bình – cao",
+      "Có nhu cầu từ du lịch nghỉ dưỡng, Đà Lạt, Phan Thiết – Mũi Né, khách sạn, nhà hàng, quán đồ uống và mô hình giải trí du lịch."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh vào buổi tối, cuối tuần, ngày lễ, mùa du lịch và giờ cao điểm.",
+        "Bartender phải giữ tốc độ, chất lượng đồ uống và thái độ dịch vụ ngay cả khi khách đông hoặc có khách khó tính.",
+        "Sai sót trong định lượng, vệ sinh, phục vụ rượu hoặc xử lý khách có thể ảnh hưởng trực tiếp đến uy tín quầy bar."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Lịch làm việc thường lệch với giờ hành chính, nhiều ca tối, cuối tuần và ngày lễ.",
+        "Người làm trong khách sạn, quán bar hoặc khu nghỉ dưỡng có thể phải làm theo ca xoay và lịch cao điểm du lịch.",
+        "Khi lên quản lý, thời gian linh hoạt hơn nhưng trách nhiệm về doanh thu, nhân sự và sự cố vận hành tăng lên."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Đứng lâu, làm ca tối, tiếp xúc tiếng ồn và nhịp làm việc nhanh có thể gây mệt mỏi thể chất.",
+        "Môi trường có rượu bia đòi hỏi kỷ luật cá nhân, kiểm soát hình ảnh và giữ ranh giới nghề nghiệp.",
+        "Cần chú ý giấc ngủ, ăn uống, vận động, bảo vệ cổ tay, lưng, mắt cá và sức khỏe tinh thần."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Bartender giỏi không chỉ pha ngon mà còn biết bán hàng, đọc cảm xúc khách và tạo không khí.",
+        "Thu nhập tốt thường đến từ nơi làm việc có phân khúc khách tốt, ngoại ngữ, tiền thưởng, phí phục vụ và khả năng xây khách quen.",
+        "Muốn lên quản lý cần hiểu giá vốn, tồn kho, nhân sự và doanh thu, không thể chỉ dựa vào kỹ thuật pha chế."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học công thức mà không hiểu nguyên liệu, hương vị và định lượng.",
+    "Không chú ý vệ sinh quầy bar, dụng cụ, đá, trái cây và an toàn thực phẩm.",
+    "Giao tiếp thiếu tinh tế với khách hoặc không biết xử lý khách say, khách khó tính.",
+    "Không học tiếng Anh giao tiếp trong môi trường du lịch và khách sạn.",
+    "Không học kiểm soát tồn kho, giá vốn, hao hụt và kỹ năng quản lý nếu muốn thăng tiến."
+  ],
+  "faq": [
+    [
+      "Nghề bartender có dễ xin việc không?",
+      "Có. Nhu cầu khá ổn định ở khách sạn, nhà hàng, quán bar, khu nghỉ dưỡng, sự kiện và mô hình đồ uống. Tuy nhiên, vị trí tốt thường yêu cầu kỹ năng pha chế vững, thái độ dịch vụ, ngoại ngữ và khả năng làm ca tối."
+    ],
+    [
+      "Bartender có bắt buộc phải biết uống rượu không?",
+      "Không bắt buộc phải uống nhiều. Bartender cần hiểu mùi, vị, cấu trúc đồ uống, cách kết hợp nguyên liệu và phục vụ có trách nhiệm. Kỷ luật cá nhân trong môi trường có rượu bia rất quan trọng."
+    ],
+    [
+      "Người trái ngành có học bartender được không?",
+      "Có. Người trái ngành có thể bắt đầu bằng khóa pha chế thực hành, học vệ sinh an toàn thực phẩm, kỹ năng giao tiếp và đi làm phụ bar hoặc bartender cơ bản để tích lũy kinh nghiệm."
+    ],
+    [
+      "Mất bao lâu để lên quản lý bar?",
+      "Thông thường cần khoảng 4–7 năm nếu có kỹ năng pha chế tốt, giao tiếp tốt, hiểu tồn kho, giá vốn, nhân sự, doanh thu và có kinh nghiệm xử lý vận hành quầy bar."
+    ],
+    [
+      "AI có thay thế bartender không?",
+      "Khó thay thế hoàn toàn. AI có thể hỗ trợ ý tưởng công thức, thực đơn và dữ liệu bán hàng, nhưng trải nghiệm tại quầy, giao tiếp, cảm xúc, tốc độ phục vụ và xử lý khách vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Cao đẳng Du lịch Sài Gòn",
+      "strength": "Phù hợp người muốn học nghiệp vụ nhà hàng – khách sạn, pha chế, phục vụ và quản lý dịch vụ du lịch.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Du lịch Hà Nội",
+      "strength": "Có nền tảng đào tạo nghề du lịch, khách sạn, nhà hàng và nghiệp vụ dịch vụ.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Tài chính – Marketing",
+      "strength": "Phù hợp người muốn kết hợp du lịch, dịch vụ, marketing và quản trị kinh doanh trong ngành khách sạn – nhà hàng.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Kinh tế TP.HCM",
+      "strength": "Có thế mạnh về quản trị, kinh doanh, dịch vụ và phù hợp với lộ trình phát triển lên quản lý vận hành.",
+      "url": ""
+    },
+    {
+      "name": "Các trung tâm đào tạo pha chế chuyên nghiệp",
+      "strength": "Phù hợp người muốn học nhanh kỹ thuật pha chế thực hành, công thức đồ uống, vệ sinh quầy bar và kỹ năng vào nghề.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Bartender là nghề giàu tính trải nghiệm, phù hợp với người thích pha chế, giao tiếp, không khí dịch vụ và môi trường du lịch – nhà hàng – khách sạn. Nghề này có thể bắt đầu khá sớm, nhưng để đi xa cần vượt khỏi việc pha công thức, nâng cấp lên cảm nhận hương vị, bán hàng, tiếng Anh, kiểm soát chi phí, quản lý tồn kho, đào tạo đội ngũ và vận hành quầy bar. Người có kỹ năng tốt, tác phong chuyên nghiệp và khả năng quản lý có thể phát triển lên trưởng quầy bar, quản lý bar, giám đốc vận hành bar hoặc mở mô hình kinh doanh đồ uống riêng."
+}

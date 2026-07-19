@@ -1,0 +1,664 @@
+{
+  "context": {
+    "field": "Cơ khí – Chế tạo – Sản xuất công nghiệp",
+    "fieldUrl": "/linh-vuc/co-khi-che-tao-san-xuat-cong-nghiep",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Kỹ thuật xe điện",
+  "lead": "Kỹ thuật xe điện là nghề phù hợp với người có nền tảng cơ khí, điện – điện tử, điều khiển, tự động hóa hoặc ô tô, thích làm việc với các hệ thống phương tiện thế hệ mới như pin, động cơ điện, bộ điều khiển, hệ thống sạc, quản lý nhiệt và phần mềm điều khiển. Đây là nghề nằm ở giao điểm giữa kỹ thuật ô tô truyền thống và công nghệ điện hóa, điện công suất, cảm biến, dữ liệu vận hành và an toàn hệ thống. Để đi xa, người làm kỹ thuật xe điện cần vượt khỏi việc sửa chữa hoặc thiết kế từng cụm chi tiết đơn lẻ, phát triển năng lực tích hợp hệ thống, hiểu kiến trúc xe, kiểm thử, tiêu chuẩn an toàn, quản lý dự án kỹ thuật và phối hợp đa chuyên ngành trong môi trường sản xuất hiện đại.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Tư duy hệ thống",
+        "ci-good"
+      ],
+      [
+        "Thích công nghệ phương tiện mới",
+        "ci-good"
+      ],
+      [
+        "Có nền tảng điện – cơ khí",
+        "ci-good"
+      ],
+      [
+        "Cần học liên tục",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại tiêu chuẩn an toàn",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Tư duy kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Tính nguyên tắc",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu được mối liên hệ giữa pin, động cơ điện, inverter, hệ thống sạc, khung gầm, quản lý nhiệt và phần mềm điều khiển.",
+      "Có khả năng đọc bản vẽ, sơ đồ điện, tài liệu kỹ thuật và dữ liệu thử nghiệm để phân tích lỗi hoặc tối ưu hệ thống.",
+      "Tuân thủ nghiêm ngặt quy trình an toàn điện cao áp, tiêu chuẩn kiểm thử và yêu cầu chất lượng trong ngành phương tiện.",
+      "Biết phối hợp với các nhóm cơ khí, điện, điện tử, phần mềm, sản xuất, chất lượng và nhà cung cấp."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Kỹ thuật xe điện"
+    ],
+    [
+      "Tên quốc tế",
+      "Electric Vehicle Engineering"
+    ],
+    [
+      "Lĩnh vực",
+      "Cơ khí – chế tạo – sản xuất công nghiệp"
+    ],
+    [
+      "Nhóm tính chất",
+      "Cơ khí, điện – điện tử, ô tô, pin, truyền động điện, tích hợp hệ thống"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Nhà máy sản xuất xe điện, trung tâm R&D, xưởng thử nghiệm, nhà cung cấp linh kiện, trung tâm bảo hành kỹ thuật cao"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kỹ sư ô tô, kỹ sư điện, kỹ sư pin, kỹ sư phần mềm nhúng, QAQC, sản xuất, bảo trì, nhà cung cấp cell pin, motor, inverter, BMS, trạm sạc và đơn vị kiểm định"
+    ]
+  ],
+  "path": [
+    {
+      "key": "ky-su-xe-dien",
+      "title": "Kỹ sư xe điện",
+      "income": "12–25 triệu/tháng",
+      "desc": "Cấp khởi đầu trong lĩnh vực kỹ thuật xe điện, thường tham gia thiết kế, thử nghiệm, phân tích lỗi, hỗ trợ sản xuất hoặc bảo trì các hệ thống trên xe điện dưới sự hướng dẫn của kỹ sư cấp cao.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần hiểu kiến trúc xe điện, nguyên lý pin, động cơ điện, inverter, hệ thống sạc, truyền động, quản lý nhiệt và quy trình an toàn điện cao áp thay vì chỉ biết một mảng riêng lẻ.",
+      "tasks": [
+        "Hỗ trợ thiết kế, kiểm tra hoặc cải tiến các cụm hệ thống xe điện",
+        "Đọc bản vẽ cơ khí, sơ đồ điện, tài liệu kỹ thuật và quy trình kiểm thử",
+        "Tham gia lắp ráp, thử nghiệm, ghi nhận dữ liệu và phân tích lỗi ban đầu",
+        "Phối hợp với sản xuất, chất lượng, bảo trì hoặc nhà cung cấp để xử lý vấn đề kỹ thuật"
+      ],
+      "skills": [
+        "Nguyên lý xe điện",
+        "Đọc bản vẽ và sơ đồ điện",
+        "An toàn điện cao áp",
+        "Phân tích lỗi kỹ thuật"
+      ],
+      "next": [
+        "Nắm chắc kiến trúc tổng thể của xe điện và chức năng từng hệ thống chính",
+        "Hiểu nguyên lý pin, BMS, motor, inverter, sạc và quản lý nhiệt ở mức ứng dụng",
+        "Biết ghi nhận dữ liệu thử nghiệm, phân tích lỗi và lập báo cáo kỹ thuật rõ ràng",
+        "Rèn kỷ luật an toàn, tư duy kiểm chứng và khả năng phối hợp đa chuyên ngành"
+      ],
+      "fdi": {
+        "salary": "20–35 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, bản vẽ, quy trình kiểm thử và email công việc bằng tiếng Anh.",
+        "skills": "CAD cơ bản, đọc sơ đồ điện, Excel, phần mềm chẩn đoán, hiểu an toàn điện cao áp, nguyên lý pin và truyền động điện.",
+        "discipline": "Yêu cầu cao về tuân thủ quy trình an toàn, ghi chép dữ liệu, báo cáo đúng hạn và kiểm soát thay đổi kỹ thuật."
+      }
+    },
+    {
+      "key": "ky-su-xe-dien-cap-cao",
+      "title": "Kỹ sư xe điện cấp cao",
+      "income": "25–45 triệu/tháng",
+      "desc": "Phụ trách chuyên sâu một hoặc vài hệ thống quan trọng như pin, truyền động điện, sạc, quản lý nhiệt, tích hợp cơ điện hoặc kiểm thử độ bền, đồng thời có khả năng xử lý lỗi phức tạp hơn.",
+      "insight": "Đây là bước chuyển từ làm theo quy trình sang chịu trách nhiệm kỹ thuật. Người làm tốt cần biết phân tích nguyên nhân gốc, đề xuất giải pháp có cơ sở dữ liệu và cân bằng giữa hiệu năng, an toàn, chi phí và khả năng sản xuất.",
+      "tasks": [
+        "Phân tích lỗi hệ thống pin, truyền động điện, sạc, nhiệt hoặc cơ điện liên quan",
+        "Xây dựng hoặc cải tiến quy trình kiểm thử, xác nhận và nghiệm thu kỹ thuật",
+        "Đề xuất thay đổi thiết kế, vật liệu, linh kiện hoặc thông số vận hành",
+        "Làm việc với nhà cung cấp, sản xuất và QAQC để xử lý vấn đề chất lượng"
+      ],
+      "skills": [
+        "Phân tích nguyên nhân gốc",
+        "Kiểm thử hệ thống xe điện",
+        "Tích hợp cơ điện",
+        "Quản lý thay đổi kỹ thuật"
+      ],
+      "next": [
+        "Làm chủ ít nhất một mảng chuyên sâu như hệ thống pin, truyền động điện, sạc hoặc quản lý nhiệt",
+        "Biết thiết kế kế hoạch thử nghiệm, đọc dữ liệu và kết luận kỹ thuật có bằng chứng",
+        "Hiểu yêu cầu sản xuất hàng loạt, chất lượng, chi phí và độ tin cậy sản phẩm",
+        "Rèn kỹ năng hướng dẫn kỹ sư trẻ và làm việc trực tiếp với nhà cung cấp"
+      ],
+      "fdi": {
+        "salary": "35–65 triệu/tháng",
+        "english": "Cần tiếng Anh kỹ thuật khá để đọc tiêu chuẩn, họp kỹ thuật, viết báo cáo và trao đổi với chuyên gia nước ngoài.",
+        "skills": "CAD/CAE tùy vị trí, phần mềm chẩn đoán, phân tích dữ liệu, FMEA, 8D, hiểu quy trình phát triển sản phẩm và kiểm thử hệ thống.",
+        "discipline": "Áp lực cao về độ chính xác dữ liệu, truy vết lỗi, kiểm soát thay đổi, an toàn sản phẩm và tiến độ dự án."
+      }
+    },
+    {
+      "key": "truong-nhom-ky-thuat-xe-dien",
+      "title": "Trưởng nhóm kỹ thuật xe điện",
+      "income": "40–70 triệu/tháng",
+      "desc": "Quản lý một nhóm kỹ sư phụ trách hệ thống hoặc dự án xe điện, phân công công việc, rà soát giải pháp kỹ thuật, kiểm soát tiến độ thử nghiệm và phối hợp đa bộ phận.",
+      "insight": "Đây là giai đoạn chuyển từ chuyên gia cá nhân sang quản lý nhóm kỹ thuật. Người ở vị trí này phải biết ưu tiên vấn đề, phân bổ nguồn lực, kiểm soát rủi ro và bảo vệ quyết định kỹ thuật trước sản xuất, chất lượng và quản lý dự án.",
+      "tasks": [
+        "Phân công kỹ sư theo hệ thống, hạng mục thử nghiệm hoặc vấn đề kỹ thuật",
+        "Rà soát phân tích lỗi, phương án cải tiến và kết quả kiểm thử",
+        "Điều phối với sản xuất, QAQC, mua hàng, nhà cung cấp và nhóm phần mềm",
+        "Báo cáo tiến độ, rủi ro, chi phí và quyết định kỹ thuật cho cấp quản lý"
+      ],
+      "skills": [
+        "Quản lý nhóm kỹ thuật",
+        "Tích hợp hệ thống xe điện",
+        "Kiểm soát rủi ro kỹ thuật",
+        "Giao tiếp đa bộ phận"
+      ],
+      "next": [
+        "Có khả năng quản lý nhiều hạng mục kỹ thuật cùng lúc",
+        "Hiểu quy trình phát triển sản phẩm, sản xuất thử, kiểm thử và chuyển giao sản xuất hàng loạt",
+        "Biết xây dựng chuẩn làm việc, checklist kỹ thuật và cơ chế truy vết vấn đề",
+        "Rèn kỹ năng lãnh đạo, phản biện kỹ thuật và quản lý xung đột giữa các bộ phận"
+      ],
+      "fdi": {
+        "salary": "60–100 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để dẫn họp kỹ thuật, trình bày vấn đề, trao đổi với chuyên gia và nhà cung cấp quốc tế.",
+        "skills": "Quản lý dự án kỹ thuật, hệ thống xe điện, FMEA, 8D, APQP/PPAP nếu làm sản xuất, phân tích dữ liệu và quản lý nhà cung cấp.",
+        "discipline": "Yêu cầu cao về kế hoạch, báo cáo, kiểm soát rủi ro, quản lý đội nhóm và ra quyết định dựa trên dữ liệu."
+      }
+    },
+    {
+      "key": "truong-phong-ky-thuat-xe-dien",
+      "title": "Trưởng phòng kỹ thuật xe điện",
+      "income": "65–120 triệu/tháng",
+      "desc": "Chịu trách nhiệm quản lý phòng kỹ thuật xe điện, định hướng tiêu chuẩn kỹ thuật, năng lực đội ngũ, quy trình phát triển, thử nghiệm, cải tiến và hỗ trợ sản xuất hoặc dịch vụ kỹ thuật.",
+      "insight": "Trưởng phòng kỹ thuật xe điện không chỉ giải quyết vấn đề kỹ thuật mà còn phải xây hệ thống năng lực: con người, quy trình, tiêu chuẩn, dữ liệu, nhà cung cấp và cách phối hợp giữa R&D, sản xuất, chất lượng và hậu mãi.",
+      "tasks": [
+        "Xây dựng kế hoạch kỹ thuật cho sản phẩm, hệ thống hoặc dự án xe điện",
+        "Quản lý đội ngũ kỹ sư, ngân sách, tiến độ, thiết bị thử nghiệm và năng lực chuyên môn",
+        "Phê duyệt giải pháp kỹ thuật, thay đổi thiết kế và quy trình kiểm thử quan trọng",
+        "Làm việc với ban lãnh đạo, đối tác công nghệ, nhà cung cấp và các phòng ban liên quan"
+      ],
+      "skills": [
+        "Quản trị phòng kỹ thuật",
+        "Chiến lược sản phẩm kỹ thuật",
+        "Quản lý chất lượng và độ tin cậy",
+        "Phát triển đội ngũ kỹ sư"
+      ],
+      "next": [
+        "Có năng lực định hướng kiến trúc kỹ thuật và tiêu chuẩn phát triển xe điện",
+        "Hiểu sâu mối liên hệ giữa kỹ thuật, chi phí, sản xuất, chất lượng, bảo hành và trải nghiệm khách hàng",
+        "Xây dựng đội ngũ kế thừa, hệ thống tài liệu, quy trình kiểm thử và kho dữ liệu kỹ thuật",
+        "Phát triển tư duy quản trị công nghệ, đầu tư thiết bị và hợp tác chiến lược với đối tác"
+      ],
+      "fdi": {
+        "salary": "90–160 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với lãnh đạo, tập đoàn, đối tác công nghệ, nhà cung cấp và chuyên gia quốc tế.",
+        "skills": "Quản trị kỹ thuật, phát triển sản phẩm, kiểm thử độ tin cậy, quản lý nhà cung cấp, ngân sách, quy trình chất lượng và quản lý rủi ro sản phẩm.",
+        "discipline": "Áp lực rất cao về tiến độ ra sản phẩm, an toàn, chất lượng, chi phí, năng lực đội ngũ và trách nhiệm kỹ thuật cấp phòng."
+      }
+    },
+    {
+      "key": "giam-doc-ky-thuat-xe-dien",
+      "title": "Giám đốc kỹ thuật xe điện",
+      "income": "120–250+ triệu/tháng",
+      "desc": "Cấp lãnh đạo kỹ thuật cao, chịu trách nhiệm chiến lược công nghệ xe điện, kiến trúc sản phẩm, năng lực R&D, tiêu chuẩn kỹ thuật, hợp tác công nghệ và định hướng phát triển dài hạn của doanh nghiệp.",
+      "insight": "Ở cấp giám đốc kỹ thuật xe điện, năng lực chuyên môn là nền tảng nhưng không đủ. Điều quan trọng hơn là chọn đúng công nghệ, xây đội ngũ, quản trị rủi ro an toàn, cân bằng giữa đổi mới và sản xuất hàng loạt, đồng thời tạo lợi thế cạnh tranh cho doanh nghiệp.",
+      "tasks": [
+        "Định hướng chiến lược kỹ thuật và lộ trình công nghệ xe điện",
+        "Quản lý các phòng kỹ thuật, R&D, thử nghiệm, tích hợp hệ thống hoặc kỹ thuật sản xuất liên quan",
+        "Ra quyết định về nền tảng sản phẩm, công nghệ pin, truyền động, sạc, phần mềm và nhà cung cấp chiến lược",
+        "Làm việc với ban điều hành, đối tác, cơ quan tiêu chuẩn, nhà đầu tư hoặc khách hàng lớn về năng lực kỹ thuật"
+      ],
+      "skills": [
+        "Chiến lược công nghệ xe điện",
+        "Lãnh đạo R&D và kỹ thuật",
+        "Quản trị rủi ro sản phẩm",
+        "Hợp tác công nghệ và nhà cung cấp"
+      ],
+      "next": [
+        "Mở rộng sang vai trò CTO hoặc Phó tổng giám đốc kỹ thuật trong doanh nghiệp công nghiệp",
+        "Dẫn dắt chiến lược nền tảng sản phẩm, chuỗi cung ứng công nghệ và hệ sinh thái sạc – pin – dịch vụ",
+        "Tham gia hoạch định đầu tư R&D, tiêu chuẩn kỹ thuật, năng lực thử nghiệm và phát triển nhân tài",
+        "Trở thành chuyên gia tư vấn chiến lược công nghệ xe điện, sản xuất phương tiện hoặc chuyển đổi điện hóa"
+      ],
+      "fdi": {
+        "salary": "180–350+ triệu/tháng tùy quy mô doanh nghiệp, phạm vi trách nhiệm và năng lực lãnh đạo công nghệ",
+        "english": "Cần tiếng Anh cấp lãnh đạo để đàm phán, trình bày chiến lược, làm việc với tập đoàn, đối tác công nghệ và nhà cung cấp toàn cầu.",
+        "skills": "Chiến lược R&D, quản trị công nghệ, phát triển sản phẩm, quản lý danh mục dự án, an toàn sản phẩm, chuỗi cung ứng công nghệ và lãnh đạo tổ chức kỹ thuật.",
+        "discipline": "Áp lực rất cao về quyết định công nghệ, an toàn người dùng, đầu tư dài hạn, năng lực cạnh tranh và trách nhiệm trước ban điều hành."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-xe-dien",
+      "title": "Kỹ sư xe điện",
+      "short": "Thiết kế, thử nghiệm, phân tích lỗi và tích hợp các hệ thống chính trên xe điện.",
+      "subtitle": "Vị trí nền tảng cho người muốn theo mảng kỹ thuật phương tiện điện hóa.",
+      "role": "Tham gia phát triển, kiểm thử, cải tiến hoặc hỗ trợ kỹ thuật cho các hệ thống xe điện như pin, truyền động điện, sạc, quản lý nhiệt, khung gầm và hệ thống điều khiển liên quan.",
+      "responsibilities": [
+        "Đảm bảo hệ thống hoặc hạng mục được giao đáp ứng yêu cầu kỹ thuật, an toàn và khả năng sản xuất.",
+        "Ghi nhận dữ liệu thử nghiệm, phân tích lỗi và đề xuất phương án xử lý có căn cứ.",
+        "Phối hợp với các nhóm cơ khí, điện, điện tử, phần mềm, sản xuất và chất lượng để hoàn thiện sản phẩm."
+      ],
+      "tasks": [
+        "Đọc bản vẽ, sơ đồ điện, thông số linh kiện và tài liệu kỹ thuật.",
+        "Tham gia thử nghiệm xe, cụm pin, motor, inverter, sạc hoặc hệ thống làm mát.",
+        "Ghi nhận lỗi, phân tích dữ liệu vận hành và hỗ trợ truy tìm nguyên nhân.",
+        "Cập nhật tài liệu kỹ thuật, checklist kiểm tra và báo cáo kết quả thử nghiệm."
+      ],
+      "skills": [
+        "Kiến thức xe điện",
+        "Đọc bản vẽ và sơ đồ điện",
+        "Kiểm thử và phân tích lỗi",
+        "An toàn điện cao áp"
+      ],
+      "degree": [
+        "Đại học ngành cơ khí, kỹ thuật ô tô, cơ điện tử, điện – điện tử, tự động hóa, điều khiển hoặc ngành kỹ thuật liên quan.",
+        "Người mới nên có đồ án, thực tập hoặc dự án liên quan đến ô tô, pin, motor, điều khiển, điện công suất hoặc hệ thống cơ điện."
+      ],
+      "day": [
+        "Sáng kiểm tra kế hoạch thử nghiệm, tài liệu kỹ thuật, lỗi tồn và hạng mục cần phối hợp.",
+        "Trong ngày làm việc với mẫu xe, cụm hệ thống, dữ liệu thử nghiệm, bản vẽ hoặc vấn đề kỹ thuật tại xưởng/lab/nhà máy.",
+        "Cuối ngày cập nhật kết quả, hình ảnh, dữ liệu, báo cáo lỗi và đề xuất bước xử lý tiếp theo."
+      ],
+      "next": "Muốn lên kỹ sư xe điện cấp cao cần làm chủ một mảng chuyên sâu, biết phân tích lỗi bằng dữ liệu, hiểu quy trình kiểm thử và có khả năng phối hợp đa chuyên ngành."
+    },
+    {
+      "key": "ky-su-he-thong-pin",
+      "title": "Kỹ sư hệ thống pin",
+      "short": "Phụ trách thiết kế, kiểm thử, phân tích lỗi và đảm bảo an toàn cho bộ pin xe điện.",
+      "subtitle": "Vai trò rất quan trọng vì pin ảnh hưởng trực tiếp đến hiệu năng, chi phí, độ bền và an toàn của xe điện.",
+      "role": "Làm việc với cell pin, module, pack, BMS, cảm biến, quản lý nhiệt, kết cấu cơ khí, an toàn điện và dữ liệu vận hành để đảm bảo bộ pin hoạt động ổn định trong điều kiện thực tế.",
+      "responsibilities": [
+        "Đảm bảo hệ thống pin đáp ứng yêu cầu về dung lượng, công suất, nhiệt độ, độ bền và an toàn.",
+        "Phân tích dữ liệu sạc/xả, nhiệt độ, điện áp, dòng điện và lỗi BMS để phát hiện vấn đề.",
+        "Phối hợp với nhà cung cấp cell, BMS, vật liệu, sản xuất, chất lượng và dịch vụ hậu mãi."
+      ],
+      "tasks": [
+        "Rà soát thiết kế pack pin, bố trí cell/module, kết cấu bảo vệ và đường dẫn nhiệt.",
+        "Theo dõi thử nghiệm sạc/xả, rung, nhiệt, độ kín, lão hóa và an toàn điện.",
+        "Phân tích dữ liệu BMS, lỗi mất cân bằng cell, suy giảm dung lượng hoặc quá nhiệt.",
+        "Lập báo cáo lỗi, đề xuất cải tiến thiết kế hoặc quy trình kiểm soát chất lượng pin."
+      ],
+      "skills": [
+        "Hệ thống pin lithium-ion",
+        "BMS",
+        "Quản lý nhiệt",
+        "An toàn điện cao áp"
+      ],
+      "degree": [
+        "Đại học ngành cơ khí, cơ điện tử, điện – điện tử, hóa học vật liệu, năng lượng, kỹ thuật ô tô hoặc ngành liên quan.",
+        "Các dự án về pin, lưu trữ năng lượng, điện công suất, cảm biến hoặc phân tích dữ liệu kỹ thuật là lợi thế lớn."
+      ],
+      "day": [
+        "Sáng kiểm tra dữ liệu thử nghiệm pin, lỗi BMS, kế hoạch test và vấn đề an toàn cần xử lý.",
+        "Trong ngày làm việc tại lab, xưởng thử nghiệm hoặc nhà máy để kiểm tra pack pin, module, cảm biến và hệ thống làm mát.",
+        "Cuối ngày tổng hợp dữ liệu, cập nhật trạng thái lỗi, đề xuất cải tiến và phối hợp với các nhóm liên quan."
+      ],
+      "next": "Có thể phát triển lên kỹ sư pin cấp cao, trưởng nhóm hệ thống pin, chuyên gia an toàn pin hoặc quản lý kỹ thuật xe điện."
+    },
+    {
+      "key": "ky-su-he-thong-truyen-dong-dien",
+      "title": "Kỹ sư hệ thống truyền động điện",
+      "short": "Phụ trách motor điện, inverter, hộp giảm tốc, điều khiển mô-men và hiệu suất truyền động của xe điện.",
+      "subtitle": "Vai trò kết nối giữa cơ khí, điện công suất, điều khiển và hiệu năng vận hành xe.",
+      "role": "Thiết kế, kiểm thử, tích hợp hoặc cải tiến hệ thống truyền động điện nhằm đảm bảo xe đạt yêu cầu về công suất, mô-men, độ êm, hiệu suất, độ bền và khả năng sản xuất.",
+      "responsibilities": [
+        "Đảm bảo motor, inverter, hộp giảm tốc và hệ thống điều khiển phối hợp ổn định.",
+        "Phân tích các vấn đề về rung ồn, quá nhiệt, mất công suất, lỗi điều khiển hoặc hiệu suất thấp.",
+        "Làm việc với nhóm cơ khí, điện công suất, phần mềm điều khiển, sản xuất và nhà cung cấp."
+      ],
+      "tasks": [
+        "Rà soát thông số motor, inverter, hộp giảm tốc, trục truyền và yêu cầu làm mát.",
+        "Tham gia thử nghiệm hiệu suất, tăng tốc, tải, nhiệt, rung ồn và độ bền truyền động.",
+        "Phân tích log dữ liệu, lỗi điều khiển, nhiệt độ, dòng điện, điện áp và mô-men.",
+        "Đề xuất cải tiến thiết kế, hiệu chỉnh thông số hoặc thay đổi quy trình lắp ráp/kiểm tra."
+      ],
+      "skills": [
+        "Động cơ điện",
+        "Điện công suất",
+        "Truyền động cơ khí",
+        "Phân tích dữ liệu thử nghiệm"
+      ],
+      "degree": [
+        "Đại học ngành cơ khí, cơ điện tử, kỹ thuật ô tô, điện – điện tử, điều khiển, tự động hóa hoặc ngành liên quan.",
+        "Nền tảng về motor, inverter, truyền động, điều khiển, rung ồn hoặc CAE là lợi thế."
+      ],
+      "day": [
+        "Sáng rà soát kết quả test, log lỗi, thông số truyền động và kế hoạch phối hợp với nhóm điều khiển/phần mềm.",
+        "Trong ngày kiểm tra motor, inverter, cụm truyền động, dữ liệu thử nghiệm hoặc vấn đề phát sinh tại xe mẫu/nhà máy.",
+        "Cuối ngày cập nhật phân tích, phương án xử lý, tài liệu thay đổi và kế hoạch test tiếp theo."
+      ],
+      "next": "Có thể phát triển lên chuyên gia truyền động điện, trưởng nhóm kỹ thuật xe điện hoặc quản lý kỹ thuật sản phẩm phương tiện điện hóa."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Kiến trúc hệ thống xe điện",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "An toàn điện cao áp",
+      "level": "93%",
+      "percent": "93%",
+      "url": ""
+    },
+    {
+      "name": "Hệ thống pin, BMS và sạc",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Truyền động điện và tích hợp cơ điện",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm thử, phân tích dữ liệu và xử lý lỗi",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "AutoCAD",
+          "url": ""
+        },
+        {
+          "text": "SolidWorks",
+          "url": ""
+        },
+        {
+          "text": "CATIA",
+          "url": ""
+        },
+        {
+          "text": "MATLAB/Simulink",
+          "url": ""
+        },
+        {
+          "text": "CANalyzer hoặc công cụ phân tích CAN",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm chẩn đoán xe điện",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ an toàn điện cao áp cho xe điện",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ kỹ thuật ô tô hoặc chẩn đoán ô tô",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý chất lượng như FMEA, 8D hoặc Six Sigma",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý dự án kỹ thuật",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh kỹ thuật ô tô và xe điện",
+          "url": ""
+        },
+        {
+          "text": "Hiểu điện công suất",
+          "url": ""
+        },
+        {
+          "text": "Hiểu phần mềm nhúng và giao tiếp CAN",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu thử nghiệm bằng Python hoặc Excel nâng cao",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Phân tích dữ liệu thử nghiệm",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ phát hiện mẫu lỗi, so sánh dữ liệu vận hành, dự đoán bất thường và tạo báo cáo phân tích, nhưng kết luận kỹ thuật vẫn cần người hiểu hệ thống và điều kiện thử nghiệm."
+    ],
+    [
+      "Thiết kế và mô phỏng hệ thống",
+      "Trung bình",
+      "AI và phần mềm mô phỏng có thể hỗ trợ tối ưu thông số, mô phỏng nhiệt, truyền động hoặc độ bền, nhưng quyết định thiết kế phải cân bằng an toàn, chi phí, sản xuất và tiêu chuẩn."
+    ],
+    [
+      "Chẩn đoán lỗi xe điện",
+      "Trung bình",
+      "Công cụ chẩn đoán thông minh có thể gợi ý nguyên nhân lỗi từ log dữ liệu, nhưng lỗi thực tế thường liên quan đến phần cứng, lắp ráp, môi trường và tương tác hệ thống."
+    ],
+    [
+      "Tích hợp và nghiệm thu an toàn",
+      "Thấp – trung bình",
+      "AI khó thay thế hoàn toàn vai trò kiểm tra, xác nhận và chịu trách nhiệm an toàn của kỹ sư khi làm việc với hệ thống điện cao áp và sản phẩm phương tiện."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách làm việc với dữ liệu xe, log thử nghiệm, công cụ chẩn đoán, mô phỏng và báo cáo kỹ thuật số.",
+      "Nâng cấp từ kỹ thuật từng cụm sang tư duy tích hợp hệ thống pin – truyền động – sạc – nhiệt – điều khiển.",
+      "Hiểu sâu an toàn điện cao áp, tiêu chuẩn kiểm thử, truy vết lỗi và trách nhiệm chất lượng sản phẩm.",
+      "Phát triển kỹ năng phân tích dữ liệu bằng Excel nâng cao, Python hoặc công cụ BI kỹ thuật.",
+      "Rèn tiếng Anh kỹ thuật để đọc tài liệu, tiêu chuẩn, bản vẽ, giao tiếp với chuyên gia và nhà cung cấp quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "Xe điện sẽ kéo nhu cầu kỹ sư cơ điện và tích hợp hệ thống tăng lên",
+      "Doanh nghiệp cần người hiểu cả cơ khí, điện, điện tử, phần mềm và sản xuất để phát triển, lắp ráp, kiểm thử và bảo trì phương tiện điện hóa."
+    ],
+    [
+      "Hệ thống pin và an toàn điện cao áp là năng lực lõi",
+      "Pin ảnh hưởng đến chi phí, tầm hoạt động, độ bền, an toàn và trải nghiệm người dùng nên kỹ sư hiểu pin, BMS, sạc và quản lý nhiệt sẽ có lợi thế."
+    ],
+    [
+      "Ngành sẽ tiêu chuẩn hóa và dữ liệu hóa mạnh hơn",
+      "Kiểm thử, chẩn đoán, truy vết lỗi, quản lý chất lượng và bảo hành sẽ ngày càng dựa nhiều vào dữ liệu vận hành, phần mềm chẩn đoán và quy trình số."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kỹ thuật ô tô",
+      "url": "/nghe-nghiep/ky-thuat-o-to",
+      "desc": "Phù hợp người muốn mở rộng từ xe điện sang toàn bộ hệ thống ô tô, bao gồm khung gầm, động lực học, điện – điện tử, chẩn đoán và dịch vụ kỹ thuật."
+    },
+    {
+      "title": "Kỹ sư điện",
+      "url": "/nghe-nghiep/ky-su-dien",
+      "desc": "Gần với xe điện ở phần điện công suất, hệ thống sạc, an toàn điện, điều khiển, năng lượng và tích hợp thiết bị điện."
+    }
+  ],
+  "market": [
+    [
+      "Hải Phòng",
+      "Rất cao",
+      "Có nhu cầu từ sản xuất ô tô, xe điện, linh kiện, nhà cung cấp công nghiệp phụ trợ và kỹ thuật nhà máy."
+    ],
+    [
+      "Hà Nội",
+      "Cao",
+      "Tập trung trung tâm R&D, văn phòng kỹ thuật, nhà cung cấp công nghệ, dịch vụ kỹ thuật và doanh nghiệp sản xuất liên quan."
+    ],
+    [
+      "TP.HCM mở rộng",
+      "Cao",
+      "Nhiều doanh nghiệp cơ khí, điện – điện tử, công nghiệp phụ trợ, dịch vụ kỹ thuật và trung tâm bảo hành/chẩn đoán xe công nghệ cao."
+    ],
+    [
+      "Bình Dương mới",
+      "Cao",
+      "Mạnh về nhà máy sản xuất, công nghiệp phụ trợ, linh kiện, tự động hóa và chuỗi cung ứng công nghiệp."
+    ],
+    [
+      "Đồng Nai mới",
+      "Trung bình – cao",
+      "Có lợi thế về khu công nghiệp, logistics, sản xuất linh kiện và kết nối chuỗi cung ứng cho ngành phương tiện."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ việc phải cân bằng hiệu năng, an toàn, chi phí, tiến độ phát triển và khả năng sản xuất hàng loạt.",
+        "Lỗi xe điện thường liên quan đến nhiều hệ thống cùng lúc nên việc tìm nguyên nhân có thể phức tạp và cần phối hợp nhiều nhóm.",
+        "Các vấn đề về pin, điện cao áp, sạc và phần mềm điều khiển có thể ảnh hưởng trực tiếp đến an toàn sản phẩm và uy tín doanh nghiệp."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Công việc văn phòng R&D hoặc kỹ thuật thiết kế thường ổn định hơn so với thử nghiệm, sản xuất, bảo hành lỗi lớn hoặc giai đoạn ra sản phẩm.",
+        "Giai đoạn test xe, sản xuất thử, xử lý lỗi hàng loạt hoặc hỗ trợ khách hàng có thể phải làm thêm giờ hoặc đi công tác.",
+        "Khi lên quản lý, thời gian có thể linh hoạt hơn nhưng trách nhiệm ra quyết định, họp liên phòng ban và xử lý khủng hoảng kỹ thuật tăng lên."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc với xưởng, lab, xe thử nghiệm hoặc nhà máy có thể tiếp xúc tiếng ồn, nhiệt, thiết bị nặng và môi trường công nghiệp.",
+        "Hệ thống điện cao áp yêu cầu tuyệt đối tuân thủ bảo hộ, quy trình cách ly năng lượng và kiểm tra an toàn trước khi thao tác.",
+        "Áp lực phân tích lỗi khó và trách nhiệm an toàn sản phẩm có thể gây căng thẳng tinh thần nếu thiếu quy trình làm việc rõ ràng."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Kỹ thuật xe điện không chỉ là ô tô gắn thêm pin; đây là hệ thống cơ điện phức tạp cần hiểu nhiều ngành cùng lúc.",
+        "Người chỉ biết sửa lỗi theo kinh nghiệm sẽ khó đi xa nếu không đọc được dữ liệu, tài liệu kỹ thuật và tiêu chuẩn an toàn.",
+        "Muốn lên cao cần khả năng tích hợp hệ thống, làm việc với nhà cung cấp, phân tích dữ liệu và ra quyết định có bằng chứng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học cơ khí hoặc ô tô truyền thống mà bỏ qua điện, điện tử, pin, sạc và điều khiển.",
+    "Xem nhẹ an toàn điện cao áp khi thao tác với pin, inverter, motor hoặc hệ thống sạc.",
+    "Phân tích lỗi theo cảm tính mà không ghi dữ liệu, log, điều kiện thử nghiệm và bằng chứng kỹ thuật.",
+    "Không cập nhật tiêu chuẩn, quy trình kiểm thử, công nghệ pin và kiến trúc xe điện mới.",
+    "Thiếu tiếng Anh kỹ thuật nên khó đọc tài liệu, trao đổi với chuyên gia hoặc làm trong dự án FDI."
+  ],
+  "faq": [
+    [
+      "Kỹ thuật xe điện có phải là một nhánh của kỹ thuật ô tô không?",
+      "Có thể xem là một nhánh mới của kỹ thuật ô tô, nhưng yêu cầu thêm kiến thức mạnh về điện – điện tử, pin, điện công suất, điều khiển, phần mềm chẩn đoán và an toàn điện cao áp."
+    ],
+    [
+      "Học cơ khí có theo được kỹ thuật xe điện không?",
+      "Có. Người học cơ khí có lợi thế về kết cấu, truyền động, sản xuất và thiết kế. Tuy nhiên cần bổ sung kiến thức về điện, điện tử, motor, pin, BMS, inverter, sạc và dữ liệu thử nghiệm."
+    ],
+    [
+      "Kỹ sư hệ thống pin cần học gì?",
+      "Cần hiểu cell pin, module, pack, BMS, quản lý nhiệt, sạc/xả, an toàn điện, thử nghiệm độ bền, phân tích dữ liệu và các rủi ro như quá nhiệt, mất cân bằng cell hoặc suy giảm dung lượng."
+    ],
+    [
+      "Kỹ thuật xe điện có dễ xin việc không?",
+      "Nhu cầu đang tăng ở các doanh nghiệp sản xuất xe, linh kiện, pin, trạm sạc, dịch vụ kỹ thuật và công nghiệp phụ trợ. Tuy nhiên vị trí tốt thường yêu cầu nền tảng kỹ thuật vững, tiếng Anh và khả năng học nhanh công nghệ mới."
+    ],
+    [
+      "AI có thay thế kỹ sư xe điện không?",
+      "AI có thể hỗ trợ mô phỏng, phân tích dữ liệu, chẩn đoán lỗi và viết báo cáo, nhưng khó thay thế hoàn toàn kỹ sư vì xe điện liên quan đến phần cứng, thử nghiệm thực tế, an toàn điện cao áp và trách nhiệm kỹ thuật."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về cơ khí, cơ điện tử, ô tô, điện – điện tử, điều khiển, tự động hóa và kỹ thuật hệ thống.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng kỹ thuật mạnh, phù hợp với cơ khí, ô tô, cơ điện tử, điện – điện tử, tự động hóa và sản xuất công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Phù hợp với kỹ thuật ô tô, cơ khí, cơ điện tử, điện – điện tử, công nghệ kỹ thuật và ứng dụng thực tế.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp Hà Nội",
+      "strength": "Có thế mạnh về cơ khí, ô tô, điện, điện tử, tự động hóa và kỹ thuật ứng dụng trong môi trường sản xuất.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Giao thông Vận tải",
+      "strength": "Phù hợp người muốn theo kỹ thuật ô tô, phương tiện, động lực học, khai thác và bảo trì phương tiện giao thông.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Kỹ thuật xe điện là nghề có tiềm năng dài hạn trong xu hướng điện hóa phương tiện và chuyển đổi sản xuất công nghiệp. Nghề này phù hợp với người có tư duy kỹ thuật tốt, thích hệ thống cơ điện phức tạp, sẵn sàng học liên tục và tuân thủ nghiêm ngặt an toàn. Để đi xa, người làm kỹ thuật xe điện cần phát triển từ kiến thức cơ khí hoặc ô tô nền tảng sang năng lực tích hợp pin, truyền động điện, sạc, quản lý nhiệt, phần mềm điều khiển, dữ liệu thử nghiệm, chất lượng sản phẩm và quản trị công nghệ ở cấp cao."
+}

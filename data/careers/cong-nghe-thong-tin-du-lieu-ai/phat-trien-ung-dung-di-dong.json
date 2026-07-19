@@ -1,0 +1,719 @@
+{
+  "context": {
+    "field": "Công nghệ thông tin – Dữ liệu – AI",
+    "fieldUrl": "/linh-vuc/cong-nghe-thong-tin-du-lieu-ai",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Phát triển ứng dụng di động",
+  "lead": "Phát triển ứng dụng di động là nghề phù hợp với người thích xây dựng sản phẩm trực tiếp đến tay người dùng, quan tâm đến trải nghiệm, hiệu năng, giao diện, dữ liệu và hành vi sử dụng trên điện thoại. Đây là nghề có nhu cầu ổn định trong thương mại điện tử, ngân hàng số, giáo dục, y tế, giải trí, gọi xe, giao đồ ăn, tài chính và các doanh nghiệp chuyển đổi số. Để đi xa, lập trình viên Mobile cần vượt khỏi việc chỉ làm màn hình ứng dụng, phát triển năng lực kiến trúc ứng dụng, tối ưu hiệu năng, bảo mật, phân tích hành vi người dùng, quy trình phát hành và tư duy sản phẩm.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích sản phẩm trực quan",
+        "ci-good"
+      ],
+      [
+        "Tư duy logic",
+        "ci-good"
+      ],
+      [
+        "Quan tâm trải nghiệm người dùng",
+        "ci-good"
+      ],
+      [
+        "Áp lực lỗi thiết bị",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại cập nhật công nghệ",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu rõ cách người dùng tương tác với ứng dụng trên thiết bị thật.",
+      "Biết cân bằng giữa giao diện đẹp, hiệu năng tốt, dung lượng nhẹ và độ ổn định.",
+      "Có khả năng xử lý lỗi trên nhiều phiên bản hệ điều hành, kích thước màn hình và thiết bị khác nhau.",
+      "Làm việc tốt với thiết kế UI UX, Backend, kiểm thử, sản phẩm, marketing và vận hành."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Phát triển ứng dụng di động"
+    ],
+    [
+      "Tên quốc tế",
+      "Mobile App Developer"
+    ],
+    [
+      "Lĩnh vực",
+      "Công nghệ thông tin – dữ liệu – AI"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, sản phẩm số, giao diện, trải nghiệm người dùng"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–40"
+    ],
+    [
+      "Môi trường",
+      "Công ty công nghệ, doanh nghiệp chuyển đổi số, sản phẩm số, làm việc từ xa"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Backend, UI UX Design, kiểm thử phần mềm, Product Manager, DevOps, phân tích dữ liệu, marketing sản phẩm, chăm sóc khách hàng"
+    ]
+  ],
+  "path": [
+    {
+      "key": "mobile-developer",
+      "title": "Lập trình viên Mobile",
+      "income": "12–25 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề phát triển ứng dụng di động, thường phụ trách xây dựng màn hình, kết nối dữ liệu, sửa lỗi và học quy trình phát hành ứng dụng.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên hiểu vòng đời ứng dụng, giao diện, kết nối dữ liệu, quản lý trạng thái, kiểm thử trên thiết bị thật và cách đưa ứng dụng lên kho ứng dụng.",
+      "tasks": [
+        "Xây dựng màn hình ứng dụng theo thiết kế",
+        "Kết nối ứng dụng với hệ thống Backend",
+        "Sửa lỗi giao diện, dữ liệu và tương tác người dùng",
+        "Kiểm thử ứng dụng trên thiết bị thật"
+      ],
+      "skills": [
+        "Ngôn ngữ lập trình Mobile",
+        "Tư duy giao diện di động",
+        "Kết nối giao diện lập trình ứng dụng",
+        "Git"
+      ],
+      "next": [
+        "Nắm chắc một nền tảng chính như Android, iOS hoặc Flutter",
+        "Hiểu vòng đời ứng dụng, quản lý trạng thái và điều hướng màn hình",
+        "Biết kiểm tra lỗi trên nhiều thiết bị và phiên bản hệ điều hành",
+        "Rèn kỹ năng đọc tài liệu, sửa lỗi và phối hợp với Backend, UI UX, kiểm thử"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng",
+        "english": "Đọc hiểu tài liệu kỹ thuật, hướng dẫn nền tảng, mô tả lỗi và trao đổi công việc cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Git, kiểm thử cơ bản, kết nối dữ liệu, quản lý trạng thái, quy trình phát hành ứng dụng.",
+        "discipline": "Yêu cầu đúng quy trình, cập nhật tiến độ rõ ràng, viết mã dễ bảo trì và phối hợp tốt với nhóm quốc tế."
+      }
+    },
+    {
+      "key": "senior-mobile-developer",
+      "title": "Lập trình viên Mobile cấp cao",
+      "income": "30–65 triệu/tháng",
+      "desc": "Vị trí có khả năng xử lý tính năng phức tạp, tối ưu hiệu năng, thiết kế cấu trúc ứng dụng, rà soát mã nguồn và hướng dẫn lập trình viên mới.",
+      "insight": "Đây là bước chuyển từ người làm màn hình sang người chịu trách nhiệm chất lượng ứng dụng. Lập trình viên Mobile cấp cao cần hiểu kiến trúc ứng dụng, hiệu năng, bảo mật, trải nghiệm người dùng và quy trình phát hành.",
+      "tasks": [
+        "Thiết kế cấu trúc ứng dụng",
+        "Tối ưu tốc độ, bộ nhớ và độ ổn định",
+        "Rà soát mã nguồn của thành viên khác",
+        "Xử lý lỗi khó trên thiết bị, hệ điều hành hoặc kho ứng dụng"
+      ],
+      "skills": [
+        "Kiến trúc ứng dụng di động",
+        "Tối ưu hiệu năng",
+        "Kiểm thử tự động",
+        "Rà soát mã nguồn"
+      ],
+      "next": [
+        "Hiểu sâu kiến trúc ứng dụng và tiêu chuẩn mã nguồn",
+        "Biết phân tích lỗi hiệu năng, bộ nhớ, bảo mật và trải nghiệm",
+        "Có khả năng hướng dẫn lập trình viên mới",
+        "Rèn kỹ năng làm việc với sản phẩm, thiết kế, dữ liệu và vận hành"
+      ],
+      "fdi": {
+        "salary": "50–100 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên sâu, viết tài liệu kỹ thuật và trao đổi trực tiếp với nhóm quốc tế.",
+        "skills": "Kiến trúc ứng dụng, kiểm thử tự động, tối ưu hiệu năng, bảo mật ứng dụng, phân tích lỗi và quy trình phát hành.",
+        "discipline": "Yêu cầu cao về chất lượng mã, độ ổn định ứng dụng, bảo mật dữ liệu và trách nhiệm với người dùng cuối."
+      }
+    },
+    {
+      "key": "mobile-team-lead",
+      "title": "Trưởng nhóm Mobile",
+      "income": "55–100 triệu/tháng",
+      "desc": "Quản lý kỹ thuật của nhóm Mobile, chịu trách nhiệm phân chia công việc, định hướng kiến trúc, kiểm soát chất lượng ứng dụng và hỗ trợ thành viên phát triển.",
+      "insight": "Đây là bước ngoặt từ cá nhân giỏi kỹ thuật sang người dẫn dắt nhóm. Trưởng nhóm Mobile cần biết cân bằng giữa tốc độ ra tính năng, chất lượng ứng dụng, trải nghiệm người dùng và năng lực đội ngũ.",
+      "tasks": [
+        "Phân chia công việc cho nhóm Mobile",
+        "Định hướng kiến trúc và tiêu chuẩn mã nguồn",
+        "Theo dõi tiến độ phát triển ứng dụng",
+        "Phối hợp với Backend, UI UX, kiểm thử và Product Manager"
+      ],
+      "skills": [
+        "Lãnh đạo kỹ thuật",
+        "Kiến trúc ứng dụng",
+        "Quản lý chất lượng mã",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Biết quản lý năng lực và hiệu suất của nhóm",
+        "Hiểu kế hoạch sản phẩm, chỉ số người dùng và ưu tiên kinh doanh",
+        "Có khả năng xử lý nợ kỹ thuật và rủi ro phát hành",
+        "Rèn kỹ năng lập kế hoạch kỹ thuật theo phiên bản ứng dụng"
+      ],
+      "fdi": {
+        "salary": "90–150 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày giải pháp, viết tài liệu và phối hợp với nhóm sản phẩm hoặc kỹ thuật quốc tế.",
+        "skills": "Lãnh đạo kỹ thuật, kiến trúc ứng dụng, quản lý phát hành, quản lý nợ kỹ thuật và huấn luyện đội nhóm.",
+        "discipline": "Áp lực cao về tiến độ, chất lượng, lỗi phát hành, đánh giá người dùng và phối hợp đa nhóm."
+      }
+    },
+    {
+      "key": "app-development-manager",
+      "title": "Quản lý phát triển ứng dụng",
+      "income": "90–180 triệu/tháng",
+      "desc": "Vai trò quản lý cấp trung, chịu trách nhiệm vận hành đội phát triển ứng dụng, chất lượng sản phẩm, tiến độ phát hành, trải nghiệm người dùng và phối hợp với các bộ phận kinh doanh.",
+      "insight": "Ở cấp quản lý phát triển ứng dụng, năng lực kỹ thuật vẫn quan trọng nhưng không còn là trung tâm duy nhất. Điều quan trọng hơn là xây đội, quản lý lộ trình phát triển, giảm lỗi phát hành và đảm bảo ứng dụng phục vụ mục tiêu kinh doanh.",
+      "tasks": [
+        "Quản lý đội phát triển ứng dụng Mobile",
+        "Lập kế hoạch phát hành phiên bản",
+        "Phối hợp với sản phẩm, thiết kế, dữ liệu, marketing và vận hành",
+        "Theo dõi chất lượng, hiệu năng và phản hồi người dùng"
+      ],
+      "skills": [
+        "Quản lý con người",
+        "Quản lý phát hành ứng dụng",
+        "Chiến lược kỹ thuật sản phẩm",
+        "Ra quyết định dựa trên dữ liệu"
+      ],
+      "next": [
+        "Có khả năng xây dựng cơ cấu đội phát triển ứng dụng",
+        "Hiểu chỉ số tăng trưởng, giữ chân người dùng và doanh thu ứng dụng",
+        "Biết quản trị rủi ro kỹ thuật, bảo mật và vận hành",
+        "Phát triển năng lực lãnh đạo cấp cao và tư duy sản phẩm"
+      ],
+      "fdi": {
+        "salary": "140–260 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để quản lý nhóm quốc tế, báo cáo cấp vùng và làm việc với lãnh đạo nước ngoài.",
+        "skills": "Quản lý đội phát triển ứng dụng, chiến lược sản phẩm – kỹ thuật, vận hành ứng dụng, tuyển dụng, đánh giá hiệu suất và quản trị rủi ro.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm về con người, chất lượng, tiến độ, ngân sách và độ ổn định sản phẩm."
+      }
+    },
+    {
+      "key": "app-product-director",
+      "title": "Giám đốc sản phẩm ứng dụng",
+      "income": "150–500+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình ứng dụng di động, chịu trách nhiệm chiến lược sản phẩm ứng dụng, tăng trưởng người dùng, doanh thu, trải nghiệm, dữ liệu, công nghệ và đội ngũ phát triển.",
+      "insight": "Ở cấp giám đốc sản phẩm ứng dụng, lập trình chỉ là nền tảng. Điều quan trọng hơn là tầm nhìn sản phẩm, hiểu người dùng, mô hình kinh doanh, dữ liệu, công nghệ và khả năng dẫn dắt nhiều bộ phận cùng đạt mục tiêu.",
+      "tasks": [
+        "Xây dựng chiến lược phát triển ứng dụng",
+        "Quản lý lộ trình sản phẩm, tăng trưởng và doanh thu",
+        "Làm việc với kỹ thuật, thiết kế, dữ liệu, marketing, kinh doanh và ban lãnh đạo",
+        "Ra quyết định dựa trên dữ liệu người dùng, thị trường và năng lực kỹ thuật"
+      ],
+      "skills": [
+        "Chiến lược sản phẩm ứng dụng",
+        "Lãnh đạo cấp cao",
+        "Phân tích dữ liệu người dùng",
+        "Tư duy kinh doanh số"
+      ],
+      "next": [
+        "Giám đốc sản phẩm",
+        "Giám đốc công nghệ",
+        "Nhà sáng lập sản phẩm số",
+        "Thành viên ban điều hành hoặc cố vấn sản phẩm"
+      ],
+      "fdi": {
+        "salary": "250–800+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành, có thể trình bày chiến lược sản phẩm với tập đoàn, nhà đầu tư và đối tác quốc tế.",
+        "skills": "Chiến lược sản phẩm, tăng trưởng ứng dụng, dữ liệu người dùng, quản trị đội ngũ, công nghệ Mobile và ra quyết định đầu tư.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, tốc độ ra quyết định, trách nhiệm với tăng trưởng, trải nghiệm người dùng và doanh thu sản phẩm."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "lap-trinh-vien-android",
+      "title": "Lập trình viên Android",
+      "short": "Xây dựng ứng dụng trên hệ điều hành Android, tối ưu trải nghiệm, hiệu năng và khả năng tương thích với nhiều thiết bị.",
+      "subtitle": "Phù hợp người thích hệ sinh thái Android, thiết bị đa dạng và xử lý nhiều tình huống kỹ thuật thực tế.",
+      "role": "Phát triển ứng dụng Android, kết nối dữ liệu, xử lý giao diện, hiệu năng, thông báo, quyền truy cập và phát hành lên Google Play.",
+      "responsibilities": [
+        "Đảm bảo ứng dụng Android chạy ổn định trên nhiều dòng máy và phiên bản hệ điều hành.",
+        "Kết nối ứng dụng với Backend và xử lý dữ liệu an toàn.",
+        "Phối hợp với UI UX, kiểm thử, Product Manager và DevOps để phát hành ứng dụng."
+      ],
+      "tasks": [
+        "Xây dựng màn hình ứng dụng Android.",
+        "Kết nối ứng dụng với giao diện lập trình ứng dụng.",
+        "Xử lý thông báo, đăng nhập, quyền truy cập và dữ liệu cục bộ.",
+        "Theo dõi lỗi, hiệu năng và phản hồi người dùng sau phát hành."
+      ],
+      "skills": [
+        "Kotlin hoặc Java",
+        "Android Studio",
+        "Vòng đời ứng dụng Android",
+        "Tối ưu hiệu năng thiết bị"
+      ],
+      "degree": [
+        "Đại học, cao đẳng ngành công nghệ thông tin, kỹ thuật phần mềm hoặc ngành liên quan.",
+        "Có thể tự học nếu có ứng dụng Android thực tế, hiểu nền tảng lập trình và biết kiểm thử trên thiết bị thật."
+      ],
+      "day": [
+        "Sáng kiểm tra lỗi ứng dụng, phản hồi người dùng và nhiệm vụ mới.",
+        "Trong ngày xây dựng màn hình, xử lý dữ liệu, kết nối Backend và kiểm tra trên nhiều thiết bị Android.",
+        "Cuối ngày sửa lỗi, cập nhật mã nguồn và chuẩn bị bản kiểm thử."
+      ],
+      "next": "Muốn phát triển cần học kiến trúc Android, tối ưu hiệu năng, bảo mật, kiểm thử tự động và quy trình phát hành ứng dụng."
+    },
+    {
+      "key": "lap-trinh-vien-ios",
+      "title": "Lập trình viên iOS",
+      "short": "Xây dựng ứng dụng trên iPhone, iPad và hệ sinh thái Apple, tập trung vào hiệu năng, trải nghiệm mượt và tiêu chuẩn phát hành cao.",
+      "subtitle": "Phù hợp người thích sản phẩm tinh gọn, giao diện chỉn chu và môi trường thiết bị được kiểm soát tốt.",
+      "role": "Phát triển ứng dụng iOS, kết nối dữ liệu, xử lý giao diện, bảo mật, hiệu năng và phát hành lên App Store.",
+      "responsibilities": [
+        "Đảm bảo ứng dụng iOS hoạt động ổn định, mượt và đúng tiêu chuẩn Apple.",
+        "Kết nối ứng dụng với Backend, xử lý dữ liệu và bảo vệ thông tin người dùng.",
+        "Phối hợp với thiết kế, kiểm thử, sản phẩm và đội vận hành phát hành."
+      ],
+      "tasks": [
+        "Xây dựng màn hình ứng dụng iOS.",
+        "Kết nối dữ liệu từ Backend.",
+        "Xử lý điều hướng, dữ liệu cục bộ, thông báo và quyền truy cập.",
+        "Chuẩn bị bản phát hành, xử lý lỗi từ App Store và theo dõi phản hồi người dùng."
+      ],
+      "skills": [
+        "Swift",
+        "Xcode",
+        "Vòng đời ứng dụng iOS",
+        "Tiêu chuẩn giao diện Apple"
+      ],
+      "degree": [
+        "Đại học, cao đẳng ngành công nghệ thông tin, kỹ thuật phần mềm hoặc ngành liên quan.",
+        "Có thể tự học nếu có ứng dụng iOS thực tế, hiểu nền tảng lập trình và có thiết bị để kiểm thử."
+      ],
+      "day": [
+        "Sáng rà soát lỗi, yêu cầu mới và phản hồi từ kiểm thử hoặc người dùng.",
+        "Trong ngày viết mã, kiểm tra giao diện, xử lý dữ liệu và chạy thử trên thiết bị Apple.",
+        "Cuối ngày sửa lỗi, kiểm tra bản phát hành và cập nhật tiến độ."
+      ],
+      "next": "Muốn đi xa cần học kiến trúc iOS, tối ưu hiệu năng, bảo mật, kiểm thử tự động và tiêu chuẩn phát hành App Store."
+    },
+    {
+      "key": "lap-trinh-vien-flutter",
+      "title": "Lập trình viên Flutter",
+      "short": "Xây dựng ứng dụng đa nền tảng từ một bộ mã nguồn, có thể chạy trên Android, iOS và đôi khi cả web hoặc máy tính.",
+      "subtitle": "Phù hợp người muốn phát triển nhanh sản phẩm, làm nhiều nền tảng và tham gia nhóm tinh gọn.",
+      "role": "Phát triển ứng dụng đa nền tảng bằng Flutter, xây dựng giao diện, kết nối dữ liệu, xử lý trạng thái và đóng gói ứng dụng cho nhiều hệ điều hành.",
+      "responsibilities": [
+        "Đảm bảo ứng dụng hoạt động ổn định trên cả Android và iOS.",
+        "Xây dựng giao diện nhất quán, dễ bảo trì và phù hợp với nhiều kích thước màn hình.",
+        "Phối hợp với Backend, UI UX, kiểm thử và Product Manager để phát hành nhanh."
+      ],
+      "tasks": [
+        "Xây dựng giao diện ứng dụng bằng Flutter.",
+        "Quản lý trạng thái, điều hướng và dữ liệu cục bộ.",
+        "Kết nối giao diện lập trình ứng dụng.",
+        "Kiểm thử và xử lý khác biệt giữa Android và iOS."
+      ],
+      "skills": [
+        "Dart",
+        "Flutter",
+        "Quản lý trạng thái",
+        "Thiết kế giao diện đa nền tảng"
+      ],
+      "degree": [
+        "Đại học, cao đẳng ngành công nghệ thông tin, kỹ thuật phần mềm hoặc ngành liên quan.",
+        "Có thể tự học nếu có sản phẩm Flutter thực tế và hiểu nền tảng Mobile."
+      ],
+      "day": [
+        "Sáng kiểm tra yêu cầu giao diện, lỗi đa nền tảng và nhiệm vụ mới.",
+        "Trong ngày xây dựng màn hình, xử lý trạng thái, kết nối dữ liệu và kiểm thử trên Android, iOS.",
+        "Cuối ngày rà soát lỗi hiển thị, hiệu năng và cập nhật tiến độ."
+      ],
+      "next": "Có thể phát triển lên lập trình viên Mobile cấp cao, trưởng nhóm Mobile hoặc mở rộng sang phát triển sản phẩm đa nền tảng."
+    },
+
+{
+  "key": "nha-phat-trien-unity",
+  "title": "Nhà phát triển Unity",
+  "short": "Phát triển trò chơi và ứng dụng tương tác bằng nền tảng Unity.",
+  "subtitle": "Vị trí phổ biến nhất trong ngành phát triển game tại Việt Nam.",
+  "role": "Xây dựng gameplay, giao diện, hệ thống vật lý và các tính năng trong trò chơi sử dụng Unity.",
+  "responsibilities": [
+    "Phát triển và tối ưu gameplay.",
+    "Tích hợp tài nguyên đồ họa và âm thanh.",
+    "Phối hợp với Game Designer và Game Artist."
+  ],
+  "tasks": [
+    "Lập trình gameplay.",
+    "Tích hợp asset vào game.",
+    "Tối ưu hiệu năng.",
+    "Sửa lỗi và kiểm thử."
+  ],
+  "skills": [
+    "Unity",
+    "C#",
+    "Gameplay Programming",
+    "Game Optimization",
+    "Problem Solving"
+  ],
+  "degree": [
+    "Công nghệ thông tin hoặc ngành liên quan.",
+    "Portfolio game Unity là yếu tố rất quan trọng."
+  ],
+  "day": [
+    "Sáng kiểm tra lỗi và phản hồi từ đội kiểm thử.",
+    "Trong ngày phát triển gameplay và tính năng mới.",
+    "Cuối ngày build game và đánh giá hiệu năng."
+  ],
+  "next": "Có thể phát triển thành Lập trình viên Game cấp cao hoặc Trưởng nhóm Game."
+}
+
+
+  ],
+  "skills": [
+    {
+      "name": "Tư duy lập trình Mobile",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế giao diện ứng dụng",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Kết nối dữ liệu Backend",
+      "level": "86%",
+      "percent": "86%",
+      "url": ""
+    },
+    {
+      "name": "Tối ưu hiệu năng ứng dụng",
+      "level": "84%",
+      "percent": "84%",
+      "url": ""
+    },
+    {
+      "name": "Quy trình phát hành ứng dụng",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ phát triển",
+      "items": [
+        {
+          "text": "Android Studio",
+          "url": ""
+        },
+        {
+          "text": "Xcode",
+          "url": ""
+        },
+        {
+          "text": "Visual Studio Code",
+          "url": ""
+        },
+        {
+          "text": "Git",
+          "url": ""
+        },
+        {
+          "text": "GitHub / GitLab",
+          "url": ""
+        },
+        {
+          "text": "Postman",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Ngôn ngữ và nền tảng",
+      "items": [
+        {
+          "text": "Kotlin",
+          "url": ""
+        },
+        {
+          "text": "Java",
+          "url": ""
+        },
+        {
+          "text": "Swift",
+          "url": ""
+        },
+        {
+          "text": "Dart",
+          "url": ""
+        },
+        {
+          "text": "Flutter",
+          "url": ""
+        },
+        {
+          "text": "Firebase",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Google Associate Android Developer",
+          "url": ""
+        },
+        {
+          "text": "Apple Developer Program",
+          "url": ""
+        },
+        {
+          "text": "Firebase",
+          "url": ""
+        },
+        {
+          "text": "Scrum",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kỹ thuật Mobile",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết màn hình và mã giao diện đơn giản",
+      "Cao",
+      "AI có thể tạo nhanh mã giao diện, mẫu màn hình, biểu mẫu nhập liệu và các thành phần phổ biến trong ứng dụng."
+    ],
+    [
+      "Sửa lỗi cơ bản",
+      "Cao",
+      "AI hỗ trợ đọc thông báo lỗi, gợi ý nguyên nhân và đề xuất cách sửa với các lỗi phổ biến trên Android, iOS hoặc Flutter."
+    ],
+    [
+      "Tạo kiểm thử và tài liệu kỹ thuật",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ tạo ca kiểm thử, mô tả luồng màn hình, tài liệu giao diện lập trình ứng dụng và giải thích mã nguồn."
+    ],
+    [
+      "Tối ưu trải nghiệm, hiệu năng và chiến lược sản phẩm",
+      "Thấp – trung bình",
+      "AI có thể gợi ý phương án, nhưng vẫn cần con người hiểu thiết bị thật, hành vi người dùng, dữ liệu sản phẩm và ràng buộc kinh doanh."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ học cách dựng màn hình mà phải hiểu kiến trúc ứng dụng, hiệu năng, bảo mật và quy trình phát hành.",
+      "Biết dùng AI như trợ lý lập trình để tăng tốc viết mã, sửa lỗi và tạo kiểm thử, nhưng vẫn phải kiểm tra logic và chất lượng.",
+      "Hiểu trải nghiệm người dùng trên thiết bị thật, không chỉ làm đúng theo thiết kế tĩnh.",
+      "Học phân tích dữ liệu ứng dụng, lỗi người dùng, tỷ lệ giữ chân và hành vi sử dụng.",
+      "Rèn tiếng Anh kỹ thuật để đọc tài liệu nền tảng, xử lý lỗi mới và làm việc với nhóm quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "Ứng dụng di động vẫn là kênh sản phẩm quan trọng",
+      "Ngân hàng, thương mại điện tử, giáo dục, y tế, giải trí, dịch vụ tiêu dùng và doanh nghiệp số vẫn cần ứng dụng di động để giữ người dùng."
+    ],
+    [
+      "Lập trình viên chỉ dựng màn hình sẽ bị cạnh tranh mạnh",
+      "AI và công cụ tạo mã sẽ làm giảm giá trị của các tác vụ lặp lại như tạo giao diện đơn giản, biểu mẫu và mã mẫu."
+    ],
+    [
+      "Mobile gắn chặt hơn với dữ liệu, sản phẩm và AI",
+      "Người biết kết hợp kỹ thuật Mobile, trải nghiệm người dùng, dữ liệu hành vi và AI sẽ có lợi thế rõ rệt."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Lập trình phần mềm",
+      "url": "/nghe-nghiep/lap-trinh-phan-mem",
+      "desc": "Phù hợp người muốn mở rộng từ ứng dụng di động sang Backend, Frontend, Fullstack hoặc kiến trúc hệ thống tổng thể."
+    },
+    {
+      "title": "UI UX Design",
+      "url": "/nghe-nghiep/ui-ux-design",
+      "desc": "Phù hợp người quan tâm mạnh đến giao diện, trải nghiệm người dùng, hành vi sử dụng và thiết kế sản phẩm số."
+    },
+    {
+      "title": "Product Manager (Quản lý sản phẩm)",
+      "url": "/nghe-nghiep/product-manager",
+      "desc": "Phù hợp người muốn chuyển từ kỹ thuật Mobile sang chiến lược sản phẩm, dữ liệu người dùng, thị trường và tăng trưởng ứng dụng."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Tập trung nhiều công ty công nghệ, thương mại điện tử, ngân hàng số, tài chính, giáo dục, logistics, bán lẻ và ứng dụng tiêu dùng."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều tập đoàn công nghệ, ngân hàng, viễn thông, công ty phần mềm, cơ quan chuyển đổi số và doanh nghiệp lớn."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có hệ sinh thái công nghệ phát triển, nhiều công ty phần mềm, dịch vụ thuê ngoài và cơ hội làm việc từ xa."
+    ],
+    [
+      "Cần Thơ",
+      "Trung bình – cao",
+      "Nhu cầu tăng trong chuyển đổi số địa phương, giáo dục, thương mại, dịch vụ và làm việc từ xa."
+    ],
+    [
+      "Làm việc từ xa",
+      "Rất cao",
+      "Phát triển ứng dụng di động có khả năng làm việc từ xa tốt, đặc biệt với người có sản phẩm thực tế, tiếng Anh và kinh nghiệm quốc tế."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh khi gần ngày phát hành phiên bản, khi ứng dụng lỗi trên thiết bị thật hoặc khi kho ứng dụng từ chối bản phát hành.",
+        "Lập trình viên Mobile thường phải xử lý khác biệt giữa nhiều thiết bị, phiên bản hệ điều hành, kích thước màn hình và quyền truy cập.",
+        "Ở cấp cao, áp lực không chỉ là viết mã mà còn là chất lượng ứng dụng, đánh giá người dùng, hiệu năng và độ ổn định sau phát hành."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nhiều công ty công nghệ có giờ làm linh hoạt và cơ hội làm từ xa tốt.",
+        "Giai đoạn phát hành phiên bản, xử lý sự cố hoặc chạy chiến dịch lớn có thể phải làm ngoài giờ.",
+        "Khi lên quản lý phát triển ứng dụng hoặc giám đốc sản phẩm, thời gian họp và trách nhiệm với kết quả kinh doanh tăng lên rõ rệt."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi lâu dễ gây đau lưng, mỏi cổ, mỏi mắt và giảm vận động.",
+        "Áp lực sửa lỗi thiết bị, deadline phát hành và cập nhật công nghệ liên tục có thể gây căng thẳng tinh thần.",
+        "Cần chủ động nghỉ mắt, vận động, quản lý giấc ngủ và tránh làm việc quá lâu trước màn hình."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Ứng dụng chạy được chưa đủ; ứng dụng phải mượt, ít lỗi, dễ dùng và giữ được người dùng.",
+        "Lỗi Mobile thường khó chịu vì phụ thuộc thiết bị thật, hệ điều hành, mạng, quyền truy cập và dữ liệu cục bộ.",
+        "Muốn đi xa cần hiểu sản phẩm, dữ liệu người dùng và quy trình phát hành, không chỉ biết viết màn hình."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học dựng giao diện mà không hiểu vòng đời ứng dụng và quản lý trạng thái.",
+    "Không kiểm thử trên thiết bị thật, dẫn đến lỗi chỉ xuất hiện khi người dùng sử dụng.",
+    "Không quan tâm đến hiệu năng, bộ nhớ, dung lượng ứng dụng và tốc độ phản hồi.",
+    "Không học quy trình phát hành lên Google Play hoặc App Store.",
+    "Không hiểu trải nghiệm người dùng, dữ liệu hành vi và mục tiêu sản phẩm."
+  ],
+  "faq": [
+    [
+      "Nghề phát triển ứng dụng di động có dễ xin việc không?",
+      "Có nhu cầu khá cao, đặc biệt trong công ty công nghệ, ngân hàng số, thương mại điện tử, giáo dục, dịch vụ tiêu dùng và doanh nghiệp chuyển đổi số. Tuy nhiên, vị trí tốt thường yêu cầu sản phẩm thực tế, hiểu nền tảng Mobile, kiểm thử thiết bị và khả năng làm việc nhóm."
+    ],
+    [
+      "Nên học Android, iOS hay Flutter trước?",
+      "Android phù hợp nếu muốn vào thị trường rộng, nhiều thiết bị và nhiều doanh nghiệp. iOS phù hợp nếu thích hệ sinh thái Apple và tiêu chuẩn sản phẩm cao. Flutter phù hợp nếu muốn làm ứng dụng đa nền tảng nhanh, đặc biệt trong nhóm nhỏ hoặc công ty cần tiết kiệm nguồn lực."
+    ],
+    [
+      "Người trái ngành có học Mobile được không?",
+      "Có thể. Người trái ngành cần học nền tảng lập trình, tư duy giao diện, kết nối dữ liệu, Git, một nền tảng Mobile cụ thể và xây ứng dụng thực tế để chứng minh năng lực."
+    ],
+    [
+      "AI có làm lập trình viên Mobile mất việc không?",
+      "AI sẽ hỗ trợ mạnh các tác vụ như viết màn hình đơn giản, tạo mã mẫu, sửa lỗi phổ biến và viết tài liệu. Nhưng người hiểu kiến trúc ứng dụng, hiệu năng, bảo mật, thiết bị thật và trải nghiệm người dùng vẫn rất cần thiết."
+    ],
+    [
+      "Mất bao lâu để lên lập trình viên Mobile cấp cao?",
+      "Thông thường cần khoảng 4–7 năm nếu làm dự án thực tế liên tục, biết xử lý lỗi phức tạp, tối ưu ứng dụng, thiết kế cấu trúc mã, kiểm thử và hỗ trợ người khác."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về khoa học máy tính, kỹ thuật phần mềm, hệ thống thông tin và nền tảng kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghệ – Đại học Quốc gia Hà Nội",
+      "strength": "Có thế mạnh về công nghệ thông tin, khoa học máy tính, trí tuệ nhân tạo và nghiên cứu kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Mạnh về kỹ thuật phần mềm, khoa học máy tính, hệ thống và công nghệ ứng dụng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn học thực hành phần mềm, tiếng Anh, quy trình doanh nghiệp và làm dự án sớm.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Công nghệ Bưu chính Viễn thông",
+      "strength": "Có nền tảng tốt về công nghệ thông tin, mạng, phần mềm, an toàn thông tin và viễn thông.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Phát triển ứng dụng di động là nghề có thu nhập dài hạn tốt, cơ hội rộng và khả năng làm việc từ xa cao. Tuy nhiên, thị trường ngày càng đòi hỏi nhiều hơn việc chỉ dựng màn hình. Người muốn đi xa cần xây nền tảng vững về lập trình Mobile, kiến trúc ứng dụng, hiệu năng, bảo mật, kiểm thử thiết bị, quy trình phát hành, dữ liệu người dùng, tiếng Anh và tư duy sản phẩm."
+}

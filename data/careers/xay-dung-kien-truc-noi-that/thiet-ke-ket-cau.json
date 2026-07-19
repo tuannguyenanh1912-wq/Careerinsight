@@ -1,0 +1,655 @@
+{
+  "context": {
+    "field": "Xây dựng – Kiến trúc – Nội thất",
+    "fieldUrl": "/linh-vuc/xay-dung-kien-truc-noi-that",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Thiết kế kết cấu",
+  "lead": "Thiết kế kết cấu là nghề phù hợp với người có tư duy kỹ thuật tốt, thích tính toán, phân tích lực, đọc bản vẽ và muốn làm công việc chuyên sâu trong ngành xây dựng. Đây là nghề có vai trò quan trọng trong việc đảm bảo công trình an toàn, ổn định, tối ưu vật liệu và phù hợp với tiêu chuẩn thiết kế. Để đi xa, kỹ sư kết cấu cần vượt khỏi việc triển khai bản vẽ đơn thuần, phát triển năng lực tính toán, mô hình kết cấu, tiêu chuẩn thiết kế, phối hợp đa bộ môn và kiểm soát rủi ro kỹ thuật.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Giỏi tư duy kỹ thuật",
+        "ci-good"
+      ],
+      [
+        "Thích tính toán",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận với chi tiết",
+        "ci-good"
+      ],
+      [
+        "Áp lực trách nhiệm kỹ thuật",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại số liệu và tiêu chuẩn",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Cao"
+      ],
+      [
+        "Logic kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình"
+      ],
+      [
+        "Tính chính xác",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Nắm chắc cơ học kết cấu, bê tông cốt thép, kết cấu thép và nền móng.",
+      "Cẩn thận trong tính toán, mô hình, kiểm tra tải trọng và triển khai bản vẽ.",
+      "Biết phối hợp với kiến trúc, cơ điện, thi công, BIM và chủ trì dự án.",
+      "Luôn cập nhật tiêu chuẩn thiết kế, phần mềm tính toán và công nghệ mô hình hóa."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Thiết kế kết cấu"
+    ],
+    [
+      "Tên quốc tế",
+      "Structural Design Engineer"
+    ],
+    [
+      "Lĩnh vực",
+      "Xây dựng – kiến trúc – nội thất"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, tính toán, bản vẽ, tiêu chuẩn"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–42"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng thiết kế, công ty tư vấn, nhà thầu thiết kế – thi công, chủ đầu tư"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kiến trúc sư, kỹ sư cơ điện, kỹ sư BIM, kỹ sư thi công, QS, chủ trì thiết kế, thẩm tra, chủ đầu tư"
+    ]
+  ],
+  "path": [
+    {
+      "key": "structural-engineer",
+      "title": "Kỹ sư kết cấu",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề thiết kế kết cấu, thường phụ trách triển khai bản vẽ, kiểm tra chi tiết cấu kiện và hỗ trợ kỹ sư chính trong tính toán.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần nắm chắc nguyên lý kết cấu, đọc bản vẽ, tiêu chuẩn thiết kế và cách triển khai hồ sơ thay vì chỉ vẽ theo mẫu.",
+      "tasks": [
+        "Triển khai bản vẽ kết cấu",
+        "Hỗ trợ tính toán cấu kiện cơ bản",
+        "Kiểm tra kích thước, thép, dầm, sàn, cột, móng",
+        "Phối hợp chỉnh sửa bản vẽ theo góp ý"
+      ],
+      "skills": [
+        "AutoCAD",
+        "Đọc bản vẽ kết cấu",
+        "Cơ học kết cấu",
+        "Bê tông cốt thép cơ bản"
+      ],
+      "next": [
+        "Nắm chắc tiêu chuẩn thiết kế cơ bản",
+        "Biết kiểm tra logic chịu lực của cấu kiện",
+        "Làm được bản vẽ kết cấu rõ ràng, ít lỗi",
+        "Học phần mềm tính toán như Etabs, SAFE, SAP2000"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Đọc hiểu bản vẽ, tiêu chuẩn kỹ thuật và ghi chú thiết kế bằng tiếng Anh là lợi thế.",
+        "skills": "AutoCAD, Revit, Etabs, SAFE, khả năng kiểm tra bản vẽ và tuân thủ quy trình thiết kế.",
+        "discipline": "Yêu cầu cao về độ chính xác, quản lý phiên bản bản vẽ, quy trình kiểm tra và thời hạn phát hành hồ sơ."
+      }
+    },
+    {
+      "key": "senior-structural-engineer",
+      "title": "Kỹ sư kết cấu cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách tính toán và triển khai các hạng mục phức tạp hơn, có khả năng kiểm tra mô hình kết cấu, bản vẽ và phối hợp với các bộ môn khác.",
+      "insight": "Đây là bước chuyển từ người triển khai bản vẽ sang người chịu trách nhiệm kỹ thuật cho một phần công trình. Người làm tốt cần biết tính toán, kiểm tra, phản biện và xử lý xung đột thiết kế.",
+      "tasks": [
+        "Tính toán kết cấu dầm, sàn, cột, móng hoặc kết cấu thép",
+        "Xây dựng và kiểm tra mô hình tính toán",
+        "Rà soát bản vẽ kết cấu trước khi phát hành",
+        "Phối hợp với kiến trúc, cơ điện và BIM"
+      ],
+      "skills": [
+        "Etabs",
+        "SAFE",
+        "SAP2000",
+        "Kiểm tra mô hình kết cấu"
+      ],
+      "next": [
+        "Hiểu sâu tải trọng, tổ hợp tải trọng và tiêu chuẩn thiết kế",
+        "Có khả năng phát hiện lỗi mô hình và sai lệch bản vẽ",
+        "Biết hướng dẫn kỹ sư trẻ",
+        "Rèn kỹ năng phối hợp đa bộ môn và giải thích phương án kết cấu"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần đọc hiểu tiêu chuẩn, báo cáo tính toán và trao đổi kỹ thuật bằng tiếng Anh.",
+        "skills": "Revit, Etabs, SAFE, SAP2000, kiểm tra mô hình, phối hợp BIM và quản lý chất lượng hồ sơ.",
+        "discipline": "Yêu cầu cao về kiểm soát lỗi, lưu vết tính toán, quy trình thẩm tra và trách nhiệm kỹ thuật."
+      }
+    },
+    {
+      "key": "structural-lead-engineer",
+      "title": "Chủ trì kết cấu",
+      "income": "30–55 triệu/tháng",
+      "desc": "Người chịu trách nhiệm chính về giải pháp kết cấu của một dự án hoặc một nhóm hạng mục, từ tính toán, kiểm tra hồ sơ đến phối hợp thiết kế.",
+      "insight": "Chủ trì kết cấu không chỉ tính đúng mà phải chọn phương án hợp lý, tối ưu vật liệu, dễ thi công và hạn chế rủi ro trong quá trình triển khai.",
+      "tasks": [
+        "Đề xuất phương án kết cấu",
+        "Kiểm tra mô hình và hồ sơ tính toán",
+        "Rà soát bản vẽ trước khi phát hành",
+        "Làm việc với kiến trúc, cơ điện, thẩm tra và chủ đầu tư"
+      ],
+      "skills": [
+        "Chủ trì kỹ thuật",
+        "Tối ưu phương án kết cấu",
+        "Kiểm soát chất lượng hồ sơ",
+        "Phối hợp đa bộ môn"
+      ],
+      "next": [
+        "Có năng lực quản lý nhiều hạng mục cùng lúc",
+        "Biết cân bằng giữa an toàn, chi phí, kiến trúc và thi công",
+        "Rèn kỹ năng phản biện, thuyết trình và bảo vệ phương án",
+        "Phát triển năng lực quản lý nhóm thiết kế"
+      ],
+      "fdi": {
+        "salary": "50–85 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp kỹ thuật, viết ghi chú thiết kế và trao đổi với tư vấn quốc tế.",
+        "skills": "Quản lý thiết kế, phối hợp BIM, tiêu chuẩn quốc tế, kiểm soát rủi ro kỹ thuật và hướng dẫn đội nhóm.",
+        "discipline": "Áp lực cao về trách nhiệm thiết kế, chất lượng hồ sơ, tiến độ và khả năng giải trình kỹ thuật."
+      }
+    },
+    {
+      "key": "structural-team-leader",
+      "title": "Trưởng nhóm kết cấu",
+      "income": "40–75 triệu/tháng",
+      "desc": "Quản lý nhóm kỹ sư kết cấu, phân công công việc, kiểm soát tiến độ, chất lượng hồ sơ và phối hợp với các bộ phận thiết kế khác.",
+      "insight": "Ở cấp trưởng nhóm, năng lực kỹ thuật vẫn quan trọng nhưng chưa đủ. Người làm tốt cần biết quản lý con người, quy trình, tiến độ, tiêu chuẩn và chất lượng hồ sơ.",
+      "tasks": [
+        "Phân công và kiểm tra công việc của nhóm kết cấu",
+        "Kiểm soát tiến độ thiết kế",
+        "Rà soát hồ sơ tính toán và bản vẽ",
+        "Phối hợp với chủ trì các bộ môn khác"
+      ],
+      "skills": [
+        "Quản lý nhóm thiết kế",
+        "Kiểm soát tiến độ hồ sơ",
+        "Đào tạo kỹ sư trẻ",
+        "Quản lý chất lượng thiết kế"
+      ],
+      "next": [
+        "Xây dựng quy trình kiểm tra hồ sơ",
+        "Biết quản lý nguồn lực thiết kế theo nhiều dự án",
+        "Có khả năng làm việc với khách hàng, thẩm tra và ban lãnh đạo",
+        "Phát triển tư duy quản lý phòng thiết kế"
+      ],
+      "fdi": {
+        "salary": "70–120 triệu/tháng",
+        "english": "Cần tiếng Anh tốt để quản lý trao đổi kỹ thuật, họp dự án và kiểm soát tài liệu thiết kế.",
+        "skills": "Quản lý nhóm, quản lý hồ sơ, phối hợp BIM, kiểm soát chất lượng, tiêu chuẩn thiết kế quốc tế.",
+        "discipline": "Yêu cầu chuẩn hóa quy trình, kiểm soát chất lượng nghiêm ngặt và chịu trách nhiệm nhiều dự án hoặc nhiều nhóm nhỏ."
+      }
+    },
+    {
+      "key": "structural-design-manager",
+      "title": "Trưởng phòng thiết kế kết cấu",
+      "income": "60–150+ triệu/tháng",
+      "desc": "Cấp quản lý phòng ban, chịu trách nhiệm về năng lực thiết kế kết cấu, chất lượng hồ sơ, nhân sự, quy trình, tiến độ và hiệu quả của bộ phận.",
+      "insight": "Trưởng phòng thiết kế kết cấu cần kết hợp chuyên môn sâu, năng lực quản trị, tiêu chuẩn hóa quy trình và kiểm soát rủi ro kỹ thuật cho nhiều dự án.",
+      "tasks": [
+        "Quản lý phòng thiết kế kết cấu",
+        "Xây dựng tiêu chuẩn và quy trình kiểm tra hồ sơ",
+        "Kiểm soát chất lượng thiết kế của nhiều dự án",
+        "Làm việc với ban lãnh đạo, khách hàng, thẩm tra và các bộ môn liên quan"
+      ],
+      "skills": [
+        "Quản lý phòng ban",
+        "Chiến lược thiết kế",
+        "Kiểm soát rủi ro kỹ thuật",
+        "Phát triển đội ngũ kỹ sư"
+      ],
+      "next": [
+        "Giám đốc thiết kế",
+        "Giám đốc kỹ thuật",
+        "Tư vấn kết cấu độc lập",
+        "Mở công ty tư vấn thiết kế kết cấu"
+      ],
+      "fdi": {
+        "salary": "120–250+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với khách hàng, tư vấn quốc tế, tập đoàn mẹ và đội ngũ đa quốc gia.",
+        "skills": "Quản trị thiết kế, kiểm soát chất lượng, tiêu chuẩn quốc tế, phối hợp BIM, quản trị nhân sự kỹ thuật.",
+        "discipline": "Áp lực rất cao về trách nhiệm kỹ thuật, rủi ro thiết kế, tiến độ hồ sơ, chất lượng đội ngũ và uy tín doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-trien-khai-ket-cau",
+      "title": "Kỹ sư triển khai kết cấu",
+      "short": "Triển khai bản vẽ kết cấu từ mô hình, phương án hoặc chỉ dẫn của kỹ sư chính.",
+      "subtitle": "Phù hợp người mới vào nghề, cần xây nền bản vẽ và tư duy cấu kiện.",
+      "role": "Thể hiện giải pháp kết cấu thành bản vẽ rõ ràng, đúng tiêu chuẩn và đủ thông tin để thi công.",
+      "responsibilities": [
+        "Đảm bảo bản vẽ kết cấu rõ ràng, đúng ký hiệu và đúng chỉ dẫn kỹ thuật.",
+        "Phát hiện mâu thuẫn cơ bản giữa bản vẽ kết cấu và các bộ môn khác.",
+        "Hỗ trợ kỹ sư tính toán và chủ trì trong quá trình hoàn thiện hồ sơ."
+      ],
+      "tasks": [
+        "Triển khai mặt bằng kết cấu, dầm, sàn, cột, móng.",
+        "Thể hiện chi tiết thép, kích thước và ghi chú bản vẽ.",
+        "Cập nhật bản vẽ theo góp ý kiểm tra.",
+        "Phối hợp sửa lỗi bản vẽ với kiến trúc, cơ điện và BIM."
+      ],
+      "skills": [
+        "AutoCAD",
+        "Đọc bản vẽ",
+        "Bê tông cốt thép cơ bản",
+        "Kiểm tra chi tiết bản vẽ"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành xây dựng dân dụng, xây dựng công nghiệp, kỹ thuật công trình hoặc ngành liên quan.",
+        "Người mới cần học chắc bản vẽ kết cấu, tiêu chuẩn trình bày và nguyên lý cấu kiện."
+      ],
+      "day": [
+        "Sáng kiểm tra danh sách bản vẽ cần triển khai hoặc chỉnh sửa.",
+        "Trong ngày triển khai chi tiết cấu kiện, cập nhật ghi chú và phối hợp kiểm tra xung đột.",
+        "Cuối ngày rà soát lỗi bản vẽ, lưu phiên bản và gửi kỹ sư chính kiểm tra."
+      ],
+      "next": "Muốn phát triển cần học tính toán kết cấu, mô hình phần mềm, tiêu chuẩn thiết kế và khả năng tự kiểm tra bản vẽ."
+    },
+    {
+      "key": "ky-su-tinh-toan-ket-cau",
+      "title": "Kỹ sư tính toán kết cấu",
+      "short": "Tính toán tải trọng, mô hình kết cấu, kiểm tra cấu kiện và đề xuất phương án kỹ thuật.",
+      "subtitle": "Vai trò chuyên môn sâu, đòi hỏi nền tảng cơ học và tiêu chuẩn thiết kế tốt.",
+      "role": "Phân tích khả năng chịu lực của công trình, kiểm tra cấu kiện và đảm bảo phương án kết cấu an toàn, hợp lý.",
+      "responsibilities": [
+        "Đảm bảo mô hình tính toán phản ánh đúng sơ đồ chịu lực.",
+        "Kiểm tra cấu kiện theo tiêu chuẩn thiết kế.",
+        "Giải thích kết quả tính toán cho kỹ sư triển khai, chủ trì hoặc thẩm tra."
+      ],
+      "tasks": [
+        "Lập mô hình kết cấu bằng Etabs, SAFE hoặc SAP2000.",
+        "Nhập tải trọng, tổ hợp tải trọng và điều kiện biên.",
+        "Kiểm tra dầm, sàn, cột, vách, móng hoặc kết cấu thép.",
+        "Lập thuyết minh tính toán và hỗ trợ triển khai bản vẽ."
+      ],
+      "skills": [
+        "Cơ học kết cấu",
+        "Etabs",
+        "SAFE",
+        "Tiêu chuẩn thiết kế"
+      ],
+      "degree": [
+        "Đại học xây dựng dân dụng, xây dựng công nghiệp, kỹ thuật công trình hoặc chuyên ngành kết cấu.",
+        "Ưu tiên người có nền tảng toán, cơ học, vật liệu và phần mềm tính toán tốt."
+      ],
+      "day": [
+        "Sáng rà soát nhiệm vụ tính toán, bản vẽ kiến trúc và dữ liệu đầu vào.",
+        "Trong ngày xây mô hình, kiểm tra tải trọng, chạy phân tích và đánh giá kết quả.",
+        "Cuối ngày ghi lại giả định tính toán, lỗi cần xử lý và nội dung cần trao đổi với chủ trì."
+      ],
+      "next": "Có thể phát triển thành kỹ sư kết cấu cấp cao, chủ trì kết cấu hoặc chuyên gia tính toán kết cấu."
+    },
+    {
+      "key": "ky-su-ket-cau-chinh",
+      "title": "Kỹ sư kết cấu chính",
+      "short": "Chịu trách nhiệm kỹ thuật chính cho một phần dự án, kiểm tra mô hình, bản vẽ và giải pháp kết cấu.",
+      "subtitle": "Vị trí trung tâm trước khi lên chủ trì hoặc trưởng nhóm kết cấu.",
+      "role": "Kiểm soát giải pháp kết cấu, hướng dẫn kỹ sư triển khai và phối hợp với các bộ môn để hoàn thiện hồ sơ thiết kế.",
+      "responsibilities": [
+        "Đảm bảo phương án kết cấu an toàn, hợp lý và có thể thi công.",
+        "Kiểm tra chất lượng bản vẽ và hồ sơ tính toán.",
+        "Phối hợp giải quyết xung đột với kiến trúc, cơ điện, BIM và thi công."
+      ],
+      "tasks": [
+        "Kiểm tra mô hình tính toán và kết quả thiết kế.",
+        "Rà soát bản vẽ kết cấu trước khi phát hành.",
+        "Hướng dẫn kỹ sư trẻ triển khai hồ sơ.",
+        "Tham gia họp kỹ thuật và phản hồi ý kiến thẩm tra."
+      ],
+      "skills": [
+        "Kiểm tra kỹ thuật",
+        "Phối hợp đa bộ môn",
+        "Tối ưu phương án",
+        "Hướng dẫn kỹ sư trẻ"
+      ],
+      "degree": [
+        "Đại học xây dựng hoặc kỹ thuật công trình.",
+        "Cần kinh nghiệm thực tế trong thiết kế, tính toán và triển khai nhiều loại công trình."
+      ],
+      "day": [
+        "Sáng kiểm tra tiến độ hồ sơ và các vấn đề kỹ thuật tồn đọng.",
+        "Trong ngày rà soát mô hình, bản vẽ, phối hợp bộ môn và hướng dẫn kỹ sư trong nhóm.",
+        "Cuối ngày cập nhật tình trạng hồ sơ, rủi ro kỹ thuật và kế hoạch kiểm tra tiếp theo."
+      ],
+      "next": "Muốn lên chủ trì cần nâng cấp năng lực chịu trách nhiệm phương án, giao tiếp kỹ thuật, quản lý tiến độ và kiểm soát chất lượng hồ sơ."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Cơ học kết cấu",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Đọc và triển khai bản vẽ kết cấu",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Etabs / SAFE / SAP2000",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Tiêu chuẩn thiết kế",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Phối hợp đa bộ môn",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "AutoCAD",
+          "url": ""
+        },
+        {
+          "text": "Revit",
+          "url": ""
+        },
+        {
+          "text": "Etabs",
+          "url": ""
+        },
+        {
+          "text": "SAFE",
+          "url": ""
+        },
+        {
+          "text": "SAP2000",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ hành nghề thiết kế kết cấu",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ hành nghề hoạt động xây dựng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ BIM",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý dự án xây dựng",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "BIM",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kỹ thuật xây dựng",
+          "url": ""
+        },
+        {
+          "text": "Hiểu thi công hiện trường",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Triển khai bản vẽ lặp lại",
+      "Trung bình – cao",
+      "Các công cụ BIM, thư viện cấu kiện và tự động hóa bản vẽ có thể giảm nhiều thao tác lặp lại trong triển khai hồ sơ."
+    ],
+    [
+      "Kiểm tra xung đột bản vẽ",
+      "Trung bình",
+      "Phần mềm mô hình hóa và AI có thể hỗ trợ phát hiện xung đột giữa kết cấu, kiến trúc và cơ điện, nhưng vẫn cần kỹ sư đánh giá cách xử lý."
+    ],
+    [
+      "Tính toán cấu kiện cơ bản",
+      "Trung bình",
+      "Phần mềm có thể tính nhanh và kiểm tra theo tiêu chuẩn, nhưng đầu vào, giả định mô hình và đánh giá kết quả vẫn cần kỹ sư có chuyên môn."
+    ],
+    [
+      "Lựa chọn phương án kết cấu và chịu trách nhiệm thiết kế",
+      "Thấp",
+      "Quyết định phương án, tối ưu kết cấu, xử lý rủi ro và chịu trách nhiệm pháp lý vẫn phụ thuộc nhiều vào kỹ sư và chủ trì."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học BIM, Revit và quy trình phối hợp mô hình thay vì chỉ triển khai bản vẽ 2D.",
+      "Nắm chắc bản chất cơ học, tải trọng, tiêu chuẩn và kiểm tra mô hình để không phụ thuộc mù quáng vào phần mềm.",
+      "Biết kiểm tra xung đột thiết kế, tối ưu phương án và phối hợp với kiến trúc, cơ điện, thi công.",
+      "Phát triển năng lực viết thuyết minh tính toán, giải trình phương án và phản hồi thẩm tra.",
+      "Học tiếng Anh kỹ thuật để đọc tiêu chuẩn, tài liệu phần mềm và tham gia dự án quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "Bản vẽ 2D thủ công sẽ giảm dần",
+      "Các công ty thiết kế ngày càng chuyển sang BIM, mô hình hóa và quy trình phối hợp số để giảm lỗi và tăng tốc độ triển khai."
+    ],
+    [
+      "Kỹ sư chỉ biết vẽ sẽ dễ bị thay thế",
+      "Những phần việc triển khai lặp lại có thể được tự động hóa một phần, trong khi kỹ sư hiểu tính toán, tiêu chuẩn và phương án vẫn có giá trị cao."
+    ],
+    [
+      "Nhu cầu kỹ sư kết cấu giỏi vẫn ổn định",
+      "Công trình ngày càng phức tạp, yêu cầu an toàn, tối ưu chi phí, kiểm soát rủi ro và phối hợp đa bộ môn nên vẫn cần kỹ sư có năng lực chuyên sâu."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "BIM",
+      "url": "/nghe-nghiep/bim",
+      "desc": "Phù hợp người muốn chuyển từ thiết kế kết cấu sang mô hình hóa, phối hợp thiết kế và kiểm soát xung đột bằng công nghệ."
+    },
+    {
+      "title": "QS – Quản lý khối lượng & chi phí xây dựng",
+      "url": "/nghe-nghiep/qs-quan-ly-khoi-luong-chi-phi-xay-dung",
+      "desc": "Phù hợp người mạnh về bản vẽ, khối lượng, chi phí và muốn chuyển sang kiểm soát ngân sách, dự toán hoặc đấu thầu."
+    },
+    {
+      "title": "Thi công hiện trường",
+      "url": "/nghe-nghiep/thi-cong-hien-truong",
+      "desc": "Phù hợp người muốn đưa kiến thức thiết kế ra thực tế công trường, hiểu sâu thi công, tiến độ và xử lý kỹ thuật tại dự án."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhu cầu lớn từ công ty tư vấn thiết kế, tổng thầu, chủ đầu tư, dự án cao tầng, nhà ở, thương mại, công nghiệp và nội thất."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều viện thiết kế, công ty tư vấn, tổng thầu, dự án dân dụng, hạ tầng và công trình công cộng."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có nhu cầu trong các dự án dân dụng, khách sạn, du lịch, khu đô thị, hạ tầng và cải tạo công trình."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về công nghiệp, logistics, khu đô thị, hạ tầng và các dự án kết nối vùng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao khi gần hạn phát hành hồ sơ, thẩm tra, điều chỉnh thiết kế hoặc thay đổi yêu cầu từ chủ đầu tư.",
+        "Sai sót trong tính toán hoặc bản vẽ có thể ảnh hưởng trực tiếp đến an toàn, chi phí và tiến độ công trình.",
+        "Công việc đòi hỏi sự tập trung cao, kiểm tra nhiều vòng và trách nhiệm kỹ thuật rõ ràng."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Thiết kế kết cấu thường ổn định hơn thi công hiện trường vì làm việc văn phòng là chính.",
+        "Giai đoạn chạy hồ sơ, nộp thẩm tra hoặc điều chỉnh thiết kế có thể phải làm thêm giờ.",
+        "Khi lên chủ trì hoặc trưởng nhóm, áp lực trách nhiệm tăng nhưng có quyền chủ động và thu nhập tốt hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau cổ, đau lưng và căng thẳng tinh thần.",
+        "Áp lực kiểm tra số liệu, mô hình và bản vẽ kéo dài có thể gây mệt mỏi trí óc.",
+        "Cần chủ động nghỉ mắt, vận động, quản lý thời gian và tránh làm việc liên tục quá lâu khi kiểm tra hồ sơ quan trọng."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Kỹ sư kết cấu giỏi không chỉ chạy phần mềm mà phải hiểu bản chất chịu lực và biết kiểm tra kết quả.",
+        "Người chỉ biết vẽ bản vẽ nhưng không hiểu tính toán sẽ khó tăng thu nhập mạnh.",
+        "Muốn lên chủ trì cần biết giao tiếp kỹ thuật, bảo vệ phương án và phối hợp nhiều bộ môn, không chỉ làm việc một mình."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Phụ thuộc quá nhiều vào phần mềm mà không hiểu bản chất cơ học kết cấu.",
+    "Không kiểm tra kỹ dữ liệu đầu vào như tải trọng, vật liệu, điều kiện biên và sơ đồ chịu lực.",
+    "Triển khai bản vẽ đẹp nhưng thiếu logic thi công hoặc khó đọc tại công trường.",
+    "Không cập nhật tiêu chuẩn thiết kế, quy trình BIM và công nghệ phần mềm mới.",
+    "Thiếu kỹ năng phối hợp với kiến trúc, cơ điện, thi công và thẩm tra."
+  ],
+  "faq": [
+    [
+      "Nghề thiết kế kết cấu có dễ xin việc không?",
+      "Có. Nhu cầu tuyển dụng khá ổn định tại công ty tư vấn thiết kế, tổng thầu, chủ đầu tư và doanh nghiệp xây dựng. Tuy nhiên, vị trí tốt thường yêu cầu nền tảng kỹ thuật chắc, biết phần mềm tính toán, đọc bản vẽ tốt và có kinh nghiệm hồ sơ thực tế."
+    ],
+    [
+      "Thiết kế kết cấu có khó không?",
+      "Khá khó vì nghề yêu cầu cơ học, tính toán, tiêu chuẩn, phần mềm và trách nhiệm kỹ thuật cao. Người học tốt toán, vật lý, cơ học và có tính cẩn thận sẽ phù hợp hơn."
+    ],
+    [
+      "Người mới nên học phần mềm nào trước?",
+      "Nên học AutoCAD để triển khai bản vẽ, sau đó học Etabs, SAFE hoặc SAP2000 để tính toán. Nếu muốn đi xa trong môi trường hiện đại, nên học thêm Revit và BIM."
+    ],
+    [
+      "Mất bao lâu để lên chủ trì kết cấu?",
+      "Thông thường cần khoảng 5–8 năm nếu có kinh nghiệm tính toán, triển khai nhiều loại công trình, biết kiểm tra hồ sơ và có khả năng phối hợp với các bộ môn khác."
+    ],
+    [
+      "AI có thay thế kỹ sư thiết kế kết cấu không?",
+      "AI và phần mềm sẽ hỗ trợ nhiều trong triển khai bản vẽ, kiểm tra xung đột và tính toán cơ bản. Nhưng lựa chọn phương án, kiểm tra giả định, chịu trách nhiệm thiết kế và xử lý rủi ro kỹ thuật vẫn cần kỹ sư có chuyên môn."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Xây dựng Hà Nội",
+      "strength": "Mạnh về kết cấu công trình, xây dựng dân dụng, xây dựng công nghiệp và kỹ thuật công trình.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng kỹ thuật mạnh, phù hợp với người muốn theo thiết kế kết cấu, công trình và kỹ thuật xây dựng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kiến trúc TP.HCM",
+      "strength": "Phù hợp người muốn kết hợp tư duy kiến trúc, xây dựng, kết cấu và hồ sơ thiết kế công trình.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Giao thông Vận tải",
+      "strength": "Mạnh về kết cấu cầu đường, hạ tầng, công trình giao thông và kỹ thuật tuyến.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Thiết kế kết cấu là nghề chuyên sâu, ổn định và có giá trị cao trong ngành xây dựng. Nghề này phù hợp với người có tư duy kỹ thuật, cẩn thận, thích tính toán và chịu được trách nhiệm thiết kế. Để đi xa, kỹ sư kết cấu cần vượt khỏi việc vẽ bản vẽ hoặc chạy phần mềm, nâng cấp lên năng lực tính toán, kiểm tra mô hình, tối ưu phương án, phối hợp BIM, hiểu thi công và quản lý chất lượng hồ sơ thiết kế."
+}

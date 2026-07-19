@@ -1,0 +1,684 @@
+{
+  "context": {
+    "field": "Khách sạn – Nhà hàng – Du lịch – Hàng không",
+    "fieldUrl": "/linh-vuc/khach-san-nha-hang-du-lich-hang-khong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Quản trị F&B",
+  "lead": "Quản trị F&B là nghề quản lý hoạt động ăn uống trong nhà hàng, khách sạn, khu nghỉ dưỡng, chuỗi cà phê, quán bar, trung tâm hội nghị và các mô hình dịch vụ ẩm thực. Nghề này phù hợp với người thích dịch vụ, giao tiếp tốt, chịu được áp lực ca kíp, biết tổ chức vận hành và có tư duy doanh thu – chi phí. Để đi xa, người làm F&B không chỉ phục vụ khách tốt mà còn phải biết quản lý nhân sự, tiêu chuẩn dịch vụ, kiểm soát chi phí nguyên vật liệu, doanh thu, trải nghiệm khách hàng, an toàn thực phẩm và hiệu quả vận hành nhiều điểm bán.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích dịch vụ khách hàng",
+        "ci-good"
+      ],
+      [
+        "Giao tiếp tốt",
+        "ci-good"
+      ],
+      [
+        "Chịu được ca kíp",
+        "ci-good"
+      ],
+      [
+        "Áp lực doanh thu và phàn nàn khách",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại giao tiếp",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Tư duy vận hành",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Logic số liệu",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Có thái độ dịch vụ tốt, biết lắng nghe và xử lý tình huống với khách hàng.",
+      "Biết tổ chức ca làm, phân công nhân sự và giữ tiêu chuẩn phục vụ ổn định.",
+      "Hiểu doanh thu, chi phí nguyên vật liệu, tỷ lệ hao hụt, lãi gộp và năng suất nhân sự.",
+      "Chịu được áp lực giờ cao điểm, cuối tuần, lễ Tết và các sự kiện đông khách.",
+      "Biết huấn luyện đội ngũ, xây dựng văn hóa phục vụ và giữ chân nhân viên tốt."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Quản trị F&B"
+    ],
+    [
+      "Tên quốc tế",
+      "Food and Beverage Management"
+    ],
+    [
+      "Lĩnh vực",
+      "Khách sạn – nhà hàng – du lịch – hàng không"
+    ],
+    [
+      "Nhóm tính chất",
+      "Dịch vụ, vận hành, quản lý nhân sự, doanh thu"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–42"
+    ],
+    [
+      "Môi trường",
+      "Nhà hàng, khách sạn, khu nghỉ dưỡng, chuỗi ẩm thực, trung tâm hội nghị, sân bay"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Bếp, phục vụ, thu ngân, lễ tân, buồng phòng, kinh doanh, marketing, mua hàng, nhà cung cấp, khách hàng thân thiết, đơn vị tổ chức sự kiện"
+    ]
+  ],
+  "path": [
+    {
+      "key": "fb-staff",
+      "title": "Nhân viên F&B",
+      "income": "7–12 triệu/tháng",
+      "desc": "Cấp khởi đầu trong ngành F&B, thường làm ở vị trí phục vụ, lễ tân nhà hàng, thu ngân, pha chế cơ bản hoặc hỗ trợ vận hành trong nhà hàng, khách sạn, quán cà phê, khu nghỉ dưỡng.",
+      "insight": "Đây là giai đoạn học nền tảng dịch vụ. Người mới nên học quy trình phục vụ, giao tiếp với khách, vệ sinh an toàn thực phẩm, phối hợp với bếp và xử lý tình huống cơ bản thay vì chỉ làm theo ca.",
+      "tasks": [
+        "Đón tiếp và phục vụ khách",
+        "Ghi nhận món, chuyển yêu cầu cho bếp hoặc quầy pha chế",
+        "Dọn bàn, chuẩn bị khu vực phục vụ và kiểm tra dụng cụ",
+        "Hỗ trợ thanh toán, xử lý yêu cầu đơn giản và ghi nhận phản hồi khách"
+      ],
+      "skills": [
+        "Giao tiếp dịch vụ",
+        "Tác phong chuyên nghiệp",
+        "Ghi nhớ thực đơn",
+        "Làm việc nhóm"
+      ],
+      "next": [
+        "Nắm chắc quy trình phục vụ theo tiêu chuẩn",
+        "Hiểu thực đơn, nguyên liệu chính và cách tư vấn món",
+        "Rèn kỹ năng xử lý phàn nàn cơ bản",
+        "Biết hỗ trợ đào tạo nhân viên mới",
+        "Chủ động trong giờ cao điểm và các ca đông khách"
+      ],
+      "fdi": {
+        "salary": "9–16 triệu/tháng",
+        "english": "Cần giao tiếp tiếng Anh cơ bản với khách nước ngoài; biết thuật ngữ thực đơn, dị ứng thực phẩm và yêu cầu phục vụ là lợi thế.",
+        "skills": "Tác phong dịch vụ chuẩn, giao tiếp tốt, biết sử dụng máy bán hàng, tuân thủ quy trình vệ sinh và an toàn thực phẩm.",
+        "discipline": "Yêu cầu đúng giờ, đồng phục chỉnh tề, thái độ ổn định, tuân thủ tiêu chuẩn phục vụ và quy trình nội bộ."
+      }
+    },
+    {
+      "key": "fb-supervisor",
+      "title": "Giám sát F&B",
+      "income": "12–20 triệu/tháng",
+      "desc": "Vị trí giám sát ca hoặc khu vực phục vụ, chịu trách nhiệm điều phối nhân viên, kiểm tra chất lượng dịch vụ, xử lý tình huống và hỗ trợ quản lý nhà hàng.",
+      "insight": "Đây là bước chuyển từ nhân viên giỏi sang người điều phối đội nhóm. Giám sát F&B cần giữ được tiêu chuẩn phục vụ trong ca, không chỉ làm thay nhân viên khi đông khách.",
+      "tasks": [
+        "Phân công nhân sự theo ca",
+        "Kiểm tra khu vực phục vụ, dụng cụ và tiêu chuẩn vệ sinh",
+        "Theo dõi chất lượng phục vụ trong giờ cao điểm",
+        "Xử lý phàn nàn ban đầu và báo cáo tình hình ca làm"
+      ],
+      "skills": [
+        "Giám sát ca",
+        "Huấn luyện nhân viên",
+        "Xử lý tình huống",
+        "Kiểm soát tiêu chuẩn dịch vụ"
+      ],
+      "next": [
+        "Biết lập kế hoạch ca và phân bổ nhân sự theo lượng khách",
+        "Hiểu doanh thu ca, hóa đơn trung bình và phản hồi khách",
+        "Có khả năng huấn luyện nhân viên mới",
+        "Biết phối hợp với bếp, thu ngân, kho và quản lý nhà hàng",
+        "Rèn kỹ năng báo cáo số liệu và đề xuất cải thiện vận hành"
+      ],
+      "fdi": {
+        "salary": "16–28 triệu/tháng",
+        "english": "Cần giao tiếp tiếng Anh khá để xử lý yêu cầu và phàn nàn của khách quốc tế.",
+        "skills": "Quản lý ca, huấn luyện nhân viên, sử dụng hệ thống bán hàng, báo cáo doanh thu và kiểm soát tiêu chuẩn dịch vụ.",
+        "discipline": "Áp lực duy trì tiêu chuẩn thương hiệu, phản hồi khách và quy trình phục vụ nhất quán."
+      }
+    },
+    {
+      "key": "restaurant-manager",
+      "title": "Quản lý nhà hàng",
+      "income": "20–40 triệu/tháng",
+      "desc": "Người chịu trách nhiệm vận hành một nhà hàng hoặc một điểm bán F&B, bao gồm doanh thu, chi phí, nhân sự, chất lượng dịch vụ, tồn kho và trải nghiệm khách hàng.",
+      "insight": "Quản lý nhà hàng không chỉ đứng sảnh và xử lý khách. Vai trò này cần tư duy kinh doanh, kiểm soát chi phí, tổ chức nhân sự, quản lý tiêu chuẩn và phối hợp với bếp để đạt hiệu quả lợi nhuận.",
+      "tasks": [
+        "Quản lý doanh thu, chi phí và lợi nhuận điểm bán",
+        "Tuyển dụng, xếp lịch, đào tạo và đánh giá nhân viên",
+        "Kiểm soát chất lượng món, phục vụ, vệ sinh và an toàn thực phẩm",
+        "Theo dõi tồn kho, hao hụt, phản hồi khách và chương trình bán hàng"
+      ],
+      "skills": [
+        "Quản lý vận hành nhà hàng",
+        "Quản lý nhân sự",
+        "Kiểm soát chi phí",
+        "Chăm sóc khách hàng"
+      ],
+      "next": [
+        "Nắm vững báo cáo doanh thu, chi phí nguyên vật liệu và chi phí nhân sự",
+        "Biết xây dựng quy trình vận hành và đào tạo đội ngũ kế thừa",
+        "Có khả năng xử lý khủng hoảng dịch vụ và phàn nàn nghiêm trọng",
+        "Biết phối hợp với marketing, bếp, mua hàng và kế toán",
+        "Rèn tư duy quản lý nhiều điểm bán hoặc nhiều mô hình dịch vụ"
+      ],
+      "fdi": {
+        "salary": "30–60 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để phục vụ khách quốc tế, báo cáo cho quản lý nước ngoài hoặc làm trong khách sạn, khu nghỉ dưỡng quốc tế.",
+        "skills": "Quản lý doanh thu, chi phí, nhân sự, tiêu chuẩn thương hiệu, hệ thống bán hàng, đánh giá chất lượng dịch vụ.",
+        "discipline": "Yêu cầu cao về quy trình, trải nghiệm khách, kiểm soát chi phí, an toàn thực phẩm và tính nhất quán của thương hiệu."
+      }
+    },
+    {
+      "key": "area-manager",
+      "title": "Quản lý khu vực",
+      "income": "35–80 triệu/tháng",
+      "desc": "Quản lý nhiều nhà hàng, nhiều điểm bán hoặc một cụm cơ sở F&B, chịu trách nhiệm tiêu chuẩn vận hành, doanh thu, lợi nhuận, nhân sự quản lý và chất lượng dịch vụ toàn khu vực.",
+      "insight": "Đây là bước chuyển từ quản lý một điểm bán sang quản lý hệ thống. Người làm tốt cần biết chuẩn hóa quy trình, đọc số liệu vận hành, phát triển quản lý cấp dưới và xử lý khác biệt giữa từng địa điểm.",
+      "tasks": [
+        "Theo dõi hiệu quả kinh doanh của nhiều điểm bán",
+        "Kiểm tra tiêu chuẩn vận hành, dịch vụ, vệ sinh và thương hiệu",
+        "Huấn luyện quản lý nhà hàng và đội ngũ giám sát",
+        "Phối hợp với marketing, nhân sự, tài chính và mua hàng để cải thiện kết quả"
+      ],
+      "skills": [
+        "Quản lý chuỗi điểm bán",
+        "Phân tích số liệu vận hành",
+        "Huấn luyện quản lý cấp dưới",
+        "Kiểm soát tiêu chuẩn thương hiệu"
+      ],
+      "next": [
+        "Có năng lực xây dựng mô hình vận hành có thể nhân rộng",
+        "Hiểu sâu doanh thu, chi phí, lợi nhuận và hành vi khách hàng theo khu vực",
+        "Biết phát triển đội ngũ quản lý kế thừa",
+        "Rèn kỹ năng lập kế hoạch kinh doanh theo quý và năm",
+        "Phát triển tư duy điều hành cấp vùng hoặc cấp công ty"
+      ],
+      "fdi": {
+        "salary": "60–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày báo cáo và phối hợp với lãnh đạo vùng hoặc tập đoàn.",
+        "skills": "Quản lý nhiều điểm bán, phân tích doanh thu, kiểm soát chi phí, đào tạo quản lý, triển khai tiêu chuẩn thương hiệu.",
+        "discipline": "Áp lực cao về chỉ tiêu doanh thu, lợi nhuận, chất lượng dịch vụ và sự nhất quán giữa các cơ sở."
+      }
+    },
+    {
+      "key": "fb-operations-director",
+      "title": "Giám đốc vận hành F&B",
+      "income": "70–200+ triệu/tháng",
+      "desc": "Cấp điều hành cao trong lĩnh vực F&B, chịu trách nhiệm chiến lược vận hành, doanh thu, lợi nhuận, phát triển hệ thống, tiêu chuẩn dịch vụ, nhân sự quản lý và trải nghiệm khách hàng trên toàn chuỗi hoặc khối F&B.",
+      "insight": "Ở cấp giám đốc vận hành, năng lực phục vụ và quản lý nhà hàng chỉ là nền tảng. Điều quan trọng hơn là xây dựng hệ thống, tối ưu lợi nhuận, phát triển thương hiệu, quản trị rủi ro và mở rộng mô hình kinh doanh.",
+      "tasks": [
+        "Xây dựng chiến lược vận hành F&B",
+        "Quản lý doanh thu, chi phí, lợi nhuận và kế hoạch mở rộng",
+        "Chuẩn hóa quy trình, tiêu chuẩn dịch vụ và hệ thống đào tạo",
+        "Làm việc với ban lãnh đạo, tài chính, marketing, nhân sự, mua hàng và đối tác"
+      ],
+      "skills": [
+        "Chiến lược vận hành",
+        "Quản trị lợi nhuận",
+        "Lãnh đạo cấp cao",
+        "Phát triển hệ thống F&B"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc vận hành khách sạn hoặc tập đoàn dịch vụ",
+        "Tham gia phát triển thương hiệu F&B hoặc nhượng quyền",
+        "Tư vấn vận hành nhà hàng, khách sạn, khu nghỉ dưỡng",
+        "Đầu tư hoặc đồng sáng lập mô hình F&B riêng",
+        "Phát triển năng lực quản trị tổng thể doanh nghiệp dịch vụ"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô chuỗi hoặc khách sạn",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành, có thể làm việc với tập đoàn, chủ đầu tư, khách quốc tế và đối tác nước ngoài.",
+        "skills": "Chiến lược vận hành, quản trị lợi nhuận, mở rộng hệ thống, quản trị thương hiệu, quản lý rủi ro, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao về doanh thu, lợi nhuận, trải nghiệm khách hàng, thương hiệu và hiệu quả vận hành toàn hệ thống."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "giam-sat-nha-hang",
+      "title": "Giám sát nhà hàng",
+      "short": "Giám sát ca làm, chất lượng phục vụ, nhân viên và trải nghiệm khách trong nhà hàng.",
+      "subtitle": "Vị trí chuyển tiếp quan trọng từ nhân viên phục vụ lên quản lý.",
+      "role": "Theo dõi hoạt động phục vụ trong ca, đảm bảo nhân viên làm đúng quy trình, khu vực phục vụ sạch sẽ và khách được chăm sóc tốt.",
+      "responsibilities": [
+        "Đảm bảo tiêu chuẩn phục vụ trong ca làm.",
+        "Phân công nhân viên theo khu vực và lượng khách.",
+        "Xử lý yêu cầu, phàn nàn ban đầu và báo cáo cho quản lý nhà hàng."
+      ],
+      "tasks": [
+        "Kiểm tra chuẩn bị đầu ca.",
+        "Phân công nhân viên phục vụ, hỗ trợ và thu ngân khi cần.",
+        "Theo dõi tốc độ phục vụ, thái độ nhân viên và chất lượng món.",
+        "Ghi nhận phản hồi khách và lập báo cáo ca."
+      ],
+      "skills": [
+        "Giao tiếp dịch vụ",
+        "Giám sát nhân viên",
+        "Xử lý phàn nàn",
+        "Kiểm soát tiêu chuẩn phục vụ"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học ngành quản trị nhà hàng – khách sạn, du lịch, dịch vụ hoặc ngành liên quan.",
+        "Có thể đi lên từ nhân viên phục vụ nếu có kinh nghiệm, thái độ tốt và kỹ năng quản lý ca."
+      ],
+      "day": [
+        "Đầu ca kiểm tra nhân sự, đồng phục, khu vực phục vụ, đặt bàn và dụng cụ.",
+        "Trong ca theo dõi khách, hỗ trợ nhân viên, xử lý vấn đề và phối hợp với bếp.",
+        "Cuối ca kiểm tra bàn giao, doanh thu, phản hồi khách và việc tồn cho ca sau."
+      ],
+      "next": "Muốn lên quản lý nhà hàng cần học thêm kiểm soát chi phí, xếp lịch nhân sự, doanh thu, tồn kho và đào tạo đội ngũ."
+    },
+    {
+      "key": "quan-ly-ca",
+      "title": "Quản lý ca",
+      "short": "Điều hành toàn bộ hoạt động trong một ca làm, từ nhân sự, phục vụ, doanh thu đến xử lý sự cố.",
+      "subtitle": "Phù hợp người chịu áp lực tốt và có khả năng ra quyết định nhanh.",
+      "role": "Chịu trách nhiệm vận hành ca làm, đảm bảo dịch vụ ổn định, nhân sự đủ vị trí, doanh thu được ghi nhận chính xác và sự cố được xử lý kịp thời.",
+      "responsibilities": [
+        "Đảm bảo ca làm vận hành trơn tru.",
+        "Kiểm soát nhân sự, doanh thu, tồn kho và phản hồi khách trong ca.",
+        "Ra quyết định nhanh khi có thiếu người, khách phàn nàn, sai món hoặc sự cố vận hành."
+      ],
+      "tasks": [
+        "Nhận bàn giao từ ca trước và lập kế hoạch cho ca hiện tại.",
+        "Điều phối nhân sự theo lượng khách thực tế.",
+        "Kiểm tra doanh thu, hủy món, đổi món, giảm giá và hóa đơn bất thường.",
+        "Bàn giao ca, báo cáo vấn đề và đề xuất cải thiện."
+      ],
+      "skills": [
+        "Điều phối ca",
+        "Ra quyết định nhanh",
+        "Kiểm soát doanh thu ca",
+        "Làm việc dưới áp lực"
+      ],
+      "degree": [
+        "Ưu tiên có nền tảng quản trị nhà hàng – khách sạn, du lịch hoặc dịch vụ.",
+        "Kinh nghiệm vận hành thực tế thường quan trọng hơn bằng cấp ở vị trí này."
+      ],
+      "day": [
+        "Trước ca kiểm tra đặt bàn, nhân sự, hàng hóa, chương trình bán hàng và mục tiêu doanh thu.",
+        "Trong ca điều phối khu vực, hỗ trợ xử lý khách đông, khiếu nại hoặc thiếu hàng.",
+        "Sau ca kiểm tra số liệu, bàn giao tiền, tồn kho, phản hồi khách và báo cáo quản lý."
+      ],
+      "next": "Có thể phát triển thành quản lý nhà hàng nếu kiểm soát tốt doanh thu, chi phí, nhân sự và trải nghiệm khách."
+    },
+    {
+      "key": "quan-ly-nha-hang",
+      "title": "Quản lý nhà hàng",
+      "short": "Quản lý toàn bộ hoạt động của nhà hàng, bao gồm doanh thu, chi phí, nhân sự, dịch vụ và khách hàng.",
+      "subtitle": "Vị trí trung tâm trong lộ trình phát triển nghề quản trị F&B.",
+      "role": "Điều hành nhà hàng như một đơn vị kinh doanh nhỏ, đảm bảo vận hành ổn định, khách hài lòng, nhân sự hiệu quả và lợi nhuận đạt mục tiêu.",
+      "responsibilities": [
+        "Đảm bảo doanh thu, chi phí và chất lượng dịch vụ của nhà hàng.",
+        "Tuyển dụng, đào tạo, xếp lịch và đánh giá nhân viên.",
+        "Phối hợp với bếp, mua hàng, kế toán, marketing và ban quản lý."
+      ],
+      "tasks": [
+        "Lập kế hoạch doanh thu, chương trình bán hàng và mục tiêu ca.",
+        "Kiểm soát chi phí nguyên vật liệu, nhân sự, hao hụt và tồn kho.",
+        "Theo dõi đánh giá khách hàng, xử lý phàn nàn và cải thiện dịch vụ.",
+        "Đào tạo giám sát, quản lý ca và nhân viên nòng cốt."
+      ],
+      "skills": [
+        "Quản lý vận hành",
+        "Kiểm soát chi phí",
+        "Quản lý nhân sự",
+        "Chăm sóc khách hàng"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học quản trị nhà hàng – khách sạn, quản trị du lịch, quản trị kinh doanh hoặc ngành dịch vụ.",
+        "Người đi lên từ vận hành thực tế có lợi thế lớn nếu bổ sung kiến thức tài chính và quản trị."
+      ],
+      "day": [
+        "Sáng hoặc đầu ngày rà soát doanh thu, đặt bàn, nhân sự, tồn kho và việc tồn từ hôm trước.",
+        "Trong ngày kiểm tra vận hành, gặp khách quan trọng, xử lý vấn đề và làm việc với bếp, mua hàng, marketing.",
+        "Cuối ngày xem báo cáo doanh thu, chi phí, phản hồi khách và kế hoạch ngày tiếp theo."
+      ],
+      "next": "Muốn lên quản lý khu vực cần biết chuẩn hóa quy trình, đọc báo cáo vận hành, đào tạo quản lý cấp dưới và kiểm soát nhiều điểm bán."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Giao tiếp dịch vụ",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý vận hành nhà hàng",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý nhân sự ca kíp",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm soát chi phí nguyên vật liệu",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Xử lý phàn nàn khách hàng",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Phần mềm bán hàng nhà hàng",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm đặt bàn",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý tồn kho",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Google Trang tính",
+          "url": ""
+        },
+        {
+          "text": "Nền tảng đánh giá khách hàng",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ nghiệp vụ nhà hàng – khách sạn",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn vệ sinh thực phẩm",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý khách sạn hoặc nhà hàng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ pha chế hoặc rượu vang là lợi thế",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh dịch vụ nhà hàng",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng bán thêm và bán chéo",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức ẩm thực, đồ uống và trải nghiệm khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Tư duy doanh thu, chi phí và lợi nhuận",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Gợi ý thực đơn và chương trình bán hàng",
+      "Trung bình",
+      "AI có thể hỗ trợ phân tích món bán chạy, giờ cao điểm, hành vi khách và gợi ý chương trình bán thêm, nhưng vẫn cần người hiểu thương hiệu và khách thực tế."
+    ],
+    [
+      "Lập lịch nhân sự cơ bản",
+      "Trung bình",
+      "Phần mềm có thể hỗ trợ xếp ca theo lượng khách dự kiến, nhưng quản lý vẫn cần cân bằng năng lực nhân viên, chi phí và tình huống phát sinh."
+    ],
+    [
+      "Trả lời đánh giá và chăm sóc khách hàng trực tuyến",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ soạn phản hồi đánh giá, tin nhắn đặt bàn và chăm sóc khách, nhưng xử lý phàn nàn nghiêm trọng vẫn cần con người."
+    ],
+    [
+      "Quản lý trải nghiệm khách tại nhà hàng",
+      "Thấp",
+      "Cảm xúc, tinh tế dịch vụ, xử lý tình huống trực tiếp và tạo mối quan hệ với khách vẫn là lợi thế lớn của con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách đọc số liệu doanh thu, hóa đơn trung bình, tỷ lệ quay vòng bàn, chi phí nguyên vật liệu và chi phí nhân sự.",
+      "Biết dùng phần mềm bán hàng, đặt bàn, quản lý tồn kho và báo cáo để ra quyết định thay vì chỉ quản lý bằng kinh nghiệm.",
+      "Phát triển kỹ năng chăm sóc khách hàng trực tiếp, xử lý phàn nàn và xây dựng khách hàng thân thiết.",
+      "Nâng cấp năng lực đào tạo đội ngũ, xây dựng quy trình phục vụ và duy trì tiêu chuẩn nhất quán.",
+      "Dùng AI để hỗ trợ báo cáo, phản hồi khách, phân tích đánh giá và lên ý tưởng bán hàng, nhưng không phụ thuộc hoàn toàn vào công cụ."
+    ]
+  },
+  "forecast": [
+    [
+      "Du lịch phục hồi kéo theo nhu cầu F&B",
+      "Khi khách quốc tế, khách nội địa, khách công tác và sự kiện tăng, nhu cầu nhân sự F&B trong khách sạn, nhà hàng, khu nghỉ dưỡng, sân bay và trung tâm hội nghị tiếp tục ổn định."
+    ],
+    [
+      "Chuỗi nhà hàng và mô hình nhượng quyền cần quản lý vận hành mạnh",
+      "Các thương hiệu F&B mở rộng sẽ cần quản lý biết chuẩn hóa quy trình, đào tạo đội ngũ, kiểm soát chi phí và duy trì trải nghiệm khách hàng nhất quán."
+    ],
+    [
+      "Công nghệ làm giảm việc thủ công nhưng tăng yêu cầu quản trị",
+      "Đặt bàn, bán hàng, giao hàng, quản lý tồn kho và đánh giá khách ngày càng số hóa; người quản lý cần biết đọc dữ liệu và tối ưu vận hành."
+    ],
+    [
+      "Áp lực nhân sự dịch vụ vẫn là thách thức lớn",
+      "Ngành F&B có tỷ lệ biến động nhân sự cao, làm theo ca và áp lực phục vụ trực tiếp; người giỏi giữ đội ngũ sẽ có lợi thế thăng tiến rõ rệt."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Quản trị khách sạn",
+      "url": "/nghe-nghiep/quan-tri-khach-san",
+      "desc": "Phù hợp người muốn mở rộng từ vận hành nhà hàng sang quản lý lưu trú, lễ tân, buồng phòng, doanh thu và trải nghiệm khách trong khách sạn."
+    },
+    {
+      "title": "Tổ chức sự kiện",
+      "url": "/nghe-nghiep/to-chuc-su-kien",
+      "desc": "Gần với F&B ở khả năng điều phối, phục vụ tiệc, hội nghị, khách hàng, nhà cung cấp và xử lý áp lực thời gian thực."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Sau sáp nhập, khu vực TP.HCM mở rộng có quy mô thị trường dịch vụ lớn, kết hợp đô thị, công nghiệp, cảng biển, du lịch nghỉ dưỡng và nhu cầu hội nghị – nhà hàng – khách sạn rất mạnh."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều khách sạn, nhà hàng, trung tâm hội nghị, cơ quan, doanh nghiệp, khách công tác và khách du lịch văn hóa tạo nhu cầu ổn định cho quản trị F&B."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Rất cao",
+      "Sau sáp nhập với Quảng Nam, khu vực này kết hợp du lịch biển, di sản, nghỉ dưỡng, hội nghị và ẩm thực, tạo nhu cầu lớn về quản lý nhà hàng, tiệc và khách sạn."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Cao",
+      "Mạnh về du lịch biển, khu nghỉ dưỡng, khách sạn, nhà hàng và khách quốc tế; phù hợp người muốn phát triển F&B trong môi trường du lịch."
+    ],
+    [
+      "An Giang mới",
+      "Cao",
+      "Khu vực mới bao gồm Phú Quốc, tạo nhu cầu lớn về F&B trong khu nghỉ dưỡng, khách sạn, nhà hàng, vui chơi giải trí và dịch vụ du lịch cao cấp."
+    ],
+    [
+      "Lâm Đồng mới",
+      "Trung bình – cao",
+      "Kết hợp lợi thế Đà Lạt, du lịch nghỉ dưỡng, cà phê, ẩm thực, biển và tuyến du lịch mới; phù hợp mô hình nhà hàng, quán cà phê, khách sạn và khu nghỉ dưỡng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh vào giờ cao điểm, cuối tuần, lễ Tết, mùa du lịch và các sự kiện đông khách.",
+        "Quản lý F&B phải xử lý cùng lúc khách hàng, nhân sự, bếp, doanh thu, tồn kho, phàn nàn và tiêu chuẩn dịch vụ.",
+        "Sai sót nhỏ trong phục vụ, vệ sinh, hóa đơn hoặc thái độ nhân viên có thể ảnh hưởng trực tiếp đến đánh giá khách hàng và uy tín thương hiệu."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nghề thường làm theo ca, có thể làm tối, cuối tuần và ngày lễ nên cần chuẩn bị tâm lý về lịch làm việc khác giờ hành chính.",
+        "Môi trường khách sạn, khu nghỉ dưỡng và chuỗi nhà hàng có thể yêu cầu tăng ca trong mùa cao điểm.",
+        "Khi lên cấp quản lý cao hơn, lịch làm việc chủ động hơn nhưng trách nhiệm doanh thu, nhân sự và sự cố vận hành cũng lớn hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Đứng nhiều, di chuyển liên tục, nói nhiều và làm giờ muộn có thể gây mệt mỏi thể chất.",
+        "Áp lực xử lý khách khó tính, thiếu nhân sự hoặc sự cố trong ca có thể gây căng thẳng tinh thần.",
+        "Cần chú ý giấc ngủ, ăn uống đúng giờ, giày phù hợp, kỹ năng kiểm soát cảm xúc và phân quyền cho đội ngũ."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Người phục vụ giỏi chưa chắc trở thành quản lý giỏi nếu không học số liệu, chi phí và quản trị nhân sự.",
+        "Quản lý nhà hàng phải biết cân bằng giữa làm hài lòng khách và bảo vệ lợi nhuận.",
+        "Đội ngũ ổn định là tài sản lớn; quản lý F&B giỏi thường mạnh về đào tạo, giữ người và xây dựng tinh thần phục vụ."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung phục vụ khách mà không học quản lý doanh thu, chi phí và lợi nhuận.",
+    "Không biết đọc báo cáo bán hàng, tồn kho, hao hụt và chi phí nhân sự.",
+    "Thiếu kỹ năng đào tạo và giữ chân nhân viên nên đội ngũ thay đổi liên tục.",
+    "Xử lý phàn nàn cảm tính, thiếu quy trình và không ghi nhận nguyên nhân gốc.",
+    "Không cập nhật xu hướng đặt bàn trực tuyến, đánh giá khách hàng, giao hàng, khách quốc tế và công nghệ quản lý nhà hàng.",
+    "Không học tiếng Anh dịch vụ nên khó vào khách sạn, khu nghỉ dưỡng hoặc thương hiệu quốc tế."
+  ],
+  "faq": [
+    [
+      "Quản trị F&B có phải chỉ làm trong nhà hàng không?",
+      "Không. Người làm quản trị F&B có thể làm trong nhà hàng độc lập, khách sạn, khu nghỉ dưỡng, chuỗi cà phê, quán bar, trung tâm hội nghị, tiệc cưới, sân bay, du thuyền hoặc bộ phận ẩm thực của khu vui chơi."
+    ],
+    [
+      "Ngành F&B có dễ xin việc không?",
+      "Có. Nhu cầu nhân sự F&B khá ổn định vì dịch vụ ăn uống gắn với du lịch, khách sạn, đô thị, sự kiện và tiêu dùng hằng ngày. Tuy nhiên, vị trí quản lý tốt yêu cầu kinh nghiệm vận hành, giao tiếp, quản lý nhân sự và kiểm soát chi phí."
+    ],
+    [
+      "Mất bao lâu để lên quản lý nhà hàng?",
+      "Thông thường cần khoảng 3–6 năm nếu đi từ nhân viên F&B lên giám sát, quản lý ca rồi quản lý nhà hàng. Người có năng lực giao tiếp, tổ chức ca, đọc số liệu và huấn luyện đội ngũ có thể đi nhanh hơn."
+    ],
+    [
+      "Có cần học đại học để làm quản trị F&B không?",
+      "Không bắt buộc ở mọi mô hình, vì kinh nghiệm vận hành rất quan trọng. Tuy nhiên, bằng cấp hoặc chương trình học về quản trị nhà hàng – khách sạn, du lịch, quản trị kinh doanh sẽ giúp đi xa hơn ở khách sạn, chuỗi lớn hoặc môi trường quốc tế."
+    ],
+    [
+      "AI có thay thế quản lý F&B không?",
+      "Khó thay thế hoàn toàn. AI có thể hỗ trợ báo cáo, dự báo lượng khách, phản hồi đánh giá, gợi ý thực đơn và xếp ca. Nhưng quản lý trải nghiệm khách, đào tạo đội ngũ, xử lý tình huống trực tiếp và chịu trách nhiệm vận hành vẫn cần con người."
+    ],
+    [
+      "Người hướng nội có phù hợp với F&B không?",
+      "Có thể phù hợp nếu làm ở vai trò vận hành, kiểm soát chất lượng, đào tạo hoặc quản lý hậu trường. Tuy nhiên, các vị trí giám sát và quản lý nhà hàng vẫn cần giao tiếp thường xuyên với khách và nhân viên."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp người muốn học quản trị kinh doanh, dịch vụ, marketing và tư duy quản lý trong ngành nhà hàng – khách sạn.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Hoa Sen",
+      "strength": "Có thế mạnh về quản trị nhà hàng – khách sạn, dịch vụ, thực hành nghề và môi trường đô thị du lịch.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Văn Lang",
+      "strength": "Phù hợp người quan tâm quản trị nhà hàng – khách sạn, du lịch, dịch vụ và trải nghiệm khách hàng.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Du lịch Sài Gòn",
+      "strength": "Mạnh về đào tạo thực hành nghiệp vụ nhà hàng, khách sạn, hướng dẫn du lịch và dịch vụ.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Du lịch Hà Nội",
+      "strength": "Phù hợp người muốn học nghề nhà hàng – khách sạn, nghiệp vụ phục vụ, quản lý ca và du lịch tại khu vực phía Bắc.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Quản trị F&B là nghề có nhu cầu ổn định, cơ hội thăng tiến rõ và phù hợp với người yêu dịch vụ, giao tiếp tốt, chịu được áp lực ca kíp. Để đi xa, người làm F&B cần vượt khỏi kỹ năng phục vụ, nâng cấp lên quản lý vận hành, doanh thu, chi phí, nhân sự, tiêu chuẩn dịch vụ, trải nghiệm khách hàng và công nghệ quản lý. Trong bối cảnh du lịch Việt Nam phục hồi mạnh và các địa phương du lịch được tổ chức lại sau sáp nhập, quản trị F&B vẫn là hướng nghề hấp dẫn cho người muốn phát triển trong khách sạn, nhà hàng, du lịch và dịch vụ cao cấp."
+}

@@ -1,0 +1,692 @@
+{
+  "context": {
+    "field": "Tài chính – Kế toán – Ngân hàng",
+    "fieldUrl": "/linh-vuc/tai-chinh-ke-toan-ngan-hang",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Phân tích tài chính",
+  "lead": "Nghề phân tích tài chính phù hợp với người thích số liệu, tư duy logic, có khả năng đọc báo cáo tài chính và muốn tham gia vào các quyết định kinh doanh, đầu tư hoặc định giá doanh nghiệp. Đây là nghề có nhu cầu tốt trong doanh nghiệp lớn, ngân hàng, công ty chứng khoán, quỹ đầu tư, tư vấn tài chính và các tập đoàn có hệ thống quản trị hiện đại. Để đi xa, người làm phân tích tài chính cần vượt khỏi việc lập bảng tính, phát triển năng lực mô hình tài chính, dự báo, định giá, phân tích ngành, trình bày khuyến nghị và hiểu chiến lược kinh doanh.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "7/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích số liệu",
+        "ci-good"
+      ],
+      [
+        "Tư duy logic",
+        "ci-good"
+      ],
+      [
+        "Thích phân tích kinh doanh",
+        "ci-good"
+      ],
+      [
+        "Cần chịu áp lực báo cáo",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại học tài chính sâu",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic số liệu",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy chiến lược",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Đọc hiểu báo cáo tài chính, dòng tiền, lợi nhuận, biên lợi nhuận và cấu trúc vốn.",
+      "Biết đặt câu hỏi kinh doanh đằng sau số liệu thay vì chỉ tính toán theo mẫu.",
+      "Giỏi Excel, mô hình tài chính, trực quan hóa dữ liệu và trình bày khuyến nghị rõ ràng.",
+      "Có khả năng cập nhật thị trường, ngành, lãi suất, tỷ giá, quy định và xu hướng kinh tế vĩ mô."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Phân tích tài chính"
+    ],
+    [
+      "Tên quốc tế",
+      "Financial Analysis"
+    ],
+    [
+      "Lĩnh vực",
+      "Tài chính – kế toán – ngân hàng"
+    ],
+    [
+      "Nhóm tính chất",
+      "Văn phòng, số liệu, phân tích, ra quyết định"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–40"
+    ],
+    [
+      "Môi trường",
+      "Doanh nghiệp, ngân hàng, chứng khoán, quỹ đầu tư, tư vấn"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kế toán, kiểm toán, tài chính doanh nghiệp, ngân hàng, chứng khoán, đầu tư, chiến lược, vận hành, pháp lý"
+    ]
+  ],
+  "path": [
+    {
+      "key": "financial-analyst",
+      "title": "Chuyên viên phân tích tài chính",
+      "income": "12–22 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề phân tích tài chính, thường phụ trách thu thập dữ liệu, lập báo cáo, phân tích kết quả kinh doanh và hỗ trợ dự báo tài chính.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần hiểu báo cáo tài chính, Excel, logic mô hình và cách liên kết số liệu với hoạt động kinh doanh thay vì chỉ làm báo cáo theo mẫu.",
+      "tasks": [
+        "Tổng hợp dữ liệu tài chính và kinh doanh",
+        "Phân tích doanh thu, chi phí, lợi nhuận và dòng tiền",
+        "Lập báo cáo quản trị định kỳ",
+        "Hỗ trợ lập ngân sách và dự báo tài chính"
+      ],
+      "skills": [
+        "Excel nâng cao",
+        "Đọc báo cáo tài chính",
+        "Phân tích số liệu",
+        "Tư duy kinh doanh cơ bản"
+      ],
+      "next": [
+        "Nắm chắc ba báo cáo tài chính chính",
+        "Biết phân tích biến động doanh thu, chi phí và lợi nhuận",
+        "Làm được mô hình dự báo tài chính cơ bản",
+        "Trình bày kết quả phân tích rõ ràng cho quản lý"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng",
+        "english": "Cần đọc hiểu báo cáo, email, thuật ngữ tài chính và tài liệu nội bộ bằng tiếng Anh.",
+        "skills": "Excel nâng cao, Power BI, hệ thống hoạch định nguồn lực doanh nghiệp, báo cáo quản trị, phân tích chênh lệch ngân sách.",
+        "discipline": "Yêu cầu số liệu chính xác, đúng hạn, có nguồn dữ liệu rõ ràng và tuân thủ quy trình báo cáo."
+      }
+    },
+    {
+      "key": "senior-financial-analyst",
+      "title": "Chuyên viên phân tích tài chính cấp cao",
+      "income": "22–40 triệu/tháng",
+      "desc": "Vị trí có khả năng phụ trách các mảng phân tích phức tạp hơn như dự báo, ngân sách, định giá, phân tích hiệu quả đầu tư hoặc phân tích ngành.",
+      "insight": "Đây là bước chuyển từ người lập báo cáo sang người đưa ra nhận định tài chính. Người làm tốt cần biết giải thích nguyên nhân, dự báo xu hướng và đề xuất hành động.",
+      "tasks": [
+        "Xây dựng mô hình tài chính và mô hình dự báo",
+        "Phân tích hiệu quả kinh doanh theo sản phẩm, chi nhánh hoặc dự án",
+        "Đánh giá phương án đầu tư hoặc mở rộng",
+        "Chuẩn bị báo cáo phân tích cho ban quản lý"
+      ],
+      "skills": [
+        "Mô hình tài chính",
+        "Lập ngân sách",
+        "Phân tích dòng tiền",
+        "Trình bày khuyến nghị"
+      ],
+      "next": [
+        "Hiểu sâu mô hình doanh thu, chi phí và dòng tiền của doanh nghiệp",
+        "Biết phân tích độ nhạy và kịch bản tài chính",
+        "Có khả năng làm việc với các phòng ban để kiểm chứng giả định",
+        "Bắt đầu hướng dẫn chuyên viên mới và kiểm tra chất lượng báo cáo"
+      ],
+      "fdi": {
+        "salary": "35–65 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để đọc báo cáo tập đoàn, trao đổi với quản lý nước ngoài và trình bày phân tích.",
+        "skills": "Mô hình tài chính, Power BI, SQL cơ bản, phân tích ngân sách, dự báo, báo cáo quản trị theo chuẩn tập đoàn.",
+        "discipline": "Yêu cầu cao về logic phân tích, truy xuất nguồn số liệu, bảo mật dữ liệu và phản hồi nhanh theo kỳ báo cáo."
+      }
+    },
+    {
+      "key": "financial-analysis-team-lead",
+      "title": "Trưởng nhóm phân tích tài chính",
+      "income": "35–65 triệu/tháng",
+      "desc": "Quản lý nhóm phân tích tài chính, kiểm soát chất lượng mô hình, báo cáo và khuyến nghị tài chính cho một đơn vị kinh doanh, dự án hoặc nhóm sản phẩm.",
+      "insight": "Trưởng nhóm phân tích tài chính phải chuyển từ năng lực cá nhân sang năng lực dẫn dắt nhóm, chuẩn hóa phương pháp phân tích và kết nối số liệu với quyết định quản trị.",
+      "tasks": [
+        "Phân công và kiểm tra báo cáo của nhóm",
+        "Xây dựng khung phân tích tài chính chuẩn",
+        "Làm việc với kinh doanh, vận hành, kế toán và chiến lược",
+        "Trình bày nhận định tài chính cho cấp quản lý"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Kiểm soát chất lượng phân tích",
+        "Tư duy chiến lược",
+        "Giao tiếp với lãnh đạo"
+      ],
+      "next": [
+        "Chuẩn hóa hệ thống báo cáo và mô hình tài chính",
+        "Biết quản lý nhiều đầu việc phân tích cùng lúc",
+        "Có khả năng phản biện giả định kinh doanh",
+        "Rèn kỹ năng dẫn dắt cuộc họp và tư vấn quyết định"
+      ],
+      "fdi": {
+        "salary": "60–100 triệu/tháng",
+        "english": "Cần tiếng Anh tốt để họp, thuyết trình, viết báo cáo và làm việc với khu vực hoặc tập đoàn mẹ.",
+        "skills": "Quản trị báo cáo, phân tích hiệu quả kinh doanh, dự báo đa kịch bản, tự động hóa báo cáo, quản lý nhóm.",
+        "discipline": "Áp lực cao về deadline tháng/quý, độ chính xác số liệu, phản biện với các phòng ban và tính bảo mật."
+      }
+    },
+    {
+      "key": "financial-analysis-manager",
+      "title": "Quản lý phân tích tài chính",
+      "income": "55–110 triệu/tháng",
+      "desc": "Vị trí quản lý cấp trung, chịu trách nhiệm hệ thống phân tích tài chính, ngân sách, dự báo, đánh giá hiệu quả và hỗ trợ ra quyết định cho ban lãnh đạo.",
+      "insight": "Ở cấp này, người làm phân tích tài chính cần nhìn rộng hơn từng báo cáo. Giá trị nằm ở khả năng kết nối tài chính với chiến lược kinh doanh, phân bổ nguồn lực và quản trị rủi ro.",
+      "tasks": [
+        "Quản lý quy trình ngân sách và dự báo",
+        "Đánh giá hiệu quả kinh doanh và hiệu quả đầu tư",
+        "Tư vấn tài chính cho các quyết định lớn",
+        "Xây dựng hệ thống chỉ số và báo cáo quản trị"
+      ],
+      "skills": [
+        "Quản trị tài chính",
+        "Lập kế hoạch tài chính",
+        "Phân tích đầu tư",
+        "Lãnh đạo phòng ban"
+      ],
+      "next": [
+        "Hiểu sâu chiến lược doanh nghiệp và mô hình tạo lợi nhuận",
+        "Có khả năng tư vấn phân bổ vốn và nguồn lực",
+        "Biết làm việc với ban điều hành, nhà đầu tư hoặc ngân hàng",
+        "Phát triển tư duy quản trị cấp cao và năng lực ảnh hưởng tổ chức"
+      ],
+      "fdi": {
+        "salary": "90–160 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để trình bày với lãnh đạo khu vực, tập đoàn mẹ hoặc nhà đầu tư nước ngoài.",
+        "skills": "Lập kế hoạch tài chính, phân tích đầu tư, quản trị hiệu quả, quản trị dữ liệu tài chính, lãnh đạo đội ngũ.",
+        "discipline": "Chuẩn mực cao về tính minh bạch, bảo mật, chất lượng dự báo và trách nhiệm với quyết định kinh doanh."
+      }
+    },
+    {
+      "key": "financial-analysis-director",
+      "title": "Giám đốc phân tích tài chính",
+      "income": "100–250+ triệu/tháng",
+      "desc": "Cấp quản lý cao, chịu trách nhiệm định hướng phân tích tài chính, hệ thống dự báo, đánh giá chiến lược, hỗ trợ quyết định đầu tư và tư vấn cho ban điều hành.",
+      "insight": "Ở cấp giám đốc, năng lực phân tích chỉ là nền tảng. Điều quan trọng hơn là tư duy chiến lược, năng lực ảnh hưởng, quản trị dữ liệu, phân bổ vốn và hỗ trợ doanh nghiệp ra quyết định lớn.",
+      "tasks": [
+        "Định hướng hệ thống phân tích và báo cáo tài chính",
+        "Tư vấn chiến lược tài chính cho ban điều hành",
+        "Đánh giá đầu tư, mua bán sáp nhập hoặc mở rộng thị trường",
+        "Quản lý đội ngũ phân tích tài chính và dữ liệu kinh doanh"
+      ],
+      "skills": [
+        "Chiến lược tài chính",
+        "Lãnh đạo cấp cao",
+        "Quản trị vốn",
+        "Ra quyết định dựa trên dữ liệu"
+      ],
+      "next": [
+        "Mở rộng sang Giám đốc tài chính",
+        "Tham gia hoạch định chiến lược doanh nghiệp",
+        "Tư vấn đầu tư hoặc mua bán sáp nhập cấp cao",
+        "Dẫn dắt chuyển đổi dữ liệu tài chính trong tổ chức"
+      ],
+      "fdi": {
+        "salary": "160–350+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành, làm việc với tập đoàn, nhà đầu tư, ngân hàng và đối tác quốc tế.",
+        "skills": "Chiến lược tài chính, quản trị danh mục đầu tư, phân bổ vốn, quản trị hiệu quả, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu ra quyết định nhanh, bảo mật thông tin và chịu trách nhiệm với chất lượng khuyến nghị chiến lược."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-phan-tich-tai-chinh",
+      "title": "Chuyên viên phân tích tài chính",
+      "short": "Phân tích báo cáo tài chính, ngân sách, dòng tiền và hiệu quả kinh doanh của doanh nghiệp.",
+      "subtitle": "Phù hợp người thích số liệu, báo cáo quản trị và tư duy kinh doanh.",
+      "role": "Hỗ trợ doanh nghiệp hiểu tình hình tài chính, dự báo kết quả và ra quyết định dựa trên số liệu.",
+      "responsibilities": [
+        "Đảm bảo báo cáo phân tích chính xác, dễ hiểu và có giá trị ra quyết định.",
+        "Theo dõi biến động doanh thu, chi phí, lợi nhuận và dòng tiền.",
+        "Cảnh báo rủi ro tài chính hoặc sai lệch so với ngân sách."
+      ],
+      "tasks": [
+        "Thu thập dữ liệu từ kế toán, bán hàng, vận hành và hệ thống nội bộ.",
+        "Phân tích báo cáo kết quả kinh doanh, bảng cân đối kế toán và lưu chuyển tiền tệ.",
+        "Lập báo cáo ngân sách, dự báo và phân tích chênh lệch.",
+        "Trình bày nhận định cho quản lý hoặc các phòng ban liên quan."
+      ],
+      "skills": [
+        "Excel nâng cao",
+        "Power BI",
+        "Đọc báo cáo tài chính",
+        "Phân tích ngân sách"
+      ],
+      "degree": [
+        "Đại học tài chính, kế toán, kiểm toán, ngân hàng, kinh tế hoặc quản trị kinh doanh là lợi thế lớn.",
+        "Người trái ngành có thể chuyển sang nếu có nền tảng tài chính, Excel, phân tích dữ liệu và hiểu báo cáo tài chính."
+      ],
+      "day": [
+        "Sáng kiểm tra số liệu mới, cập nhật báo cáo và rà soát biến động chính.",
+        "Trong ngày phân tích nguyên nhân, làm việc với các phòng ban để xác minh giả định.",
+        "Cuối ngày hoàn thiện báo cáo, ghi chú rủi ro và chuẩn bị phần trình bày."
+      ],
+      "next": "Muốn lên cấp cao cần học mô hình tài chính, dự báo, phân tích kịch bản, định giá và kỹ năng trình bày khuyến nghị."
+    },
+    {
+      "key": "chuyen-vien-phan-tich-dau-tu",
+      "title": "Chuyên viên phân tích đầu tư",
+      "short": "Phân tích cơ hội đầu tư, ngành, doanh nghiệp, dòng tiền và mức độ rủi ro của tài sản đầu tư.",
+      "subtitle": "Phù hợp người quan tâm đến thị trường vốn, cổ phiếu, trái phiếu, quỹ đầu tư hoặc mua bán sáp nhập.",
+      "role": "Đánh giá cơ hội đầu tư và đưa ra khuyến nghị dựa trên phân tích tài chính, ngành, định giá và rủi ro.",
+      "responsibilities": [
+        "Đảm bảo luận điểm đầu tư có dữ liệu, giả định và rủi ro rõ ràng.",
+        "Theo dõi biến động thị trường, ngành và doanh nghiệp mục tiêu.",
+        "Hỗ trợ ra quyết định mua, bán, nắm giữ hoặc đầu tư mới."
+      ],
+      "tasks": [
+        "Phân tích báo cáo tài chính và mô hình kinh doanh của doanh nghiệp.",
+        "Theo dõi ngành, đối thủ, chính sách, lãi suất và xu hướng thị trường.",
+        "Xây dựng mô hình định giá và phân tích kịch bản.",
+        "Viết báo cáo đầu tư hoặc trình bày khuyến nghị."
+      ],
+      "skills": [
+        "Phân tích ngành",
+        "Định giá doanh nghiệp",
+        "Mô hình tài chính",
+        "Tư duy đầu tư"
+      ],
+      "degree": [
+        "Đại học tài chính, ngân hàng, chứng khoán, kinh tế, kế toán, kiểm toán hoặc toán kinh tế là lợi thế.",
+        "Chứng chỉ CFA là lợi thế lớn nếu theo hướng đầu tư chuyên nghiệp."
+      ],
+      "day": [
+        "Sáng cập nhật tin thị trường, lãi suất, tỷ giá và biến động doanh nghiệp theo dõi.",
+        "Trong ngày phân tích dữ liệu, cập nhật mô hình và trao đổi với nhóm đầu tư.",
+        "Cuối ngày hoàn thiện ghi chú phân tích hoặc báo cáo khuyến nghị."
+      ],
+      "next": "Có thể phát triển thành chuyên viên phân tích đầu tư cấp cao, quản lý danh mục hoặc chuyển sang chứng khoán, quỹ đầu tư, tài chính doanh nghiệp."
+    },
+    {
+      "key": "chuyen-vien-dinh-gia-doanh-nghiep",
+      "title": "Chuyên viên định giá doanh nghiệp",
+      "short": "Định giá doanh nghiệp, cổ phần, dự án hoặc thương vụ dựa trên dòng tiền, tài sản, thị trường và triển vọng kinh doanh.",
+      "subtitle": "Vai trò quan trọng trong mua bán sáp nhập, đầu tư, cổ phần hóa, gọi vốn và tư vấn tài chính.",
+      "role": "Xác định giá trị hợp lý của doanh nghiệp hoặc tài sản đầu tư để hỗ trợ quyết định giao dịch, đầu tư hoặc huy động vốn.",
+      "responsibilities": [
+        "Đảm bảo mô hình định giá có giả định rõ ràng, logic và có thể giải trình.",
+        "So sánh các phương pháp định giá phù hợp với từng bối cảnh.",
+        "Cảnh báo rủi ro về dòng tiền, tài sản, nợ, pháp lý và triển vọng kinh doanh."
+      ],
+      "tasks": [
+        "Thu thập báo cáo tài chính, dữ liệu ngành và thông tin doanh nghiệp.",
+        "Xây dựng mô hình dòng tiền chiết khấu, so sánh doanh nghiệp tương đồng hoặc phương pháp tài sản.",
+        "Phân tích độ nhạy theo doanh thu, biên lợi nhuận, chi phí vốn và tăng trưởng.",
+        "Chuẩn bị báo cáo định giá và giải trình giả định."
+      ],
+      "skills": [
+        "Định giá doanh nghiệp",
+        "Mô hình dòng tiền",
+        "Phân tích tài chính chuyên sâu",
+        "Viết báo cáo tư vấn"
+      ],
+      "degree": [
+        "Đại học tài chính, kế toán, kiểm toán, ngân hàng, chứng khoán hoặc kinh tế đầu tư là lợi thế.",
+        "CFA, ACCA, CPA hoặc chứng chỉ thẩm định giá có thể tạo lợi thế tùy định hướng."
+      ],
+      "day": [
+        "Sáng rà soát dữ liệu tài chính, giả định và tài liệu doanh nghiệp.",
+        "Trong ngày cập nhật mô hình định giá, kiểm tra độ nhạy và so sánh phương pháp.",
+        "Cuối ngày hoàn thiện nhận định, biểu đồ, bảng tính và phần giải trình."
+      ],
+      "next": "Có thể phát triển sang tư vấn mua bán sáp nhập, đầu tư tài chính, thẩm định giá hoặc quản lý phân tích tài chính."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Đọc báo cáo tài chính",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Excel và mô hình tài chính",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu tài chính",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Định giá doanh nghiệp",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Trình bày khuyến nghị",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        },
+        {
+          "text": "SQL",
+          "url": ""
+        },
+        {
+          "text": "Python",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm hoạch định nguồn lực doanh nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống dữ liệu nội bộ",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "CFA",
+          "url": ""
+        },
+        {
+          "text": "FMVA",
+          "url": ""
+        },
+        {
+          "text": "ACCA",
+          "url": ""
+        },
+        {
+          "text": "CPA",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ phân tích đầu tư hoặc chứng khoán",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh tài chính",
+          "url": ""
+        },
+        {
+          "text": "Kế toán quản trị",
+          "url": ""
+        },
+        {
+          "text": "Mô hình định giá doanh nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Phân tích ngành",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tổng hợp dữ liệu và tạo báo cáo mẫu",
+      "Cao",
+      "AI có thể hỗ trợ tổng hợp số liệu, tạo bảng, viết tóm tắt và phát hiện biến động bất thường nếu dữ liệu đầu vào sạch."
+    ],
+    [
+      "Lập mô hình tài chính cơ bản",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ công thức, kiểm tra logic, tạo kịch bản và giải thích mô hình, nhưng vẫn cần người kiểm tra giả định."
+    ],
+    [
+      "Phân tích định tính và đưa khuyến nghị",
+      "Trung bình",
+      "AI hỗ trợ đọc tài liệu, tóm tắt ngành và gợi ý luận điểm, nhưng khuyến nghị tài chính vẫn cần kinh nghiệm và trách nhiệm con người."
+    ],
+    [
+      "Làm việc với lãnh đạo, nhà đầu tư và ra quyết định",
+      "Thấp",
+      "Các quyết định liên quan đến vốn, đầu tư, định giá và chiến lược cần con người chịu trách nhiệm, thương lượng và hiểu bối cảnh tổ chức."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để kiểm tra công thức, tóm tắt báo cáo, tạo kịch bản và tăng tốc xử lý dữ liệu.",
+      "Nâng cấp từ lập báo cáo sang đặt câu hỏi kinh doanh, kiểm chứng giả định và đưa khuyến nghị.",
+      "Học Power BI, SQL hoặc Python để xử lý dữ liệu lớn hơn thay vì phụ thuộc hoàn toàn vào Excel.",
+      "Hiểu kế toán, tài chính doanh nghiệp, chiến lược, ngành và mô hình kinh doanh để phân tích sâu hơn AI.",
+      "Rèn kỹ năng trình bày với lãnh đạo, viết báo cáo rõ ràng và bảo vệ quan điểm bằng dữ liệu."
+    ]
+  },
+  "forecast": [
+    [
+      "Báo cáo thủ công sẽ giảm mạnh",
+      "AI, tự động hóa báo cáo và hệ thống dữ liệu sẽ giảm nhu cầu với các vị trí chỉ tổng hợp số liệu hoặc làm báo cáo lặp lại."
+    ],
+    [
+      "Nhu cầu phân tích phục vụ quyết định tăng",
+      "Doanh nghiệp cần người biết diễn giải số liệu, dự báo, phân tích kịch bản và tư vấn phân bổ nguồn lực."
+    ],
+    [
+      "Kỹ năng dữ liệu trở thành lợi thế lớn",
+      "Người biết Excel nâng cao, Power BI, SQL, mô hình tài chính và trực quan hóa dữ liệu sẽ có lợi thế thu nhập rõ rệt."
+    ],
+    [
+      "Định giá và đầu tư đòi hỏi chất lượng cao hơn",
+      "Thị trường vốn phát triển khiến nhu cầu phân tích doanh nghiệp, định giá, mua bán sáp nhập và quan hệ nhà đầu tư tiếp tục tăng."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Tài chính doanh nghiệp",
+      "url": "/nghe-nghiep/tai-chinh-doanh-nghiep",
+      "desc": "Hướng gần nhất, phù hợp người muốn tham gia ngân sách, dòng tiền, vốn, hiệu quả kinh doanh và quyết định tài chính nội bộ."
+    },
+    {
+      "title": "Đầu tư tài chính",
+      "url": "/nghe-nghiep/dau-tu-tai-chinh",
+      "desc": "Phù hợp người mạnh về phân tích doanh nghiệp, định giá, thị trường vốn và tư duy đầu tư."
+    },
+    {
+      "title": "Chứng khoán",
+      "url": "/nghe-nghiep/chung-khoan",
+      "desc": "Phù hợp người muốn chuyển sang phân tích cổ phiếu, môi giới tư vấn đầu tư, tự doanh hoặc quản lý danh mục."
+    }
+  ],
+  "market": [
+    [
+      "Thành phố Hồ Chí Minh mở rộng",
+      "Rất cao",
+      "Trung tâm lớn về tài chính, ngân hàng, chứng khoán, doanh nghiệp niêm yết, quỹ đầu tư, công ty tư vấn và tập đoàn tư nhân."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung cơ quan quản lý, ngân hàng, công ty chứng khoán, tập đoàn nhà nước, doanh nghiệp lớn và tổ chức tài chính."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Nhu cầu tăng ở dịch vụ tài chính, công nghệ, du lịch, bất động sản, logistics và doanh nghiệp tăng trưởng tại miền Trung."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Mạnh về cảng biển, logistics, công nghiệp, FDI và doanh nghiệp sản xuất cần phân tích tài chính, đầu tư và hiệu quả vận hành."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Nhiều khu công nghiệp, sản xuất, logistics và dự án đầu tư cần phân tích chi phí, dòng tiền, ngân sách và hiệu quả dự án."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Mạnh về điện tử, sản xuất, FDI và chuỗi cung ứng; nhu cầu tốt cho phân tích tài chính tại doanh nghiệp quy mô lớn."
+    ],
+    [
+      "Cần Thơ",
+      "Trung bình – cao",
+      "Trung tâm kinh tế vùng Đồng bằng sông Cửu Long, có nhu cầu trong ngân hàng, nông nghiệp, thương mại, logistics và doanh nghiệp địa phương."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng vào kỳ lập ngân sách, đóng báo cáo tháng/quý/năm, mùa công bố kết quả kinh doanh hoặc giai đoạn chuẩn bị đầu tư.",
+        "Sai sót trong mô hình, giả định hoặc dữ liệu có thể dẫn đến khuyến nghị sai và ảnh hưởng đến quyết định lớn.",
+        "Công việc đòi hỏi tập trung cao, kiểm tra nhiều vòng và khả năng phản biện số liệu."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nhìn chung cân bằng hơn các nghề phải đi công trường hoặc bán hàng trực tiếp, nhưng có thể làm thêm giờ trong kỳ báo cáo hoặc thương vụ.",
+        "Ở ngân hàng đầu tư, chứng khoán, quỹ đầu tư hoặc mua bán sáp nhập, cường độ có thể cao hơn doanh nghiệp thông thường.",
+        "Khi lên quản lý, thời gian linh hoạt hơn nhưng trách nhiệm với kết quả phân tích và quyết định tài chính lớn hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau cổ, đau lưng và căng thẳng tinh thần.",
+        "Áp lực deadline, số liệu và thuyết trình với lãnh đạo có thể gây stress nếu không quản lý thời gian tốt.",
+        "Cần duy trì vận động, nghỉ mắt, quản lý giấc ngủ và tránh làm việc kéo dài trong nhiều kỳ báo cáo liên tục."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Người chỉ giỏi Excel nhưng không hiểu kinh doanh sẽ khó đi xa.",
+        "Phân tích tài chính tốt không phải là làm bảng đẹp mà là đưa ra nhận định giúp ra quyết định tốt hơn.",
+        "Các vị trí thu nhập cao thường yêu cầu tiếng Anh, chứng chỉ, kỹ năng dữ liệu và khả năng trình bày trước lãnh đạo."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học công thức Excel mà không hiểu báo cáo tài chính và mô hình kinh doanh.",
+    "Tin vào số liệu đầu vào mà không kiểm tra nguồn dữ liệu, giả định và logic.",
+    "Không biết giải thích nguyên nhân biến động, chỉ mô tả số tăng hoặc giảm.",
+    "Bỏ qua dòng tiền, vốn lưu động và rủi ro tài chính khi phân tích lợi nhuận.",
+    "Không học Power BI, SQL, AI hỗ trợ phân tích hoặc kỹ năng trình bày khuyến nghị.",
+    "Dùng quá nhiều thuật ngữ tài chính nhưng không chuyển hóa thành hành động kinh doanh rõ ràng."
+  ],
+  "faq": [
+    [
+      "Phân tích tài chính có phải là kế toán không?",
+      "Không hẳn. Kế toán tập trung ghi nhận và đảm bảo số liệu đúng chuẩn. Phân tích tài chính dùng số liệu đó để đánh giá hiệu quả, dự báo, lập ngân sách, định giá và hỗ trợ quyết định."
+    ],
+    [
+      "Người mới cần học gì để vào nghề phân tích tài chính?",
+      "Nên học báo cáo tài chính, Excel nâng cao, mô hình tài chính, lập ngân sách, phân tích dòng tiền, định giá cơ bản, Power BI và tiếng Anh tài chính."
+    ],
+    [
+      "Có cần chứng chỉ CFA không?",
+      "Không bắt buộc cho mọi vị trí, nhưng CFA là lợi thế lớn nếu theo hướng đầu tư, định giá, chứng khoán, quỹ đầu tư hoặc phân tích doanh nghiệp chuyên sâu."
+    ],
+    [
+      "AI có thay thế nghề phân tích tài chính không?",
+      "AI sẽ thay thế nhiều phần việc tổng hợp báo cáo, kiểm tra công thức và tạo bản nháp phân tích. Nhưng người hiểu kinh doanh, đặt giả định đúng, phản biện số liệu và tư vấn quyết định vẫn rất cần thiết."
+    ],
+    [
+      "Mất bao lâu để lên quản lý phân tích tài chính?",
+      "Thông thường cần khoảng 6–10 năm tùy môi trường, năng lực mô hình, hiểu biết kinh doanh, kỹ năng dữ liệu, tiếng Anh và khả năng dẫn dắt nhóm."
+    ],
+    [
+      "Nên làm phân tích tài chính ở doanh nghiệp hay chứng khoán?",
+      "Doanh nghiệp phù hợp người thích ngân sách, hiệu quả kinh doanh và hỗ trợ quản trị nội bộ. Chứng khoán hoặc đầu tư phù hợp người thích thị trường vốn, định giá, ngành và khuyến nghị đầu tư."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về tài chính, kế toán, kiểm toán, ngân hàng, phân tích dữ liệu kinh doanh và môi trường doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về tài chính, ngân hàng, kế toán, kinh tế đầu tư và quản trị kinh doanh.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Tài chính",
+      "strength": "Phù hợp người muốn theo tài chính doanh nghiệp, phân tích tài chính, kế toán, kiểm toán và chứng khoán.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Ngoại thương",
+      "strength": "Mạnh về kinh tế, tài chính quốc tế, kinh doanh, ngoại ngữ và tư duy thị trường.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Ngân hàng TP.HCM",
+      "strength": "Phù hợp người muốn theo ngân hàng, tài chính, chứng khoán, phân tích tín dụng và phân tích đầu tư.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Phân tích tài chính là nghề có tiềm năng thu nhập tốt, nhu cầu ổn định trong doanh nghiệp lớn, ngân hàng, chứng khoán, quỹ đầu tư và tư vấn tài chính. Tuy nhiên, nghề này không dành cho người chỉ muốn làm báo cáo lặp lại. Để đi xa, người làm phân tích tài chính cần hiểu báo cáo tài chính, mô hình kinh doanh, dữ liệu, dự báo, định giá, thị trường và biết chuyển hóa số liệu thành khuyến nghị có giá trị cho quyết định kinh doanh hoặc đầu tư."
+}

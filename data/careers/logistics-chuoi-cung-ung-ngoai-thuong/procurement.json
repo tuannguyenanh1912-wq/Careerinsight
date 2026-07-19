@@ -1,0 +1,664 @@
+{
+  "context": {
+    "field": "Logistics – Chuỗi cung ứng – Ngoại thương",
+    "fieldUrl": "/linh-vuc/logistics-chuoi-cung-ung-ngoai-thuong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Procurement (Mua sắm)",
+  "lead": "Nghề Procurement phù hợp với người cẩn thận, có tư duy chi phí, thích đàm phán, làm việc với nhà cung cấp và muốn tham gia trực tiếp vào hiệu quả vận hành của doanh nghiệp. Đây là nghề giữ vai trò quan trọng trong việc tìm nguồn cung, mua hàng, kiểm soát chi phí, chất lượng, thời hạn giao hàng và rủi ro chuỗi cung ứng. Để đi xa, người làm Procurement cần vượt khỏi việc đặt hàng đơn thuần, phát triển năng lực phân tích tổng chi phí sở hữu, quản lý nhà cung cấp, hợp đồng, dữ liệu mua hàng, tuân thủ và chiến lược nguồn cung.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích đàm phán",
+        "ci-good"
+      ],
+      [
+        "Giỏi kiểm soát chi phí",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận với hợp đồng",
+        "ci-good"
+      ],
+      [
+        "Áp lực giao hàng và giá",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại giao tiếp",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic số liệu",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Tư duy thương mại",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Biết so sánh giá, chất lượng, thời gian giao hàng và rủi ro thay vì chỉ chọn nhà cung cấp rẻ nhất.",
+      "Cẩn thận với báo giá, hợp đồng, điều kiện thanh toán, điều kiện giao hàng và hồ sơ mua hàng.",
+      "Có khả năng đàm phán, theo dõi cam kết và giữ quan hệ chuyên nghiệp với nhà cung cấp.",
+      "Hiểu nhu cầu nội bộ, kế hoạch sản xuất, tồn kho, logistics và dòng tiền để mua đúng thời điểm."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Procurement"
+    ],
+    [
+      "Tên tiếng Việt gần nghĩa",
+      "Thu mua chiến lược / Quản trị mua hàng"
+    ],
+    [
+      "Tên quốc tế",
+      "Procurement Specialist / Purchasing Specialist"
+    ],
+    [
+      "Lĩnh vực",
+      "Logistics – chuỗi cung ứng – ngoại thương"
+    ],
+    [
+      "Nhóm tính chất",
+      "Thương mại, chi phí, nhà cung cấp, hợp đồng"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–42"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, nhà máy, kho, nhà cung cấp, dự án"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Nhà cung cấp, logistics, kho vận, sản xuất, kế toán, pháp chế, chất lượng, kỹ thuật, xuất nhập khẩu, tài chính"
+    ]
+  ],
+  "path": [
+    {
+      "key": "purchasing-staff",
+      "title": "Nhân viên thu mua",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề Procurement, thường phụ trách tìm báo giá, đặt hàng, theo dõi đơn hàng, cập nhật hồ sơ nhà cung cấp và hỗ trợ các yêu cầu mua hàng hằng ngày.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên hiểu quy trình mua hàng, yêu cầu nội bộ, cách so sánh báo giá, hồ sơ chứng từ và cách phối hợp với kho, kế toán, logistics thay vì chỉ gửi đơn đặt hàng.",
+      "tasks": [
+        "Tìm kiếm và liên hệ nhà cung cấp",
+        "Thu thập, so sánh báo giá",
+        "Tạo và theo dõi đơn đặt hàng",
+        "Cập nhật hồ sơ mua hàng và chứng từ liên quan"
+      ],
+      "skills": [
+        "Excel cơ bản",
+        "Giao tiếp nhà cung cấp",
+        "Theo dõi đơn hàng",
+        "Cẩn thận với chứng từ"
+      ],
+      "next": [
+        "Hiểu quy trình mua hàng từ yêu cầu đến thanh toán",
+        "Biết so sánh báo giá theo giá, chất lượng, thời gian giao hàng và điều kiện thanh toán",
+        "Nắm các điều kiện giao hàng, chứng từ và quy định nội bộ cơ bản",
+        "Rèn kỹ năng theo dõi tiến độ và xử lý chậm giao hàng"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Đọc hiểu báo giá, email, đơn đặt hàng và thuật ngữ mua hàng cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Excel tốt, theo dõi đơn hàng, làm việc đúng quy trình, biết hệ thống quản trị doanh nghiệp là lợi thế.",
+        "discipline": "Yêu cầu đúng hạn, minh bạch báo giá, lưu vết hồ sơ và tuân thủ quy trình phê duyệt cao hơn."
+      }
+    },
+    {
+      "key": "procurement-specialist",
+      "title": "Chuyên viên procurement",
+      "income": "15–28 triệu/tháng",
+      "desc": "Vị trí chuyên viên phụ trách nhóm hàng, nhà cung cấp hoặc phạm vi mua hàng rõ ràng; chịu trách nhiệm từ tìm nguồn cung, đàm phán, đặt hàng đến theo dõi thực hiện.",
+      "insight": "Đây là bước chuyển từ xử lý đơn hàng sang quản trị mua hàng. Người làm tốt cần hiểu tổng chi phí, chất lượng, thời gian giao hàng, rủi ro nguồn cung và nhu cầu vận hành của doanh nghiệp.",
+      "tasks": [
+        "Tìm nguồn cung và đánh giá nhà cung cấp",
+        "Đàm phán giá, điều kiện thanh toán và thời hạn giao hàng",
+        "Theo dõi đơn hàng, chất lượng và tiến độ giao hàng",
+        "Phối hợp với kho, logistics, kế toán, sản xuất và bộ phận yêu cầu"
+      ],
+      "skills": [
+        "Đàm phán",
+        "Phân tích báo giá",
+        "Quản lý nhà cung cấp",
+        "Excel và báo cáo mua hàng"
+      ],
+      "next": [
+        "Biết phân tích tổng chi phí sở hữu thay vì chỉ nhìn đơn giá",
+        "Hiểu hợp đồng mua hàng, điều khoản phạt và điều kiện thanh toán",
+        "Xây dựng danh sách nhà cung cấp thay thế cho nhóm hàng chính",
+        "Rèn kỹ năng báo cáo tiết kiệm chi phí, rủi ro và hiệu suất nhà cung cấp"
+      ],
+      "fdi": {
+        "salary": "22–40 triệu/tháng",
+        "english": "Cần đọc hiểu báo giá, hợp đồng, email và có thể trao đổi công việc với nhà cung cấp nước ngoài.",
+        "skills": "Phân tích chi phí, quản lý nhà cung cấp, hệ thống quản trị doanh nghiệp, tiếng Anh mua hàng và báo cáo dữ liệu.",
+        "discipline": "Yêu cầu tuân thủ quy trình lựa chọn nhà cung cấp, chống xung đột lợi ích và lưu trữ hồ sơ rõ ràng."
+      }
+    },
+    {
+      "key": "senior-procurement-specialist",
+      "title": "Chuyên viên cấp cao",
+      "income": "25–45 triệu/tháng",
+      "desc": "Phụ trách nhóm hàng quan trọng, ngân sách mua hàng lớn hơn hoặc các nhà cung cấp chiến lược; tham gia sâu vào đàm phán, hợp đồng, kiểm soát chi phí và quản trị rủi ro nguồn cung.",
+      "insight": "Ở cấp này, Procurement bắt đầu ảnh hưởng trực tiếp đến lợi nhuận, dòng tiền và sự ổn định vận hành. Người làm tốt cần biết xây chiến lược nguồn cung, kiểm soát rủi ro và phối hợp đa phòng ban.",
+      "tasks": [
+        "Quản lý nhóm hàng hoặc danh mục mua hàng quan trọng",
+        "Phân tích chi phí, thị trường và biến động giá",
+        "Đàm phán hợp đồng và điều kiện thương mại",
+        "Theo dõi hiệu suất, rủi ro và phương án thay thế nhà cung cấp"
+      ],
+      "skills": [
+        "Chiến lược nguồn cung",
+        "Quản lý hợp đồng mua hàng",
+        "Phân tích chi phí",
+        "Quản trị rủi ro nhà cung cấp"
+      ],
+      "next": [
+        "Có khả năng xây kế hoạch mua hàng theo quý hoặc năm",
+        "Biết thiết lập tiêu chí đánh giá nhà cung cấp",
+        "Hiểu ngân sách, tồn kho, kế hoạch sản xuất và dòng tiền",
+        "Rèn kỹ năng hướng dẫn nhân sự mới và quản lý nhóm nhỏ"
+      ],
+      "fdi": {
+        "salary": "40–70 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để đàm phán, họp, xử lý hợp đồng và làm việc với nhà cung cấp quốc tế.",
+        "skills": "Quản trị nhóm hàng, phân tích dữ liệu mua hàng, hợp đồng, quản lý rủi ro, hệ thống quản trị nhà cung cấp.",
+        "discipline": "Áp lực cao về tiết kiệm chi phí, tuân thủ, thời hạn giao hàng, chất lượng và tính minh bạch trong lựa chọn nhà cung cấp."
+      }
+    },
+    {
+      "key": "procurement-team-leader",
+      "title": "Trưởng nhóm procurement",
+      "income": "35–65 triệu/tháng",
+      "desc": "Quản lý nhóm thu mua hoặc một nhóm danh mục mua hàng; chịu trách nhiệm phân công công việc, kiểm soát tiến độ, chất lượng mua hàng, tiết kiệm chi phí và hiệu suất nhà cung cấp.",
+      "insight": "Đây là bước chuyển từ chuyên viên mạnh sang quản lý đội nhóm. Trưởng nhóm Procurement cần kiểm soát cả con người, quy trình, dữ liệu, rủi ro và mục tiêu tiết kiệm chi phí.",
+      "tasks": [
+        "Phân công và kiểm tra công việc của nhóm thu mua",
+        "Kiểm soát tiến độ mua hàng, hợp đồng và giao hàng",
+        "Báo cáo tiết kiệm chi phí, rủi ro và hiệu suất nhà cung cấp",
+        "Phối hợp với sản xuất, kho, logistics, tài chính, pháp chế và chất lượng"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Quản trị quy trình mua hàng",
+        "Báo cáo hiệu suất mua hàng",
+        "Đàm phán cấp nhóm hàng"
+      ],
+      "next": [
+        "Biết xây quy trình mua hàng chuẩn và cơ chế kiểm soát nội bộ",
+        "Có khả năng quản lý ngân sách mua hàng lớn hơn",
+        "Phát triển năng lực đàm phán với nhà cung cấp chiến lược",
+        "Rèn tư duy quản trị phòng ban và phát triển nhân sự kế thừa"
+      ],
+      "fdi": {
+        "salary": "60–100 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày báo cáo, đàm phán và phối hợp với khu vực hoặc tập đoàn mẹ.",
+        "skills": "Quản trị nhóm hàng, quản lý hiệu suất nhà cung cấp, dữ liệu mua hàng, tuân thủ, quản lý đội nhóm.",
+        "discipline": "Chịu áp lực cao về mục tiêu tiết kiệm chi phí, chất lượng, tiến độ cung ứng và tuân thủ quy trình tập đoàn."
+      }
+    },
+    {
+      "key": "procurement-manager",
+      "title": "Trưởng phòng procurement",
+      "income": "50–120+ triệu/tháng",
+      "desc": "Vị trí quản lý cấp phòng, chịu trách nhiệm chiến lược mua hàng, ngân sách, hệ thống nhà cung cấp, quy trình, rủi ro, tuân thủ và hiệu quả chi phí của doanh nghiệp.",
+      "insight": "Ở cấp trưởng phòng, năng lực mua hàng chỉ là nền tảng. Điều quan trọng hơn là tư duy chiến lược, quản trị danh mục, quản lý rủi ro, lãnh đạo đội ngũ và khả năng kết nối mua hàng với mục tiêu kinh doanh.",
+      "tasks": [
+        "Xây dựng chiến lược mua hàng và nguồn cung",
+        "Quản lý ngân sách, nhà cung cấp chiến lược và quy trình phê duyệt",
+        "Đàm phán hợp đồng lớn và điều kiện thương mại quan trọng",
+        "Báo cáo chi phí, rủi ro, tiết kiệm và hiệu quả mua hàng cho ban lãnh đạo"
+      ],
+      "skills": [
+        "Chiến lược mua hàng",
+        "Lãnh đạo phòng ban",
+        "Quản lý rủi ro chuỗi cung ứng",
+        "Đàm phán thương mại cấp cao"
+      ],
+      "next": [
+        "Mở rộng sang quản lý chuỗi cung ứng hoặc vận hành",
+        "Tham gia chiến lược chi phí, sản xuất, tồn kho và dòng tiền",
+        "Phát triển năng lực quản trị hệ thống mua hàng và chuyển đổi số",
+        "Xây dựng đội ngũ, quy trình và mạng lưới nhà cung cấp bền vững"
+      ],
+      "fdi": {
+        "salary": "90–200+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, nhà cung cấp quốc tế, kiểm toán nội bộ và ban lãnh đạo khu vực.",
+        "skills": "Chiến lược mua hàng, quản trị nhà cung cấp, quản lý rủi ro, phân tích dữ liệu, đàm phán, lãnh đạo.",
+        "discipline": "Áp lực rất cao về minh bạch, tuân thủ, tiết kiệm chi phí, ổn định nguồn cung và trách nhiệm quản trị."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nhan-vien-thu-mua",
+      "title": "Nhân viên thu mua",
+      "short": "Tìm báo giá, đặt hàng, theo dõi đơn hàng và xử lý chứng từ mua hàng hằng ngày.",
+      "subtitle": "Phù hợp người mới bắt đầu trong mua hàng, logistics hoặc chuỗi cung ứng.",
+      "role": "Hỗ trợ quy trình mua hàng từ tiếp nhận yêu cầu, tìm nhà cung cấp, so sánh báo giá, tạo đơn đặt hàng đến theo dõi giao hàng.",
+      "responsibilities": [
+        "Đảm bảo yêu cầu mua hàng được xử lý đúng quy trình.",
+        "Theo dõi đơn hàng đúng thời hạn và đủ chứng từ.",
+        "Phối hợp với kho, kế toán, logistics và bộ phận yêu cầu."
+      ],
+      "tasks": [
+        "Nhận yêu cầu mua hàng từ nội bộ.",
+        "Tìm kiếm nhà cung cấp và xin báo giá.",
+        "Lập bảng so sánh báo giá.",
+        "Theo dõi giao hàng, hóa đơn và hồ sơ thanh toán."
+      ],
+      "skills": [
+        "Excel cơ bản",
+        "Giao tiếp",
+        "Theo dõi tiến độ",
+        "Cẩn thận với chứng từ"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học logistics, kinh tế, quản trị kinh doanh, ngoại thương, tài chính, kỹ thuật hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có tư duy chi phí, giao tiếp tốt và học nhanh quy trình mua hàng."
+      ],
+      "day": [
+        "Sáng kiểm tra yêu cầu mua hàng mới và các đơn hàng đến hạn.",
+        "Trong ngày liên hệ nhà cung cấp, cập nhật báo giá, theo dõi giao hàng.",
+        "Cuối ngày cập nhật bảng theo dõi, chứng từ và việc tồn cần xử lý."
+      ],
+      "next": "Muốn lên chuyên viên procurement cần học phân tích báo giá, đàm phán, hợp đồng mua hàng, điều kiện giao hàng và quản lý nhà cung cấp."
+    },
+    {
+      "key": "chuyen-vien-procurement",
+      "title": "Chuyên viên procurement",
+      "short": "Quản lý nhóm hàng, nhà cung cấp, báo giá, đàm phán và tiến độ mua hàng.",
+      "subtitle": "Vị trí trung tâm trong bộ phận mua hàng của doanh nghiệp.",
+      "role": "Phụ trách quy trình mua hàng cho một nhóm hàng hoặc phạm vi nhất định, từ tìm nguồn cung, đánh giá nhà cung cấp đến đàm phán và theo dõi thực hiện.",
+      "responsibilities": [
+        "Đảm bảo mua đúng nhu cầu, đúng chất lượng, đúng thời điểm và chi phí hợp lý.",
+        "Duy trì danh sách nhà cung cấp đáng tin cậy.",
+        "Cảnh báo rủi ro về giá, giao hàng, chất lượng và điều kiện thanh toán."
+      ],
+      "tasks": [
+        "Tìm nguồn cung mới và đánh giá nhà cung cấp.",
+        "Đàm phán giá, điều kiện thanh toán, thời hạn giao hàng.",
+        "Theo dõi hợp đồng, đơn hàng và chất lượng thực hiện.",
+        "Báo cáo chi phí, tiến độ và hiệu suất nhà cung cấp."
+      ],
+      "skills": [
+        "Đàm phán",
+        "Phân tích chi phí",
+        "Quản lý nhà cung cấp",
+        "Báo cáo mua hàng"
+      ],
+      "degree": [
+        "Đại học logistics, chuỗi cung ứng, ngoại thương, kinh tế, quản trị kinh doanh, tài chính hoặc kỹ thuật.",
+        "Với mua hàng kỹ thuật, nền tảng kỹ thuật là lợi thế lớn."
+      ],
+      "day": [
+        "Sáng rà soát đơn hàng, tồn kho, yêu cầu mua hàng và việc cần xử lý với nhà cung cấp.",
+        "Trong ngày đàm phán, so sánh báo giá, theo dõi tiến độ giao hàng và phối hợp các bộ phận.",
+        "Cuối ngày cập nhật báo cáo, rủi ro, chi phí tiết kiệm và kế hoạch tiếp theo."
+      ],
+      "next": "Muốn phát triển cần học quản trị nhóm hàng, hợp đồng, dữ liệu mua hàng, quản lý rủi ro và tiếng Anh thương mại."
+    },
+    {
+      "key": "chuyen-vien-quan-ly-nha-cung-cap",
+      "title": "Chuyên viên quản lý nhà cung cấp",
+      "short": "Đánh giá, theo dõi, phát triển và kiểm soát hiệu suất nhà cung cấp.",
+      "subtitle": "Phù hợp người mạnh về phân tích, quan hệ đối tác, chất lượng và kiểm soát rủi ro.",
+      "role": "Quản lý dữ liệu, tiêu chí đánh giá, hiệu suất, rủi ro và kế hoạch cải thiện của nhà cung cấp.",
+      "responsibilities": [
+        "Đảm bảo nhà cung cấp đáp ứng yêu cầu về giá, chất lượng, giao hàng và tuân thủ.",
+        "Xây dựng tiêu chí đánh giá và xếp hạng nhà cung cấp.",
+        "Phát hiện sớm rủi ro nguồn cung và đề xuất phương án thay thế."
+      ],
+      "tasks": [
+        "Thiết lập hồ sơ và tiêu chí đánh giá nhà cung cấp.",
+        "Theo dõi chỉ số giao hàng, chất lượng, giá và mức độ phản hồi.",
+        "Tổ chức đánh giá định kỳ hoặc khảo sát nhà cung cấp.",
+        "Phối hợp xử lý lỗi chất lượng, chậm giao hàng hoặc vi phạm cam kết."
+      ],
+      "skills": [
+        "Đánh giá nhà cung cấp",
+        "Phân tích dữ liệu",
+        "Quản lý rủi ro",
+        "Giao tiếp và cải tiến"
+      ],
+      "degree": [
+        "Đại học logistics, chuỗi cung ứng, quản trị kinh doanh, kỹ thuật, chất lượng hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm mua hàng, chất lượng, sản xuất hoặc quản lý nhà cung cấp."
+      ],
+      "day": [
+        "Sáng kiểm tra chỉ số giao hàng, chất lượng và các vấn đề đang mở với nhà cung cấp.",
+        "Trong ngày làm việc với nhà cung cấp và bộ phận nội bộ để xử lý rủi ro, hồ sơ, đánh giá.",
+        "Cuối ngày cập nhật bảng hiệu suất, kế hoạch cải thiện và đề xuất thay thế nếu cần."
+      ],
+      "next": "Có thể phát triển thành chuyên viên cấp cao, trưởng nhóm procurement hoặc chuyển sang quản lý chất lượng nhà cung cấp."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Đàm phán",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích chi phí mua hàng",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý nhà cung cấp",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Excel và báo cáo dữ liệu",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Hợp đồng mua hàng",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        },
+        {
+          "text": "SAP",
+          "url": ""
+        },
+        {
+          "text": "Oracle",
+          "url": ""
+        },
+        {
+          "text": "Odoo",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống quản lý nhà cung cấp",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ đấu thầu",
+          "url": ""
+        },
+        {
+          "text": "CSCP",
+          "url": ""
+        },
+        {
+          "text": "CIPS",
+          "url": ""
+        },
+        {
+          "text": "CPIM",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh thương mại",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu mua hàng",
+          "url": ""
+        },
+        {
+          "text": "Quản lý hợp đồng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tìm kiếm và lọc nhà cung cấp",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ tìm kiếm, phân loại, tóm tắt thông tin và gợi ý danh sách nhà cung cấp ban đầu, nhưng vẫn cần con người kiểm tra năng lực, uy tín và rủi ro."
+    ],
+    [
+      "So sánh báo giá và tạo báo cáo",
+      "Cao",
+      "Phần mềm và AI có thể hỗ trợ chuẩn hóa bảng so sánh, phát hiện chênh lệch giá và tạo báo cáo nhanh nếu dữ liệu đầu vào rõ ràng."
+    ],
+    [
+      "Theo dõi đơn hàng và cảnh báo chậm tiến độ",
+      "Trung bình",
+      "Hệ thống có thể tự động nhắc hạn, cảnh báo chậm giao hàng và tổng hợp trạng thái, nhưng xử lý thực tế vẫn cần giao tiếp và phối hợp."
+    ],
+    [
+      "Đàm phán, quản lý quan hệ và xử lý rủi ro nhà cung cấp",
+      "Thấp – trung bình",
+      "AI có thể gợi ý phương án đàm phán, nhưng kết quả phụ thuộc vào quan hệ, bối cảnh thị trường, quyền lực thương lượng và quyết định của con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học phân tích dữ liệu mua hàng, Excel nâng cao, Power BI và hệ thống quản trị doanh nghiệp thay vì chỉ theo dõi đơn hàng thủ công.",
+      "Nâng cấp từ đặt hàng sang phân tích chi phí, quản lý nhà cung cấp, hợp đồng và rủi ro nguồn cung.",
+      "Biết sử dụng AI để so sánh báo giá, tóm tắt hợp đồng, tạo báo cáo và cảnh báo rủi ro.",
+      "Phát triển kỹ năng đàm phán, giao tiếp liên phòng ban và xây dựng quan hệ nhà cung cấp.",
+      "Hiểu logistics, tồn kho, sản xuất, tài chính và ngoại thương để ra quyết định mua hàng tốt hơn."
+    ]
+  },
+  "forecast": [
+    [
+      "Mua hàng giao dịch sẽ được tự động hóa nhiều hơn",
+      "Các thao tác lặp lại như tạo đơn đặt hàng, nhắc tiến độ, tổng hợp báo giá và báo cáo cơ bản sẽ được phần mềm và AI hỗ trợ mạnh."
+    ],
+    [
+      "Procurement chiến lược tăng giá trị",
+      "Doanh nghiệp vẫn cần người biết đàm phán, quản lý nhà cung cấp, kiểm soát rủi ro, tối ưu chi phí và đảm bảo nguồn cung ổn định."
+    ],
+    [
+      "Rủi ro chuỗi cung ứng làm nghề này quan trọng hơn",
+      "Biến động giá, đứt gãy vận chuyển, yêu cầu tuân thủ và thay đổi chính sách khiến doanh nghiệp cần Procurement có tư duy dự phòng và dữ liệu tốt."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Supply Chain - Quản lý chuỗi cung ứng",
+      "url": "/nghe-nghiep/supply-chain-quan-ly-chuoi-cung-ung",
+      "desc": "Phù hợp người muốn mở rộng từ mua hàng sang kế hoạch cung ứng, tồn kho, logistics và vận hành toàn chuỗi."
+    },
+    {
+      "title": "Xuất nhập khẩu",
+      "url": "/nghe-nghiep/xuat-nhap-khau",
+      "desc": "Gần với Procurement ở phần nhà cung cấp quốc tế, chứng từ, điều kiện giao hàng, vận chuyển và thông quan."
+    },
+    {
+      "title": "QS – Quản lý khối lượng & chi phí xây dựng",
+      "url": "/nghe-nghiep/qs-quan-ly-khoi-luong-chi-phi-xay-dung",
+      "desc": "Phù hợp người mua hàng trong xây dựng muốn chuyển sang khối lượng, chi phí, hợp đồng và kiểm soát ngân sách dự án."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Sau sắp xếp hành chính từ 1/7/2025, TP.HCM mới là trung tâm lớn về thương mại, sản xuất, cảng biển, logistics, khu công nghiệp và doanh nghiệp FDI, nhu cầu Procurement rất cao."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều trụ sở doanh nghiệp, tập đoàn, bán lẻ, sản xuất, xây dựng, công nghệ và văn phòng mua hàng khu vực phía Bắc."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Mạnh về cảng biển, logistics, sản xuất, công nghiệp phụ trợ và chuỗi cung ứng xuất nhập khẩu."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Tập trung nhiều doanh nghiệp điện tử, công nghiệp, nhà cung cấp phụ trợ và chuỗi cung ứng FDI."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Có nhiều khu công nghiệp, logistics, sản xuất, hạ tầng và nhu cầu mua hàng vật tư, thiết bị, dịch vụ vận hành."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh khi hàng chậm, giá biến động, nhà cung cấp thay đổi điều kiện hoặc bộ phận nội bộ cần gấp.",
+        "Sai sót trong đơn hàng, hợp đồng, điều kiện thanh toán hoặc lựa chọn nhà cung cấp có thể gây thiệt hại lớn.",
+        "Công việc thường phải cân bằng giữa chi phí, chất lượng, tiến độ, tuân thủ và quan hệ nhà cung cấp."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Môi trường văn phòng thường ổn định hơn công trường hoặc vận hành kho, nhưng giai đoạn thiếu hàng hoặc chạy dự án có thể phải xử lý ngoài giờ.",
+        "Mua hàng quốc tế có thể phải trao đổi lệch múi giờ với nhà cung cấp nước ngoài.",
+        "Khi lên quản lý, thời gian chủ động hơn nhưng áp lực quyết định và trách nhiệm ngân sách cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Áp lực đàm phán, deadline giao hàng và xử lý sự cố có thể gây căng thẳng tinh thần.",
+        "Ngồi máy tính nhiều dễ gây mỏi mắt, đau cổ, đau lưng.",
+        "Cần quản lý thời gian, lưu vết công việc và giữ ranh giới rõ để tránh bị cuốn vào xử lý việc gấp liên tục."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Procurement giỏi không phải là người ép giá mạnh nhất, mà là người mua được đúng giá trị, đúng rủi ro và đúng nhu cầu.",
+        "Quan hệ với nhà cung cấp rất quan trọng nhưng phải đi kèm minh bạch, tuân thủ và tránh xung đột lợi ích.",
+        "Người chỉ biết đặt hàng sẽ dễ bị tự động hóa; người hiểu chi phí, hợp đồng, dữ liệu và chiến lược nguồn cung sẽ đi xa hơn."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ chọn nhà cung cấp rẻ nhất mà không đánh giá chất lượng, tiến độ và rủi ro.",
+    "Không lưu vết báo giá, phê duyệt, trao đổi và điều kiện mua hàng.",
+    "Không hiểu nhu cầu thực tế của bộ phận sử dụng nên mua sai thông số hoặc sai thời điểm.",
+    "Thiếu kỹ năng đàm phán và quản lý quan hệ nhà cung cấp.",
+    "Không học dữ liệu, hệ thống quản trị doanh nghiệp, hợp đồng và quản lý rủi ro nguồn cung."
+  ],
+  "faq": [
+    [
+      "Procurement khác thu mua thông thường như thế nào?",
+      "Thu mua thông thường thường tập trung xử lý yêu cầu mua và đặt hàng. Procurement rộng hơn, bao gồm tìm nguồn cung, đàm phán, quản lý nhà cung cấp, hợp đồng, chi phí, rủi ro và chiến lược mua hàng."
+    ],
+    [
+      "Nghề Procurement có dễ xin việc không?",
+      "Có. Nhu cầu ổn định trong sản xuất, bán lẻ, xây dựng, logistics, thương mại, công nghệ, nhà máy FDI và doanh nghiệp có chuỗi cung ứng phức tạp. Vị trí tốt thường yêu cầu tiếng Anh, Excel, đàm phán và hiểu quy trình mua hàng."
+    ],
+    [
+      "Người trái ngành có làm Procurement được không?",
+      "Có thể. Người trái ngành nên bắt đầu từ nhân viên thu mua, học quy trình mua hàng, Excel, báo giá, hợp đồng, điều kiện giao hàng, quản lý nhà cung cấp và kỹ năng giao tiếp."
+    ],
+    [
+      "Mất bao lâu để lên trưởng phòng procurement?",
+      "Thông thường cần khoảng 7–12 năm, tùy quy mô doanh nghiệp, nhóm hàng phụ trách, năng lực đàm phán, quản lý nhà cung cấp, tiếng Anh, dữ liệu và khả năng lãnh đạo đội nhóm."
+    ],
+    [
+      "AI có thay thế nghề Procurement không?",
+      "AI sẽ thay thế hoặc hỗ trợ nhiều phần việc lặp lại như tổng hợp báo giá, theo dõi đơn hàng, tạo báo cáo và phân tích dữ liệu cơ bản. Nhưng đàm phán, quản lý quan hệ, xử lý rủi ro, lựa chọn chiến lược nguồn cung và quyết định thương mại vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Ngoại thương",
+      "strength": "Mạnh về ngoại thương, kinh doanh quốc tế, logistics, chuỗi cung ứng và thương mại quốc tế.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp với logistics, chuỗi cung ứng, quản trị kinh doanh, tài chính và phân tích dữ liệu kinh doanh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Giao thông Vận tải",
+      "strength": "Có nền tảng tốt về logistics, vận tải, khai thác vận tải và chuỗi cung ứng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Mạnh về quản trị kinh doanh, thương mại, logistics, chuỗi cung ứng và kinh tế doanh nghiệp.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Procurement là nghề có nhu cầu ổn định, cơ hội thu nhập tốt và vai trò ngày càng quan trọng trong bối cảnh doanh nghiệp phải tối ưu chi phí, đảm bảo nguồn cung và kiểm soát rủi ro chuỗi cung ứng. Người mới có thể bắt đầu từ thu mua, nhưng để đi xa cần phát triển thành người quản trị mua hàng chiến lược: hiểu chi phí, hợp đồng, nhà cung cấp, dữ liệu, logistics, tài chính và nhu cầu vận hành của doanh nghiệp."
+}

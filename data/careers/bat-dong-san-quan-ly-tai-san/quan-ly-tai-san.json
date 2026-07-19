@@ -1,0 +1,626 @@
+{
+  "context": {
+    "field": "Bất động sản – Quản lý tài sản",
+    "fieldUrl": "/linh-vuc/bat-dong-san-quan-ly-tai-san",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Quản lý tài sản",
+  "lead": "Quản lý tài sản là nghề phù hợp với người có tư duy tài chính, thích phân tích hiệu quả tài sản, dòng tiền, rủi ro và giá trị dài hạn. Trong lĩnh vực bất động sản, nghề này không chỉ theo dõi tài sản đang sở hữu mà còn tối ưu hiệu suất khai thác, quản lý danh mục, đánh giá cơ hội đầu tư và hỗ trợ ra quyết định mua, bán, giữ hoặc tái cấu trúc tài sản. Để đi xa, người làm quản lý tài sản cần kết hợp kiến thức tài chính, bất động sản, pháp lý, vận hành, dữ liệu và khả năng làm việc với nhiều bên liên quan.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích tài sản và dòng tiền",
+        "ci-good"
+      ],
+      [
+        "Tư duy phân tích tốt",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận với số liệu",
+        "ci-good"
+      ],
+      [
+        "Áp lực hiệu quả đầu tư",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ghét tài chính",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic số liệu",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Tư duy đầu tư",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu mối quan hệ giữa giá trị tài sản, dòng tiền, chi phí vận hành và rủi ro thị trường.",
+      "Biết phân tích hiệu quả khai thác tài sản thay vì chỉ theo dõi hồ sơ hoặc báo cáo.",
+      "Cẩn thận với dữ liệu tài chính, pháp lý, hợp đồng thuê, chi phí và tỷ suất sinh lời.",
+      "Có khả năng phối hợp với tài chính, pháp lý, vận hành, môi giới, định giá và ban lãnh đạo."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Quản lý tài sản"
+    ],
+    [
+      "Tên quốc tế",
+      "Asset Management"
+    ],
+    [
+      "Lĩnh vực",
+      "Bất động sản – quản lý tài sản"
+    ],
+    [
+      "Nhóm tính chất",
+      "Tài chính, đầu tư, tài sản, danh mục"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "26–45"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, dự án bất động sản, quỹ đầu tư, công ty quản lý tài sản"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Chủ đầu tư, bộ phận tài chính, pháp lý, vận hành bất động sản, môi giới, định giá, ngân hàng, nhà đầu tư, đơn vị quản lý tòa nhà"
+    ]
+  ],
+  "path": [
+    {
+      "key": "asset-management-specialist",
+      "title": "Chuyên viên quản lý tài sản",
+      "income": "12–22 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề quản lý tài sản, thường phụ trách theo dõi hồ sơ tài sản, dữ liệu vận hành, hợp đồng, doanh thu, chi phí và báo cáo hiệu quả cơ bản.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần hiểu tài sản tạo ra giá trị như thế nào, dòng tiền đến từ đâu, chi phí nào ảnh hưởng lớn và hồ sơ pháp lý nào cần kiểm soát.",
+      "tasks": [
+        "Theo dõi danh sách và hồ sơ tài sản",
+        "Cập nhật doanh thu, chi phí và tình trạng khai thác tài sản",
+        "Hỗ trợ lập báo cáo hiệu quả tài sản",
+        "Phối hợp với vận hành, kế toán, pháp lý và bộ phận kinh doanh"
+      ],
+      "skills": [
+        "Excel",
+        "Phân tích số liệu cơ bản",
+        "Hiểu hợp đồng thuê",
+        "Quản lý hồ sơ tài sản"
+      ],
+      "next": [
+        "Nắm được các chỉ số hiệu quả tài sản cơ bản",
+        "Hiểu dòng tiền thuê, chi phí vận hành và tỷ lệ lấp đầy",
+        "Biết đọc hợp đồng, hồ sơ pháp lý và báo cáo tài chính đơn giản",
+        "Rèn kỹ năng tổng hợp dữ liệu và trình bày báo cáo"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng",
+        "english": "Đọc hiểu hợp đồng, báo cáo tài sản và thuật ngữ tài chính – bất động sản bằng tiếng Anh là lợi thế.",
+        "skills": "Excel tốt, phân tích dòng tiền, báo cáo tài sản, hiểu vận hành bất động sản và quy trình kiểm soát nội bộ.",
+        "discipline": "Yêu cầu cao về tính chính xác của dữ liệu, báo cáo đúng hạn và tuân thủ quy trình phê duyệt."
+      }
+    },
+    {
+      "key": "senior-asset-management-specialist",
+      "title": "Chuyên viên cấp cao",
+      "income": "22–40 triệu/tháng",
+      "desc": "Phụ trách phân tích hiệu quả tài sản sâu hơn, đánh giá dòng tiền, chi phí, rủi ro, giá trị tài sản và đề xuất phương án tối ưu khai thác.",
+      "insight": "Đây là bước chuyển từ theo dõi tài sản sang phân tích và đề xuất quyết định. Người làm tốt cần biết đánh giá tài sản theo hiệu quả tài chính, pháp lý, vận hành và thị trường.",
+      "tasks": [
+        "Phân tích doanh thu, chi phí và lợi nhuận từ tài sản",
+        "Theo dõi tỷ lệ lấp đầy, giá thuê, công suất khai thác và rủi ro hợp đồng",
+        "Đề xuất phương án tăng hiệu quả tài sản",
+        "Hỗ trợ đánh giá mua, bán, giữ hoặc cải tạo tài sản"
+      ],
+      "skills": [
+        "Phân tích tài chính",
+        "Định giá tài sản cơ bản",
+        "Lập mô hình dòng tiền",
+        "Báo cáo quản trị"
+      ],
+      "next": [
+        "Biết lập mô hình tài chính cho tài sản",
+        "Hiểu định giá bất động sản và tỷ suất sinh lời",
+        "Có khả năng phân tích rủi ro thị trường, pháp lý và vận hành",
+        "Rèn kỹ năng đề xuất phương án cho quản lý hoặc nhà đầu tư"
+      ],
+      "fdi": {
+        "salary": "35–60 triệu/tháng",
+        "english": "Cần đọc hiểu báo cáo đầu tư, hợp đồng thuê, tài liệu tài chính và trao đổi công việc bằng tiếng Anh ở mức khá.",
+        "skills": "Mô hình tài chính, phân tích danh mục, báo cáo hiệu quả tài sản, kiểm soát rủi ro và phối hợp đa bộ phận.",
+        "discipline": "Yêu cầu lập luận rõ ràng, dữ liệu có nguồn, giả định minh bạch và báo cáo chuẩn hóa."
+      }
+    },
+    {
+      "key": "asset-portfolio-manager",
+      "title": "Quản lý danh mục tài sản",
+      "income": "40–80 triệu/tháng",
+      "desc": "Quản lý nhiều tài sản trong cùng danh mục, theo dõi hiệu quả tổng thể, phân bổ nguồn lực, đánh giá rủi ro và đề xuất chiến lược tối ưu danh mục.",
+      "insight": "Ở cấp này, trọng tâm không còn là từng tài sản riêng lẻ mà là hiệu quả của cả danh mục. Người làm tốt cần cân bằng dòng tiền, tăng trưởng giá trị, rủi ro và mục tiêu đầu tư.",
+      "tasks": [
+        "Quản lý hiệu quả danh mục tài sản",
+        "Theo dõi dòng tiền, tỷ suất sinh lời và rủi ro của từng tài sản",
+        "Đề xuất mua, bán, tái cấu trúc hoặc cải tạo tài sản",
+        "Làm việc với vận hành, tài chính, pháp lý, ngân hàng và nhà đầu tư"
+      ],
+      "skills": [
+        "Quản lý danh mục",
+        "Phân tích đầu tư",
+        "Quản trị rủi ro",
+        "Chiến lược tài sản"
+      ],
+      "next": [
+        "Nắm vững chiến lược quản lý danh mục tài sản",
+        "Biết đánh giá rủi ro theo thị trường, pháp lý, dòng tiền và vận hành",
+        "Có khả năng làm việc với nhà đầu tư, ngân hàng và ban lãnh đạo",
+        "Rèn kỹ năng quản lý nhóm và ra quyết định cấp danh mục"
+      ],
+      "fdi": {
+        "salary": "60–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, viết báo cáo và trình bày với nhà đầu tư hoặc lãnh đạo nước ngoài.",
+        "skills": "Quản lý danh mục tài sản, phân tích đầu tư, mô hình tài chính, quản trị rủi ro, báo cáo nhà đầu tư.",
+        "discipline": "Áp lực cao về hiệu quả danh mục, minh bạch số liệu, tiến độ báo cáo và chất lượng khuyến nghị."
+      }
+    },
+    {
+      "key": "head-of-asset-management",
+      "title": "Trưởng bộ phận quản lý tài sản",
+      "income": "70–140 triệu/tháng",
+      "desc": "Quản lý đội ngũ phụ trách tài sản, xây dựng quy trình, kiểm soát hiệu quả danh mục và tham gia quyết định chiến lược về tài sản của doanh nghiệp.",
+      "insight": "Trưởng bộ phận quản lý tài sản cần kết hợp năng lực tài chính, bất động sản, quản trị đội nhóm và tư duy chiến lược. Đây là vị trí ảnh hưởng trực tiếp đến hiệu quả tài sản và dòng tiền dài hạn.",
+      "tasks": [
+        "Quản lý bộ phận quản lý tài sản",
+        "Xây dựng quy trình theo dõi, đánh giá và báo cáo tài sản",
+        "Kiểm soát hiệu quả tài chính và rủi ro của danh mục",
+        "Tham gia quyết định mua, bán, giữ, cải tạo hoặc tái cấu trúc tài sản"
+      ],
+      "skills": [
+        "Lãnh đạo đội nhóm",
+        "Chiến lược danh mục tài sản",
+        "Quản trị tài chính",
+        "Làm việc với nhà đầu tư và ban lãnh đạo"
+      ],
+      "next": [
+        "Có năng lực quản trị tài sản ở cấp doanh nghiệp",
+        "Hiểu chiến lược vốn, dòng tiền và mục tiêu đầu tư dài hạn",
+        "Biết xây dựng hệ thống báo cáo và kiểm soát rủi ro",
+        "Phát triển năng lực điều hành cấp cao"
+      ],
+      "fdi": {
+        "salary": "100–180 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với quỹ đầu tư, tập đoàn, nhà đầu tư nước ngoài và đơn vị tư vấn quốc tế.",
+        "skills": "Chiến lược tài sản, quản trị danh mục, báo cáo nhà đầu tư, quản lý rủi ro, lãnh đạo phòng ban.",
+        "discipline": "Chuẩn mực làm việc cao, yêu cầu minh bạch, kiểm soát dữ liệu, trách nhiệm tài chính và khả năng ra quyết định."
+      }
+    },
+    {
+      "key": "asset-management-director",
+      "title": "Giám đốc quản lý tài sản",
+      "income": "120–300+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình quản lý tài sản, chịu trách nhiệm chiến lược tài sản, hiệu quả danh mục, dòng tiền, tăng trưởng giá trị, rủi ro và quan hệ với nhà đầu tư hoặc ban lãnh đạo.",
+      "insight": "Ở cấp giám đốc, quản lý tài sản không còn là theo dõi vận hành mà là quản trị giá trị. Thành công phụ thuộc vào tư duy đầu tư, tài chính, thị trường, chiến lược vốn và khả năng ra quyết định lớn.",
+      "tasks": [
+        "Xây dựng chiến lược quản lý tài sản toàn doanh nghiệp",
+        "Quản lý hiệu quả danh mục tài sản lớn",
+        "Ra quyết định về mua, bán, giữ, tái cấu trúc hoặc tối ưu tài sản",
+        "Làm việc với nhà đầu tư, ngân hàng, quỹ, ban lãnh đạo và đối tác chiến lược"
+      ],
+      "skills": [
+        "Chiến lược đầu tư tài sản",
+        "Quản trị vốn và dòng tiền",
+        "Lãnh đạo cấp cao",
+        "Đàm phán và ra quyết định"
+      ],
+      "next": [
+        "Giám đốc đầu tư",
+        "Giám đốc tài chính",
+        "Lãnh đạo quỹ hoặc công ty quản lý tài sản",
+        "Tham gia phát triển dự án bất động sản hoặc đầu tư dài hạn"
+      ],
+      "fdi": {
+        "salary": "180–400+ triệu/tháng tùy quy mô danh mục",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành, đặc biệt khi làm việc với nhà đầu tư, quỹ, ngân hàng và đối tác quốc tế.",
+        "skills": "Chiến lược danh mục, đầu tư bất động sản, quản trị vốn, quản trị rủi ro, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, hiệu quả tài chính, trách nhiệm ra quyết định và kiểm soát rủi ro lớn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-quan-ly-tai-san",
+      "title": "Chuyên viên quản lý tài sản",
+      "short": "Theo dõi hồ sơ, tình trạng, dòng tiền, chi phí và hiệu quả khai thác của từng tài sản.",
+      "subtitle": "Vị trí nền tảng cho người mới vào mảng quản lý tài sản.",
+      "role": "Theo dõi và cập nhật dữ liệu tài sản, hỗ trợ báo cáo hiệu quả, kiểm soát hồ sơ và phối hợp với các bộ phận liên quan.",
+      "responsibilities": [
+        "Đảm bảo dữ liệu tài sản được cập nhật chính xác.",
+        "Theo dõi doanh thu, chi phí, hợp đồng và tình trạng khai thác.",
+        "Hỗ trợ quản lý ra quyết định về vận hành, cải tạo hoặc tối ưu tài sản."
+      ],
+      "tasks": [
+        "Cập nhật danh mục tài sản và hồ sơ liên quan.",
+        "Theo dõi hợp đồng thuê, doanh thu, chi phí và công nợ.",
+        "Tổng hợp báo cáo hiệu quả tài sản định kỳ.",
+        "Phối hợp với vận hành, kế toán, pháp lý và kinh doanh."
+      ],
+      "skills": [
+        "Excel",
+        "Quản lý dữ liệu",
+        "Hiểu hợp đồng cơ bản",
+        "Tổng hợp báo cáo"
+      ],
+      "degree": [
+        "Đại học tài chính, ngân hàng, bất động sản, quản trị kinh doanh, kinh tế, kế toán hoặc ngành liên quan.",
+        "Có thể bắt đầu từ vận hành bất động sản, tài chính doanh nghiệp hoặc phân tích đầu tư nếu có nền tảng số liệu tốt."
+      ],
+      "day": [
+        "Sáng kiểm tra dữ liệu doanh thu, chi phí, hợp đồng và trạng thái tài sản.",
+        "Trong ngày phối hợp với vận hành, kế toán, pháp lý hoặc kinh doanh để xử lý thông tin phát sinh.",
+        "Cuối ngày cập nhật báo cáo, bảng theo dõi và các việc cần xử lý tiếp."
+      ],
+      "next": "Muốn lên chuyên viên cấp cao cần học thêm phân tích tài chính, định giá tài sản, dòng tiền, pháp lý bất động sản và báo cáo quản trị."
+    },
+    {
+      "key": "chuyen-vien-quan-ly-danh-muc-tai-san",
+      "title": "Chuyên viên quản lý danh mục tài sản",
+      "short": "Theo dõi và phân tích hiệu quả nhiều tài sản trong một danh mục đầu tư hoặc danh mục sở hữu.",
+      "subtitle": "Phù hợp người có tư duy tài chính, phân tích và quản lý rủi ro.",
+      "role": "Phân tích danh mục tài sản, theo dõi hiệu quả từng tài sản và hỗ trợ đề xuất chiến lược tối ưu danh mục.",
+      "responsibilities": [
+        "Đảm bảo danh mục tài sản được theo dõi theo mục tiêu tài chính rõ ràng.",
+        "Phân tích tỷ suất sinh lời, dòng tiền, rủi ro và tiềm năng tăng giá.",
+        "Hỗ trợ đề xuất mua, bán, giữ, cải tạo hoặc tái cấu trúc tài sản."
+      ],
+      "tasks": [
+        "Tổng hợp dữ liệu nhiều tài sản trong danh mục.",
+        "Phân tích doanh thu, chi phí, tỷ lệ lấp đầy và hiệu quả khai thác.",
+        "So sánh hiệu quả giữa các tài sản.",
+        "Chuẩn bị báo cáo danh mục cho quản lý, nhà đầu tư hoặc ban lãnh đạo."
+      ],
+      "skills": [
+        "Phân tích danh mục",
+        "Mô hình dòng tiền",
+        "Đánh giá rủi ro",
+        "Báo cáo đầu tư"
+      ],
+      "degree": [
+        "Đại học tài chính, đầu tư, bất động sản, kinh tế, quản trị kinh doanh hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm phân tích tài chính, đầu tư, định giá hoặc vận hành bất động sản."
+      ],
+      "day": [
+        "Sáng rà soát chỉ số hiệu quả danh mục và các tài sản có biến động.",
+        "Trong ngày phân tích dòng tiền, chi phí, giá thuê, rủi ro và cơ hội tối ưu.",
+        "Cuối ngày cập nhật báo cáo danh mục, khuyến nghị và việc cần trình quản lý."
+      ],
+      "next": "Có thể phát triển lên quản lý danh mục tài sản, trưởng bộ phận quản lý tài sản hoặc chuyển sang đầu tư tài chính, tài chính doanh nghiệp."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Phân tích tài chính",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý dòng tiền tài sản",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Excel",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Định giá tài sản",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Pháp lý bất động sản",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý tài sản",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý bất động sản",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống quản trị doanh nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm kế toán",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ phân tích tài chính",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ định giá bất động sản",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý bất động sản",
+          "url": ""
+        },
+        {
+          "text": "CFA",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh tài chính – bất động sản",
+          "url": ""
+        },
+        {
+          "text": "Mô hình tài chính",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu đầu tư",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tổng hợp dữ liệu tài sản",
+      "Cao",
+      "AI và phần mềm có thể tự động hóa việc gom dữ liệu, chuẩn hóa bảng theo dõi, phát hiện thiếu thông tin và tạo báo cáo mẫu."
+    ],
+    [
+      "Phân tích báo cáo định kỳ",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ so sánh doanh thu, chi phí, tỷ lệ lấp đầy, dòng tiền và phát hiện biến động bất thường."
+    ],
+    [
+      "Mô hình tài chính cơ bản",
+      "Trung bình",
+      "AI hỗ trợ tạo mô hình, kiểm tra công thức và phân tích kịch bản, nhưng vẫn cần con người kiểm tra giả định và bối cảnh thị trường."
+    ],
+    [
+      "Ra quyết định mua, bán, giữ hoặc tái cấu trúc tài sản",
+      "Thấp",
+      "Quyết định đầu tư liên quan đến pháp lý, thị trường, vốn, rủi ro và chiến lược dài hạn nên vẫn cần con người chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học phân tích dữ liệu, Power BI và mô hình tài chính thay vì chỉ làm báo cáo thủ công.",
+      "Hiểu bản chất dòng tiền, giá trị tài sản, chi phí vận hành và rủi ro pháp lý.",
+      "Biết đặt giả định tài chính, kiểm tra kịch bản và giải thích kết quả cho lãnh đạo.",
+      "Nâng cấp từ theo dõi tài sản sang đề xuất chiến lược tối ưu tài sản.",
+      "Phát triển kỹ năng giao tiếp với nhà đầu tư, ngân hàng, pháp lý, vận hành và ban lãnh đạo."
+    ]
+  },
+  "forecast": [
+    [
+      "Báo cáo thủ công sẽ giảm mạnh",
+      "Các công việc nhập liệu, tổng hợp bảng theo dõi và báo cáo mẫu sẽ ngày càng được tự động hóa bằng phần mềm và AI."
+    ],
+    [
+      "Quản lý tài sản dựa trên dữ liệu sẽ phát triển",
+      "Doanh nghiệp sẽ cần người biết phân tích dòng tiền, hiệu quả khai thác, rủi ro và giá trị tài sản bằng dữ liệu rõ ràng."
+    ],
+    [
+      "Tư duy đầu tư quyết định thu nhập",
+      "Người hiểu tài chính, định giá, thị trường, pháp lý và chiến lược danh mục sẽ có cơ hội phát triển lên vai trò quản lý cao."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Đầu tư tài chính",
+      "url": "/nghe-nghiep/dau-tu-tai-chinh",
+      "desc": "Phù hợp người mạnh về phân tích tài sản, dòng tiền, rủi ro và tỷ suất sinh lời."
+    },
+    {
+      "title": "Tài chính doanh nghiệp",
+      "url": "/nghe-nghiep/tai-chinh-doanh-nghiep",
+      "desc": "Gần với quản lý tài sản ở mảng phân tích tài chính, dòng tiền, ngân sách và hiệu quả sử dụng vốn."
+    },
+    {
+      "title": "Quản lý & vận hành bất động sản",
+      "url": "/nghe-nghiep/quan-ly-van-hanh-bat-dong-san",
+      "desc": "Phù hợp người muốn đi sâu vào vận hành tòa nhà, trung tâm thương mại, khu dân cư hoặc tài sản khai thác."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Tập trung nhiều chủ đầu tư, công ty bất động sản, quỹ đầu tư, tòa nhà văn phòng, trung tâm thương mại và tài sản cho thuê."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều tập đoàn bất động sản, ngân hàng, quỹ, công ty quản lý tài sản và danh mục tài sản lớn."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có nhu cầu từ bất động sản du lịch, khách sạn, căn hộ dịch vụ, tòa nhà và tài sản khai thác thương mại."
+    ],
+    [
+      "Bình Dương mới",
+      "Cao",
+      "Nhu cầu tăng từ khu công nghiệp, nhà xưởng, logistics, tài sản cho thuê và bất động sản công nghiệp."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Phát triển mạnh về hạ tầng, khu công nghiệp, logistics, đô thị mới và tài sản bất động sản dài hạn."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ hiệu quả tài sản, dòng tiền, tỷ lệ lấp đầy, chi phí vận hành và kỳ vọng của nhà đầu tư hoặc ban lãnh đạo.",
+        "Sai sót trong dữ liệu tài sản, hợp đồng, pháp lý hoặc mô hình tài chính có thể ảnh hưởng lớn đến quyết định đầu tư.",
+        "Giai đoạn mua bán tài sản, tái cấu trúc danh mục hoặc báo cáo nhà đầu tư thường có áp lực cao."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Công việc thường ổn định hơn môi trường bán hàng bất động sản hoặc công trường xây dựng.",
+        "Tuy nhiên, các giai đoạn thẩm định tài sản, gọi vốn, báo cáo quý hoặc giao dịch lớn có thể phải làm thêm giờ.",
+        "Khi lên cấp quản lý, áp lực trách nhiệm tăng nhưng mức chủ động và thu nhập cũng cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính nhiều, làm mô hình tài chính và báo cáo dài dễ gây mỏi mắt, đau cổ, đau lưng.",
+        "Áp lực từ số liệu, quyết định đầu tư và kỳ vọng lợi nhuận có thể gây căng thẳng tinh thần.",
+        "Cần duy trì thói quen kiểm tra dữ liệu có hệ thống, nghỉ ngơi hợp lý và quản lý deadline."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Quản lý tài sản không chỉ là quản lý hồ sơ mà là quản lý giá trị và hiệu quả sinh lời.",
+        "Người chỉ làm báo cáo mà không hiểu dòng tiền, pháp lý, thị trường và vận hành sẽ khó lên cấp cao.",
+        "Muốn đi xa cần có tư duy đầu tư, khả năng bảo vệ giả định tài chính và giao tiếp tốt với các bên liên quan."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ theo dõi dữ liệu tài sản mà không hiểu tài sản tạo dòng tiền như thế nào.",
+    "Không kiểm tra kỹ hợp đồng thuê, pháp lý, chi phí vận hành và rủi ro tài sản.",
+    "Quá phụ thuộc vào file báo cáo mà không hiểu giả định tài chính phía sau.",
+    "Không cập nhật thị trường bất động sản, lãi suất, giá thuê và xu hướng nhu cầu.",
+    "Thiếu kỹ năng trình bày khuyến nghị cho quản lý, nhà đầu tư hoặc ban lãnh đạo."
+  ],
+  "faq": [
+    [
+      "Quản lý tài sản khác quản lý vận hành bất động sản như thế nào?",
+      "Quản lý vận hành bất động sản tập trung vào hoạt động hằng ngày của tòa nhà hoặc dự án. Quản lý tài sản tập trung vào hiệu quả tài chính, dòng tiền, giá trị tài sản, rủi ro và chiến lược mua, bán, giữ hoặc tối ưu tài sản."
+    ],
+    [
+      "Nghề quản lý tài sản có cần giỏi tài chính không?",
+      "Có. Người làm nghề này cần hiểu dòng tiền, chi phí, tỷ suất sinh lời, mô hình tài chính và hiệu quả đầu tư. Không nhất thiết phải là chuyên gia tài chính ngay từ đầu, nhưng muốn đi xa thì tài chính là năng lực cốt lõi."
+    ],
+    [
+      "Người mới nên học gì để vào nghề quản lý tài sản?",
+      "Nên học Excel, phân tích tài chính, mô hình dòng tiền, kiến thức bất động sản, hợp đồng thuê, pháp lý cơ bản và cách đọc báo cáo vận hành tài sản."
+    ],
+    [
+      "Mất bao lâu để lên quản lý danh mục tài sản?",
+      "Thông thường cần khoảng 5–8 năm nếu có kinh nghiệm phân tích tài sản, quản lý dữ liệu, hiểu dòng tiền, định giá, pháp lý và có khả năng làm việc với nhiều bên liên quan."
+    ],
+    [
+      "AI có thay thế nghề quản lý tài sản không?",
+      "AI sẽ thay thế nhiều phần việc tổng hợp dữ liệu và báo cáo định kỳ. Tuy nhiên, phân tích chiến lược, đánh giá rủi ro, quyết định đầu tư và làm việc với nhà đầu tư vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về tài chính, đầu tư, bất động sản, quản trị kinh doanh và phân tích kinh tế.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về tài chính, bất động sản, quản trị kinh doanh và kinh tế đầu tư.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Tài chính – Marketing",
+      "strength": "Phù hợp người muốn theo tài chính, đầu tư, marketing bất động sản và quản trị tài sản.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Xây dựng Hà Nội",
+      "strength": "Có lợi thế với người muốn kết hợp bất động sản, quản lý dự án, xây dựng và quản lý tài sản.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Quản lý tài sản là nghề có tiềm năng phát triển tốt trong lĩnh vực bất động sản, tài chính và đầu tư. Nghề này phù hợp với người giỏi số liệu, có tư duy tài chính, hiểu tài sản và muốn tham gia vào các quyết định tạo giá trị dài hạn. Để đi xa, người làm quản lý tài sản cần vượt khỏi việc theo dõi hồ sơ, nâng cấp lên phân tích dòng tiền, định giá, pháp lý, vận hành, quản lý danh mục và chiến lược đầu tư."
+}

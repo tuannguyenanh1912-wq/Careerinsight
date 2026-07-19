@@ -1,0 +1,664 @@
+{
+  "context": {
+    "field": "Logistics – Chuỗi cung ứng – Ngoại thương",
+    "fieldUrl": "/linh-vuc/logistics-chuoi-cung-ung-ngoai-thuong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Logistics",
+  "lead": "Nghề logistics phù hợp với người thích điều phối, xử lý tình huống, làm việc với hàng hóa, vận tải, kho bãi, giao nhận và chứng từ. Đây là nghề có nhu cầu ổn định nhờ thương mại điện tử, sản xuất, xuất nhập khẩu, cảng biển, khu công nghiệp và chuỗi cung ứng. Tuy nhiên, để đi xa người làm logistics cần vượt khỏi việc theo đơn, gọi xe hoặc xử lý chứng từ đơn lẻ, phát triển năng lực điều phối vận hành, tối ưu chi phí, quản lý nhà vận chuyển, quản lý kho – vận tải, công nghệ logistics, dữ liệu vận hành và quản trị chuỗi cung ứng.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích điều phối",
+        "ci-good"
+      ],
+      [
+        "Xử lý tình huống nhanh",
+        "ci-good"
+      ],
+      [
+        "Chịu áp lực thời gian",
+        "ci-good"
+      ],
+      [
+        "Thường xuyên bị gián đoạn công việc",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ghét thay đổi kế hoạch",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic vận hành",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Sáng tạo",
+        "Trung bình"
+      ]
+    ],
+    "success_traits": [
+      "Bình tĩnh khi đơn hàng trễ, xe gặp sự cố, khách đổi lịch hoặc kho quá tải.",
+      "Biết theo dõi chi tiết đơn hàng, chứng từ, tuyến vận chuyển, thời gian giao nhận và chi phí.",
+      "Giao tiếp rõ ràng với khách hàng, kho, tài xế, hãng vận tải, giao nhận, hải quan và bộ phận kinh doanh.",
+      "Có tư duy cải tiến quy trình, tối ưu tuyến, giảm chi phí và nâng chất lượng dịch vụ."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Logistics"
+    ],
+    [
+      "Tên quốc tế",
+      "Logistics Specialist / Logistics Coordinator"
+    ],
+    [
+      "Lĩnh vực",
+      "Logistics – chuỗi cung ứng – ngoại thương"
+    ],
+    [
+      "Nhóm tính chất",
+      "Vận hành, điều phối, hàng hóa, chứng từ, dịch vụ khách hàng"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–40"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng vận hành, kho, cảng, trung tâm phân phối, công trường giao nhận, doanh nghiệp sản xuất hoặc thương mại"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kho, vận tải, tài xế, cảng, hãng tàu, hãng bay, đại lý giao nhận, hải quan, xuất nhập khẩu, mua hàng, bán hàng, chăm sóc khách hàng"
+    ]
+  ],
+  "path": [
+    {
+      "key": "logistics-staff",
+      "title": "Nhân viên logistics",
+      "income": "8–14 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề logistics, thường phụ trách theo dõi đơn hàng, điều phối giao nhận cơ bản, cập nhật chứng từ, liên hệ kho, xe, khách hàng hoặc nhà cung cấp dịch vụ.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần hiểu luồng hàng hóa từ đặt hàng, nhận hàng, lưu kho, vận chuyển, giao hàng đến đối soát chi phí thay vì chỉ làm theo từng đầu việc rời rạc.",
+      "tasks": [
+        "Theo dõi tình trạng đơn hàng và lịch giao nhận",
+        "Liên hệ kho, tài xế, đơn vị vận chuyển hoặc khách hàng",
+        "Cập nhật chứng từ, mã vận đơn, phiếu giao hàng và biên bản liên quan",
+        "Hỗ trợ xử lý sự cố giao nhận, trễ hàng hoặc sai lệch thông tin"
+      ],
+      "skills": [
+        "Excel cơ bản",
+        "Giao tiếp rõ ràng",
+        "Theo dõi chi tiết",
+        "Hiểu quy trình giao nhận"
+      ],
+      "next": [
+        "Nắm chắc quy trình nhận hàng, lưu kho, điều phối và giao hàng",
+        "Biết đọc chứng từ logistics cơ bản như đơn hàng, phiếu xuất kho, vận đơn, biên bản giao nhận",
+        "Rèn kỹ năng cập nhật trạng thái đơn hàng chính xác và đúng thời điểm",
+        "Học cách xử lý tình huống với kho, tài xế, khách hàng và bộ phận kinh doanh"
+      ],
+      "fdi": {
+        "salary": "12–20 triệu/tháng",
+        "english": "Đọc hiểu email, đơn hàng, lịch giao nhận và thuật ngữ logistics cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Excel tốt, thao tác hệ thống quản lý đơn hàng, hiểu quy trình kho – vận tải, giao tiếp chuyên nghiệp.",
+        "discipline": "Yêu cầu đúng giờ, cập nhật dữ liệu chính xác, tuân thủ quy trình và phản hồi nhanh."
+      }
+    },
+    {
+      "key": "logistics-specialist",
+      "title": "Chuyên viên logistics",
+      "income": "14–25 triệu/tháng",
+      "desc": "Vị trí đã có kinh nghiệm, có thể tự quản lý một nhóm đơn hàng, tuyến vận chuyển, khách hàng, nhà vận chuyển hoặc một mảng vận hành như kho, giao nhận, vận tải nội địa, xuất nhập hoặc thương mại điện tử.",
+      "insight": "Chuyên viên logistics cần chuyển từ theo dõi đơn hàng sang kiểm soát vận hành. Người làm tốt biết nhìn trước rủi ro, tối ưu lịch giao nhận, kiểm soát chi phí và phối hợp nhiều bên.",
+      "tasks": [
+        "Lập kế hoạch giao nhận, vận chuyển hoặc phân bổ hàng hóa",
+        "Theo dõi tiến độ, chi phí và chất lượng dịch vụ logistics",
+        "Xử lý sự cố đơn hàng, thiếu hàng, trễ hàng, hư hỏng hoặc sai chứng từ",
+        "Làm việc với nhà vận chuyển, kho, khách hàng và các bộ phận nội bộ"
+      ],
+      "skills": [
+        "Điều phối vận tải",
+        "Quản lý đơn hàng",
+        "Excel khá",
+        "Xử lý sự cố"
+      ],
+      "next": [
+        "Biết phân tích nguyên nhân trễ giao, phát sinh chi phí và lỗi vận hành",
+        "Hiểu cách đánh giá nhà vận chuyển hoặc đối tác giao nhận",
+        "Nắm chỉ số vận hành như tỷ lệ giao đúng hạn, chi phí trên đơn hàng, thời gian xử lý, tỷ lệ lỗi",
+        "Bắt đầu hướng dẫn nhân viên mới và phối hợp theo nhóm"
+      ],
+      "fdi": {
+        "salary": "20–35 triệu/tháng",
+        "english": "Cần đọc hiểu email, báo cáo, lịch vận chuyển, chứng từ và có thể trao đổi công việc bằng tiếng Anh.",
+        "skills": "Excel nâng cao, hệ thống quản lý kho hoặc vận tải, báo cáo vận hành, quản lý nhà cung cấp dịch vụ.",
+        "discipline": "Yêu cầu cao về phản hồi đúng hạn, dữ liệu chuẩn, phối hợp đa phòng ban và tinh thần dịch vụ."
+      }
+    },
+    {
+      "key": "logistics-team-leader",
+      "title": "Trưởng nhóm logistics",
+      "income": "22–40 triệu/tháng",
+      "desc": "Quản lý một nhóm nhân sự logistics hoặc một mảng vận hành như điều phối vận tải, giao nhận, kho vận, đơn hàng, khách hàng lớn hoặc khu vực giao hàng.",
+      "insight": "Đây là bước chuyển từ làm vận hành cá nhân sang quản lý đội nhóm và chất lượng dịch vụ. Trưởng nhóm giỏi không chỉ xử lý sự cố mà còn giảm sự cố bằng quy trình, dữ liệu và đào tạo.",
+      "tasks": [
+        "Phân công công việc cho nhân viên logistics",
+        "Theo dõi chất lượng giao nhận, vận chuyển và xử lý đơn hàng",
+        "Kiểm soát chi phí vận hành, năng suất và các lỗi phát sinh",
+        "Đào tạo nhân viên, chuẩn hóa quy trình và báo cáo cho cấp quản lý"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Báo cáo vận hành",
+        "Kiểm soát chi phí logistics",
+        "Cải tiến quy trình"
+      ],
+      "next": [
+        "Biết xây dựng quy trình vận hành và tiêu chuẩn dịch vụ",
+        "Có khả năng phân tích dữ liệu để tối ưu tuyến, nhân sự, xe và chi phí",
+        "Rèn kỹ năng quản lý xung đột giữa khách hàng, kho, vận tải và đội giao nhận",
+        "Hiểu ngân sách, hợp đồng dịch vụ và chỉ tiêu vận hành"
+      ],
+      "fdi": {
+        "salary": "35–60 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để họp, trình bày báo cáo và phối hợp với quản lý hoặc khách hàng nước ngoài.",
+        "skills": "Quản lý nhóm, phân tích dữ liệu vận hành, quản lý nhà cung cấp dịch vụ, hệ thống ERP/WMS/TMS.",
+        "discipline": "Áp lực cao về chỉ số dịch vụ, năng suất, chi phí, tuân thủ quy trình và quản lý con người."
+      }
+    },
+    {
+      "key": "logistics-manager",
+      "title": "Trưởng phòng logistics",
+      "income": "35–80 triệu/tháng",
+      "desc": "Vị trí quản lý phòng logistics, chịu trách nhiệm về vận hành giao nhận, vận tải, kho vận, chi phí, nhân sự, đối tác dịch vụ và chất lượng phục vụ khách hàng.",
+      "insight": "Ở cấp trưởng phòng, logistics không còn là xử lý đơn hàng hằng ngày mà là thiết kế hệ thống vận hành: năng lực kho, mạng lưới vận tải, hợp đồng đối tác, ngân sách, rủi ro và chất lượng dịch vụ.",
+      "tasks": [
+        "Quản lý toàn bộ hoạt động logistics của doanh nghiệp hoặc khu vực",
+        "Xây dựng kế hoạch vận tải, kho vận, giao nhận và ngân sách",
+        "Làm việc với nhà vận chuyển, kho, khách hàng lớn và các phòng ban liên quan",
+        "Kiểm soát chi phí, chất lượng dịch vụ, năng suất và rủi ro vận hành"
+      ],
+      "skills": [
+        "Quản lý vận hành logistics",
+        "Quản trị ngân sách",
+        "Đàm phán với đối tác",
+        "Lãnh đạo phòng ban"
+      ],
+      "next": [
+        "Nắm vững chiến lược mạng lưới logistics, kho vận và vận tải",
+        "Có khả năng đàm phán hợp đồng dịch vụ với nhà vận chuyển, kho và đối tác giao nhận",
+        "Biết quản trị rủi ro chuỗi cung ứng, gián đoạn vận tải và mùa cao điểm",
+        "Phát triển tư duy quản trị chuỗi cung ứng và vận hành cấp cao"
+      ],
+      "fdi": {
+        "salary": "60–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt, có thể họp, trình bày, viết báo cáo và làm việc với khu vực hoặc tập đoàn.",
+        "skills": "Quản lý mạng lưới logistics, tối ưu chi phí, quản lý nhà cung cấp dịch vụ, ERP/WMS/TMS, phân tích dữ liệu.",
+        "discipline": "Chuẩn mực làm việc cao, chịu áp lực chỉ tiêu chi phí, dịch vụ, tồn kho, giao đúng hạn và kiểm soát rủi ro."
+      }
+    },
+    {
+      "key": "logistics-director",
+      "title": "Giám đốc logistics",
+      "income": "70–200+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình logistics, chịu trách nhiệm chiến lược logistics, mạng lưới kho vận – vận tải, chi phí, năng lực vận hành, đối tác chiến lược, chuyển đổi số và hiệu quả chuỗi cung ứng.",
+      "insight": "Ở cấp giám đốc logistics, năng lực điều phối chỉ là nền tảng. Điều quan trọng hơn là thiết kế hệ thống, quản trị chi phí lớn, xây mạng lưới vận hành, lãnh đạo đội ngũ và kết nối logistics với chiến lược kinh doanh.",
+      "tasks": [
+        "Xây dựng chiến lược logistics cho doanh nghiệp",
+        "Quản trị mạng lưới kho, vận tải, giao nhận và đối tác dịch vụ",
+        "Tối ưu chi phí, chất lượng dịch vụ và năng lực đáp ứng thị trường",
+        "Tham gia quyết định về chuỗi cung ứng, mở rộng thị trường, đầu tư kho bãi và chuyển đổi số"
+      ],
+      "skills": [
+        "Chiến lược logistics",
+        "Quản trị chuỗi cung ứng",
+        "Lãnh đạo cấp cao",
+        "Quản trị rủi ro và chuyển đổi số"
+      ],
+      "next": [
+        "Mở rộng sang giám đốc chuỗi cung ứng",
+        "Tham gia điều hành vận hành doanh nghiệp",
+        "Tư vấn logistics hoặc chuỗi cung ứng cấp cao",
+        "Phát triển năng lực quản trị tổng thể doanh nghiệp sản xuất, thương mại hoặc bán lẻ"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, khách hàng quốc tế, đối tác vận tải, hãng tàu và khu vực.",
+        "skills": "Chiến lược logistics, quản trị mạng lưới, tối ưu chi phí, tự động hóa kho, quản lý rủi ro, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch dữ liệu, tốc độ ra quyết định, quản trị rủi ro và trách nhiệm lớn với chi phí vận hành."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nhan-vien-logistics",
+      "title": "Nhân viên logistics",
+      "short": "Theo dõi đơn hàng, chứng từ, lịch giao nhận và phối hợp giữa kho, vận tải, khách hàng.",
+      "subtitle": "Phù hợp người mới bắt đầu, muốn học tổng quan vận hành logistics.",
+      "role": "Hỗ trợ vận hành logistics hằng ngày, đảm bảo thông tin đơn hàng, hàng hóa, lịch giao nhận và chứng từ được cập nhật chính xác.",
+      "responsibilities": [
+        "Đảm bảo đơn hàng được theo dõi đúng trạng thái.",
+        "Phối hợp với kho, vận tải, khách hàng và bộ phận kinh doanh.",
+        "Cập nhật chứng từ, mã vận đơn, phiếu giao nhận và thông tin phát sinh."
+      ],
+      "tasks": [
+        "Nhận thông tin đơn hàng từ bộ phận liên quan.",
+        "Cập nhật lịch lấy hàng, giao hàng và tình trạng vận chuyển.",
+        "Kiểm tra chứng từ giao nhận, phiếu xuất kho, biên bản bàn giao.",
+        "Báo cáo sự cố như giao trễ, thiếu hàng, sai địa chỉ hoặc khách thay đổi lịch."
+      ],
+      "skills": [
+        "Excel cơ bản",
+        "Giao tiếp",
+        "Theo dõi chi tiết",
+        "Xử lý tình huống"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học logistics, ngoại thương, kinh doanh quốc tế, quản trị chuỗi cung ứng, vận tải hoặc kinh tế.",
+        "Có thể trái ngành nếu chịu học quy trình vận hành, chứng từ và kỹ năng điều phối."
+      ],
+      "day": [
+        "Sáng kiểm tra danh sách đơn hàng, lịch lấy hàng, lịch giao hàng và các việc tồn hôm trước.",
+        "Trong ngày liên hệ kho, tài xế, đơn vị vận chuyển hoặc khách hàng để cập nhật tiến độ.",
+        "Cuối ngày tổng hợp trạng thái đơn hàng, sự cố và chi phí phát sinh nếu có."
+      ],
+      "next": "Muốn lên chuyên viên logistics cần nắm chắc quy trình kho – vận tải – giao nhận, biết xử lý sự cố và báo cáo vận hành rõ ràng."
+    },
+    {
+      "key": "dieu-phoi-van-tai",
+      "title": "Điều phối vận tải",
+      "short": "Sắp xếp xe, tuyến đường, lịch lấy giao hàng, tài xế và chi phí vận chuyển.",
+      "subtitle": "Phù hợp người phản ứng nhanh, chịu áp lực tốt và thích điều phối thực tế.",
+      "role": "Tổ chức vận chuyển hàng hóa đúng thời gian, đúng tuyến, đúng chi phí và đảm bảo chất lượng giao nhận.",
+      "responsibilities": [
+        "Đảm bảo xe, tài xế và lịch vận chuyển được sắp xếp hiệu quả.",
+        "Theo dõi giao nhận, xử lý sự cố trên đường và cập nhật cho các bên.",
+        "Kiểm soát chi phí vận tải, phụ phí và chất lượng nhà vận chuyển."
+      ],
+      "tasks": [
+        "Sắp xếp xe theo đơn hàng, tuyến đường và tải trọng.",
+        "Liên hệ tài xế, nhà xe hoặc đối tác vận tải.",
+        "Theo dõi vị trí, thời gian lấy hàng và thời gian giao hàng.",
+        "Xử lý phát sinh như kẹt xe, hư xe, đổi lịch, thiếu chứng từ hoặc khách không nhận hàng."
+      ],
+      "skills": [
+        "Điều phối xe",
+        "Hiểu tuyến đường",
+        "Giao tiếp nhanh",
+        "Kiểm soát chi phí"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học logistics, vận tải, quản trị kinh doanh, kinh tế hoặc ngành liên quan.",
+        "Kinh nghiệm vận tải, giao nhận hoặc kho là lợi thế."
+      ],
+      "day": [
+        "Sáng chốt lịch xe, tài xế, tuyến giao và đơn ưu tiên.",
+        "Trong ngày theo dõi xe chạy, cập nhật trạng thái và xử lý phát sinh.",
+        "Cuối ngày đối soát chuyến, chi phí, biên bản giao nhận và vấn đề tồn."
+      ],
+      "next": "Có thể phát triển lên chuyên viên logistics, trưởng nhóm điều phối, quản lý vận tải hoặc trưởng phòng logistics."
+    },
+    {
+      "key": "dieu-phoi-giao-nhan",
+      "title": "Điều phối giao nhận",
+      "short": "Điều phối nhân sự giao nhận, lịch giao hàng, chứng từ và phản hồi khách hàng.",
+      "subtitle": "Quan trọng trong thương mại điện tử, bán lẻ, phân phối và giao nhận nội thành.",
+      "role": "Tổ chức hoạt động giao nhận hàng hóa từ kho đến khách hàng, điểm bán, đại lý hoặc đối tác.",
+      "responsibilities": [
+        "Đảm bảo hàng hóa được giao đúng người, đúng địa điểm, đúng thời gian.",
+        "Theo dõi trạng thái giao nhận và xử lý đơn giao thất bại.",
+        "Phối hợp với kho, chăm sóc khách hàng, bán hàng và đối tác vận chuyển."
+      ],
+      "tasks": [
+        "Phân đơn giao nhận theo khu vực hoặc tuyến.",
+        "Theo dõi trạng thái giao hàng và đơn hoàn.",
+        "Xử lý các trường hợp khách đổi địa chỉ, không nghe máy, thiếu hàng hoặc hư hỏng.",
+        "Đối soát biên bản giao nhận, phí vận chuyển và khiếu nại."
+      ],
+      "skills": [
+        "Phân tuyến giao hàng",
+        "Theo dõi đơn hàng",
+        "Dịch vụ khách hàng",
+        "Giải quyết khiếu nại"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học logistics, thương mại điện tử, quản trị kinh doanh, vận tải hoặc ngành liên quan.",
+        "Có thể bắt đầu từ kinh nghiệm giao nhận, kho hoặc chăm sóc khách hàng."
+      ],
+      "day": [
+        "Sáng nhận danh sách đơn, phân tuyến và xác nhận nhân sự giao nhận.",
+        "Trong ngày theo dõi đơn đang giao, xử lý đơn lỗi và cập nhật khách hàng khi cần.",
+        "Cuối ngày tổng hợp đơn thành công, đơn hoàn, chi phí và lỗi phát sinh."
+      ],
+      "next": "Có thể phát triển lên điều phối vận tải, trưởng nhóm logistics, quản lý giao nhận hoặc quản lý vận hành khu vực."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Điều phối vận hành",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp và xử lý tình huống",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Excel và báo cáo vận hành",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý chi phí logistics",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Hệ thống quản lý kho và vận tải",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "ERP",
+          "url": ""
+        },
+        {
+          "text": "WMS – hệ thống quản lý kho",
+          "url": ""
+        },
+        {
+          "text": "TMS – hệ thống quản lý vận tải",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý đơn hàng",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ nghiệp vụ logistics",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ xuất nhập khẩu",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ khai báo hải quan",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản trị chuỗi cung ứng",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh logistics",
+          "url": ""
+        },
+        {
+          "text": "Incoterms",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức kho vận",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu vận hành",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Cập nhật trạng thái đơn hàng",
+      "Cao",
+      "Hệ thống tự động và AI có thể cập nhật trạng thái, gửi thông báo, cảnh báo đơn trễ và tổng hợp báo cáo nhanh hơn con người nếu dữ liệu chuẩn."
+    ],
+    [
+      "Lập kế hoạch tuyến giao hàng cơ bản",
+      "Trung bình – cao",
+      "Phần mềm có thể gợi ý tuyến, nhóm đơn và tối ưu quãng đường, nhưng vẫn cần người xử lý ràng buộc thực tế như giờ nhận hàng, tải trọng, khu vực cấm và sự cố."
+    ],
+    [
+      "Đối soát chi phí vận chuyển",
+      "Trung bình",
+      "AI có thể phát hiện bất thường trong chi phí, phụ phí hoặc hóa đơn, nhưng vẫn cần người kiểm tra hợp đồng, bối cảnh và chứng từ."
+    ],
+    [
+      "Xử lý sự cố vận hành phức tạp",
+      "Thấp – trung bình",
+      "Các tình huống liên quan đến khách hàng, tài xế, kho, thời tiết, ùn tắc, thiếu hàng hoặc thay đổi kế hoạch vẫn cần con người điều phối và ra quyết định."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học sử dụng hệ thống quản lý kho, quản lý vận tải, quản lý đơn hàng và bảng điều khiển dữ liệu thay vì chỉ theo dõi thủ công.",
+      "Biết phân tích chỉ số giao đúng hạn, chi phí vận chuyển, năng suất kho, tỷ lệ đơn lỗi và nguyên nhân phát sinh.",
+      "Nâng cấp từ điều phối đơn lẻ sang tối ưu quy trình, tuyến vận chuyển, chi phí và chất lượng dịch vụ.",
+      "Hiểu kết nối giữa logistics, kho vận, xuất nhập khẩu, mua hàng, bán hàng và chuỗi cung ứng.",
+      "Phát triển tiếng Anh logistics để làm việc với doanh nghiệp FDI, hãng tàu, đại lý giao nhận và khách hàng quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "Logistics thông minh tăng nhanh",
+      "Doanh nghiệp sẽ tăng sử dụng phần mềm quản lý kho, quản lý vận tải, tự động hóa, dữ liệu vận hành và AI để giảm chi phí, tăng tốc độ giao hàng và kiểm soát dịch vụ."
+    ],
+    [
+      "Áp lực chi phí vận tải vẫn lớn",
+      "Chi phí nhiên liệu, quy định giao thông, thiếu tài xế, mùa cao điểm và yêu cầu giao nhanh khiến doanh nghiệp cần nhân sự biết tối ưu tuyến, đối tác và năng suất."
+    ],
+    [
+      "Khu công nghiệp, cảng biển và thương mại điện tử tiếp tục kéo nhu cầu",
+      "Các trung tâm sản xuất, xuất nhập khẩu, cảng biển, logistics đô thị và thương mại điện tử tạo nhu cầu ổn định cho nhân sự logistics biết vận hành thực tế."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kho vận",
+      "url": "/nghe-nghiep/kho-van",
+      "desc": "Gần logistics ở phần lưu kho, xuất nhập tồn, điều phối hàng hóa, năng suất kho và kiểm soát tồn kho."
+    },
+    {
+      "title": "Xuất nhập khẩu",
+      "url": "/nghe-nghiep/xuat-nhap-khau",
+      "desc": "Phù hợp người muốn đi sâu vào chứng từ ngoại thương, hải quan, vận tải quốc tế và giao dịch với đối tác nước ngoài."
+    },
+    {
+      "title": "Supply Chain – Quản lý chuỗi cung ứng",
+      "url": "/nghe-nghiep/supply-chain-quan-ly-chuoi-cung-ung",
+      "desc": "Hướng phát triển rộng hơn, kết nối mua hàng, sản xuất, tồn kho, kho vận, phân phối và kế hoạch nhu cầu."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Trung tâm lớn về cảng, kho bãi, thương mại điện tử, phân phối, bán lẻ, sản xuất và dịch vụ logistics khu vực phía Nam."
+    ],
+    [
+      "Hải Phòng",
+      "Rất cao",
+      "Mạnh về cảng biển, vận tải quốc tế, khu công nghiệp, giao nhận, kho bãi và kết nối xuất nhập khẩu phía Bắc."
+    ],
+    [
+      "Hà Nội",
+      "Cao",
+      "Nhu cầu lớn từ trụ sở doanh nghiệp, thương mại, phân phối, bán lẻ, điều phối vùng và kết nối với các tỉnh công nghiệp phía Bắc."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Tập trung sản xuất công nghiệp, điện tử, FDI, kho vận, vận tải nội địa và logistics phục vụ chuỗi cung ứng."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về khu công nghiệp, logistics, vận tải, kho bãi, kết nối cảng và các dự án hạ tầng vùng Đông Nam Bộ."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng vào mùa cao điểm, cuối tháng, cuối quý, dịp lễ, chiến dịch bán hàng lớn hoặc khi có sự cố vận tải.",
+        "Một đơn hàng trễ có thể kéo theo nhiều cuộc gọi, khiếu nại, chi phí phát sinh và ảnh hưởng đến khách hàng.",
+        "Công việc thường bị gián đoạn bởi cuộc gọi, thay đổi lịch, lỗi chứng từ, thiếu hàng, hư xe hoặc tắc đường."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Vị trí văn phòng logistics có thể ổn định hơn, nhưng vẫn có thể phải xử lý việc ngoài giờ khi xe chạy đêm hoặc hàng cần giao gấp.",
+        "Điều phối vận tải và giao nhận thường phụ thuộc lịch xe, lịch kho, lịch khách và mùa cao điểm.",
+        "Khi lên quản lý, quyền chủ động cao hơn nhưng trách nhiệm về chi phí, dịch vụ và sự cố cũng lớn hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Áp lực phản hồi nhanh và xử lý nhiều việc cùng lúc dễ gây căng thẳng tinh thần.",
+        "Ngồi máy tính, nghe điện thoại và theo dõi màn hình nhiều có thể gây mỏi mắt, đau cổ vai gáy.",
+        "Nhân sự thường xuyên xuống kho, cảng hoặc điểm giao nhận cần chú ý an toàn, thời tiết và di chuyển."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Logistics không chỉ là gọi xe hoặc theo đơn, mà là bài toán chi phí, thời gian, rủi ro và trải nghiệm khách hàng.",
+        "Người làm logistics giỏi thường có mạng lưới đối tác tốt và biết xử lý tình huống mềm dẻo.",
+        "Muốn tăng thu nhập mạnh cần học dữ liệu vận hành, hệ thống quản lý, tiếng Anh, chi phí và chuỗi cung ứng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ theo dõi đơn hàng mà không hiểu toàn bộ luồng kho – vận tải – giao nhận – đối soát.",
+    "Không cập nhật trạng thái kịp thời khiến khách hàng và bộ phận nội bộ bị động.",
+    "Không ghi nhận nguyên nhân lỗi, chi phí phát sinh và bài học sau sự cố.",
+    "Thiếu kỹ năng giao tiếp với tài xế, kho, khách hàng và đối tác vận chuyển.",
+    "Không học hệ thống quản lý kho, quản lý vận tải, Excel nâng cao và phân tích dữ liệu vận hành."
+  ],
+  "faq": [
+    [
+      "Nghề logistics có dễ xin việc không?",
+      "Có. Logistics có nhu cầu tuyển dụng ổn định trong sản xuất, thương mại, bán lẻ, thương mại điện tử, xuất nhập khẩu, kho bãi, cảng biển và vận tải. Tuy nhiên, vị trí tốt thường yêu cầu khả năng điều phối, xử lý sự cố, Excel, tiếng Anh và hiểu quy trình vận hành."
+    ],
+    [
+      "Logistics có cần giỏi tiếng Anh không?",
+      "Không phải vị trí nào cũng bắt buộc giỏi tiếng Anh. Logistics nội địa có thể bắt đầu với tiếng Anh cơ bản, nhưng muốn vào doanh nghiệp FDI, hãng tàu, giao nhận quốc tế, xuất nhập khẩu hoặc chuỗi cung ứng thì tiếng Anh là lợi thế rất lớn."
+    ],
+    [
+      "Người trái ngành có làm logistics được không?",
+      "Có thể. Người trái ngành nên bắt đầu từ nhân viên logistics, điều phối giao nhận, chăm sóc khách hàng logistics hoặc kho vận. Cần học quy trình giao nhận, chứng từ, Excel, kỹ năng giao tiếp và xử lý tình huống."
+    ],
+    [
+      "Làm logistics có vất vả không?",
+      "Có, đặc biệt ở vị trí điều phối vận tải, giao nhận, kho hoặc mùa cao điểm. Công việc dễ phát sinh ngoài kế hoạch, cần phản ứng nhanh và chịu áp lực từ nhiều bên."
+    ],
+    [
+      "AI có làm logistics mất việc không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các việc lặp lại như cập nhật trạng thái, tạo báo cáo, tối ưu tuyến cơ bản và cảnh báo đơn trễ. Nhưng người biết điều phối thực tế, xử lý sự cố, quản lý đối tác, tối ưu chi phí và cải tiến quy trình vẫn rất cần thiết."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Giao thông Vận tải",
+      "strength": "Mạnh về vận tải, logistics, hạ tầng giao thông và quản lý vận hành.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Ngoại thương",
+      "strength": "Phù hợp người muốn theo logistics quốc tế, ngoại thương, xuất nhập khẩu và chuỗi cung ứng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Có nền tảng tốt về kinh doanh, chuỗi cung ứng, quản trị vận hành và logistics.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Hàng hải Việt Nam",
+      "strength": "Mạnh về hàng hải, cảng biển, vận tải biển, logistics và giao nhận quốc tế.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Logistics là nghề có nhu cầu ổn định và nhiều cơ hội phát triển nhờ sản xuất, thương mại điện tử, xuất nhập khẩu, cảng biển, khu công nghiệp và chuỗi cung ứng. Đây là nghề phù hợp với người nhanh nhạy, chịu áp lực tốt, thích điều phối và xử lý tình huống. Để đi xa, người làm logistics cần nâng cấp từ theo dõi đơn hàng sang quản lý vận hành, tối ưu chi phí, dùng hệ thống số, phân tích dữ liệu, tiếng Anh và tư duy chuỗi cung ứng."
+}

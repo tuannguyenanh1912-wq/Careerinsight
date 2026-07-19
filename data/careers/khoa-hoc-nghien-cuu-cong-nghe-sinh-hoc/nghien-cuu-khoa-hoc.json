@@ -1,0 +1,710 @@
+{
+  "context": {
+    "field": "Khoa học – Nghiên cứu – Công nghệ sinh học",
+    "fieldUrl": "/linh-vuc/khoa-hoc-nghien-cuu-cong-nghe-sinh-hoc",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Nghiên cứu khoa học",
+  "lead": "Nghề nghiên cứu khoa học phù hợp với người tò mò, kiên trì, thích tìm hiểu bản chất vấn đề, có tư duy phản biện và chấp nhận quá trình làm việc dài hơi. Đây là nghề có giá trị xã hội cao, gắn với tri thức, công nghệ, đổi mới sáng tạo và năng lực cạnh tranh quốc gia. Để đi xa, người làm nghiên cứu không chỉ cần giỏi chuyên môn mà còn phải biết thiết kế đề tài, đọc tài liệu quốc tế, xử lý dữ liệu, công bố kết quả, viết đề xuất tài trợ, hợp tác liên ngành và chuyển giao tri thức vào thực tiễn.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích đào sâu vấn đề",
+        "ci-good"
+      ],
+      [
+        "Kiên trì với dữ liệu",
+        "ci-good"
+      ],
+      [
+        "Tư duy phản biện",
+        "ci-good"
+      ],
+      [
+        "Cần học dài hạn",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người muốn kết quả nhanh",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Cao"
+      ],
+      [
+        "Logic phân tích",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp học thuật",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo khoa học",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Có khả năng đặt câu hỏi nghiên cứu rõ ràng và kiểm chứng được.",
+      "Đọc hiểu tài liệu khoa học, tổng hợp tri thức và nhận diện khoảng trống nghiên cứu.",
+      "Kiên trì với thí nghiệm, khảo sát, dữ liệu và các lần thất bại trong quá trình nghiên cứu.",
+      "Biết viết báo cáo, bài báo khoa học, đề xuất đề tài và trình bày kết quả cho nhiều nhóm đối tượng.",
+      "Giữ chuẩn mực đạo đức nghiên cứu, trung thực dữ liệu và tôn trọng quyền sở hữu trí tuệ."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Nghiên cứu khoa học"
+    ],
+    [
+      "Tên quốc tế",
+      "Scientific Researcher"
+    ],
+    [
+      "Lĩnh vực",
+      "Khoa học – nghiên cứu – công nghệ sinh học"
+    ],
+    [
+      "Nhóm tính chất",
+      "Tri thức, phân tích, thí nghiệm, dữ liệu, đổi mới sáng tạo"
+    ],
+    [
+      "Thời gian ổn định",
+      "4–7 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "27–50"
+    ],
+    [
+      "Môi trường",
+      "Viện nghiên cứu, trường đại học, phòng thí nghiệm, trung tâm R&D, doanh nghiệp công nghệ, tổ chức quốc tế"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Giảng viên, nhà khoa học, phòng thí nghiệm, hội đồng khoa học, doanh nghiệp R&D, cơ quan tài trợ, tạp chí khoa học, đối tác quốc tế"
+    ]
+  ],
+  "path": [
+    {
+      "key": "researcher",
+      "title": "Nghiên cứu viên",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề nghiên cứu, tham gia thực hiện đề tài, thu thập dữ liệu, làm thí nghiệm, phân tích tài liệu và hỗ trợ viết báo cáo khoa học.",
+      "insight": "Đây là giai đoạn xây nền học thuật và phương pháp. Người mới nên ưu tiên học cách đọc tài liệu, đặt câu hỏi nghiên cứu, ghi chép dữ liệu chuẩn, sử dụng công cụ phân tích và hiểu đạo đức nghiên cứu thay vì chỉ làm việc theo hướng dẫn.",
+      "tasks": [
+        "Tìm kiếm và tổng hợp tài liệu khoa học",
+        "Thực hiện thí nghiệm, khảo sát hoặc thu thập dữ liệu",
+        "Làm sạch, mã hóa và phân tích dữ liệu cơ bản",
+        "Hỗ trợ viết báo cáo, bài trình bày và hồ sơ đề tài"
+      ],
+      "skills": [
+        "Phương pháp nghiên cứu",
+        "Đọc tài liệu khoa học",
+        "Phân tích dữ liệu cơ bản",
+        "Ghi chép và quản lý dữ liệu nghiên cứu"
+      ],
+      "next": [
+        "Nắm chắc quy trình nghiên cứu từ câu hỏi, giả thuyết đến kết quả",
+        "Biết dùng công cụ quản lý tài liệu và trích dẫn",
+        "Có năng lực phân tích dữ liệu hoặc vận hành thí nghiệm độc lập",
+        "Tham gia viết bài báo, báo cáo hội nghị hoặc hồ sơ đề tài",
+        "Rèn tiếng Anh học thuật để đọc và trình bày kết quả nghiên cứu"
+      ],
+      "fdi": {
+        "salary": "15–30 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên ngành, viết email, ghi chú thí nghiệm và trao đổi kỹ thuật bằng tiếng Anh.",
+        "skills": "Phương pháp nghiên cứu, thống kê cơ bản, quản lý dữ liệu, tuân thủ quy trình phòng thí nghiệm hoặc quy trình nghiên cứu nội bộ.",
+        "discipline": "Yêu cầu cao về tính chính xác, truy xuất dữ liệu, đạo đức nghiên cứu, bảo mật thông tin và tuân thủ quy trình."
+      }
+    },
+    {
+      "key": "principal-researcher",
+      "title": "Nghiên cứu viên chính",
+      "income": "18–35 triệu/tháng",
+      "desc": "Vị trí có khả năng chủ trì một phần đề tài, thiết kế phương pháp nghiên cứu, phân tích kết quả và hướng dẫn nghiên cứu viên trẻ hoặc trợ lý nghiên cứu.",
+      "insight": "Đây là bước chuyển từ người thực hiện sang người thiết kế và kiểm soát chất lượng nghiên cứu. Thành công ở cấp này phụ thuộc nhiều vào năng lực phương pháp, công bố, hợp tác và viết đề xuất tài trợ.",
+      "tasks": [
+        "Thiết kế kế hoạch nghiên cứu cho nhánh đề tài",
+        "Phân tích dữ liệu nâng cao và diễn giải kết quả",
+        "Hướng dẫn nghiên cứu viên, trợ lý nghiên cứu hoặc học viên",
+        "Viết bài báo khoa học, báo cáo nghiệm thu và đề xuất đề tài"
+      ],
+      "skills": [
+        "Thiết kế nghiên cứu",
+        "Thống kê và phân tích dữ liệu",
+        "Viết học thuật",
+        "Hướng dẫn chuyên môn"
+      ],
+      "next": [
+        "Có sản phẩm nghiên cứu rõ ràng như bài báo, báo cáo, sáng chế hoặc quy trình ứng dụng",
+        "Biết xây dựng ngân sách và tiến độ cho đề tài",
+        "Có khả năng phản biện tài liệu và phương pháp nghiên cứu",
+        "Mở rộng hợp tác với nhóm nghiên cứu trong và ngoài nước",
+        "Rèn kỹ năng quản lý nhóm nhỏ và phân bổ nhiệm vụ"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần tiếng Anh học thuật tốt để viết báo cáo, trao đổi với chuyên gia và tham gia hội thảo quốc tế.",
+        "skills": "Phân tích dữ liệu, quản lý dự án nghiên cứu, công bố khoa học, tiêu chuẩn phòng thí nghiệm, bảo vệ sở hữu trí tuệ.",
+        "discipline": "Cần kiểm soát chặt phương pháp, dữ liệu gốc, khả năng lặp lại kết quả và thời hạn bàn giao."
+      }
+    },
+    {
+      "key": "research-team-leader",
+      "title": "Trưởng nhóm nghiên cứu",
+      "income": "30–60 triệu/tháng",
+      "desc": "Người dẫn dắt nhóm nghiên cứu, định hướng câu hỏi nghiên cứu, phân công nhân sự, kiểm soát chất lượng chuyên môn và kết nối nguồn lực cho nhóm.",
+      "insight": "Đây là giai đoạn nhà nghiên cứu cần chuyển mạnh sang vai trò lãnh đạo học thuật. Ngoài chuyên môn sâu, cần biết quản lý người, ngân sách, công bố, hợp tác và rủi ro nghiên cứu.",
+      "tasks": [
+        "Xây dựng hướng nghiên cứu cho nhóm",
+        "Phân công nhiệm vụ và theo dõi tiến độ nhóm",
+        "Kiểm soát chất lượng dữ liệu, thí nghiệm và bài viết",
+        "Tìm kiếm hợp tác, tài trợ và cơ hội công bố"
+      ],
+      "skills": [
+        "Lãnh đạo nhóm nghiên cứu",
+        "Quản lý đề tài",
+        "Viết đề xuất tài trợ",
+        "Phản biện khoa học"
+      ],
+      "next": [
+        "Có hướng nghiên cứu đủ rõ để tạo sản phẩm liên tục",
+        "Xây dựng được nhóm có năng lực bổ trợ nhau",
+        "Biết quản lý ngân sách, thiết bị, dữ liệu và tiến độ",
+        "Có mạng lưới hợp tác học thuật hoặc doanh nghiệp",
+        "Phát triển năng lực chuyển giao kết quả nghiên cứu"
+      ],
+      "fdi": {
+        "salary": "50–90 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp chuyên môn, viết đề xuất hợp tác và trình bày trước đối tác quốc tế.",
+        "skills": "Research leadership, grant writing, project management, data governance, intellectual property.",
+        "discipline": "Áp lực cao về kết quả, tiến độ, công bố, ngân sách và uy tín học thuật của nhóm."
+      }
+    },
+    {
+      "key": "research-department-head",
+      "title": "Trưởng phòng nghiên cứu",
+      "income": "45–90 triệu/tháng",
+      "desc": "Quản lý phòng nghiên cứu hoặc đơn vị chuyên môn, chịu trách nhiệm về chiến lược nghiên cứu, nhân sự, ngân sách, chất lượng đầu ra và hợp tác ứng dụng.",
+      "insight": "Ở cấp này, năng lực chuyên môn vẫn quan trọng nhưng chưa đủ. Người quản lý cần biết kết nối nghiên cứu với chiến lược tổ chức, nhu cầu thị trường, nguồn tài trợ và chuyển giao công nghệ.",
+      "tasks": [
+        "Xây dựng kế hoạch nghiên cứu của phòng",
+        "Quản lý nhân sự, thiết bị, ngân sách và tiến độ đề tài",
+        "Đánh giá chất lượng kết quả nghiên cứu",
+        "Làm việc với ban lãnh đạo, hội đồng khoa học, doanh nghiệp và đối tác tài trợ"
+      ],
+      "skills": [
+        "Quản trị phòng nghiên cứu",
+        "Chiến lược khoa học công nghệ",
+        "Quản lý ngân sách nghiên cứu",
+        "Hợp tác và chuyển giao công nghệ"
+      ],
+      "next": [
+        "Xây dựng danh mục đề tài có tác động dài hạn",
+        "Quản trị danh mục công bố, sáng chế, sản phẩm thử nghiệm hoặc chuyển giao",
+        "Có năng lực làm việc với cơ quan quản lý, doanh nghiệp và tổ chức tài trợ",
+        "Biết phát triển nhân tài nghiên cứu và văn hóa trung thực khoa học",
+        "Mở rộng ảnh hưởng chuyên môn ở cấp ngành hoặc quốc tế"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để đàm phán hợp tác, trình bày chiến lược và quản lý nhóm đa quốc gia.",
+        "skills": "Research strategy, portfolio management, technology transfer, compliance, partnership management.",
+        "discipline": "Yêu cầu minh bạch ngân sách, chuẩn hóa quy trình, kiểm soát rủi ro pháp lý và bảo mật dữ liệu."
+      }
+    },
+    {
+      "key": "scientific-research-director",
+      "title": "Giám đốc nghiên cứu khoa học",
+      "income": "70–200+ triệu/tháng",
+      "desc": "Cấp lãnh đạo cao trong lộ trình nghiên cứu, chịu trách nhiệm định hướng chiến lược khoa học, xây dựng năng lực nghiên cứu, quản trị danh mục đề tài, phát triển hợp tác và tạo tác động học thuật hoặc ứng dụng.",
+      "insight": "Ở cấp giám đốc nghiên cứu khoa học, năng lực chuyên môn là nền tảng. Điều quan trọng hơn là tầm nhìn khoa học, quản trị nguồn lực, xây dựng hệ sinh thái hợp tác, bảo vệ uy tín học thuật và chuyển kết quả nghiên cứu thành giá trị xã hội hoặc giá trị kinh tế.",
+      "tasks": [
+        "Xây dựng chiến lược nghiên cứu dài hạn",
+        "Quản lý danh mục đề tài, ngân sách, nhân sự và hạ tầng nghiên cứu",
+        "Làm việc với hội đồng khoa học, ban lãnh đạo, cơ quan tài trợ, doanh nghiệp và đối tác quốc tế",
+        "Định hướng công bố, sáng chế, chuyển giao công nghệ và tác động xã hội"
+      ],
+      "skills": [
+        "Chiến lược khoa học",
+        "Lãnh đạo cấp cao",
+        "Quản trị đổi mới sáng tạo",
+        "Hợp tác quốc tế và chuyển giao tri thức"
+      ],
+      "next": [
+        "Tham gia hội đồng khoa học, hội đồng trường hoặc ban cố vấn chiến lược",
+        "Dẫn dắt viện, trung tâm nghiên cứu hoặc khối đổi mới sáng tạo",
+        "Xây dựng chương trình nghiên cứu liên ngành quy mô lớn",
+        "Thúc đẩy thương mại hóa kết quả nghiên cứu và sở hữu trí tuệ",
+        "Đóng góp vào chính sách khoa học, công nghệ và phát triển nhân lực nghiên cứu"
+      ],
+      "fdi": {
+        "salary": "150–350+ triệu/tháng tùy quy mô tổ chức và lĩnh vực nghiên cứu",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành, có thể làm việc với hội đồng khoa học, tập đoàn, quỹ tài trợ và đối tác quốc tế.",
+        "skills": "Research governance, innovation strategy, technology commercialization, intellectual property strategy, executive leadership.",
+        "discipline": "Áp lực rất cao về chiến lược, hiệu quả đầu tư nghiên cứu, danh tiếng học thuật, đạo đức nghiên cứu và tác động dài hạn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nghien-cuu-vien",
+      "title": "Nghiên cứu viên",
+      "short": "Thực hiện nghiên cứu, phân tích tài liệu, thu thập dữ liệu, làm thí nghiệm và viết báo cáo khoa học.",
+      "subtitle": "Vai trò nòng cốt trong viện nghiên cứu, trường đại học, phòng thí nghiệm và trung tâm R&D.",
+      "role": "Tham gia hoặc chủ trì một phần hoạt động nghiên cứu nhằm tạo ra tri thức mới, kiểm chứng giả thuyết, phát triển phương pháp hoặc giải pháp ứng dụng.",
+      "responsibilities": [
+        "Đảm bảo dữ liệu và kết quả nghiên cứu được thu thập, xử lý và lưu trữ đúng chuẩn.",
+        "Tham gia xây dựng câu hỏi nghiên cứu, phương pháp và kế hoạch thực hiện.",
+        "Hỗ trợ công bố, nghiệm thu, chuyển giao hoặc ứng dụng kết quả nghiên cứu."
+      ],
+      "tasks": [
+        "Tìm kiếm, đọc và tổng hợp tài liệu khoa học.",
+        "Thiết kế thí nghiệm, khảo sát hoặc quy trình thu thập dữ liệu.",
+        "Phân tích dữ liệu, kiểm tra kết quả và viết báo cáo.",
+        "Chuẩn bị bài trình bày, bài báo, hồ sơ đề tài hoặc tài liệu nghiệm thu."
+      ],
+      "skills": [
+        "Phương pháp nghiên cứu",
+        "Đọc hiểu tài liệu khoa học",
+        "Phân tích dữ liệu",
+        "Viết báo cáo khoa học"
+      ],
+      "degree": [
+        "Tối thiểu thường cần đại học đúng hoặc gần chuyên ngành nghiên cứu.",
+        "Thạc sĩ là lợi thế lớn; tiến sĩ thường cần cho hướng nghiên cứu độc lập, giảng dạy đại học hoặc thăng tiến học thuật.",
+        "Với công nghệ sinh học, y sinh, hóa học, vật liệu, môi trường hoặc nông nghiệp, kinh nghiệm phòng thí nghiệm và an toàn sinh học là lợi thế quan trọng."
+      ],
+      "day": [
+        "Sáng kiểm tra kế hoạch nghiên cứu, mẫu, thiết bị, tài liệu hoặc dữ liệu cần xử lý.",
+        "Trong ngày thực hiện thí nghiệm, khảo sát, phân tích dữ liệu hoặc họp nhóm chuyên môn.",
+        "Cuối ngày ghi chép kết quả, sao lưu dữ liệu, cập nhật tiến độ và chuẩn bị bước tiếp theo."
+      ],
+      "next": "Muốn lên nghiên cứu viên chính cần có năng lực thiết kế nghiên cứu độc lập, phân tích dữ liệu tốt, tham gia công bố hoặc nghiệm thu đề tài và hướng dẫn được người mới."
+    },
+    {
+      "key": "tro-ly-nghien-cuu",
+      "title": "Trợ lý nghiên cứu",
+      "short": "Hỗ trợ nhóm nghiên cứu trong thu thập dữ liệu, chuẩn bị tài liệu, vận hành thí nghiệm và quản lý hồ sơ.",
+      "subtitle": "Phù hợp sinh viên năm cuối, người mới tốt nghiệp hoặc người đang xây nền để vào nghề nghiên cứu.",
+      "role": "Hỗ trợ nghiên cứu viên và nhóm nghiên cứu triển khai các công việc nền tảng, bảo đảm dữ liệu, mẫu, tài liệu và quy trình được chuẩn bị đúng yêu cầu.",
+      "responsibilities": [
+        "Chuẩn bị tài liệu, mẫu, thiết bị hoặc bộ dữ liệu theo phân công.",
+        "Ghi chép, lưu trữ và đối chiếu dữ liệu nghiên cứu.",
+        "Hỗ trợ nhóm nghiên cứu trong họp chuyên môn, báo cáo và nghiệm thu."
+      ],
+      "tasks": [
+        "Tìm tài liệu, lập bảng tổng hợp và quản lý trích dẫn.",
+        "Hỗ trợ thu thập mẫu, khảo sát, nhập liệu hoặc làm sạch dữ liệu.",
+        "Chuẩn bị vật tư, hóa chất, thiết bị hoặc biểu mẫu nghiên cứu.",
+        "Ghi biên bản họp, cập nhật tiến độ và quản lý hồ sơ đề tài."
+      ],
+      "skills": [
+        "Cẩn thận",
+        "Quản lý tài liệu",
+        "Excel hoặc bảng tính",
+        "Kỷ luật dữ liệu"
+      ],
+      "degree": [
+        "Sinh viên năm cuối, cử nhân hoặc kỹ sư đúng chuyên ngành là lợi thế.",
+        "Không nhất thiết phải có bằng sau đại học, nhưng cần học nhanh, ghi chép chuẩn và tuân thủ quy trình.",
+        "Với phòng thí nghiệm, cần được đào tạo về an toàn, thao tác mẫu và quy trình thiết bị."
+      ],
+      "day": [
+        "Sáng rà soát danh sách công việc, tài liệu, mẫu hoặc dữ liệu cần hỗ trợ.",
+        "Trong ngày hỗ trợ thí nghiệm, khảo sát, nhập liệu, tìm tài liệu hoặc chuẩn bị hồ sơ.",
+        "Cuối ngày kiểm tra dữ liệu, lưu file, báo cáo phần việc đã hoàn thành và vấn đề phát sinh."
+      ],
+      "next": "Muốn lên nghiên cứu viên cần học phương pháp nghiên cứu, đọc tài liệu chuyên ngành, phân tích dữ liệu cơ bản và hiểu mục tiêu khoa học của đề tài."
+    },
+    {
+      "key": "chuyen-vien-nghien-cuu",
+      "title": "Chuyên viên nghiên cứu",
+      "short": "Phân tích vấn đề, tổng hợp dữ liệu, viết báo cáo và hỗ trợ ra quyết định dựa trên bằng chứng nghiên cứu.",
+      "subtitle": "Có thể làm trong viện, trường, doanh nghiệp, tổ chức phi lợi nhuận, cơ quan chính sách hoặc trung tâm nghiên cứu thị trường – công nghệ.",
+      "role": "Thực hiện nghiên cứu theo hướng ứng dụng, phân tích dữ liệu hoặc tổng hợp tri thức để phục vụ chính sách, sản phẩm, công nghệ, thị trường hoặc chiến lược tổ chức.",
+      "responsibilities": [
+        "Chuyển câu hỏi thực tiễn thành kế hoạch nghiên cứu có thể triển khai.",
+        "Tổng hợp dữ liệu và bằng chứng để đưa ra kết luận có cơ sở.",
+        "Trình bày kết quả nghiên cứu rõ ràng cho quản lý, chuyên gia hoặc đối tác."
+      ],
+      "tasks": [
+        "Xây dựng đề cương nghiên cứu hoặc khung phân tích.",
+        "Thu thập dữ liệu thứ cấp, phỏng vấn, khảo sát hoặc phân tích tài liệu.",
+        "Viết báo cáo nghiên cứu, bản tin chuyên đề hoặc khuyến nghị.",
+        "Trình bày kết quả cho nhóm sản phẩm, phòng R&D, ban lãnh đạo hoặc đối tác."
+      ],
+      "skills": [
+        "Tư duy phân tích",
+        "Tổng hợp thông tin",
+        "Viết báo cáo",
+        "Trình bày dữ liệu"
+      ],
+      "degree": [
+        "Đại học trở lên trong ngành phù hợp với lĩnh vực nghiên cứu.",
+        "Thạc sĩ là lợi thế với các vị trí nghiên cứu chính sách, công nghệ, y sinh, môi trường, kinh tế hoặc xã hội.",
+        "Ưu tiên người biết thống kê, phân tích dữ liệu, phương pháp định tính hoặc định lượng."
+      ],
+      "day": [
+        "Sáng cập nhật tài liệu, dữ liệu và yêu cầu nghiên cứu mới.",
+        "Trong ngày phân tích dữ liệu, viết báo cáo, trao đổi với chuyên gia hoặc họp với bộ phận liên quan.",
+        "Cuối ngày rà soát luận điểm, kiểm tra nguồn, chỉnh sửa báo cáo và cập nhật tiến độ."
+      ],
+      "next": "Có thể phát triển lên nghiên cứu viên chính, trưởng nhóm nghiên cứu, chuyên gia phân tích, R&D hoặc giảng viên tùy nền tảng học thuật."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Phương pháp nghiên cứu",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Đọc hiểu tài liệu khoa học",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Viết học thuật và báo cáo",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Đạo đức nghiên cứu và quản lý dữ liệu",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel hoặc Google Sheets",
+          "url": ""
+        },
+        {
+          "text": "R",
+          "url": ""
+        },
+        {
+          "text": "Python",
+          "url": ""
+        },
+        {
+          "text": "SPSS",
+          "url": ""
+        },
+        {
+          "text": "Zotero",
+          "url": ""
+        },
+        {
+          "text": "Mendeley",
+          "url": ""
+        },
+        {
+          "text": "GraphPad Prism",
+          "url": ""
+        },
+        {
+          "text": "NVivo",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ / học phần nên có",
+      "items": [
+        {
+          "text": "Phương pháp nghiên cứu khoa học",
+          "url": ""
+        },
+        {
+          "text": "Thống kê ứng dụng",
+          "url": ""
+        },
+        {
+          "text": "Đạo đức nghiên cứu",
+          "url": ""
+        },
+        {
+          "text": "An toàn phòng thí nghiệm",
+          "url": ""
+        },
+        {
+          "text": "Quản lý dự án nghiên cứu",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh học thuật",
+          "url": ""
+        },
+        {
+          "text": "Viết đề xuất tài trợ",
+          "url": ""
+        },
+        {
+          "text": "Công bố khoa học",
+          "url": ""
+        },
+        {
+          "text": "Sở hữu trí tuệ",
+          "url": ""
+        },
+        {
+          "text": "Chuyển giao công nghệ",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tìm kiếm và tóm tắt tài liệu",
+      "Cao",
+      "AI có thể hỗ trợ rà soát tài liệu, tóm tắt bài báo, gợi ý từ khóa và xây dựng bản đồ tri thức, nhưng người nghiên cứu vẫn phải kiểm tra nguồn, phương pháp và độ tin cậy."
+    ],
+    [
+      "Viết nháp báo cáo và bài báo",
+      "Trung bình – cao",
+      "AI hỗ trợ chỉnh ngôn ngữ, cấu trúc luận điểm và diễn đạt học thuật, nhưng không thay thế trách nhiệm khoa học, dữ liệu gốc và đóng góp mới."
+    ],
+    [
+      "Phân tích dữ liệu",
+      "Trung bình",
+      "AI và công cụ thống kê giúp tự động hóa một phần làm sạch, mô hình hóa và trực quan hóa dữ liệu, nhưng vẫn cần con người hiểu thiết kế nghiên cứu và diễn giải kết quả."
+    ],
+    [
+      "Thiết kế câu hỏi nghiên cứu và định hướng khoa học",
+      "Thấp – trung bình",
+      "AI có thể gợi ý hướng tiếp cận, nhưng câu hỏi nghiên cứu có giá trị cần hiểu sâu bối cảnh, khoảng trống tri thức, nguồn lực và khả năng ứng dụng."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng AI như công cụ hỗ trợ đọc tài liệu, viết nháp, phân tích dữ liệu và quản lý tri thức, không dùng để thay thế tư duy khoa học.",
+      "Học thống kê, phân tích dữ liệu, Python hoặc R để làm chủ quy trình xử lý dữ liệu thay vì phụ thuộc hoàn toàn vào công cụ.",
+      "Giữ năng lực kiểm chứng nguồn, phát hiện sai lệch, hiểu phương pháp và bảo vệ tính trung thực của dữ liệu.",
+      "Phát triển kỹ năng đặt câu hỏi nghiên cứu, thiết kế thí nghiệm, phản biện và diễn giải kết quả.",
+      "Nâng cấp tiếng Anh học thuật, công bố quốc tế, hợp tác liên ngành và chuyển giao kết quả nghiên cứu."
+    ]
+  },
+  "forecast": [
+    [
+      "Nghiên cứu khoa học được ưu tiên hơn trong chiến lược phát triển",
+      "Khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số được xác định là động lực quan trọng cho tăng trưởng, tạo thêm nhu cầu với nhân lực nghiên cứu có năng lực ứng dụng."
+    ],
+    [
+      "Ranh giới giữa nghiên cứu hàn lâm và R&D doanh nghiệp mờ dần",
+      "Nhiều nhà nghiên cứu sẽ cần làm việc gần hơn với doanh nghiệp, sản phẩm, sở hữu trí tuệ, chuyển giao công nghệ và tác động thực tiễn."
+    ],
+    [
+      "AI làm thay đổi cách làm nghiên cứu",
+      "Các phần việc tìm tài liệu, viết nháp, xử lý dữ liệu và mô phỏng sẽ được hỗ trợ mạnh, nhưng tiêu chuẩn về đạo đức, kiểm chứng và tính mới của nghiên cứu sẽ cao hơn."
+    ],
+    [
+      "Nghiên cứu liên ngành tăng mạnh",
+      "Các hướng như công nghệ sinh học, y sinh, môi trường, vật liệu mới, dữ liệu, trí tuệ nhân tạo, nông nghiệp công nghệ cao và khoa học sức khỏe sẽ cần đội ngũ kết hợp nhiều chuyên môn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "R&D (Nghiên cứu & Phát triển)",
+      "url": "/nghe-nghiep/rd-nghien-cuu-phat-trien",
+      "desc": "Phù hợp người muốn đưa tri thức nghiên cứu vào sản phẩm, quy trình, công nghệ hoặc giải pháp ứng dụng trong doanh nghiệp."
+    },
+    {
+      "title": "Giảng viên",
+      "url": "/nghe-nghiep/giang-vien",
+      "desc": "Phù hợp người có nền tảng học thuật tốt, thích giảng dạy, hướng dẫn sinh viên, công bố khoa học và phát triển chuyên môn dài hạn."
+    }
+  ],
+  "market": [
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều đại học, viện nghiên cứu, cơ quan quản lý, quỹ, tổ chức quốc tế và nhóm nghiên cứu trong các lĩnh vực khoa học tự nhiên, xã hội, y sinh, công nghệ và chính sách."
+    ],
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Sau sắp xếp đơn vị hành chính, khu vực TP.HCM mở rộng có lợi thế về đại học, bệnh viện, khu công nghệ cao, doanh nghiệp công nghệ, R&D, công nghệ sinh học và thị trường ứng dụng lớn."
+    ],
+    [
+      "Huế",
+      "Cao",
+      "Có nền tảng đại học, y dược, khoa học sự sống, di sản, môi trường và nghiên cứu liên ngành; phù hợp với nghiên cứu y sinh, sức khỏe, văn hóa và sinh thái."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có tiềm năng ở công nghệ, môi trường, biển, đô thị thông minh, đổi mới sáng tạo và hợp tác khu vực miền Trung."
+    ],
+    [
+      "Cần Thơ",
+      "Cao",
+      "Trung tâm nghiên cứu quan trọng của Đồng bằng sông Cửu Long, mạnh về nông nghiệp, thủy sản, môi trường, biến đổi khí hậu, công nghệ sinh học và phát triển vùng."
+    ],
+    [
+      "Đồng Nai mới",
+      "Trung bình – cao",
+      "Nhu cầu nghiên cứu ứng dụng và R&D gắn với công nghiệp, sản xuất, vật liệu, môi trường, logistics và chuỗi cung ứng."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Trung bình – cao",
+      "Có lợi thế công nghiệp điện tử, sản xuất công nghệ cao và nhu cầu nghiên cứu ứng dụng trong doanh nghiệp FDI."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ thời hạn đề tài, nghiệm thu, công bố, xin tài trợ, dữ liệu không như kỳ vọng và cạnh tranh học thuật.",
+        "Nghiên cứu thường có nhiều giai đoạn chậm, thử sai và cần kiên trì với kết quả chưa chắc chắn.",
+        "Người làm trong phòng thí nghiệm còn chịu áp lực về mẫu, hóa chất, thiết bị, an toàn và khả năng lặp lại kết quả."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Môi trường viện, trường thường linh hoạt hơn doanh nghiệp nhưng phụ thuộc mạnh vào deadline đề tài và mùa nghiệm thu.",
+        "Giai đoạn viết bài, chạy thí nghiệm, xử lý dữ liệu hoặc nộp hồ sơ tài trợ có thể phải làm ngoài giờ.",
+        "Khi lên trưởng nhóm hoặc trưởng phòng, thời gian bị chia giữa chuyên môn, quản lý, họp, tài trợ và hợp tác."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc với máy tính, tài liệu và dữ liệu trong thời gian dài dễ gây mỏi mắt, đau cổ vai gáy và căng thẳng tinh thần.",
+        "Với nghiên cứu phòng thí nghiệm, cần tuân thủ nghiêm an toàn hóa chất, sinh học, thiết bị và chất thải.",
+        "Cần quản lý nhịp làm việc, giấc ngủ và áp lực tâm lý khi kết quả nghiên cứu kéo dài hoặc thất bại nhiều lần."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Đam mê khoa học là cần thiết nhưng không đủ; người làm nghiên cứu còn phải biết viết, xin tài trợ, hợp tác và bảo vệ kết quả.",
+        "Thu nhập ban đầu có thể không cao bằng nhiều nghề công nghệ hoặc kinh doanh, nhưng có thể tăng mạnh nếu đi vào R&D, dự án quốc tế, tư vấn chuyên môn hoặc lãnh đạo nghiên cứu.",
+        "Công bố khoa học không chỉ là viết hay mà còn phụ thuộc vào câu hỏi nghiên cứu tốt, phương pháp chặt chẽ, dữ liệu sạch và mạng lưới chuyên môn."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ đọc tài liệu mà không biết biến thành câu hỏi nghiên cứu cụ thể.",
+    "Thu thập dữ liệu thiếu chuẩn, không lưu dữ liệu gốc hoặc không ghi chép quy trình đầy đủ.",
+    "Quá phụ thuộc vào AI, phần mềm hoặc người hướng dẫn mà không hiểu phương pháp.",
+    "Không học thống kê, phân tích dữ liệu và kỹ năng viết học thuật.",
+    "Không xây dựng mạng lưới hợp tác, không tham gia hội thảo hoặc nhóm nghiên cứu.",
+    "Xem nhẹ đạo đức nghiên cứu, trích dẫn, quyền tác giả và sở hữu trí tuệ.",
+    "Chỉ tập trung công bố mà bỏ qua khả năng ứng dụng, chuyển giao hoặc tác động thực tiễn."
+  ],
+  "faq": [
+    [
+      "Nghề nghiên cứu khoa học có cần bằng tiến sĩ không?",
+      "Không phải mọi vị trí đều cần tiến sĩ. Trợ lý nghiên cứu, chuyên viên nghiên cứu hoặc nghiên cứu viên ở một số đơn vị có thể bắt đầu từ đại học hoặc thạc sĩ. Tuy nhiên, nếu muốn đi sâu học thuật, chủ trì đề tài lớn, làm giảng viên đại học hoặc lên cấp lãnh đạo nghiên cứu, bằng tiến sĩ là lợi thế rất lớn và trong nhiều trường hợp gần như bắt buộc."
+    ],
+    [
+      "Nghề nghiên cứu khoa học có thu nhập cao không?",
+      "Thu nhập khởi điểm thường không quá cao nếu làm trong viện, trường hoặc đề tài công. Thu nhập dài hạn có thể tốt hơn khi làm R&D doanh nghiệp, dự án quốc tế, tư vấn chuyên môn, chuyển giao công nghệ, sở hữu trí tuệ hoặc giữ vai trò quản lý nghiên cứu."
+    ],
+    [
+      "AI có thay thế nhà nghiên cứu không?",
+      "AI sẽ thay đổi mạnh cách làm nghiên cứu, đặc biệt ở đọc tài liệu, viết nháp, phân tích dữ liệu và mô phỏng. Tuy nhiên, AI khó thay thế hoàn toàn năng lực đặt câu hỏi mới, thiết kế phương pháp, kiểm chứng kết quả, chịu trách nhiệm đạo đức và tạo đóng góp khoa học thực sự."
+    ],
+    [
+      "Người mới nên bắt đầu từ đâu?",
+      "Nên bắt đầu từ việc tham gia nhóm nghiên cứu, làm trợ lý nghiên cứu, học phương pháp nghiên cứu, đọc bài báo khoa học, rèn thống kê, quản lý tài liệu, tiếng Anh học thuật và kỹ năng viết báo cáo."
+    ],
+    [
+      "Nghiên cứu khoa học khác R&D như thế nào?",
+      "Nghiên cứu khoa học có thể thiên về tạo tri thức, kiểm chứng giả thuyết hoặc phát triển phương pháp. R&D trong doanh nghiệp thường tập trung hơn vào sản phẩm, quy trình, công nghệ, thử nghiệm thị trường và giá trị thương mại."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Quốc gia Hà Nội",
+      "strength": "Mạnh về khoa học cơ bản, công nghệ, khoa học sự sống, dữ liệu, y dược, khoa học xã hội và hệ sinh thái nghiên cứu liên ngành.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Quốc gia TP.HCM",
+      "strength": "Có nền tảng tốt về khoa học tự nhiên, công nghệ, công nghệ sinh học, vật liệu, dữ liệu và kết nối doanh nghiệp tại khu vực phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Bách khoa Hà Nội",
+      "strength": "Phù hợp người muốn theo nghiên cứu kỹ thuật, công nghệ, vật liệu, tự động hóa, dữ liệu, năng lượng và đổi mới sáng tạo ứng dụng.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Khoa học Tự nhiên – ĐHQG TP.HCM",
+      "strength": "Mạnh về khoa học cơ bản, công nghệ sinh học, hóa học, vật lý, môi trường, toán, thống kê và khoa học dữ liệu.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Khoa học Tự nhiên – ĐHQG Hà Nội",
+      "strength": "Có thế mạnh về khoa học cơ bản, khoa học sự sống, môi trường, vật liệu, toán, vật lý, hóa học và nghiên cứu liên ngành.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Nông nghiệp Việt Nam",
+      "strength": "Phù hợp với nghiên cứu nông nghiệp, công nghệ sinh học, giống cây trồng, chăn nuôi, thủy sản, môi trường và phát triển bền vững.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Nghiên cứu khoa học là nghề dành cho người có trí tò mò, kiên trì, tư duy phản biện và mong muốn tạo ra tri thức hoặc giải pháp mới. Đây không phải con đường nhanh, nhưng có giá trị dài hạn nếu người làm nghiên cứu biết kết hợp chuyên môn sâu với dữ liệu, tiếng Anh học thuật, công bố, hợp tác, đạo đức nghiên cứu, sở hữu trí tuệ và chuyển giao ứng dụng. Trong bối cảnh Việt Nam ưu tiên khoa học công nghệ, đổi mới sáng tạo và chuyển đổi số, cơ hội sẽ tốt hơn cho những nhà nghiên cứu có năng lực liên ngành, biết dùng AI đúng cách và gắn nghiên cứu với nhu cầu thực tiễn."
+}

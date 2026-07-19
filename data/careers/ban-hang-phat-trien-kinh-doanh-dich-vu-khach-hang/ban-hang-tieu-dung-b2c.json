@@ -1,0 +1,687 @@
+{
+  "context": {
+    "field": "Bán hàng – Phát triển kinh doanh – Dịch vụ khách hàng",
+    "fieldUrl": "/linh-vuc/ban-hang-phat-trien-kinh-doanh-dich-vu-khach-hang",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Bán hàng tiêu dùng (B2C Sales)",
+  "lead": "B2C Sales là nghề bán hàng trực tiếp cho người tiêu dùng cá nhân, phù hợp với người thích giao tiếp, thuyết phục, tư vấn nhu cầu và tạo doanh thu nhanh. Nghề này có mặt trong bán lẻ, thời trang, mỹ phẩm, điện máy, ô tô – xe máy, giáo dục, bảo hiểm, bất động sản, dịch vụ làm đẹp, chăm sóc sức khỏe, du lịch và nhiều ngành tiêu dùng khác. Để đi xa, người làm B2C Sales không nên chỉ dựa vào sự hoạt ngôn mà cần hiểu hành vi khách hàng, quy trình bán hàng, chăm sóc sau bán, dữ liệu bán lẻ, quản lý đội nhóm, vận hành cửa hàng và kênh bán hàng số.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích giao tiếp",
+        "ci-good"
+      ],
+      [
+        "Có tinh thần bán hàng",
+        "ci-good"
+      ],
+      [
+        "Chịu áp lực doanh số",
+        "ci-good"
+      ],
+      [
+        "Thu nhập biến động theo kết quả",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại tiếp xúc khách hàng",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Thuyết phục",
+        "Rất cao"
+      ],
+      [
+        "Logic số liệu",
+        "Trung bình"
+      ],
+      [
+        "Chăm sóc khách hàng",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Biết lắng nghe nhu cầu thật của khách thay vì chỉ nói nhiều.",
+      "Kiên trì theo đuổi mục tiêu doanh số nhưng không bán hàng bằng cách gây áp lực quá mức.",
+      "Hiểu sản phẩm, chính sách giá, khuyến mãi, bảo hành và quy trình xử lý phản hồi.",
+      "Biết dùng dữ liệu khách hàng, lịch sử mua hàng và công cụ số để tăng tỷ lệ chốt đơn."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Bán hàng tiêu dùng (B2C Sales)"
+    ],
+    [
+      "Tên tiếng Việt",
+      "Bán hàng tiêu dùng (cho khách hàng cá nhân)"
+    ],
+    [
+      "Tên quốc tế",
+      "Business-to-Consumer Sales"
+    ],
+    [
+      "Lĩnh vực",
+      "Bán hàng – phát triển kinh doanh – dịch vụ khách hàng"
+    ],
+    [
+      "Nhóm tính chất",
+      "Giao tiếp, tư vấn, doanh số, dịch vụ"
+    ],
+    [
+      "Thời gian ổn định",
+      "1–3 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–38"
+    ],
+    [
+      "Môi trường",
+      "Cửa hàng, showroom, trung tâm thương mại, điểm bán, kênh trực tuyến, sàn thương mại điện tử, mạng xã hội"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật xu hướng thị trường",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Khách hàng cũ, khách hàng giới thiệu, quản lý cửa hàng, đội marketing, chăm sóc khách hàng, kho vận, đối tác thanh toán, nhà cung cấp"
+    ]
+  ],
+  "path": [
+    {
+      "key": "sales-staff",
+      "title": "Nhân viên bán hàng",
+      "income": "7–15 triệu/tháng, có thể cao hơn nếu có hoa hồng tốt",
+      "desc": "Cấp khởi đầu trong nghề B2C Sales, trực tiếp tư vấn, giới thiệu sản phẩm, xử lý câu hỏi và hỗ trợ khách hoàn tất mua hàng.",
+      "insight": "Đây là giai đoạn học nền tảng về sản phẩm, khách hàng và quy trình bán hàng. Người mới nên tập trung vào thái độ phục vụ, khả năng lắng nghe, kỹ năng hỏi nhu cầu và xử lý từ chối thay vì chỉ cố nói thật nhiều.",
+      "tasks": [
+        "Đón tiếp và tư vấn khách hàng",
+        "Giới thiệu sản phẩm, dịch vụ và chương trình ưu đãi",
+        "Hỗ trợ khách chọn sản phẩm phù hợp",
+        "Cập nhật doanh số, tồn kho cơ bản và thông tin khách hàng"
+      ],
+      "skills": [
+        "Giao tiếp cơ bản",
+        "Hiểu sản phẩm",
+        "Tư vấn nhu cầu",
+        "Xử lý tình huống tại điểm bán"
+      ],
+      "next": [
+        "Nắm chắc sản phẩm, giá, chính sách đổi trả và bảo hành",
+        "Biết đặt câu hỏi để hiểu nhu cầu khách hàng",
+        "Rèn kỹ năng xử lý từ chối và chốt đơn lịch sự",
+        "Đạt doanh số ổn định trong nhiều tháng liên tiếp"
+      ],
+      "fdi": {
+        "salary": "10–20 triệu/tháng, tùy ngành và hoa hồng",
+        "english": "Tiếng Anh giao tiếp cơ bản là lợi thế ở cửa hàng quốc tế, trung tâm thương mại, du lịch, thời trang, mỹ phẩm, điện máy hoặc dịch vụ cao cấp.",
+        "skills": "Dịch vụ khách hàng, quy trình bán lẻ, phần mềm bán hàng, chăm sóc sau bán và tuân thủ tiêu chuẩn thương hiệu.",
+        "discipline": "Yêu cầu cao về đúng giờ, tác phong, báo cáo doanh số, tiêu chuẩn phục vụ và trải nghiệm khách hàng."
+      }
+    },
+    {
+      "key": "senior-sales-specialist",
+      "title": "Chuyên viên bán hàng cấp cao",
+      "income": "12–30 triệu/tháng, ngành giá trị cao có thể cao hơn",
+      "desc": "Vị trí bán hàng có kinh nghiệm, thường phụ trách khách hàng khó hơn, sản phẩm giá trị cao hơn, đào tạo nhân viên mới hoặc hỗ trợ cửa hàng đạt doanh số.",
+      "insight": "Đây là bước chuyển từ bán hàng theo cảm tính sang bán hàng có phương pháp. Người làm tốt cần biết phân loại khách hàng, theo dõi cơ hội bán hàng, bán thêm, bán chéo và giữ chân khách cũ.",
+      "tasks": [
+        "Tư vấn khách hàng có nhu cầu phức tạp",
+        "Theo dõi khách tiềm năng và khách quay lại",
+        "Bán thêm, bán chéo và chăm sóc sau bán",
+        "Hỗ trợ đào tạo nhân viên mới"
+      ],
+      "skills": [
+        "Thuyết phục nâng cao",
+        "Quản lý khách hàng tiềm năng",
+        "Chăm sóc sau bán",
+        "Phân tích doanh số cá nhân"
+      ],
+      "next": [
+        "Duy trì doanh số cá nhân vượt chỉ tiêu",
+        "Biết hướng dẫn nhân viên mới cách tư vấn và chốt đơn",
+        "Hiểu dữ liệu bán hàng, tỷ lệ chuyển đổi và giá trị đơn hàng",
+        "Rèn kỹ năng xử lý khiếu nại và bảo vệ trải nghiệm khách hàng"
+      ],
+      "fdi": {
+        "salary": "18–40 triệu/tháng, tùy ngành và cơ chế thưởng",
+        "english": "Cần giao tiếp cơ bản đến khá nếu làm trong môi trường khách quốc tế hoặc thương hiệu nước ngoài.",
+        "skills": "Quản lý khách hàng, bán hàng theo quy trình, phần mềm quản lý quan hệ khách hàng, kỹ năng trình bày sản phẩm.",
+        "discipline": "Đòi hỏi minh bạch trong báo cáo, tuân thủ quy trình bán hàng, bảo mật dữ liệu khách hàng và tiêu chuẩn thương hiệu."
+      }
+    },
+    {
+      "key": "store-manager",
+      "title": "Cửa hàng trưởng",
+      "income": "18–40 triệu/tháng, tùy quy mô cửa hàng và thưởng doanh số",
+      "desc": "Người chịu trách nhiệm vận hành cửa hàng, doanh số, nhân sự, hàng hóa, trưng bày, dịch vụ khách hàng và kỷ luật bán hàng tại điểm bán.",
+      "insight": "Cửa hàng trưởng không chỉ là người bán giỏi nhất mà phải biết quản lý đội nhóm, ca làm, tồn kho, khiếu nại, chi phí và trải nghiệm khách hàng.",
+      "tasks": [
+        "Quản lý doanh số và mục tiêu cửa hàng",
+        "Sắp xếp ca làm, đào tạo và giám sát nhân viên",
+        "Kiểm soát hàng hóa, trưng bày, tồn kho và thất thoát",
+        "Xử lý khiếu nại và đảm bảo chất lượng phục vụ"
+      ],
+      "skills": [
+        "Quản lý đội nhóm",
+        "Vận hành cửa hàng",
+        "Phân tích doanh số",
+        "Xử lý khiếu nại"
+      ],
+      "next": [
+        "Biết đọc báo cáo doanh số, tỷ lệ chuyển đổi, giá trị đơn hàng và tồn kho",
+        "Xây dựng đội ngũ bán hàng ổn định",
+        "Kiểm soát thất thoát, ca làm và tiêu chuẩn phục vụ",
+        "Có khả năng quản lý nhiều điểm bán hoặc hỗ trợ khai trương cửa hàng mới"
+      ],
+      "fdi": {
+        "salary": "30–60 triệu/tháng, tùy thương hiệu và quy mô cửa hàng",
+        "english": "Tiếng Anh làm việc là lợi thế lớn ở thương hiệu bán lẻ quốc tế hoặc trung tâm thương mại cao cấp.",
+        "skills": "Quản lý bán lẻ, huấn luyện nhân viên, báo cáo doanh số, quản lý tồn kho, tiêu chuẩn trải nghiệm khách hàng.",
+        "discipline": "Áp lực cao về doanh số, tiêu chuẩn vận hành, kiểm kê, kiểm soát thất thoát và hình ảnh thương hiệu."
+      }
+    },
+    {
+      "key": "area-manager",
+      "title": "Quản lý khu vực",
+      "income": "35–80 triệu/tháng",
+      "desc": "Quản lý nhiều cửa hàng hoặc điểm bán trong một khu vực, chịu trách nhiệm doanh số, nhân sự quản lý, tiêu chuẩn vận hành và tăng trưởng khu vực.",
+      "insight": "Ở cấp này, năng lực bán hàng cá nhân không còn đủ. Người làm tốt cần biết quản lý qua người khác, phân tích dữ liệu bán lẻ, chuẩn hóa vận hành và xử lý vấn đề giữa nhiều cửa hàng.",
+      "tasks": [
+        "Quản lý doanh số nhiều cửa hàng",
+        "Huấn luyện và đánh giá cửa hàng trưởng",
+        "Kiểm tra tiêu chuẩn trưng bày, dịch vụ và vận hành",
+        "Phân tích dữ liệu bán hàng để cải thiện hiệu quả khu vực"
+      ],
+      "skills": [
+        "Quản lý đa điểm bán",
+        "Huấn luyện quản lý cấp dưới",
+        "Phân tích dữ liệu bán lẻ",
+        "Giải quyết vấn đề hệ thống"
+      ],
+      "next": [
+        "Biết xây dựng kế hoạch tăng trưởng khu vực",
+        "Có năng lực phát triển đội ngũ cửa hàng trưởng",
+        "Hiểu tài chính bán lẻ, chi phí vận hành và hiệu quả từng điểm bán",
+        "Phối hợp tốt với marketing, nhân sự, kho vận và thương mại điện tử"
+      ],
+      "fdi": {
+        "salary": "60–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc nếu báo cáo cho lãnh đạo vùng, thương hiệu quốc tế hoặc tham gia đào tạo khu vực.",
+        "skills": "Quản lý chuỗi cửa hàng, phân tích dữ liệu, huấn luyện đội ngũ, kiểm soát vận hành và lập kế hoạch khu vực.",
+        "discipline": "Yêu cầu cao về kết quả kinh doanh, kỷ luật báo cáo, kiểm soát tiêu chuẩn và khả năng đi công tác thường xuyên."
+      }
+    },
+    {
+      "key": "retail-sales-director",
+      "title": "Giám đốc bán lẻ",
+      "income": "70–200+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong lộ trình B2C Sales, chịu trách nhiệm chiến lược bán lẻ, doanh thu hệ thống, lợi nhuận, mở rộng điểm bán, trải nghiệm khách hàng và phát triển đội ngũ.",
+      "insight": "Ở cấp giám đốc bán lẻ, bán hàng chỉ là nền tảng. Điều quan trọng hơn là chiến lược tăng trưởng, quản trị chuỗi, tài chính bán lẻ, dữ liệu khách hàng, xây dựng thương hiệu và năng lực phối hợp đa phòng ban.",
+      "tasks": [
+        "Xây dựng chiến lược bán lẻ và mục tiêu doanh thu",
+        "Quản lý hệ thống cửa hàng, khu vực và đội ngũ quản lý",
+        "Phối hợp với marketing, thương mại điện tử, kho vận, tài chính và nhân sự",
+        "Ra quyết định về mở rộng điểm bán, danh mục sản phẩm, chính sách giá và trải nghiệm khách hàng"
+      ],
+      "skills": [
+        "Chiến lược bán lẻ",
+        "Quản trị chuỗi cửa hàng",
+        "Tài chính bán lẻ",
+        "Lãnh đạo cấp cao"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc kinh doanh",
+        "Điều hành doanh nghiệp bán lẻ hoặc nhượng quyền",
+        "Tư vấn chiến lược bán lẻ và trải nghiệm khách hàng",
+        "Phát triển mô hình bán hàng đa kênh"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô hệ thống",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, nhà cung cấp quốc tế, lãnh đạo vùng hoặc đối tác chiến lược.",
+        "skills": "Chiến lược bán lẻ, quản trị hệ thống, phân tích dữ liệu khách hàng, tài chính bán lẻ, phát triển đội ngũ và quản trị thay đổi.",
+        "discipline": "Áp lực rất cao về doanh thu, lợi nhuận, tăng trưởng, tiêu chuẩn thương hiệu và năng lực điều hành toàn hệ thống."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nhan-vien-ban-hang",
+      "title": "Nhân viên bán hàng",
+      "short": "Tư vấn, giới thiệu sản phẩm và hỗ trợ khách hàng mua hàng tại cửa hàng, điểm bán hoặc kênh trực tuyến.",
+      "subtitle": "Vị trí phổ biến nhất để bắt đầu nghề B2C Sales.",
+      "role": "Tiếp xúc trực tiếp với khách hàng cá nhân, hiểu nhu cầu, giới thiệu sản phẩm phù hợp và hỗ trợ hoàn tất đơn hàng.",
+      "responsibilities": [
+        "Đảm bảo khách hàng được tư vấn rõ ràng, đúng nhu cầu.",
+        "Đạt chỉ tiêu doanh số cá nhân hoặc theo ca.",
+        "Giữ hình ảnh điểm bán, sản phẩm và thái độ phục vụ chuyên nghiệp."
+      ],
+      "tasks": [
+        "Chào đón khách và hỏi nhu cầu.",
+        "Giới thiệu tính năng, lợi ích, giá và chương trình ưu đãi.",
+        "Hỗ trợ thanh toán, đổi trả, bảo hành hoặc giao hàng.",
+        "Cập nhật thông tin khách hàng và báo cáo doanh số."
+      ],
+      "skills": [
+        "Giao tiếp",
+        "Tư vấn sản phẩm",
+        "Xử lý từ chối",
+        "Tác phong dịch vụ"
+      ],
+      "degree": [
+        "Tốt nghiệp trung học phổ thông, trung cấp, cao đẳng hoặc đại học tùy ngành hàng.",
+        "Một số ngành giá trị cao như ô tô, bảo hiểm, giáo dục, bất động sản hoặc tài chính tiêu dùng thường ưu tiên cao đẳng, đại học và khả năng tư vấn tốt."
+      ],
+      "day": [
+        "Sáng kiểm tra sản phẩm, chương trình bán hàng và mục tiêu trong ngày.",
+        "Trong ca tiếp khách, tư vấn, chốt đơn và xử lý câu hỏi.",
+        "Cuối ca cập nhật doanh số, khách tiềm năng, tồn kho và việc cần bàn giao."
+      ],
+      "next": "Muốn lên chuyên viên bán hàng cấp cao cần đạt doanh số ổn định, hiểu sản phẩm sâu, biết chăm sóc khách cũ và có khả năng xử lý tình huống khó."
+    },
+    {
+      "key": "tu-van-ban-hang",
+      "title": "Tư vấn bán hàng",
+      "short": "Tập trung phân tích nhu cầu khách hàng và tư vấn giải pháp, sản phẩm hoặc gói dịch vụ phù hợp.",
+      "subtitle": "Phù hợp với ngành cần giải thích nhiều như giáo dục, làm đẹp, chăm sóc sức khỏe, ô tô, nội thất, bảo hiểm hoặc dịch vụ cao cấp.",
+      "role": "Đóng vai trò tư vấn viên, giúp khách hiểu lựa chọn phù hợp và ra quyết định mua hàng dựa trên nhu cầu thực tế.",
+      "responsibilities": [
+        "Hiểu nhu cầu, ngân sách, băn khoăn và tiêu chí lựa chọn của khách.",
+        "Tư vấn sản phẩm hoặc gói dịch vụ phù hợp thay vì chỉ giới thiệu chung chung.",
+        "Theo dõi khách tiềm năng và chăm sóc sau tư vấn."
+      ],
+      "tasks": [
+        "Khai thác nhu cầu bằng câu hỏi.",
+        "So sánh các lựa chọn sản phẩm hoặc gói dịch vụ.",
+        "Giải thích chính sách giá, ưu đãi, bảo hành, thanh toán hoặc hợp đồng.",
+        "Theo dõi khách sau buổi tư vấn để tăng tỷ lệ chốt đơn."
+      ],
+      "skills": [
+        "Lắng nghe",
+        "Tư vấn nhu cầu",
+        "Thuyết phục",
+        "Theo dõi khách tiềm năng"
+      ],
+      "degree": [
+        "Tùy ngành hàng, có thể yêu cầu từ trung cấp đến đại học.",
+        "Ngành dịch vụ chuyên môn hoặc sản phẩm giá trị cao thường cần kiến thức ngành, khả năng trình bày và xử lý phản đối tốt."
+      ],
+      "day": [
+        "Sáng rà soát danh sách khách hẹn, khách quan tâm và chương trình bán hàng.",
+        "Trong ngày tư vấn trực tiếp, gọi điện, nhắn tin hoặc tư vấn qua kênh trực tuyến.",
+        "Cuối ngày cập nhật trạng thái khách, lý do chưa mua và kế hoạch chăm sóc tiếp theo."
+      ],
+      "next": "Có thể phát triển thành chuyên viên bán hàng cấp cao, trưởng nhóm bán hàng hoặc cửa hàng trưởng nếu có năng lực quản lý đội nhóm."
+    },
+    {
+      "key": "quan-ly-cua-hang",
+      "title": "Quản lý cửa hàng",
+      "short": "Quản lý doanh số, nhân sự, hàng hóa, trưng bày, dịch vụ khách hàng và vận hành cửa hàng.",
+      "subtitle": "Vai trò quan trọng trong bán lẻ, thường là bước đệm lên quản lý khu vực.",
+      "role": "Điều hành hoạt động hằng ngày của cửa hàng, đảm bảo doanh số, tiêu chuẩn phục vụ, hàng hóa và đội ngũ vận hành ổn định.",
+      "responsibilities": [
+        "Đạt mục tiêu doanh số và chỉ tiêu vận hành của cửa hàng.",
+        "Quản lý, đào tạo và đánh giá nhân viên bán hàng.",
+        "Kiểm soát hàng hóa, tồn kho, thất thoát, trưng bày và trải nghiệm khách hàng."
+      ],
+      "tasks": [
+        "Phân ca và giao mục tiêu cho nhân viên.",
+        "Theo dõi doanh số theo ngày, tuần, tháng.",
+        "Kiểm tra trưng bày, tồn kho, vệ sinh, hình ảnh cửa hàng.",
+        "Xử lý khiếu nại, đổi trả và tình huống phát sinh."
+      ],
+      "skills": [
+        "Quản lý cửa hàng",
+        "Huấn luyện nhân viên",
+        "Phân tích doanh số",
+        "Xử lý khiếu nại"
+      ],
+      "degree": [
+        "Thường không bắt buộc đúng ngành nếu có kinh nghiệm bán hàng và quản lý cửa hàng.",
+        "Cao đẳng hoặc đại học về kinh doanh, marketing, quản trị, bán lẻ hoặc dịch vụ là lợi thế."
+      ],
+      "day": [
+        "Sáng kiểm tra nhân sự, hàng hóa, mục tiêu ngày và tình trạng cửa hàng.",
+        "Trong ngày theo dõi tư vấn, hỗ trợ chốt đơn, xử lý khiếu nại và kiểm soát vận hành.",
+        "Cuối ngày chốt doanh số, kiểm tồn, đánh giá ca làm và báo cáo cho cấp trên."
+      ],
+      "next": "Muốn lên quản lý khu vực cần chứng minh khả năng phát triển đội ngũ, ổn định doanh số và chuẩn hóa vận hành cửa hàng."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Giao tiếp bán hàng",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Tư vấn nhu cầu khách hàng",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Chốt đơn và xử lý từ chối",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Chăm sóc sau bán",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích doanh số bán lẻ",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Phần mềm bán hàng tại điểm bán",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý quan hệ khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Excel hoặc Google Sheets",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý tồn kho",
+          "url": ""
+        },
+        {
+          "text": "Nền tảng thương mại điện tử",
+          "url": ""
+        },
+        {
+          "text": "Công cụ nhắn tin và chăm sóc khách hàng",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ bán hàng chuyên nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ dịch vụ khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý bán lẻ",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý cửa hàng",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Kỹ năng bán hàng đa kênh",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng livestream bán hàng",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh giao tiếp trong bán lẻ",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Trả lời câu hỏi sản phẩm cơ bản",
+      "Cao",
+      "Chatbot và trợ lý AI có thể trả lời thông tin giá, tồn kho, chính sách, bảo hành và câu hỏi lặp lại của khách hàng."
+    ],
+    [
+      "Gợi ý sản phẩm và cá nhân hóa ưu đãi",
+      "Trung bình – cao",
+      "AI có thể phân tích lịch sử mua hàng để gợi ý sản phẩm, nhắc mua lại hoặc đề xuất khuyến mãi phù hợp."
+    ],
+    [
+      "Chốt đơn với khách còn phân vân",
+      "Trung bình",
+      "AI hỗ trợ kịch bản tư vấn và chăm sóc khách, nhưng khách vẫn cần sự tin cậy, cảm xúc và xử lý linh hoạt từ con người."
+    ],
+    [
+      "Quản lý cửa hàng và đội ngũ",
+      "Thấp – trung bình",
+      "AI hỗ trợ báo cáo, dự báo doanh số, phân ca và tồn kho, nhưng quản lý con người, văn hóa phục vụ và xử lý sự cố vẫn cần người chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ học nói chuyện với khách mà phải biết dùng dữ liệu khách hàng, lịch sử mua hàng và công cụ chăm sóc khách.",
+      "Phát triển kỹ năng tư vấn có chiều sâu, xử lý phản đối và tạo niềm tin thay vì chỉ đọc kịch bản bán hàng.",
+      "Học bán hàng đa kênh: cửa hàng, mạng xã hội, sàn thương mại điện tử, điện thoại, tin nhắn và livestream.",
+      "Biết phân tích các chỉ số như doanh số, tỷ lệ chuyển đổi, giá trị đơn hàng, tỷ lệ khách quay lại và tồn kho.",
+      "Nâng cấp lên quản lý đội nhóm, vận hành cửa hàng và trải nghiệm khách hàng để giảm rủi ro bị thay thế bởi tự động hóa."
+    ]
+  },
+  "forecast": [
+    [
+      "Bán hàng đơn giản sẽ bị tự động hóa nhiều hơn",
+      "Các câu hỏi lặp lại, giới thiệu sản phẩm cơ bản, nhắc khuyến mãi và chăm sóc khách sau mua sẽ được chatbot, phần mềm và AI hỗ trợ mạnh."
+    ],
+    [
+      "Bán hàng trực tiếp vẫn quan trọng ở sản phẩm cần niềm tin",
+      "Những ngành như ô tô, bất động sản, giáo dục, làm đẹp, bảo hiểm, sản phẩm cao cấp và dịch vụ cá nhân vẫn cần người tư vấn có kỹ năng."
+    ],
+    [
+      "Bán lẻ chuyển mạnh sang đa kênh",
+      "Người bán hàng giỏi trong tương lai cần kết hợp điểm bán, mạng xã hội, nội dung ngắn, livestream, dữ liệu khách hàng và chăm sóc sau bán."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Chăm sóc khách hàng",
+      "url": "/nghe-nghiep/cham-soc-khach-hang",
+      "desc": "Phù hợp người mạnh về giao tiếp, xử lý khiếu nại, giữ chân khách hàng và nâng cao trải nghiệm sau bán."
+    },
+    {
+      "title": "Kinh doanh online",
+      "url": "/nghe-nghiep/kinh-doanh-online",
+      "desc": "Gần với B2C Sales ở kỹ năng tư vấn, chốt đơn và chăm sóc khách nhưng chuyển trọng tâm sang kênh số."
+    },
+    {
+      "title": "Livestream bán hàng",
+      "url": "/nghe-nghiep/livestream-ban-hang",
+      "desc": "Phù hợp người có khả năng nói trước camera, giới thiệu sản phẩm, tạo tương tác và chốt đơn theo thời gian thực."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Trung tâm bán lẻ, dịch vụ, thương mại điện tử, thời trang, mỹ phẩm, điện máy, giáo dục, bất động sản và tiêu dùng cao cấp; sau sắp xếp hành chính 2025, quy mô thị trường vùng đô thị phía Nam càng lớn hơn."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhu cầu lớn trong bán lẻ, dịch vụ, giáo dục, tài chính tiêu dùng, ô tô, bất động sản, thời trang, mỹ phẩm và chuỗi cửa hàng."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Mạnh về du lịch, dịch vụ, bán lẻ, khách sạn, nhà hàng, trung tâm thương mại và tiêu dùng đô thị."
+    ],
+    [
+      "Cần Thơ",
+      "Trung bình – cao",
+      "Trung tâm thương mại và dịch vụ của vùng Tây Nam Bộ, phù hợp bán lẻ, điện máy, giáo dục, tài chính tiêu dùng và dịch vụ cá nhân."
+    ],
+    [
+      "Hải Phòng",
+      "Cao",
+      "Nhu cầu tốt từ đô thị cảng, logistics, công nghiệp, bán lẻ, ô tô, điện máy, dịch vụ và tiêu dùng của nhóm lao động – chuyên gia."
+    ],
+    [
+      "Đồng Nai",
+      "Cao",
+      "Sau sắp xếp hành chính 2025, thị trường công nghiệp, đô thị vệ tinh, khu dân cư và lao động trẻ tạo nhu cầu bán lẻ, dịch vụ, xe máy, điện máy và tiêu dùng thiết yếu."
+    ],
+    [
+      "Bắc Ninh",
+      "Cao",
+      "Thị trường công nghiệp – đô thị phát triển mạnh, nhu cầu bán lẻ, dịch vụ, nhà ở, tài chính tiêu dùng và sản phẩm phục vụ chuyên gia, công nhân, hộ gia đình tăng ổn định."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực lớn nhất đến từ doanh số, tỷ lệ chốt đơn, khách hàng khó tính và cạnh tranh giữa các điểm bán.",
+        "Cuối tháng, mùa khuyến mãi, ngày lễ, khai trương hoặc chiến dịch bán hàng thường rất bận.",
+        "Thu nhập có thể biến động nếu phụ thuộc nhiều vào hoa hồng và thưởng doanh số."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nhiều vị trí bán lẻ làm theo ca, cuối tuần, buổi tối hoặc ngày lễ nên lịch sinh hoạt có thể lệch với giờ hành chính.",
+        "Cửa hàng trưởng và quản lý khu vực có quyền chủ động hơn nhưng phải chịu trách nhiệm khi cửa hàng có sự cố.",
+        "Ngành bán hàng trực tuyến và livestream có thể linh hoạt hơn nhưng thường phải làm vào khung giờ khách hàng hoạt động mạnh."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Đứng nhiều, nói nhiều và làm ca dài có thể gây mệt mỏi, đau chân, khàn giọng hoặc căng thẳng.",
+        "Áp lực doanh số kéo dài dễ ảnh hưởng tinh thần nếu không biết quản lý cảm xúc.",
+        "Người làm bán hàng cần giữ năng lượng, ngoại hình, giọng nói và thái độ phục vụ ổn định."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Người bán hàng giỏi không phải lúc nào cũng nói nhiều; họ thường hỏi đúng, nghe kỹ và tư vấn đúng nhu cầu.",
+        "Bán hàng B2C có thể bắt đầu dễ nhưng để đi xa cần học quản lý, số liệu, vận hành và trải nghiệm khách hàng.",
+        "Nhiều cơ hội thu nhập cao nằm ở ngành có giá trị đơn hàng lớn hoặc hệ thống hoa hồng rõ ràng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ cố chốt đơn mà không hiểu nhu cầu thật của khách hàng.",
+    "Không học kỹ sản phẩm, chính sách giá, bảo hành, đổi trả và điểm khác biệt so với đối thủ.",
+    "Bỏ quên chăm sóc sau bán nên mất cơ hội khách quay lại hoặc giới thiệu khách mới.",
+    "Không ghi nhận dữ liệu khách hàng, lịch sử tư vấn và lý do khách chưa mua.",
+    "Ngại học bán hàng online, livestream, công cụ chăm sóc khách và phân tích doanh số."
+  ],
+  "faq": [
+    [
+      "B2C Sales có dễ xin việc không?",
+      "Có. Đây là nhóm nghề có nhu cầu tuyển dụng lớn vì hầu hết doanh nghiệp bán sản phẩm hoặc dịch vụ cho người tiêu dùng đều cần đội ngũ bán hàng. Tuy nhiên, vị trí tốt thường yêu cầu kỹ năng tư vấn, thái độ phục vụ, khả năng chịu doanh số và kinh nghiệm ngành hàng."
+    ],
+    [
+      "B2C Sales khác B2B Sales như thế nào?",
+      "B2C Sales bán cho khách hàng cá nhân, quyết định mua thường nhanh hơn và chịu ảnh hưởng mạnh bởi cảm xúc, nhu cầu cá nhân, giá, khuyến mãi và trải nghiệm. B2B Sales bán cho doanh nghiệp, chu kỳ bán hàng thường dài hơn, nhiều người tham gia quyết định và phụ thuộc nhiều vào hợp đồng."
+    ],
+    [
+      "Làm B2C Sales có cần bằng đại học không?",
+      "Không phải lúc nào cũng cần. Nhiều vị trí bán lẻ có thể bắt đầu từ trung học phổ thông hoặc trung cấp. Tuy nhiên, bằng cấp và kiến thức chuyên môn là lợi thế ở các ngành như giáo dục, tài chính, bảo hiểm, bất động sản, ô tô, y tế, làm đẹp hoặc sản phẩm giá trị cao."
+    ],
+    [
+      "Thu nhập nghề B2C Sales có ổn định không?",
+      "Phần lương cứng thường ở mức vừa phải, còn thu nhập tốt phụ thuộc vào hoa hồng, thưởng doanh số, ngành hàng và năng lực chốt đơn. Người giỏi có thể thu nhập cao, nhưng người mới cần chuẩn bị cho giai đoạn biến động."
+    ],
+    [
+      "AI có thay thế nhân viên bán hàng không?",
+      "AI sẽ thay thế hoặc hỗ trợ nhiều phần việc lặp lại như trả lời câu hỏi cơ bản, gợi ý sản phẩm và nhắc chăm sóc khách. Nhưng tư vấn sản phẩm giá trị cao, tạo niềm tin, xử lý phản đối, quản lý cửa hàng và dẫn dắt đội ngũ vẫn cần con người."
+    ],
+    [
+      "Muốn lên cửa hàng trưởng cần gì?",
+      "Cần doanh số cá nhân tốt, thái độ phục vụ ổn định, hiểu vận hành cửa hàng, biết hỗ trợ nhân viên khác, xử lý khiếu nại, kiểm soát hàng hóa và đọc được báo cáo doanh số cơ bản."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp người muốn học quản trị kinh doanh, marketing, thương mại và phát triển năng lực quản lý bán hàng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về kinh doanh, marketing, quản trị và thương mại.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Thương mại",
+      "strength": "Phù hợp với bán hàng, bán lẻ, thương mại điện tử, marketing và quản trị kênh phân phối.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Tài chính – Marketing",
+      "strength": "Có thế mạnh về marketing, kinh doanh, thương mại, dịch vụ và hành vi người tiêu dùng.",
+      "url": ""
+    },
+    {
+      "name": "Cao đẳng FPT Polytechnic",
+      "strength": "Phù hợp người muốn học thực hành về bán hàng, digital marketing, thương mại điện tử và dịch vụ khách hàng.",
+      "url": ""
+    }
+  ],
+  "conclusion": "B2C Sales là nghề dễ bắt đầu, nhiều cơ hội việc làm và có khả năng tạo thu nhập tốt nếu người làm chịu học hỏi, bền bỉ với doanh số và biết xây dựng niềm tin với khách hàng. Tuy nhiên, để đi xa, người bán hàng cần nâng cấp từ tư vấn trực tiếp sang bán hàng đa kênh, chăm sóc khách hàng, phân tích dữ liệu, quản lý cửa hàng, vận hành bán lẻ và lãnh đạo đội ngũ."
+}

@@ -1,0 +1,673 @@
+{
+  "context": {
+    "field": "Cơ khí – Chế tạo – Sản xuất công nghiệp",
+    "fieldUrl": "/linh-vuc/co-khi-che-tao-san-xuat-cong-nghiep",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "QAQC nhà máy",
+  "lead": "QAQC nhà máy là nghề phù hợp với người cẩn thận, có tư duy hệ thống, hiểu quy trình sản xuất và thích kiểm soát chất lượng sản phẩm theo tiêu chuẩn rõ ràng. Đây là vai trò quan trọng trong nhà máy vì ảnh hưởng trực tiếp đến tỷ lệ lỗi, chi phí sản xuất, uy tín thương hiệu, khả năng giao hàng và yêu cầu của khách hàng. Người làm QAQC không chỉ kiểm tra sản phẩm đạt hay không đạt, mà còn phải biết phân tích nguyên nhân lỗi, kiểm soát quy trình, làm việc với sản xuất, kỹ thuật, mua hàng, nhà cung cấp và khách hàng để ngăn lỗi lặp lại. Để đi xa, QAQC cần phát triển từ kiểm tra chất lượng sang quản lý hệ thống chất lượng, cải tiến quy trình, đánh giá rủi ro, quản lý tiêu chuẩn, audit và lãnh đạo đội ngũ chất lượng cấp nhà máy.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Tư duy quy trình",
+        "ci-good"
+      ],
+      [
+        "Phân tích lỗi tốt",
+        "ci-good"
+      ],
+      [
+        "Áp lực từ sản xuất và khách hàng",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người dễ bỏ qua chi tiết",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Tư duy kỹ thuật",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Tính nguyên tắc",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu quy trình sản xuất, tiêu chuẩn kỹ thuật, tiêu chuẩn kiểm tra và yêu cầu chất lượng của khách hàng.",
+      "Có khả năng phát hiện lỗi, phân loại lỗi, truy tìm nguyên nhân gốc và đề xuất hành động khắc phục phòng ngừa.",
+      "Giữ được tính khách quan khi làm việc với sản xuất, kỹ thuật, kho, mua hàng, nhà cung cấp và khách hàng.",
+      "Biết lập báo cáo chất lượng, lưu hồ sơ kiểm tra, theo dõi chỉ số lỗi và trình bày vấn đề bằng dữ liệu rõ ràng."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "QAQC nhà máy"
+    ],
+    [
+      "Tên quốc tế",
+      "Factory QAQC Engineer"
+    ],
+    [
+      "Lĩnh vực",
+      "Cơ khí – chế tạo – sản xuất công nghiệp"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kiểm soát chất lượng, đảm bảo chất lượng, sản xuất, cải tiến quy trình"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–42"
+    ],
+    [
+      "Môi trường",
+      "Nhà máy, xưởng sản xuất, phòng chất lượng, phòng kỹ thuật, khu kiểm tra đầu vào, trong chuyền và thành phẩm"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật tiêu chuẩn/quy trình",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Sản xuất, kỹ thuật, bảo trì, kho, mua hàng, nhà cung cấp, khách hàng, phòng R&D, phòng kế hoạch, HSE và ban giám đốc nhà máy"
+    ]
+  ],
+  "path": [
+    {
+      "key": "qaqc-nha-may",
+      "title": "QAQC nhà máy",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề QAQC nhà máy, thường thực hiện kiểm tra chất lượng đầu vào, trong quá trình sản xuất hoặc thành phẩm theo tiêu chuẩn và hướng dẫn kiểm tra.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học cách đọc bản vẽ, hiểu tiêu chuẩn kiểm tra, sử dụng dụng cụ đo, ghi nhận lỗi và báo cáo vấn đề đúng quy trình thay vì chỉ kiểm hàng theo cảm tính.",
+      "tasks": [
+        "Kiểm tra nguyên vật liệu, bán thành phẩm hoặc thành phẩm theo tiêu chuẩn",
+        "Ghi nhận lỗi, phân loại lỗi và báo cáo kết quả kiểm tra",
+        "Sử dụng thước cặp, panme, đồng hồ so, dưỡng kiểm hoặc thiết bị đo cơ bản",
+        "Hỗ trợ lập biên bản chất lượng và theo dõi hàng không phù hợp"
+      ],
+      "skills": [
+        "Đọc bản vẽ kỹ thuật",
+        "Kiểm tra chất lượng sản phẩm",
+        "Sử dụng dụng cụ đo",
+        "Ghi nhận và báo cáo lỗi"
+      ],
+      "next": [
+        "Nắm chắc tiêu chuẩn kiểm tra của sản phẩm phụ trách",
+        "Biết phân biệt lỗi ngoại quan, lỗi kích thước, lỗi chức năng và lỗi quy trình",
+        "Rèn kỹ năng ghi hồ sơ chất lượng rõ ràng, đầy đủ và có bằng chứng",
+        "Hiểu luồng sản xuất để biết lỗi phát sinh ở công đoạn nào"
+      ],
+      "fdi": {
+        "salary": "15–25 triệu/tháng",
+        "english": "Đọc hiểu tiêu chuẩn kiểm tra, bản vẽ, biểu mẫu chất lượng và email công việc bằng tiếng Anh là lợi thế.",
+        "skills": "Dụng cụ đo cơ khí, Excel, biểu mẫu kiểm tra, 5S, hiểu quy trình sản xuất và kiểm soát hàng lỗi.",
+        "discipline": "Yêu cầu cao về tuân thủ quy trình, ghi nhận dữ liệu trung thực, phản hồi đúng hạn và không bỏ qua lỗi vì áp lực sản xuất."
+      }
+    },
+    {
+      "key": "qaqc-cap-cao",
+      "title": "QAQC cấp cao",
+      "income": "18–32 triệu/tháng",
+      "desc": "Phụ trách các hạng mục kiểm soát chất lượng phức tạp hơn, có khả năng phân tích lỗi, làm việc với sản xuất và kỹ thuật để xử lý vấn đề chất lượng phát sinh.",
+      "insight": "Đây là bước chuyển từ kiểm tra sản phẩm sang kiểm soát quá trình. Người làm tốt cần biết dùng dữ liệu để chứng minh vấn đề, truy nguyên nguyên nhân và đề xuất cách ngăn lỗi tái diễn.",
+      "tasks": [
+        "Phân tích lỗi chất lượng và theo dõi hành động khắc phục",
+        "Rà soát tiêu chuẩn kiểm tra, checklist và hướng dẫn công việc",
+        "Phối hợp với sản xuất, kỹ thuật và bảo trì để xử lý lỗi lặp lại",
+        "Đào tạo nhân viên kiểm tra hoặc công nhân về tiêu chuẩn chất lượng"
+      ],
+      "skills": [
+        "Phân tích nguyên nhân lỗi",
+        "Kiểm soát quá trình sản xuất",
+        "Đọc bản vẽ và tiêu chuẩn kỹ thuật",
+        "Báo cáo chất lượng bằng dữ liệu"
+      ],
+      "next": [
+        "Nắm vững 7 công cụ QC, 5 Why, Ishikawa và phương pháp xử lý lỗi",
+        "Hiểu chỉ số chất lượng như tỷ lệ lỗi, scrap, rework, claim và yield",
+        "Có khả năng hướng dẫn nhân sự QAQC mới",
+        "Rèn kỹ năng làm việc với sản xuất mà vẫn giữ nguyên tắc chất lượng"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chất lượng, phản hồi email và trao đổi vấn đề kỹ thuật cơ bản bằng tiếng Anh.",
+        "skills": "QC tools, Excel nâng cao, kiểm soát lỗi, phân tích nguyên nhân, báo cáo 8D/CAPA, hiểu ISO 9001 hoặc IATF 16949 tùy ngành.",
+        "discipline": "Yêu cầu nghiêm ngặt về dữ liệu kiểm tra, truy xuất nguồn gốc, thời hạn phản hồi lỗi và tuân thủ tiêu chuẩn khách hàng."
+      }
+    },
+    {
+      "key": "truong-nhom-qaqc",
+      "title": "Trưởng nhóm QAQC",
+      "income": "28–45 triệu/tháng",
+      "desc": "Quản lý một nhóm QAQC theo ca, theo chuyền hoặc theo khu vực kiểm tra, chịu trách nhiệm phân công nhân sự, rà soát kết quả kiểm tra và xử lý vấn đề chất lượng tại hiện trường sản xuất.",
+      "insight": "Đây là giai đoạn chuyển từ chuyên môn cá nhân sang quản lý nhóm. Người ở vị trí này cần giữ tính nhất quán trong tiêu chuẩn kiểm tra, kiểm soát năng suất nhóm và phối hợp chặt với sản xuất để không làm đứt gãy dòng sản xuất.",
+      "tasks": [
+        "Phân công nhân sự kiểm tra đầu vào, trong chuyền hoặc thành phẩm",
+        "Rà soát báo cáo chất lượng, lỗi tồn và tình trạng xử lý hàng không phù hợp",
+        "Tổ chức họp nhanh với sản xuất, kỹ thuật và kho khi có lỗi nghiêm trọng",
+        "Đào tạo, đánh giá và chuẩn hóa cách kiểm tra của đội QAQC"
+      ],
+      "skills": [
+        "Quản lý nhóm chất lượng",
+        "Chuẩn hóa quy trình kiểm tra",
+        "Điều phối xử lý lỗi",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Nắm chắc hệ thống quản lý chất lượng của nhà máy",
+        "Biết xây dựng checklist, hướng dẫn kiểm tra và tiêu chuẩn phân loại lỗi",
+        "Có khả năng phân tích xu hướng lỗi và đề xuất cải tiến",
+        "Rèn năng lực quản lý con người, ca kíp và xung đột giữa chất lượng với sản xuất"
+      ],
+      "fdi": {
+        "salary": "40–65 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để họp chất lượng, đọc tiêu chuẩn khách hàng và báo cáo vấn đề cho cấp quản lý hoặc khách hàng nước ngoài.",
+        "skills": "Quản lý nhóm QAQC, audit nội bộ, 8D, CAPA, SPC cơ bản, ISO 9001, quản lý hàng không phù hợp và truy xuất nguồn gốc.",
+        "discipline": "Áp lực cao về duy trì tiêu chuẩn, phản ứng nhanh với lỗi, kiểm soát dữ liệu và đào tạo đội ngũ làm đúng quy trình."
+      }
+    },
+    {
+      "key": "quan-ly-chat-luong-nha-may",
+      "title": "Quản lý chất lượng nhà máy",
+      "income": "45–80 triệu/tháng",
+      "desc": "Chịu trách nhiệm quản lý hệ thống chất lượng của nhà máy, bao gồm QA, QC, kiểm soát quy trình, xử lý khiếu nại khách hàng, audit, cải tiến chất lượng và phối hợp với các phòng ban để giảm lỗi sản xuất.",
+      "insight": "Quản lý chất lượng nhà máy không chỉ xử lý lỗi phát sinh mà phải xây hệ thống ngăn lỗi. Vai trò này cần cân bằng giữa yêu cầu khách hàng, năng lực sản xuất, chi phí chất lượng và tính tuân thủ của toàn nhà máy.",
+      "tasks": [
+        "Xây dựng và duy trì hệ thống quản lý chất lượng nhà máy",
+        "Quản lý đội QAQC, phân bổ nguồn lực và đánh giá hiệu quả chất lượng",
+        "Làm việc với khách hàng, nhà cung cấp và các đoàn audit",
+        "Theo dõi chỉ số chất lượng, khiếu nại, lỗi lặp lại và chương trình cải tiến"
+      ],
+      "skills": [
+        "Quản lý hệ thống chất lượng",
+        "Audit và tiêu chuẩn khách hàng",
+        "Phân tích dữ liệu chất lượng",
+        "Lãnh đạo liên phòng ban"
+      ],
+      "next": [
+        "Làm chủ hệ thống ISO 9001 và các tiêu chuẩn ngành liên quan",
+        "Có năng lực xử lý khiếu nại khách hàng và dẫn dắt báo cáo 8D/CAPA",
+        "Hiểu chi phí chất lượng, năng suất, giao hàng và rủi ro vận hành",
+        "Phát triển tư duy quản trị nhà máy và chiến lược chất lượng dài hạn"
+      ],
+      "fdi": {
+        "salary": "70–120 triệu/tháng",
+        "english": "Cần tiếng Anh tốt để họp với khách hàng, xử lý khiếu nại, tiếp audit và trình bày báo cáo chất lượng cấp quản lý.",
+        "skills": "QMS, ISO 9001, IATF 16949 nếu làm ô tô, audit, supplier quality, customer quality, 8D, CAPA, SPC, MSA, FMEA, quản lý đội ngũ.",
+        "discipline": "Yêu cầu rất cao về minh bạch dữ liệu, phản hồi khách hàng, duy trì hệ thống, quản lý rủi ro và cải tiến liên tục."
+      }
+    },
+    {
+      "key": "giam-doc-chat-luong",
+      "title": "Giám đốc chất lượng",
+      "income": "80–180+ triệu/tháng",
+      "desc": "Cấp lãnh đạo cao trong mảng chất lượng, chịu trách nhiệm chiến lược chất lượng, hệ thống quản trị chất lượng, năng lực đội ngũ, quan hệ khách hàng, nhà cung cấp và kiểm soát rủi ro chất lượng ở cấp nhà máy hoặc nhiều nhà máy.",
+      "insight": "Ở cấp giám đốc chất lượng, năng lực kỹ thuật chỉ là nền tảng. Điều quan trọng hơn là xây văn hóa chất lượng, thiết kế hệ thống phòng ngừa lỗi, quản trị rủi ro, làm việc với khách hàng chiến lược và đưa chất lượng trở thành lợi thế cạnh tranh của doanh nghiệp.",
+      "tasks": [
+        "Định hướng chiến lược chất lượng cho nhà máy hoặc cụm nhà máy",
+        "Thiết lập mục tiêu chất lượng, hệ thống báo cáo và chương trình cải tiến dài hạn",
+        "Làm việc với ban điều hành, khách hàng lớn, nhà cung cấp chiến lược và đơn vị chứng nhận",
+        "Quản trị rủi ro chất lượng, khủng hoảng lỗi sản phẩm và chi phí chất lượng"
+      ],
+      "skills": [
+        "Chiến lược chất lượng",
+        "Quản trị rủi ro sản xuất",
+        "Lãnh đạo hệ thống QMS",
+        "Đàm phán với khách hàng và nhà cung cấp"
+      ],
+      "next": [
+        "Mở rộng sang giám đốc vận hành nhà máy",
+        "Phụ trách chất lượng khu vực hoặc nhiều nhà máy",
+        "Tham gia ban điều hành sản xuất công nghiệp",
+        "Tư vấn hệ thống chất lượng, cải tiến và audit cho doanh nghiệp sản xuất"
+      ],
+      "fdi": {
+        "salary": "120–250+ triệu/tháng tùy quy mô nhà máy, ngành hàng và phạm vi quản lý",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, khách hàng quốc tế, chuyên gia nước ngoài và báo cáo cấp vùng hoặc toàn cầu.",
+        "skills": "Quality strategy, QMS, customer quality, supplier quality, operational excellence, risk management, leadership, audit và quản trị thay đổi.",
+        "discipline": "Áp lực rất cao về uy tín chất lượng, sự cố khách hàng, chi phí lỗi, cam kết giao hàng và trách nhiệm trước ban điều hành."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-qaqc-nha-may",
+      "title": "Kỹ sư QAQC nhà máy",
+      "short": "Kiểm soát và đảm bảo chất lượng sản phẩm, quy trình, hồ sơ và tiêu chuẩn kiểm tra trong môi trường nhà máy.",
+      "subtitle": "Vị trí nền tảng cho người muốn phát triển trong hệ thống chất lượng sản xuất.",
+      "role": "Thực hiện kiểm tra, giám sát và cải tiến chất lượng sản phẩm theo tiêu chuẩn kỹ thuật, yêu cầu khách hàng và quy trình quản lý chất lượng của nhà máy.",
+      "responsibilities": [
+        "Đảm bảo sản phẩm được kiểm tra đúng tiêu chuẩn và đúng tần suất.",
+        "Ghi nhận, phân tích và báo cáo lỗi chất lượng phát sinh trong sản xuất.",
+        "Phối hợp với sản xuất, kỹ thuật và kho để xử lý hàng không phù hợp."
+      ],
+      "tasks": [
+        "Kiểm tra chất lượng đầu vào, trong chuyền và thành phẩm.",
+        "Lập báo cáo kiểm tra, biên bản lỗi và hồ sơ truy xuất nguồn gốc.",
+        "Theo dõi hành động khắc phục và tình trạng đóng lỗi.",
+        "Đề xuất cải tiến tiêu chuẩn kiểm tra hoặc quy trình kiểm soát chất lượng."
+      ],
+      "skills": [
+        "Đọc bản vẽ kỹ thuật",
+        "Kiểm tra chất lượng",
+        "Sử dụng dụng cụ đo",
+        "Báo cáo dữ liệu"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành cơ khí, chế tạo máy, kỹ thuật công nghiệp, công nghệ sản xuất, quản lý chất lượng hoặc ngành kỹ thuật liên quan.",
+        "Người mới nên có trải nghiệm thực tập tại nhà máy để hiểu luồng sản xuất, tiêu chuẩn kiểm tra và văn hóa tuân thủ quy trình."
+      ],
+      "day": [
+        "Sáng kiểm tra kế hoạch sản xuất, lô hàng cần kiểm, tiêu chuẩn kiểm tra và lỗi tồn từ ca trước.",
+        "Trong ngày kiểm tra sản phẩm, ghi nhận lỗi, phối hợp với sản xuất và theo dõi hàng không phù hợp.",
+        "Cuối ngày cập nhật báo cáo chất lượng, dữ liệu lỗi, hình ảnh bằng chứng và vấn đề cần xử lý tiếp."
+      ],
+      "next": "Muốn lên QAQC cấp cao cần biết phân tích nguyên nhân lỗi, hiểu quy trình sản xuất, sử dụng dữ liệu chất lượng và đề xuất hành động khắc phục rõ ràng."
+    },
+    {
+      "key": "ky-su-kiem-soat-chat-luong",
+      "title": "Kỹ sư kiểm soát chất lượng",
+      "short": "Tập trung kiểm tra, đo lường, đánh giá và ngăn sản phẩm lỗi đi tiếp trong quy trình sản xuất hoặc đến tay khách hàng.",
+      "subtitle": "Vai trò phù hợp với người mạnh về tiêu chuẩn, đo lường và kiểm tra chi tiết.",
+      "role": "Kiểm soát chất lượng sản phẩm theo bản vẽ, tiêu chuẩn kỹ thuật, quy cách khách hàng và quy trình kiểm tra đã được phê duyệt.",
+      "responsibilities": [
+        "Đảm bảo kết quả kiểm tra chính xác, có bằng chứng và có thể truy xuất.",
+        "Phát hiện sớm lỗi chất lượng và ngăn hàng không phù hợp đi tiếp.",
+        "Hỗ trợ phân tích nguyên nhân và xác nhận hiệu quả khắc phục."
+      ],
+      "tasks": [
+        "Đo kích thước, kiểm ngoại quan, kiểm chức năng hoặc kiểm thông số theo tiêu chuẩn.",
+        "Lập phiếu kiểm tra, phiếu không phù hợp và báo cáo kết quả theo lô.",
+        "Kiểm soát dụng cụ đo, tình trạng hiệu chuẩn và phương pháp đo.",
+        "Phối hợp với sản xuất để cô lập, phân loại, sửa chữa hoặc loại bỏ hàng lỗi."
+      ],
+      "skills": [
+        "Đo lường cơ khí",
+        "Tiêu chuẩn kiểm tra",
+        "Kiểm soát hàng lỗi",
+        "Truy xuất nguồn gốc"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành cơ khí, cơ điện tử, kỹ thuật công nghiệp, công nghệ chế tạo hoặc ngành liên quan.",
+        "Các nhà máy chính xác, ô tô, điện tử hoặc FDI thường ưu tiên ứng viên biết dụng cụ đo, đọc bản vẽ và hiểu tiêu chuẩn chất lượng."
+      ],
+      "day": [
+        "Sáng nhận kế hoạch kiểm tra, chuẩn bị dụng cụ đo và rà soát tiêu chuẩn của lô sản xuất.",
+        "Trong ngày kiểm hàng, ghi dữ liệu, báo lỗi và phối hợp xử lý sai lệch.",
+        "Cuối ngày tổng hợp kết quả kiểm tra, tỷ lệ lỗi và tình trạng hàng chờ xử lý."
+      ],
+      "next": "Có thể phát triển lên QAQC cấp cao, trưởng nhóm QAQC hoặc chuyên sâu về đo lường, audit chất lượng và quản lý hệ thống chất lượng."
+    },
+    {
+      "key": "ky-su-chat-luong-san-xuat",
+      "title": "Kỹ sư chất lượng sản xuất",
+      "short": "Theo dõi chất lượng ngay trong quá trình sản xuất, phân tích lỗi quy trình và phối hợp cải tiến để giảm lỗi lặp lại.",
+      "subtitle": "Vai trò nằm giữa chất lượng, sản xuất và kỹ thuật quy trình.",
+      "role": "Giám sát chất lượng trong quá trình sản xuất, phân tích xu hướng lỗi, xác định nguyên nhân gốc và phối hợp với các bộ phận để cải thiện độ ổn định của quy trình.",
+      "responsibilities": [
+        "Kiểm soát chất lượng theo công đoạn và chỉ số sản xuất.",
+        "Phân tích lỗi lặp lại, lỗi hệ thống và rủi ro gây ảnh hưởng đến khách hàng.",
+        "Thúc đẩy hành động khắc phục, phòng ngừa và cải tiến liên tục."
+      ],
+      "tasks": [
+        "Theo dõi tỷ lệ lỗi, phế phẩm, sửa lại và khiếu nại nội bộ.",
+        "Tham gia phân tích nguyên nhân bằng 5 Why, Ishikawa, Pareto hoặc 8D.",
+        "Kiểm tra việc tuân thủ tiêu chuẩn thao tác, thông số máy và điều kiện quy trình.",
+        "Đề xuất cải tiến để giảm lỗi, giảm chi phí chất lượng và ổn định sản xuất."
+      ],
+      "skills": [
+        "Phân tích dữ liệu chất lượng",
+        "Cải tiến quy trình",
+        "8D/CAPA",
+        "Làm việc liên phòng ban"
+      ],
+      "degree": [
+        "Đại học ngành cơ khí, kỹ thuật công nghiệp, quản lý chất lượng, sản xuất công nghiệp, cơ điện tử hoặc ngành kỹ thuật liên quan.",
+        "Có kiến thức về Lean, Six Sigma, ISO 9001, SPC hoặc FMEA là lợi thế khi làm trong nhà máy lớn hoặc FDI."
+      ],
+      "day": [
+        "Sáng xem dashboard lỗi, vấn đề ca trước, khiếu nại nội bộ và khu vực sản xuất có rủi ro cao.",
+        "Trong ngày đi hiện trường, phân tích lỗi, họp với sản xuất và kỹ thuật để thống nhất hành động khắc phục.",
+        "Cuối ngày cập nhật dữ liệu xu hướng lỗi, tiến độ CAPA và hiệu quả cải tiến."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm QAQC, quản lý chất lượng nhà máy hoặc chuyển ngang sang quản lý sản xuất và cải tiến vận hành."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Kiểm soát chất lượng sản phẩm",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Đọc bản vẽ và tiêu chuẩn kỹ thuật",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích nguyên nhân lỗi",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Sử dụng dụng cụ đo và quản lý dữ liệu kiểm tra",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp liên phòng ban và xử lý xung đột chất lượng",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Minitab",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        },
+        {
+          "text": "ERP/MES",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý chất lượng QMS",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý hồ sơ kiểm tra và truy xuất nguồn gốc",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "ISO 9001 Internal Auditor",
+          "url": ""
+        },
+        {
+          "text": "Lean Six Sigma Yellow Belt/Green Belt",
+          "url": ""
+        },
+        {
+          "text": "IATF 16949 nếu làm ngành ô tô",
+          "url": ""
+        },
+        {
+          "text": "Core Tools: APQP, PPAP, FMEA, MSA, SPC nếu làm chuỗi cung ứng ô tô",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh kỹ thuật và chất lượng",
+          "url": ""
+        },
+        {
+          "text": "7 công cụ QC",
+          "url": ""
+        },
+        {
+          "text": "8D/CAPA",
+          "url": ""
+        },
+        {
+          "text": "SPC, MSA, FMEA",
+          "url": ""
+        },
+        {
+          "text": "Hiểu Lean, 5S và cải tiến liên tục",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tổng hợp báo cáo chất lượng",
+      "Trung bình",
+      "AI có thể hỗ trợ tổng hợp dữ liệu lỗi, viết báo cáo, phân loại vấn đề và tạo biểu mẫu 8D/CAPA, nhưng dữ liệu đầu vào vẫn cần người kiểm tra và xác nhận."
+    ],
+    [
+      "Phân tích xu hướng lỗi",
+      "Trung bình",
+      "AI và công cụ phân tích dữ liệu có thể hỗ trợ phát hiện xu hướng bất thường, lỗi lặp lại và khu vực rủi ro, nhưng quyết định hành động cần hiểu quy trình thực tế."
+    ],
+    [
+      "Kiểm tra hình ảnh sản phẩm",
+      "Trung bình – cao",
+      "Camera vision và AI thị giác có thể tự động phát hiện một số lỗi ngoại quan trong dây chuyền, đặc biệt ở sản xuất hàng loạt có tiêu chuẩn rõ ràng."
+    ],
+    [
+      "Đánh giá nguyên nhân gốc và quyết định chất lượng",
+      "Thấp",
+      "Việc xác định nguyên nhân gốc, cô lập hàng lỗi, chấp nhận hay từ chối lô hàng vẫn cần người có chuyên môn, trách nhiệm và hiểu bối cảnh nhà máy."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học sử dụng công cụ phân tích dữ liệu chất lượng như Excel nâng cao, Power BI, Minitab và dashboard QMS.",
+      "Nâng cấp từ kiểm tra thủ công sang kiểm soát quá trình bằng dữ liệu, chỉ số và cảnh báo sớm.",
+      "Hiểu sâu tiêu chuẩn chất lượng, audit, truy xuất nguồn gốc, CAPA, 8D và quản lý rủi ro chất lượng.",
+      "Rèn kỹ năng làm việc với sản xuất, kỹ thuật, khách hàng và nhà cung cấp để giải quyết lỗi tận gốc.",
+      "Phát triển tiếng Anh kỹ thuật để làm việc trong nhà máy FDI, tiếp audit và xử lý khiếu nại khách hàng quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "QAQC nhà máy sẽ ngày càng dựa trên dữ liệu",
+      "Báo cáo giấy và kiểm tra rời rạc sẽ dần được thay bằng dashboard chất lượng, truy xuất nguồn gốc, cảnh báo lỗi theo thời gian thực và hệ thống QMS số."
+    ],
+    [
+      "Kiểm tra tự động sẽ tăng ở dây chuyền lớn",
+      "Camera vision, cảm biến, robot kiểm tra và phần mềm phân tích lỗi sẽ hỗ trợ mạnh ở sản xuất hàng loạt, nhưng vẫn cần con người thiết kế tiêu chuẩn và xử lý ngoại lệ."
+    ],
+    [
+      "Người hiểu hệ thống chất lượng sẽ có lợi thế",
+      "QAQC không chỉ là kiểm hàng mà còn là quản lý tiêu chuẩn, audit, rủi ro, cải tiến, chi phí chất lượng và sự hài lòng của khách hàng."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Quản lý sản xuất",
+      "url": "/nghe-nghiep/quan-ly-san-xuat",
+      "desc": "Phù hợp người muốn chuyển từ kiểm soát chất lượng sang điều hành sản xuất, quản lý năng suất, nhân sự, tiến độ và chi phí vận hành."
+    },
+    {
+      "title": "HSE công trình",
+      "url": "/nghe-nghiep/hse-cong-trinh",
+      "desc": "Phù hợp người có tính tuân thủ cao, quen kiểm tra hiện trường, lập hồ sơ và muốn chuyển sang an toàn lao động, môi trường và kiểm soát rủi ro."
+    },
+    {
+      "title": "Kế hoạch sản xuất",
+      "url": "/nghe-nghiep/ke-hoach-san-xuat",
+      "desc": "Phù hợp người hiểu luồng sản xuất, dữ liệu, tồn kho, năng lực dây chuyền và muốn chuyển sang lập kế hoạch, điều phối đơn hàng và cân bằng nguồn lực."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhiều nhà máy, khu công nghiệp, doanh nghiệp cơ khí, nhựa, điện tử, thực phẩm, hàng tiêu dùng và chuỗi cung ứng cần nhân sự QAQC."
+    ],
+    [
+      "Bình Dương mới",
+      "Rất cao",
+      "Tập trung mạnh về sản xuất công nghiệp, nhà máy FDI, cơ khí, gỗ, điện tử, bao bì, nhựa và hàng xuất khẩu."
+    ],
+    [
+      "Đồng Nai mới",
+      "Rất cao",
+      "Có nhiều khu công nghiệp, doanh nghiệp sản xuất, logistics, cơ khí, ô tô phụ trợ và nhà máy xuất khẩu cần đội ngũ chất lượng."
+    ],
+    [
+      "Hải Phòng",
+      "Cao",
+      "Mạnh về sản xuất công nghiệp, cảng, logistics, ô tô, điện tử và các chuỗi cung ứng FDI."
+    ],
+    [
+      "Bắc Ninh – Bắc Giang",
+      "Cao",
+      "Nhu cầu lớn ở điện tử, linh kiện, công nghiệp phụ trợ, sản xuất hàng loạt và nhà máy có yêu cầu chất lượng nghiêm ngặt."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ việc phải giữ chất lượng trong khi sản xuất thường chịu áp lực sản lượng, tiến độ giao hàng và chi phí.",
+        "QAQC dễ đứng giữa mâu thuẫn giữa sản xuất, kỹ thuật, kho, mua hàng, nhà cung cấp và khách hàng khi có lỗi phát sinh.",
+        "Sai sót trong kiểm tra hoặc bỏ qua lỗi có thể dẫn đến hàng lỗi đến tay khách hàng, khiếu nại, trả hàng hoặc ảnh hưởng uy tín nhà máy."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nhà máy làm giờ hành chính thường cân bằng hơn, nhưng các vị trí theo ca hoặc theo dây chuyền có thể phải làm ca đêm hoặc cuối tuần.",
+        "Giai đoạn giao hàng gấp, audit khách hàng, lỗi nghiêm trọng hoặc chạy sản phẩm mới có thể phải tăng ca.",
+        "Khi lên quản lý chất lượng, thời gian linh hoạt hơn nhưng trách nhiệm xử lý sự cố và phản hồi khách hàng cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc trong nhà máy có thể phải đứng nhiều, di chuyển giữa các khu vực, tiếp xúc tiếng ồn, nhiệt, bụi hoặc môi trường sản xuất đặc thù.",
+        "Áp lực tinh thần tăng khi có lỗi lặp lại, khiếu nại khách hàng hoặc mâu thuẫn với sản xuất.",
+        "Cần tuân thủ bảo hộ lao động, giữ sức bền khi làm ca và quản lý căng thẳng trong các giai đoạn audit hoặc sự cố chất lượng."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "QAQC giỏi không phải là người bắt lỗi nhiều nhất mà là người giúp hệ thống giảm lỗi lặp lại.",
+        "Nếu chỉ kiểm hàng cuối chuyền, QAQC sẽ luôn bị động; muốn lên cao phải hiểu quá trình tạo ra chất lượng.",
+        "Người làm chất lượng phải có bản lĩnh vì nhiều lúc quyết định giữ hàng, chặn hàng hoặc yêu cầu sửa lỗi sẽ ảnh hưởng trực tiếp đến kế hoạch sản xuất."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ kiểm sản phẩm đạt hay không đạt nhưng không tìm nguyên nhân lỗi phát sinh từ đâu.",
+    "Ghi nhận lỗi thiếu dữ liệu, thiếu hình ảnh, thiếu mẫu đối chứng hoặc không có truy xuất nguồn gốc.",
+    "Quá mềm với sản xuất nên bỏ qua lỗi, hoặc quá cứng nhưng thiếu cơ sở tiêu chuẩn và dữ liệu.",
+    "Không cập nhật tiêu chuẩn khách hàng, quy trình kiểm tra, biểu mẫu chất lượng và yêu cầu audit.",
+    "Chỉ tập trung bắt lỗi mà không học phân tích dữ liệu, cải tiến quy trình và hệ thống quản lý chất lượng."
+  ],
+  "faq": [
+    [
+      "QAQC nhà máy có dễ xin việc không?",
+      "Có. Đây là nhóm nghề có nhu cầu ổn định vì hầu hết nhà máy đều cần kiểm soát chất lượng đầu vào, trong quá trình sản xuất và thành phẩm. Tuy nhiên, vị trí tốt thường yêu cầu đọc bản vẽ, hiểu tiêu chuẩn kiểm tra, biết dụng cụ đo và có tư duy dữ liệu."
+    ],
+    [
+      "QA và QC khác nhau như thế nào?",
+      "QC tập trung kiểm tra sản phẩm, phát hiện lỗi và ngăn hàng không phù hợp đi tiếp. QA tập trung vào hệ thống, quy trình, tiêu chuẩn, audit và phòng ngừa lỗi. Trong nhiều nhà máy, nhân sự QAQC có thể phải làm cả hai phần tùy quy mô tổ chức."
+    ],
+    [
+      "Làm QAQC nhà máy có cần học cơ khí không?",
+      "Nếu làm trong nhà máy cơ khí, chế tạo, ô tô phụ trợ hoặc sản xuất công nghiệp, nền tảng cơ khí là lợi thế lớn vì cần đọc bản vẽ, hiểu dung sai, vật liệu, gia công, lắp ráp và phương pháp đo."
+    ],
+    [
+      "Mất bao lâu để lên quản lý chất lượng nhà máy?",
+      "Thông thường cần khoảng 6–10 năm, tùy quy mô nhà máy, năng lực phân tích lỗi, kinh nghiệm audit, khả năng quản lý đội QAQC và mức độ tiếp xúc với khách hàng hoặc hệ thống chất lượng."
+    ],
+    [
+      "AI có thay thế QAQC nhà máy không?",
+      "AI và camera vision có thể thay một phần kiểm tra lặp lại, đặc biệt với lỗi ngoại quan có tiêu chuẩn rõ. Tuy nhiên, phân tích nguyên nhân, quyết định xử lý hàng lỗi, audit, giao tiếp với khách hàng và quản lý hệ thống chất lượng vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về cơ khí, chế tạo, kỹ thuật công nghiệp, tự động hóa và nền tảng kỹ thuật cho sản xuất.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng kỹ thuật mạnh, phù hợp với cơ khí, sản xuất công nghiệp, quản lý chất lượng và nhà máy FDI.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Phù hợp với cơ khí, công nghệ chế tạo máy, cơ điện tử, kỹ thuật công nghiệp và thực hành sản xuất.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp TP.HCM",
+      "strength": "Có các ngành kỹ thuật, cơ khí, quản lý công nghiệp và công nghệ sản xuất gần với nhu cầu nhà máy.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp Hà Nội",
+      "strength": "Phù hợp với cơ khí, công nghệ kỹ thuật, sản xuất công nghiệp và môi trường nhà máy phía Bắc.",
+      "url": ""
+    }
+  ],
+  "conclusion": "QAQC nhà máy là nghề có nhu cầu ổn định, vai trò rõ ràng và ảnh hưởng trực tiếp đến chất lượng sản phẩm, chi phí lỗi và uy tín doanh nghiệp sản xuất. Nghề này phù hợp với người cẩn thận, nguyên tắc, biết phân tích dữ liệu và có khả năng làm việc với nhiều bộ phận trong nhà máy. Để đi xa, người làm QAQC cần nâng cấp từ kiểm tra sản phẩm sang kiểm soát quy trình, phân tích nguyên nhân lỗi, quản lý hệ thống chất lượng, audit, cải tiến liên tục, tiếng Anh kỹ thuật và năng lực lãnh đạo đội ngũ chất lượng."
+}

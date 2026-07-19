@@ -1,0 +1,785 @@
+{
+  "context": {
+    "field": "Tài chính – Kế toán – Ngân hàng",
+    "fieldUrl": "/linh-vuc/tai-chinh-ke-toan-ngan-hang",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Kế toán doanh nghiệp",
+  "lead": "Kế toán doanh nghiệp phù hợp với người cẩn thận, thích số liệu, muốn công việc ổn định và có lộ trình thăng tiến rõ ràng. Đây là nghề gần như doanh nghiệp nào cũng cần, từ công ty nhỏ, doanh nghiệp sản xuất, thương mại, dịch vụ đến tập đoàn và công ty có vốn đầu tư nước ngoài. Tuy nhiên, để đi xa người làm kế toán không thể chỉ dừng ở nhập liệu hay lưu chứng từ, mà cần hiểu thuế, báo cáo tài chính, quy trình kiểm soát nội bộ, phần mềm kế toán, dữ liệu kinh doanh và cách số liệu hỗ trợ lãnh đạo ra quyết định.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích ổn định",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Thích số liệu",
+        "ci-good"
+      ],
+      [
+        "Áp lực cuối kỳ báo cáo",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ghét chi tiết và lặp lại",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Cao"
+      ],
+      [
+        "Logic số liệu",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình"
+      ],
+      [
+        "Tư duy hệ thống",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Chủ động cập nhật quy định thuế, chuẩn mực kế toán, hóa đơn điện tử và chính sách liên quan đến doanh nghiệp.",
+      "Không chỉ nhập liệu mà biết kiểm tra, đối chiếu, phát hiện sai lệch và giải thích nguyên nhân số liệu.",
+      "Giỏi Excel, phần mềm kế toán, hệ thống quản trị doanh nghiệp và có tư duy dữ liệu.",
+      "Chịu được áp lực deadline cuối tháng, cuối quý, cuối năm và mùa quyết toán thuế.",
+      "Biết phối hợp với bán hàng, mua hàng, kho, nhân sự, ngân hàng, kiểm toán và ban lãnh đạo."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Kế toán doanh nghiệp"
+    ],
+    [
+      "Tên quốc tế",
+      "Corporate Accountant"
+    ],
+    [
+      "Lĩnh vực",
+      "Tài chính – kế toán – ngân hàng"
+    ],
+    [
+      "Nhóm tính chất",
+      "Văn phòng, số liệu, kiểm soát, tuân thủ"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–40"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, doanh nghiệp, công ty dịch vụ kế toán, tập đoàn, công ty có vốn đầu tư nước ngoài"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Thuế, kiểm toán, ngân hàng, nhân sự, mua hàng, bán hàng, kho, vận hành doanh nghiệp, nhà cung cấp phần mềm kế toán"
+    ]
+  ],
+  "path": [
+    {
+      "key": "accounting-staff",
+      "title": "Kế toán viên",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề kế toán doanh nghiệp, thường phụ trách một phần hành như nội bộ, công nợ, thuế cơ bản, thanh toán, kho, bán hàng hoặc chứng từ.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên hiểu chứng từ, nguyên lý kế toán, quy trình doanh nghiệp và cách đối chiếu số liệu thay vì chỉ nhập liệu theo hướng dẫn.",
+      "tasks": [
+        "Nhập và kiểm tra chứng từ kế toán",
+        "Theo dõi số liệu phần hành được phân công",
+        "Đối chiếu dữ liệu cơ bản với các bộ phận liên quan",
+        "Lưu trữ hóa đơn, chứng từ, hợp đồng và hồ sơ kế toán",
+        "Hỗ trợ kế toán tổng hợp khi cần"
+      ],
+      "skills": [
+        "Excel cơ bản",
+        "Cẩn thận",
+        "Hiểu nguyên lý kế toán",
+        "Biết sử dụng phần mềm kế toán",
+        "Giao tiếp nội bộ rõ ràng"
+      ],
+      "next": [
+        "Nắm chắc quy trình kế toán doanh nghiệp",
+        "Hiểu hóa đơn, chứng từ, tài khoản kế toán và thuế cơ bản",
+        "Làm được ít nhất 2–3 phần hành kế toán",
+        "Rèn kỹ năng đối chiếu và phát hiện sai lệch số liệu",
+        "Tập thói quen lưu hồ sơ, đặt tên file và ghi chú số liệu rõ ràng"
+      ],
+      "fdi": {
+        "salary": "10–20 triệu/tháng",
+        "english": "Đọc hiểu chứng từ, email, mã tài khoản và thuật ngữ kế toán cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Excel tốt, làm việc đúng quy trình, biết phần mềm kế toán hoặc hệ thống quản trị doanh nghiệp.",
+        "discipline": "Yêu cầu đúng hạn, chính xác, tuân thủ quy trình nội bộ và lưu vết hồ sơ rõ ràng hơn doanh nghiệp nhỏ."
+      }
+    },
+    {
+      "key": "general-accountant",
+      "title": "Kế toán tổng hợp",
+      "income": "15–28 triệu/tháng",
+      "desc": "Vị trí trung tâm của bộ phận kế toán, chịu trách nhiệm tổng hợp số liệu từ các phần hành, kiểm tra sổ sách và lập báo cáo tài chính.",
+      "insight": "Đây là bước ngoặt quan trọng để chuyển từ làm phần hành sang kiểm soát hệ thống kế toán. Người làm tốt vị trí này thường có cơ hội tiến lên kế toán trưởng.",
+      "tasks": [
+        "Tổng hợp số liệu từ các phần hành kế toán",
+        "Lập báo cáo tài chính, báo cáo quản trị cơ bản",
+        "Kiểm tra sổ sách, chứng từ và bút toán cuối kỳ",
+        "Đối chiếu công nợ, kho, ngân hàng, thuế và chi phí",
+        "Phối hợp với kế toán thuế, kiểm toán và các bộ phận liên quan"
+      ],
+      "skills": [
+        "Excel nâng cao",
+        "Hiểu thuế doanh nghiệp",
+        "Lập báo cáo tài chính",
+        "Tư duy hệ thống số liệu",
+        "Kiểm tra và giải thích sai lệch"
+      ],
+      "next": [
+        "Có kinh nghiệm quyết toán thuế hoặc hỗ trợ quyết toán thuế",
+        "Hiểu sâu cấu trúc báo cáo tài chính",
+        "Biết kiểm soát sai sót của các kế toán phần hành",
+        "Bắt đầu rèn kỹ năng quản lý nhóm nhỏ",
+        "Biết trình bày số liệu cho quản lý không chuyên kế toán"
+      ],
+      "fdi": {
+        "salary": "22–45 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu, email, báo cáo và hướng dẫn nội bộ bằng tiếng Anh; giao tiếp cơ bản là lợi thế lớn.",
+        "skills": "Excel nâng cao, hệ thống quản trị doanh nghiệp, báo cáo theo chuẩn nội bộ, khả năng phối hợp nhiều bộ phận.",
+        "discipline": "Tuân thủ deadline, quy trình kiểm soát nội bộ, phân quyền phê duyệt và tiêu chuẩn báo cáo nghiêm ngặt."
+      }
+    },
+    {
+      "key": "chief-accountant",
+      "title": "Kế toán trưởng",
+      "income": "25–60 triệu/tháng",
+      "desc": "Người chịu trách nhiệm chính về hệ thống kế toán, báo cáo tài chính, thuế, sổ sách, hồ sơ và tính tuân thủ của doanh nghiệp.",
+      "insight": "Kế toán trưởng không chỉ kiểm tra số liệu mà còn chịu trách nhiệm pháp lý, quản lý đội nhóm, kiểm soát rủi ro và tư vấn cho lãnh đạo về vấn đề tài chính – kế toán.",
+      "tasks": [
+        "Quản lý đội ngũ kế toán",
+        "Kiểm soát báo cáo tài chính và báo cáo thuế",
+        "Làm việc với cơ quan thuế, kiểm toán, ngân hàng và ban lãnh đạo",
+        "Xây dựng quy trình kế toán nội bộ",
+        "Kiểm soát rủi ro về chứng từ, thuế, dòng tiền và tuân thủ"
+      ],
+      "skills": [
+        "Quản lý đội nhóm",
+        "Kiến thức thuế và pháp lý kế toán",
+        "Kiểm soát rủi ro số liệu",
+        "Hiểu phần mềm kế toán và hệ thống quản trị doanh nghiệp",
+        "Tư vấn số liệu cho lãnh đạo"
+      ],
+      "next": [
+        "Có chứng chỉ kế toán trưởng theo quy định",
+        "Có năng lực quản trị dòng tiền và ngân sách",
+        "Hiểu tài chính doanh nghiệp và kiểm soát nội bộ",
+        "Biết tư vấn số liệu cho lãnh đạo thay vì chỉ ghi nhận kế toán",
+        "Xây dựng quan hệ làm việc với thuế, kiểm toán, ngân hàng và bộ phận vận hành"
+      ],
+      "fdi": {
+        "salary": "45–90 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt, đặc biệt khi báo cáo cho quản lý nước ngoài hoặc tập đoàn mẹ.",
+        "skills": "Quản trị hệ thống kế toán, hệ thống quản trị doanh nghiệp, kiểm soát nội bộ, thuế, báo cáo quản trị.",
+        "discipline": "Áp lực tuân thủ cao, yêu cầu minh bạch, đúng hạn, phân quyền rõ ràng và chịu trách nhiệm cao."
+      }
+    },
+    {
+      "key": "finance-accounting-manager",
+      "title": "Quản lý tài chính kế toán",
+      "income": "40–90 triệu/tháng",
+      "desc": "Vị trí quản lý cấp phòng, kết nối giữa kế toán, tài chính, ngân sách, dòng tiền, báo cáo quản trị và nhu cầu ra quyết định của ban lãnh đạo.",
+      "insight": "Đây là giai đoạn người làm kế toán cần chuyển mạnh sang tư duy tài chính, ngân sách, dòng tiền, hiệu quả vận hành và quản trị rủi ro.",
+      "tasks": [
+        "Quản lý bộ phận tài chính kế toán",
+        "Lập ngân sách, kế hoạch tài chính và báo cáo quản trị",
+        "Kiểm soát dòng tiền, chi phí và công nợ",
+        "Tham mưu số liệu cho ban lãnh đạo",
+        "Phối hợp với ngân hàng, kiểm toán, thuế và các phòng ban vận hành"
+      ],
+      "skills": [
+        "Tài chính doanh nghiệp",
+        "Quản trị ngân sách",
+        "Phân tích tài chính",
+        "Lãnh đạo phòng ban",
+        "Kiểm soát nội bộ"
+      ],
+      "next": [
+        "Nắm vững chiến lược tài chính doanh nghiệp",
+        "Có khả năng làm việc với ngân hàng, kiểm toán, nhà đầu tư hoặc tập đoàn mẹ",
+        "Biết quản trị rủi ro tài chính và dòng tiền",
+        "Phát triển tư duy điều hành cấp cao",
+        "Xây dựng hệ thống báo cáo phục vụ quyết định kinh doanh"
+      ],
+      "fdi": {
+        "salary": "70–140 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt, có thể họp, trình bày và viết báo cáo tài chính bằng tiếng Anh.",
+        "skills": "Lập kế hoạch tài chính, ngân sách, báo cáo quản trị, hệ thống quản trị doanh nghiệp, quản trị rủi ro và phối hợp đa phòng ban.",
+        "discipline": "Chuẩn mực làm việc cao, chịu áp lực chỉ tiêu, deadline và báo cáo theo hệ thống tập đoàn."
+      }
+    },
+    {
+      "key": "cfo",
+      "title": "Giám đốc tài chính",
+      "income": "70–250+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình kế toán – tài chính, tập trung vào chiến lược tài chính, vốn, dòng tiền, đầu tư, kiểm soát rủi ro và hiệu quả tăng trưởng của doanh nghiệp.",
+      "insight": "Ở cấp Giám đốc tài chính, năng lực kế toán là nền tảng. Điều quan trọng hơn là tư duy chiến lược, quản trị vốn, ra quyết định, quản trị rủi ro và năng lực làm việc với lãnh đạo, ngân hàng, kiểm toán, nhà đầu tư.",
+      "tasks": [
+        "Xây dựng chiến lược tài chính",
+        "Quản trị dòng tiền, nguồn vốn và cấu trúc tài chính",
+        "Làm việc với ngân hàng, kiểm toán, nhà đầu tư và đối tác chiến lược",
+        "Tham gia quyết định về đầu tư, mở rộng, tái cấu trúc và mua bán sáp nhập",
+        "Thiết kế hệ thống kiểm soát tài chính và báo cáo quản trị cấp cao"
+      ],
+      "skills": [
+        "Chiến lược tài chính",
+        "Quản trị vốn",
+        "Lãnh đạo cấp cao",
+        "Đàm phán và ra quyết định",
+        "Quản trị rủi ro doanh nghiệp"
+      ],
+      "next": [
+        "Mở rộng sang vai trò điều hành doanh nghiệp",
+        "Tham gia hội đồng quản trị hoặc ban cố vấn",
+        "Tư vấn tài chính, gọi vốn hoặc đầu tư cấp cao",
+        "Phát triển năng lực quản trị tổng thể doanh nghiệp",
+        "Xây dựng hệ thống tài chính phục vụ tăng trưởng dài hạn"
+      ],
+      "fdi": {
+        "salary": "150–350+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, nhà đầu tư, ngân hàng, kiểm toán quốc tế và ban điều hành.",
+        "skills": "Chiến lược tài chính, quản trị vốn, mua bán sáp nhập, kiểm soát rủi ro, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, chuẩn hóa, tốc độ ra quyết định và trách nhiệm lớn với hiệu quả doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ke-toan-noi-bo",
+      "title": "Kế toán nội bộ",
+      "short": "Theo dõi thu chi, chứng từ nội bộ và hoạt động tài chính hằng ngày của doanh nghiệp.",
+      "subtitle": "Phù hợp người mới bắt đầu, thường gặp trong doanh nghiệp nhỏ và vừa.",
+      "role": "Ghi nhận, theo dõi và báo cáo các nghiệp vụ thu chi, tạm ứng, hoàn ứng, chi phí nội bộ và chứng từ phát sinh trong doanh nghiệp.",
+      "responsibilities": [
+        "Đảm bảo số liệu thu chi nội bộ rõ ràng.",
+        "Lưu trữ chứng từ đầy đủ, dễ kiểm tra.",
+        "Hỗ trợ quản lý nắm tình hình tài chính ngắn hạn.",
+        "Phối hợp với các bộ phận để thu thập chứng từ đúng thời hạn."
+      ],
+      "tasks": [
+        "Ghi nhận phiếu thu, phiếu chi.",
+        "Sắp xếp hóa đơn, chứng từ và hợp đồng.",
+        "Theo dõi tạm ứng, hoàn ứng.",
+        "Lập báo cáo thu chi nội bộ.",
+        "Đối chiếu tiền mặt, tài khoản ngân hàng và các khoản chi phí nhỏ."
+      ],
+      "skills": [
+        "Cẩn thận",
+        "Excel cơ bản",
+        "Hiểu chứng từ kế toán",
+        "Giao tiếp nội bộ tốt",
+        "Lưu trữ hồ sơ khoa học"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học kế toán, tài chính, kiểm toán.",
+        "Có thể trái ngành nếu đã học nghiệp vụ kế toán thực tế và sử dụng được Excel, phần mềm kế toán."
+      ],
+      "day": [
+        "Sáng kiểm tra chứng từ và các khoản thu chi hôm trước.",
+        "Giữa ngày cập nhật số liệu phát sinh, tạm ứng, hoàn ứng và chi phí nội bộ.",
+        "Chiều đối chiếu tồn quỹ, tài khoản ngân hàng, chứng từ còn thiếu và báo cáo quản lý."
+      ],
+      "next": "Muốn lên kế toán tổng hợp cần học thêm thuế, báo cáo tài chính, kế toán công nợ, kế toán kho và quy trình kế toán đầy đủ."
+    },
+    {
+      "key": "ke-toan-tong-hop",
+      "title": "Kế toán tổng hợp",
+      "short": "Tổng hợp toàn bộ số liệu, lập báo cáo tài chính và kiểm soát hệ thống kế toán.",
+      "subtitle": "Vị trí trung tâm trước khi phát triển lên kế toán trưởng.",
+      "role": "Tổng hợp số liệu toàn doanh nghiệp, lập báo cáo tài chính, kiểm soát sổ sách và phối hợp với thuế, kiểm toán, ngân hàng, các bộ phận vận hành.",
+      "responsibilities": [
+        "Đảm bảo báo cáo tài chính phản ánh đúng tình hình doanh nghiệp.",
+        "Kiểm soát số liệu từ các kế toán phần hành.",
+        "Phát hiện sai sót và rủi ro trong hệ thống kế toán.",
+        "Hỗ trợ kế toán trưởng chuẩn bị hồ sơ quyết toán, kiểm toán và báo cáo quản trị."
+      ],
+      "tasks": [
+        "Tổng hợp số liệu kế toán.",
+        "Lập báo cáo tài chính.",
+        "Kiểm tra sổ sách, chứng từ và bút toán cuối kỳ.",
+        "Đối chiếu tài khoản, công nợ, kho, ngân hàng, thuế.",
+        "Làm việc với thuế và kiểm toán khi được phân công."
+      ],
+      "skills": [
+        "Báo cáo tài chính",
+        "Thuế",
+        "Excel nâng cao",
+        "Tư duy hệ thống",
+        "Kiểm tra sai lệch số liệu"
+      ],
+      "degree": [
+        "Đại học kế toán, kiểm toán, tài chính là lợi thế lớn.",
+        "Cần kinh nghiệm thực tế ở nhiều phần hành kế toán trước khi làm tổng hợp độc lập."
+      ],
+      "day": [
+        "Sáng kiểm tra số liệu từ các phần hành, công nợ, ngân hàng và chứng từ phát sinh.",
+        "Trong ngày xử lý bút toán tổng hợp, đối chiếu tài khoản, kiểm tra hồ sơ.",
+        "Cuối kỳ lập báo cáo tài chính, báo cáo thuế và rà soát rủi ro số liệu."
+      ],
+      "next": "Muốn lên kế toán trưởng cần chứng chỉ kế toán trưởng, kinh nghiệm quyết toán, kỹ năng quản lý đội nhóm, hiểu sâu thuế và báo cáo tài chính."
+    },
+    {
+      "key": "ke-toan-thue",
+      "title": "Kế toán thuế",
+      "short": "Kê khai thuế, kiểm tra hóa đơn, chuẩn bị hồ sơ quyết toán và làm việc với cơ quan thuế.",
+      "subtitle": "Áp lực cao nhưng rất quan trọng với tính tuân thủ của doanh nghiệp.",
+      "role": "Phụ trách kê khai thuế, kiểm tra hóa đơn, xử lý hồ sơ thuế, cập nhật quy định mới và kiểm soát rủi ro thuế cho doanh nghiệp.",
+      "responsibilities": [
+        "Đảm bảo doanh nghiệp kê khai thuế đúng hạn, đúng quy định.",
+        "Phát hiện và giảm rủi ro thuế.",
+        "Lưu trữ hồ sơ thuế đầy đủ.",
+        "Phối hợp với kế toán tổng hợp và kế toán trưởng trong mùa quyết toán."
+      ],
+      "tasks": [
+        "Kiểm tra hóa đơn đầu vào, đầu ra.",
+        "Kê khai thuế giá trị gia tăng, thuế thu nhập doanh nghiệp, thuế thu nhập cá nhân.",
+        "Chuẩn bị hồ sơ quyết toán thuế.",
+        "Cập nhật quy định thuế mới.",
+        "Giải trình số liệu thuế khi có yêu cầu."
+      ],
+      "skills": [
+        "Luật thuế",
+        "Excel",
+        "Kiểm tra rủi ro",
+        "Cẩn thận",
+        "Lập hồ sơ giải trình"
+      ],
+      "degree": [
+        "Đại học kế toán, kiểm toán, tài chính là lợi thế lớn.",
+        "Cần học nghiệp vụ thuế thực tế nếu trái ngành hoặc mới chuyển sang kế toán."
+      ],
+      "day": [
+        "Sáng kiểm tra hóa đơn, chứng từ và thông báo từ hệ thống thuế điện tử.",
+        "Trong ngày cập nhật tờ khai, đối chiếu số liệu với kế toán tổng hợp và bộ phận liên quan.",
+        "Giai đoạn quyết toán tập trung rà soát hồ sơ, hợp đồng, hóa đơn, chi phí và giải trình số liệu."
+      ],
+      "next": "Có thể phát triển thành chuyên gia thuế, kế toán tổng hợp, kế toán trưởng hoặc tư vấn thuế."
+    },
+    {
+      "key": "ke-toan-cong-no",
+      "title": "Kế toán công nợ",
+      "short": "Theo dõi phải thu, phải trả, đối chiếu công nợ với khách hàng, nhà cung cấp và nội bộ.",
+      "subtitle": "Cần cẩn thận, giao tiếp tốt và theo dõi chi tiết.",
+      "role": "Theo dõi các khoản phải thu, phải trả, đối chiếu công nợ và hỗ trợ kiểm soát dòng tiền của doanh nghiệp.",
+      "responsibilities": [
+        "Đảm bảo công nợ được ghi nhận chính xác.",
+        "Cảnh báo công nợ quá hạn.",
+        "Hỗ trợ kiểm soát dòng tiền doanh nghiệp.",
+        "Phối hợp với bán hàng, mua hàng, kho, kế toán tổng hợp và bộ phận pháp lý khi cần."
+      ],
+      "tasks": [
+        "Theo dõi công nợ khách hàng và nhà cung cấp.",
+        "Đối chiếu công nợ định kỳ.",
+        "Gửi thông báo thanh toán.",
+        "Lập báo cáo tuổi nợ.",
+        "Theo dõi hợp đồng, biên bản đối chiếu và lịch thanh toán."
+      ],
+      "skills": [
+        "Excel",
+        "Giao tiếp rõ ràng",
+        "Kiên nhẫn",
+        "Kiểm soát số liệu",
+        "Theo dõi chi tiết"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học kế toán, tài chính.",
+        "Ưu tiên người có kinh nghiệm làm việc với bán hàng, mua hàng, kho hoặc chăm sóc khách hàng doanh nghiệp."
+      ],
+      "day": [
+        "Sáng kiểm tra danh sách công nợ đến hạn, quá hạn và khoản thanh toán mới.",
+        "Trong ngày đối chiếu với bán hàng, mua hàng, khách hàng hoặc nhà cung cấp.",
+        "Cuối ngày cập nhật báo cáo công nợ, khoản đã thu, khoản còn treo và việc cần xử lý."
+      ],
+      "next": "Muốn phát triển cần học thêm dòng tiền, thuế, kế toán tổng hợp, hợp đồng kinh tế và kỹ năng làm việc với khách hàng."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Excel",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Thuế doanh nghiệp",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Báo cáo tài chính",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Phần mềm kế toán / hệ thống quản trị doanh nghiệp",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu tài chính",
+      "level": "72%",
+      "percent": "72%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "MISA",
+          "url": ""
+        },
+        {
+          "text": "FAST",
+          "url": ""
+        },
+        {
+          "text": "SAP",
+          "url": ""
+        },
+        {
+          "text": "ERP",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ kế toán trưởng",
+          "url": ""
+        },
+        {
+          "text": "ACCA",
+          "url": ""
+        },
+        {
+          "text": "CPA Việt Nam",
+          "url": ""
+        },
+        {
+          "text": "CMA",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành kế toán",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        },
+        {
+          "text": "Tư duy dữ liệu",
+          "url": ""
+        },
+        {
+          "text": "Hiểu vận hành doanh nghiệp",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Nhập liệu chứng từ",
+      "Cao",
+      "Dễ tự động hóa bằng hóa đơn điện tử, phần mềm kế toán và công cụ nhận dạng chứng từ."
+    ],
+    [
+      "Đối chiếu số liệu cơ bản",
+      "Cao",
+      "Phần mềm có thể xử lý nhanh hơn con người nếu dữ liệu đầu vào chuẩn và quy trình được thiết kế tốt."
+    ],
+    [
+      "Kê khai thuế đơn giản",
+      "Trung bình",
+      "Có thể được hỗ trợ mạnh bởi phần mềm, nhưng vẫn cần người kiểm tra rủi ro, hồ sơ và bối cảnh doanh nghiệp."
+    ],
+    [
+      "Lập báo cáo định kỳ mẫu",
+      "Trung bình",
+      "Công cụ dữ liệu có thể tự động hóa bảng biểu và báo cáo mẫu, nhưng vẫn cần người kiểm tra logic và giải thích biến động."
+    ],
+    [
+      "Phân tích tài chính và tư vấn quyết định",
+      "Thấp – trung bình",
+      "Công cụ có thể hỗ trợ xử lý dữ liệu, nhưng việc diễn giải, tư vấn, chịu trách nhiệm và ra quyết định vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học Excel nâng cao, Power BI, phần mềm kế toán và hệ thống quản trị doanh nghiệp thay vì chỉ làm nhập liệu.",
+      "Hiểu bản chất số liệu, thuế và báo cáo tài chính để kiểm tra được kết quả do phần mềm tạo ra.",
+      "Biết phân tích và trình bày số liệu cho quản lý bằng ngôn ngữ dễ hiểu.",
+      "Cập nhật công nghệ kế toán, hóa đơn điện tử và các công cụ hỗ trợ tự động hóa công việc.",
+      "Phát triển kỹ năng giao tiếp với lãnh đạo, thuế, kiểm toán, ngân hàng và các bộ phận vận hành.",
+      "Chuyển dần từ kế toán ghi nhận sang kế toán kiểm soát, phân tích và tư vấn."
+    ]
+  },
+  "forecast": [
+    [
+      "Việc nhập liệu giảm mạnh",
+      "Hóa đơn điện tử, phần mềm kế toán, tự động hóa và công cụ trí tuệ nhân tạo sẽ làm giảm nhu cầu với các vị trí chỉ nhập liệu hoặc đối chiếu đơn giản."
+    ],
+    [
+      "Kế toán tổng hợp và kế toán trưởng vẫn quan trọng",
+      "Doanh nghiệp vẫn cần người hiểu số liệu, thuế, báo cáo tài chính, kiểm soát nội bộ và biết xử lý rủi ro trong bối cảnh thực tế."
+    ],
+    [
+      "Kỹ năng công nghệ quyết định thu nhập",
+      "Người biết hệ thống quản trị doanh nghiệp, Excel nâng cao, Power BI, phân tích tài chính và hiểu vận hành doanh nghiệp sẽ có lợi thế rõ rệt."
+    ],
+    [
+      "Vai trò kế toán gần hơn với tài chính doanh nghiệp",
+      "Các vị trí cấp cao sẽ ngày càng yêu cầu năng lực ngân sách, dòng tiền, phân tích hiệu quả, kiểm soát rủi ro và hỗ trợ ra quyết định."
+    ],
+    [
+      "Nhu cầu vẫn rộng nhưng tiêu chuẩn tuyển dụng cao hơn",
+      "Công việc kế toán vẫn phổ biến ở nhiều loại hình doanh nghiệp, nhưng vị trí tốt sẽ ưu tiên người có kinh nghiệm thực tế, công nghệ, thuế và khả năng giải thích số liệu."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kiểm toán",
+      "url": "/nghe-nghiep/kiem-toan",
+      "desc": "Gần với kế toán, phù hợp người mạnh về kiểm tra, xác nhận số liệu, quy trình và bằng chứng kiểm toán."
+    },
+    {
+      "title": "Thuế",
+      "url": "/nghe-nghiep/thue",
+      "desc": "Phù hợp người mạnh về luật thuế, hồ sơ, kê khai, quyết toán và xử lý rủi ro thuế."
+    },
+    {
+      "title": "Tài chính doanh nghiệp",
+      "url": "/nghe-nghiep/tai-chinh-doanh-nghiep",
+      "desc": "Hướng tốt để tăng thu nhập, mở rộng sang ngân sách, dòng tiền, phân tích tài chính và quản trị doanh nghiệp."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Trung tâm kinh tế lớn nhất phía Nam, tập trung nhiều doanh nghiệp dịch vụ, thương mại, sản xuất, công nghệ, logistics, tài chính và công ty có vốn đầu tư nước ngoài."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều tập đoàn, doanh nghiệp dịch vụ, thương mại, ngân hàng, công ty tài chính, cơ quan, tổ chức và doanh nghiệp có quy mô lớn."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Nhu cầu ổn định từ dịch vụ, du lịch, thương mại, công nghệ, xây dựng, bất động sản và doanh nghiệp khu vực miền Trung."
+    ],
+    [
+      "Hải Phòng",
+      "Cao",
+      "Mạnh về cảng biển, logistics, công nghiệp, sản xuất, xuất nhập khẩu và chuỗi cung ứng."
+    ],
+    [
+      "Bắc Ninh",
+      "Cao",
+      "Nhu cầu cao ở doanh nghiệp sản xuất, điện tử, công nghiệp phụ trợ, khu công nghiệp và công ty có vốn đầu tư nước ngoài."
+    ],
+    [
+      "Đồng Nai",
+      "Cao",
+      "Mạnh về sản xuất, khu công nghiệp, logistics, thương mại và doanh nghiệp vệ tinh quanh vùng kinh tế phía Nam."
+    ],
+    [
+      "Tây Ninh",
+      "Trung bình – cao",
+      "Sau sắp xếp đơn vị hành chính, khu vực này có lợi thế từ công nghiệp, thương mại biên giới, logistics và kết nối với vùng TP.HCM."
+    ],
+    [
+      "Ninh Bình",
+      "Trung bình – cao",
+      "Sau sắp xếp đơn vị hành chính, thị trường có thêm dư địa từ sản xuất, thương mại, dịch vụ, logistics và doanh nghiệp địa phương quy mô vừa."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng rõ vào cuối tháng, cuối quý, cuối năm và mùa quyết toán thuế.",
+        "Sai sót nhỏ trong chứng từ, hóa đơn, bút toán hoặc báo cáo có thể kéo theo nhiều việc phải xử lý lại.",
+        "Công việc đòi hỏi sự tập trung cao, khả năng chịu deadline và tinh thần trách nhiệm với số liệu.",
+        "Ở cấp quản lý, áp lực không chỉ đến từ số liệu mà còn từ dòng tiền, thuế, kiểm toán, ngân hàng và yêu cầu của ban lãnh đạo."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Doanh nghiệp ổn định thường có khả năng cân bằng tốt hơn.",
+        "Công ty kiểm toán, doanh nghiệp tăng trưởng nhanh, công ty có nhiều chi nhánh hoặc giai đoạn quyết toán có thể phải làm thêm giờ nhiều.",
+        "Người lên vị trí quản lý thường chịu trách nhiệm nhiều hơn nhưng có quyền chủ động cao hơn.",
+        "Kế toán làm ở công ty dịch vụ kế toán có thể phải xử lý nhiều khách hàng cùng lúc nên áp lực mùa cao điểm lớn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi nhiều dễ gây đau lưng, mỏi cổ, mỏi mắt và căng cơ vai gáy.",
+        "Áp lực deadline kéo dài có thể gây căng thẳng tinh thần.",
+        "Mùa cao điểm dễ thiếu ngủ nếu quản lý thời gian và hồ sơ không tốt.",
+        "Cần chủ động vận động, nghỉ mắt, chuẩn hóa file làm việc và tránh để việc dồn cuối kỳ."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Người chỉ nhập liệu nhiều năm thường khó tăng lương mạnh.",
+        "Người hiểu thuế, báo cáo tài chính, Excel và phần mềm kế toán thường đi xa hơn.",
+        "Muốn lên quản lý cần biết giải thích số liệu cho lãnh đạo, không chỉ ghi nhận nghiệp vụ.",
+        "Kế toán giỏi phải hiểu cách doanh nghiệp vận hành, vì số liệu thường phản ánh vấn đề ở bán hàng, mua hàng, kho, nhân sự và dòng tiền.",
+        "Quan hệ làm việc với thuế, kiểm toán, ngân hàng và các bộ phận nội bộ ảnh hưởng lớn đến hiệu quả công việc."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học lý thuyết, không biết xử lý chứng từ thực tế.",
+    "Không giỏi Excel và không biết tổ chức file làm việc.",
+    "Không cập nhật luật thuế, chính sách kế toán và quy định về hóa đơn.",
+    "Không học phần mềm kế toán, hệ thống quản trị doanh nghiệp hoặc công cụ dữ liệu.",
+    "Nghĩ kế toán chỉ là nhập số liệu nên không phát triển tư duy phân tích.",
+    "Không lưu vết cách xử lý số liệu, dẫn đến khó giải trình khi kiểm tra hoặc thay người.",
+    "Không rèn kỹ năng giao tiếp với các bộ phận khác, khiến việc lấy chứng từ và đối chiếu bị chậm.",
+    "Không hiểu vận hành doanh nghiệp nên chỉ nhìn số liệu trên sổ mà không hiểu nguyên nhân thực tế."
+  ],
+  "faq": [
+    [
+      "Nghề kế toán doanh nghiệp có dễ xin việc không?",
+      "Có. Đây là nghề có nhu cầu tuyển dụng ổn định vì hầu hết doanh nghiệp đều cần kế toán. Tuy nhiên, vị trí tốt thường yêu cầu kinh nghiệm thực tế, Excel, thuế, phần mềm kế toán và khả năng xử lý chứng từ."
+    ],
+    [
+      "Mất bao lâu để lên kế toán trưởng?",
+      "Thông thường mất khoảng 5–8 năm nếu có kinh nghiệm tổng hợp, hiểu thuế, từng tham gia quyết toán, lập báo cáo tài chính và có năng lực quản lý đội nhóm."
+    ],
+    [
+      "AI có làm nghề kế toán mất việc không?",
+      "AI và phần mềm sẽ thay thế nhiều phần việc nhập liệu, đối chiếu cơ bản và báo cáo mẫu. Nhưng phân tích, kiểm soát, tư vấn thuế, quản trị tài chính, giải trình và quản lý vẫn cần con người."
+    ],
+    [
+      "Người trái ngành có học kế toán được không?",
+      "Có thể, nhưng cần học nguyên lý kế toán, chứng từ thực tế, Excel, thuế cơ bản và phần mềm kế toán. Người trái ngành nên bắt đầu từ kế toán nội bộ, công nợ, thanh toán, kho hoặc vị trí hỗ trợ kế toán."
+    ],
+    [
+      "Kế toán doanh nghiệp khác kế toán dịch vụ như thế nào?",
+      "Kế toán doanh nghiệp thường theo sát hoạt động của một công ty, hiểu sâu quy trình nội bộ và số liệu vận hành. Kế toán dịch vụ thường xử lý nhiều khách hàng, học được nhiều loại hồ sơ nhưng áp lực mùa báo cáo và quyết toán có thể lớn."
+    ],
+    [
+      "Muốn tăng lương trong nghề kế toán cần học gì?",
+      "Nên học Excel nâng cao, thuế, báo cáo tài chính, phần mềm kế toán, hệ thống quản trị doanh nghiệp, Power BI, kỹ năng giải thích số liệu và tư duy tài chính doanh nghiệp."
+    ],
+    [
+      "Kế toán có cần tiếng Anh không?",
+      "Không phải vị trí nào cũng bắt buộc, nhưng tiếng Anh là lợi thế lớn nếu muốn làm trong công ty có vốn đầu tư nước ngoài, tập đoàn, công ty kiểm toán hoặc phát triển lên quản lý tài chính."
+    ],
+    [
+      "Kế toán có áp lực pháp lý không?",
+      "Có. Đặc biệt ở vị trí kế toán trưởng và quản lý tài chính kế toán, người làm nghề cần hiểu trách nhiệm về sổ sách, chứng từ, thuế, báo cáo và tuân thủ quy định."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về kế toán, kiểm toán, tài chính, thuế và môi trường doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về kế toán, kiểm toán, tài chính và quản trị kinh doanh.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Tài chính",
+      "strength": "Phù hợp người muốn theo kế toán, kiểm toán, thuế, tài chính doanh nghiệp và tài chính công.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Thương mại",
+      "strength": "Có thế mạnh về kế toán doanh nghiệp, thương mại, dịch vụ và quản trị kinh doanh.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Ngân hàng TP.HCM",
+      "strength": "Phù hợp người muốn kết hợp kế toán, tài chính, ngân hàng và kiểm soát tài chính.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Tài chính – Marketing",
+      "strength": "Có nền tảng về tài chính, kế toán, kiểm toán, thuế và quản trị doanh nghiệp.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Kế toán doanh nghiệp là nghề ổn định, dễ có việc và có lộ trình phát triển rõ trong nhóm tài chính – kế toán – ngân hàng. Nhưng để đi xa, người làm kế toán cần vượt khỏi công việc nhập liệu, nâng cấp lên tư duy hệ thống, thuế, báo cáo tài chính, phần mềm kế toán, dữ liệu, kiểm soát nội bộ và tài chính doanh nghiệp. Người biết kết hợp độ chính xác, công nghệ, hiểu vận hành và khả năng giải thích số liệu sẽ có lợi thế lớn trong 5–10 năm tới."
+}

@@ -1,0 +1,677 @@
+{
+  "context": {
+    "field": "Logistics – Chuỗi cung ứng – Ngoại thương",
+    "fieldUrl": "/linh-vuc/logistics-chuoi-cung-ung-ngoai-thuong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Ngoại thương",
+  "lead": "Nghề ngoại thương phù hợp với người thích giao dịch quốc tế, hợp đồng, chứng từ, thanh toán, đàm phán và làm việc với khách hàng hoặc đối tác nước ngoài. Đây là nghề nằm ở điểm giao giữa kinh doanh quốc tế, xuất nhập khẩu, logistics, tài chính thanh toán và pháp lý thương mại. Để đi xa, người làm ngoại thương cần vượt khỏi việc xử lý email và chứng từ đơn thuần, phát triển năng lực hợp đồng quốc tế, điều kiện giao hàng, thanh toán quốc tế, quản trị rủi ro, chăm sóc khách hàng doanh nghiệp và mở rộng thị trường.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích giao dịch quốc tế",
+        "ci-good"
+      ],
+      [
+        "Tiếng Anh tốt là lợi thế lớn",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận với chứng từ",
+        "ci-good"
+      ],
+      [
+        "Áp lực deadline và múi giờ",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại giao tiếp",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic chứng từ",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Tư duy thương mại",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu hợp đồng ngoại thương, điều kiện giao hàng, thanh toán quốc tế và chứng từ xuất nhập khẩu.",
+      "Giao tiếp rõ ràng, chuyên nghiệp với khách hàng, nhà cung cấp, ngân hàng, hãng tàu, forwarder và bộ phận nội bộ.",
+      "Cẩn thận với số liệu, thời hạn giao hàng, điều khoản thanh toán, chứng từ và rủi ro pháp lý.",
+      "Có khả năng xử lý tình huống khi phát sinh chậm giao hàng, sai chứng từ, tranh chấp, thay đổi lịch tàu hoặc rủi ro thanh toán."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Ngoại thương"
+    ],
+    [
+      "Tên quốc tế",
+      "International Trade Specialist"
+    ],
+    [
+      "Lĩnh vực",
+      "Logistics – chuỗi cung ứng – ngoại thương"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kinh doanh quốc tế, hợp đồng, chứng từ, thanh toán, điều phối"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–40"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng, doanh nghiệp xuất nhập khẩu, công ty thương mại, sản xuất, logistics, ngân hàng"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Khách hàng quốc tế, nhà cung cấp, forwarder, hãng tàu, ngân hàng, hải quan, bảo hiểm, bộ phận xuất nhập khẩu, kế toán, pháp chế, kinh doanh và procurement"
+    ]
+  ],
+  "path": [
+    {
+      "key": "foreign-trade-specialist",
+      "title": "Chuyên viên ngoại thương",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề ngoại thương, thường phụ trách giao dịch với đối tác, chuẩn bị hợp đồng, theo dõi đơn hàng, phối hợp chứng từ, logistics và thanh toán.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần hiểu luồng giao dịch ngoại thương từ báo giá, hợp đồng, đặt hàng, giao hàng, chứng từ, thanh toán đến khi hoàn tất đơn hàng, thay vì chỉ xử lý email theo mẫu.",
+      "tasks": [
+        "Trao đổi với khách hàng hoặc nhà cung cấp nước ngoài",
+        "Chuẩn bị báo giá, đơn đặt hàng, hợp đồng và phụ lục",
+        "Phối hợp với logistics, xuất nhập khẩu, kế toán và kho để theo dõi đơn hàng",
+        "Kiểm tra chứng từ cơ bản như hóa đơn thương mại, phiếu đóng gói, vận đơn, chứng nhận xuất xứ"
+      ],
+      "skills": [
+        "Tiếng Anh thương mại",
+        "Hợp đồng ngoại thương cơ bản",
+        "Chứng từ xuất nhập khẩu",
+        "Giao tiếp và theo dõi đơn hàng"
+      ],
+      "next": [
+        "Nắm chắc quy trình mua bán quốc tế từ báo giá đến thanh toán",
+        "Hiểu các điều kiện giao hàng Incoterms thường dùng",
+        "Đọc hiểu chứng từ xuất nhập khẩu và phát hiện lỗi cơ bản",
+        "Rèn kỹ năng viết email thương mại rõ ràng, chuyên nghiệp"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để viết email, đọc hợp đồng, trao đổi với khách hàng, nhà cung cấp và bộ phận nội bộ quốc tế.",
+        "skills": "Excel, phần mềm quản trị doanh nghiệp, quản lý đơn hàng, chứng từ ngoại thương và hiểu quy trình logistics.",
+        "discipline": "Yêu cầu cao về đúng hạn, chính xác chứng từ, lưu vết trao đổi và tuân thủ quy trình nội bộ."
+      }
+    },
+    {
+      "key": "senior-foreign-trade-specialist",
+      "title": "Chuyên viên cấp cao",
+      "income": "18–32 triệu/tháng",
+      "desc": "Phụ trách khách hàng, nhà cung cấp, thị trường hoặc nhóm đơn hàng quan trọng hơn; có khả năng kiểm soát hợp đồng, chứng từ, thanh toán, rủi ro giao hàng và phối hợp liên phòng ban.",
+      "insight": "Đây là bước chuyển từ xử lý đơn hàng sang kiểm soát giao dịch. Người làm tốt cần hiểu rủi ro hợp đồng, điều kiện giao hàng, phương thức thanh toán, khiếu nại và hiệu quả thương mại.",
+      "tasks": [
+        "Quản lý các đơn hàng xuất nhập khẩu có giá trị hoặc độ phức tạp cao",
+        "Rà soát điều khoản hợp đồng, giao hàng, thanh toán và phạt chậm",
+        "Phối hợp xử lý khiếu nại, chậm giao hàng, sai chứng từ hoặc tranh chấp",
+        "Theo dõi doanh số, chi phí, công nợ và mức độ hài lòng của khách hàng hoặc nhà cung cấp"
+      ],
+      "skills": [
+        "Đàm phán thương mại",
+        "Kiểm soát rủi ro hợp đồng",
+        "Thanh toán quốc tế",
+        "Phối hợp đa phòng ban"
+      ],
+      "next": [
+        "Hiểu sâu hơn về L/C, T/T, nhờ thu và các rủi ro thanh toán",
+        "Biết phân tích điều khoản hợp đồng và điều kiện giao hàng",
+        "Có khả năng hướng dẫn nhân sự mới xử lý chứng từ và đơn hàng",
+        "Bắt đầu rèn kỹ năng quản lý nhóm nhỏ và báo cáo thương mại"
+      ],
+      "fdi": {
+        "salary": "28–50 triệu/tháng",
+        "english": "Cần tiếng Anh tốt ở cả viết, đọc và họp; biết thêm tiếng Trung, Nhật, Hàn hoặc ngôn ngữ thị trường mục tiêu là lợi thế.",
+        "skills": "Quản lý khách hàng, hợp đồng quốc tế, thanh toán quốc tế, phần mềm quản trị doanh nghiệp và báo cáo dữ liệu.",
+        "discipline": "Yêu cầu kiểm soát rủi ro, đúng quy trình phê duyệt, phối hợp nhanh và giải trình rõ ràng."
+      }
+    },
+    {
+      "key": "foreign-trade-team-leader",
+      "title": "Trưởng nhóm ngoại thương",
+      "income": "28–50 triệu/tháng",
+      "desc": "Quản lý nhóm chuyên viên ngoại thương, phân công khách hàng, đơn hàng, hợp đồng, chứng từ và theo dõi hiệu quả giao dịch quốc tế.",
+      "insight": "Trưởng nhóm ngoại thương cần chuyển từ làm tốt cá nhân sang xây hệ thống làm việc cho cả nhóm: quy trình hợp đồng, chứng từ, giao hàng, thanh toán, khiếu nại và báo cáo.",
+      "tasks": [
+        "Phân công và kiểm tra công việc của nhóm ngoại thương",
+        "Rà soát hợp đồng, báo giá, chứng từ và tiến độ giao hàng",
+        "Giám sát công nợ, thanh toán và rủi ro khách hàng",
+        "Báo cáo tình hình đơn hàng, doanh số, chi phí và vấn đề phát sinh"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Kiểm soát quy trình ngoại thương",
+        "Báo cáo thương mại",
+        "Xử lý khiếu nại và rủi ro"
+      ],
+      "next": [
+        "Biết xây dựng quy trình làm việc chuẩn cho nhóm",
+        "Có khả năng đào tạo nhân sự về hợp đồng, chứng từ và thanh toán",
+        "Hiểu chỉ tiêu doanh số, biên lợi nhuận, công nợ và dòng tiền",
+        "Rèn kỹ năng làm việc với lãnh đạo, khách hàng lớn và đối tác chiến lược"
+      ],
+      "fdi": {
+        "salary": "45–75 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc vững, có thể họp, trình bày báo cáo và xử lý tình huống với đối tác nước ngoài.",
+        "skills": "Quản lý đội nhóm, quản trị khách hàng quốc tế, kiểm soát rủi ro hợp đồng, báo cáo dữ liệu và tối ưu quy trình.",
+        "discipline": "Áp lực cao về doanh số, tiến độ giao hàng, công nợ, chất lượng dịch vụ và tuân thủ."
+      }
+    },
+    {
+      "key": "foreign-trade-manager",
+      "title": "Trưởng phòng ngoại thương",
+      "income": "40–80 triệu/tháng",
+      "desc": "Quản lý phòng ngoại thương, chịu trách nhiệm về hoạt động giao dịch quốc tế, hợp đồng, khách hàng, nhà cung cấp, thanh toán, phối hợp logistics và hiệu quả thương mại.",
+      "insight": "Ở cấp trưởng phòng, ngoại thương không còn là xử lý giao dịch đơn lẻ mà là quản trị hệ thống kinh doanh quốc tế. Người làm tốt cần hiểu thị trường, pháp lý, rủi ro thanh toán, vận hành chuỗi cung ứng và hiệu quả lợi nhuận.",
+      "tasks": [
+        "Xây dựng và quản lý quy trình ngoại thương của doanh nghiệp",
+        "Quản lý khách hàng, nhà cung cấp, hợp đồng và điều kiện thương mại",
+        "Phối hợp với logistics, kế toán, pháp chế, procurement, sản xuất và kinh doanh",
+        "Theo dõi doanh số, chi phí, công nợ, rủi ro và hiệu quả hoạt động quốc tế"
+      ],
+      "skills": [
+        "Quản lý phòng ban",
+        "Chiến lược ngoại thương",
+        "Quản trị hợp đồng và rủi ro",
+        "Đàm phán với đối tác quốc tế"
+      ],
+      "next": [
+        "Nắm vững chiến lược thị trường quốc tế",
+        "Có năng lực quản lý doanh số, biên lợi nhuận, công nợ và rủi ro tỷ giá",
+        "Biết xây dựng mạng lưới khách hàng, nhà phân phối hoặc nhà cung cấp quốc tế",
+        "Phát triển tư duy kinh doanh quốc tế cấp cao"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp; có thể đàm phán, thuyết trình, báo cáo và xử lý tranh chấp thương mại với đối tác quốc tế.",
+        "skills": "Quản lý khách hàng chiến lược, hợp đồng quốc tế, quản trị rủi ro, dữ liệu thương mại và lãnh đạo phòng ban.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm về doanh số, tuân thủ, lợi nhuận, công nợ và quan hệ đối tác."
+      }
+    },
+    {
+      "key": "international-business-director",
+      "title": "Giám đốc kinh doanh quốc tế",
+      "income": "80–250+ triệu/tháng",
+      "desc": "Cấp quản lý cao, chịu trách nhiệm chiến lược thị trường quốc tế, doanh thu xuất khẩu hoặc nhập khẩu, khách hàng chiến lược, kênh phân phối, hợp tác đối tác và tăng trưởng toàn cầu của doanh nghiệp.",
+      "insight": "Ở cấp giám đốc kinh doanh quốc tế, nghiệp vụ ngoại thương là nền tảng. Giá trị lớn hơn nằm ở chiến lược thị trường, năng lực bán hàng doanh nghiệp, đàm phán cấp cao, quản trị rủi ro và xây dựng mạng lưới đối tác quốc tế.",
+      "tasks": [
+        "Xây dựng chiến lược mở rộng thị trường quốc tế",
+        "Quản lý doanh thu, lợi nhuận, khách hàng chiến lược và kênh phân phối",
+        "Đàm phán hợp đồng lớn với đối tác nước ngoài",
+        "Phối hợp với sản xuất, tài chính, pháp chế, logistics và ban lãnh đạo để triển khai kế hoạch tăng trưởng"
+      ],
+      "skills": [
+        "Chiến lược kinh doanh quốc tế",
+        "Đàm phán cấp cao",
+        "Quản trị doanh thu và lợi nhuận",
+        "Lãnh đạo đa phòng ban"
+      ],
+      "next": [
+        "Giám đốc thương mại",
+        "Giám đốc phát triển thị trường quốc tế",
+        "Giám đốc điều hành doanh nghiệp xuất nhập khẩu",
+        "Tư vấn chiến lược thương mại quốc tế hoặc phát triển kênh phân phối"
+      ],
+      "fdi": {
+        "salary": "150–400+ triệu/tháng tùy quy mô doanh nghiệp và thị trường",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành; biết thêm ngôn ngữ thị trường trọng điểm là lợi thế lớn.",
+        "skills": "Chiến lược thị trường, phát triển khách hàng lớn, quản trị kênh phân phối, đàm phán, tài chính thương mại và quản trị rủi ro.",
+        "discipline": "Áp lực rất cao về doanh thu, tăng trưởng, tuân thủ quốc tế, biên lợi nhuận và quan hệ đối tác chiến lược."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-ngoai-thuong",
+      "title": "Chuyên viên ngoại thương",
+      "short": "Theo dõi giao dịch quốc tế, hợp đồng, đơn hàng, chứng từ, giao hàng và thanh toán.",
+      "subtitle": "Vị trí phổ biến nhất để bắt đầu trong nghề ngoại thương.",
+      "role": "Làm cầu nối giữa khách hàng hoặc nhà cung cấp nước ngoài với các bộ phận nội bộ để triển khai giao dịch thương mại quốc tế.",
+      "responsibilities": [
+        "Đảm bảo đơn hàng quốc tế được theo dõi đúng tiến độ.",
+        "Chuẩn bị và kiểm tra chứng từ thương mại cơ bản.",
+        "Phối hợp logistics, xuất nhập khẩu, kế toán, kho và kinh doanh để hoàn tất giao dịch."
+      ],
+      "tasks": [
+        "Gửi báo giá, xác nhận đơn hàng và theo dõi hợp đồng.",
+        "Kiểm tra hóa đơn thương mại, phiếu đóng gói, vận đơn và chứng nhận xuất xứ.",
+        "Theo dõi lịch giao hàng, lịch tàu, tình trạng chứng từ và thanh toán.",
+        "Cập nhật dữ liệu khách hàng, nhà cung cấp, đơn hàng và công nợ."
+      ],
+      "skills": [
+        "Tiếng Anh thương mại",
+        "Theo dõi đơn hàng",
+        "Chứng từ ngoại thương",
+        "Giao tiếp và xử lý tình huống"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành kinh doanh quốc tế, ngoại thương, logistics, thương mại, tài chính, ngân hàng hoặc ngôn ngữ thương mại.",
+        "Người trái ngành có thể bắt đầu nếu có tiếng Anh tốt và học thêm nghiệp vụ ngoại thương, chứng từ và logistics."
+      ],
+      "day": [
+        "Sáng kiểm tra email đối tác, trạng thái đơn hàng và các việc cần phản hồi.",
+        "Trong ngày phối hợp với logistics, xuất nhập khẩu, kế toán và kho để xử lý giao hàng, chứng từ, thanh toán.",
+        "Cuối ngày cập nhật tiến độ, việc còn tồn và kế hoạch phản hồi theo múi giờ của đối tác."
+      ],
+      "next": "Muốn lên chuyên viên cấp cao cần hiểu sâu hơn về hợp đồng, điều kiện giao hàng, thanh toán quốc tế, khiếu nại và rủi ro thương mại."
+    },
+    {
+      "key": "chuyen-vien-hop-dong-quoc-te",
+      "title": "Chuyên viên hợp đồng quốc tế",
+      "short": "Soạn, kiểm tra và theo dõi hợp đồng mua bán quốc tế, phụ lục, điều khoản giao hàng, thanh toán và trách nhiệm các bên.",
+      "subtitle": "Phù hợp người cẩn thận, có tư duy pháp lý và thích xử lý điều khoản thương mại.",
+      "role": "Quản lý hợp đồng ngoại thương, hỗ trợ đàm phán điều khoản, kiểm soát nghĩa vụ và cảnh báo rủi ro trong giao dịch quốc tế.",
+      "responsibilities": [
+        "Đảm bảo hợp đồng phản ánh đúng thỏa thuận thương mại.",
+        "Kiểm soát các điều khoản về hàng hóa, giá, giao hàng, thanh toán, khiếu nại, phạt và giải quyết tranh chấp.",
+        "Phối hợp với pháp chế, kinh doanh, procurement, logistics và kế toán."
+      ],
+      "tasks": [
+        "Soạn thảo hoặc rà soát hợp đồng, phụ lục và đơn đặt hàng quốc tế.",
+        "Kiểm tra điều kiện giao hàng, phương thức thanh toán, thời hạn giao hàng và điều khoản phạt.",
+        "Theo dõi thực hiện hợp đồng và cảnh báo nghĩa vụ đến hạn.",
+        "Hỗ trợ hồ sơ khi có khiếu nại, tranh chấp hoặc thay đổi điều khoản."
+      ],
+      "skills": [
+        "Hợp đồng ngoại thương",
+        "Incoterms",
+        "Tư duy pháp lý cơ bản",
+        "Đàm phán và quản lý chứng từ"
+      ],
+      "degree": [
+        "Đại học ngoại thương, kinh doanh quốc tế, luật thương mại, logistics, tài chính hoặc ngành liên quan.",
+        "Ưu tiên người có nền tảng tiếng Anh tốt và hiểu nghiệp vụ xuất nhập khẩu."
+      ],
+      "day": [
+        "Sáng rà soát hợp đồng đang chờ ký, điều khoản cần làm rõ và nghĩa vụ đến hạn.",
+        "Trong ngày trao đổi với kinh doanh, pháp chế, logistics, kế toán và đối tác để hoàn thiện hồ sơ.",
+        "Cuối ngày cập nhật trạng thái hợp đồng, rủi ro và tài liệu cần bổ sung."
+      ],
+      "next": "Có thể phát triển lên chuyên viên cấp cao, trưởng nhóm ngoại thương, quản lý hợp đồng hoặc quản lý thương mại quốc tế."
+    },
+    {
+      "key": "chuyen-vien-thanh-toan-quoc-te",
+      "title": "Chuyên viên thanh toán quốc tế",
+      "short": "Xử lý phương thức thanh toán quốc tế, chứng từ ngân hàng, công nợ, bảo lãnh và rủi ro thanh toán.",
+      "subtitle": "Phù hợp người cẩn thận với chứng từ, số liệu và quy trình ngân hàng.",
+      "role": "Theo dõi và xử lý thanh toán trong giao dịch quốc tế, đảm bảo tiền hàng, chứng từ và điều kiện thanh toán phù hợp với hợp đồng.",
+      "responsibilities": [
+        "Đảm bảo thanh toán quốc tế đúng hạn, đúng điều khoản và đúng chứng từ.",
+        "Kiểm soát rủi ro thanh toán, tỷ giá, ngân hàng và công nợ đối tác.",
+        "Phối hợp với ngân hàng, kế toán, ngoại thương, xuất nhập khẩu và khách hàng."
+      ],
+      "tasks": [
+        "Kiểm tra điều khoản thanh toán trong hợp đồng.",
+        "Chuẩn bị hoặc rà soát chứng từ thanh toán theo L/C, T/T hoặc nhờ thu.",
+        "Theo dõi tiến độ thanh toán, phí ngân hàng, tỷ giá và công nợ.",
+        "Làm việc với ngân hàng khi có sai biệt chứng từ hoặc yêu cầu bổ sung hồ sơ."
+      ],
+      "skills": [
+        "Thanh toán quốc tế",
+        "L/C, T/T và nhờ thu",
+        "Kiểm tra chứng từ",
+        "Quản lý công nợ và tỷ giá"
+      ],
+      "degree": [
+        "Đại học tài chính, ngân hàng, ngoại thương, kinh doanh quốc tế, logistics hoặc kế toán.",
+        "Ưu tiên người hiểu chứng từ xuất nhập khẩu và có khả năng làm việc với ngân hàng."
+      ],
+      "day": [
+        "Sáng kiểm tra các khoản đến hạn thanh toán, hồ sơ ngân hàng và tình trạng chứng từ.",
+        "Trong ngày phối hợp ngân hàng, kế toán và bộ phận ngoại thương để xử lý thanh toán.",
+        "Cuối ngày cập nhật công nợ, phí, tỷ giá và các hồ sơ còn thiếu."
+      ],
+      "next": "Có thể phát triển lên chuyên viên cấp cao, trưởng nhóm ngoại thương, chuyên viên tài trợ thương mại hoặc quản lý rủi ro thanh toán."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tiếng Anh thương mại",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Hợp đồng ngoại thương",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Chứng từ xuất nhập khẩu",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Thanh toán quốc tế",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Đàm phán và chăm sóc khách hàng doanh nghiệp",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ và phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản trị doanh nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Nền tảng quản lý đơn hàng",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống ngân hàng điện tử doanh nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Công cụ theo dõi lịch tàu và vận đơn",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Nghiệp vụ và chuẩn mực cần biết",
+      "items": [
+        {
+          "text": "Incoterms",
+          "url": ""
+        },
+        {
+          "text": "L/C",
+          "url": ""
+        },
+        {
+          "text": "T/T",
+          "url": ""
+        },
+        {
+          "text": "UCP 600",
+          "url": ""
+        },
+        {
+          "text": "Chứng nhận xuất xứ",
+          "url": ""
+        },
+        {
+          "text": "Hợp đồng mua bán quốc tế",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Trung thương mại",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Nhật hoặc tiếng Hàn thương mại",
+          "url": ""
+        },
+        {
+          "text": "Hiểu logistics và hải quan",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu bán hàng quốc tế",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết email thương mại mẫu",
+      "Cao",
+      "AI có thể hỗ trợ soạn email, dịch nội dung, tóm tắt trao đổi và chuẩn hóa văn phong nhanh hơn."
+    ],
+    [
+      "Kiểm tra chứng từ cơ bản",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ phát hiện thiếu thông tin, sai định dạng hoặc bất nhất giữa hợp đồng, hóa đơn, phiếu đóng gói và vận đơn nếu dữ liệu được chuẩn hóa."
+    ],
+    [
+      "Dịch hợp đồng và tài liệu thương mại",
+      "Trung bình",
+      "AI hỗ trợ dịch nhanh nhưng vẫn cần người hiểu nghiệp vụ kiểm tra điều khoản, ngữ cảnh, rủi ro và trách nhiệm pháp lý."
+    ],
+    [
+      "Đàm phán, xử lý tranh chấp và phát triển thị trường",
+      "Thấp",
+      "Các quyết định về giá, điều khoản, quan hệ đối tác, rủi ro thanh toán và chiến lược thị trường vẫn cần con người chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng AI để tăng tốc viết email, dịch tài liệu, tóm tắt hợp đồng và kiểm tra chứng từ, nhưng không phụ thuộc hoàn toàn vào kết quả máy tạo ra.",
+      "Nâng cấp từ xử lý chứng từ sang hiểu hợp đồng, thanh toán, rủi ro thương mại và chăm sóc khách hàng doanh nghiệp.",
+      "Học phân tích dữ liệu doanh số, chi phí logistics, công nợ, tỷ giá và hiệu quả thị trường.",
+      "Phát triển khả năng đàm phán, xử lý khiếu nại và xây dựng quan hệ đối tác dài hạn.",
+      "Cập nhật quy định thương mại, hải quan, xuất xứ hàng hóa, kiểm soát chuỗi cung ứng và yêu cầu tuân thủ từ các thị trường lớn."
+    ]
+  },
+  "forecast": [
+    [
+      "Giao dịch ngoại thương ngày càng số hóa",
+      "Email mẫu, hợp đồng mẫu, chứng từ, theo dõi đơn hàng, lịch tàu và thanh toán sẽ được hỗ trợ mạnh bởi phần mềm, dữ liệu và AI."
+    ],
+    [
+      "Tuân thủ chuỗi cung ứng trở nên quan trọng hơn",
+      "Các thị trường lớn ngày càng chú ý đến xuất xứ, lao động, môi trường, truy xuất nguồn gốc và minh bạch nhà cung cấp."
+    ],
+    [
+      "Người giỏi ngoại ngữ, hợp đồng và rủi ro sẽ có lợi thế",
+      "Ngoại thương không chỉ là gửi email và làm chứng từ; giá trị cao nằm ở đàm phán, quản trị rủi ro, phát triển thị trường và giữ khách hàng quốc tế."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Xuất nhập khẩu",
+      "url": "/nghe-nghiep/xuat-nhap-khau",
+      "desc": "Gần với ngoại thương ở phần chứng từ, giao hàng, hải quan, logistics và phối hợp đơn hàng quốc tế."
+    },
+    {
+      "title": "Bán hàng doanh nghiệp (B2B Sales)",
+      "url": "/nghe-nghiep/ban-hang-doanh-nghiep-b2b",
+      "desc": "Phù hợp người mạnh về giao tiếp, chăm sóc khách hàng doanh nghiệp, đàm phán và phát triển doanh thu."
+    },
+    {
+      "title": "Procurement (Mua sắm)",
+      "url": "/nghe-nghiep/procurement",
+      "desc": "Phù hợp người muốn chuyển sang mua hàng, tìm nhà cung cấp, đàm phán giá, hợp đồng và quản lý chi phí đầu vào."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Trung tâm lớn về thương mại, cảng biển, logistics, xuất nhập khẩu, sản xuất, kho vận, bán lẻ và doanh nghiệp FDI sau sắp xếp hành chính mới."
+    ],
+    [
+      "Hải Phòng mới",
+      "Rất cao",
+      "Mạnh về cảng biển, logistics, công nghiệp, xuất nhập khẩu, vận tải quốc tế và chuỗi cung ứng phía Bắc."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Tập trung nhiều doanh nghiệp sản xuất, điện tử, linh kiện, FDI và chuỗi cung ứng xuất khẩu."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Nhu cầu lớn từ công nghiệp, logistics, kho vận, xuất nhập khẩu, hàng hóa sản xuất và kết nối hạ tầng vùng Đông Nam Bộ."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Trung bình – cao",
+      "Có nhu cầu ở thương mại, logistics miền Trung, du lịch, dịch vụ, xuất nhập khẩu và kết nối cảng biển – khu công nghiệp."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ deadline giao hàng, chứng từ, thanh toán, lịch tàu, múi giờ và yêu cầu phản hồi nhanh của đối tác.",
+        "Sai sót trong điều khoản hợp đồng, chứng từ, số tài khoản, tên hàng, điều kiện giao hàng hoặc thời hạn thanh toán có thể gây thiệt hại lớn.",
+        "Giai đoạn cao điểm xuất hàng, nộp chứng từ, mở L/C hoặc xử lý khiếu nại thường căng thẳng hơn bình thường."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Phần lớn công việc làm văn phòng, nhưng có thể phải phản hồi ngoài giờ do khác múi giờ với khách hàng hoặc nhà cung cấp.",
+        "Doanh nghiệp có quy trình tốt thường cân bằng hơn; công ty thương mại tăng trưởng nhanh hoặc phụ thuộc nhiều khách hàng quốc tế có thể bận hơn.",
+        "Khi lên quản lý, thời gian chủ động hơn nhưng trách nhiệm về doanh số, rủi ro và quan hệ đối tác tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính, xử lý email và chứng từ nhiều dễ gây mỏi mắt, đau vai gáy và căng thẳng.",
+        "Áp lực khách hàng, công nợ, giao hàng trễ hoặc tranh chấp có thể ảnh hưởng tinh thần.",
+        "Cần quản lý thời gian, lưu trữ chứng từ khoa học và phân quyền rõ để tránh quá tải."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Ngoại thương không chỉ cần tiếng Anh; nếu không hiểu hợp đồng, thanh toán và logistics thì rất dễ xử lý sai.",
+        "Người chỉ làm email và chứng từ theo mẫu nhiều năm sẽ khó tăng lương mạnh.",
+        "Người hiểu khách hàng, thị trường, điều kiện thương mại và rủi ro thanh toán thường phát triển nhanh hơn."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học tiếng Anh nhưng không học nghiệp vụ ngoại thương, chứng từ, logistics và thanh toán quốc tế.",
+    "Không đọc kỹ điều kiện giao hàng, thời hạn thanh toán, điều khoản phạt và trách nhiệm các bên.",
+    "Dùng mẫu hợp đồng hoặc email cũ mà không kiểm tra bối cảnh giao dịch mới.",
+    "Không lưu vết trao đổi, xác nhận thay đổi và chứng từ quan trọng.",
+    "Không cập nhật quy định về xuất xứ, hải quan, tuân thủ chuỗi cung ứng và yêu cầu thị trường nhập khẩu."
+  ],
+  "faq": [
+    [
+      "Nghề ngoại thương có dễ xin việc không?",
+      "Có. Nhiều doanh nghiệp sản xuất, thương mại, logistics, xuất nhập khẩu và FDI cần nhân sự ngoại thương. Tuy nhiên, vị trí tốt thường yêu cầu tiếng Anh tốt, hiểu chứng từ, hợp đồng, thanh toán và quy trình giao hàng quốc tế."
+    ],
+    [
+      "Ngoại thương khác xuất nhập khẩu như thế nào?",
+      "Ngoại thương thiên về giao dịch thương mại quốc tế, hợp đồng, khách hàng, nhà cung cấp, giá, điều khoản và thanh toán. Xuất nhập khẩu thường thiên hơn về chứng từ, hải quan, vận tải, giao nhận và thủ tục đưa hàng qua biên giới."
+    ],
+    [
+      "Người mới cần học gì để theo nghề ngoại thương?",
+      "Nên học tiếng Anh thương mại, Incoterms, hợp đồng ngoại thương, chứng từ xuất nhập khẩu, thanh toán quốc tế, logistics cơ bản, Excel và kỹ năng viết email chuyên nghiệp."
+    ],
+    [
+      "Mất bao lâu để lên trưởng phòng ngoại thương?",
+      "Thông thường cần khoảng 6–10 năm, tùy quy mô doanh nghiệp, năng lực tiếng Anh, kinh nghiệm khách hàng, hợp đồng, thanh toán, quản lý nhóm và kết quả doanh số hoặc vận hành."
+    ],
+    [
+      "AI có làm nghề ngoại thương mất việc không?",
+      "AI sẽ hỗ trợ mạnh các việc như viết email, dịch tài liệu, tóm tắt hợp đồng và kiểm tra chứng từ cơ bản. Nhưng đàm phán, xử lý tranh chấp, phát triển thị trường, quản trị rủi ro và xây dựng quan hệ đối tác vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Đại học Ngoại thương",
+      "strength": "Mạnh về kinh doanh quốc tế, ngoại thương, thương mại quốc tế, tài chính quốc tế và môi trường doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp người muốn theo kinh doanh quốc tế, logistics, thương mại, tài chính và quản trị doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về kinh tế, kinh doanh quốc tế, thương mại, quản trị và tài chính.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Thương mại",
+      "strength": "Phù hợp với ngoại thương, thương mại quốc tế, logistics, xuất nhập khẩu và kinh doanh doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Giao thông Vận tải TP.HCM",
+      "strength": "Có lợi thế về logistics, vận tải, cảng biển, giao nhận và chuỗi cung ứng.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Ngoại thương là nghề có độ ổn định tốt trong nền kinh tế mở, phù hợp với người giỏi giao tiếp, ngoại ngữ, chứng từ, hợp đồng và tư duy thương mại. Nghề này có thể bắt đầu từ xử lý đơn hàng, hợp đồng và thanh toán, sau đó phát triển lên quản lý ngoại thương, kinh doanh quốc tế hoặc giám đốc thị trường quốc tế. Để đi xa, người làm ngoại thương cần kết hợp tiếng Anh, nghiệp vụ xuất nhập khẩu, thanh toán quốc tế, logistics, pháp lý hợp đồng, dữ liệu thương mại và năng lực phát triển quan hệ đối tác."
+}

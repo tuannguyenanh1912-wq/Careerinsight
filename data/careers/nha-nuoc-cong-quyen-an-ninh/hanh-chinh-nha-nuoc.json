@@ -1,0 +1,683 @@
+{
+  "context": {
+    "field": "Nhà nước – Công quyền – An ninh",
+    "fieldUrl": "/linh-vuc/nha-nuoc-cong-quyen-an-ninh",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Hành chính nhà nước",
+  "lead": "Nghề hành chính nhà nước phù hợp với người cẩn trọng, có tinh thần phục vụ cộng đồng, tôn trọng quy trình, thích công việc ổn định và muốn tham gia vào vận hành bộ máy công quyền. Đây là nhóm nghề có tính ổn định cao, nhưng để phát triển lâu dài người làm hành chính nhà nước cần vượt khỏi tư duy xử lý hồ sơ đơn thuần, nâng cấp năng lực tham mưu, phân tích chính sách, chuyển đổi số, phối hợp liên cơ quan và giao tiếp với người dân, doanh nghiệp.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "6/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích ổn định",
+        "ci-good"
+      ],
+      [
+        "Tôn trọng quy trình",
+        "ci-good"
+      ],
+      [
+        "Cẩn trọng với văn bản",
+        "ci-good"
+      ],
+      [
+        "Cần kiên nhẫn với thủ tục",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người thích tự do tuyệt đối",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy quy trình",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp công vụ",
+        "Cao"
+      ],
+      [
+        "Sáng tạo",
+        "Trung bình"
+      ]
+    ],
+    "success_traits": [
+      "Nắm chắc quy định pháp luật, quy trình hành chính và thẩm quyền xử lý hồ sơ.",
+      "Viết văn bản rõ ràng, đúng thể thức, đúng căn cứ và phù hợp ngữ cảnh công vụ.",
+      "Có tinh thần phục vụ người dân, doanh nghiệp và biết giữ thái độ chuẩn mực.",
+      "Biết phối hợp liên phòng, liên sở, liên ngành và theo dõi công việc đến cùng.",
+      "Chủ động học chuyển đổi số, dịch vụ công trực tuyến, dữ liệu hành chính và công cụ quản lý hồ sơ."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Hành chính nhà nước"
+    ],
+    [
+      "Tên quốc tế",
+      "Public Administration Officer"
+    ],
+    [
+      "Lĩnh vực",
+      "Nhà nước – công quyền – an ninh"
+    ],
+    [
+      "Nhóm tính chất",
+      "Công vụ, văn phòng, chính sách, phục vụ công"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–6 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Cơ quan hành chính nhà nước, UBND, sở ban ngành, đơn vị sự nghiệp công lập"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Lãnh đạo đơn vị, phòng ban chuyên môn, văn phòng UBND, sở ban ngành, bộ phận một cửa, pháp chế, tài chính công, tổ chức cán bộ, người dân và doanh nghiệp"
+    ]
+  ],
+  "path": [
+    {
+      "key": "state-administration-specialist",
+      "title": "Chuyên viên hành chính nhà nước",
+      "income": "Theo ngạch, bậc, phụ cấp và vị trí công tác; thường ở mức khởi điểm ổn định nhưng không cao so với khối tư nhân",
+      "desc": "Cấp khởi đầu trong nghề hành chính nhà nước, thường phụ trách xử lý hồ sơ, soạn thảo văn bản, tổng hợp báo cáo, theo dõi thủ tục và hỗ trợ tham mưu cho lãnh đạo phòng hoặc đơn vị.",
+      "insight": "Đây là giai đoạn xây nền công vụ. Người mới cần học thể thức văn bản, quy trình xử lý hồ sơ, thẩm quyền hành chính và cách làm việc đúng kỷ luật cơ quan.",
+      "tasks": [
+        "Tiếp nhận, kiểm tra và xử lý hồ sơ hành chính theo phân công",
+        "Soạn thảo công văn, tờ trình, báo cáo, thông báo và dự thảo văn bản",
+        "Theo dõi tiến độ xử lý công việc, hồ sơ và lịch công tác",
+        "Phối hợp với bộ phận một cửa, phòng chuyên môn và đơn vị liên quan"
+      ],
+      "skills": [
+        "Soạn thảo văn bản hành chính",
+        "Hiểu quy trình công vụ",
+        "Tin học văn phòng",
+        "Giao tiếp với người dân và doanh nghiệp"
+      ],
+      "next": [
+        "Nắm chắc thể thức, kỹ thuật trình bày văn bản hành chính",
+        "Hiểu chức năng, nhiệm vụ, thẩm quyền của cơ quan và phòng ban",
+        "Làm chủ quy trình xử lý hồ sơ và dịch vụ công trực tuyến",
+        "Rèn kỹ năng tổng hợp báo cáo, ghi biên bản và theo dõi việc đến hạn"
+      ],
+      "fdi": {
+        "salary": "Không phải hướng FDI trực tiếp; nếu chuyển sang tổ chức quốc tế, dự án ODA hoặc NGO có thể có thu nhập cạnh tranh hơn.",
+        "english": "Đọc hiểu tài liệu chính sách, dự án phát triển, email và thuật ngữ hành chính bằng tiếng Anh là lợi thế.",
+        "skills": "Tin học văn phòng, quản lý hồ sơ số, phân tích dữ liệu cơ bản, kỹ năng viết báo cáo và giao tiếp công vụ.",
+        "discipline": "Yêu cầu kỷ luật, bảo mật thông tin, đúng quy trình và đúng thời hạn xử lý hồ sơ."
+      }
+    },
+    {
+      "key": "principal-specialist",
+      "title": "Chuyên viên chính",
+      "income": "Theo ngạch chuyên viên chính, bậc lương, phụ cấp và vị trí công tác; thu nhập tăng theo thâm niên, trách nhiệm và hệ số phụ cấp",
+      "desc": "Vị trí chuyên môn cao hơn, thường đảm nhận việc tham mưu sâu hơn, xử lý hồ sơ phức tạp, chủ trì dự thảo văn bản, tổng hợp chính sách và hướng dẫn chuyên môn cho chuyên viên trẻ.",
+      "insight": "Đây là bước chuyển từ người xử lý hồ sơ sang người tham mưu. Năng lực quan trọng là hiểu chính sách, viết văn bản có căn cứ và nhìn được tác động của quyết định hành chính.",
+      "tasks": [
+        "Chủ trì hoặc tham gia xây dựng văn bản, kế hoạch, chương trình công tác",
+        "Thẩm tra, rà soát hồ sơ và đề xuất phương án xử lý",
+        "Tổng hợp số liệu, báo cáo chuyên đề và tham mưu chính sách",
+        "Hướng dẫn nghiệp vụ cho chuyên viên và phối hợp liên cơ quan"
+      ],
+      "skills": [
+        "Phân tích chính sách",
+        "Rà soát pháp lý",
+        "Viết báo cáo tham mưu",
+        "Điều phối liên phòng ban"
+      ],
+      "next": [
+        "Có chứng chỉ, tiêu chuẩn ngạch và kinh nghiệm phù hợp theo quy định từng thời kỳ",
+        "Nắm chắc lĩnh vực chuyên môn được phân công",
+        "Biết đánh giá tác động, rủi ro và tính khả thi của đề xuất",
+        "Rèn kỹ năng trình bày phương án cho lãnh đạo và làm việc với nhiều bên"
+      ],
+      "fdi": {
+        "salary": "Có thể chuyển sang dự án phát triển, tư vấn chính sách, quan hệ chính phủ hoặc tổ chức quốc tế nếu có năng lực ngoại ngữ và phân tích chính sách.",
+        "english": "Tiếng Anh tốt giúp tiếp cận tài liệu chính sách quốc tế, dự án hợp tác và báo cáo phát triển.",
+        "skills": "Policy analysis, stakeholder coordination, data literacy, report writing.",
+        "discipline": "Yêu cầu cao về tính chính xác, trung lập, bảo mật và trách nhiệm giải trình."
+      }
+    },
+    {
+      "key": "deputy-division-head",
+      "title": "Phó phòng",
+      "income": "Theo chức vụ, ngạch, bậc, phụ cấp trách nhiệm và quy định tiền lương khu vực công; thu nhập ổn định nhưng phụ thuộc vị trí và địa phương",
+      "desc": "Cấp quản lý trung gian, hỗ trợ trưởng phòng điều hành chuyên môn, phân công công việc, kiểm soát tiến độ, rà soát chất lượng văn bản và xử lý các hồ sơ phức tạp.",
+      "insight": "Ở cấp phó phòng, năng lực chuyên môn vẫn quan trọng nhưng chưa đủ. Người làm tốt cần biết quản lý nhân sự, điều phối công việc, kiểm soát rủi ro văn bản và chịu trách nhiệm trước lãnh đạo.",
+      "tasks": [
+        "Phân công và theo dõi công việc của chuyên viên",
+        "Rà soát văn bản, hồ sơ, báo cáo trước khi trình lãnh đạo",
+        "Tham gia họp, làm việc với đơn vị liên quan và giải quyết vướng mắc",
+        "Hỗ trợ xây dựng kế hoạch, chương trình và quy trình nội bộ"
+      ],
+      "skills": [
+        "Quản lý nhóm nhỏ",
+        "Kiểm soát chất lượng văn bản",
+        "Điều phối công việc",
+        "Xử lý tình huống hành chính"
+      ],
+      "next": [
+        "Nâng cao năng lực lãnh đạo và quản trị phòng ban",
+        "Biết phân quyền, kiểm soát tiến độ và đánh giá hiệu quả công việc",
+        "Hiểu sâu lĩnh vực chuyên môn và bối cảnh địa phương/ngành",
+        "Rèn kỹ năng giải trình, truyền đạt chỉ đạo và xử lý xung đột"
+      ],
+      "fdi": {
+        "salary": "Kinh nghiệm quản lý công vụ có thể chuyển sang quản lý dự án công, quan hệ công chúng, đối ngoại, compliance hoặc quan hệ chính phủ trong tổ chức lớn.",
+        "english": "Tiếng Anh là lợi thế nếu làm việc với dự án hợp tác quốc tế, đối tác phát triển hoặc doanh nghiệp FDI.",
+        "skills": "Leadership, compliance, public governance, project coordination.",
+        "discipline": "Áp lực trách nhiệm tăng, yêu cầu chuẩn mực công vụ, kiểm soát hồ sơ và quản lý thời hạn rõ ràng."
+      }
+    },
+    {
+      "key": "division-head",
+      "title": "Trưởng phòng",
+      "income": "Theo chức vụ, ngạch, bậc, phụ cấp trách nhiệm và quy định tiền lương; thu nhập ổn định, gắn với trách nhiệm quản lý lớn hơn",
+      "desc": "Người chịu trách nhiệm quản lý phòng chuyên môn hoặc văn phòng, điều hành nhân sự, tham mưu cho lãnh đạo cơ quan, kiểm soát chất lượng công việc và chịu trách nhiệm về kết quả của phòng.",
+      "insight": "Trưởng phòng là vị trí bản lề giữa chuyên môn và lãnh đạo. Người làm tốt phải hiểu chính sách, quản trị con người, tổ chức quy trình, kiểm soát rủi ro và giữ uy tín của đơn vị.",
+      "tasks": [
+        "Xây dựng kế hoạch công tác của phòng",
+        "Quản lý đội ngũ chuyên viên và phân bổ nguồn lực",
+        "Tham mưu chính sách, chương trình, quyết định và văn bản quan trọng",
+        "Làm việc với lãnh đạo cơ quan, phòng ban, địa phương và tổ chức liên quan"
+      ],
+      "skills": [
+        "Lãnh đạo phòng ban",
+        "Tham mưu chiến lược",
+        "Quản trị quy trình công vụ",
+        "Giao tiếp với lãnh đạo và bên liên quan"
+      ],
+      "next": [
+        "Phát triển năng lực quản trị cấp sở/ngành hoặc cấp chính quyền cơ sở",
+        "Hiểu tài chính công, tổ chức bộ máy, nhân sự và quản trị rủi ro",
+        "Xây dựng năng lực điều hành liên ngành và quản lý thay đổi",
+        "Tăng năng lực truyền thông chính sách và phục vụ người dân"
+      ],
+      "fdi": {
+        "salary": "Có thể chuyển sang tư vấn quản trị công, tổ chức quốc tế, quan hệ chính phủ hoặc quản lý chương trình phát triển nếu có năng lực phù hợp.",
+        "english": "Tiếng Anh làm việc tốt mở rộng cơ hội tham gia chương trình hợp tác, dự án quốc tế và hội thảo chính sách.",
+        "skills": "Public governance, strategic planning, stakeholder management, policy communication.",
+        "discipline": "Yêu cầu trách nhiệm cao, chuẩn mực đạo đức công vụ và khả năng xử lý áp lực từ nhiều phía."
+      }
+    },
+    {
+      "key": "department-director-or-local-chairperson",
+      "title": "Giám đốc sở/Chủ tịch UBND cấp cơ sở",
+      "income": "Theo chức vụ lãnh đạo, ngạch, bậc, phụ cấp và quy định tiền lương khu vực công; trách nhiệm, áp lực và phạm vi ảnh hưởng rất lớn",
+      "desc": "Cấp lãnh đạo cao trong lộ trình hành chính nhà nước, chịu trách nhiệm điều hành cơ quan chuyên môn hoặc chính quyền cấp cơ sở, triển khai chính sách, quản trị nguồn lực và phục vụ người dân, doanh nghiệp.",
+      "insight": "Ở cấp này, chuyên môn hành chính chỉ là nền tảng. Điều quan trọng hơn là năng lực lãnh đạo công, quản trị chính sách, điều phối hệ thống, truyền thông, trách nhiệm giải trình và tạo niềm tin xã hội.",
+      "tasks": [
+        "Lãnh đạo, chỉ đạo hoạt động của cơ quan hoặc chính quyền cấp cơ sở",
+        "Triển khai chính sách, chương trình phát triển và cải cách hành chính",
+        "Quản lý nhân sự, ngân sách, tài sản công và kết quả phục vụ công",
+        "Làm việc với cấp trên, cơ quan liên quan, người dân, doanh nghiệp và truyền thông"
+      ],
+      "skills": [
+        "Lãnh đạo công",
+        "Quản trị chính sách",
+        "Quản lý nguồn lực công",
+        "Trách nhiệm giải trình và truyền thông công vụ"
+      ],
+      "next": [
+        "Mở rộng năng lực quản trị liên ngành, liên vùng và chuyển đổi số khu vực công",
+        "Tăng năng lực đối thoại với người dân, doanh nghiệp và các bên liên quan",
+        "Thúc đẩy cải cách hành chính, minh bạch hóa quy trình và nâng chất lượng dịch vụ công",
+        "Phát triển năng lực quản trị khủng hoảng, truyền thông chính sách và quản lý thay đổi"
+      ],
+      "fdi": {
+        "salary": "Không phải hướng FDI trực tiếp; kinh nghiệm lãnh đạo công có giá trị trong tư vấn chính sách, tổ chức quốc tế, phát triển địa phương hoặc hợp tác công tư.",
+        "english": "Tiếng Anh chuyên nghiệp là lợi thế lớn khi làm việc với đối tác quốc tế, nhà đầu tư, tổ chức phát triển hoặc chương trình hợp tác.",
+        "skills": "Public leadership, governance, public finance, digital government, stakeholder engagement.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, liêm chính, trách nhiệm giải trình và năng lực điều hành hệ thống."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-hanh-chinh-cong",
+      "title": "Chuyên viên hành chính công",
+      "short": "Tiếp nhận, xử lý hồ sơ, hướng dẫn thủ tục và hỗ trợ vận hành dịch vụ công.",
+      "subtitle": "Phù hợp người cẩn thận, kiên nhẫn và có tinh thần phục vụ người dân.",
+      "role": "Thực hiện nghiệp vụ hành chính công, xử lý hồ sơ, giải đáp thủ tục và phối hợp với các bộ phận liên quan để đảm bảo hồ sơ được giải quyết đúng hạn.",
+      "responsibilities": [
+        "Đảm bảo hồ sơ hành chính được tiếp nhận, kiểm tra và chuyển xử lý đúng quy trình.",
+        "Hướng dẫn người dân, doanh nghiệp chuẩn bị giấy tờ đúng yêu cầu.",
+        "Theo dõi thời hạn xử lý và cập nhật kết quả trên hệ thống."
+      ],
+      "tasks": [
+        "Tiếp nhận và kiểm tra thành phần hồ sơ.",
+        "Tra cứu quy định, biểu mẫu và quy trình xử lý.",
+        "Cập nhật trạng thái hồ sơ trên phần mềm dịch vụ công.",
+        "Trả lời thắc mắc cơ bản của người dân và doanh nghiệp."
+      ],
+      "skills": [
+        "Giao tiếp công vụ",
+        "Tin học văn phòng",
+        "Quản lý hồ sơ",
+        "Hiểu thủ tục hành chính"
+      ],
+      "degree": [
+        "Đại học hành chính công, luật, quản lý nhà nước, chính sách công, kinh tế, xã hội học hoặc ngành phù hợp với vị trí tuyển dụng.",
+        "Cần đáp ứng tiêu chuẩn tuyển dụng công chức/viên chức và yêu cầu cụ thể của cơ quan."
+      ],
+      "day": [
+        "Sáng kiểm tra hồ sơ mới, lịch hẹn, hồ sơ đến hạn và phản ánh cần xử lý.",
+        "Trong ngày tiếp nhận, hướng dẫn, luân chuyển hồ sơ và cập nhật hệ thống.",
+        "Cuối ngày rà soát hồ sơ tồn, báo cáo vướng mắc và chuẩn bị việc ngày hôm sau."
+      ],
+      "next": "Muốn phát triển lên chuyên viên chính cần nâng năng lực soạn thảo văn bản, tham mưu, phân tích quy định và xử lý hồ sơ phức tạp."
+    },
+    {
+      "key": "chuyen-vien-van-phong-ubnd",
+      "title": "Chuyên viên văn phòng UBND",
+      "short": "Tổng hợp văn bản, lịch công tác, báo cáo và hỗ trợ điều phối hoạt động của UBND.",
+      "subtitle": "Vai trò trung tâm trong luồng thông tin, văn bản và điều hành hành chính.",
+      "role": "Hỗ trợ văn phòng UBND trong công tác tổng hợp, tham mưu, điều phối lịch làm việc, xử lý văn bản đến/đi và theo dõi chỉ đạo điều hành.",
+      "responsibilities": [
+        "Đảm bảo văn bản, lịch họp, báo cáo và hồ sơ trình ký được chuẩn bị đúng hạn.",
+        "Theo dõi việc thực hiện chỉ đạo của lãnh đạo UBND.",
+        "Phối hợp với các phòng ban, đơn vị trực thuộc và cơ quan liên quan."
+      ],
+      "tasks": [
+        "Soạn thảo công văn, thông báo, giấy mời, báo cáo và biên bản họp.",
+        "Chuẩn bị tài liệu, lịch công tác và hồ sơ trình lãnh đạo.",
+        "Theo dõi văn bản chỉ đạo, kết luận cuộc họp và tiến độ thực hiện.",
+        "Tổng hợp thông tin từ các phòng ban để phục vụ điều hành."
+      ],
+      "skills": [
+        "Soạn thảo văn bản",
+        "Tổng hợp thông tin",
+        "Quản lý lịch và hồ sơ",
+        "Điều phối liên phòng ban"
+      ],
+      "degree": [
+        "Đại học hành chính công, luật, quản lý nhà nước, văn thư lưu trữ, quản trị văn phòng, chính sách công hoặc ngành liên quan.",
+        "Ưu tiên người có kỹ năng viết tốt, nắm thể thức văn bản và chịu được áp lực deadline."
+      ],
+      "day": [
+        "Sáng rà soát lịch lãnh đạo, văn bản mới, hồ sơ trình ký và công việc đến hạn.",
+        "Trong ngày chuẩn bị tài liệu họp, soạn văn bản, theo dõi chỉ đạo và phối hợp đơn vị liên quan.",
+        "Cuối ngày cập nhật tiến độ, tổng hợp việc tồn và chuẩn bị lịch công tác tiếp theo."
+      ],
+      "next": "Có thể phát triển lên chuyên viên chính, phó phòng văn phòng hoặc các vị trí tham mưu tổng hợp."
+    },
+    {
+      "key": "chuyen-vien-so-ban-nganh",
+      "title": "Chuyên viên sở ban ngành",
+      "short": "Tham mưu, xử lý hồ sơ chuyên môn và triển khai chính sách trong lĩnh vực thuộc sở, ngành.",
+      "subtitle": "Phù hợp người muốn đi sâu vào một lĩnh vực quản lý nhà nước cụ thể.",
+      "role": "Thực hiện nghiệp vụ quản lý nhà nước theo lĩnh vực chuyên môn như tài chính, xây dựng, giáo dục, y tế, tài nguyên môi trường, lao động, nội vụ hoặc kế hoạch đầu tư.",
+      "responsibilities": [
+        "Tham mưu xử lý hồ sơ, văn bản và vấn đề thuộc lĩnh vực chuyên môn.",
+        "Theo dõi thực hiện chính sách, chương trình, kế hoạch của sở/ngành.",
+        "Phối hợp với địa phương, phòng ban, đơn vị sự nghiệp, doanh nghiệp và người dân khi cần."
+      ],
+      "tasks": [
+        "Rà soát hồ sơ chuyên ngành.",
+        "Soạn thảo báo cáo, tờ trình, kế hoạch và văn bản hướng dẫn.",
+        "Tổng hợp số liệu phục vụ quản lý ngành.",
+        "Tham gia kiểm tra, họp chuyên môn hoặc đoàn công tác khi được phân công."
+      ],
+      "skills": [
+        "Kiến thức chuyên ngành",
+        "Phân tích quy định",
+        "Viết báo cáo tham mưu",
+        "Làm việc liên cơ quan"
+      ],
+      "degree": [
+        "Đại học phù hợp với lĩnh vực sở/ngành: luật, hành chính, kinh tế, tài chính, xây dựng, tài nguyên môi trường, giáo dục, y tế, lao động, nội vụ hoặc ngành chuyên môn tương ứng.",
+        "Cần cập nhật quy định pháp luật chuyên ngành thường xuyên."
+      ],
+      "day": [
+        "Sáng kiểm tra văn bản, hồ sơ chuyên môn và nhiệm vụ lãnh đạo giao.",
+        "Trong ngày xử lý hồ sơ, tổng hợp số liệu, soạn báo cáo và phối hợp đơn vị liên quan.",
+        "Cuối ngày cập nhật tiến độ, rà soát văn bản cần trình và chuẩn bị nội dung cho ngày tiếp theo."
+      ],
+      "next": "Muốn đi xa cần trở thành chuyên viên có chuyên môn sâu, biết phân tích chính sách và đủ năng lực tham mưu cho lãnh đạo phòng/sở."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Soạn thảo văn bản hành chính",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu quy trình công vụ",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích và tham mưu chính sách",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp công vụ",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Chuyển đổi số hành chính",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Microsoft Word",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "PowerPoint",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống quản lý văn bản và điều hành",
+          "url": ""
+        },
+        {
+          "text": "Cổng dịch vụ công trực tuyến",
+          "url": ""
+        },
+        {
+          "text": "Chữ ký số",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ hoặc bồi dưỡng quản lý nhà nước theo ngạch",
+          "url": ""
+        },
+        {
+          "text": "Bồi dưỡng lãnh đạo, quản lý cấp phòng",
+          "url": ""
+        },
+        {
+          "text": "Bồi dưỡng văn thư – lưu trữ",
+          "url": ""
+        },
+        {
+          "text": "Bồi dưỡng chuyển đổi số trong cơ quan nhà nước",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh hành chính – chính sách",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu công",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng truyền thông chính sách",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức pháp luật chuyên ngành",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Soạn thảo văn bản mẫu",
+      "Cao",
+      "AI có thể hỗ trợ tạo dàn ý, dự thảo công văn, thông báo, báo cáo và tóm tắt tài liệu, nhưng vẫn cần con người kiểm tra căn cứ pháp lý, thể thức và thẩm quyền."
+    ],
+    [
+      "Tổng hợp báo cáo, biên bản, ý kiến",
+      "Cao",
+      "AI có thể rút trích ý chính, phân loại nội dung và hỗ trợ tổng hợp nhanh, đặc biệt khi dữ liệu đầu vào rõ ràng."
+    ],
+    [
+      "Tra cứu quy định và thủ tục",
+      "Trung bình – cao",
+      "AI và hệ thống số có thể hỗ trợ tra cứu, nhưng kết quả cần kiểm chứng bằng văn bản pháp luật chính thức và hướng dẫn của cơ quan có thẩm quyền."
+    ],
+    [
+      "Tham mưu chính sách và xử lý tình huống công vụ",
+      "Thấp – trung bình",
+      "AI hỗ trợ phân tích thông tin, nhưng quyết định hành chính cần hiểu bối cảnh, trách nhiệm pháp lý, lợi ích công và tác động xã hội."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để hỗ trợ soạn thảo, tóm tắt, rà soát và chuẩn hóa văn bản nhưng không phụ thuộc mù quáng.",
+      "Nắm chắc căn cứ pháp lý, thẩm quyền, quy trình và trách nhiệm giải trình để kiểm tra đầu ra của công cụ số.",
+      "Thành thạo hệ thống quản lý văn bản, dịch vụ công trực tuyến, chữ ký số và dữ liệu hành chính.",
+      "Phát triển năng lực phân tích chính sách, truyền thông chính sách và làm việc với người dân, doanh nghiệp.",
+      "Rèn kỹ năng bảo mật thông tin, đạo đức công vụ và sử dụng dữ liệu công đúng quy định."
+    ]
+  },
+  "forecast": [
+    [
+      "Bộ máy hành chính tiếp tục tinh gọn và số hóa",
+      "Sau giai đoạn sắp xếp đơn vị hành chính cấp tỉnh, nhu cầu lớn sẽ nằm ở năng lực vận hành mô hình mới, quản lý hồ sơ số, liên thông dữ liệu và chuẩn hóa quy trình công vụ."
+    ],
+    [
+      "Công việc xử lý hồ sơ lặp lại sẽ tự động hóa mạnh",
+      "Dịch vụ công trực tuyến, chữ ký số, cơ sở dữ liệu quốc gia và AI sẽ làm giảm nhu cầu với các phần việc thuần nhập liệu, sao chép, tổng hợp thủ công."
+    ],
+    [
+      "Năng lực tham mưu và phục vụ công trở nên quan trọng hơn",
+      "Người có khả năng hiểu chính sách, giải thích quy định, phối hợp liên cơ quan và cải thiện trải nghiệm của người dân sẽ có lợi thế."
+    ],
+    [
+      "Áp lực minh bạch và trách nhiệm giải trình tăng",
+      "Cơ quan hành chính ngày càng chịu yêu cầu cao về tiến độ xử lý hồ sơ, công khai quy trình, đo lường hài lòng và phòng ngừa sai sót công vụ."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Chính sách công",
+      "url": "/nghe-nghiep/chinh-sach-cong",
+      "desc": "Phù hợp người mạnh về phân tích quy định, đánh giá tác động, viết báo cáo tham mưu và muốn đi sâu vào thiết kế, theo dõi, đánh giá chính sách."
+    }
+  ],
+  "market": [
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Trung tâm chính trị – hành chính quốc gia, tập trung nhiều cơ quan trung ương, bộ ngành, viện nghiên cứu, đơn vị sự nghiệp và tổ chức chính sách."
+    ],
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Sau sắp xếp đơn vị hành chính, quy mô quản trị đô thị và dịch vụ công lớn, nhu cầu về hành chính, một cửa, chuyển đổi số, đô thị, đầu tư và dân sinh rất cao."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Trung tâm hành chính – kinh tế của miền Trung, có nhu cầu về quản trị đô thị, du lịch, đầu tư, dịch vụ công và chuyển đổi số."
+    ],
+    [
+      "Cần Thơ mới",
+      "Cao",
+      "Trung tâm vùng Đồng bằng sông Cửu Long, cần nhân sự hành chính có năng lực điều phối vùng, nông nghiệp, hạ tầng, dân sinh và dịch vụ công."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Khu vực cảng biển, công nghiệp, logistics và đô thị phát triển, có nhu cầu xử lý hồ sơ đầu tư, đất đai, xây dựng, doanh nghiệp và dịch vụ công."
+    ],
+    [
+      "Các tỉnh sau sắp xếp cấp tỉnh",
+      "Cao",
+      "Giai đoạn vận hành mô hình mới tạo nhu cầu lớn về chuẩn hóa quy trình, bố trí nhân sự, quản lý hồ sơ, tài sản công, dữ liệu hành chính và phục vụ người dân."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ thời hạn xử lý hồ sơ, chỉ đạo đột xuất, yêu cầu báo cáo nhanh và trách nhiệm pháp lý của văn bản.",
+        "Một sai sót nhỏ về căn cứ, thể thức, thẩm quyền hoặc thời hạn có thể ảnh hưởng đến người dân, doanh nghiệp và uy tín cơ quan.",
+        "Giai đoạn cải cách, sáp nhập đơn vị hành chính, chuyển đổi số hoặc thay đổi quy định thường làm khối lượng công việc tăng rõ."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nhiều vị trí có lịch làm việc tương đối ổn định hơn so với khối kinh doanh tư nhân.",
+        "Tuy nhiên, văn phòng UBND, sở ban ngành hoặc vị trí tham mưu tổng hợp có thể phải làm ngoài giờ khi có họp, báo cáo gấp hoặc nhiệm vụ đột xuất.",
+        "Khi lên cấp quản lý, thời gian chủ động tăng nhưng trách nhiệm, áp lực và yêu cầu trực công việc cũng cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi nhiều, làm việc với văn bản và màn hình lâu dễ gây mỏi mắt, đau cổ vai gáy và căng thẳng.",
+        "Áp lực từ hồ sơ tồn, phản ánh của người dân, chỉ đạo gấp và trách nhiệm công vụ có thể tạo stress kéo dài.",
+        "Cần xây dựng thói quen quản lý thời gian, nghỉ mắt, vận động và phân loại ưu tiên công việc."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Hành chính nhà nước không chỉ là làm giấy tờ; người giỏi phải hiểu chính sách, quy trình, con người và bối cảnh địa phương/ngành.",
+        "Người chỉ làm theo mẫu nhiều năm sẽ khó phát triển nếu không nâng năng lực tham mưu, tổng hợp và chuyển đổi số.",
+        "Uy tín nghề nghiệp được xây bằng sự chính xác, trách nhiệm, thái độ phục vụ và khả năng xử lý việc khó một cách đúng quy định."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học lý thuyết quản lý nhà nước nhưng không biết soạn văn bản thực tế.",
+    "Không cập nhật văn bản pháp luật, quy trình mới và hướng dẫn chuyên ngành.",
+    "Viết văn bản dài nhưng thiếu căn cứ, thiếu trọng tâm hoặc không rõ phương án đề xuất.",
+    "Thiếu kỹ năng giao tiếp với người dân, doanh nghiệp và đồng nghiệp liên cơ quan.",
+    "Không học chuyển đổi số, hệ thống quản lý văn bản, dữ liệu hành chính và công cụ AI hỗ trợ công việc.",
+    "Nhầm lẫn giữa làm đúng quy trình với máy móc, thiếu tinh thần phục vụ và cải tiến."
+  ],
+  "faq": [
+    [
+      "Nghề hành chính nhà nước có ổn định không?",
+      "Có. Đây là nhóm nghề có độ ổn định cao vì gắn với bộ máy công quyền và dịch vụ công. Tuy nhiên, môi trường đang thay đổi mạnh theo hướng tinh gọn, số hóa và yêu cầu trách nhiệm giải trình cao hơn."
+    ],
+    [
+      "Muốn làm hành chính nhà nước cần học ngành gì?",
+      "Các ngành phù hợp gồm quản lý nhà nước, hành chính công, luật, chính sách công, kinh tế, xã hội học, quản trị văn phòng hoặc chuyên ngành phù hợp với cơ quan tuyển dụng. Một số vị trí ở sở ban ngành cần chuyên môn sâu như tài chính, xây dựng, tài nguyên môi trường, giáo dục hoặc y tế."
+    ],
+    [
+      "Làm hành chính nhà nước có thu nhập cao không?",
+      "Thu nhập thường ổn định nhưng không phải nhóm cao nhất nếu so với khu vực tư nhân. Thu nhập phụ thuộc ngạch, bậc, chức vụ, phụ cấp, địa phương và chính sách tiền lương từng thời kỳ."
+    ],
+    [
+      "Mất bao lâu để lên trưởng phòng?",
+      "Thường cần nhiều năm tích lũy kinh nghiệm, đáp ứng tiêu chuẩn ngạch/chức danh, năng lực chuyên môn, kỹ năng quản lý và quy hoạch/bổ nhiệm theo quy định. Thời gian cụ thể phụ thuộc cơ quan, vị trí, năng lực và cơ hội tổ chức."
+    ],
+    [
+      "AI có làm nghề hành chính nhà nước mất việc không?",
+      "AI sẽ thay đổi mạnh các phần việc lặp lại như soạn thảo mẫu, tổng hợp, tra cứu và phân loại hồ sơ. Nhưng tham mưu, xử lý tình huống, giải trình, giao tiếp công vụ và quyết định hành chính vẫn cần con người có trách nhiệm pháp lý."
+    ],
+    [
+      "Người hướng nội có hợp nghề hành chính nhà nước không?",
+      "Có thể hợp, đặc biệt ở các vị trí văn bản, tổng hợp, chuyên môn hoặc hồ sơ. Tuy nhiên vẫn cần rèn giao tiếp công vụ, phối hợp liên phòng ban và thái độ phục vụ người dân."
+    ],
+    [
+      "Sau sắp xếp tỉnh thành, nghề này có thay đổi gì?",
+      "Có. Bộ máy hành chính cần thích nghi với địa bàn rộng hơn, quy trình liên thông hơn, dữ liệu lớn hơn và yêu cầu dịch vụ công số cao hơn. Người biết chuyển đổi số, dữ liệu hành chính và điều phối liên cơ quan sẽ có lợi thế."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Hành chính và Quản trị công",
+      "strength": "Phù hợp người muốn theo hành chính công, quản lý nhà nước, chính sách công và công vụ.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Chính trị quốc gia Hồ Chí Minh",
+      "strength": "Mạnh về lý luận chính trị, quản lý công, lãnh đạo công và bồi dưỡng cán bộ.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Luật Hà Nội",
+      "strength": "Có nền tảng pháp luật tốt, phù hợp với vị trí hành chính, pháp chế, tham mưu và xử lý hồ sơ pháp lý.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Luật TP.HCM",
+      "strength": "Mạnh về luật, phù hợp người muốn làm hành chính công, pháp chế, tư pháp, quản lý nhà nước theo lĩnh vực.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Phù hợp các hướng quản lý công, chính sách, kinh tế công, tài chính công và phân tích phát triển.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Khoa học Xã hội và Nhân văn – ĐHQG Hà Nội",
+      "strength": "Phù hợp các hướng chính sách công, quản lý xã hội, xã hội học, lưu trữ, văn phòng và truyền thông chính sách.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Hành chính nhà nước là nghề ổn định, có ý nghĩa xã hội và có lộ trình phát triển rõ trong khu vực công. Nhưng để đi xa, người làm nghề cần vượt khỏi công việc giấy tờ lặp lại, nâng cấp năng lực tham mưu, phân tích chính sách, chuyển đổi số, giao tiếp công vụ, phối hợp liên cơ quan và trách nhiệm giải trình. Trong bối cảnh bộ máy hành chính được sắp xếp lại và số hóa mạnh, người có tư duy phục vụ công, hiểu pháp luật, giỏi văn bản và biết dùng công nghệ sẽ có lợi thế rõ rệt."
+}

@@ -1,0 +1,677 @@
+{
+  "context": {
+    "field": "Nông nghiệp – Thực phẩm – Môi trường",
+    "fieldUrl": "/linh-vuc/nong-nghiep-thuc-pham-moi-truong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Thú y",
+  "lead": "Nghề thú y phù hợp với người yêu động vật, có nền tảng sinh học tốt, cẩn thận, chịu được áp lực khi xử lý bệnh, cấp cứu, tiêm phòng, phẫu thuật và tư vấn chăm sóc vật nuôi. Đây là nghề có nhu cầu ổn định nhờ sự phát triển của chăn nuôi, thú cưng, an toàn dịch bệnh, thực phẩm sạch và y tế động vật. Để đi xa, người làm thú y cần vượt khỏi việc khám chữa bệnh cơ bản, phát triển năng lực chẩn đoán, phẫu thuật, xét nghiệm, kiểm soát dịch bệnh, quản lý phòng khám, giao tiếp với chủ nuôi và quản trị hệ thống dịch vụ thú y.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "3/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Yêu động vật",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận và kiên nhẫn",
+        "ci-good"
+      ],
+      [
+        "Thích sinh học – y học",
+        "ci-good"
+      ],
+      [
+        "Áp lực cảm xúc cao",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người sợ máu hoặc sợ xử lý ca bệnh",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình"
+      ],
+      [
+        "Tư duy sinh học – y học",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp với khách hàng",
+        "Cao"
+      ],
+      [
+        "Khả năng chịu áp lực",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Có lòng yêu động vật nhưng vẫn giữ được sự bình tĩnh và chuyên nghiệp khi xử lý ca bệnh.",
+      "Học chắc giải phẫu, sinh lý, bệnh truyền nhiễm, dược lý, xét nghiệm và quy trình điều trị.",
+      "Giao tiếp rõ ràng với chủ nuôi, biết giải thích bệnh, chi phí, tiên lượng và cách chăm sóc sau điều trị.",
+      "Chủ động cập nhật vắc xin, thuốc, kỹ thuật chẩn đoán, phẫu thuật, kiểm soát dịch bệnh và phúc lợi động vật."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Thú y"
+    ],
+    [
+      "Tên quốc tế",
+      "Veterinary Medicine"
+    ],
+    [
+      "Lĩnh vực",
+      "Nông nghiệp – thực phẩm – môi trường"
+    ],
+    [
+      "Nhóm tính chất",
+      "Y tế động vật, chăm sóc vật nuôi, phòng bệnh, kiểm soát dịch bệnh"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Phòng khám thú y, bệnh viện thú y, trang trại, doanh nghiệp chăn nuôi, cơ quan thú y, phòng xét nghiệm"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Chủ nuôi, trang trại, cửa hàng thú cưng, nhà thuốc thú y, phòng xét nghiệm, cơ quan thú y địa phương, doanh nghiệp thức ăn – vắc xin – thuốc thú y, hội nhóm chuyên môn"
+    ]
+  ],
+  "path": [
+    {
+      "key": "bac-si-thu-y",
+      "title": "Bác sĩ thú y",
+      "income": "10–20 triệu/tháng",
+      "desc": "Cấp khởi đầu hoặc cấp hành nghề chính trong ngành thú y, thường phụ trách khám bệnh, tiêm phòng, tư vấn chăm sóc, xử lý ca bệnh thông thường và hỗ trợ phẫu thuật hoặc xét nghiệm.",
+      "insight": "Đây là giai đoạn xây nền lâm sàng. Người mới cần học thật chắc quy trình khám, hỏi bệnh, kiểm tra thể trạng, dùng thuốc an toàn, tiêm phòng, chăm sóc sau điều trị và giao tiếp với chủ nuôi.",
+      "tasks": [
+        "Khám bệnh, hỏi bệnh và ghi nhận triệu chứng của vật nuôi",
+        "Tiêm phòng, tẩy ký sinh trùng và tư vấn phòng bệnh",
+        "Kê đơn, theo dõi điều trị và hướng dẫn chăm sóc tại nhà",
+        "Hỗ trợ xét nghiệm, cấp cứu, phẫu thuật và chăm sóc nội trú"
+      ],
+      "skills": [
+        "Khám lâm sàng",
+        "Dược lý thú y cơ bản",
+        "Tiêm phòng và phòng bệnh",
+        "Giao tiếp với chủ nuôi"
+      ],
+      "next": [
+        "Nắm chắc các bệnh thường gặp ở chó, mèo, gia súc, gia cầm hoặc nhóm vật nuôi mình phụ trách",
+        "Biết đọc kết quả xét nghiệm máu, phân, nước tiểu và hình ảnh chẩn đoán cơ bản",
+        "Rèn kỹ năng cấp cứu ban đầu, truyền dịch, chăm sóc nội trú và hỗ trợ phẫu thuật",
+        "Xây dựng thái độ chuyên nghiệp, trung thực và biết giải thích rõ chi phí, rủi ro, tiên lượng"
+      ],
+      "fdi": {
+        "salary": "15–30 triệu/tháng",
+        "english": "Đọc hiểu tài liệu thuốc, vắc xin, hướng dẫn kỹ thuật và thuật ngữ thú y cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Khám lâm sàng chuẩn hóa, hồ sơ bệnh án điện tử, tư vấn khách hàng, kiểm soát nhiễm khuẩn và chăm sóc sau điều trị.",
+        "discipline": "Yêu cầu cao về quy trình, ghi chép bệnh án, an toàn sinh học, đạo đức nghề nghiệp và chăm sóc khách hàng."
+      }
+    },
+    {
+      "key": "bac-si-thu-y-cap-cao",
+      "title": "Bác sĩ thú y cấp cao",
+      "income": "20–40 triệu/tháng",
+      "desc": "Bác sĩ có kinh nghiệm, xử lý được ca bệnh phức tạp hơn, có thể phụ trách chẩn đoán, phẫu thuật cơ bản, điều trị nội trú và hướng dẫn bác sĩ trẻ hoặc kỹ thuật viên.",
+      "insight": "Giai đoạn này quyết định năng lực chuyên môn dài hạn. Người làm tốt không chỉ kê thuốc mà phải biết chẩn đoán có hệ thống, theo dõi đáp ứng điều trị và giảm rủi ro chuyên môn.",
+      "tasks": [
+        "Chẩn đoán và điều trị các ca bệnh phức tạp hơn",
+        "Thực hiện hoặc hỗ trợ phẫu thuật, cấp cứu và điều trị nội trú",
+        "Đọc xét nghiệm, hình ảnh chẩn đoán và lập phác đồ điều trị",
+        "Hướng dẫn bác sĩ mới, kỹ thuật viên và nhân viên chăm sóc"
+      ],
+      "skills": [
+        "Chẩn đoán bệnh",
+        "Phẫu thuật cơ bản",
+        "Đọc xét nghiệm",
+        "Quản lý ca bệnh"
+      ],
+      "next": [
+        "Chuyên sâu một mảng như thú cưng, gia súc, gia cầm, thủy sản, xét nghiệm, phẫu thuật hoặc bệnh truyền nhiễm",
+        "Biết xây dựng phác đồ điều trị và quy trình chăm sóc nội trú",
+        "Có khả năng hướng dẫn nhân sự cấp dưới",
+        "Rèn kỹ năng giao tiếp trong ca khó, ca tiên lượng xấu hoặc có tranh chấp chi phí"
+      ],
+      "fdi": {
+        "salary": "30–60 triệu/tháng",
+        "english": "Cần đọc tài liệu chuyên môn và có thể trao đổi ca bệnh, quy trình hoặc báo cáo bằng tiếng Anh ở mức khá.",
+        "skills": "Chẩn đoán hình ảnh, xét nghiệm, phẫu thuật, chăm sóc nội trú, quản lý bệnh án và tư vấn khách hàng chuyên nghiệp.",
+        "discipline": "Áp lực cao hơn về chất lượng điều trị, sự hài lòng của khách hàng, kiểm soát rủi ro và tuân thủ quy trình."
+      }
+    },
+    {
+      "key": "truong-nhom-thu-y",
+      "title": "Trưởng nhóm thú y",
+      "income": "30–60 triệu/tháng",
+      "desc": "Vai trò quản lý nhóm chuyên môn, phụ trách phân ca, kiểm soát chất lượng khám chữa bệnh, hướng dẫn nhân sự và phối hợp vận hành phòng khám hoặc trang trại.",
+      "insight": "Đây là bước chuyển từ bác sĩ giỏi chuyên môn sang người quản lý đội ngũ. Trưởng nhóm cần giữ chất lượng điều trị ổn định, giảm sai sót và tạo chuẩn làm việc chung cho cả nhóm.",
+      "tasks": [
+        "Phân công bác sĩ, kỹ thuật viên và nhân viên chăm sóc",
+        "Rà soát bệnh án, phác đồ điều trị và quy trình chăm sóc",
+        "Hướng dẫn đào tạo nội bộ và xử lý ca bệnh khó",
+        "Phối hợp với quản lý vận hành, kho thuốc, xét nghiệm và chăm sóc khách hàng"
+      ],
+      "skills": [
+        "Quản lý nhóm chuyên môn",
+        "Kiểm soát chất lượng điều trị",
+        "Đào tạo nội bộ",
+        "Xử lý ca khó và khiếu nại"
+      ],
+      "next": [
+        "Xây dựng quy trình chuyên môn cho phòng khám hoặc bệnh viện thú y",
+        "Biết quản lý lịch trực, năng suất, chất lượng dịch vụ và tồn kho thuốc",
+        "Hiểu tài chính cơ bản của dịch vụ thú y như doanh thu, chi phí thuốc, vật tư, xét nghiệm và phẫu thuật",
+        "Rèn năng lực lãnh đạo, đào tạo và giữ chân nhân sự"
+      ],
+      "fdi": {
+        "salary": "50–90 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt nếu quản lý quy trình, đào tạo hoặc báo cáo cho hệ thống có yếu tố quốc tế.",
+        "skills": "Quản lý chất lượng, đào tạo chuyên môn, chăm sóc khách hàng, quản lý bệnh án và kiểm soát rủi ro điều trị.",
+        "discipline": "Yêu cầu minh bạch quy trình, ghi nhận dữ liệu đầy đủ, phản hồi khách hàng chuyên nghiệp và chuẩn hóa chất lượng dịch vụ."
+      }
+    },
+    {
+      "key": "quan-ly-benh-vien-thu-y",
+      "title": "Quản lý bệnh viện thú y",
+      "income": "45–100 triệu/tháng",
+      "desc": "Vị trí quản lý cấp cơ sở, chịu trách nhiệm vận hành bệnh viện hoặc phòng khám thú y lớn, bao gồm chuyên môn, nhân sự, dịch vụ khách hàng, doanh thu, chi phí, thuốc, thiết bị và quy trình.",
+      "insight": "Ở cấp này, năng lực chuyên môn vẫn quan trọng nhưng không đủ. Người quản lý cần biết vận hành dịch vụ, tài chính cơ bản, quản trị nhân sự, trải nghiệm khách hàng và kiểm soát rủi ro pháp lý – chuyên môn.",
+      "tasks": [
+        "Quản lý đội ngũ bác sĩ, kỹ thuật viên và chăm sóc khách hàng",
+        "Kiểm soát chất lượng khám chữa bệnh, phẫu thuật, nội trú và xét nghiệm",
+        "Quản lý doanh thu, chi phí, thuốc, vật tư, thiết bị và lịch làm việc",
+        "Xử lý khiếu nại, rủi ro chuyên môn và cải tiến quy trình dịch vụ"
+      ],
+      "skills": [
+        "Quản lý vận hành phòng khám",
+        "Quản trị nhân sự",
+        "Tài chính dịch vụ cơ bản",
+        "Kiểm soát rủi ro và trải nghiệm khách hàng"
+      ],
+      "next": [
+        "Nắm vững mô hình vận hành bệnh viện thú y nhiều bộ phận",
+        "Có năng lực xây dựng tiêu chuẩn dịch vụ và chỉ số chất lượng",
+        "Biết quản lý ngân sách, tồn kho, thiết bị, marketing địa phương và doanh thu",
+        "Phát triển tư duy mở rộng chi nhánh hoặc quản lý nhiều cơ sở"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để đọc quy trình quốc tế, làm việc với nhà cung cấp, chuyên gia hoặc hệ thống quản lý nước ngoài.",
+        "skills": "Vận hành bệnh viện, quản lý chất lượng, quản trị nhân sự, tài chính dịch vụ, quản lý dữ liệu khách hàng và kiểm soát rủi ro.",
+        "discipline": "Áp lực cao về doanh thu, chất lượng điều trị, an toàn sinh học, uy tín thương hiệu và trách nhiệm với khách hàng."
+      }
+    },
+    {
+      "key": "giam-doc-he-thong-thu-y",
+      "title": "Giám đốc hệ thống thú y",
+      "income": "80–250+ triệu/tháng",
+      "desc": "Cấp quản lý cao, phụ trách chiến lược phát triển hệ thống phòng khám hoặc bệnh viện thú y, tiêu chuẩn chuyên môn, mô hình vận hành, nhân sự cấp quản lý, tài chính, thương hiệu và mở rộng thị trường.",
+      "insight": "Ở cấp giám đốc hệ thống, chuyên môn thú y là nền tảng. Điều quan trọng hơn là năng lực xây dựng hệ thống, chuẩn hóa chất lượng, phát triển đội ngũ, quản trị tài chính, dữ liệu khách hàng và chiến lược tăng trưởng.",
+      "tasks": [
+        "Xây dựng chiến lược phát triển hệ thống thú y",
+        "Chuẩn hóa quy trình chuyên môn, vận hành, chăm sóc khách hàng và đào tạo",
+        "Quản lý hiệu quả tài chính, nhân sự chủ chốt, thương hiệu và mở rộng chi nhánh",
+        "Làm việc với nhà đầu tư, nhà cung cấp, đối tác đào tạo, doanh nghiệp thuốc – vắc xin – thiết bị"
+      ],
+      "skills": [
+        "Lãnh đạo cấp cao",
+        "Xây dựng hệ thống dịch vụ thú y",
+        "Chiến lược tăng trưởng",
+        "Quản trị tài chính và thương hiệu"
+      ],
+      "next": [
+        "Phát triển chuỗi bệnh viện thú y hoặc hệ sinh thái chăm sóc vật nuôi",
+        "Tham gia đầu tư, nhượng quyền hoặc tư vấn vận hành hệ thống thú y",
+        "Mở rộng sang đào tạo bác sĩ thú y, xét nghiệm, dược thú y, bảo hiểm thú cưng hoặc thương mại sản phẩm chăm sóc vật nuôi",
+        "Xây dựng chuẩn chuyên môn và văn hóa dịch vụ cho toàn hệ thống"
+      ],
+      "fdi": {
+        "salary": "150–350+ triệu/tháng tùy quy mô hệ thống",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với đối tác quốc tế, nhà cung cấp thiết bị, doanh nghiệp dược thú y, nhà đầu tư hoặc chuyên gia nước ngoài.",
+        "skills": "Chiến lược hệ thống, quản trị nhiều cơ sở, tài chính, dữ liệu khách hàng, quản lý thương hiệu, đào tạo và kiểm soát chất lượng.",
+        "discipline": "Áp lực rất cao về tăng trưởng, chất lượng dịch vụ, chuẩn hóa vận hành, uy tín chuyên môn và trách nhiệm với toàn hệ thống."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "bac-si-thu-y",
+      "title": "Bác sĩ thú y",
+      "short": "Khám, chẩn đoán, điều trị, tiêm phòng, tư vấn chăm sóc và theo dõi sức khỏe vật nuôi.",
+      "subtitle": "Vị trí trung tâm của ngành thú y, có thể làm trong phòng khám, bệnh viện, trang trại hoặc doanh nghiệp.",
+      "role": "Chăm sóc sức khỏe động vật, phát hiện bệnh, điều trị, phòng bệnh và tư vấn cho chủ nuôi hoặc đơn vị chăn nuôi.",
+      "responsibilities": [
+        "Đảm bảo vật nuôi được khám, điều trị và theo dõi đúng quy trình.",
+        "Tư vấn phòng bệnh, dinh dưỡng, vệ sinh và chăm sóc sau điều trị.",
+        "Ghi chép bệnh án, kê đơn an toàn và kiểm soát rủi ro chuyên môn."
+      ],
+      "tasks": [
+        "Khám lâm sàng và hỏi bệnh.",
+        "Tiêm phòng, tẩy ký sinh trùng và kê đơn điều trị.",
+        "Thực hiện hoặc hỗ trợ xét nghiệm, cấp cứu, phẫu thuật.",
+        "Tư vấn chăm sóc tại nhà và lịch tái khám."
+      ],
+      "skills": [
+        "Khám lâm sàng",
+        "Chẩn đoán bệnh",
+        "Dùng thuốc an toàn",
+        "Giao tiếp với chủ nuôi"
+      ],
+      "degree": [
+        "Thường cần tốt nghiệp đại học ngành Thú y để hành nghề ở vai trò bác sĩ thú y.",
+        "Cần thực hành nhiều tại phòng khám, bệnh viện, trại chăn nuôi hoặc phòng xét nghiệm để vững tay nghề."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch khám, ca nội trú, thuốc và dụng cụ.",
+        "Trong ngày khám bệnh, tiêm phòng, xử lý ca bệnh, tư vấn chủ nuôi và cập nhật bệnh án.",
+        "Cuối ngày theo dõi ca điều trị, dặn dò chăm sóc, lên lịch tái khám và bàn giao ca."
+      ],
+      "next": "Muốn lên bác sĩ thú y cấp cao cần chuyên sâu chẩn đoán, xét nghiệm, phẫu thuật, cấp cứu và quản lý ca bệnh."
+    },
+    {
+      "key": "ky-thuat-vien-thu-y",
+      "title": "Kỹ thuật viên thú y",
+      "short": "Hỗ trợ bác sĩ trong khám chữa bệnh, chăm sóc nội trú, lấy mẫu, tiêm, truyền dịch và vệ sinh dụng cụ.",
+      "subtitle": "Phù hợp người muốn vào nghề thực hành nhanh, làm nhiều thao tác kỹ thuật và hỗ trợ điều trị.",
+      "role": "Hỗ trợ chuyên môn và vận hành trong phòng khám, bệnh viện thú y, trại chăn nuôi hoặc cơ sở chăm sóc vật nuôi.",
+      "responsibilities": [
+        "Đảm bảo thao tác chăm sóc, hỗ trợ điều trị và vệ sinh đúng hướng dẫn.",
+        "Theo dõi tình trạng vật nuôi nội trú và báo kịp thời cho bác sĩ.",
+        "Chuẩn bị dụng cụ, thuốc, mẫu xét nghiệm và khu vực điều trị."
+      ],
+      "tasks": [
+        "Giữ vật nuôi an toàn khi khám hoặc làm thủ thuật.",
+        "Lấy mẫu, hỗ trợ xét nghiệm, tiêm, truyền dịch theo chỉ định.",
+        "Chăm sóc vật nuôi nội trú, cho ăn, vệ sinh chuồng và theo dõi dấu hiệu bất thường.",
+        "Khử khuẩn dụng cụ, chuẩn bị phòng khám, phòng phẫu thuật hoặc khu điều trị."
+      ],
+      "skills": [
+        "Thao tác với vật nuôi",
+        "Chăm sóc nội trú",
+        "Vệ sinh và khử khuẩn",
+        "Tuân thủ chỉ định chuyên môn"
+      ],
+      "degree": [
+        "Có thể học trung cấp, cao đẳng hoặc đại học liên quan đến thú y, chăn nuôi thú y.",
+        "Tay nghề thực hành, sự cẩn thận và kỷ luật quy trình rất quan trọng."
+      ],
+      "day": [
+        "Sáng kiểm tra chuồng, ca nội trú, thuốc, thức ăn và dụng cụ.",
+        "Trong ngày hỗ trợ bác sĩ khám bệnh, lấy mẫu, tiêm truyền, chăm sóc và vệ sinh khu điều trị.",
+        "Cuối ngày cập nhật tình trạng vật nuôi, dọn khử khuẩn và bàn giao ca."
+      ],
+      "next": "Có thể phát triển lên kỹ thuật viên trưởng, điều dưỡng thú y, quản lý khu nội trú hoặc học tiếp để trở thành bác sĩ thú y."
+    },
+    {
+      "key": "chuyen-vien-cham-soc-vat-nuoi",
+      "title": "Chuyên viên chăm sóc vật nuôi",
+      "short": "Chăm sóc, theo dõi sức khỏe, dinh dưỡng, vệ sinh, hành vi và trải nghiệm của vật nuôi.",
+      "subtitle": "Vai trò ngày càng quan trọng trong phòng khám, khách sạn thú cưng, spa thú cưng, trại giống và trung tâm chăm sóc.",
+      "role": "Đảm bảo vật nuôi được chăm sóc đúng cách, an toàn, sạch sẽ, giảm căng thẳng và được phát hiện sớm dấu hiệu bất thường.",
+      "responsibilities": [
+        "Theo dõi tình trạng ăn uống, vận động, vệ sinh và hành vi của vật nuôi.",
+        "Hỗ trợ chủ nuôi chăm sóc đúng cách sau điều trị hoặc khi gửi lưu trú.",
+        "Báo cáo dấu hiệu bất thường cho bác sĩ hoặc quản lý chuyên môn."
+      ],
+      "tasks": [
+        "Cho ăn, vệ sinh, chải lông, tắm, chăm sóc cơ bản theo quy trình.",
+        "Theo dõi biểu hiện sức khỏe, hành vi, phân, nước tiểu và mức độ ăn uống.",
+        "Hướng dẫn chủ nuôi về dinh dưỡng, vệ sinh, lịch tiêm phòng và chăm sóc tại nhà.",
+        "Hỗ trợ tiếp nhận, bàn giao và ghi chú tình trạng vật nuôi."
+      ],
+      "skills": [
+        "Chăm sóc vật nuôi",
+        "Quan sát hành vi",
+        "Giao tiếp với khách hàng",
+        "Kiên nhẫn và nhẹ nhàng"
+      ],
+      "degree": [
+        "Có thể học thú y, chăn nuôi thú y, chăm sóc thú cưng hoặc được đào tạo thực hành tại cơ sở.",
+        "Ưu tiên người yêu động vật, sạch sẽ, kiên nhẫn và biết xử lý tình huống an toàn."
+      ],
+      "day": [
+        "Sáng kiểm tra tình trạng vật nuôi, vệ sinh khu chăm sóc và chuẩn bị thức ăn.",
+        "Trong ngày chăm sóc, theo dõi, ghi chú biểu hiện và hỗ trợ khách hàng.",
+        "Cuối ngày vệ sinh khu vực, cập nhật tình trạng và bàn giao cho ca sau."
+      ],
+      "next": "Có thể phát triển lên quản lý chăm sóc vật nuôi, kỹ thuật viên thú y hoặc mở dịch vụ chăm sóc thú cưng nếu có thêm chuyên môn và kinh nghiệm."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Khám lâm sàng và chẩn đoán bệnh",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Dược lý và dùng thuốc an toàn",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Tiêm phòng và phòng bệnh",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp với chủ nuôi hoặc trang trại",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Xét nghiệm, phẫu thuật và cấp cứu cơ bản",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Dụng cụ và thiết bị",
+      "items": [
+        {
+          "text": "Ống nghe thú y",
+          "url": ""
+        },
+        {
+          "text": "Nhiệt kế, cân, bơm tiêm, kim truyền",
+          "url": ""
+        },
+        {
+          "text": "Máy siêu âm",
+          "url": ""
+        },
+        {
+          "text": "Máy X-quang",
+          "url": ""
+        },
+        {
+          "text": "Máy xét nghiệm máu",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị gây mê và dụng cụ phẫu thuật",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và đào tạo bổ sung",
+      "items": [
+        {
+          "text": "Đào tạo phẫu thuật thú y",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo chẩn đoán hình ảnh thú y",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo xét nghiệm thú y",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn sinh học trong chăn nuôi",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành thú y",
+          "url": ""
+        },
+        {
+          "text": "Quản lý phòng khám thú y",
+          "url": ""
+        },
+        {
+          "text": "Tư vấn dinh dưỡng vật nuôi",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng chăm sóc khách hàng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Hỏi bệnh và gợi ý chẩn đoán ban đầu",
+      "Trung bình",
+      "Trí tuệ nhân tạo có thể hỗ trợ tổng hợp triệu chứng, gợi ý khả năng bệnh và nhắc câu hỏi cần hỏi thêm, nhưng không thay thế được khám trực tiếp."
+    ],
+    [
+      "Đọc kết quả xét nghiệm và hình ảnh",
+      "Trung bình",
+      "Phần mềm có thể hỗ trợ phát hiện bất thường trong xét nghiệm hoặc hình ảnh, nhưng bác sĩ vẫn cần kết hợp triệu chứng, tiền sử và tình trạng thực tế."
+    ],
+    [
+      "Tư vấn chăm sóc cơ bản",
+      "Trung bình – cao",
+      "Các nội dung như lịch tiêm phòng, dinh dưỡng cơ bản, vệ sinh và chăm sóc sau điều trị có thể được hỗ trợ bằng công cụ tự động nếu thông tin đầu vào rõ."
+    ],
+    [
+      "Cấp cứu, phẫu thuật và xử lý ca bệnh thực tế",
+      "Thấp",
+      "Các thao tác lâm sàng, quyết định điều trị, phẫu thuật, gây mê, cấp cứu và giao tiếp ca khó vẫn cần con người có chuyên môn và chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng công cụ số để quản lý bệnh án, lịch tiêm phòng, tái khám, tồn kho thuốc và chăm sóc khách hàng.",
+      "Nâng cấp năng lực chẩn đoán, xét nghiệm, phẫu thuật, cấp cứu và điều trị nội trú thay vì chỉ làm các ca đơn giản.",
+      "Biết kiểm tra lại gợi ý của trí tuệ nhân tạo bằng kiến thức chuyên môn, dữ liệu lâm sàng và đạo đức nghề nghiệp.",
+      "Phát triển kỹ năng giao tiếp, giải thích chi phí, tiên lượng và rủi ro điều trị cho chủ nuôi.",
+      "Theo dõi xu hướng thú cưng, an toàn dịch bệnh, an toàn sinh học, phúc lợi động vật và dịch vụ chăm sóc vật nuôi."
+    ]
+  },
+  "forecast": [
+    [
+      "Thị trường thú cưng tiếp tục mở rộng",
+      "Nhu cầu khám chữa bệnh, tiêm phòng, xét nghiệm, phẫu thuật, dinh dưỡng, lưu trú và chăm sóc thú cưng có xu hướng tăng ở các đô thị lớn."
+    ],
+    [
+      "Chăn nuôi vẫn cần thú y chuyên nghiệp",
+      "Trang trại gia súc, gia cầm và thủy sản cần bác sĩ thú y để kiểm soát dịch bệnh, an toàn sinh học, năng suất và chất lượng thực phẩm."
+    ],
+    [
+      "Dịch vụ thú y sẽ ngày càng chuẩn hóa",
+      "Phòng khám và bệnh viện thú y sẽ cần quy trình bệnh án, chăm sóc khách hàng, quản lý thuốc, xét nghiệm, nội trú và an toàn sinh học chuyên nghiệp hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Chăn nuôi",
+      "url": "/nghe-nghiep/chan-nuoi",
+      "desc": "Hướng chuyển gần nhất với thú y, phù hợp người muốn làm trong trang trại, dinh dưỡng vật nuôi, giống, quản lý đàn, phòng bệnh và an toàn sinh học."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Sau sắp xếp đơn vị hành chính, TP.HCM là thị trường lớn cho phòng khám thú cưng, bệnh viện thú y, dịch vụ chăm sóc vật nuôi, chăn nuôi công nghệ cao và doanh nghiệp thuốc – thức ăn – thiết bị thú y."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhu cầu lớn từ thú cưng đô thị, hệ thống phòng khám, bệnh viện thú y, trường đào tạo, nghiên cứu, doanh nghiệp dược thú y và vùng chăn nuôi lân cận."
+    ],
+    [
+      "Đồng Nai mới",
+      "Rất cao",
+      "Là vùng mạnh về chăn nuôi, công nghiệp, trang trại và chuỗi cung ứng thực phẩm; nhu cầu bác sĩ thú y, kỹ thuật viên thú y và an toàn sinh học cao."
+    ],
+    [
+      "Tây Ninh mới",
+      "Cao",
+      "Có tiềm năng ở chăn nuôi, trang trại, thú y cộng đồng, kiểm soát dịch bệnh và chuỗi cung ứng nông nghiệp khu vực phía Nam."
+    ],
+    [
+      "Cần Thơ mới",
+      "Cao",
+      "Trung tâm vùng Đồng bằng sông Cửu Long, có nhu cầu ở thú y, chăn nuôi, thủy sản, dịch vụ nông nghiệp và kiểm soát dịch bệnh."
+    ],
+    [
+      "Đắk Lắk mới",
+      "Trung bình – cao",
+      "Phù hợp với thú y trang trại, chăn nuôi gia súc, gia cầm, vật nuôi nông hộ và dịch vụ thú y vùng Tây Nguyên – duyên hải."
+    ],
+    [
+      "Lâm Đồng mới",
+      "Trung bình – cao",
+      "Có tiềm năng ở chăn nuôi, thú y trang trại, nông nghiệp công nghệ cao và dịch vụ thú cưng tại đô thị du lịch."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao khi gặp ca cấp cứu, ca nặng, ca tử vong, phẫu thuật hoặc khách hàng lo lắng về chi phí và tiên lượng.",
+        "Bác sĩ thú y phải chịu trách nhiệm chuyên môn, đạo đức nghề nghiệp và sự an toàn của vật nuôi.",
+        "Công việc có thể phát sinh ngoài giờ, đặc biệt ở bệnh viện thú y, trực nội trú, cấp cứu hoặc trang trại có dịch bệnh."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Phòng khám thú cưng thường có lịch làm việc theo ca, cuối tuần hoặc buổi tối vì khách hàng rảnh ngoài giờ hành chính.",
+        "Thú y trang trại có thể phải đi xa, đi sớm, xử lý dịch bệnh hoặc theo dõi đàn trong thời gian dài.",
+        "Khi lên quản lý phòng khám hoặc hệ thống, thời gian linh hoạt hơn nhưng trách nhiệm vận hành và xử lý sự cố tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Có nguy cơ bị cào, cắn, dị ứng, tiếp xúc mùi, chất thải, máu, thuốc, hóa chất sát trùng hoặc mầm bệnh.",
+        "Đứng lâu, cúi nhiều, bế giữ vật nuôi và trực ca có thể gây mệt mỏi thể chất.",
+        "Căng thẳng cảm xúc có thể lớn khi xử lý ca tử vong, chủ nuôi đau buồn hoặc tranh chấp điều trị."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Yêu động vật là cần thiết nhưng chưa đủ; nghề này đòi hỏi kiến thức y học, kỷ luật, sức bền và khả năng xử lý tình huống khó.",
+        "Giao tiếp với chủ nuôi quan trọng không kém chuyên môn, vì nhiều mâu thuẫn đến từ kỳ vọng, chi phí và tiên lượng không được giải thích rõ.",
+        "Người chỉ làm ca đơn giản nhiều năm sẽ khó tăng thu nhập mạnh; người giỏi chẩn đoán, phẫu thuật, xét nghiệm, quản lý ca bệnh và vận hành phòng khám sẽ đi xa hơn."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chọn nghề chỉ vì yêu động vật nhưng chưa chuẩn bị cho máu, mùi, ca nặng, tử vong và áp lực khách hàng.",
+    "Học lý thuyết nhưng thiếu thực hành khám, tiêm, truyền dịch, lấy mẫu, chăm sóc nội trú và xử lý vật nuôi an toàn.",
+    "Dùng thuốc theo kinh nghiệm mà không hiểu dược lý, liều lượng, chống chỉ định và rủi ro kháng thuốc.",
+    "Giao tiếp không rõ với chủ nuôi về chi phí, rủi ro, tiên lượng, tái khám và chăm sóc tại nhà.",
+    "Không cập nhật kiến thức về vắc xin, bệnh truyền nhiễm, an toàn sinh học, xét nghiệm, phẫu thuật và công nghệ quản lý phòng khám."
+  ],
+  "faq": [
+    [
+      "Nghề thú y có dễ xin việc không?",
+      "Có. Nhu cầu đến từ phòng khám thú cưng, bệnh viện thú y, trang trại, doanh nghiệp chăn nuôi, thuốc thú y, vắc xin, thức ăn chăn nuôi, xét nghiệm và cơ quan chuyên môn. Tuy nhiên, vị trí tốt thường yêu cầu tay nghề thực hành, giao tiếp tốt và khả năng chịu áp lực."
+    ],
+    [
+      "Học thú y mất bao lâu?",
+      "Ở bậc đại học, chương trình thú y thường kéo dài khoảng 5 năm và tốt nghiệp với định hướng bác sĩ thú y. Ngoài ra còn có các chương trình trung cấp, cao đẳng hoặc đào tạo thực hành cho kỹ thuật viên, tùy mục tiêu nghề nghiệp."
+    ],
+    [
+      "Bác sĩ thú y khác kỹ thuật viên thú y như thế nào?",
+      "Bác sĩ thú y chịu trách nhiệm chính về khám, chẩn đoán, điều trị, kê đơn và quyết định chuyên môn. Kỹ thuật viên thú y hỗ trợ thao tác, chăm sóc nội trú, lấy mẫu, tiêm truyền, vệ sinh và chuẩn bị dụng cụ theo chỉ định."
+    ],
+    [
+      "Nghề thú y có thu nhập cao không?",
+      "Có thể cao nếu có tay nghề tốt, chuyên sâu phẫu thuật, xét nghiệm, chẩn đoán, cấp cứu, quản lý phòng khám hoặc mở cơ sở riêng. Giai đoạn đầu thu nhập thường chưa cao vì cần tích lũy kinh nghiệm thực hành."
+    ],
+    [
+      "AI có thay thế bác sĩ thú y không?",
+      "Khó thay thế hoàn toàn. Công cụ số và trí tuệ nhân tạo có thể hỗ trợ hỏi bệnh, quản lý hồ sơ, đọc dữ liệu và tư vấn cơ bản, nhưng khám trực tiếp, cấp cứu, phẫu thuật, ra quyết định điều trị và giao tiếp ca khó vẫn cần bác sĩ."
+    ],
+    [
+      "Người sợ máu hoặc dễ xúc động có nên học thú y không?",
+      "Cần cân nhắc kỹ. Nghề thú y thường gặp máu, vết thương, mùi, ca nặng, ca tử vong và chủ nuôi lo lắng. Nếu vẫn muốn theo nghề, nên trải nghiệm thực tế ở phòng khám hoặc trại trước khi quyết định."
+    ],
+    [
+      "Thú y thú cưng và thú y trang trại khác nhau thế nào?",
+      "Thú y thú cưng tập trung vào chó, mèo và dịch vụ khách hàng cá nhân. Thú y trang trại tập trung vào đàn vật nuôi, phòng dịch, an toàn sinh học, năng suất và kinh tế chăn nuôi. Hai hướng có kỹ năng giao nhau nhưng môi trường và áp lực khác nhau."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Nông nghiệp Việt Nam",
+      "strength": "Một trong những cơ sở đào tạo thú y mạnh tại Việt Nam, có chương trình ngành Thú y, nền tảng nghiên cứu và đào tạo trong nông nghiệp – thú y.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Nông Lâm TP.HCM",
+      "strength": "Phù hợp người muốn học thú y, chăn nuôi thú y, thú y thú cưng, thú y trang trại và các lĩnh vực nông nghiệp liên quan ở phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Cần Thơ",
+      "strength": "Có lợi thế đào tạo trong vùng nông nghiệp, chăn nuôi, thủy sản và thú y ở Đồng bằng sông Cửu Long.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Nông Lâm – Đại học Huế",
+      "strength": "Phù hợp người muốn theo thú y, chăn nuôi, nông nghiệp và phát triển nông thôn khu vực miền Trung.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Tây Nguyên",
+      "strength": "Có lợi thế với nhu cầu thú y, chăn nuôi và nông nghiệp ở khu vực Tây Nguyên.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Thú y là nghề ổn định, có ý nghĩa xã hội và có nhiều hướng phát triển từ phòng khám thú cưng, bệnh viện thú y, trang trại, doanh nghiệp chăn nuôi đến quản lý hệ thống dịch vụ thú y. Đây không chỉ là nghề dành cho người yêu động vật mà còn đòi hỏi kiến thức y học, tay nghề thực hành, giao tiếp, đạo đức nghề nghiệp và khả năng chịu áp lực. Người muốn đi xa cần nâng cấp từ khám chữa bệnh cơ bản lên chẩn đoán, phẫu thuật, xét nghiệm, kiểm soát dịch bệnh, quản lý phòng khám và phát triển hệ thống."
+}

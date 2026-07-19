@@ -1,0 +1,730 @@
+{
+  "context": {
+    "field": "Khoa học – Nghiên cứu – Công nghệ sinh học",
+    "fieldUrl": "/linh-vuc/khoa-hoc-nghien-cuu-cong-nghe-sinh-hoc",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "R&D (Nghiên cứu & Phát triển",
+  "lead": "R&D là nghề nghiên cứu và phát triển sản phẩm, phù hợp với người tò mò, thích thử nghiệm, có tư duy khoa học, kiên nhẫn với dữ liệu và muốn tạo ra sản phẩm mới có giá trị thực tế. Trong lĩnh vực khoa học, công nghệ sinh học, công nghệ thực phẩm, dược phẩm, mỹ phẩm, vật liệu sinh học và nông nghiệp công nghệ cao, R&D là bộ phận kết nối giữa nghiên cứu, sản xuất, thị trường và cải tiến chất lượng. Để đi xa, người làm R&D cần vượt khỏi việc thử mẫu trong phòng thí nghiệm, phát triển năng lực thiết kế thí nghiệm, phân tích dữ liệu, kiểm soát quy trình, hiểu quy định, tối ưu chi phí và thương mại hóa sản phẩm.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích nghiên cứu",
+        "ci-good"
+      ],
+      [
+        "Tò mò và kiên nhẫn",
+        "ci-good"
+      ],
+      [
+        "Giỏi phân tích dữ liệu",
+        "ci-good"
+      ],
+      [
+        "Cần chịu được thử sai",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người muốn kết quả nhanh",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic khoa học",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp liên phòng ban",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo ứng dụng",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Có tư duy khoa học, biết đặt giả thuyết, thiết kế thí nghiệm và kiểm chứng bằng dữ liệu.",
+      "Kiên nhẫn với quá trình thử sai, thất bại mẫu thử và tối ưu nhiều vòng.",
+      "Biết kết nối kết quả nghiên cứu với sản xuất, chất lượng, chi phí và nhu cầu thị trường.",
+      "Chủ động cập nhật công nghệ, quy định, tiêu chuẩn và xu hướng sản phẩm mới.",
+      "Ghi chép, lưu trữ dữ liệu và quản lý mẫu thử cẩn thận để kết quả có thể truy vết."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "R&D"
+    ],
+    [
+      "Tên đầy đủ",
+      "Nghiên cứu và phát triển sản phẩm"
+    ],
+    [
+      "Tên quốc tế",
+      "Research and Development"
+    ],
+    [
+      "Lĩnh vực",
+      "Khoa học – nghiên cứu – công nghệ sinh học"
+    ],
+    [
+      "Nhóm tính chất",
+      "Nghiên cứu ứng dụng, thử nghiệm, cải tiến sản phẩm, dữ liệu"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Phòng thí nghiệm, nhà máy, trung tâm nghiên cứu, văn phòng kỹ thuật, doanh nghiệp sản xuất"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Sản xuất, kiểm soát chất lượng, đảm bảo chất lượng, marketing, kinh doanh, pháp chế sản phẩm, nhà cung cấp nguyên liệu, viện nghiên cứu, trường đại học, cơ quan kiểm nghiệm"
+    ]
+  ],
+  "path": [
+    {
+      "key": "rnd-specialist",
+      "title": "Chuyên viên R&D",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề R&D, thường tham gia thử nghiệm công thức, quy trình, mẫu sản phẩm, kiểm tra nguyên liệu, ghi nhận dữ liệu và hỗ trợ phát triển sản phẩm mới.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên học phương pháp nghiên cứu, thiết kế thí nghiệm, thao tác phòng thí nghiệm, quy trình sản xuất và cách ghi chép dữ liệu chuẩn thay vì chỉ làm theo công thức có sẵn.",
+      "tasks": [
+        "Thực hiện thí nghiệm, thử mẫu hoặc thử công thức theo kế hoạch",
+        "Ghi nhận, tổng hợp và kiểm tra dữ liệu thử nghiệm",
+        "Tìm hiểu nguyên liệu, quy trình, tiêu chuẩn chất lượng và yêu cầu sản phẩm",
+        "Hỗ trợ chuẩn bị mẫu, tài liệu kỹ thuật và báo cáo kết quả"
+      ],
+      "skills": [
+        "Thao tác phòng thí nghiệm",
+        "Tư duy khoa học",
+        "Excel và xử lý dữ liệu cơ bản",
+        "Ghi chép kết quả thử nghiệm",
+        "Hiểu nguyên liệu và quy trình sản xuất"
+      ],
+      "next": [
+        "Nắm chắc quy trình nghiên cứu và phát triển sản phẩm",
+        "Biết thiết kế thí nghiệm đơn giản và kiểm soát biến số",
+        "Hiểu tiêu chuẩn chất lượng, an toàn và hồ sơ kỹ thuật",
+        "Rèn kỹ năng đọc tài liệu chuyên ngành và phân tích dữ liệu",
+        "Tích lũy kinh nghiệm làm việc với sản xuất và kiểm soát chất lượng"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, tiêu chuẩn, báo cáo thử nghiệm và thuật ngữ chuyên ngành bằng tiếng Anh.",
+        "skills": "Ghi chép dữ liệu chuẩn, thao tác phòng thí nghiệm tốt, hiểu quy trình chất lượng, biết Excel và phần mềm quản lý dữ liệu là lợi thế.",
+        "discipline": "Yêu cầu cao về an toàn, tuân thủ quy trình, bảo mật công thức, truy vết dữ liệu và đúng hạn báo cáo."
+      }
+    },
+    {
+      "key": "senior-rnd-specialist",
+      "title": "Chuyên viên R&D cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Vị trí có khả năng phụ trách một dòng sản phẩm, một nhóm nguyên liệu hoặc một dự án cải tiến; chịu trách nhiệm sâu hơn về thiết kế thí nghiệm, đánh giá kết quả và đề xuất giải pháp kỹ thuật.",
+      "insight": "Đây là bước chuyển từ người làm thử nghiệm sang người giải quyết vấn đề sản phẩm. Chuyên viên cấp cao cần hiểu sâu hơn về công nghệ, quy trình, tiêu chuẩn, chi phí và tính khả thi khi sản xuất thật.",
+      "tasks": [
+        "Thiết kế và triển khai kế hoạch thử nghiệm",
+        "Phân tích dữ liệu, đánh giá mẫu và đề xuất cải tiến",
+        "Làm việc với sản xuất, chất lượng, mua hàng và marketing để hoàn thiện sản phẩm",
+        "Xử lý lỗi công thức, quy trình, độ ổn định hoặc hiệu suất sản phẩm"
+      ],
+      "skills": [
+        "Thiết kế thí nghiệm",
+        "Phân tích dữ liệu",
+        "Cải tiến sản phẩm",
+        "Hiểu tiêu chuẩn và quy định",
+        "Giải quyết vấn đề kỹ thuật"
+      ],
+      "next": [
+        "Có khả năng dẫn dắt dự án R&D quy mô nhỏ",
+        "Biết đánh giá khả năng mở rộng từ mẫu thử sang sản xuất",
+        "Hiểu chi phí nguyên liệu, độ ổn định, hạn dùng và yêu cầu thị trường",
+        "Rèn kỹ năng trình bày kết quả nghiên cứu cho quản lý và bộ phận kinh doanh",
+        "Hướng dẫn chuyên viên mới về quy trình, dữ liệu và an toàn"
+      ],
+      "fdi": {
+        "salary": "28–50 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên ngành, viết báo cáo kỹ thuật và trao đổi với nhóm quốc tế ở mức khá.",
+        "skills": "Thiết kế thí nghiệm, phân tích thống kê cơ bản, hiểu quy trình sản xuất, tiêu chuẩn chất lượng, quản lý thay đổi và hồ sơ kỹ thuật.",
+        "discipline": "Yêu cầu chặt chẽ về bảo mật dữ liệu, quản lý mẫu, truy xuất nguồn gốc, đánh giá rủi ro và chuẩn hóa báo cáo."
+      }
+    },
+    {
+      "key": "rnd-team-leader",
+      "title": "Trưởng nhóm R&D",
+      "income": "30–60 triệu/tháng",
+      "desc": "Quản lý nhóm chuyên viên R&D, phân công dự án, kiểm soát tiến độ thử nghiệm, đánh giá chất lượng kết quả và phối hợp các bộ phận để đưa sản phẩm từ ý tưởng đến thử nghiệm sản xuất.",
+      "insight": "Trưởng nhóm R&D cần chuyển từ giỏi chuyên môn cá nhân sang quản lý danh mục thử nghiệm, con người, dữ liệu, tiến độ và ưu tiên sản phẩm. Đây là bước quan trọng trước khi lên quản lý phòng R&D.",
+      "tasks": [
+        "Phân công và theo dõi tiến độ các dự án nghiên cứu",
+        "Rà soát thiết kế thí nghiệm, dữ liệu và báo cáo kết quả",
+        "Phối hợp với sản xuất, chất lượng, mua hàng, marketing và kinh doanh",
+        "Đào tạo, hướng dẫn và kiểm tra chuyên viên trong nhóm"
+      ],
+      "skills": [
+        "Quản lý nhóm nghiên cứu",
+        "Quản lý dự án R&D",
+        "Phân tích dữ liệu thí nghiệm",
+        "Tối ưu công thức và quy trình",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Biết quản lý nhiều dự án R&D cùng lúc",
+        "Có khả năng ưu tiên dự án theo chiến lược sản phẩm và nguồn lực",
+        "Hiểu ngân sách nghiên cứu, chi phí thử nghiệm và khả năng sản xuất hàng loạt",
+        "Rèn năng lực quản lý hiệu suất nhóm, đánh giá rủi ro và ra quyết định kỹ thuật",
+        "Xây dựng quy trình chuẩn cho thử nghiệm, lưu mẫu, báo cáo và chuyển giao sản xuất"
+      ],
+      "fdi": {
+        "salary": "50–90 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày kết quả, đọc tiêu chuẩn và phối hợp với chuyên gia hoặc tập đoàn mẹ.",
+        "skills": "Quản lý dự án, thiết kế thí nghiệm, quản lý dữ liệu, chuyển giao công nghệ, tiêu chuẩn chất lượng và cải tiến quy trình.",
+        "discipline": "Áp lực cao về tiến độ ra mắt sản phẩm, độ ổn định kết quả, ngân sách thử nghiệm và tính tuân thủ."
+      }
+    },
+    {
+      "key": "rnd-manager",
+      "title": "Trưởng phòng R&D",
+      "income": "45–100 triệu/tháng",
+      "desc": "Vị trí quản lý phòng nghiên cứu phát triển, chịu trách nhiệm chiến lược sản phẩm, danh mục dự án, ngân sách nghiên cứu, năng lực đội ngũ, quy trình phát triển sản phẩm và chuyển giao sang sản xuất.",
+      "insight": "Trưởng phòng R&D không chỉ quản lý thí nghiệm mà phải kết nối nghiên cứu với chiến lược kinh doanh. Người làm tốt cần hiểu thị trường, pháp lý, chất lượng, sản xuất, chi phí và năng lực thương mại hóa.",
+      "tasks": [
+        "Xây dựng kế hoạch nghiên cứu và phát triển sản phẩm",
+        "Quản lý ngân sách, nhân sự và danh mục dự án R&D",
+        "Phê duyệt định hướng kỹ thuật, thử nghiệm và tiêu chuẩn sản phẩm",
+        "Làm việc với ban lãnh đạo, sản xuất, chất lượng, marketing, kinh doanh và đối tác nghiên cứu"
+      ],
+      "skills": [
+        "Chiến lược sản phẩm",
+        "Quản lý phòng R&D",
+        "Quản lý ngân sách nghiên cứu",
+        "Đánh giá rủi ro sản phẩm",
+        "Thương mại hóa sản phẩm"
+      ],
+      "next": [
+        "Xây dựng năng lực đổi mới sáng tạo cho doanh nghiệp",
+        "Thiết lập quy trình quản trị danh mục sản phẩm mới",
+        "Phát triển hợp tác với viện nghiên cứu, trường đại học, nhà cung cấp và đối tác công nghệ",
+        "Nâng cao năng lực quản trị sở hữu trí tuệ, tiêu chuẩn và pháp lý sản phẩm",
+        "Rèn tư duy điều hành cấp cao về công nghệ, thị trường và lợi nhuận"
+      ],
+      "fdi": {
+        "salary": "80–160 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để trình bày chiến lược sản phẩm, báo cáo dự án, làm việc với tập đoàn, nhà cung cấp và chuyên gia quốc tế.",
+        "skills": "Quản trị đổi mới, quản lý danh mục dự án, chuyển giao công nghệ, tiêu chuẩn quốc tế, quản trị rủi ro và lãnh đạo đội ngũ.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm về tiến độ ra mắt sản phẩm, ngân sách, chất lượng, tuân thủ và bảo mật công nghệ."
+      }
+    },
+    {
+      "key": "rnd-director",
+      "title": "Giám đốc nghiên cứu phát triển",
+      "income": "80–250+ triệu/tháng",
+      "desc": "Cấp điều hành cao trong lộ trình R&D, chịu trách nhiệm định hướng nghiên cứu, chiến lược công nghệ, danh mục sản phẩm mới, năng lực đổi mới sáng tạo, tài sản trí tuệ và lợi thế cạnh tranh dài hạn của doanh nghiệp.",
+      "insight": "Ở cấp giám đốc R&D, chuyên môn khoa học là nền tảng nhưng chưa đủ. Điều quan trọng hơn là khả năng chọn đúng hướng công nghệ, xây dựng đội ngũ, quản trị rủi ro, bảo vệ tài sản trí tuệ và biến nghiên cứu thành tăng trưởng kinh doanh.",
+      "tasks": [
+        "Xây dựng chiến lược nghiên cứu và đổi mới sản phẩm",
+        "Quản lý danh mục công nghệ, sản phẩm mới và ngân sách R&D",
+        "Làm việc với ban lãnh đạo, đối tác khoa học, nhà cung cấp công nghệ và cơ quan quản lý",
+        "Định hướng sở hữu trí tuệ, tiêu chuẩn, năng lực phòng thí nghiệm và chuyển giao công nghệ"
+      ],
+      "skills": [
+        "Chiến lược đổi mới sáng tạo",
+        "Lãnh đạo cấp cao",
+        "Quản trị danh mục công nghệ",
+        "Sở hữu trí tuệ và pháp lý sản phẩm",
+        "Ra quyết định dựa trên dữ liệu"
+      ],
+      "next": [
+        "Mở rộng sang vai trò giám đốc công nghệ hoặc giám đốc đổi mới sáng tạo",
+        "Tham gia ban điều hành doanh nghiệp sản xuất hoặc công nghệ",
+        "Dẫn dắt trung tâm nghiên cứu, viện ứng dụng hoặc đơn vị phát triển sản phẩm",
+        "Tư vấn chiến lược công nghệ, chuyển giao công nghệ hoặc đầu tư vào sản phẩm khoa học ứng dụng",
+        "Xây dựng hệ sinh thái hợp tác giữa doanh nghiệp, trường đại học, viện nghiên cứu và quỹ đầu tư"
+      ],
+      "fdi": {
+        "salary": "150–350+ triệu/tháng tùy ngành và quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành để làm việc với tập đoàn, hội đồng khoa học, đối tác công nghệ, nhà cung cấp toàn cầu và cơ quan quản lý.",
+        "skills": "Chiến lược R&D, quản trị đổi mới, chuyển giao công nghệ, sở hữu trí tuệ, quản trị rủi ro, lãnh đạo cấp cao và quản lý đầu tư nghiên cứu.",
+        "discipline": "Áp lực rất cao về hiệu quả đầu tư R&D, tốc độ đổi mới, bảo mật công nghệ, tuân thủ pháp lý và tác động kinh doanh."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-nghien-cuu-phat-trien",
+      "title": "Chuyên viên nghiên cứu phát triển",
+      "short": "Thực hiện thử nghiệm, phát triển công thức, mẫu sản phẩm, quy trình và tài liệu kỹ thuật.",
+      "subtitle": "Vị trí phổ biến trong thực phẩm, dược, mỹ phẩm, sinh học, nông nghiệp công nghệ cao và vật liệu mới.",
+      "role": "Tham gia nghiên cứu, thử nghiệm và hoàn thiện sản phẩm mới hoặc cải tiến sản phẩm hiện có theo yêu cầu kỹ thuật, chất lượng và thị trường.",
+      "responsibilities": [
+        "Đảm bảo thử nghiệm được thực hiện đúng quy trình và có dữ liệu rõ ràng.",
+        "Hỗ trợ phát triển mẫu sản phẩm đáp ứng yêu cầu kỹ thuật, cảm quan, an toàn và chi phí.",
+        "Phối hợp với sản xuất, kiểm soát chất lượng, mua hàng và marketing để hoàn thiện sản phẩm."
+      ],
+      "tasks": [
+        "Chuẩn bị nguyên liệu, thiết bị, mẫu thử và điều kiện thí nghiệm.",
+        "Thực hiện thử nghiệm công thức, quy trình hoặc đặc tính sản phẩm.",
+        "Ghi nhận, phân tích và lưu trữ dữ liệu kết quả.",
+        "Soạn báo cáo thử nghiệm, tài liệu kỹ thuật và đề xuất cải tiến."
+      ],
+      "skills": [
+        "Thao tác phòng thí nghiệm",
+        "Đọc tài liệu khoa học",
+        "Ghi chép dữ liệu",
+        "Phân tích kết quả",
+        "An toàn phòng thí nghiệm"
+      ],
+      "degree": [
+        "Đại học công nghệ sinh học, công nghệ thực phẩm, hóa học, dược, sinh học, nông nghiệp công nghệ cao hoặc ngành kỹ thuật liên quan.",
+        "Với các vị trí nghiên cứu chuyên sâu, bằng thạc sĩ hoặc kinh nghiệm phòng thí nghiệm là lợi thế."
+      ],
+      "day": [
+        "Sáng kiểm tra kế hoạch thử nghiệm, nguyên liệu, thiết bị và mẫu cần xử lý.",
+        "Trong ngày thực hiện thử nghiệm, ghi nhận kết quả và trao đổi với các bộ phận liên quan.",
+        "Cuối ngày tổng hợp dữ liệu, lưu mẫu, cập nhật báo cáo và chuẩn bị bước thử nghiệm tiếp theo."
+      ],
+      "next": "Muốn lên chuyên viên R&D cấp cao cần học thiết kế thí nghiệm, phân tích dữ liệu, tiêu chuẩn sản phẩm, quy trình sản xuất và kỹ năng trình bày kết quả."
+    },
+    {
+      "key": "ky-su-rnd",
+      "title": "Kỹ sư R&D",
+      "short": "Phát triển quy trình, thiết bị, thông số kỹ thuật và khả năng sản xuất thử của sản phẩm.",
+      "subtitle": "Phù hợp với người có nền tảng kỹ thuật, thích tối ưu quy trình và chuyển mẫu nghiên cứu sang sản xuất.",
+      "role": "Kết nối giữa nghiên cứu, kỹ thuật và sản xuất để tối ưu quy trình, thông số vận hành, hiệu suất, chất lượng và khả năng mở rộng sản phẩm.",
+      "responsibilities": [
+        "Đảm bảo sản phẩm có thể chuyển từ mẫu thử sang sản xuất thử hoặc sản xuất hàng loạt.",
+        "Tối ưu thông số kỹ thuật, thiết bị, năng suất và chi phí.",
+        "Phối hợp với sản xuất, bảo trì, chất lượng và nhà cung cấp thiết bị."
+      ],
+      "tasks": [
+        "Thiết lập thông số quy trình và điều kiện thử nghiệm.",
+        "Theo dõi sản xuất thử và đánh giá tính ổn định của quy trình.",
+        "Phân tích lỗi kỹ thuật, hao hụt, sai lệch và điểm nghẽn sản xuất.",
+        "Đề xuất cải tiến thiết bị, quy trình hoặc nguyên liệu."
+      ],
+      "skills": [
+        "Tư duy kỹ thuật",
+        "Tối ưu quy trình",
+        "Phân tích nguyên nhân lỗi",
+        "Đọc thông số thiết bị",
+        "Chuyển giao sản xuất"
+      ],
+      "degree": [
+        "Đại học kỹ thuật hóa học, công nghệ sinh học, công nghệ thực phẩm, kỹ thuật sinh học, cơ điện tử, tự động hóa hoặc ngành kỹ thuật liên quan.",
+        "Ưu tiên người có kinh nghiệm sản xuất thử, nhà máy hoặc kiểm soát quy trình."
+      ],
+      "day": [
+        "Sáng rà soát thông số thử nghiệm, tình trạng thiết bị và kế hoạch sản xuất thử.",
+        "Trong ngày theo dõi quy trình, lấy mẫu, ghi nhận thông số và xử lý vấn đề kỹ thuật.",
+        "Cuối ngày phân tích dữ liệu, cập nhật báo cáo và đề xuất điều chỉnh."
+      ],
+      "next": "Có thể phát triển lên chuyên viên R&D cấp cao, trưởng nhóm R&D, kỹ sư quy trình hoặc quản lý cải tiến."
+    },
+    {
+      "key": "chuyen-vien-cai-tien-san-pham",
+      "title": "Chuyên viên cải tiến sản phẩm",
+      "short": "Cải tiến công thức, chất lượng, chi phí, bao bì, độ ổn định hoặc trải nghiệm sử dụng của sản phẩm hiện có.",
+      "subtitle": "Vai trò quan trọng khi doanh nghiệp cần tối ưu sản phẩm để cạnh tranh và đáp ứng thay đổi thị trường.",
+      "role": "Phân tích phản hồi thị trường, dữ liệu sản xuất, lỗi chất lượng và chi phí để đề xuất cải tiến sản phẩm đang kinh doanh.",
+      "responsibilities": [
+        "Giúp sản phẩm hiện có tốt hơn về chất lượng, chi phí, độ ổn định hoặc trải nghiệm người dùng.",
+        "Phối hợp với chất lượng, sản xuất, marketing, kinh doanh và mua hàng.",
+        "Đảm bảo cải tiến không làm ảnh hưởng tiêu chuẩn an toàn, pháp lý và nhận diện sản phẩm."
+      ],
+      "tasks": [
+        "Phân tích phản hồi khách hàng, lỗi sản phẩm và dữ liệu sản xuất.",
+        "Thử nghiệm thay đổi công thức, nguyên liệu, quy trình hoặc bao bì.",
+        "Đánh giá tác động của cải tiến đến chất lượng, chi phí và cảm quan.",
+        "Chuẩn bị hồ sơ thay đổi và hỗ trợ triển khai vào sản xuất."
+      ],
+      "skills": [
+        "Phân tích vấn đề",
+        "Cải tiến liên tục",
+        "Hiểu chất lượng sản phẩm",
+        "Đánh giá cảm quan hoặc hiệu năng",
+        "Quản lý thay đổi"
+      ],
+      "degree": [
+        "Đại học công nghệ thực phẩm, công nghệ sinh học, hóa học, dược, quản lý chất lượng hoặc ngành liên quan.",
+        "Kinh nghiệm ở kiểm soát chất lượng, sản xuất hoặc R&D là lợi thế."
+      ],
+      "day": [
+        "Sáng kiểm tra phản hồi sản phẩm, dữ liệu lỗi, yêu cầu cải tiến hoặc kế hoạch thử nghiệm.",
+        "Trong ngày trao đổi với các bộ phận, thử mẫu, đánh giá kết quả và cập nhật phương án.",
+        "Cuối ngày tổng hợp dữ liệu, đánh giá rủi ro và chuẩn bị đề xuất cải tiến."
+      ],
+      "next": "Có thể phát triển lên chuyên viên R&D cấp cao, trưởng nhóm cải tiến, trưởng nhóm R&D hoặc quản lý chất lượng sản phẩm."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Thiết kế thí nghiệm",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu nghiên cứu",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Thao tác phòng thí nghiệm",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu quy trình sản xuất",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý dự án phát triển sản phẩm",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm và công cụ dữ liệu",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Google Sheets",
+          "url": ""
+        },
+        {
+          "text": "Minitab",
+          "url": ""
+        },
+        {
+          "text": "JMP",
+          "url": ""
+        },
+        {
+          "text": "Python",
+          "url": ""
+        },
+        {
+          "text": "R",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Tiêu chuẩn và phương pháp",
+      "items": [
+        {
+          "text": "Thiết kế thí nghiệm",
+          "url": ""
+        },
+        {
+          "text": "Thực hành tốt phòng thí nghiệm",
+          "url": ""
+        },
+        {
+          "text": "Thực hành tốt sản xuất",
+          "url": ""
+        },
+        {
+          "text": "Phân tích nguyên nhân gốc rễ",
+          "url": ""
+        },
+        {
+          "text": "Quản lý thay đổi",
+          "url": ""
+        },
+        {
+          "text": "Đánh giá rủi ro sản phẩm",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành khoa học",
+          "url": ""
+        },
+        {
+          "text": "Quản lý sở hữu trí tuệ",
+          "url": ""
+        },
+        {
+          "text": "Đăng ký công bố sản phẩm",
+          "url": ""
+        },
+        {
+          "text": "Đọc bằng sáng chế và tài liệu kỹ thuật",
+          "url": ""
+        },
+        {
+          "text": "Phân tích thị trường sản phẩm khoa học ứng dụng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tìm kiếm và tóm tắt tài liệu khoa học",
+      "Cao",
+      "AI có thể hỗ trợ tìm tài liệu, tóm tắt nghiên cứu, so sánh phương pháp và gợi ý hướng thử nghiệm ban đầu, nhưng vẫn cần người kiểm chứng nguồn và đánh giá tính phù hợp."
+    ],
+    [
+      "Phân tích dữ liệu thử nghiệm",
+      "Trung bình – cao",
+      "AI và phần mềm thống kê có thể hỗ trợ phát hiện xu hướng, tương quan và bất thường trong dữ liệu, nhưng kết luận khoa học vẫn cần người hiểu bối cảnh thí nghiệm."
+    ],
+    [
+      "Gợi ý công thức hoặc phương án cải tiến",
+      "Trung bình",
+      "AI có thể gợi ý phương án dựa trên dữ liệu có sẵn, nhưng cần thử nghiệm thực tế để kiểm tra độ ổn định, an toàn, chi phí và khả năng sản xuất."
+    ],
+    [
+      "Ra quyết định thương mại hóa sản phẩm",
+      "Thấp – trung bình",
+      "AI hỗ trợ phân tích dữ liệu thị trường và rủi ro, nhưng quyết định cuối cùng cần con người cân nhắc kỹ thuật, pháp lý, thương hiệu, chi phí và chiến lược kinh doanh."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Biết dùng AI để đọc tài liệu, tìm ý tưởng, xử lý dữ liệu và viết báo cáo nháp, nhưng không phụ thuộc mù quáng vào kết quả AI.",
+      "Nâng cấp năng lực thiết kế thí nghiệm, phân tích thống kê và kiểm chứng dữ liệu.",
+      "Hiểu quy trình sản xuất, tiêu chuẩn chất lượng và pháp lý để biến ý tưởng thành sản phẩm thật.",
+      "Học quản lý dữ liệu nghiên cứu, truy xuất nguồn gốc mẫu và bảo mật công thức.",
+      "Phát triển kỹ năng giao tiếp với marketing, sản xuất, chất lượng và kinh doanh để sản phẩm có khả năng thương mại hóa."
+    ]
+  },
+  "forecast": [
+    [
+      "R&D ứng dụng tăng vai trò trong doanh nghiệp sản xuất",
+      "Do cạnh tranh sản phẩm, yêu cầu chất lượng, an toàn và cá nhân hóa ngày càng cao, doanh nghiệp sẽ cần đội ngũ R&D biết cải tiến nhanh và kiểm soát dữ liệu tốt."
+    ],
+    [
+      "Công nghiệp sinh học được ưu tiên phát triển",
+      "Việt Nam đang thúc đẩy phát triển công nghiệp sinh học trong nhiều lĩnh vực như công nghiệp nhẹ, công nghiệp nặng, năng lượng, nông nghiệp, môi trường, y dược và chế biến thực phẩm."
+    ],
+    [
+      "R&D không chỉ nằm trong phòng thí nghiệm",
+      "Người làm R&D tương lai cần hiểu thị trường, sản xuất, pháp lý, sở hữu trí tuệ, dữ liệu và hiệu quả kinh doanh, thay vì chỉ tập trung vào thử nghiệm kỹ thuật."
+    ],
+    [
+      "AI làm tăng tốc nghiên cứu nhưng cũng tăng yêu cầu năng lực kiểm chứng",
+      "Các công cụ AI có thể rút ngắn thời gian tìm tài liệu, phân tích dữ liệu và đề xuất phương án, nhưng người làm R&D cần giỏi đánh giá nguồn, thiết kế thí nghiệm và kiểm tra kết quả."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Công nghệ sinh học",
+      "url": "/nghe-nghiep/cong-nghe-sinh-hoc",
+      "desc": "Phù hợp người muốn đi sâu vào ứng dụng vi sinh, tế bào, enzyme, sinh học phân tử, nông nghiệp sinh học, dược sinh học hoặc vật liệu sinh học."
+    },
+    {
+      "title": "Công nghệ thực phẩm",
+      "url": "/nghe-nghiep/cong-nghe-thuc-pham",
+      "desc": "Phù hợp người muốn phát triển sản phẩm thực phẩm, đồ uống, dinh dưỡng, phụ gia, bao bì, quy trình chế biến và kiểm soát chất lượng thực phẩm."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Trung tâm lớn về thực phẩm, mỹ phẩm, dược phẩm, hàng tiêu dùng, công nghệ sinh học ứng dụng, phòng thí nghiệm, trường đại học, startup và doanh nghiệp FDI."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung viện nghiên cứu, trường đại học, cơ quan quản lý, doanh nghiệp dược, thực phẩm, nông nghiệp công nghệ cao và trung tâm đổi mới sáng tạo."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về khu công nghiệp, sản xuất thực phẩm, hóa phẩm, dược, bao bì, nguyên liệu và chuỗi cung ứng cho doanh nghiệp sản xuất."
+    ],
+    [
+      "Tây Ninh mới",
+      "Cao",
+      "Có lợi thế công nghiệp chế biến, nông nghiệp, thực phẩm, khu công nghiệp và kết nối vùng sản xuất – tiêu thụ với TP.HCM mới."
+    ],
+    [
+      "Cần Thơ mới",
+      "Cao",
+      "Trung tâm vùng Đồng bằng sông Cửu Long, phù hợp R&D trong nông nghiệp, thủy sản, thực phẩm, vi sinh, bảo quản sau thu hoạch và chế biến sâu."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Trung bình – cao",
+      "Phù hợp với R&D trong sản xuất công nghiệp, vật liệu, điện tử, hóa chất ứng dụng, công nghiệp sinh học và các doanh nghiệp FDI."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ tiến độ ra mắt sản phẩm, kết quả thử nghiệm không ổn định, yêu cầu giảm chi phí và thay đổi từ thị trường.",
+        "Thử nghiệm có thể thất bại nhiều lần trước khi có kết quả dùng được, đòi hỏi sự kiên nhẫn và khả năng phân tích nguyên nhân.",
+        "Khi sản phẩm chuẩn bị thương mại hóa, R&D thường chịu áp lực phối hợp nhanh với sản xuất, chất lượng, marketing và pháp lý."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "So với nhiều nghề sản xuất trực tiếp, R&D thường có lịch làm việc ổn định hơn, nhưng vẫn có giai đoạn cao điểm khi chạy mẫu, sản xuất thử hoặc xử lý lỗi sản phẩm.",
+        "Một số ngành như thực phẩm, dược, mỹ phẩm, sinh học hoặc nông nghiệp có thể phải theo dõi mẫu theo thời gian, làm thêm khi có thử nghiệm gấp.",
+        "Khi lên quản lý, thời gian linh hoạt hơn nhưng trách nhiệm về tiến độ, ngân sách và kết quả thương mại tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc trong phòng thí nghiệm cần chú ý hóa chất, vi sinh, thiết bị, nhiệt độ, ánh sáng và quy định an toàn.",
+        "Ngồi phân tích dữ liệu, đọc tài liệu và viết báo cáo lâu có thể gây mỏi mắt, đau lưng và căng thẳng tinh thần.",
+        "Cần tuân thủ bảo hộ, quy trình an toàn, quản lý mẫu và nghỉ ngơi hợp lý trong giai đoạn thử nghiệm kéo dài."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "R&D không phải lúc nào cũng sáng tạo tự do; phần lớn thời gian là thử nghiệm, ghi chép, kiểm tra lỗi và tối ưu từng chi tiết nhỏ.",
+        "Một ý tưởng hay chưa đủ, sản phẩm còn phải đạt chất lượng, an toàn, chi phí, khả năng sản xuất và nhu cầu thị trường.",
+        "Người chỉ giỏi chuyên môn nhưng không biết trình bày dữ liệu, phối hợp liên phòng ban và hiểu kinh doanh sẽ khó lên quản lý cao."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung làm thí nghiệm mà không hiểu nhu cầu thị trường và khả năng sản xuất.",
+    "Ghi chép dữ liệu thiếu chuẩn, khiến kết quả khó truy vết hoặc không thể lặp lại.",
+    "Không kiểm soát biến số trong thí nghiệm nên khó xác định nguyên nhân thành công hoặc thất bại.",
+    "Không cập nhật tiêu chuẩn, quy định an toàn, công bố sản phẩm và yêu cầu pháp lý.",
+    "Không học phân tích dữ liệu, thống kê, AI hỗ trợ nghiên cứu và quản lý dự án.",
+    "Ngại phối hợp với sản xuất, chất lượng, marketing và kinh doanh nên sản phẩm khó đi vào thực tế."
+  ],
+  "faq": [
+    [
+      "R&D là nghề gì?",
+      "R&D là nghiên cứu và phát triển sản phẩm. Người làm R&D tìm ý tưởng, thử nghiệm công thức hoặc quy trình, phân tích dữ liệu, cải tiến sản phẩm và phối hợp để đưa sản phẩm vào sản xuất hoặc thị trường."
+    ],
+    [
+      "R&D có bắt buộc phải giỏi tiếng Anh không?",
+      "Không phải vị trí nào cũng bắt buộc giao tiếp tiếng Anh tốt, nhưng đọc hiểu tiếng Anh chuyên ngành là lợi thế rất lớn vì tài liệu khoa học, tiêu chuẩn, bằng sáng chế và hồ sơ kỹ thuật thường dùng tiếng Anh."
+    ],
+    [
+      "Người mới muốn vào R&D nên học gì?",
+      "Nên học phương pháp nghiên cứu, thiết kế thí nghiệm, thao tác phòng thí nghiệm, Excel, phân tích dữ liệu, đọc tài liệu khoa học, tiêu chuẩn chất lượng và quy trình sản xuất."
+    ],
+    [
+      "R&D khác kiểm soát chất lượng như thế nào?",
+      "R&D tập trung phát triển sản phẩm mới hoặc cải tiến sản phẩm. Kiểm soát chất lượng tập trung kiểm tra sản phẩm, nguyên liệu và quy trình để đảm bảo đạt tiêu chuẩn đã đặt ra."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm R&D?",
+      "Thông thường cần khoảng 4–7 năm, tùy ngành, quy mô doanh nghiệp, năng lực chuyên môn, khả năng quản lý dự án và kỹ năng phối hợp liên phòng ban."
+    ],
+    [
+      "AI có thay thế nghề R&D không?",
+      "AI sẽ hỗ trợ mạnh việc tìm tài liệu, phân tích dữ liệu, gợi ý ý tưởng và viết báo cáo nháp. Tuy nhiên, thiết kế thí nghiệm, kiểm chứng thực tế, đánh giá rủi ro, an toàn, pháp lý và thương mại hóa vẫn cần con người."
+    ],
+    [
+      "R&D có phù hợp với người trái ngành không?",
+      "Có thể, nếu người đó có nền tảng gần như hóa học, sinh học, công nghệ thực phẩm, dược, kỹ thuật hoặc dữ liệu. Với lĩnh vực chuyên sâu như công nghệ sinh học hoặc dược, nền tảng chuyên môn phù hợp vẫn rất quan trọng."
+    ],
+    [
+      "R&D có thu nhập cao không?",
+      "Thu nhập khởi điểm thường không quá cao so với một số nghề thương mại, nhưng tăng tốt khi người làm có năng lực phát triển sản phẩm, quản lý dự án, hiểu sản xuất, dữ liệu, pháp lý và có kinh nghiệm ở doanh nghiệp FDI."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về công nghệ sinh học, kỹ thuật hóa học, công nghệ thực phẩm, kỹ thuật sinh học và nghiên cứu ứng dụng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Tự nhiên – Đại học Quốc gia Hà Nội",
+      "strength": "Có nền tảng mạnh về sinh học, công nghệ sinh học, hóa học, khoa học vật liệu và nghiên cứu cơ bản.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Tự nhiên – Đại học Quốc gia TP.HCM",
+      "strength": "Phù hợp người muốn theo sinh học, công nghệ sinh học, hóa học, khoa học dữ liệu ứng dụng và nghiên cứu phòng thí nghiệm.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa – Đại học Quốc gia TP.HCM",
+      "strength": "Mạnh về kỹ thuật hóa học, công nghệ thực phẩm, công nghệ sinh học, quy trình sản xuất và nghiên cứu ứng dụng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công Thương TP.HCM",
+      "strength": "Có thế mạnh về công nghệ thực phẩm, đảm bảo chất lượng, chế biến, phát triển sản phẩm và sản xuất công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Nông nghiệp Việt Nam",
+      "strength": "Phù hợp với R&D trong nông nghiệp công nghệ cao, công nghệ sinh học nông nghiệp, vi sinh, giống cây trồng và chế biến nông sản.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Cần Thơ",
+      "strength": "Mạnh về nông nghiệp, thủy sản, công nghệ thực phẩm, sinh học ứng dụng và phát triển sản phẩm vùng Đồng bằng sông Cửu Long.",
+      "url": ""
+    }
+  ],
+  "conclusion": "R&D là nghề có giá trị dài hạn trong nền kinh tế dựa trên khoa học, công nghệ và đổi mới sản phẩm. Nghề này phù hợp với người có tư duy nghiên cứu, kiên nhẫn, cẩn thận với dữ liệu và muốn tạo ra sản phẩm thực tế. Để đi xa, người làm R&D cần không chỉ giỏi thí nghiệm mà còn phải hiểu sản xuất, chất lượng, pháp lý, thị trường, dữ liệu, AI, sở hữu trí tuệ và khả năng thương mại hóa. Trong bối cảnh Việt Nam thúc đẩy công nghiệp sinh học, công nghệ thực phẩm, dược phẩm, nông nghiệp công nghệ cao và sản xuất xanh, R&D là một hướng nghề có tiềm năng phát triển bền vững."
+}

@@ -1,0 +1,678 @@
+{
+  "context": {
+    "field": "Làm đẹp – Thời trang – Thẩm mỹ",
+    "fieldUrl": "/linh-vuc/lam-dep-thoi-trang-tham-my",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Trang điểm",
+  "lead": "Nghề trang điểm phù hợp với người yêu cái đẹp, có mắt thẩm mỹ, khéo tay, giao tiếp tốt và chịu được lịch làm việc linh hoạt. Đây là nghề có nhu cầu ổn định trong cưới hỏi, sự kiện, chụp ảnh, truyền thông, thời trang và dịch vụ làm đẹp cá nhân. Để đi xa, người làm trang điểm cần vượt khỏi kỹ thuật đánh nền, kẻ mắt hay phối màu đơn thuần, phát triển năng lực tư vấn hình ảnh, chăm sóc khách hàng, xây dựng thương hiệu cá nhân, quản lý đội nhóm và hiểu xu hướng làm đẹp theo từng nhóm khách hàng.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực cạnh tranh"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Yêu cái đẹp",
+        "ci-good"
+      ],
+      [
+        "Khéo tay",
+        "ci-good"
+      ],
+      [
+        "Giao tiếp tốt",
+        "ci-good"
+      ],
+      [
+        "Lịch làm việc thất thường",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người thiếu kiên nhẫn",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Thẩm mỹ thị giác",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Tính kỷ luật",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Có mắt thẩm mỹ tốt, biết điều chỉnh phong cách trang điểm theo khuôn mặt, trang phục, ánh sáng và bối cảnh.",
+      "Khéo tay, kiên nhẫn và chú ý chi tiết nhỏ như nền da, dáng chân mày, đường viền mắt, màu môi và độ bền lớp trang điểm.",
+      "Biết lắng nghe khách hàng, tư vấn phù hợp thay vì áp đặt một phong cách cố định.",
+      "Có ý thức vệ sinh dụng cụ, bảo vệ da khách hàng và giữ hình ảnh chuyên nghiệp trong mọi buổi làm việc.",
+      "Biết xây dựng hồ sơ tác phẩm, hình ảnh cá nhân và tệp khách hàng quay lại."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Trang điểm"
+    ],
+    [
+      "Tên quốc tế",
+      "Makeup Artist"
+    ],
+    [
+      "Lĩnh vực",
+      "Làm đẹp – thời trang – thẩm mỹ"
+    ],
+    [
+      "Nhóm tính chất",
+      "Dịch vụ cá nhân, thẩm mỹ, sáng tạo, chăm sóc khách hàng"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–40"
+    ],
+    [
+      "Môi trường",
+      "Studio, nhà khách hàng, tiệc cưới, sự kiện, phim trường, hậu trường thời trang"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật xu hướng",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Nhiếp ảnh gia, stylist, studio váy cưới, nhà tổ chức sự kiện, người mẫu, thợ tóc, spa, thương hiệu mỹ phẩm, nhà sáng tạo nội dung"
+    ]
+  ],
+  "path": [
+    {
+      "key": "chuyen-vien-trang-diem",
+      "title": "Chuyên viên trang điểm",
+      "income": "8–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, thường nhận trang điểm cá nhân, tiệc nhẹ, chụp ảnh cơ bản, phụ việc cho ê-kíp cưới hoặc làm tại studio, salon, spa có dịch vụ trang điểm.",
+      "insight": "Đây là giai đoạn xây nền kỹ thuật và thói quen nghề. Người mới nên ưu tiên làm sạch thao tác nền da, phối màu hài hòa, vệ sinh dụng cụ, chụp ảnh lưu hồ sơ tác phẩm và học cách giao tiếp với nhiều kiểu khách hàng.",
+      "tasks": [
+        "Tư vấn phong cách trang điểm cơ bản cho khách hàng",
+        "Chuẩn bị da, đánh nền, tạo khối, kẻ mắt, đánh má và son môi",
+        "Vệ sinh cọ, bông mút, bảng màu và dụng cụ sau mỗi buổi làm",
+        "Hỗ trợ chuyên viên chính trong buổi cưới, chụp ảnh hoặc sự kiện"
+      ],
+      "skills": [
+        "Trang điểm nền cơ bản",
+        "Phối màu",
+        "Vệ sinh dụng cụ",
+        "Giao tiếp với khách hàng"
+      ],
+      "next": [
+        "Làm chắc kỹ thuật nền da cho nhiều loại da khác nhau",
+        "Thực hành nhiều dáng mắt, dáng chân mày và khuôn mặt",
+        "Biết chụp ảnh trước – sau để xây dựng hồ sơ tác phẩm",
+        "Học quy trình tư vấn, báo giá và chăm sóc khách hàng sau dịch vụ"
+      ],
+      "fdi": {
+        "salary": "10–22 triệu/tháng",
+        "english": "Tiếng Anh giao tiếp cơ bản là lợi thế khi làm tại khách sạn, khu nghỉ dưỡng, studio phục vụ khách quốc tế hoặc thương hiệu mỹ phẩm nước ngoài.",
+        "skills": "Kỹ thuật nền da sạch, tác phong đúng giờ, vệ sinh dụng cụ, hiểu phong cách trang điểm tự nhiên và trang điểm theo ánh sáng chụp ảnh.",
+        "discipline": "Yêu cầu cao về đúng giờ, hình ảnh cá nhân, vệ sinh, quy trình phục vụ và khả năng làm việc theo tiêu chuẩn dịch vụ."
+      }
+    },
+    {
+      "key": "chuyen-vien-trang-diem-cap-cao",
+      "title": "Chuyên viên trang điểm cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Chuyên viên có tay nghề vững, xử lý được nhiều phong cách trang điểm, nhiều loại da, nhiều bối cảnh ánh sáng và thường nhận khách cưới, sự kiện, chụp ảnh thương mại hoặc khách hàng cá nhân cao cấp.",
+      "insight": "Đây là bước chuyển từ làm theo mẫu sang tư vấn có gu. Người làm tốt không chỉ trang điểm đẹp mà còn biết đọc khuôn mặt, hiểu trang phục, tóc, ánh sáng, máy ảnh và mong muốn thật của khách hàng.",
+      "tasks": [
+        "Thiết kế phong cách trang điểm phù hợp với từng khách hàng",
+        "Trang điểm cô dâu, sự kiện, chụp ảnh hoặc ghi hình",
+        "Xử lý các vấn đề như da dầu, da khô, da mụn, lệch tông da hoặc mắt khó kẻ",
+        "Tư vấn sản phẩm, lịch thử trang điểm và cách giữ lớp trang điểm"
+      ],
+      "skills": [
+        "Trang điểm cô dâu",
+        "Xử lý nền da nâng cao",
+        "Tư vấn phong cách",
+        "Chăm sóc khách hàng"
+      ],
+      "next": [
+        "Xây dựng phong cách cá nhân rõ ràng",
+        "Tăng chất lượng hình ảnh, video và hồ sơ tác phẩm",
+        "Biết báo giá theo gói dịch vụ, thời gian, địa điểm và yêu cầu khách",
+        "Bắt đầu hướng dẫn trợ lý hoặc chuyên viên mới"
+      ],
+      "fdi": {
+        "salary": "25–50 triệu/tháng",
+        "english": "Cần giao tiếp cơ bản đến khá nếu phục vụ khách nước ngoài, khách sạn, khu nghỉ dưỡng, thương hiệu mỹ phẩm hoặc sự kiện quốc tế.",
+        "skills": "Tư vấn hình ảnh, xử lý nhiều tông da, làm việc với nhiếp ảnh, ánh sáng, tóc và trang phục.",
+        "discipline": "Áp lực cao hơn về trải nghiệm khách hàng, hình ảnh cá nhân, phản hồi dịch vụ và tính ổn định của chất lượng."
+      }
+    },
+    {
+      "key": "truong-nhom-trang-diem",
+      "title": "Trưởng nhóm trang điểm",
+      "income": "30–60 triệu/tháng",
+      "desc": "Quản lý một nhóm chuyên viên hoặc trợ lý trang điểm, điều phối lịch làm việc, phân công nhân sự, kiểm soát chất lượng dịch vụ và xử lý khách hàng trong các buổi cưới, sự kiện hoặc dự án chụp hình.",
+      "insight": "Trưởng nhóm cần chuyển từ tay nghề cá nhân sang năng lực tổ chức. Người làm tốt phải giữ chất lượng đồng đều giữa các thành viên, xử lý sự cố nhanh và bảo vệ uy tín của cả ê-kíp.",
+      "tasks": [
+        "Phân công chuyên viên theo lịch cưới, sự kiện hoặc chụp ảnh",
+        "Kiểm tra chất lượng trang điểm của đội nhóm",
+        "Đào tạo trợ lý và chuyên viên mới",
+        "Xử lý phản hồi, thay đổi yêu cầu và tình huống phát sinh với khách hàng"
+      ],
+      "skills": [
+        "Quản lý đội nhóm",
+        "Đào tạo nghề",
+        "Điều phối lịch làm việc",
+        "Kiểm soát chất lượng dịch vụ"
+      ],
+      "next": [
+        "Xây dựng quy trình làm việc cho nhóm trang điểm",
+        "Biết quản lý lịch, chi phí, vật tư và phân chia doanh thu",
+        "Phát triển kỹ năng xử lý khủng hoảng dịch vụ",
+        "Mở rộng quan hệ với studio, nhà tổ chức sự kiện, thợ tóc, stylist và thương hiệu mỹ phẩm"
+      ],
+      "fdi": {
+        "salary": "45–80 triệu/tháng",
+        "english": "Tiếng Anh khá là lợi thế khi quản lý đội phục vụ khách quốc tế, sự kiện khách sạn, khu nghỉ dưỡng hoặc nhãn hàng nước ngoài.",
+        "skills": "Quản lý chất lượng dịch vụ, đào tạo đội nhóm, lập quy trình, phối hợp hậu trường và chăm sóc khách hàng cao cấp.",
+        "discipline": "Yêu cầu cao về tiêu chuẩn dịch vụ, lịch trình, vệ sinh, hình ảnh thương hiệu và xử lý phản hồi."
+      }
+    },
+    {
+      "key": "giam-doc-trang-diem",
+      "title": "Giám đốc trang điểm",
+      "income": "50–120 triệu/tháng",
+      "desc": "Vai trò quản lý chuyên môn cao, chịu trách nhiệm định hướng phong cách trang điểm, tiêu chuẩn kỹ thuật, đào tạo đội ngũ, quản lý dịch vụ và phát triển thương hiệu trang điểm.",
+      "insight": "Ở cấp này, kỹ thuật đẹp chỉ là nền tảng. Điều quan trọng hơn là xây dựng hệ thống dịch vụ, phong cách nhận diện, chất lượng đội ngũ, tệp khách hàng và uy tín nghề nghiệp.",
+      "tasks": [
+        "Định hướng phong cách trang điểm cho thương hiệu hoặc ê-kíp",
+        "Xây dựng giáo trình, quy trình và tiêu chuẩn dịch vụ",
+        "Quản lý đội chuyên viên, trợ lý, cộng tác viên và đối tác",
+        "Làm việc với khách hàng lớn, studio, nhãn hàng, sự kiện và truyền thông"
+      ],
+      "skills": [
+        "Định hướng phong cách",
+        "Quản trị dịch vụ làm đẹp",
+        "Xây dựng thương hiệu cá nhân",
+        "Đào tạo và phát triển đội ngũ"
+      ],
+      "next": [
+        "Mở rộng từ trang điểm sang tư vấn hình ảnh tổng thể",
+        "Phát triển học viện, studio hoặc thương hiệu dịch vụ riêng",
+        "Hợp tác với thương hiệu mỹ phẩm, thời trang, sự kiện và truyền thông",
+        "Nâng cấp năng lực kinh doanh, truyền thông số và quản trị tài chính"
+      ],
+      "fdi": {
+        "salary": "80–180 triệu/tháng tùy thương hiệu, tệp khách và quy mô đội nhóm",
+        "english": "Cần tiếng Anh làm việc tốt nếu hợp tác với thương hiệu quốc tế, khách hàng nước ngoài hoặc sự kiện đa quốc gia.",
+        "skills": "Định hướng hình ảnh, quản lý thương hiệu dịch vụ, đào tạo chuyên môn, phối hợp sáng tạo và phát triển kinh doanh.",
+        "discipline": "Áp lực cao về hình ảnh thương hiệu, chất lượng nhân sự, doanh thu, uy tín cá nhân và trải nghiệm khách hàng."
+      }
+    },
+    {
+      "key": "giam-doc-hinh-anh-lam-dep",
+      "title": "Giám đốc hình ảnh làm đẹp",
+      "income": "80–250+ triệu/tháng",
+      "desc": "Cấp phát triển cao hơn của nghề trang điểm, tập trung vào hình ảnh làm đẹp tổng thể cho cá nhân, thương hiệu, nghệ sĩ, sự kiện, chiến dịch truyền thông hoặc doanh nghiệp trong ngành làm đẹp.",
+      "insight": "Ở cấp giám đốc hình ảnh làm đẹp, trang điểm chỉ là một phần của năng lực. Người làm cần hiểu phong cách cá nhân, tóc, da, thời trang, ánh sáng, truyền thông, thương hiệu và tâm lý khách hàng.",
+      "tasks": [
+        "Xây dựng định hướng hình ảnh làm đẹp cho cá nhân hoặc thương hiệu",
+        "Phối hợp trang điểm, tóc, trang phục, ánh sáng, hình ảnh và nội dung truyền thông",
+        "Tư vấn hình ảnh cho nghệ sĩ, doanh nhân, cô dâu cao cấp, thương hiệu hoặc chiến dịch",
+        "Quản lý đội sáng tạo gồm trang điểm, làm tóc, stylist, nhiếp ảnh, quay dựng và truyền thông"
+      ],
+      "skills": [
+        "Tư vấn hình ảnh",
+        "Chiến lược thương hiệu cá nhân",
+        "Lãnh đạo đội sáng tạo",
+        "Kinh doanh dịch vụ làm đẹp"
+      ],
+      "next": [
+        "Trở thành nhà tư vấn hình ảnh độc lập",
+        "Phát triển học viện hoặc thương hiệu làm đẹp",
+        "Hợp tác chiến lược với thương hiệu mỹ phẩm, thời trang và truyền thông",
+        "Mở rộng sang quản lý nghệ sĩ, sản xuất hình ảnh hoặc phát triển sản phẩm làm đẹp"
+      ],
+      "fdi": {
+        "salary": "150–400+ triệu/tháng tùy tệp khách, thương hiệu và dự án",
+        "english": "Cần tiếng Anh chuyên nghiệp nếu làm với nhãn hàng quốc tế, khách hàng cao cấp, sự kiện khu vực hoặc đội sáng tạo nước ngoài.",
+        "skills": "Tư vấn hình ảnh, định vị thương hiệu, quản trị sáng tạo, truyền thông số, xây dựng cộng đồng và phát triển kinh doanh.",
+        "discipline": "Yêu cầu rất cao về gu thẩm mỹ, uy tín cá nhân, bảo mật thông tin khách hàng, quản lý đội nhóm và hiệu quả thương mại."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-trang-diem-ca-nhan",
+      "title": "Chuyên viên trang điểm cá nhân",
+      "short": "Trang điểm cho khách đi tiệc, chụp ảnh, phỏng vấn, ghi hình hoặc các dịp cá nhân.",
+      "subtitle": "Phù hợp người mới xây tệp khách hàng và muốn làm dịch vụ linh hoạt.",
+      "role": "Tư vấn và thực hiện trang điểm theo nhu cầu cá nhân, giúp khách hàng có diện mạo phù hợp với dịp sử dụng, khuôn mặt, trang phục và phong cách riêng.",
+      "responsibilities": [
+        "Đảm bảo khách hàng có lớp trang điểm phù hợp, sạch, bền và tự nhiên theo yêu cầu.",
+        "Tư vấn phong cách trang điểm dựa trên khuôn mặt, màu da, độ tuổi, trang phục và bối cảnh.",
+        "Giữ vệ sinh dụng cụ, mỹ phẩm và trải nghiệm dịch vụ chuyên nghiệp."
+      ],
+      "tasks": [
+        "Trao đổi nhu cầu, thời gian, địa điểm và phong cách mong muốn.",
+        "Chuẩn bị da, đánh nền, che khuyết điểm, tạo khối, đánh mắt, má và môi.",
+        "Điều chỉnh phong cách theo ánh sáng, trang phục và mục đích sử dụng.",
+        "Hướng dẫn khách giữ lớp trang điểm và xử lý nhẹ khi cần."
+      ],
+      "skills": [
+        "Tư vấn khách hàng",
+        "Trang điểm nền tự nhiên",
+        "Phối màu phù hợp",
+        "Quản lý lịch hẹn"
+      ],
+      "degree": [
+        "Không bắt buộc bằng đại học, nhưng cần học nghề bài bản tại trung tâm, học viện, studio hoặc từ chuyên gia có kinh nghiệm.",
+        "Nên có chứng chỉ đào tạo nghề, hồ sơ tác phẩm và hình ảnh trước – sau rõ ràng."
+      ],
+      "day": [
+        "Sáng xác nhận lịch hẹn, địa điểm, phong cách và chuẩn bị bộ dụng cụ.",
+        "Trong buổi làm tư vấn nhanh, vệ sinh da, trang điểm và điều chỉnh theo phản hồi của khách.",
+        "Sau buổi làm vệ sinh dụng cụ, lưu hình ảnh tác phẩm và chăm sóc khách để tạo lịch quay lại."
+      ],
+      "next": "Muốn tăng thu nhập cần nâng cấp kỹ thuật nền da, trang điểm dự tiệc, chụp ảnh, xây dựng tệp khách quen và biết truyền thông cá nhân."
+    },
+    {
+      "key": "chuyen-vien-trang-diem-co-dau",
+      "title": "Chuyên viên trang điểm cô dâu",
+      "short": "Trang điểm cô dâu trong ngày cưới, chụp ảnh cưới, lễ ăn hỏi, lễ gia tiên và tiệc cưới.",
+      "subtitle": "Mảng có nhu cầu lớn, thu nhập tốt nhưng áp lực cao về thời gian và kỳ vọng khách hàng.",
+      "role": "Thiết kế và thực hiện phong cách trang điểm cô dâu phù hợp với khuôn mặt, váy cưới, kiểu tóc, không gian tiệc, ánh sáng chụp ảnh và mong muốn cá nhân.",
+      "responsibilities": [
+        "Đảm bảo cô dâu có diện mạo đẹp, bền lớp trang điểm và phù hợp xuyên suốt buổi lễ.",
+        "Tư vấn thử trang điểm, màu sắc, kiểu tóc phối hợp và lịch trình trong ngày cưới.",
+        "Phối hợp với thợ tóc, studio, nhiếp ảnh, váy cưới và gia đình khách hàng."
+      ],
+      "tasks": [
+        "Tư vấn phong cách và thử trang điểm trước ngày cưới khi cần.",
+        "Chuẩn bị lớp nền bền, kiểm soát dầu, nước mắt, mồ hôi và ánh sáng sân khấu.",
+        "Trang điểm chính ngày cưới, thay đổi phong cách nếu có nhiều trang phục.",
+        "Theo sát cô dâu trong một phần hoặc toàn bộ sự kiện nếu khách đặt gói đi kèm."
+      ],
+      "skills": [
+        "Trang điểm cô dâu",
+        "Xử lý nền bền",
+        "Phối hợp kiểu tóc và váy cưới",
+        "Làm việc dưới áp lực thời gian"
+      ],
+      "degree": [
+        "Không bắt buộc bằng đại học, nhưng cần đào tạo chuyên sâu về trang điểm cô dâu, nền da, kiểu tóc cơ bản và quy trình ngày cưới.",
+        "Kinh nghiệm thực chiến và hồ sơ ảnh cô dâu thật quan trọng hơn chứng chỉ đơn lẻ."
+      ],
+      "day": [
+        "Trước ngày cưới trao đổi lịch trình, địa điểm, trang phục, phong cách và các lần thay đổi diện mạo.",
+        "Ngày cưới thường bắt đầu rất sớm để chuẩn bị da, trang điểm, phối hợp tóc và kiểm tra ánh sáng.",
+        "Sau buổi lễ có thể dặm lại, đổi phong cách, lưu hình ảnh và xin phản hồi khách hàng."
+      ],
+      "next": "Có thể phát triển thành chuyên viên trang điểm cô dâu cao cấp, trưởng nhóm trang điểm cưới hoặc mở studio/học viện riêng."
+    },
+    {
+      "key": "chuyen-vien-trang-diem-su-kien",
+      "title": "Chuyên viên trang điểm sự kiện",
+      "short": "Trang điểm cho khách dự sự kiện, người dẫn chương trình, nghệ sĩ, người mẫu, doanh nhân hoặc đội hình biểu diễn.",
+      "subtitle": "Phù hợp người thích môi trường nhanh, đa dạng, làm việc theo ê-kíp và hậu trường.",
+      "role": "Thực hiện trang điểm phù hợp với sân khấu, máy quay, ánh sáng, trang phục, chủ đề sự kiện và lịch trình biểu diễn hoặc ghi hình.",
+      "responsibilities": [
+        "Đảm bảo diện mạo nhân vật phù hợp với chủ đề, ánh sáng và hình ảnh sự kiện.",
+        "Phối hợp với thợ tóc, stylist, nhiếp ảnh, quay phim, đạo diễn hình ảnh hoặc ban tổ chức.",
+        "Xử lý nhanh các thay đổi, dặm lại lớp trang điểm và giữ chất lượng khi lịch trình gấp."
+      ],
+      "tasks": [
+        "Nhận yêu cầu từ khách hàng, ban tổ chức hoặc đội hình sáng tạo.",
+        "Chuẩn bị bộ dụng cụ phù hợp với ánh sáng sân khấu, máy quay và thời lượng sự kiện.",
+        "Trang điểm cho từng cá nhân hoặc nhiều người trong thời gian ngắn.",
+        "Dặm lại, chỉnh sửa và xử lý sự cố trong hậu trường."
+      ],
+      "skills": [
+        "Trang điểm sân khấu",
+        "Làm việc hậu trường",
+        "Tốc độ và độ chính xác",
+        "Phối hợp ê-kíp"
+      ],
+      "degree": [
+        "Không bắt buộc bằng đại học, nhưng cần học kỹ thuật trang điểm sân khấu, ghi hình, ánh sáng và làm việc theo ê-kíp.",
+        "Kinh nghiệm ở sự kiện thật, phim trường, sân khấu hoặc chụp ảnh thương mại là lợi thế lớn."
+      ],
+      "day": [
+        "Trước sự kiện nhận danh sách nhân sự, phong cách, trang phục, lịch tổng duyệt và thời gian chuẩn bị.",
+        "Trong hậu trường làm nhanh theo thứ tự ưu tiên, phối hợp tóc – trang phục – ánh sáng và dặm lại khi cần.",
+        "Sau sự kiện vệ sinh dụng cụ, lưu hồ sơ tác phẩm và duy trì quan hệ với ê-kíp tổ chức."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm trang điểm sự kiện, giám đốc trang điểm hoặc giám đốc hình ảnh làm đẹp."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Trang điểm nền da",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Phối màu và thẩm mỹ khuôn mặt",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Tư vấn khách hàng",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Trang điểm cô dâu và sự kiện",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Xây dựng thương hiệu cá nhân",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Dụng cụ và sản phẩm",
+      "items": [
+        {
+          "text": "Cọ trang điểm",
+          "url": ""
+        },
+        {
+          "text": "Bông mút trang điểm",
+          "url": ""
+        },
+        {
+          "text": "Kem nền và kem che khuyết điểm",
+          "url": ""
+        },
+        {
+          "text": "Bảng màu mắt, má và tạo khối",
+          "url": ""
+        },
+        {
+          "text": "Son môi và chì kẻ môi",
+          "url": ""
+        },
+        {
+          "text": "Xịt khóa lớp trang điểm",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Nền tảng hỗ trợ nghề",
+      "items": [
+        {
+          "text": "Instagram",
+          "url": ""
+        },
+        {
+          "text": "TikTok",
+          "url": ""
+        },
+        {
+          "text": "Facebook",
+          "url": ""
+        },
+        {
+          "text": "Canva",
+          "url": ""
+        },
+        {
+          "text": "CapCut",
+          "url": ""
+        },
+        {
+          "text": "Google Calendar",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Kỹ thuật làm tóc cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Chăm sóc da nền tảng",
+          "url": ""
+        },
+        {
+          "text": "Chụp ảnh và quay video ngắn",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh giao tiếp dịch vụ",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Gợi ý phong cách trang điểm",
+      "Trung bình",
+      "AI có thể gợi ý phong cách dựa trên khuôn mặt, màu da, trang phục hoặc ảnh tham khảo, nhưng vẫn cần chuyên viên đánh giá thực tế và điều chỉnh theo khách hàng."
+    ],
+    [
+      "Chỉnh ảnh, tạo nội dung quảng bá",
+      "Cao",
+      "AI có thể hỗ trợ chỉnh ảnh, tạo mô tả dịch vụ, gợi ý bài đăng, dựng video ngắn và lên lịch nội dung cho thương hiệu cá nhân."
+    ],
+    [
+      "Tư vấn sản phẩm cơ bản",
+      "Trung bình",
+      "AI có thể gợi ý sản phẩm theo loại da hoặc ngân sách, nhưng không thay thế được trải nghiệm thực tế, kiểm tra phản ứng da và đạo đức nghề nghiệp."
+    ],
+    [
+      "Thao tác trang điểm trực tiếp",
+      "Thấp",
+      "Trang điểm vẫn là công việc thủ công, cần cảm nhận da, lực tay, ánh sáng, tương tác khách hàng và xử lý tình huống tại chỗ."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng AI để tham khảo phong cách, lập bảng ý tưởng và chuẩn bị tư vấn, nhưng không sao chép máy móc.",
+      "Học quay video ngắn, chỉnh ảnh cơ bản và xây dựng nội dung trước – sau để tăng niềm tin khách hàng.",
+      "Nâng cấp từ thợ trang điểm đơn lẻ thành người tư vấn hình ảnh biết kết hợp da, tóc, trang phục, ánh sáng và bối cảnh.",
+      "Xây dựng tệp khách hàng thật, đánh giá thật và hình ảnh thật thay vì phụ thuộc hoàn toàn vào ảnh chỉnh sửa.",
+      "Phát triển kỹ năng bán hàng, chăm sóc khách hàng, đặt lịch, báo giá và quản lý trải nghiệm dịch vụ."
+    ]
+  },
+  "forecast": [
+    [
+      "Dịch vụ cá nhân hóa tăng",
+      "Khách hàng ngày càng muốn phong cách trang điểm phù hợp khuôn mặt, màu da, độ tuổi, sự kiện và hình ảnh cá nhân thay vì một kiểu giống nhau cho tất cả."
+    ],
+    [
+      "Cạnh tranh mạnh trên mạng xã hội",
+      "Chuyên viên trang điểm cần có hình ảnh tác phẩm rõ ràng, video ngắn, phản hồi khách hàng và phong cách nhận diện để nổi bật."
+    ],
+    [
+      "Trang điểm cô dâu và sự kiện vẫn là nguồn thu quan trọng",
+      "Nhu cầu cưới hỏi, chụp ảnh, tiệc, hội nghị, giải trí, thương mại điện tử và truyền thông hình ảnh tiếp tục tạo việc làm cho nghề trang điểm."
+    ],
+    [
+      "Người biết kết hợp trang điểm – tóc – da – phong cách sẽ có lợi thế",
+      "Khách hàng cao cấp thường không chỉ mua một lớp trang điểm mà mua trải nghiệm hình ảnh hoàn chỉnh."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Spa (chăm sóc da)",
+      "url": "/nghe-nghiep/spa-cham-soc-da",
+      "desc": "Phù hợp người muốn mở rộng từ trang điểm sang chăm sóc da, tư vấn da và dịch vụ làm đẹp bền vững hơn."
+    },
+    {
+      "title": "Stylist",
+      "url": "/nghe-nghiep/stylist",
+      "desc": "Phù hợp người có gu thẩm mỹ, hiểu hình ảnh cá nhân, trang phục, màu sắc và muốn làm sâu hơn về phong cách tổng thể."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Thị trường lớn nhất về cưới hỏi, sự kiện, giải trí, thời trang, thương mại điện tử, khách sạn, du lịch và dịch vụ làm đẹp cao cấp sau khi đơn vị hành chính mới đi vào hoạt động từ 1/7/2025."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhu cầu mạnh ở cưới hỏi, sự kiện doanh nghiệp, chụp ảnh cá nhân, truyền thông, thời trang và dịch vụ làm đẹp chuyên nghiệp."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Có lợi thế ở du lịch, cưới hỏi, khách sạn, sự kiện, chụp ảnh ngoại cảnh và dịch vụ làm đẹp phục vụ khách trong nước lẫn quốc tế."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Là trung tâm dịch vụ lớn của vùng Tây Nam Bộ, có nhu cầu về trang điểm cô dâu, sự kiện, ảnh cá nhân và dịch vụ làm đẹp tại địa phương."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Nhu cầu tăng ở cưới hỏi, sự kiện, dịch vụ đô thị, studio ảnh, khách sạn và nhóm khách hàng trẻ có khả năng chi tiêu cho làm đẹp."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh vào mùa cưới, cuối tuần, ngày đẹp, dịp lễ, sự kiện lớn và các buổi chụp ảnh có lịch trình gấp.",
+        "Khách hàng thường kỳ vọng cao vì trang điểm gắn với những dịp quan trọng như cưới hỏi, biểu diễn, ghi hình hoặc sự kiện cá nhân.",
+        "Công việc đòi hỏi đúng giờ, thao tác nhanh, giữ bình tĩnh và xử lý phản hồi khéo léo."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Lịch làm việc thường rơi vào sáng sớm, tối muộn, cuối tuần hoặc ngày lễ nên khó theo giờ hành chính cố định.",
+        "Người làm tự do có quyền chủ động nhận lịch nhưng thu nhập có thể biến động theo mùa.",
+        "Khi xây được đội nhóm hoặc thương hiệu riêng, khả năng kiểm soát lịch tốt hơn nhưng trách nhiệm quản lý khách hàng và nhân sự tăng lên."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Đứng lâu, cúi nhiều và di chuyển liên tục có thể gây đau lưng, mỏi cổ, đau vai và mỏi tay.",
+        "Tiếp xúc thường xuyên với mỹ phẩm, bụi phấn, keo mi hoặc sản phẩm tạo kiểu cần chú ý dị ứng và vệ sinh.",
+        "Lịch làm sáng sớm hoặc kết thúc muộn dễ ảnh hưởng giấc ngủ, ăn uống và sức bền."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Tay nghề giỏi chưa đủ; người làm trang điểm cần biết chụp ảnh, truyền thông, chăm sóc khách hàng và bán dịch vụ.",
+        "Khách hàng không chỉ đánh giá lớp trang điểm mà còn đánh giá thái độ, sự đúng giờ, vệ sinh và cảm giác được tôn trọng.",
+        "Thu nhập cao thường đến từ tệp khách quen, gói dịch vụ cao cấp, mùa cưới, sự kiện và thương hiệu cá nhân, không chỉ từ số buổi trang điểm lẻ."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chạy theo xu hướng nhưng không biết điều chỉnh theo khuôn mặt và nhu cầu thật của khách hàng.",
+    "Đánh nền quá dày, lệch tông hoặc không phù hợp với ánh sáng chụp ảnh và thời tiết.",
+    "Không vệ sinh cọ, bông mút, bảng màu và dụng cụ đúng cách.",
+    "Thiếu kỹ năng giao tiếp, báo giá không rõ ràng hoặc không xác nhận lịch hẹn bằng văn bản.",
+    "Không lưu hình ảnh tác phẩm, không xin phản hồi và không xây dựng thương hiệu cá nhân.",
+    "Dùng ảnh chỉnh sửa quá mức khiến khách hàng kỳ vọng sai so với kết quả thực tế.",
+    "Không quản lý chi phí mỹ phẩm, dụng cụ, di chuyển và thời gian nên tưởng thu nhập cao nhưng lợi nhuận thấp."
+  ],
+  "faq": [
+    [
+      "Nghề trang điểm có cần bằng đại học không?",
+      "Không bắt buộc. Nghề này coi trọng tay nghề, gu thẩm mỹ, vệ sinh, kinh nghiệm thực tế, hồ sơ tác phẩm và khả năng chăm sóc khách hàng. Tuy nhiên, học bài bản tại trung tâm, học viện hoặc studio uy tín sẽ giúp rút ngắn thời gian thử sai."
+    ],
+    [
+      "Mất bao lâu để làm được nghề trang điểm?",
+      "Thông thường cần 3–6 tháng để nắm kỹ thuật cơ bản và 1–2 năm thực chiến để tự tin nhận nhiều kiểu khách hàng. Để lên mảng cô dâu, sự kiện hoặc khách cao cấp thường cần luyện tập và tích lũy hồ sơ tác phẩm lâu hơn."
+    ],
+    [
+      "Nghề trang điểm thu nhập có ổn định không?",
+      "Thu nhập có thể biến động theo mùa, lịch cưới, sự kiện và khả năng xây tệp khách hàng. Người mới có thể thu nhập chưa đều, nhưng người có tay nghề, thương hiệu cá nhân và quan hệ đối tác tốt có thể đạt thu nhập cao."
+    ],
+    [
+      "AI có thay thế chuyên viên trang điểm không?",
+      "AI có thể hỗ trợ gợi ý phong cách, chỉnh ảnh, tạo nội dung và tư vấn cơ bản, nhưng khó thay thế thao tác trang điểm trực tiếp, cảm nhận da, giao tiếp khách hàng và xử lý tình huống tại buổi làm."
+    ],
+    [
+      "Người mới nên chọn trang điểm cá nhân, cô dâu hay sự kiện?",
+      "Nên bắt đầu từ trang điểm cá nhân và phụ việc cô dâu/sự kiện để tích lũy kỹ thuật. Khi tay nghề và tốc độ tốt hơn, có thể chọn chuyên sâu cô dâu nếu thích dịch vụ cao cấp, hoặc sự kiện nếu thích môi trường hậu trường nhanh và đa dạng."
+    ],
+    [
+      "Nghề trang điểm có phù hợp làm tự do không?",
+      "Có. Đây là một trong những nghề phù hợp làm tự do nếu có tay nghề, hình ảnh tác phẩm, kênh đặt lịch, quy trình báo giá và khả năng chăm sóc khách hàng. Tuy nhiên, làm tự do cần tự quản lý tài chính, lịch làm, bảo hiểm và nguồn khách."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Các học viện trang điểm chuyên nghiệp tại TP.HCM mới",
+      "strength": "Phù hợp người muốn học nghề nhanh, thực hành nhiều, tiếp cận thị trường cưới hỏi, sự kiện, thời trang và làm đẹp cao cấp.",
+      "url": ""
+    },
+    {
+      "name": "Các học viện trang điểm chuyên nghiệp tại Hà Nội",
+      "strength": "Có nhiều lựa chọn đào tạo trang điểm cá nhân, cô dâu, sự kiện, sân khấu và xây dựng thương hiệu cá nhân.",
+      "url": ""
+    },
+    {
+      "name": "Trường cao đẳng hoặc trung cấp nghề có ngành chăm sóc sắc đẹp",
+      "strength": "Phù hợp người muốn có nền tảng nghề chính quy hơn, học thêm chăm sóc da, dịch vụ thẩm mỹ, vệ sinh và tác phong nghề.",
+      "url": ""
+    },
+    {
+      "name": "Studio cưới, salon và ê-kíp sự kiện nhận đào tạo thực chiến",
+      "strength": "Phù hợp người muốn học qua công việc thật, phụ việc, quan sát khách thật và hiểu quy trình dịch vụ.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Trang điểm là nghề có tính sáng tạo, tính dịch vụ và cơ hội thu nhập tốt nếu người làm có tay nghề, gu thẩm mỹ, kỹ năng giao tiếp và khả năng xây dựng thương hiệu cá nhân. Đây không phải nghề chỉ cần biết đánh phấn hay kẻ mắt; để đi xa, chuyên viên trang điểm cần hiểu da, khuôn mặt, màu sắc, tóc, trang phục, ánh sáng, khách hàng, truyền thông và kinh doanh dịch vụ. Người biết kết hợp trang điểm với chăm sóc da, làm tóc, tư vấn hình ảnh và nội dung số sẽ có lợi thế rõ rệt trong thị trường làm đẹp hiện đại."
+}

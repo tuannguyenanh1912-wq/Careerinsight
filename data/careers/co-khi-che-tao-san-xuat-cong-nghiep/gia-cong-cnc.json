@@ -1,0 +1,672 @@
+{
+  "context": {
+    "field": "Cơ khí – Chế tạo – Sản xuất công nghiệp",
+    "fieldUrl": "/linh-vuc/co-khi-che-tao-san-xuat-cong-nghiep",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Gia công CNC",
+  "lead": "Gia công CNC là nghề phù hợp với người cẩn thận, có tư duy kỹ thuật, thích làm việc với máy móc chính xác và muốn tham gia trực tiếp vào quá trình tạo ra chi tiết cơ khí, khuôn mẫu, linh kiện công nghiệp hoặc sản phẩm chế tạo. Đây là nghề nằm ở trung tâm của sản xuất hiện đại, kết hợp giữa đọc bản vẽ, hiểu vật liệu, chọn dao cụ, lập trình gia công, vận hành máy và kiểm soát chất lượng sản phẩm. Để đi xa, người làm CNC cần vượt khỏi thao tác vận hành máy đơn thuần, phát triển năng lực lập trình, tối ưu quy trình cắt gọt, quản lý chất lượng, quản lý xưởng và phối hợp với thiết kế, chế tạo, bảo trì và sản xuất.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Cẩn thận và chính xác",
+        "ci-good"
+      ],
+      [
+        "Thích máy móc và gia công",
+        "ci-good"
+      ],
+      [
+        "Đọc bản vẽ tốt",
+        "ci-good"
+      ],
+      [
+        "Áp lực sai số và tiến độ",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người làm việc qua loa",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình"
+      ],
+      [
+        "Tính kỷ luật",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Đọc bản vẽ cơ khí tốt, hiểu dung sai, độ nhám, vật liệu và yêu cầu kỹ thuật của chi tiết.",
+      "Biết lựa chọn dao cụ, chế độ cắt, gá đặt và trình tự gia công phù hợp để giảm lỗi và tăng năng suất.",
+      "Có khả năng kiểm tra kích thước, phát hiện sai lệch và điều chỉnh chương trình hoặc thao tác gia công kịp thời.",
+      "Tuân thủ an toàn máy, quy trình sản xuất, kiểm soát chất lượng và bảo quản thiết bị trong xưởng."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Gia công CNC"
+    ],
+    [
+      "Tên quốc tế",
+      "CNC Machining Technician / CNC Programmer"
+    ],
+    [
+      "Lĩnh vực",
+      "Cơ khí – chế tạo – sản xuất công nghiệp"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, gia công chính xác, vận hành máy, lập trình, kiểm soát chất lượng"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–40"
+    ],
+    [
+      "Môi trường",
+      "Xưởng cơ khí, nhà máy sản xuất, xưởng khuôn mẫu, nhà máy công nghiệp phụ trợ, doanh nghiệp FDI"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/quy trình",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kỹ sư thiết kế cơ khí, kỹ thuật chế tạo, QC, bảo trì, quản đốc xưởng, nhà cung cấp dao cụ, nhà cung cấp máy CNC, bộ phận kế hoạch sản xuất"
+    ]
+  ],
+  "path": [
+    {
+      "key": "ky-thuat-vien-cnc",
+      "title": "Kỹ thuật viên CNC",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề CNC, thường vận hành máy, gá đặt phôi, chạy chương trình có sẵn, kiểm tra chi tiết và hỗ trợ kỹ thuật viên hoặc chuyên viên CNC có kinh nghiệm hơn.",
+      "insight": "Đây là giai đoạn học nền tảng. Người mới cần hiểu máy, an toàn, bản vẽ, dao cụ, gá đặt và cách kiểm tra sản phẩm trước khi nghĩ đến lập trình phức tạp.",
+      "tasks": [
+        "Chuẩn bị phôi, dao cụ và đồ gá theo hướng dẫn",
+        "Vận hành máy CNC theo chương trình có sẵn",
+        "Kiểm tra kích thước cơ bản bằng thước cặp, panme, đồng hồ so hoặc dưỡng kiểm",
+        "Ghi nhận lỗi gia công, báo cáo bất thường và vệ sinh máy sau ca"
+      ],
+      "skills": [
+        "Đọc bản vẽ cơ bản",
+        "Vận hành máy CNC",
+        "Sử dụng dụng cụ đo",
+        "Tuân thủ an toàn xưởng"
+      ],
+      "next": [
+        "Nắm chắc quy trình vận hành máy CNC an toàn",
+        "Đọc được bản vẽ cơ khí, dung sai và ký hiệu kỹ thuật cơ bản",
+        "Biết kiểm tra kích thước và nhận diện lỗi thường gặp",
+        "Học nền tảng G-code, M-code và nguyên lý cắt gọt"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Đọc hiểu tên lệnh, tài liệu máy, bản vẽ đơn giản và hướng dẫn kỹ thuật bằng tiếng Anh là lợi thế.",
+        "skills": "Vận hành CNC, đo kiểm cơ bản, 5S, an toàn máy, hiểu bản vẽ và quy trình sản xuất tiêu chuẩn.",
+        "discipline": "Yêu cầu cao về đúng giờ, tuân thủ quy trình, ghi nhận lỗi, kiểm soát phế phẩm và bảo vệ thiết bị."
+      }
+    },
+    {
+      "key": "chuyen-vien-cnc",
+      "title": "Chuyên viên CNC",
+      "income": "15–28 triệu/tháng",
+      "desc": "Có khả năng lập trình, chỉnh sửa chương trình, chọn dao cụ, tối ưu chế độ cắt và xử lý lỗi gia công cho các chi tiết có độ khó trung bình đến cao.",
+      "insight": "Đây là bước chuyển từ người vận hành sang người làm chủ quá trình gia công. Giá trị nghề nghiệp bắt đầu tăng mạnh khi bạn biết tối ưu thời gian chu kỳ, giảm lỗi và xử lý được chi tiết khó.",
+      "tasks": [
+        "Lập trình hoặc chỉnh sửa chương trình CNC theo bản vẽ",
+        "Chọn dao cụ, chế độ cắt và phương án gá đặt",
+        "Chạy thử, kiểm tra sản phẩm đầu tiên và điều chỉnh sai lệch",
+        "Hỗ trợ vận hành viên xử lý lỗi máy, lỗi chương trình hoặc lỗi kích thước"
+      ],
+      "skills": [
+        "Lập trình CNC",
+        "G-code và M-code",
+        "CAM cơ bản",
+        "Tối ưu chế độ cắt"
+      ],
+      "next": [
+        "Làm chủ ít nhất một phần mềm CAM phổ biến",
+        "Hiểu sâu dung sai, độ nhám, vật liệu và biến dạng khi gia công",
+        "Biết phân tích nguyên nhân lỗi và giảm phế phẩm",
+        "Rèn kỹ năng hướng dẫn kỹ thuật viên mới và phối hợp với QC"
+      ],
+      "fdi": {
+        "salary": "22–40 triệu/tháng",
+        "english": "Cần đọc hiểu bản vẽ, tiêu chuẩn kỹ thuật, tài liệu dao cụ và trao đổi công việc cơ bản bằng tiếng Anh.",
+        "skills": "CAM, G-code, đo kiểm, tối ưu chu kỳ gia công, kiểm soát chất lượng, hiểu quy trình ISO/5S/Kaizen.",
+        "discipline": "Áp lực cao về độ chính xác, thời gian gia công, kiểm soát phế phẩm và tuân thủ quy trình kỹ thuật."
+      }
+    },
+    {
+      "key": "truong-nhom-cnc",
+      "title": "Trưởng nhóm CNC",
+      "income": "25–45 triệu/tháng",
+      "desc": "Quản lý một nhóm kỹ thuật viên và vận hành viên CNC, phân công máy, kiểm soát tiến độ gia công, hỗ trợ xử lý lỗi kỹ thuật và đảm bảo chất lượng sản phẩm đầu ra.",
+      "insight": "Đây là giai đoạn chuyển từ năng lực cá nhân sang năng lực quản lý nhóm. Người ở vị trí này cần vừa giỏi kỹ thuật, vừa biết điều phối người, máy, vật tư, dao cụ và tiến độ.",
+      "tasks": [
+        "Phân công nhân sự, máy và ca sản xuất theo kế hoạch",
+        "Kiểm tra chương trình, gá đặt, sản phẩm đầu tiên và lỗi phát sinh",
+        "Theo dõi năng suất, phế phẩm, thời gian dừng máy và tình trạng dao cụ",
+        "Đào tạo kỹ thuật viên, chuẩn hóa thao tác và phối hợp với QC, bảo trì, kế hoạch sản xuất"
+      ],
+      "skills": [
+        "Quản lý nhóm sản xuất",
+        "Xử lý lỗi gia công",
+        "Tối ưu quy trình CNC",
+        "Đào tạo kỹ thuật viên"
+      ],
+      "next": [
+        "Nắm chắc năng lực từng máy, từng người và từng loại chi tiết",
+        "Biết xây dựng hướng dẫn công việc và tiêu chuẩn kiểm tra tại công đoạn",
+        "Có khả năng giảm phế phẩm, giảm thời gian dừng máy và tăng hiệu suất thiết bị",
+        "Rèn kỹ năng báo cáo sản xuất, quản lý ca và xử lý xung đột trong xưởng"
+      ],
+      "fdi": {
+        "salary": "38–65 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để đọc quy trình, trao đổi với kỹ sư nước ngoài, báo cáo lỗi và tham gia cải tiến sản xuất.",
+        "skills": "Quản lý ca, Lean, 5S, Kaizen, OEE, kiểm soát chất lượng, quản lý dao cụ, lập trình và tối ưu CNC.",
+        "discipline": "Yêu cầu cao về năng suất, an toàn, tỷ lệ lỗi, kiểm soát thay đổi chương trình và quản lý nhân sự tuyến đầu."
+      }
+    },
+    {
+      "key": "quan-doc-xuong-cnc",
+      "title": "Quản đốc xưởng CNC",
+      "income": "40–80 triệu/tháng",
+      "desc": "Chịu trách nhiệm vận hành toàn bộ khu vực hoặc xưởng CNC, bao gồm nhân sự, máy móc, kế hoạch sản xuất, chất lượng, năng suất, an toàn và cải tiến quy trình.",
+      "insight": "Quản đốc xưởng CNC không chỉ biết máy và chương trình. Vị trí này cần tư duy vận hành sản xuất, quản lý năng lực máy, kiểm soát chi phí, giảm lãng phí và phối hợp đa phòng ban.",
+      "tasks": [
+        "Tổ chức sản xuất theo kế hoạch đơn hàng, năng lực máy và nhân sự",
+        "Theo dõi năng suất, chất lượng, phế phẩm, tồn công đoạn và tiến độ giao hàng",
+        "Phối hợp với kỹ thuật, QC, bảo trì, kho, mua hàng và kế hoạch sản xuất",
+        "Triển khai cải tiến quy trình, chuẩn hóa thao tác, an toàn và đào tạo nhân sự"
+      ],
+      "skills": [
+        "Quản lý xưởng CNC",
+        "Lập kế hoạch sản xuất",
+        "Kiểm soát chất lượng và năng suất",
+        "Cải tiến sản xuất"
+      ],
+      "next": [
+        "Hiểu sâu quản trị sản xuất, chi phí gia công và hiệu suất thiết bị",
+        "Biết xây dựng hệ thống KPI cho xưởng CNC",
+        "Có năng lực phối hợp với nhiều bộ phận để đảm bảo tiến độ và chất lượng",
+        "Phát triển tư duy quản lý nhà máy, ngân sách, đầu tư máy móc và tự động hóa"
+      ],
+      "fdi": {
+        "salary": "60–110 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp sản xuất, báo cáo KPI, xử lý vấn đề chất lượng và làm việc với khách hàng hoặc chuyên gia nước ngoài.",
+        "skills": "Quản lý sản xuất, Lean manufacturing, OEE, chất lượng, bảo trì cơ bản, quản lý nhân sự, chi phí và cải tiến liên tục.",
+        "discipline": "Áp lực cao về giao hàng đúng hạn, chất lượng ổn định, tỷ lệ phế phẩm, an toàn lao động và hiệu suất sử dụng máy."
+      }
+    },
+    {
+      "key": "giam-doc-san-xuat-co-khi",
+      "title": "Giám đốc sản xuất cơ khí",
+      "income": "80–200+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong sản xuất cơ khí, chịu trách nhiệm chiến lược vận hành nhà máy hoặc khối sản xuất, bao gồm năng lực sản xuất, chất lượng, chi phí, nhân sự, đầu tư thiết bị và cải tiến hệ thống.",
+      "insight": "Ở cấp giám đốc sản xuất, chuyên môn CNC là nền tảng nhưng không còn là trọng tâm duy nhất. Điều quan trọng hơn là năng lực xây hệ thống sản xuất ổn định, tối ưu chi phí, phát triển đội ngũ, quản trị rủi ro và đáp ứng yêu cầu khách hàng lớn.",
+      "tasks": [
+        "Xây dựng chiến lược sản xuất, năng lực nhà máy và kế hoạch đầu tư thiết bị",
+        "Quản lý các xưởng hoặc bộ phận sản xuất cơ khí, CNC, lắp ráp, QC và bảo trì liên quan",
+        "Kiểm soát chi phí, năng suất, chất lượng, giao hàng, an toàn và cải tiến liên tục",
+        "Làm việc với ban giám đốc, khách hàng, nhà cung cấp và các bộ phận kỹ thuật, kinh doanh, chuỗi cung ứng"
+      ],
+      "skills": [
+        "Quản trị sản xuất công nghiệp",
+        "Chiến lược vận hành nhà máy",
+        "Quản lý chi phí và năng suất",
+        "Lãnh đạo đa bộ phận"
+      ],
+      "next": [
+        "Mở rộng sang giám đốc vận hành nhà máy",
+        "Tham gia hoạch định chiến lược sản xuất và đầu tư công nghệ",
+        "Dẫn dắt chuyển đổi số, tự động hóa và cải tiến toàn hệ thống",
+        "Phát triển năng lực quản trị tài chính sản xuất, khách hàng chiến lược và chuỗi cung ứng"
+      ],
+      "fdi": {
+        "salary": "130–300+ triệu/tháng tùy quy mô nhà máy, ngành hàng và trách nhiệm P&L",
+        "english": "Cần tiếng Anh chuyên nghiệp để báo cáo cấp vùng, làm việc với khách hàng quốc tế, chuyên gia nước ngoài và ban lãnh đạo tập đoàn.",
+        "skills": "Quản trị sản xuất, Lean, Six Sigma, tự động hóa, quản lý chất lượng, quản trị nhân sự, ngân sách, đầu tư thiết bị và chiến lược vận hành.",
+        "discipline": "Áp lực rất cao về kết quả kinh doanh, năng suất, chi phí, chất lượng, giao hàng, an toàn và phát triển đội ngũ kế thừa."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "lap-trinh-cnc",
+      "title": "Lập trình CNC",
+      "short": "Viết, chỉnh sửa và tối ưu chương trình gia công CNC để tạo chi tiết đúng bản vẽ, đúng dung sai và đạt năng suất.",
+      "subtitle": "Vị trí phù hợp với người giỏi bản vẽ, tư duy không gian, phần mềm CAM và tối ưu đường chạy dao.",
+      "role": "Chuyển yêu cầu thiết kế hoặc bản vẽ cơ khí thành chương trình gia công trên máy CNC, lựa chọn phương án gia công, dao cụ, chế độ cắt và hỗ trợ chạy thử sản phẩm.",
+      "responsibilities": [
+        "Đảm bảo chương trình CNC gia công đúng kích thước, dung sai, độ nhám và yêu cầu kỹ thuật.",
+        "Tối ưu đường chạy dao, thời gian chu kỳ, tuổi thọ dao và độ ổn định của quá trình gia công.",
+        "Phối hợp với vận hành, QC và kỹ thuật để xử lý lỗi chương trình hoặc lỗi gia công."
+      ],
+      "tasks": [
+        "Đọc bản vẽ, phân tích yêu cầu kỹ thuật và lựa chọn trình tự gia công.",
+        "Lập trình bằng G-code, M-code hoặc phần mềm CAM.",
+        "Mô phỏng đường chạy dao, kiểm tra va chạm và xuất chương trình cho máy.",
+        "Chạy thử sản phẩm đầu tiên, điều chỉnh chương trình và cập nhật tài liệu gia công."
+      ],
+      "skills": [
+        "Đọc bản vẽ cơ khí",
+        "CAM",
+        "G-code và M-code",
+        "Tối ưu đường chạy dao"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học ngành cơ khí, chế tạo máy, cơ điện tử, kỹ thuật sản xuất hoặc ngành liên quan.",
+        "Người không học đại học vẫn có thể theo nghề nếu có nền tảng bản vẽ, vận hành máy, CAM và kinh nghiệm xưởng tốt."
+      ],
+      "day": [
+        "Sáng nhận bản vẽ, kiểm tra yêu cầu kỹ thuật, vật liệu, máy, dao cụ và tiến độ cần gia công.",
+        "Trong ngày lập trình, mô phỏng, phối hợp chạy thử, kiểm tra chi tiết đầu tiên và chỉnh sửa chương trình.",
+        "Cuối ngày cập nhật chương trình chuẩn, ghi nhận lỗi, lưu tài liệu và bàn giao cho ca hoặc nhóm vận hành."
+      ],
+      "next": "Muốn lên trưởng nhóm CNC cần không chỉ lập trình tốt mà còn biết tiêu chuẩn hóa quy trình, giảm thời gian gia công, xử lý lỗi tại xưởng và hướng dẫn người khác."
+    },
+    {
+      "key": "van-hanh-cnc",
+      "title": "Vận hành CNC",
+      "short": "Chuẩn bị máy, gá đặt phôi, chạy chương trình, theo dõi quá trình gia công và kiểm tra sản phẩm sau gia công.",
+      "subtitle": "Vị trí khởi đầu phổ biến nhất trong nghề CNC, yêu cầu cẩn thận, kỷ luật và thao tác chuẩn.",
+      "role": "Vận hành máy CNC theo kế hoạch sản xuất và chương trình đã được phê duyệt, đảm bảo sản phẩm gia công đúng yêu cầu kỹ thuật, an toàn và đúng tiến độ.",
+      "responsibilities": [
+        "Vận hành máy đúng quy trình, đúng chương trình và đúng thông số được hướng dẫn.",
+        "Kiểm tra sản phẩm trong quá trình gia công để phát hiện sai lệch sớm.",
+        "Bảo vệ máy, dao cụ, đồ gá và tuân thủ an toàn lao động trong xưởng."
+      ],
+      "tasks": [
+        "Chuẩn bị phôi, dao cụ, đồ gá và kiểm tra tình trạng máy trước khi chạy.",
+        "Gá đặt phôi, set tọa độ, chạy thử và theo dõi quá trình cắt gọt.",
+        "Đo kiểm kích thước bằng dụng cụ đo cơ khí cơ bản.",
+        "Ghi nhận số lượng, lỗi, thời gian dừng máy và báo cáo cho tổ trưởng hoặc kỹ thuật."
+      ],
+      "skills": [
+        "Vận hành máy CNC",
+        "Gá đặt phôi",
+        "Sử dụng dụng cụ đo",
+        "An toàn máy"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng nghề cơ khí, cắt gọt kim loại, chế tạo máy, cơ điện tử hoặc đào tạo nghề CNC.",
+        "Có thể bắt đầu từ học việc nếu được đào tạo tại xưởng, nhưng cần học nhanh bản vẽ, đo kiểm và quy trình an toàn."
+      ],
+      "day": [
+        "Đầu ca nhận lệnh sản xuất, kiểm tra máy, chương trình, dao cụ, phôi và đồ gá.",
+        "Trong ca vận hành máy, theo dõi âm thanh cắt, phoi, kích thước và tình trạng dao.",
+        "Cuối ca vệ sinh máy, bàn giao tình trạng sản xuất, lỗi phát sinh và số lượng hoàn thành."
+      ],
+      "next": "Muốn lên chuyên viên CNC cần học thêm lập trình, hiểu sâu bản vẽ, biết chỉnh thông số, xử lý lỗi và làm chủ nhiều loại máy hoặc nhiều dòng sản phẩm."
+    },
+    {
+      "key": "ky-thuat-cnc",
+      "title": "Kỹ thuật CNC",
+      "short": "Hỗ trợ kỹ thuật gia công, xử lý lỗi máy/chương trình, cải tiến quy trình và đảm bảo sản xuất CNC ổn định.",
+      "subtitle": "Vai trò kết nối giữa lập trình, vận hành, QC, bảo trì và quản lý sản xuất.",
+      "role": "Đảm bảo quá trình gia công CNC diễn ra ổn định, đúng chất lượng và năng suất bằng cách chuẩn hóa chương trình, gá đặt, dao cụ, thông số cắt và phương pháp kiểm tra.",
+      "responsibilities": [
+        "Xử lý lỗi kỹ thuật phát sinh trong quá trình gia công.",
+        "Chuẩn hóa quy trình, tài liệu, đồ gá, dao cụ và thông số gia công.",
+        "Phối hợp cải tiến năng suất, giảm phế phẩm và giảm thời gian dừng máy."
+      ],
+      "tasks": [
+        "Phân tích lỗi kích thước, lỗi bề mặt, rung dao, mẻ dao hoặc lỗi gá đặt.",
+        "Điều chỉnh chương trình, thông số cắt, dao cụ hoặc quy trình thao tác.",
+        "Làm việc với QC để xác nhận tiêu chuẩn kiểm tra và phương pháp đo.",
+        "Hỗ trợ đào tạo vận hành viên và cập nhật hướng dẫn công việc."
+      ],
+      "skills": [
+        "Phân tích lỗi gia công",
+        "Tối ưu quy trình CNC",
+        "Đo kiểm cơ khí",
+        "Phối hợp sản xuất"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành cơ khí chế tạo, chế tạo máy, cơ điện tử, kỹ thuật sản xuất hoặc ngành liên quan.",
+        "Kinh nghiệm thực tế trên máy CNC và hiểu quy trình xưởng thường quan trọng không kém bằng cấp."
+      ],
+      "day": [
+        "Sáng rà soát kế hoạch gia công, lỗi tồn, máy cần hỗ trợ và sản phẩm mới cần chạy thử.",
+        "Trong ngày xử lý lỗi, kiểm tra chương trình, hỗ trợ vận hành, phối hợp QC và đề xuất cải tiến.",
+        "Cuối ngày tổng hợp lỗi, cập nhật tài liệu kỹ thuật, báo cáo hiệu quả cải tiến và kế hoạch ngày tiếp theo."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm CNC, quản đốc xưởng CNC, kỹ thuật chế tạo máy hoặc quản lý sản xuất cơ khí."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Đọc bản vẽ cơ khí",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Vận hành và gá đặt máy CNC",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Lập trình CNC và CAM",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Đo kiểm và kiểm soát chất lượng",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Tối ưu chế độ cắt và quy trình gia công",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Mastercam",
+          "url": ""
+        },
+        {
+          "text": "Fusion 360",
+          "url": ""
+        },
+        {
+          "text": "SolidWorks",
+          "url": ""
+        },
+        {
+          "text": "AutoCAD",
+          "url": ""
+        },
+        {
+          "text": "NX CAM",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý sản xuất MES",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Máy móc và thiết bị",
+      "items": [
+        {
+          "text": "Máy phay CNC",
+          "url": ""
+        },
+        {
+          "text": "Máy tiện CNC",
+          "url": ""
+        },
+        {
+          "text": "Trung tâm gia công CNC",
+          "url": ""
+        },
+        {
+          "text": "Máy đo CMM",
+          "url": ""
+        },
+        {
+          "text": "Thước cặp, panme, đồng hồ so",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Chứng chỉ vận hành CNC",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ lập trình CNC/CAM",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo 5S, Kaizen, Lean manufacturing",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kỹ thuật cơ khí",
+          "url": ""
+        },
+        {
+          "text": "Hiểu ISO 9001, IATF 16949 hoặc tiêu chuẩn chất lượng ngành sản xuất",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo chương trình gia công cơ bản",
+      "Trung bình – cao",
+      "AI và phần mềm CAM có thể hỗ trợ gợi ý đường chạy dao, mô phỏng và tối ưu chương trình, nhưng người có chuyên môn vẫn phải kiểm tra va chạm, dung sai, vật liệu và an toàn máy."
+    ],
+    [
+      "Tối ưu thông số cắt và thời gian chu kỳ",
+      "Trung bình",
+      "Dữ liệu sản xuất và phần mềm phân tích có thể hỗ trợ đề xuất cải tiến, nhưng cần người hiểu máy, dao cụ, vật liệu và thực tế xưởng để quyết định."
+    ],
+    [
+      "Kiểm tra chất lượng bằng thị giác máy và cảm biến",
+      "Trung bình",
+      "Camera, cảm biến và hệ thống đo tự động có thể phát hiện lỗi nhanh hơn, nhưng các lỗi phức tạp vẫn cần kỹ thuật viên và QC phân tích nguyên nhân."
+    ],
+    [
+      "Vận hành, gá đặt và xử lý sự cố tại xưởng",
+      "Thấp – trung bình",
+      "Robot và tự động hóa có thể giảm thao tác lặp lại, nhưng gá đặt, xử lý lỗi, thay đổi sản phẩm và ra quyết định tại hiện trường vẫn cần con người có kỹ năng."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học CAM, mô phỏng gia công, quản lý chương trình và kiểm soát phiên bản chương trình CNC.",
+      "Nâng cấp từ vận hành máy sang hiểu toàn bộ quá trình gia công: bản vẽ, vật liệu, dao cụ, gá đặt, đo kiểm và tối ưu chu kỳ.",
+      "Làm quen với sản xuất số, MES, dữ liệu máy, OEE, cảm biến và bảo trì dự đoán.",
+      "Phát triển năng lực phân tích lỗi, cải tiến quy trình, giảm phế phẩm và chuẩn hóa hướng dẫn công việc.",
+      "Rèn tiếng Anh kỹ thuật để đọc tài liệu máy, dao cụ, tiêu chuẩn và làm việc trong nhà máy FDI."
+    ]
+  },
+  "forecast": [
+    [
+      "CNC vẫn là kỹ năng lõi của sản xuất cơ khí chính xác",
+      "Dù tự động hóa tăng, nhiều nhà máy vẫn cần người biết lập trình, vận hành, đo kiểm và tối ưu máy CNC cho sản phẩm thực tế."
+    ],
+    [
+      "Nghề sẽ dịch chuyển từ vận hành đơn thuần sang kỹ thuật quy trình",
+      "Người chỉ biết bấm máy sẽ dễ bị cạnh tranh; người biết CAM, tối ưu gia công, xử lý lỗi và quản lý chất lượng sẽ có giá trị cao hơn."
+    ],
+    [
+      "Nhu cầu tăng ở công nghiệp phụ trợ, khuôn mẫu, ô tô, điện tử và thiết bị công nghiệp",
+      "Các chuỗi cung ứng sản xuất cần nhiều chi tiết chính xác, tạo cơ hội cho người làm CNC có tay nghề và hiểu tiêu chuẩn chất lượng."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kỹ thuật chế tạo máy",
+      "url": "/nghe-nghiep/ky-thuat-che-tao-may",
+      "desc": "Phù hợp người muốn mở rộng từ gia công chi tiết sang thiết kế quy trình chế tạo, đồ gá, công nghệ sản xuất và cải tiến máy móc."
+    },
+    {
+      "title": "Kỹ sư cơ khí",
+      "url": "/nghe-nghiep/ky-su-co-khi",
+      "desc": "Phù hợp người muốn phát triển lên vai trò kỹ thuật rộng hơn, bao gồm thiết kế, chế tạo, bảo trì, sản xuất và quản lý kỹ thuật cơ khí."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhiều doanh nghiệp cơ khí, khuôn mẫu, công nghiệp phụ trợ, thiết bị, sản xuất tiêu dùng và nhà máy FDI cần nhân sự CNC."
+    ],
+    [
+      "Bình Dương mới",
+      "Rất cao",
+      "Tập trung nhiều khu công nghiệp, nhà máy sản xuất, cơ khí chính xác, linh kiện và doanh nghiệp FDI có nhu cầu CNC ổn định."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về sản xuất công nghiệp, cơ khí, ô tô, linh kiện, khuôn mẫu, logistics và chuỗi cung ứng nhà máy."
+    ],
+    [
+      "Hà Nội",
+      "Cao",
+      "Có nhu cầu từ cơ khí chế tạo, khuôn mẫu, thiết bị công nghiệp, trung tâm đào tạo nghề và nhà máy ở các khu công nghiệp lân cận."
+    ],
+    [
+      "Hải Phòng",
+      "Cao",
+      "Nhu cầu đến từ sản xuất công nghiệp, cảng biển, cơ khí, ô tô, điện tử, thiết bị và các doanh nghiệp FDI tại khu công nghiệp."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực lớn nhất đến từ sai số kích thước, sản phẩm lỗi, gãy dao, hỏng phôi, trễ tiến độ và máy dừng ngoài kế hoạch.",
+        "Một lỗi nhỏ trong chương trình, gá đặt hoặc đo kiểm có thể gây hỏng hàng loạt chi tiết nếu không phát hiện sớm.",
+        "Khi làm sản phẩm chính xác, khuôn mẫu hoặc hàng xuất khẩu, yêu cầu dung sai và hồ sơ chất lượng thường rất chặt."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Vận hành CNC có thể làm theo ca, nhất là trong nhà máy sản xuất lớn hoặc xưởng chạy đơn hàng gấp.",
+        "Lập trình CNC và kỹ thuật CNC thường có giờ hành chính hơn, nhưng vẫn phải hỗ trợ khi chạy thử sản phẩm mới hoặc máy gặp lỗi.",
+        "Khi lên trưởng nhóm, quản đốc hoặc giám đốc sản xuất, thời gian linh hoạt hơn nhưng trách nhiệm vận hành và xử lý sự cố cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Môi trường xưởng có tiếng ồn, dầu tưới nguội, phoi kim loại, bụi, rung và nguy cơ tai nạn nếu thiếu bảo hộ.",
+        "Làm ca hoặc đứng máy lâu có thể ảnh hưởng giấc ngủ, cột sống, mắt và sức bền thể lực.",
+        "Cần tuân thủ bảo hộ, vệ sinh công nghiệp, quy trình khóa máy và thói quen nghỉ ngơi hợp lý."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "CNC không chỉ là bấm nút chạy máy; người giỏi phải hiểu vì sao chi tiết lỗi và biết sửa từ gốc.",
+        "Lập trình đẹp nhưng không hiểu máy, dao, gá và vật liệu thì vẫn dễ tạo ra chương trình khó chạy hoặc gây lỗi thực tế.",
+        "Thu nhập tăng mạnh khi bạn biết tối ưu năng suất, giảm phế phẩm và xử lý được sản phẩm khó mà người khác ngại nhận."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học bấm máy mà không học đọc bản vẽ, dung sai, vật liệu và dụng cụ đo.",
+    "Chạy chương trình mới mà không mô phỏng, không chạy thử an toàn hoặc không kiểm tra sản phẩm đầu tiên.",
+    "Không ghi nhận lỗi, không lưu phiên bản chương trình và không chuẩn hóa thông số sau khi chỉnh sửa.",
+    "Xem nhẹ vệ sinh máy, bảo dưỡng cơ bản, an toàn lao động và kiểm soát dao cụ.",
+    "Không học CAM, tiếng Anh kỹ thuật, cải tiến quy trình và kiến thức quản lý sản xuất khi muốn lên cao."
+  ],
+  "faq": [
+    [
+      "Nghề gia công CNC có dễ xin việc không?",
+      "Có. Đây là nghề có nhu cầu ổn định trong cơ khí, khuôn mẫu, công nghiệp phụ trợ, ô tô, điện tử, thiết bị và sản xuất công nghiệp. Người mới có thể bắt đầu từ vận hành CNC, sau đó phát triển lên lập trình, kỹ thuật hoặc quản lý xưởng."
+    ],
+    [
+      "Gia công CNC có cần học đại học không?",
+      "Không bắt buộc cho mọi vị trí. Vận hành CNC và kỹ thuật viên CNC có thể bắt đầu từ trung cấp, cao đẳng nghề hoặc học việc tại xưởng. Tuy nhiên, nếu muốn lên kỹ thuật, lập trình nâng cao, quản lý sản xuất hoặc làm trong doanh nghiệp FDI, nền tảng cao đẳng/đại học và tiếng Anh sẽ có lợi thế."
+    ],
+    [
+      "Lập trình CNC khác vận hành CNC như thế nào?",
+      "Vận hành CNC tập trung chuẩn bị máy, gá đặt, chạy chương trình và kiểm tra sản phẩm. Lập trình CNC tập trung tạo hoặc chỉnh sửa chương trình gia công, chọn đường chạy dao, dao cụ, chế độ cắt và tối ưu quá trình gia công."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm CNC?",
+      "Thông thường cần khoảng 4–7 năm, tùy năng lực lập trình, kinh nghiệm vận hành nhiều loại máy, khả năng xử lý lỗi, kiểm soát chất lượng và kỹ năng hướng dẫn nhân sự."
+    ],
+    [
+      "AI và tự động hóa có thay thế nghề CNC không?",
+      "AI và tự động hóa sẽ thay đổi nghề CNC nhiều hơn là thay thế hoàn toàn. Các thao tác lặp lại có thể được tự động hóa, nhưng lập trình, gá đặt, xử lý lỗi, tối ưu quy trình, kiểm soát chất lượng và quản lý xưởng vẫn cần người có chuyên môn thực tế."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về cơ khí, chế tạo máy, cơ điện tử, kỹ thuật sản xuất và nền tảng kỹ thuật công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Phù hợp người muốn theo cơ khí chế tạo, sản xuất công nghiệp, tự động hóa và quản lý kỹ thuật trong nhà máy.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Có thế mạnh về cơ khí chế tạo, kỹ thuật công nghiệp, đào tạo thực hành và kết nối với doanh nghiệp sản xuất.",
+      "url": ""
+    },
+    {
+      "name": "Cao đẳng Kỹ thuật Cao Thắng",
+      "strength": "Phù hợp người muốn học thực hành cơ khí, cắt gọt kim loại, CNC, bảo trì và kỹ thuật sản xuất.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng nghề Công nghiệp Hà Nội",
+      "strength": "Có đào tạo nghề cơ khí, CNC, chế tạo máy và kỹ năng thực hành cho sản xuất công nghiệp.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Gia công CNC là nghề có nhu cầu ổn định, gắn trực tiếp với sản xuất cơ khí chính xác, khuôn mẫu, công nghiệp phụ trợ và nhà máy hiện đại. Nghề này phù hợp với người cẩn thận, thích máy móc, có tư duy kỹ thuật và chịu được áp lực sai số. Để đi xa, người làm CNC cần nâng cấp từ vận hành máy sang lập trình, tối ưu gia công, đo kiểm chất lượng, cải tiến quy trình, quản lý nhóm, quản lý xưởng và sau cùng là quản trị sản xuất cơ khí trong môi trường công nghiệp hiện đại."
+}

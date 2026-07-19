@@ -1,0 +1,230 @@
+{
+  "context": {
+    "field": "Tài chính – Kế toán – Ngân hàng",
+    "fieldUrl": "/linh-vuc/tai-chinh-ke-toan-ngan-hang",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Định phí bảo hiểm",
+  "lead": "Định phí bảo hiểm là nghề dành cho người giỏi toán, thống kê, tài chính và thích phân tích rủi ro dài hạn. Người làm định phí xây dựng giả định, tính phí sản phẩm, dự phòng nghiệp vụ, kiểm tra khả năng sinh lời và hỗ trợ doanh nghiệp bảo hiểm quản trị rủi ro. Đây là nghề có yêu cầu đầu vào cao, số lượng nhân sự không lớn nhưng giá trị nghề nghiệp dài hạn tốt, đặc biệt trong bảo hiểm nhân thọ, bảo hiểm sức khỏe, bảo hiểm phi nhân thọ, tái bảo hiểm và quản lý rủi ro tài chính.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    { "icon": "ci-icon-stability", "value": "8/10", "label": "Độ ổn định" },
+    { "icon": "ci-icon-income", "value": "9/10", "label": "Thu nhập dài hạn" },
+    { "icon": "ci-icon-ai", "value": "6/10", "label": "AI ảnh hưởng" },
+    { "icon": "ci-icon-competition", "value": "8/10", "label": "Áp lực công việc" }
+  ],
+  "fit": {
+    "chips": [
+      ["Giỏi toán và xác suất", "ci-good"],
+      ["Thích phân tích rủi ro", "ci-good"],
+      ["Cẩn thận với mô hình số liệu", "ci-good"],
+      ["Áp lực kỳ báo cáo và phê duyệt sản phẩm", "ci-warn"],
+      ["Không hợp người ngại học dài hạn", "ci-risk"]
+    ],
+    "scores": [
+      ["Hướng nội", "Cao"],
+      ["Logic số liệu", "Rất cao"],
+      ["Giao tiếp", "Trung bình – cao"],
+      ["Tư duy kinh doanh", "Cao"]
+    ],
+    "success_traits": [
+      "Có nền tảng tốt về xác suất, thống kê, tài chính và toán bảo hiểm.",
+      "Cẩn thận trong xây dựng giả định, kiểm tra dữ liệu và rà soát mô hình.",
+      "Hiểu sản phẩm bảo hiểm, hành vi khách hàng, rủi ro bồi thường và khả năng sinh lời.",
+      "Biết giải thích kết quả định phí cho kinh doanh, tài chính, quản trị rủi ro và ban lãnh đạo."
+    ]
+  },
+  "profile": [
+    ["Tên nghề", "Định phí bảo hiểm"],
+    ["Tên quốc tế", "Actuary / Actuarial Pricing"],
+    ["Lĩnh vực", "Tài chính – kế toán – ngân hàng – bảo hiểm"],
+    ["Nhóm tính chất", "Số liệu, xác suất, tài chính, quản trị rủi ro"],
+    ["Thời gian ổn định", "4–6 năm"],
+    ["Độ tuổi phát triển mạnh", "25–45"],
+    ["Môi trường", "Văn phòng, doanh nghiệp bảo hiểm, tái bảo hiểm, tư vấn tài chính, ngân hàng"],
+    ["Mức độ căng thẳng", "Trung bình – cao"],
+    ["Cập nhật pháp luật/chính sách", "Cao"],
+    ["Mạng lưới quan hệ cần xây dựng", "Sản phẩm, tài chính, kế toán, đầu tư, quản trị rủi ro, công nghệ dữ liệu, kinh doanh bảo hiểm, tái bảo hiểm, cơ quan quản lý"]
+  ],
+  "path": [
+    {
+      "key": "actuarial-analyst",
+      "title": "Chuyên viên định phí",
+      "income": "15–28 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề định phí, thường hỗ trợ xử lý dữ liệu, xây dựng bảng tính, kiểm tra giả định và tính toán phí hoặc dự phòng dưới sự hướng dẫn của chuyên viên cao hơn.",
+      "insight": "Đây là giai đoạn xây nền toán bảo hiểm và dữ liệu. Người mới nên ưu tiên hiểu sản phẩm, dòng tiền, xác suất rủi ro và cách mô hình định phí phản ánh thực tế kinh doanh.",
+      "tasks": ["Thu thập và làm sạch dữ liệu bảo hiểm", "Hỗ trợ tính phí sản phẩm hoặc kiểm tra giả định định phí", "Chạy bảng tính, mô hình và kiểm tra kết quả", "Chuẩn bị báo cáo phân tích cơ bản cho nhóm định phí"],
+      "skills": ["Xác suất thống kê", "Excel nâng cao", "Toán tài chính", "Hiểu sản phẩm bảo hiểm cơ bản"],
+      "next": ["Nắm chắc nguyên lý định phí bảo hiểm nhân thọ, sức khỏe hoặc phi nhân thọ", "Biết kiểm tra chất lượng dữ liệu và phát hiện bất thường", "Học một ngôn ngữ phân tích dữ liệu như R hoặc Python", "Bắt đầu theo lộ trình chứng chỉ định phí quốc tế nếu muốn đi xa"],
+      "fdi": {
+        "salary": "22–40 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu định phí, báo cáo, điều khoản sản phẩm và email chuyên môn bằng tiếng Anh.",
+        "skills": "Excel nâng cao, R hoặc Python, tư duy thống kê, hiểu sản phẩm bảo hiểm và quy trình kiểm soát mô hình.",
+        "discipline": "Yêu cầu cao về tính chính xác, lưu vết giả định, kiểm tra chéo và tuân thủ quy trình phê duyệt."
+      }
+    },
+    {
+      "key": "senior-actuarial-analyst",
+      "title": "Chuyên viên định phí cấp cao",
+      "income": "28–50 triệu/tháng",
+      "desc": "Phụ trách sâu hơn về mô hình định phí, dự phòng, kiểm tra khả năng sinh lời, phân tích kinh nghiệm bồi thường hoặc hỗ trợ phát triển sản phẩm mới.",
+      "insight": "Đây là bước chuyển từ làm tính toán sang đưa ra nhận định chuyên môn. Người làm tốt cần biết giải thích vì sao mức phí, giả định hoặc dự phòng là hợp lý.",
+      "tasks": ["Xây dựng và kiểm tra giả định định phí", "Phân tích tỷ lệ bồi thường, tỷ lệ hủy hợp đồng và hành vi khách hàng", "Đánh giá khả năng sinh lời của sản phẩm", "Làm việc với bộ phận sản phẩm, tài chính, tái bảo hiểm và quản trị rủi ro"],
+      "skills": ["Mô hình định phí", "Phân tích rủi ro", "R hoặc Python", "Giải thích kết quả số liệu"],
+      "next": ["Có năng lực tự xây dựng mô hình định phí cho một nhóm sản phẩm", "Hiểu sâu về rủi ro bảo hiểm, rủi ro lãi suất và rủi ro hành vi khách hàng", "Biết rà soát giả định và kiểm định độ nhạy của mô hình", "Rèn kỹ năng trình bày kết quả cho người không chuyên về định phí"],
+      "fdi": {
+        "salary": "45–80 triệu/tháng",
+        "english": "Cần sử dụng tiếng Anh tốt trong báo cáo, họp chuyên môn và trao đổi với chuyên gia khu vực hoặc tập đoàn mẹ.",
+        "skills": "Mô hình định phí, phân tích dữ liệu, kiểm định giả định, phần mềm định phí và hiểu chuẩn báo cáo tài chính bảo hiểm.",
+        "discipline": "Áp lực cao về độ chính xác, thời hạn báo cáo, phê duyệt sản phẩm và trách nhiệm chuyên môn."
+      }
+    },
+    {
+      "key": "actuarial-team-leader",
+      "title": "Trưởng nhóm định phí",
+      "income": "45–80 triệu/tháng",
+      "desc": "Quản lý nhóm chuyên viên định phí, phân công mô hình, rà soát giả định, kiểm soát chất lượng kết quả và phối hợp với nhiều bộ phận trong doanh nghiệp bảo hiểm.",
+      "insight": "Trưởng nhóm định phí cần chuyển từ giỏi mô hình cá nhân sang kiểm soát chất lượng chuyên môn của cả nhóm và kết nối định phí với mục tiêu kinh doanh.",
+      "tasks": ["Phân công và rà soát công việc của nhóm định phí", "Kiểm tra mô hình, giả định và kết quả tính toán", "Phối hợp phát triển sản phẩm, dự phòng và báo cáo quản trị", "Cảnh báo rủi ro về phí, bồi thường, hủy hợp đồng và lợi nhuận"],
+      "skills": ["Quản lý nhóm phân tích", "Rà soát mô hình", "Quản trị rủi ro bảo hiểm", "Trình bày chuyên môn cho lãnh đạo"],
+      "next": ["Xây dựng quy trình kiểm soát mô hình và giả định", "Có khả năng đào tạo chuyên viên định phí trẻ", "Hiểu tác động của định phí đến lợi nhuận, vốn và chiến lược sản phẩm", "Phát triển kỹ năng làm việc với kinh doanh, tài chính, đầu tư và quản trị rủi ro"],
+      "fdi": {
+        "salary": "70–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để trình bày với lãnh đạo khu vực, chuyên gia nước ngoài hoặc kiểm toán quốc tế.",
+        "skills": "Quản lý mô hình, quản trị rủi ro, báo cáo tài chính bảo hiểm, phân tích lợi nhuận và lãnh đạo nhóm.",
+        "discipline": "Yêu cầu minh bạch giả định, kiểm soát thay đổi mô hình và chịu trách nhiệm với kết quả của nhóm."
+      }
+    },
+    {
+      "key": "actuarial-manager",
+      "title": "Trưởng phòng định phí",
+      "income": "70–140 triệu/tháng",
+      "desc": "Người chịu trách nhiệm quản lý hoạt động định phí, dự phòng, phân tích rủi ro, hỗ trợ phát triển sản phẩm và đảm bảo các mô hình định phí phù hợp với chiến lược kinh doanh và quy định quản lý.",
+      "insight": "Ở cấp trưởng phòng, năng lực toán và mô hình chỉ là nền tảng. Điều quan trọng hơn là quản trị chuyên môn, kiểm soát rủi ro, tác động tài chính và khả năng tư vấn cho ban lãnh đạo.",
+      "tasks": ["Quản lý phòng định phí và kế hoạch chuyên môn", "Phê duyệt giả định, mô hình và kết quả phân tích", "Tư vấn chiến lược sản phẩm, phí, dự phòng và tái bảo hiểm", "Làm việc với tài chính, kế toán, đầu tư, quản trị rủi ro và cơ quan quản lý"],
+      "skills": ["Quản trị định phí", "Chiến lược sản phẩm bảo hiểm", "Quản lý rủi ro tài chính", "Lãnh đạo phòng ban"],
+      "next": ["Mở rộng năng lực sang quản trị vốn, khả năng thanh toán và chiến lược tài chính bảo hiểm", "Có khả năng đại diện chuyên môn trong các cuộc họp cấp cao", "Hiểu sâu quy định bảo hiểm, báo cáo tài chính và quản trị doanh nghiệp", "Phát triển tư duy điều hành cấp cao trong doanh nghiệp bảo hiểm"],
+      "fdi": {
+        "salary": "120–220 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, kiểm toán, chuyên gia định phí và lãnh đạo quốc tế.",
+        "skills": "Chiến lược định phí, quản trị vốn, báo cáo tài chính bảo hiểm, quản trị rủi ro, lãnh đạo và ra quyết định.",
+        "discipline": "Áp lực cao về trách nhiệm chuyên môn, kiểm soát rủi ro, tuân thủ quy định và hiệu quả kinh doanh."
+      }
+    },
+    {
+      "key": "chief-actuary",
+      "title": "Giám đốc định phí bảo hiểm",
+      "income": "120–300+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình định phí, chịu trách nhiệm chiến lược định phí, dự phòng, quản trị rủi ro bảo hiểm, khả năng thanh toán, hiệu quả sản phẩm và tư vấn tài chính dài hạn cho doanh nghiệp bảo hiểm.",
+      "insight": "Ở cấp giám đốc định phí, vai trò không còn là người tính toán mà là người bảo vệ sức khỏe tài chính dài hạn của doanh nghiệp bảo hiểm. Thành công phụ thuộc vào tư duy chiến lược, uy tín chuyên môn, quản trị rủi ro và năng lực làm việc với lãnh đạo cấp cao.",
+      "tasks": ["Xây dựng chiến lược định phí và quản trị rủi ro bảo hiểm", "Chịu trách nhiệm về dự phòng, khả năng thanh toán và giả định dài hạn", "Tư vấn chiến lược sản phẩm, tái bảo hiểm, vốn và lợi nhuận", "Làm việc với ban điều hành, hội đồng quản trị, kiểm toán, cơ quan quản lý và tập đoàn mẹ"],
+      "skills": ["Chiến lược định phí", "Quản trị rủi ro doanh nghiệp", "Quản trị vốn bảo hiểm", "Lãnh đạo cấp cao"],
+      "next": ["Mở rộng sang vai trò quản trị rủi ro cấp cao", "Tham gia ban điều hành doanh nghiệp bảo hiểm", "Tư vấn chiến lược bảo hiểm, tái bảo hiểm hoặc tài chính", "Đóng góp vào quản trị, sản phẩm và tăng trưởng dài hạn của doanh nghiệp"],
+      "fdi": {
+        "salary": "200–500+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành, có thể trình bày với hội đồng, tập đoàn, kiểm toán quốc tế và cơ quan quản lý.",
+        "skills": "Quản trị rủi ro doanh nghiệp, quản trị vốn, định phí chiến lược, báo cáo tài chính bảo hiểm, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu uy tín chuyên môn, minh bạch, độc lập nghề nghiệp và trách nhiệm lớn với sức khỏe tài chính doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-dinh-phi-bao-hiem",
+      "title": "Chuyên viên định phí bảo hiểm",
+      "short": "Tính phí, xây dựng giả định, phân tích dữ liệu và hỗ trợ phát triển sản phẩm bảo hiểm.",
+      "subtitle": "Vai trò cốt lõi trong doanh nghiệp bảo hiểm nhân thọ, sức khỏe, phi nhân thọ và tái bảo hiểm.",
+      "role": "Sử dụng toán, thống kê, dữ liệu và tài chính để xác định mức phí, dự phòng, lợi nhuận và rủi ro của sản phẩm bảo hiểm.",
+      "responsibilities": ["Đảm bảo mức phí và giả định định phí có cơ sở dữ liệu và phù hợp với rủi ro.", "Hỗ trợ phát triển sản phẩm bảo hiểm mới hoặc điều chỉnh sản phẩm hiện hữu.", "Phối hợp với tài chính, sản phẩm, kinh doanh, tái bảo hiểm và quản trị rủi ro."],
+      "tasks": ["Phân tích dữ liệu hợp đồng, bồi thường, hủy hợp đồng và chi phí.", "Xây dựng bảng tính hoặc mô hình định phí.", "Kiểm tra độ nhạy của các giả định như tỷ lệ tử vong, bệnh tật, bồi thường, hủy hợp đồng, lãi suất và chi phí.", "Chuẩn bị báo cáo kết quả định phí và giải thích cho các bộ phận liên quan."],
+      "skills": ["Xác suất thống kê", "Toán tài chính", "Excel nâng cao", "R hoặc Python", "Hiểu sản phẩm bảo hiểm"],
+      "degree": ["Đại học ngành toán kinh tế, toán ứng dụng, thống kê, tài chính, bảo hiểm, kinh tế lượng hoặc khoa học dữ liệu.", "Ưu tiên người có nền tảng toán mạnh và theo đuổi chứng chỉ định phí quốc tế."],
+      "day": ["Sáng kiểm tra dữ liệu, giả định và các yêu cầu phân tích từ nhóm sản phẩm hoặc tài chính.", "Trong ngày chạy mô hình, rà soát kết quả, kiểm tra sai lệch và cập nhật bảng tính.", "Cuối ngày ghi chú giả định, lưu vết thay đổi và chuẩn bị báo cáo cho nhóm."],
+      "next": "Muốn lên chuyên viên định phí cấp cao cần hiểu sâu mô hình, giả định, sản phẩm, dự phòng và biết giải thích kết quả theo ngôn ngữ kinh doanh."
+    },
+    {
+      "key": "chuyen-vien-phan-tich-rui-ro-bao-hiem",
+      "title": "Chuyên viên phân tích rủi ro bảo hiểm",
+      "short": "Phân tích rủi ro bồi thường, rủi ro sản phẩm, rủi ro danh mục và hỗ trợ quản trị rủi ro trong doanh nghiệp bảo hiểm.",
+      "subtitle": "Phù hợp người thích dữ liệu, mô hình rủi ro và đánh giá tổn thất tiềm ẩn.",
+      "role": "Sử dụng dữ liệu và mô hình phân tích để nhận diện, đo lường và cảnh báo các rủi ro ảnh hưởng đến doanh nghiệp bảo hiểm.",
+      "responsibilities": ["Theo dõi biến động rủi ro trong danh mục bảo hiểm.", "Cảnh báo dấu hiệu bất thường về bồi thường, hủy hợp đồng, gian lận hoặc suy giảm lợi nhuận.", "Hỗ trợ định phí, quản trị rủi ro, tái bảo hiểm và ra quyết định kinh doanh."],
+      "tasks": ["Phân tích tỷ lệ bồi thường, tần suất và mức độ tổn thất.", "Theo dõi xu hướng rủi ro theo sản phẩm, kênh bán, vùng địa lý hoặc nhóm khách hàng.", "Xây dựng báo cáo cảnh báo sớm về rủi ro.", "Phối hợp với định phí, bồi thường, thẩm định bảo hiểm và quản trị rủi ro."],
+      "skills": ["Phân tích dữ liệu", "Thống kê ứng dụng", "Hiểu nghiệp vụ bảo hiểm", "Trực quan hóa dữ liệu", "Tư duy quản trị rủi ro"],
+      "degree": ["Đại học ngành thống kê, toán ứng dụng, tài chính, bảo hiểm, khoa học dữ liệu, kinh tế lượng hoặc quản trị rủi ro.", "Có kiến thức bảo hiểm và kỹ năng phân tích dữ liệu là lợi thế lớn."],
+      "day": ["Sáng cập nhật dữ liệu bồi thường, hợp đồng, doanh thu phí và chỉ số rủi ro.", "Trong ngày phân tích xu hướng, kiểm tra bất thường và trao đổi với các bộ phận nghiệp vụ.", "Cuối ngày hoàn thiện bảng theo dõi, biểu đồ và nhận định rủi ro."],
+      "next": "Có thể phát triển sang định phí cấp cao, quản trị rủi ro bảo hiểm, phân tích tài chính hoặc phân tích dữ liệu trong tài chính."
+    }
+  ],
+  "skills": [
+    { "name": "Xác suất thống kê", "level": "95%", "percent": "95%", "url": "" },
+    { "name": "Toán tài chính", "level": "90%", "percent": "90%", "url": "" },
+    { "name": "Excel nâng cao", "level": "88%", "percent": "88%", "url": "" },
+    { "name": "Phân tích dữ liệu", "level": "85%", "percent": "85%", "url": "" },
+    { "name": "Hiểu sản phẩm bảo hiểm", "level": "82%", "percent": "82%", "url": "" }
+  ],
+  "tools": [
+    { "label": "Phần mềm", "items": [ { "text": "Excel", "url": "" }, { "text": "R", "url": "" }, { "text": "Python", "url": "" }, { "text": "SQL", "url": "" }, { "text": "Power BI", "url": "" }, { "text": "Prophet", "url": "" } ] },
+    { "label": "Chứng chỉ", "items": [ { "text": "SOA", "url": "" }, { "text": "IFoA", "url": "" }, { "text": "CAS", "url": "" }, { "text": "Chứng chỉ bảo hiểm", "url": "" } ] },
+    { "label": "Lợi thế thêm", "items": [ { "text": "Tiếng Anh chuyên ngành bảo hiểm", "url": "" }, { "text": "Chuẩn báo cáo tài chính bảo hiểm IFRS 17", "url": "" }, { "text": "Quản trị rủi ro doanh nghiệp", "url": "" }, { "text": "Tái bảo hiểm", "url": "" } ] }
+  ],
+  "ai": [
+    ["Làm sạch dữ liệu và tạo bảng tính mẫu", "Cao", "AI có thể hỗ trợ kiểm tra dữ liệu, tạo công thức, viết mã phân tích và phát hiện lỗi dữ liệu nhanh hơn."],
+    ["Phân tích xu hướng bồi thường và hủy hợp đồng", "Trung bình – cao", "Mô hình học máy có thể hỗ trợ phát hiện xu hướng, phân nhóm rủi ro và cảnh báo bất thường trong danh mục bảo hiểm."],
+    ["Xây dựng mô hình định phí cơ bản", "Trung bình", "AI có thể hỗ trợ mô hình hóa và kiểm tra giả định, nhưng kết quả vẫn cần chuyên viên định phí kiểm định, giải thích và chịu trách nhiệm."],
+    ["Phê duyệt giả định, chiến lược phí và dự phòng", "Thấp", "Các quyết định này liên quan đến trách nhiệm chuyên môn, quy định quản lý, tài chính doanh nghiệp và đạo đức nghề nghiệp nên vẫn cần con người."]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ biết Excel mà cần học R, Python, SQL và tư duy mô hình hóa dữ liệu.",
+      "Hiểu bản chất bảo hiểm, sản phẩm, bồi thường, hủy hợp đồng, dự phòng và khả năng sinh lời.",
+      "Biết kiểm định giả định và giải thích kết quả mô hình thay vì chỉ chạy công thức.",
+      "Phát triển năng lực quản trị rủi ro, báo cáo tài chính bảo hiểm và tư duy kinh doanh.",
+      "Rèn tiếng Anh chuyên ngành để học chứng chỉ định phí quốc tế và làm việc với tập đoàn bảo hiểm nước ngoài."
+    ]
+  },
+  "forecast": [
+    ["Nhu cầu nhân sự định phí chất lượng cao vẫn khan hiếm", "Định phí là nghề đòi hỏi nền tảng toán, thống kê, tài chính và chứng chỉ dài hạn nên nguồn nhân lực đạt chuẩn thường không nhiều."],
+    ["Dữ liệu và mô hình sẽ quyết định năng lực cạnh tranh", "Doanh nghiệp bảo hiểm ngày càng cần định phí dựa trên dữ liệu, phân nhóm rủi ro, hành vi khách hàng và khả năng sinh lời theo danh mục."],
+    ["Áp lực minh bạch và quản trị rủi ro tăng", "Sau giai đoạn thị trường bảo hiểm tái xây dựng niềm tin, các doanh nghiệp cần định phí thận trọng hơn, kiểm soát sản phẩm tốt hơn và giải thích rõ ràng hơn với khách hàng, cơ quan quản lý và nhà đầu tư."]
+  ],
+  "transitions": [
+    { "title": "Bảo hiểm", "url": "/nghe-nghiep/bao-hiem", "desc": "Phù hợp người muốn mở rộng sang sản phẩm, thẩm định bảo hiểm, bồi thường, tái bảo hiểm hoặc quản trị nghiệp vụ bảo hiểm." },
+    { "title": "Phân tích tài chính", "url": "/nghe-nghiep/phan-tich-tai-chinh", "desc": "Phù hợp người mạnh về mô hình tài chính, phân tích số liệu, dự báo lợi nhuận, rủi ro và hiệu quả kinh doanh." }
+  ],
+  "market": [
+    ["TP.HCM mới", "Rất cao", "Trung tâm lớn của doanh nghiệp bảo hiểm, ngân hàng, công nghệ tài chính, tư vấn và dịch vụ tài chính sau sắp xếp đơn vị hành chính."],
+    ["Hà Nội", "Rất cao", "Tập trung trụ sở, khối quản lý, cơ quan quản lý, doanh nghiệp bảo hiểm, ngân hàng và công ty tư vấn tài chính."],
+    ["Đà Nẵng mới", "Trung bình – cao", "Có tiềm năng với trung tâm dịch vụ, công nghệ, tài chính, chăm sóc khách hàng và phân tích dữ liệu khu vực miền Trung."],
+    ["Cần Thơ mới", "Trung bình", "Có nhu cầu trong mạng lưới bảo hiểm, ngân hàng và tài chính khu vực Đồng bằng sông Cửu Long, nhưng vị trí định phí chuyên sâu thường tập trung ở Hà Nội và TP.HCM mới."],
+    ["Hải Phòng mới", "Trung bình", "Có cơ hội trong bảo hiểm phi nhân thọ, logistics, hàng hải, tài sản, công nghiệp và rủi ro doanh nghiệp, nhưng số vị trí định phí chuyên sâu không nhiều."]
+  ],
+  "career_life": [
+    { "title": "Áp lực công việc", "items": ["Áp lực tăng vào kỳ ra mắt sản phẩm, chốt báo cáo tài chính, tính dự phòng, rà soát giả định hoặc làm việc với kiểm toán.", "Sai sót trong giả định, dữ liệu hoặc mô hình có thể ảnh hưởng đến phí, lợi nhuận, dự phòng và khả năng thanh toán.", "Công việc đòi hỏi tập trung cao, kiểm tra nhiều lớp và khả năng giải thích số liệu phức tạp."] },
+    { "title": "Thời gian cho gia đình", "items": ["Phần lớn công việc ở văn phòng nên ổn định hơn các nghề phải di chuyển nhiều.", "Một số giai đoạn cao điểm có thể phải làm thêm giờ, đặc biệt khi đóng báo cáo, phê duyệt sản phẩm hoặc kiểm toán.", "Khi lên cấp quản lý, áp lực trách nhiệm tăng nhưng mức độ chủ động và thu nhập cũng tốt hơn."] },
+    { "title": "Ảnh hưởng sức khỏe", "items": ["Ngồi máy tính lâu dễ gây mỏi mắt, đau cổ, đau lưng và căng thẳng tinh thần.", "Việc học chứng chỉ định phí kéo dài có thể tạo áp lực ngoài giờ làm.", "Cần quản lý thời gian học, nghỉ ngơi và vận động để tránh kiệt sức."] },
+    { "title": "Sự thật ít người nói", "items": ["Định phí là nghề có rào cản học thuật cao, không phù hợp với người chỉ thích tài chính bề mặt.", "Chứng chỉ quốc tế rất có giá trị nhưng cần nhiều năm học và thi nghiêm túc.", "Người định phí giỏi phải biết nói ngôn ngữ kinh doanh, không chỉ giỏi công thức và mô hình."] }
+  ],
+  "mistakes": [
+    "Chỉ học công thức mà không hiểu bản chất sản phẩm bảo hiểm.",
+    "Không kiểm tra chất lượng dữ liệu trước khi chạy mô hình.",
+    "Không lưu vết giả định, phiên bản mô hình và nguồn số liệu.",
+    "Thiếu tiếng Anh nên khó học chứng chỉ quốc tế và tài liệu chuyên sâu.",
+    "Không rèn kỹ năng trình bày khiến kết quả định phí khó được kinh doanh và lãnh đạo hiểu đúng."
+  ],
+  "faq": [
+    ["Nghề định phí bảo hiểm có dễ xin việc không?", "Không phải nghề đại trà, số lượng vị trí ít hơn kế toán, ngân hàng hoặc bán bảo hiểm. Tuy nhiên, nhân sự giỏi toán, dữ liệu, bảo hiểm và tiếng Anh thường có lợi thế lớn vì nguồn cung chất lượng cao không nhiều."],
+    ["Định phí bảo hiểm có phải là bán bảo hiểm không?", "Không. Định phí là công việc phân tích, tính toán và quản lý rủi ro phía sau sản phẩm bảo hiểm. Người làm định phí thường không trực tiếp bán hàng mà hỗ trợ thiết kế sản phẩm, tính phí, dự phòng và đánh giá lợi nhuận."],
+    ["Cần học ngành gì để làm định phí bảo hiểm?", "Các ngành phù hợp gồm toán kinh tế, toán ứng dụng, thống kê, tài chính, bảo hiểm, kinh tế lượng, khoa học dữ liệu hoặc các ngành có nền tảng toán mạnh."],
+    ["Có bắt buộc phải có chứng chỉ quốc tế không?", "Không bắt buộc ở cấp mới vào nghề, nhưng để đi xa lên cấp chuyên gia hoặc quản lý định phí, các chứng chỉ như SOA, IFoA hoặc CAS là lợi thế rất lớn."],
+    ["AI có thay thế nghề định phí bảo hiểm không?", "AI sẽ hỗ trợ mạnh việc làm sạch dữ liệu, viết mã, phân tích xu hướng và kiểm tra mô hình. Tuy nhiên, phê duyệt giả định, chịu trách nhiệm chuyên môn, quản trị rủi ro và tư vấn chiến lược vẫn cần chuyên viên định phí có năng lực."]
+  ],
+  "schools": [
+    { "name": "Đại học Kinh tế TP.HCM", "strength": "Có chương trình liên quan đến phân tích rủi ro và định phí bảo hiểm, phù hợp người muốn theo hướng toán ứng dụng trong bảo hiểm, tài chính và dữ liệu.", "url": "" },
+    { "name": "Đại học Kinh tế Quốc dân", "strength": "Có nền tảng mạnh về kinh tế, tài chính, bảo hiểm, thống kê và toán kinh tế.", "url": "" },
+    { "name": "Học viện Tài chính", "strength": "Phù hợp người muốn theo tài chính, bảo hiểm, kế toán, quản trị rủi ro và các nghiệp vụ tài chính liên quan.", "url": "" },
+    { "name": "Đại học Ngoại thương", "strength": "Có lợi thế về tài chính, kinh tế quốc tế, tiếng Anh và môi trường phù hợp với các vị trí phân tích trong doanh nghiệp bảo hiểm, ngân hàng hoặc tư vấn.", "url": "" }
+  ],
+  "conclusion": "Định phí bảo hiểm là nghề có rào cản cao nhưng triển vọng dài hạn tốt trong lĩnh vực tài chính – bảo hiểm. Người phù hợp cần nền tảng toán, thống kê, dữ liệu, tài chính và khả năng học liên tục. Để đi xa, không nên chỉ dừng ở việc chạy mô hình mà cần hiểu sản phẩm, khách hàng, rủi ro, dự phòng, khả năng sinh lời, quy định quản lý và chiến lược kinh doanh của doanh nghiệp bảo hiểm."
+}

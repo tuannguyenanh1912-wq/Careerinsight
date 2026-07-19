@@ -1,0 +1,732 @@
+{
+  "context": {
+    "field": "Marketing – Kinh tế số",
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Sáng tạo nội dung số",
+  "lead": "Sáng tạo nội dung số là nghề phù hợp với người có khả năng tạo nội dung, xây dựng cộng đồng, tạo niềm tin và biến sức ảnh hưởng cá nhân thành doanh thu. Nghề này không chỉ là đăng video hay nổi tiếng trên mạng xã hội, mà là quá trình xây dựng tài sản nội dung, thương hiệu cá nhân, kênh phân phối, sản phẩm, cộng đồng và mô hình kinh doanh riêng. Để đi xa, nhà sáng tạo cần vượt khỏi tư duy làm nội dung đơn lẻ, phát triển năng lực chiến lược nội dung, hiểu nền tảng, dữ liệu, thương mại, bản quyền, hợp tác nhãn hàng và quản trị doanh nghiệp truyền thông cá nhân.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "6/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "7/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực cạnh tranh"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích sáng tạo nội dung",
+        "ci-good"
+      ],
+      [
+        "Có cá tính riêng",
+        "ci-good"
+      ],
+      [
+        "Hiểu cộng đồng",
+        "ci-good"
+      ],
+      [
+        "Thu nhập biến động",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người sợ xuất hiện",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Tư duy kinh doanh",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Có góc nhìn riêng, giọng nói riêng và khả năng tạo nội dung đều đặn.",
+      "Hiểu người xem, biết xây cộng đồng và giữ niềm tin dài hạn.",
+      "Biết đọc dữ liệu nền tảng để tối ưu nội dung, thời điểm đăng và định dạng.",
+      "Có tư duy thương mại: hợp tác nhãn hàng, bán sản phẩm, tiếp thị liên kết, khóa học, dịch vụ hoặc cộng đồng trả phí.",
+      "Biết bảo vệ hình ảnh cá nhân, bản quyền nội dung và danh tiếng trên môi trường số."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Sáng tạo nội dung số"
+    ],
+    [
+      "Tên tiếng Việt",
+      "Sáng tạo nội dung số"
+    ],
+    [
+      "Tên quốc tế",
+      "Digital Content Creator"
+    ],
+    [
+      "Lĩnh vực",
+      "Marketing – kinh tế số"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sáng tạo nội dung, thương hiệu cá nhân, cộng đồng, thương mại số"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–5 năm nếu có định vị rõ và doanh thu đa nguồn"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "18–40"
+    ],
+    [
+      "Môi trường",
+      "Nền tảng số, mạng xã hội, studio cá nhân, sự kiện, livestream, cộng đồng trực tuyến"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – rất cao"
+    ],
+    [
+      "Cập nhật nền tảng/xu hướng",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Nhãn hàng, sàn thương mại điện tử, đơn vị truyền thông, nhà sản xuất, biên tập, quay dựng, cộng đồng người theo dõi, đối tác bán hàng, pháp lý – thuế – kế toán"
+    ]
+  ],
+  "path": [
+    {
+      "key": "content-creator",
+      "title": "Nhà sáng tạo nội dung",
+      "income": "5–25 triệu/tháng",
+      "desc": "Cấp khởi đầu, tập trung xây kênh, thử định dạng nội dung, tìm nhóm khán giả phù hợp và tạo thói quen sản xuất nội dung đều đặn.",
+      "insight": "Giai đoạn này chưa nên quá ám ảnh kiếm tiền ngay. Điều quan trọng là tìm được chủ đề, giọng nói, định dạng và lý do khiến người xem quay lại.",
+      "tasks": [
+        "Lên ý tưởng nội dung",
+        "Viết kịch bản ngắn hoặc dàn ý",
+        "Quay, dựng và đăng nội dung",
+        "Theo dõi phản hồi, lượt xem, tỷ lệ giữ chân và tương tác"
+      ],
+      "skills": [
+        "Sáng tạo ý tưởng",
+        "Viết nội dung ngắn",
+        "Quay dựng cơ bản",
+        "Hiểu nền tảng mạng xã hội"
+      ],
+      "next": [
+        "Xác định rõ ngách nội dung và nhóm người xem chính",
+        "Tạo lịch đăng đều đặn trong ít nhất 3–6 tháng",
+        "Biết đọc dữ liệu cơ bản như lượt xem, thời lượng xem, tỷ lệ tương tác",
+        "Xây phong cách hình ảnh, giọng nói và thông điệp nhất quán"
+      ],
+      "fdi": {
+        "salary": "Không cố định; có thể từ 10–40 triệu/tháng nếu làm nội dung cho thị trường quốc tế hoặc hợp tác nhãn hàng nước ngoài.",
+        "english": "Tiếng Anh là lợi thế lớn nếu muốn mở rộng sang nền tảng quốc tế, đọc chính sách nền tảng, trao đổi với nhãn hàng hoặc làm nội dung song ngữ.",
+        "skills": "Sáng tạo nội dung, hiểu nền tảng, quay dựng, kể chuyện, phân tích dữ liệu cơ bản.",
+        "discipline": "Cần kỷ luật tự sản xuất, đúng cam kết với nhãn hàng và kiểm soát hình ảnh cá nhân."
+      }
+    },
+    {
+      "key": "senior-content-creator",
+      "title": "Nhà sáng tạo nội dung cấp cao",
+      "income": "20–70 triệu/tháng",
+      "desc": "Đã có tệp người xem rõ, nội dung ổn định hơn và bắt đầu có doanh thu từ hợp tác nhãn hàng, tiếp thị liên kết, livestream, sản phẩm số hoặc dịch vụ.",
+      "insight": "Đây là giai đoạn chuyển từ người đăng nội dung sang người vận hành kênh. Người làm tốt cần hiểu lịch nội dung, dữ liệu, doanh thu và hình ảnh thương hiệu cá nhân.",
+      "tasks": [
+        "Xây dựng kế hoạch nội dung theo tháng",
+        "Làm việc với nhãn hàng hoặc đối tác thương mại",
+        "Tối ưu nội dung dựa trên dữ liệu",
+        "Quản lý lịch đăng, lịch quay và lịch hợp tác"
+      ],
+      "skills": [
+        "Chiến lược nội dung",
+        "Phân tích dữ liệu nền tảng",
+        "Làm việc với nhãn hàng",
+        "Kể chuyện và xây dựng cộng đồng"
+      ],
+      "next": [
+        "Chuẩn hóa bộ nhận diện cá nhân và định vị nội dung",
+        "Xây bảng giá hợp tác, quy trình nhận brief và báo cáo kết quả",
+        "Đa dạng hóa nguồn thu thay vì phụ thuộc một nền tảng",
+        "Bắt đầu xây đội hỗ trợ nhỏ như quay dựng, trợ lý nội dung hoặc quản lý lịch"
+      ],
+      "fdi": {
+        "salary": "30–100+ triệu/tháng tùy quy mô kênh, ngách nội dung và khả năng hợp tác với nhãn hàng quốc tế.",
+        "english": "Cần tiếng Anh khá nếu làm nội dung song ngữ, nhận hợp đồng từ nhãn hàng quốc tế hoặc tham gia mạng lưới nhà sáng tạo khu vực.",
+        "skills": "Lập kế hoạch nội dung, báo cáo hiệu quả, hợp tác thương mại, quản lý cộng đồng.",
+        "discipline": "Yêu cầu cao về đúng hạn, minh bạch số liệu, tuân thủ nội dung quảng cáo và giữ uy tín cá nhân."
+      }
+    },
+    {
+      "key": "personal-brand-manager",
+      "title": "Quản lý thương hiệu cá nhân",
+      "income": "50–150 triệu/tháng",
+      "desc": "Giai đoạn nhà sáng tạo quản trị hình ảnh như một thương hiệu: có định vị rõ, hệ thống nội dung, tệp người xem trung thành và nhiều nguồn doanh thu.",
+      "insight": "Thương hiệu cá nhân không chỉ là độ nổi tiếng. Giá trị thật nằm ở niềm tin, khả năng ảnh hưởng đến hành vi và mức độ phù hợp với thị trường mục tiêu.",
+      "tasks": [
+        "Xây chiến lược thương hiệu cá nhân",
+        "Quản lý danh mục hợp tác nhãn hàng",
+        "Phát triển sản phẩm, dịch vụ hoặc cộng đồng riêng",
+        "Kiểm soát rủi ro truyền thông và hình ảnh cá nhân"
+      ],
+      "skills": [
+        "Định vị thương hiệu cá nhân",
+        "Chiến lược thương mại",
+        "Đàm phán hợp tác",
+        "Quản trị danh tiếng"
+      ],
+      "next": [
+        "Xây hệ sinh thái kênh thay vì phụ thuộc một tài khoản",
+        "Có chiến lược doanh thu dài hạn từ sản phẩm, dịch vụ, cộng đồng hoặc bản quyền",
+        "Thiết lập quy trình làm việc với nhãn hàng và đội ngũ hỗ trợ",
+        "Hiểu pháp lý cơ bản về hợp đồng, quảng cáo, thuế và bản quyền"
+      ],
+      "fdi": {
+        "salary": "80–250+ triệu/tháng tùy sức ảnh hưởng, ngành hàng, tệp khán giả và khả năng chuyển đổi doanh thu.",
+        "english": "Tiếng Anh tốt giúp mở rộng sang thị trường khu vực, hợp tác với nhãn hàng quốc tế và xây cộng đồng ngoài Việt Nam.",
+        "skills": "Quản trị thương hiệu cá nhân, chiến lược doanh thu, đàm phán, quản lý rủi ro truyền thông.",
+        "discipline": "Áp lực cao vì mọi phát ngôn, hợp tác và nội dung đều ảnh hưởng trực tiếp đến uy tín thương hiệu cá nhân."
+      }
+    },
+    {
+      "key": "content-system-owner",
+      "title": "Chủ hệ thống nội dung",
+      "income": "100–300+ triệu/tháng",
+      "desc": "Không còn chỉ vận hành một kênh cá nhân, mà xây hệ thống nhiều kênh, nhiều định dạng, nhiều nhân sự và nhiều dòng doanh thu.",
+      "insight": "Ở cấp này, nhà sáng tạo trở thành người thiết kế hệ thống truyền thông. Thành công phụ thuộc vào quy trình, đội ngũ, dữ liệu, sản phẩm và khả năng nhân rộng nội dung.",
+      "tasks": [
+        "Xây hệ thống nhiều kênh nội dung",
+        "Quản lý đội sản xuất, biên tập, quay dựng và vận hành",
+        "Phát triển sản phẩm, cộng đồng, khóa học, thương mại hoặc dịch vụ",
+        "Theo dõi dữ liệu tăng trưởng, doanh thu và hiệu quả từng kênh"
+      ],
+      "skills": [
+        "Xây hệ thống nội dung",
+        "Quản lý đội ngũ sáng tạo",
+        "Phân tích dữ liệu tăng trưởng",
+        "Thiết kế mô hình doanh thu"
+      ],
+      "next": [
+        "Chuẩn hóa quy trình sản xuất nội dung",
+        "Xây đội ngũ vận hành không phụ thuộc hoàn toàn vào cá nhân",
+        "Phát triển tài sản trí tuệ, bản quyền, cộng đồng và sản phẩm riêng",
+        "Quản lý tài chính, thuế, hợp đồng và pháp lý ở quy mô doanh nghiệp nhỏ"
+      ],
+      "fdi": {
+        "salary": "150–500+ triệu/tháng tùy quy mô hệ thống, doanh thu sản phẩm, hợp đồng nhãn hàng và thị trường.",
+        "english": "Tiếng Anh chuyên nghiệp là lợi thế nếu xây hệ thống nội dung đa quốc gia hoặc làm việc với nền tảng, nhãn hàng, đối tác quốc tế.",
+        "skills": "Quản trị hệ thống nội dung, xây đội ngũ, thương mại số, dữ liệu, vận hành sản phẩm.",
+        "discipline": "Yêu cầu quản trị chuyên nghiệp, minh bạch tài chính, kiểm soát rủi ro nội dung và bảo vệ thương hiệu dài hạn."
+      }
+    },
+    {
+      "key": "personal-media-business-owner",
+      "title": "Chủ doanh nghiệp truyền thông cá nhân",
+      "income": "200 triệu–1 tỷ+ đồng/tháng tùy quy mô",
+      "desc": "Cấp cao nhất trong lộ trình, khi nhà sáng tạo vận hành một doanh nghiệp truyền thông xoay quanh thương hiệu cá nhân, hệ sinh thái nội dung, sản phẩm, cộng đồng và đối tác thương mại.",
+      "insight": "Ở cấp này, sáng tạo chỉ là nền tảng. Điều quan trọng hơn là chiến lược kinh doanh, đội ngũ, tài chính, pháp lý, sản phẩm, phân phối và khả năng duy trì niềm tin lâu dài.",
+      "tasks": [
+        "Xây chiến lược doanh nghiệp truyền thông cá nhân",
+        "Quản lý doanh thu từ nội dung, thương mại, sản phẩm, dịch vụ và cộng đồng",
+        "Dẫn dắt đội ngũ sản xuất, kinh doanh, vận hành và đối tác",
+        "Bảo vệ tài sản thương hiệu, bản quyền, dữ liệu và danh tiếng"
+      ],
+      "skills": [
+        "Lãnh đạo doanh nghiệp nhỏ",
+        "Chiến lược truyền thông",
+        "Quản trị tài chính",
+        "Phát triển sản phẩm và cộng đồng"
+      ],
+      "next": [
+        "Mở rộng thành công ty truyền thông hoặc thương mại nội dung",
+        "Đầu tư vào thương hiệu, sản phẩm hoặc nhà sáng tạo khác",
+        "Xây học viện, cộng đồng trả phí, nền tảng riêng hoặc hệ sinh thái truyền thông",
+        "Phát triển vai trò cố vấn chiến lược, nhà đầu tư hoặc đối tác truyền thông cấp cao"
+      ],
+      "fdi": {
+        "salary": "Không có trần cố định; phụ thuộc vào quy mô doanh nghiệp, tài sản nội dung, sản phẩm, cộng đồng và thị trường.",
+        "english": "Tiếng Anh chuyên nghiệp giúp mở rộng hệ sinh thái ra khu vực, nhận hợp đồng quốc tế, bán sản phẩm số và làm việc với nền tảng toàn cầu.",
+        "skills": "Chiến lược kinh doanh, quản trị thương hiệu, pháp lý nội dung, tài chính, đội ngũ, sản phẩm và hệ sinh thái.",
+        "discipline": "Áp lực rất cao vì cá nhân vừa là thương hiệu, vừa là tài sản kinh doanh, vừa là điểm rủi ro lớn nhất của doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nha-sang-tao-noi-dung",
+      "title": "Nhà sáng tạo nội dung",
+      "short": "Tạo nội dung trên nền tảng số để xây người xem, cộng đồng và cơ hội kiếm tiền.",
+      "subtitle": "Nền tảng đầu tiên của mọi hướng đi trong kinh tế nhà sáng tạo.",
+      "role": "Sản xuất nội dung đều đặn, xây định vị cá nhân và phát triển tệp người xem trung thành.",
+      "responsibilities": [
+        "Tạo nội dung phù hợp với nhóm người xem mục tiêu.",
+        "Duy trì lịch đăng và chất lượng nội dung ổn định.",
+        "Theo dõi dữ liệu để cải thiện nội dung và tăng trưởng kênh."
+      ],
+      "tasks": [
+        "Nghiên cứu xu hướng và nhu cầu người xem.",
+        "Viết ý tưởng, kịch bản hoặc dàn ý nội dung.",
+        "Quay, dựng, đăng và tối ưu nội dung.",
+        "Trả lời bình luận, xây tương tác và theo dõi dữ liệu."
+      ],
+      "skills": [
+        "Sáng tạo ý tưởng",
+        "Viết nội dung",
+        "Quay dựng cơ bản",
+        "Hiểu nền tảng mạng xã hội"
+      ],
+      "degree": [
+        "Không bắt buộc bằng cấp cố định.",
+        "Các ngành truyền thông, marketing, báo chí, thiết kế, điện ảnh, kinh doanh hoặc chuyên môn theo ngách nội dung là lợi thế."
+      ],
+      "day": [
+        "Sáng kiểm tra xu hướng, bình luận, dữ liệu và lên ý tưởng nội dung.",
+        "Trong ngày quay, dựng, viết caption, đăng bài hoặc chuẩn bị nội dung mới.",
+        "Tối theo dõi phản hồi, trả lời cộng đồng và ghi lại ý tưởng cho ngày sau."
+      ],
+      "next": "Muốn phát triển cần xác định ngách rõ, xây lịch nội dung đều đặn, cải thiện kỹ năng kể chuyện và học cách kiếm tiền từ nội dung."
+    },
+    {
+      "key": "koc",
+      "title": "KOC",
+      "short": "Tạo nội dung trải nghiệm, đánh giá và giới thiệu sản phẩm dựa trên mức độ tin cậy với người tiêu dùng.",
+      "subtitle": "Phù hợp người có khả năng dùng thử, nhận xét thật và tạo nội dung có khả năng chuyển đổi mua hàng.",
+      "role": "Kết nối sản phẩm với người tiêu dùng thông qua trải nghiệm cá nhân, đánh giá, so sánh và nội dung mua sắm.",
+      "responsibilities": [
+        "Đánh giá sản phẩm trung thực, rõ ràng và phù hợp với người xem.",
+        "Tạo nội dung có khả năng hỗ trợ quyết định mua hàng.",
+        "Giữ niềm tin bằng cách chọn sản phẩm phù hợp và minh bạch khi có quảng cáo."
+      ],
+      "tasks": [
+        "Tìm hiểu sản phẩm, ngành hàng và nhu cầu người mua.",
+        "Quay video trải nghiệm, so sánh hoặc hướng dẫn sử dụng.",
+        "Gắn liên kết mua hàng hoặc mã giảm giá khi phù hợp.",
+        "Theo dõi số đơn, tỷ lệ chuyển đổi và phản hồi người mua."
+      ],
+      "skills": [
+        "Đánh giá sản phẩm",
+        "Kể chuyện bán hàng",
+        "Hiểu hành vi mua sắm",
+        "Giữ uy tín cá nhân"
+      ],
+      "degree": [
+        "Không bắt buộc bằng cấp.",
+        "Có kiến thức về ngành hàng như làm đẹp, mẹ và bé, công nghệ, gia dụng, giáo dục, tài chính cá nhân hoặc sức khỏe là lợi thế."
+      ],
+      "day": [
+        "Sáng chọn sản phẩm, kiểm tra thông tin và chuẩn bị góc nội dung.",
+        "Trong ngày quay trải nghiệm, dựng video, đăng bài và theo dõi phản hồi.",
+        "Cuối ngày kiểm tra đơn hàng, bình luận, câu hỏi và hiệu quả nội dung."
+      ],
+      "next": "Muốn đi xa cần xây niềm tin, chọn ngành hàng rõ, hiểu dữ liệu bán hàng và không đánh đổi uy tín để nhận mọi quảng cáo."
+    },
+    {
+      "key": "influencer",
+      "title": "Influencer",
+      "short": "Người có sức ảnh hưởng trong một cộng đồng, có khả năng tác động đến nhận thức, thái độ hoặc hành vi của người theo dõi.",
+      "subtitle": "Phù hợp người có cá tính rõ, hình ảnh nhất quán và khả năng dẫn dắt cộng đồng.",
+      "role": "Xây dựng sức ảnh hưởng cá nhân để hợp tác truyền thông, quảng bá thương hiệu, lan tỏa thông điệp hoặc phát triển sản phẩm riêng.",
+      "responsibilities": [
+        "Duy trì hình ảnh cá nhân nhất quán và đáng tin cậy.",
+        "Tạo nội dung có sức lan tỏa trong nhóm cộng đồng cụ thể.",
+        "Hợp tác với nhãn hàng mà không làm mất niềm tin của người theo dõi."
+      ],
+      "tasks": [
+        "Xây dựng lịch nội dung và hình ảnh cá nhân.",
+        "Tham gia chiến dịch truyền thông hoặc sự kiện nhãn hàng.",
+        "Tạo nội dung quảng bá, kể chuyện thương hiệu hoặc lan tỏa thông điệp.",
+        "Quản lý bình luận, phản hồi và rủi ro truyền thông."
+      ],
+      "skills": [
+        "Xây dựng hình ảnh cá nhân",
+        "Giao tiếp công chúng",
+        "Kể chuyện thương hiệu",
+        "Quản trị danh tiếng"
+      ],
+      "degree": [
+        "Không bắt buộc bằng cấp.",
+        "Nền tảng truyền thông, biểu diễn, thời trang, thể thao, chuyên môn nghề nghiệp hoặc kinh doanh là lợi thế tùy ngách."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch nội dung, lịch hợp tác và thông tin từ nhãn hàng.",
+        "Trong ngày quay chụp, dự sự kiện, đăng nội dung hoặc tương tác cộng đồng.",
+        "Cuối ngày theo dõi phản hồi, báo cáo kết quả và chuẩn bị nội dung tiếp theo."
+      ],
+      "next": "Muốn phát triển bền vững cần có định vị rõ, bộ nguyên tắc nhận quảng cáo, chiến lược bảo vệ hình ảnh và nguồn thu ngoài quảng cáo."
+    },
+    {
+      "key": "producer-ca-nhan",
+      "title": "Producer cá nhân",
+      "short": "Người tổ chức sản xuất nội dung cho chính mình hoặc cho một thương hiệu cá nhân nhỏ.",
+      "subtitle": "Vai trò kết hợp giữa sáng tạo, lập kế hoạch, sản xuất, vận hành và quản lý chất lượng nội dung.",
+      "role": "Biến ý tưởng thành nội dung hoàn chỉnh bằng cách tổ chức kịch bản, quay dựng, lịch sản xuất, nhân sự hỗ trợ và tiêu chuẩn đầu ra.",
+      "responsibilities": [
+        "Đảm bảo nội dung được sản xuất đúng định hướng, đúng lịch và đúng chất lượng.",
+        "Tối ưu quy trình quay dựng để tiết kiệm thời gian và chi phí.",
+        "Kết nối giữa ý tưởng sáng tạo, kỹ thuật sản xuất và mục tiêu tăng trưởng kênh."
+      ],
+      "tasks": [
+        "Lập kế hoạch sản xuất nội dung theo tuần hoặc tháng.",
+        "Chuẩn bị kịch bản, bối cảnh, thiết bị và lịch quay.",
+        "Phối hợp quay, dựng, thiết kế, âm thanh, phụ đề và đăng tải.",
+        "Theo dõi hiệu quả nội dung để cải thiện quy trình sản xuất."
+      ],
+      "skills": [
+        "Tổ chức sản xuất",
+        "Lập kế hoạch nội dung",
+        "Quay dựng",
+        "Quản lý chất lượng"
+      ],
+      "degree": [
+        "Không bắt buộc nhưng học truyền thông, sản xuất nội dung, điện ảnh, thiết kế, marketing hoặc quản trị là lợi thế.",
+        "Kinh nghiệm thực chiến quan trọng hơn bằng cấp."
+      ],
+      "day": [
+        "Sáng rà soát lịch quay, kịch bản và nội dung cần hoàn thành.",
+        "Trong ngày tổ chức quay dựng, kiểm tra file, chỉnh sửa và đăng tải.",
+        "Cuối ngày đánh giá hiệu quả, cập nhật việc tồn và tối ưu quy trình."
+      ],
+      "next": "Có thể phát triển thành quản lý thương hiệu cá nhân, chủ hệ thống nội dung hoặc quản lý sản xuất cho nhiều nhà sáng tạo."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Sáng tạo nội dung",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Kể chuyện",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu nền tảng mạng xã hội",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Xây dựng cộng đồng",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Tư duy thương mại",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Nền tảng",
+      "items": [
+        {
+          "text": "TikTok",
+          "url": ""
+        },
+        {
+          "text": "YouTube",
+          "url": ""
+        },
+        {
+          "text": "Facebook",
+          "url": ""
+        },
+        {
+          "text": "Instagram",
+          "url": ""
+        },
+        {
+          "text": "Threads",
+          "url": ""
+        },
+        {
+          "text": "Shopee Live / TikTok Shop",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Công cụ",
+      "items": [
+        {
+          "text": "CapCut",
+          "url": ""
+        },
+        {
+          "text": "Canva",
+          "url": ""
+        },
+        {
+          "text": "Adobe Premiere",
+          "url": ""
+        },
+        {
+          "text": "Notion",
+          "url": ""
+        },
+        {
+          "text": "Google Trends",
+          "url": ""
+        },
+        {
+          "text": "Công cụ phân tích dữ liệu nền tảng",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh nội dung số",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng livestream",
+          "url": ""
+        },
+        {
+          "text": "Tiếp thị liên kết",
+          "url": ""
+        },
+        {
+          "text": "Quản lý hợp đồng quảng cáo",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Lên ý tưởng nội dung",
+      "Cao",
+      "AI có thể gợi ý chủ đề, tiêu đề, dàn ý, kịch bản ngắn và biến một ý tưởng thành nhiều định dạng nội dung."
+    ],
+    [
+      "Viết kịch bản và caption",
+      "Cao",
+      "AI hỗ trợ viết nhanh, chỉnh giọng văn, tóm tắt và tạo nhiều phiên bản, nhưng vẫn cần cá tính thật của nhà sáng tạo."
+    ],
+    [
+      "Dựng video cơ bản",
+      "Trung bình – cao",
+      "Công cụ AI có thể cắt ghép, tạo phụ đề, lọc âm thanh, đề xuất nhịp dựng và tái sử dụng nội dung."
+    ],
+    [
+      "Xây niềm tin và cộng đồng",
+      "Thấp",
+      "AI khó thay thế trải nghiệm thật, cá tính, sự nhất quán, mối quan hệ và niềm tin giữa nhà sáng tạo với người xem."
+    ],
+    [
+      "Đàm phán thương mại và bảo vệ thương hiệu cá nhân",
+      "Thấp – trung bình",
+      "AI có thể hỗ trợ soạn hợp đồng hoặc báo cáo, nhưng quyết định hợp tác, định giá, rủi ro và danh tiếng vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng AI như trợ lý ý tưởng, viết nháp, phân tích dữ liệu và tái sử dụng nội dung, không để AI thay thế hoàn toàn cá tính cá nhân.",
+      "Xây giọng nói riêng, trải nghiệm thật và cộng đồng thật vì đây là phần khó bị tự động hóa nhất.",
+      "Đa nền tảng để giảm rủi ro khi thuật toán thay đổi hoặc tài khoản bị hạn chế.",
+      "Đa nguồn thu từ quảng cáo, tiếp thị liên kết, livestream, sản phẩm riêng, dịch vụ, cộng đồng hoặc bản quyền.",
+      "Hiểu pháp lý cơ bản về quảng cáo, bản quyền, thuế thu nhập, hợp đồng hợp tác và minh bạch nội dung tài trợ.",
+      "Xây dữ liệu người xem riêng như email, nhóm cộng đồng hoặc tệp khách hàng thay vì phụ thuộc hoàn toàn vào nền tảng."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhà sáng tạo nhỏ nhưng có ngách rõ sẽ tăng giá trị",
+      "Nhãn hàng ngày càng quan tâm đến nhóm nhà sáng tạo có cộng đồng nhỏ hơn nhưng tin cậy, đúng tệp và có khả năng tạo chuyển đổi."
+    ],
+    [
+      "Thương mại xã hội tiếp tục là động lực lớn",
+      "Livestream, nội dung đánh giá, KOC, tiếp thị liên kết và mua hàng trực tiếp trên nền tảng sẽ tiếp tục kéo creator economy gần hơn với bán hàng."
+    ],
+    [
+      "AI làm nội dung phổ thông rẻ hơn",
+      "Nội dung chung chung, không có trải nghiệm thật hoặc cá tính riêng sẽ bị cạnh tranh mạnh bởi AI và số lượng lớn người làm nội dung mới."
+    ],
+    [
+      "Thương hiệu cá nhân phải chuyên nghiệp hơn",
+      "Nhà sáng tạo muốn sống lâu với nghề cần biết hợp đồng, báo giá, báo cáo hiệu quả, kiểm soát khủng hoảng và vận hành tài chính như một doanh nghiệp nhỏ."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Content Marketing (Tiếp thị nội dung)",
+      "url": "/nghe-nghiep/content-marketing",
+      "desc": "Phù hợp nhà sáng tạo muốn chuyển sang viết, lập kế hoạch nội dung và xây nội dung cho thương hiệu hoặc doanh nghiệp."
+    },
+    {
+      "title": "Social Media Marketing (Tiếp thị mạng xã hội)",
+      "url": "/nghe-nghiep/social-media-marketing",
+      "desc": "Gần với creator economy ở phần hiểu nền tảng, lịch nội dung, cộng đồng, xu hướng và đo lường hiệu quả."
+    },
+    {
+      "title": "Livestream bán hàng",
+      "url": "/nghe-nghiep/livestream-ban-hang",
+      "desc": "Phù hợp người có khả năng nói chuyện tự nhiên, giới thiệu sản phẩm, giữ người xem và tạo chuyển đổi đơn hàng."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Trung tâm lớn về nhãn hàng, thương mại điện tử, truyền thông, giải trí, thời trang, làm đẹp, ẩm thực, giáo dục và mạng lưới agency."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Mạnh về giáo dục, tài chính, công nghệ, truyền thông, thương hiệu cá nhân chuyên gia, cộng đồng tri thức và thị trường nhãn hàng lớn."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Có lợi thế về du lịch, ẩm thực, lối sống, bất động sản, dịch vụ địa phương, cộng đồng sáng tạo và nội dung vùng miền."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Tiềm năng với nội dung miền Tây, nông sản, du lịch, ẩm thực, đời sống địa phương và thương mại xã hội khu vực."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Có cơ hội ở nội dung địa phương, ẩm thực, du lịch, logistics, công nghiệp, đời sống đô thị và cộng đồng trẻ."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ thuật toán, tần suất đăng, phản hồi công chúng, doanh thu không ổn định và yêu cầu phải luôn mới.",
+        "Nội dung thất bại công khai dễ tạo cảm giác mất động lực hoặc so sánh với người khác.",
+        "Khi đã có thương hiệu cá nhân, mỗi phát ngôn và hợp tác đều có thể trở thành rủi ro truyền thông."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Giai đoạn đầu thường phải làm ngoài giờ vì vừa sáng tạo, vừa quay dựng, vừa học nền tảng.",
+        "Khi có hệ thống và đội hỗ trợ, thời gian có thể linh hoạt hơn nhiều nghề văn phòng.",
+        "Nếu nội dung gắn với đời sống cá nhân, ranh giới giữa công việc và cuộc sống riêng dễ bị mờ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Dễ bị căng thẳng do áp lực hiển thị, bình luận tiêu cực và biến động lượt xem.",
+        "Làm việc nhiều với màn hình, quay dựng ban đêm hoặc livestream dài có thể ảnh hưởng mắt, giọng nói và giấc ngủ.",
+        "Cần quản lý lịch nghỉ, giới hạn chia sẻ đời tư và chăm sóc sức khỏe tinh thần."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Không phải ai nổi tiếng cũng kiếm tiền tốt; doanh thu phụ thuộc vào tệp người xem, niềm tin và khả năng chuyển đổi.",
+        "Một kênh lớn vẫn có thể rủi ro nếu phụ thuộc hoàn toàn vào một nền tảng hoặc một nguồn thu.",
+        "Nhà sáng tạo bền vững thường làm việc rất có kỷ luật, có lịch sản xuất, quy trình, dữ liệu và chiến lược thương mại rõ ràng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chạy theo xu hướng quá nhiều khiến kênh không có định vị rõ.",
+    "Sao chép nội dung người khác mà không xây được giọng nói riêng.",
+    "Nhận quảng cáo không phù hợp làm mất niềm tin của người xem.",
+    "Phụ thuộc hoàn toàn vào một nền tảng hoặc một nguồn doanh thu.",
+    "Không theo dõi dữ liệu nên không biết nội dung nào thật sự hiệu quả.",
+    "Không hiểu hợp đồng, bản quyền, thuế và quyền sử dụng hình ảnh.",
+    "Để đời sống cá nhân bị khai thác quá mức mà không có ranh giới an toàn."
+  ],
+  "faq": [
+    [
+      "Nghề sáng tạo nội dung số có phải chỉ dành cho người nổi tiếng không?",
+      "Không. Nghề sáng tạo nội dung số không chỉ dành cho người nổi tiếng. Người có ngách rõ, cộng đồng nhỏ nhưng tin cậy và khả năng tạo doanh thu vẫn có thể sống tốt với nghề."
+    ],
+    [
+      "KOC khác Influencer như thế nào?",
+      "KOC thường tập trung vào trải nghiệm, đánh giá và chuyển đổi mua hàng. Influencer rộng hơn, tập trung vào sức ảnh hưởng, hình ảnh cá nhân, cộng đồng và khả năng lan tỏa thông điệp."
+    ],
+    [
+      "Người mới bắt đầu nên chọn nền tảng nào?",
+      "Nên chọn nền tảng phù hợp với thế mạnh nội dung. Video ngắn phù hợp TikTok, Reels, Shorts; nội dung dài phù hợp YouTube; cộng đồng và thảo luận phù hợp Facebook, nhóm riêng hoặc bản tin."
+    ],
+    [
+      "Mất bao lâu để kiếm tiền từ nghề này?",
+      "Có người kiếm tiền sau vài tháng, nhưng để ổn định thường cần 1–3 năm xây nội dung, cộng đồng, uy tín và nguồn thu. Tốc độ phụ thuộc vào ngách, năng lực sản xuất, độ đều và khả năng thương mại."
+    ],
+    [
+      "AI có thay thế nhà sáng tạo nội dung không?",
+      "AI sẽ thay thế nhiều phần việc sản xuất nội dung phổ thông như viết nháp, lên ý tưởng và dựng cơ bản. Nhưng trải nghiệm thật, cá tính, niềm tin, cộng đồng và khả năng thương mại vẫn là lợi thế của con người."
+    ],
+    [
+      "Có cần bằng đại học để làm nghề sáng tạo nội dung số không?",
+      "Không bắt buộc. Tuy nhiên, kiến thức về truyền thông, marketing, kinh doanh, thiết kế, quay dựng, pháp lý cơ bản và tài chính cá nhân sẽ giúp đi xa hơn."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Báo chí và Tuyên truyền",
+      "strength": "Phù hợp người muốn học nền tảng báo chí, truyền thông, nội dung, quan hệ công chúng và sản xuất thông điệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Xã hội và Nhân văn",
+      "strength": "Có nền tảng tốt về truyền thông, báo chí, văn hóa, ngôn ngữ, xã hội học và hiểu công chúng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Phù hợp người muốn kết hợp marketing, kinh doanh, thương hiệu và mô hình doanh thu trong kinh tế số.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về marketing, kinh doanh số, thương mại điện tử, quản trị thương hiệu và phân tích thị trường.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn học truyền thông số, thiết kế, công nghệ, kinh doanh số và sản xuất nội dung đa nền tảng.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Nghề sáng tạo nội dung số là nghề có cơ hội thu nhập lớn nhưng biến động cao, phù hợp với người sáng tạo, có kỷ luật, hiểu cộng đồng và biết biến nội dung thành tài sản kinh doanh. Để đi xa, nhà sáng tạo không thể chỉ dựa vào lượt xem hay xu hướng nhất thời, mà cần xây thương hiệu cá nhân, hệ thống nội dung, cộng đồng, dữ liệu, nguồn thu đa dạng và năng lực vận hành như một doanh nghiệp truyền thông cá nhân."
+}

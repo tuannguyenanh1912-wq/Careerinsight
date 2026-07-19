@@ -1,0 +1,689 @@
+{
+  "context": {
+    "field": "Thiết kế – Đa phương tiện – Sáng tạo số",
+    "fieldUrl": "/linh-vuc/thiet-ke-da-phuong-tien-sang-tao-so",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "3D Design",
+  "lead": "3D Design là nghề phù hợp với người có tư duy hình khối, thẩm mỹ tốt, kiên nhẫn với chi tiết và thích tạo ra sản phẩm thị giác có chiều sâu. Nghề này xuất hiện trong nhiều mảng như quảng cáo, phim ảnh, game, kiến trúc, nội thất, thương mại điện tử, sản phẩm công nghiệp và truyền thông số. Để đi xa, người làm 3D không chỉ cần biết phần mềm mà còn phải hiểu ánh sáng, vật liệu, bố cục, dựng hình, diễn họa, tối ưu tệp, phối hợp sản xuất và định hướng phong cách hình ảnh.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "7/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực cạnh tranh"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích hình ảnh 3D",
+        "ci-good"
+      ],
+      [
+        "Kiên nhẫn với chi tiết",
+        "ci-good"
+      ],
+      [
+        "Có gu thẩm mỹ",
+        "ci-good"
+      ],
+      [
+        "Dễ áp lực deadline",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người thiếu kiên trì",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Tư duy hình khối",
+        "Rất cao"
+      ],
+      [
+        "Thẩm mỹ thị giác",
+        "Rất cao"
+      ],
+      [
+        "Kỹ thuật phần mềm",
+        "Cao"
+      ],
+      [
+        "Giao tiếp với khách hàng/đội nhóm",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Có khả năng quan sát hình khối, tỷ lệ, ánh sáng, vật liệu và không gian.",
+      "Kiên nhẫn sửa chi tiết nhỏ, tối ưu cảnh và kiểm tra sản phẩm trước khi bàn giao.",
+      "Biết biến yêu cầu mơ hồ của khách hàng hoặc giám đốc nghệ thuật thành hình ảnh cụ thể.",
+      "Không chỉ biết phần mềm mà còn hiểu mỹ thuật nền tảng, bố cục, màu sắc và quy trình sản xuất."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "3D Design"
+    ],
+    [
+      "Tên tiếng Việt nên dùng",
+      "Thiết kế 3D"
+    ],
+    [
+      "Tên quốc tế",
+      "3D Designer"
+    ],
+    [
+      "Lĩnh vực",
+      "Thiết kế – Đa phương tiện – Sáng tạo số"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sáng tạo thị giác, kỹ thuật phần mềm, sản xuất nội dung số"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "23–40"
+    ],
+    [
+      "Môi trường",
+      "Studio thiết kế, công ty game, công ty quảng cáo, nội thất, kiến trúc, thương mại điện tử, làm tự do"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/phần mềm",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Giám đốc nghệ thuật, nhà thiết kế đồ họa, họa sĩ game, kiến trúc sư, thiết kế nội thất, dựng phim, khách hàng, nhà sản xuất nội dung"
+    ]
+  ],
+  "path": [
+    {
+      "key": "3d-designer",
+      "title": "Nhà thiết kế 3D",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề 3D, thường phụ trách dựng hình, tạo vật liệu, bố trí ánh sáng cơ bản, kết xuất hình ảnh và chỉnh sửa theo phản hồi.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên học chắc hình khối, tỷ lệ, ánh sáng, vật liệu và quy trình dựng cảnh thay vì chỉ chạy theo hiệu ứng hoặc phần mềm mới.",
+      "tasks": [
+        "Dựng hình 3D theo bản phác thảo, bản vẽ hoặc mô tả yêu cầu",
+        "Tạo vật liệu, ánh sáng và góc nhìn cơ bản",
+        "Kết xuất hình ảnh hoặc đoạn chuyển động ngắn",
+        "Sửa sản phẩm theo phản hồi của trưởng nhóm, khách hàng hoặc bộ phận sáng tạo"
+      ],
+      "skills": [
+        "Dựng hình 3D cơ bản",
+        "Ánh sáng và vật liệu",
+        "Bố cục hình ảnh",
+        "Sử dụng ít nhất một phần mềm 3D chính"
+      ],
+      "next": [
+        "Xây dựng hồ sơ năng lực cá nhân có 6–10 sản phẩm tốt",
+        "Nắm chắc quy trình dựng hình, tạo vật liệu, đặt sáng và kết xuất",
+        "Biết tối ưu tệp để tránh cảnh quá nặng hoặc lỗi khi bàn giao",
+        "Rèn khả năng nhận phản hồi và chỉnh sửa nhanh"
+      ],
+      "fdi": {
+        "salary": "15–30 triệu/tháng",
+        "english": "Đọc hiểu yêu cầu thiết kế, tên công cụ, hướng dẫn kỹ thuật và phản hồi cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Biết Blender, 3ds Max, Maya hoặc Cinema 4D; có hồ sơ năng lực rõ ràng; hiểu quy trình làm việc nhóm.",
+        "discipline": "Yêu cầu đúng hạn, đặt tên tệp rõ, quản lý phiên bản tốt và tuân thủ tiêu chuẩn bàn giao."
+      }
+    },
+    {
+      "key": "senior-3d-designer",
+      "title": "Nhà thiết kế 3D cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Vị trí có khả năng xử lý cảnh phức tạp hơn, kiểm soát chất lượng hình ảnh, tối ưu quy trình và tham gia định hướng phong cách cho sản phẩm.",
+      "insight": "Đây là bước chuyển từ làm đúng yêu cầu sang làm đẹp, nhanh, ổn định và có thể hướng dẫn người khác. Người ở cấp này cần hiểu cả kỹ thuật lẫn thẩm mỹ.",
+      "tasks": [
+        "Dựng hình và diễn họa các sản phẩm hoặc không gian phức tạp",
+        "Kiểm soát ánh sáng, vật liệu, bố cục và chất lượng kết xuất",
+        "Tối ưu cảnh, tệp, thời gian kết xuất và quy trình bàn giao",
+        "Hướng dẫn nhà thiết kế 3D mới hoặc phối hợp với các bộ phận khác"
+      ],
+      "skills": [
+        "Diễn họa 3D nâng cao",
+        "Tối ưu cảnh và tệp",
+        "Kiểm soát phong cách hình ảnh",
+        "Giải quyết vấn đề kỹ thuật"
+      ],
+      "next": [
+        "Có năng lực xây dựng quy chuẩn chất lượng hình ảnh cho nhóm",
+        "Biết phân tích yêu cầu khách hàng và đề xuất hướng thể hiện",
+        "Thành thạo quy trình từ ý tưởng đến sản phẩm cuối",
+        "Rèn kỹ năng phản biện thẩm mỹ và hướng dẫn thành viên mới"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, trao đổi phản hồi thiết kế và làm việc với nhóm quốc tế ở mức khá.",
+        "skills": "Thành thạo một phần mềm chính, biết thêm công cụ kết xuất, chỉnh sửa hậu kỳ và quản lý tệp sản xuất.",
+        "discipline": "Yêu cầu cao về chất lượng hình ảnh, tốc độ sửa, lưu trữ tệp và phối hợp đa bộ phận."
+      }
+    },
+    {
+      "key": "3d-team-leader",
+      "title": "Trưởng nhóm 3D",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm thiết kế 3D, phân chia công việc, kiểm soát chất lượng, tiến độ và đảm bảo sản phẩm thống nhất theo định hướng sáng tạo.",
+      "insight": "Trưởng nhóm 3D cần chuyển từ làm sản phẩm cá nhân sang quản lý chất lượng đầu ra của cả nhóm. Thành công phụ thuộc vào khả năng chia việc, phản hồi, đào tạo và giữ tiến độ.",
+      "tasks": [
+        "Phân công nhiệm vụ cho các thành viên trong nhóm 3D",
+        "Kiểm tra chất lượng dựng hình, vật liệu, ánh sáng và kết xuất",
+        "Làm việc với giám đốc nghệ thuật, khách hàng hoặc bộ phận dự án",
+        "Xây dựng thư viện tài nguyên, quy chuẩn tệp và quy trình làm việc"
+      ],
+      "skills": [
+        "Quản lý nhóm sáng tạo",
+        "Kiểm soát chất lượng 3D",
+        "Lập kế hoạch sản xuất",
+        "Phản hồi và đào tạo thành viên"
+      ],
+      "next": [
+        "Có khả năng quản lý nhiều sản phẩm hoặc nhiều cảnh cùng lúc",
+        "Biết lập kế hoạch nhân sự, thời gian và tiêu chuẩn bàn giao",
+        "Phát triển gu thẩm mỹ ổn định để định hướng nhóm",
+        "Rèn kỹ năng trình bày, thương lượng và xử lý phản hồi khó"
+      ],
+      "fdi": {
+        "salary": "50–85 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, nhận phản hồi, viết ghi chú sản xuất và phối hợp với nhóm nước ngoài.",
+        "skills": "Quản lý sản xuất 3D, kiểm soát chất lượng, quy trình tài nguyên số, phần mềm quản lý công việc.",
+        "discipline": "Áp lực cao về tiến độ, tiêu chuẩn hình ảnh, quản lý phiên bản và năng suất nhóm."
+      }
+    },
+    {
+      "key": "3d-director",
+      "title": "Giám đốc 3D",
+      "income": "45–90 triệu/tháng",
+      "desc": "Vai trò quản lý chuyên môn cấp cao, chịu trách nhiệm định hướng chất lượng 3D, quy trình sản xuất, công nghệ, nhân sự và tiêu chuẩn hình ảnh cho dự án hoặc studio.",
+      "insight": "Ở cấp này, năng lực phần mềm không còn là yếu tố duy nhất. Điều quan trọng hơn là định hướng thẩm mỹ, xây dựng quy trình, quản lý chi phí sản xuất và đảm bảo sản phẩm phù hợp mục tiêu kinh doanh.",
+      "tasks": [
+        "Định hướng phong cách và tiêu chuẩn chất lượng 3D",
+        "Xây dựng quy trình sản xuất, thư viện tài nguyên và hệ thống kiểm soát chất lượng",
+        "Quản lý nhiều nhóm hoặc nhiều dự án 3D cùng lúc",
+        "Làm việc với khách hàng, giám đốc sáng tạo, bộ phận kinh doanh và sản xuất"
+      ],
+      "skills": [
+        "Định hướng mỹ thuật 3D",
+        "Quản lý quy trình sản xuất",
+        "Quản lý nhân sự sáng tạo",
+        "Ra quyết định về công nghệ và chất lượng"
+      ],
+      "next": [
+        "Mở rộng năng lực quản trị sáng tạo đa mảng",
+        "Hiểu ngân sách, hiệu quả sản xuất và nhu cầu thị trường",
+        "Xây dựng đội ngũ kế thừa và tiêu chuẩn đào tạo nội bộ",
+        "Phát triển năng lực lãnh đạo sáng tạo ở cấp thương hiệu hoặc studio"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với khách hàng, đối tác, nhóm sản xuất và tiêu chuẩn quốc tế.",
+        "skills": "Quản lý sản xuất 3D, định hướng mỹ thuật, tối ưu quy trình, đánh giá công nghệ mới, lãnh đạo đội ngũ.",
+        "discipline": "Chịu trách nhiệm lớn về chất lượng hình ảnh, tiến độ, chi phí, năng suất và tính nhất quán của sản phẩm."
+      }
+    },
+    {
+      "key": "3d-creative-director",
+      "title": "Giám đốc sáng tạo 3D",
+      "income": "70–200+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình 3D, tập trung vào chiến lược sáng tạo, định vị phong cách, trải nghiệm thị giác, quản trị đội ngũ sáng tạo và giá trị thương mại của sản phẩm 3D.",
+      "insight": "Ở cấp giám đốc sáng tạo 3D, kỹ năng dựng hình chỉ là nền tảng. Điều quan trọng hơn là tư duy thương hiệu, kể chuyện bằng hình ảnh, định hướng trải nghiệm, lãnh đạo sáng tạo và khả năng biến 3D thành lợi thế kinh doanh.",
+      "tasks": [
+        "Xây dựng định hướng sáng tạo 3D cho thương hiệu, dự án hoặc studio",
+        "Dẫn dắt ý tưởng, phong cách hình ảnh và trải nghiệm thị giác",
+        "Quản lý đội ngũ thiết kế, sản xuất, hậu kỳ và các cộng tác viên",
+        "Làm việc với lãnh đạo, khách hàng lớn, đối tác sản xuất và bộ phận kinh doanh"
+      ],
+      "skills": [
+        "Chiến lược sáng tạo",
+        "Lãnh đạo đội ngũ thiết kế",
+        "Kể chuyện bằng hình ảnh",
+        "Định hướng thương hiệu và trải nghiệm thị giác"
+      ],
+      "next": [
+        "Điều hành studio sáng tạo",
+        "Giám đốc sáng tạo đa phương tiện",
+        "Tư vấn hình ảnh 3D cho thương hiệu hoặc dự án lớn",
+        "Phát triển sản phẩm sáng tạo số, game, phim hoạt hình hoặc trải nghiệm tương tác"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô công ty và dự án",
+        "english": "Cần tiếng Anh chuyên nghiệp để trình bày ý tưởng, bảo vệ định hướng sáng tạo, làm việc với khách hàng và đội ngũ quốc tế.",
+        "skills": "Chiến lược sáng tạo, quản trị thương hiệu thị giác, lãnh đạo đa nhóm, quản trị ngân sách sáng tạo, đánh giá công nghệ mới.",
+        "discipline": "Áp lực rất cao về ý tưởng, chất lượng, hiệu quả thương mại, khả năng dẫn dắt đội ngũ và trách nhiệm với hình ảnh thương hiệu."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nha-thiet-ke-3d",
+      "title": "Nhà thiết kế 3D",
+      "short": "Thiết kế hình ảnh, sản phẩm, nhân vật, không gian hoặc bối cảnh 3D theo yêu cầu sáng tạo.",
+      "subtitle": "Vị trí nền tảng trong ngành 3D, có thể làm ở quảng cáo, sản phẩm, nội thất, game hoặc truyền thông số.",
+      "role": "Biến ý tưởng, bản phác thảo, bản vẽ hoặc mô tả thành sản phẩm 3D có tính thẩm mỹ và phù hợp mục tiêu sử dụng.",
+      "responsibilities": [
+        "Đảm bảo sản phẩm 3D đúng yêu cầu, đúng phong cách và đúng thời hạn.",
+        "Phối hợp với thiết kế 2D, nội dung, dựng phim, kiến trúc, nội thất hoặc nhóm game.",
+        "Quản lý tệp, phiên bản, tài nguyên và chất lượng sản phẩm trước khi bàn giao."
+      ],
+      "tasks": [
+        "Dựng mô hình 3D từ bản vẽ, ảnh tham khảo hoặc mô tả.",
+        "Tạo vật liệu, ánh sáng, góc nhìn và bố cục.",
+        "Kết xuất hình ảnh hoặc đoạn chuyển động ngắn.",
+        "Chỉnh sửa sản phẩm theo phản hồi của khách hàng hoặc trưởng nhóm."
+      ],
+      "skills": [
+        "Dựng hình 3D",
+        "Bố cục thị giác",
+        "Ánh sáng và vật liệu",
+        "Hậu kỳ hình ảnh"
+      ],
+      "degree": [
+        "Có thể học từ thiết kế đồ họa, mỹ thuật đa phương tiện, kiến trúc, nội thất, công nghệ game hoặc tự học qua hồ sơ năng lực.",
+        "Bằng cấp là lợi thế, nhưng hồ sơ năng lực thực tế thường quan trọng hơn."
+      ],
+      "day": [
+        "Sáng nhận yêu cầu, kiểm tra tài liệu, ảnh tham khảo và kế hoạch sản phẩm.",
+        "Trong ngày dựng hình, chỉnh vật liệu, đặt sáng, kết xuất thử và xin phản hồi.",
+        "Cuối ngày lưu phiên bản, cập nhật tiến độ và chuẩn bị tệp bàn giao hoặc sửa tiếp."
+      ],
+      "next": "Muốn lên cấp cao cần có gu thẩm mỹ rõ, tốc độ làm việc tốt, khả năng xử lý cảnh phức tạp và hồ sơ năng lực đủ mạnh."
+    },
+    {
+      "key": "dung-hinh-3d",
+      "title": "Dựng hình 3D",
+      "short": "Tập trung tạo mô hình 3D có tỷ lệ, hình khối và cấu trúc chính xác.",
+      "subtitle": "Phù hợp người mạnh về hình khối, chi tiết kỹ thuật và khả năng quan sát.",
+      "role": "Tạo mô hình 3D từ bản vẽ, ảnh tham khảo, vật thật hoặc yêu cầu sản xuất để phục vụ diễn họa, game, phim, quảng cáo hoặc thiết kế sản phẩm.",
+      "responsibilities": [
+        "Đảm bảo mô hình đúng tỷ lệ, đúng hình khối và phù hợp mục đích sử dụng.",
+        "Tối ưu mô hình để không quá nặng, dễ chỉnh sửa và dễ bàn giao.",
+        "Phối hợp với người tạo vật liệu, diễn họa, hoạt họa hoặc lập trình kỹ thuật nếu cần."
+      ],
+      "tasks": [
+        "Phân tích hình khối và cấu trúc đối tượng cần dựng.",
+        "Dựng mô hình theo bản vẽ, ảnh hoặc mô tả.",
+        "Tối ưu lưới mô hình, đặt tên nhóm đối tượng và sắp xếp tệp.",
+        "Sửa mô hình theo phản hồi về tỷ lệ, chi tiết hoặc khả năng sử dụng."
+      ],
+      "skills": [
+        "Tư duy hình khối",
+        "Kỹ thuật dựng mô hình",
+        "Tối ưu lưới mô hình",
+        "Đọc bản vẽ hoặc ảnh tham khảo"
+      ],
+      "degree": [
+        "Phù hợp với người học thiết kế 3D, mỹ thuật, kiến trúc, nội thất, công nghiệp, game hoặc tự học có sản phẩm mẫu.",
+        "Người có nền tảng vẽ tay, điêu khắc số hoặc mô hình sản phẩm sẽ có lợi thế."
+      ],
+      "day": [
+        "Sáng phân tích tài liệu tham khảo và xác định mức độ chi tiết cần dựng.",
+        "Trong ngày dựng mô hình, kiểm tra tỷ lệ, đặt tên lớp và tối ưu cấu trúc.",
+        "Cuối ngày gửi bản xem trước, nhận phản hồi và cập nhật phiên bản."
+      ],
+      "next": "Có thể phát triển thành nhà thiết kế 3D cấp cao, nghệ sĩ nhân vật, nghệ sĩ môi trường, hoặc chuyển sang game art."
+    },
+    {
+      "key": "dien-hoa-3d",
+      "title": "Diễn họa 3D",
+      "short": "Tạo hình ảnh 3D hoàn thiện với ánh sáng, vật liệu, góc nhìn, không gian và cảm xúc thị giác.",
+      "subtitle": "Rất quan trọng trong kiến trúc, nội thất, bất động sản, quảng cáo và thương mại điện tử.",
+      "role": "Biến mô hình hoặc bản thiết kế thành hình ảnh thuyết phục, đẹp, đúng không khí và phục vụ trình bày, bán hàng hoặc truyền thông.",
+      "responsibilities": [
+        "Đảm bảo hình ảnh có chất lượng thẩm mỹ cao và đúng mục tiêu trình bày.",
+        "Kiểm soát ánh sáng, vật liệu, bố cục, màu sắc và cảm giác không gian.",
+        "Phối hợp với kiến trúc sư, thiết kế nội thất, khách hàng hoặc nhóm quảng cáo."
+      ],
+      "tasks": [
+        "Nhận mô hình hoặc bản vẽ để thiết lập cảnh.",
+        "Tạo vật liệu, ánh sáng, camera và bố cục.",
+        "Kết xuất hình ảnh chất lượng cao.",
+        "Hậu kỳ màu sắc, độ tương phản, không khí và chi tiết hình ảnh."
+      ],
+      "skills": [
+        "Ánh sáng 3D",
+        "Vật liệu",
+        "Kết xuất hình ảnh",
+        "Hậu kỳ"
+      ],
+      "degree": [
+        "Phù hợp với người học thiết kế nội thất, kiến trúc, mỹ thuật đa phương tiện, thiết kế đồ họa hoặc tự học 3D.",
+        "Hồ sơ hình ảnh hoàn thiện thường quan trọng hơn bằng cấp."
+      ],
+      "day": [
+        "Sáng kiểm tra mô hình, phong cách tham khảo và yêu cầu góc nhìn.",
+        "Trong ngày chỉnh vật liệu, ánh sáng, camera, kết xuất thử và sửa lỗi.",
+        "Cuối ngày hậu kỳ, gửi bản xem trước và ghi chú các điểm cần điều chỉnh."
+      ],
+      "next": "Có thể phát triển thành diễn họa viên cấp cao, trưởng nhóm 3D, giám đốc 3D hoặc chuyển sang thiết kế nội thất."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Dựng hình 3D",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Ánh sáng và vật liệu",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Bố cục và thẩm mỹ thị giác",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Kết xuất và hậu kỳ",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Tối ưu tệp và quy trình sản xuất",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Blender",
+          "url": ""
+        },
+        {
+          "text": "3ds Max",
+          "url": ""
+        },
+        {
+          "text": "Maya",
+          "url": ""
+        },
+        {
+          "text": "Cinema 4D",
+          "url": ""
+        },
+        {
+          "text": "ZBrush",
+          "url": ""
+        },
+        {
+          "text": "Substance 3D Painter",
+          "url": ""
+        },
+        {
+          "text": "Unreal Engine",
+          "url": ""
+        },
+        {
+          "text": "Photoshop",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ/khóa học",
+      "items": [
+        {
+          "text": "Chứng chỉ thiết kế 3D",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ Blender hoặc Autodesk theo phần mềm sử dụng",
+          "url": ""
+        },
+        {
+          "text": "Khóa học diễn họa kiến trúc – nội thất",
+          "url": ""
+        },
+        {
+          "text": "Khóa học thiết kế tài nguyên game",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Vẽ tay và mỹ thuật nền tảng",
+          "url": ""
+        },
+        {
+          "text": "Thiết kế ánh sáng và màu sắc",
+          "url": ""
+        },
+        {
+          "text": "Tư duy kể chuyện bằng hình ảnh",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh đọc tài liệu phần mềm",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo ý tưởng hình ảnh và ảnh tham khảo",
+      "Cao",
+      "AI có thể tạo ý tưởng, ảnh tham khảo, phong cách ánh sáng và bố cục rất nhanh, giúp rút ngắn giai đoạn tìm hướng hình ảnh."
+    ],
+    [
+      "Dựng mô hình 3D cơ bản",
+      "Trung bình – cao",
+      "Các công cụ tạo mô hình từ ảnh, văn bản hoặc quét vật thể đang phát triển nhanh, nhưng mô hình vẫn cần người kiểm tra cấu trúc, tỷ lệ và khả năng dùng trong sản xuất."
+    ],
+    [
+      "Tạo vật liệu, ánh sáng và kết xuất mẫu",
+      "Trung bình",
+      "AI có thể hỗ trợ gợi ý vật liệu, ánh sáng và hậu kỳ, nhưng sản phẩm chuyên nghiệp vẫn cần người có gu thẩm mỹ và hiểu mục tiêu dự án."
+    ],
+    [
+      "Định hướng phong cách, quản lý sáng tạo và làm việc với khách hàng",
+      "Thấp – trung bình",
+      "AI hỗ trợ sản xuất, nhưng việc hiểu yêu cầu, chọn hướng sáng tạo, bảo vệ ý tưởng và quản lý đội nhóm vẫn cần con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ học thao tác phần mềm; cần học mỹ thuật nền tảng, ánh sáng, màu sắc, bố cục và kể chuyện bằng hình ảnh.",
+      "Biết dùng AI để tạo ảnh tham khảo, thử phong cách, tăng tốc ý tưởng và kiểm tra phương án, nhưng không phụ thuộc hoàn toàn.",
+      "Nâng cấp sang năng lực định hướng hình ảnh, quản lý quy trình, tối ưu tệp và kiểm soát chất lượng sản phẩm.",
+      "Xây dựng hồ sơ năng lực cá nhân có phong cách rõ, không chỉ tập hợp bài tập phần mềm.",
+      "Theo dõi công nghệ mới như dựng hình từ ảnh, quét 3D, mô hình thời gian thực, kết xuất thời gian thực và sản xuất nội dung tương tác."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu 3D tiếp tục mở rộng",
+      "3D không chỉ phục vụ phim, game hay kiến trúc mà ngày càng được dùng trong thương mại điện tử, quảng cáo sản phẩm, bất động sản, giáo dục, sự kiện, thực tế ảo và truyền thông thương hiệu."
+    ],
+    [
+      "AI làm giảm giá trị của sản phẩm 3D đơn giản",
+      "Các sản phẩm mẫu, hình ảnh cơ bản hoặc tài nguyên phổ thông sẽ bị cạnh tranh mạnh bởi công cụ tự động, thư viện mẫu và AI tạo hình ảnh."
+    ],
+    [
+      "Người có gu thẩm mỹ và tư duy sản xuất sẽ đi xa hơn",
+      "Lợi thế dài hạn thuộc về người biết kết hợp thẩm mỹ, kỹ thuật, quy trình, giao tiếp khách hàng và khả năng định hướng phong cách hình ảnh."
+    ],
+    [
+      "3D thời gian thực trở thành lợi thế",
+      "Các công cụ như Unreal Engine giúp 3D tiến gần hơn đến trải nghiệm tương tác, trình diễn sản phẩm, game, mô phỏng và không gian ảo."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Game Art",
+      "url": "/nghe-nghiep/game-art",
+      "desc": "Phù hợp người muốn chuyển từ dựng hình, vật liệu và nhân vật 3D sang thiết kế tài nguyên, môi trường hoặc nhân vật cho game."
+    },
+    {
+      "title": "Thiết kế nội thất",
+      "url": "/nghe-nghiep/thiet-ke-noi-that",
+      "desc": "Phù hợp người mạnh về diễn họa không gian, ánh sáng, vật liệu, bố cục và muốn tham gia sâu hơn vào thiết kế công năng, thẩm mỹ nội thất."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Sau sáp nhập với Bình Dương và Bà Rịa – Vũng Tàu, khu vực TP.HCM mở rộng có nhu cầu lớn về 3D cho quảng cáo, thương mại điện tử, game, bất động sản, nội thất, sản phẩm công nghiệp và truyền thông thương hiệu."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều studio sáng tạo, công ty truyền thông, kiến trúc – nội thất, bất động sản, giáo dục số và dự án thương hiệu cần thiết kế 3D."
+    ],
+    [
+      "Đà Nẵng mở rộng",
+      "Cao",
+      "Sau sáp nhập với Quảng Nam, Đà Nẵng mở rộng có tiềm năng ở mảng du lịch, bất động sản, nội thất, truyền thông số, sản phẩm địa phương và dịch vụ sáng tạo."
+    ],
+    [
+      "Hải Phòng mở rộng",
+      "Trung bình – cao",
+      "Sau sáp nhập với Hải Dương, khu vực này có nhu cầu 3D trong công nghiệp, logistics, bất động sản, nhà xưởng, trình diễn sản phẩm và truyền thông doanh nghiệp."
+    ],
+    [
+      "Cần Thơ mở rộng",
+      "Trung bình",
+      "Sau sáp nhập với Sóc Trăng và Hậu Giang, nhu cầu 3D có thể đến từ bất động sản, giáo dục, thương mại, truyền thông địa phương, sản phẩm nông nghiệp và dịch vụ số."
+    ],
+    [
+      "Làm từ xa cho thị trường quốc tế",
+      "Cao",
+      "Thiết kế 3D có lợi thế làm từ xa nếu có hồ sơ năng lực tốt, tiếng Anh đủ dùng và khả năng bàn giao tệp đúng tiêu chuẩn."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực thường đến từ deadline gấp, yêu cầu sửa nhiều vòng và thời gian kết xuất lâu.",
+        "Khách hàng hoặc trưởng nhóm có thể mô tả cảm tính, khiến người làm 3D phải tự diễn giải và đề xuất phương án.",
+        "Dự án lớn dễ phát sinh lỗi tệp, lỗi vật liệu, lỗi ánh sáng, cảnh quá nặng hoặc không đồng nhất phong cách."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Công việc văn phòng hoặc làm từ xa có thể linh hoạt hơn một số nghề hiện trường, nhưng giai đoạn sát hạn vẫn dễ phải làm thêm giờ.",
+        "Người làm tự do có quyền chọn dự án nhưng phải tự quản lý khách hàng, hợp đồng, thanh toán và lịch làm việc.",
+        "Khi lên quản lý, thời gian làm phần mềm giảm nhưng áp lực phản hồi khách hàng, duyệt chất lượng và quản lý đội nhóm tăng lên."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau cổ, đau lưng và căng cơ tay.",
+        "Làm đêm để kịp kết xuất hoặc sửa file có thể ảnh hưởng giấc ngủ và tinh thần.",
+        "Cần quản lý thời gian nghỉ mắt, tư thế ngồi, thiết bị làm việc và tránh phụ thuộc vào làm đêm kéo dài."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Biết phần mềm không đồng nghĩa với làm 3D đẹp; thẩm mỹ, ánh sáng và bố cục mới quyết định chất lượng cảm nhận.",
+        "Hồ sơ năng lực quan trọng hơn bằng cấp trong nhiều vị trí tuyển dụng 3D.",
+        "Người chỉ làm theo mẫu dễ bị cạnh tranh bởi thư viện có sẵn và AI; người có phong cách, tư duy sản xuất và khả năng giải quyết yêu cầu thật sẽ có giá trị cao hơn."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học phần mềm mà bỏ qua mỹ thuật nền tảng, ánh sáng, màu sắc và bố cục.",
+    "Làm sản phẩm theo phong cách rời rạc, không xây dựng hồ sơ năng lực có định hướng.",
+    "Không biết tối ưu tệp, khiến cảnh nặng, khó sửa và khó bàn giao cho nhóm khác.",
+    "Phụ thuộc quá nhiều vào mẫu có sẵn hoặc AI mà không hiểu cấu trúc hình ảnh.",
+    "Không cập nhật công nghệ mới như kết xuất thời gian thực, quét 3D, dựng hình bằng AI và quy trình sản xuất tài nguyên số."
+  ],
+  "faq": [
+    [
+      "Nghề 3D Design có cần vẽ tay giỏi không?",
+      "Không bắt buộc phải vẽ tay rất giỏi, nhưng có nền tảng vẽ, quan sát, tỷ lệ, ánh sáng và bố cục sẽ giúp tiến bộ nhanh hơn. Người không giỏi vẽ tay vẫn có thể làm tốt nếu rèn tư duy hình khối và thẩm mỹ thị giác."
+    ],
+    [
+      "Nghề 3D Design có dễ xin việc không?",
+      "Có cơ hội nếu có hồ sơ năng lực tốt. Nhà tuyển dụng thường đánh giá sản phẩm thực tế, khả năng dùng phần mềm, gu thẩm mỹ, tốc độ sửa và khả năng phối hợp hơn là chỉ nhìn bằng cấp."
+    ],
+    [
+      "Người mới nên học phần mềm nào trước?",
+      "Blender là lựa chọn tốt để bắt đầu vì phổ biến và có cộng đồng lớn. Nếu theo kiến trúc – nội thất có thể học thêm 3ds Max, Corona hoặc V-Ray. Nếu theo game hoặc trải nghiệm tương tác nên tìm hiểu Maya, ZBrush, Substance 3D Painter và Unreal Engine."
+    ],
+    [
+      "AI có làm nghề 3D Design mất việc không?",
+      "AI sẽ ảnh hưởng mạnh đến các sản phẩm đơn giản, ý tưởng mẫu và một phần dựng hình cơ bản. Tuy nhiên, công việc cần thẩm mỹ cao, hiểu yêu cầu khách hàng, tối ưu sản xuất, quản lý phong cách và lãnh đạo sáng tạo vẫn cần con người."
+    ],
+    [
+      "Mất bao lâu để làm được nghề 3D?",
+      "Nếu học tập trung, người mới có thể làm sản phẩm cơ bản sau 6–12 tháng. Để đi làm ổn định thường cần 1–2 năm rèn hồ sơ năng lực. Để lên cấp cao cần nhiều năm trải nghiệm dự án thật và khả năng xử lý yêu cầu phức tạp."
+    ],
+    [
+      "3D Design khác Game Art như thế nào?",
+      "3D Design rộng hơn, có thể phục vụ quảng cáo, sản phẩm, kiến trúc, nội thất, phim, truyền thông và thương mại điện tử. Game Art tập trung vào tài nguyên dùng trong game như nhân vật, môi trường, vật phẩm, tối ưu cho công cụ game và trải nghiệm chơi."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học FPT",
+      "strength": "Có môi trường liên quan đến thiết kế mỹ thuật số, công nghệ, game và sản phẩm số.",
+      "url": ""
+    },
+    {
+      "name": "Đại học RMIT Việt Nam",
+      "strength": "Phù hợp người muốn học thiết kế, truyền thông số, sáng tạo đa phương tiện và môi trường quốc tế.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kiến trúc TP.HCM",
+      "strength": "Có nền tảng tốt cho người muốn theo diễn họa kiến trúc, nội thất, không gian và hình ảnh 3D.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Mỹ thuật Công nghiệp",
+      "strength": "Mạnh về mỹ thuật ứng dụng, thiết kế, tạo hình và nền tảng thẩm mỹ.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sân khấu – Điện ảnh TP.HCM",
+      "strength": "Phù hợp người quan tâm đến hình ảnh, phim, hoạt hình, hậu kỳ và sản xuất nội dung thị giác.",
+      "url": ""
+    }
+  ],
+  "conclusion": "3D Design là nghề có nhiều cơ hội trong nền kinh tế sáng tạo số, đặc biệt khi thương hiệu, bất động sản, game, thương mại điện tử và truyền thông ngày càng cần hình ảnh 3D chất lượng cao. Tuy nhiên, nghề này cũng chịu tác động mạnh từ AI và thư viện mẫu, khiến người chỉ biết thao tác phần mềm dễ bị cạnh tranh. Để đi xa, người làm 3D cần xây nền thẩm mỹ vững, biết dùng công nghệ mới, có hồ sơ năng lực rõ phong cách, hiểu quy trình sản xuất và phát triển năng lực định hướng hình ảnh ở cấp cao."
+}

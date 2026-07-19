@@ -1,0 +1,694 @@
+{
+  "context": {
+    "field": "Công nghệ thông tin – Dữ liệu – AI",
+    "fieldUrl": "/linh-vuc/cong-nghe-thong-tin-du-lieu-ai",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "An ninh mạng",
+  "lead": "An ninh mạng là nghề phù hợp với người cẩn thận, tư duy logic tốt, thích điều tra sự cố, bảo vệ hệ thống và theo dõi các mối đe dọa số. Đây là nghề có nhu cầu tăng mạnh khi doanh nghiệp phụ thuộc nhiều hơn vào dữ liệu, điện toán đám mây, giao dịch số và AI. Để đi xa, người làm an ninh mạng cần vượt khỏi việc chỉ dùng công cụ, phát triển năng lực hiểu hệ thống, phát hiện rủi ro, phản ứng sự cố, kiểm thử bảo mật, quản trị chính sách và truyền đạt rủi ro cho lãnh đạo.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Tư duy điều tra",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Thích bảo vệ hệ thống",
+        "ci-good"
+      ],
+      [
+        "Có thể phải trực ca",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người chủ quan với rủi ro",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Khả năng chịu áp lực",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Có tư duy phòng thủ, luôn đặt câu hỏi hệ thống có thể bị tấn công như thế nào.",
+      "Cẩn thận với nhật ký hệ thống, cảnh báo, quyền truy cập và dấu hiệu bất thường.",
+      "Hiểu nền tảng mạng, hệ điều hành, ứng dụng, dữ liệu và điện toán đám mây.",
+      "Biết truyền đạt rủi ro bảo mật bằng ngôn ngữ dễ hiểu cho kỹ thuật, vận hành và lãnh đạo."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "An ninh mạng"
+    ],
+    [
+      "Tên quốc tế",
+      "Cybersecurity"
+    ],
+    [
+      "Lĩnh vực",
+      "Công nghệ thông tin – dữ liệu – AI"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, bảo mật, điều tra, quản trị rủi ro"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–45"
+    ],
+    [
+      "Môi trường",
+      "Trung tâm vận hành bảo mật, phòng công nghệ, ngân hàng, tài chính, viễn thông, thương mại điện tử, doanh nghiệp lớn"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật công nghệ và mối đe dọa",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Quản trị hệ thống, DevOps, Cloud Engineer, lập trình viên, pháp chế, kiểm toán nội bộ, quản trị rủi ro, ban lãnh đạo, đối tác bảo mật"
+    ]
+  ],
+  "path": [
+    {
+      "key": "cybersecurity-specialist",
+      "title": "Chuyên viên an ninh mạng",
+      "income": "15–30 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề an ninh mạng, thường phụ trách theo dõi cảnh báo, kiểm tra cấu hình bảo mật, xử lý sự cố cơ bản và hỗ trợ bảo vệ hệ thống.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học chắc mạng máy tính, hệ điều hành, nhật ký hệ thống, nguyên lý tấn công – phòng thủ và quy trình phản ứng sự cố thay vì chỉ học công cụ.",
+      "tasks": [
+        "Theo dõi cảnh báo bảo mật",
+        "Kiểm tra nhật ký hệ thống và dấu hiệu bất thường",
+        "Hỗ trợ xử lý sự cố bảo mật cơ bản",
+        "Kiểm tra cấu hình tài khoản, quyền truy cập và thiết bị"
+      ],
+      "skills": [
+        "Mạng máy tính",
+        "Hệ điều hành",
+        "Phân tích nhật ký",
+        "Tư duy điều tra sự cố"
+      ],
+      "next": [
+        "Nắm chắc TCP/IP, DNS, HTTP, hệ điều hành Linux và Windows",
+        "Hiểu các dạng tấn công phổ biến như lừa đảo, mã độc, dò quét, khai thác lỗ hổng",
+        "Biết dùng công cụ giám sát và phân tích cảnh báo bảo mật",
+        "Rèn kỹ năng ghi chép sự cố, báo cáo rõ ràng và làm việc theo quy trình"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng",
+        "english": "Đọc hiểu cảnh báo, tài liệu kỹ thuật, báo cáo lỗ hổng và trao đổi sự cố cơ bản bằng tiếng Anh là lợi thế lớn.",
+        "skills": "Mạng, hệ điều hành, phân tích nhật ký, công cụ giám sát bảo mật, quy trình phản ứng sự cố.",
+        "discipline": "Yêu cầu tuân thủ quy trình nghiêm ngặt, bảo mật thông tin, ghi nhận sự cố đầy đủ và xử lý đúng cấp độ ưu tiên."
+      }
+    },
+    {
+      "key": "senior-cybersecurity-specialist",
+      "title": "Chuyên viên cấp cao",
+      "income": "30–60 triệu/tháng",
+      "desc": "Vị trí có khả năng phân tích sự cố phức tạp, đánh giá rủi ro, kiểm tra lỗ hổng, đề xuất biện pháp bảo vệ và hướng dẫn thành viên mới.",
+      "insight": "Đây là bước chuyển từ người theo dõi cảnh báo sang người phân tích và ra quyết định kỹ thuật. Chuyên viên cấp cao cần hiểu hệ thống đủ sâu để phân biệt cảnh báo giả, rủi ro thật và mức độ ưu tiên xử lý.",
+      "tasks": [
+        "Phân tích sự cố bảo mật phức tạp",
+        "Đánh giá lỗ hổng và rủi ro hệ thống",
+        "Đề xuất biện pháp giảm thiểu rủi ro",
+        "Hướng dẫn chuyên viên mới trong nhóm"
+      ],
+      "skills": [
+        "Phân tích sự cố",
+        "Đánh giá lỗ hổng",
+        "Bảo mật ứng dụng và hạ tầng",
+        "Viết báo cáo kỹ thuật"
+      ],
+      "next": [
+        "Hiểu sâu mô hình tấn công và phòng thủ",
+        "Biết xây dựng quy trình xử lý sự cố",
+        "Có khả năng phối hợp với DevOps, hạ tầng, ứng dụng và pháp chế",
+        "Rèn kỹ năng trình bày rủi ro cho quản lý không chuyên kỹ thuật"
+      ],
+      "fdi": {
+        "salary": "45–90 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên sâu, báo cáo kiểm thử, thông tin lỗ hổng và có thể trao đổi sự cố với nhóm quốc tế.",
+        "skills": "Điều tra sự cố, săn tìm mối đe dọa, kiểm thử bảo mật, bảo mật đám mây, bảo mật ứng dụng và viết báo cáo.",
+        "discipline": "Yêu cầu cao về bảo mật dữ liệu, phân loại rủi ro chính xác, phản ứng nhanh và phối hợp chặt với nhiều bộ phận."
+      }
+    },
+    {
+      "key": "cybersecurity-team-lead",
+      "title": "Trưởng nhóm an ninh mạng",
+      "income": "50–100 triệu/tháng",
+      "desc": "Quản lý nhóm an ninh mạng, chịu trách nhiệm phân công giám sát, xử lý sự cố, kiểm tra rủi ro, chuẩn hóa quy trình và nâng cao năng lực phòng thủ.",
+      "insight": "Trưởng nhóm an ninh mạng cần chuyển từ chuyên gia cá nhân sang người tổ chức năng lực bảo vệ hệ thống. Thành công phụ thuộc vào quy trình, con người, công cụ, báo cáo và khả năng ưu tiên rủi ro.",
+      "tasks": [
+        "Phân công và kiểm soát công việc của nhóm bảo mật",
+        "Điều phối xử lý sự cố an ninh mạng",
+        "Xây dựng quy trình giám sát, cảnh báo và phản ứng sự cố",
+        "Báo cáo rủi ro, sự cố và hiệu quả bảo mật cho quản lý"
+      ],
+      "skills": [
+        "Lãnh đạo kỹ thuật",
+        "Quản lý sự cố",
+        "Quản trị rủi ro bảo mật",
+        "Phối hợp liên phòng ban"
+      ],
+      "next": [
+        "Biết xây dựng lộ trình bảo mật theo mức độ trưởng thành của doanh nghiệp",
+        "Hiểu ngân sách, nhà cung cấp, công cụ và ưu tiên đầu tư bảo mật",
+        "Có khả năng làm việc với kiểm toán, pháp chế, quản trị rủi ro và lãnh đạo",
+        "Rèn năng lực quản lý con người, đào tạo đội nhóm và truyền thông nội bộ"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày rủi ro, viết báo cáo và phối hợp với đội bảo mật khu vực hoặc toàn cầu.",
+        "skills": "Quản lý trung tâm vận hành bảo mật, phản ứng sự cố, quản lý lỗ hổng, quản trị rủi ro và bảo mật đám mây.",
+        "discipline": "Áp lực cao về thời gian phản ứng, tuân thủ quy trình, minh bạch báo cáo và trách nhiệm với hệ thống quan trọng."
+      }
+    },
+    {
+      "key": "information-security-manager",
+      "title": "Quản lý an ninh thông tin",
+      "income": "80–180 triệu/tháng",
+      "desc": "Vai trò quản lý cấp trung, chịu trách nhiệm xây dựng chương trình an ninh thông tin, chính sách, kiểm soát rủi ro, tuân thủ, ứng phó sự cố và phối hợp với các bộ phận kinh doanh.",
+      "insight": "Ở cấp quản lý an ninh thông tin, kỹ thuật vẫn quan trọng nhưng không còn là toàn bộ. Người làm tốt cần biết cân bằng giữa bảo mật, chi phí, vận hành, tuân thủ và mục tiêu kinh doanh.",
+      "tasks": [
+        "Xây dựng chính sách và tiêu chuẩn an ninh thông tin",
+        "Quản lý rủi ro bảo mật trên hệ thống, ứng dụng, dữ liệu và nhà cung cấp",
+        "Điều phối kiểm toán, tuân thủ và phản ứng sự cố nghiêm trọng",
+        "Làm việc với lãnh đạo, pháp chế, công nghệ, vận hành và đối tác"
+      ],
+      "skills": [
+        "Quản trị an ninh thông tin",
+        "Quản lý rủi ro",
+        "Tuân thủ và kiểm toán",
+        "Quản lý ngân sách và nhà cung cấp"
+      ],
+      "next": [
+        "Hiểu chiến lược bảo mật cấp doanh nghiệp",
+        "Có năng lực quản trị dữ liệu, quyền riêng tư và rủi ro bên thứ ba",
+        "Biết xây dựng văn hóa an toàn thông tin trong tổ chức",
+        "Phát triển năng lực lãnh đạo cấp cao và báo cáo cho ban điều hành"
+      ],
+      "fdi": {
+        "salary": "130–280 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với kiểm toán quốc tế, tập đoàn mẹ, đối tác bảo mật và lãnh đạo khu vực.",
+        "skills": "Quản trị an ninh thông tin, quản trị rủi ro, tuân thủ, bảo mật dữ liệu, quản lý chương trình bảo mật và lãnh đạo đội nhóm.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm về chính sách, tuân thủ, sự cố nghiêm trọng, ngân sách và năng lực phòng thủ tổng thể."
+      }
+    },
+    {
+      "key": "chief-information-security-officer",
+      "title": "Giám đốc an ninh thông tin",
+      "income": "180–600+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình an ninh mạng, chịu trách nhiệm chiến lược an ninh thông tin, quản trị rủi ro số, bảo vệ dữ liệu, tuân thủ, khả năng phục hồi và niềm tin số của doanh nghiệp.",
+      "insight": "Ở cấp giám đốc an ninh thông tin, kỹ thuật chỉ là nền tảng. Điều quan trọng hơn là tư duy quản trị rủi ro, chiến lược bảo mật, năng lực làm việc với ban lãnh đạo, pháp lý, kiểm toán, khách hàng lớn và cơ quan quản lý.",
+      "tasks": [
+        "Xây dựng chiến lược an ninh thông tin toàn doanh nghiệp",
+        "Quản trị rủi ro bảo mật, dữ liệu, tuân thủ và nhà cung cấp",
+        "Điều hành phản ứng với sự cố nghiêm trọng",
+        "Báo cáo cho ban điều hành, hội đồng quản trị, kiểm toán và đối tác chiến lược"
+      ],
+      "skills": [
+        "Chiến lược an ninh thông tin",
+        "Lãnh đạo cấp cao",
+        "Quản trị rủi ro doanh nghiệp",
+        "Truyền thông khủng hoảng bảo mật"
+      ],
+      "next": [
+        "Giám đốc rủi ro công nghệ",
+        "Cố vấn an ninh mạng cấp cao",
+        "Thành viên ban điều hành",
+        "Tư vấn chiến lược bảo mật cho doanh nghiệp lớn"
+      ],
+      "fdi": {
+        "salary": "300–900+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh điều hành để báo cáo rủi ro, làm việc với tập đoàn, kiểm toán quốc tế, khách hàng lớn và cơ quan quản lý.",
+        "skills": "Chiến lược bảo mật, quản trị rủi ro, bảo mật dữ liệu, tuân thủ, quản lý khủng hoảng, lãnh đạo tổ chức và truyền thông cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, quyết đoán, chịu trách nhiệm với sự cố, dữ liệu, uy tín và niềm tin của doanh nghiệp."
+      }
+    }
+  ],
+"jobs": [
+  {
+    "key": "chuyen-vien-soc",
+    "title": "Chuyên viên SOC",
+    "short": "Giám sát hệ thống an ninh mạng, phát hiện cảnh báo và xử lý sự cố bảo mật ban đầu.",
+    "subtitle": "Vị trí phổ biến cho người bắt đầu trong an ninh mạng phòng thủ.",
+    "role": "Theo dõi các cảnh báo bảo mật từ hệ thống giám sát, phân tích dấu hiệu bất thường và phối hợp xử lý sự cố an ninh mạng.",
+    "responsibilities": [
+      "Giám sát cảnh báo bảo mật từ hệ thống SIEM, tường lửa, máy chủ, thiết bị đầu cuối và hệ thống mạng.",
+      "Phân loại mức độ nghiêm trọng của cảnh báo.",
+      "Phối hợp với đội hạ tầng, ứng dụng và bảo mật để xử lý sự cố.",
+      "Ghi nhận, báo cáo và cập nhật tình trạng sự cố theo quy trình."
+    ],
+    "tasks": [
+      "Theo dõi bảng điều khiển cảnh báo bảo mật.",
+      "Kiểm tra nhật ký hệ thống, địa chỉ IP, tài khoản và hành vi bất thường.",
+      "Phân tích cảnh báo lừa đảo, mã độc, đăng nhập bất thường hoặc truy cập trái phép.",
+      "Chuyển tiếp sự cố nghiêm trọng cho cấp cao hơn.",
+      "Lập báo cáo ca trực và cập nhật hồ sơ sự cố."
+    ],
+    "skills": [
+      "Hiểu mạng máy tính",
+      "Đọc nhật ký hệ thống",
+      "SIEM",
+      "Phân tích cảnh báo",
+      "Tư duy điều tra sự cố"
+    ],
+    "degree": [
+      "Cao đẳng hoặc đại học công nghệ thông tin, an toàn thông tin, mạng máy tính hoặc ngành liên quan.",
+      "Có thể bắt đầu từ nền tảng quản trị hệ thống, quản trị mạng hoặc hỗ trợ kỹ thuật nếu học thêm bảo mật."
+    ],
+    "day": [
+      "Đầu ca kiểm tra các cảnh báo tồn đọng và tình trạng hệ thống giám sát.",
+      "Trong ca theo dõi cảnh báo, phân tích nhật ký và xác minh dấu hiệu bất thường.",
+      "Cuối ca cập nhật báo cáo, bàn giao sự cố chưa xử lý xong và ghi chú các rủi ro cần theo dõi."
+    ],
+    "next": "Muốn phát triển cần học sâu điều tra sự cố, phân tích mã độc cơ bản, mạng máy tính, hệ điều hành, SIEM nâng cao và quy trình ứng cứu sự cố."
+  },
+  {
+    "key": "chuyen-vien-bao-mat",
+    "title": "Chuyên viên bảo mật",
+    "short": "Triển khai, kiểm tra và duy trì các biện pháp bảo vệ hệ thống, dữ liệu, tài khoản và hạ tầng công nghệ.",
+    "subtitle": "Vai trò tổng quát trong an ninh thông tin doanh nghiệp.",
+    "role": "Đảm bảo hệ thống công nghệ của doanh nghiệp được cấu hình an toàn, kiểm soát truy cập hợp lý và tuân thủ các yêu cầu bảo mật nội bộ.",
+    "responsibilities": [
+      "Kiểm tra cấu hình bảo mật của hệ thống, mạng, máy chủ, ứng dụng và tài khoản.",
+      "Triển khai chính sách bảo mật và kiểm soát truy cập.",
+      "Phối hợp xử lý lỗ hổng, cảnh báo và rủi ro bảo mật.",
+      "Hỗ trợ đào tạo nhận thức bảo mật cho nhân viên."
+    ],
+    "tasks": [
+      "Rà soát quyền truy cập của người dùng.",
+      "Kiểm tra cấu hình bảo mật trên hệ thống.",
+      "Theo dõi bản vá bảo mật và lỗ hổng đã công bố.",
+      "Hỗ trợ xử lý cảnh báo bảo mật hoặc sự cố nội bộ.",
+      "Viết tài liệu hướng dẫn và quy trình bảo mật."
+    ],
+    "skills": [
+      "Mạng máy tính",
+      "Hệ điều hành",
+      "Quản lý truy cập",
+      "Kiểm soát lỗ hổng",
+      "Chính sách an ninh thông tin"
+    ],
+    "degree": [
+      "Đại học hoặc cao đẳng công nghệ thông tin, an toàn thông tin, khoa học máy tính, mạng máy tính hoặc ngành liên quan.",
+      "Người có kinh nghiệm quản trị hệ thống, quản trị mạng hoặc vận hành công nghệ có thể chuyển sang nếu học thêm bảo mật."
+    ],
+    "day": [
+      "Sáng kiểm tra cảnh báo bảo mật, yêu cầu truy cập và các công việc rà soát hệ thống.",
+      "Trong ngày phối hợp với hạ tầng, ứng dụng, nhân sự hoặc phòng ban liên quan để xử lý vấn đề bảo mật.",
+      "Cuối ngày cập nhật trạng thái rủi ro, bản vá, quyền truy cập và báo cáo công việc."
+    ],
+    "next": "Có thể phát triển theo hướng chuyên sâu bảo mật hạ tầng, bảo mật ứng dụng, quản trị rủi ro, SOC hoặc quản lý an ninh thông tin."
+  },
+  {
+    "key": "kiem-thu-xam-nhap",
+    "title": "Kiểm thử xâm nhập",
+    "short": "Mô phỏng tấn công có kiểm soát để phát hiện lỗ hổng bảo mật trong hệ thống, ứng dụng hoặc hạ tầng.",
+    "subtitle": "Phù hợp người thích kỹ thuật tấn công giả lập, tư duy phân tích sâu và kiểm tra giới hạn hệ thống.",
+    "role": "Đánh giá khả năng bị tấn công của hệ thống bằng các kỹ thuật kiểm thử hợp pháp, có phạm vi rõ ràng và được doanh nghiệp cho phép.",
+    "responsibilities": [
+      "Kiểm tra lỗ hổng bảo mật trong ứng dụng, mạng, máy chủ hoặc hệ thống nội bộ.",
+      "Thực hiện kiểm thử trong phạm vi được phê duyệt.",
+      "Ghi nhận bằng chứng kỹ thuật và mức độ rủi ro.",
+      "Đề xuất cách khắc phục lỗ hổng cho đội kỹ thuật."
+    ],
+    "tasks": [
+      "Thu thập thông tin trong phạm vi kiểm thử được cho phép.",
+      "Kiểm tra lỗ hổng ứng dụng web, API, mạng hoặc máy chủ.",
+      "Xác minh mức độ ảnh hưởng của lỗ hổng.",
+      "Viết báo cáo kiểm thử xâm nhập.",
+      "Trao đổi với đội phát triển hoặc hạ tầng về phương án khắc phục."
+    ],
+    "skills": [
+      "Bảo mật ứng dụng web",
+      "Mạng máy tính",
+      "Linux",
+      "Phân tích lỗ hổng",
+      "Viết báo cáo kỹ thuật"
+    ],
+    "degree": [
+      "Đại học công nghệ thông tin, an toàn thông tin, khoa học máy tính hoặc ngành liên quan là lợi thế.",
+      "Có thể tự học nếu có nền tảng mạng, hệ điều hành, lập trình cơ bản và thực hành trong môi trường hợp pháp."
+    ],
+    "day": [
+      "Sáng rà soát phạm vi kiểm thử, mục tiêu và tài liệu hệ thống.",
+      "Trong ngày thực hiện kiểm thử, ghi nhận phát hiện, xác minh lỗ hổng và lưu bằng chứng.",
+      "Cuối ngày tổng hợp kết quả, cập nhật báo cáo và trao đổi với nhóm kỹ thuật về rủi ro chính."
+    ],
+    "next": "Muốn đi xa cần học sâu bảo mật ứng dụng, kiểm thử API, bảo mật đám mây, kỹ thuật phòng thủ, viết báo cáo rõ ràng và tuân thủ đạo đức nghề nghiệp."
+  }  
+],
+  "skills": [
+    {
+      "name": "Mạng máy tính",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Hệ điều hành Linux/Windows",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích sự cố bảo mật",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý lỗ hổng",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Quản trị rủi ro an ninh thông tin",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ và nền tảng",
+      "items": [
+        {
+          "text": "SIEM",
+          "url": ""
+        },
+        {
+          "text": "EDR",
+          "url": ""
+        },
+        {
+          "text": "Wireshark",
+          "url": ""
+        },
+        {
+          "text": "Burp Suite",
+          "url": ""
+        },
+        {
+          "text": "Nmap",
+          "url": ""
+        },
+        {
+          "text": "Splunk / Elastic",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Kiến thức nền tảng",
+      "items": [
+        {
+          "text": "Mạng TCP/IP",
+          "url": ""
+        },
+        {
+          "text": "Linux",
+          "url": ""
+        },
+        {
+          "text": "Windows Server",
+          "url": ""
+        },
+        {
+          "text": "Bảo mật ứng dụng web",
+          "url": ""
+        },
+        {
+          "text": "Bảo mật đám mây",
+          "url": ""
+        },
+        {
+          "text": "Mật mã học cơ bản",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Security+",
+          "url": ""
+        },
+        {
+          "text": "CEH",
+          "url": ""
+        },
+        {
+          "text": "CISSP",
+          "url": ""
+        },
+        {
+          "text": "CISM",
+          "url": ""
+        },
+        {
+          "text": "OSCP",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh an ninh mạng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Phân loại cảnh báo bảo mật",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ gom nhóm cảnh báo, phát hiện bất thường, giảm cảnh báo giả và gợi ý mức độ ưu tiên xử lý."
+    ],
+    [
+      "Phân tích nhật ký và sự kiện",
+      "Trung bình – cao",
+      "AI có thể giúp tóm tắt nhật ký, phát hiện mẫu bất thường và hỗ trợ điều tra ban đầu nhanh hơn."
+    ],
+    [
+      "Viết báo cáo bảo mật",
+      "Trung bình",
+      "AI có thể hỗ trợ cấu trúc báo cáo, diễn giải phát hiện và tạo khuyến nghị mẫu, nhưng vẫn cần chuyên gia kiểm tra độ chính xác."
+    ],
+    [
+      "Ra quyết định xử lý sự cố nghiêm trọng",
+      "Thấp",
+      "Các sự cố nghiêm trọng liên quan đến dữ liệu, pháp lý, vận hành và uy tín vẫn cần con người đánh giá bối cảnh và chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học nền tảng mạng, hệ điều hành, ứng dụng và đám mây thay vì chỉ học công cụ bảo mật.",
+      "Biết dùng AI để tăng tốc phân tích cảnh báo, nhật ký, báo cáo và điều tra sự cố nhưng không phụ thuộc mù quáng.",
+      "Phát triển năng lực săn tìm mối đe dọa, phản ứng sự cố và đánh giá rủi ro thực tế.",
+      "Hiểu bảo mật đám mây, bảo mật ứng dụng, quản lý danh tính và bảo vệ dữ liệu.",
+      "Rèn kỹ năng giao tiếp rủi ro với lãnh đạo, pháp chế, vận hành và các nhóm kỹ thuật khác."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu an ninh mạng tiếp tục tăng",
+      "Doanh nghiệp ngày càng phụ thuộc vào dữ liệu, hệ thống số, điện toán đám mây, giao dịch trực tuyến và chuỗi cung ứng công nghệ."
+    ],
+    [
+      "Công việc giám sát thủ công sẽ được tự động hóa nhiều hơn",
+      "AI và nền tảng bảo mật hiện đại sẽ hỗ trợ phân tích cảnh báo, phát hiện bất thường và ưu tiên sự cố."
+    ],
+    [
+      "Người hiểu rủi ro và hệ thống sẽ có giá trị cao",
+      "Thị trường sẽ ưu tiên người biết kết hợp kỹ thuật, quy trình, tuân thủ, phản ứng sự cố và truyền đạt rủi ro cho doanh nghiệp."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "DevOps",
+      "url": "/nghe-nghiep/devops",
+      "desc": "Phù hợp người muốn mở rộng từ bảo mật sang triển khai, tự động hóa, vận hành hệ thống và tích hợp bảo mật vào quy trình phát triển."
+    },
+    {
+      "title": "Cloud Engineer (Kỹ sư điện toán đám mây)",
+      "url": "/nghe-nghiep/cloud-engineer",
+      "desc": "Phù hợp người muốn chuyên sâu hạ tầng đám mây, mạng, quyền truy cập, bảo mật tài nguyên và vận hành nền tảng."
+    },
+    {
+      "title": "Quản trị hệ thống & hạ tầng IT",
+      "url": "/nghe-nghiep/quan-tri-he-thong-ha-tang-it",
+      "desc": "Gần với an ninh mạng ở nền tảng máy chủ, mạng, tài khoản, thiết bị, vận hành và kiểm soát truy cập."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Nhu cầu lớn từ ngân hàng, tài chính, thương mại điện tử, công nghệ, bán lẻ, logistics, bảo hiểm và doanh nghiệp chuyển đổi số."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều ngân hàng, viễn thông, cơ quan, doanh nghiệp lớn, công ty công nghệ và đơn vị an toàn thông tin."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có nhu cầu từ công ty phần mềm, trung tâm công nghệ, dịch vụ thuê ngoài và vận hành hệ thống từ xa."
+    ],
+    [
+      "Làm việc từ xa",
+      "Cao",
+      "Một số vị trí phân tích, kiểm thử, tư vấn và giám sát có thể làm từ xa, nhưng nhiều vai trò vẫn cần trực hệ thống hoặc phối hợp nội bộ."
+    ],
+    [
+      "Thị trường quốc tế",
+      "Cao",
+      "Người có tiếng Anh, chứng chỉ tốt và kinh nghiệm thực chiến có cơ hội làm cho doanh nghiệp toàn cầu hoặc đội bảo mật khu vực."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao khi có sự cố bảo mật, rò rỉ dữ liệu, mã độc, tấn công từ chối dịch vụ hoặc hệ thống quan trọng bị ảnh hưởng.",
+        "Một số vị trí SOC phải trực ca, làm ngoài giờ hoặc phản ứng nhanh khi có cảnh báo nghiêm trọng.",
+        "Sai sót trong phân loại rủi ro hoặc chậm xử lý sự cố có thể gây thiệt hại lớn cho doanh nghiệp."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Các vị trí chính sách, quản trị rủi ro hoặc kiểm thử thường dễ cân bằng hơn vị trí trực vận hành.",
+        "SOC, phản ứng sự cố và bảo mật hạ tầng có thể phải trực ca, trực cuối tuần hoặc xử lý sự cố ngoài giờ.",
+        "Khi lên quản lý, thời gian trực kỹ thuật giảm nhưng áp lực trách nhiệm, họp và báo cáo tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Trực ca, xử lý sự cố ban đêm hoặc căng thẳng kéo dài có thể ảnh hưởng giấc ngủ và sức khỏe tinh thần.",
+        "Ngồi lâu trước màn hình, theo dõi nhiều cảnh báo và làm việc áp lực cao dễ gây mỏi mắt, đau lưng và căng thẳng.",
+        "Cần quản lý ca trực, nghỉ ngơi, vận động và tránh tình trạng luôn trong trạng thái cảnh giác quá mức."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "An ninh mạng không chỉ là tấn công thử nghiệm; phần lớn công việc là phòng thủ, điều tra, tài liệu, quy trình và phối hợp.",
+        "Người chỉ biết dùng công cụ nhưng không hiểu hệ thống rất dễ đánh giá sai rủi ro.",
+        "Muốn lên cấp cao cần biết nói ngôn ngữ kinh doanh và rủi ro, không chỉ nói thuật ngữ kỹ thuật."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Học công cụ bảo mật trước khi hiểu mạng, hệ điều hành và ứng dụng.",
+    "Chỉ tập trung vào tấn công mà bỏ qua phòng thủ, giám sát, tuân thủ và phản ứng sự cố.",
+    "Không ghi chép bằng chứng, dòng thời gian và quyết định xử lý khi có sự cố.",
+    "Đánh giá rủi ro theo cảm tính thay vì dựa trên tác động, khả năng xảy ra và bằng chứng.",
+    "Không rèn tiếng Anh, viết báo cáo và kỹ năng giải thích rủi ro cho người không chuyên kỹ thuật."
+  ],
+  "faq": [
+    [
+      "Nghề an ninh mạng có dễ xin việc không?",
+      "Có nhu cầu cao, nhưng không dễ nếu chỉ học lý thuyết hoặc công cụ rời rạc. Vị trí tốt thường yêu cầu nền tảng mạng, hệ điều hành, phân tích sự cố, bảo mật ứng dụng hoặc bảo mật đám mây."
+    ],
+    [
+      "Người mới nên bắt đầu từ SOC hay kiểm thử xâm nhập?",
+      "SOC phù hợp để xây nền phòng thủ, phân tích cảnh báo và hiểu vận hành bảo mật. Kiểm thử xâm nhập phù hợp người có nền tảng kỹ thuật vững, hiểu ứng dụng, mạng và có tư duy kiểm tra lỗ hổng có đạo đức."
+    ],
+    [
+      "An ninh mạng có cần biết lập trình không?",
+      "Nên biết ở mức đủ để đọc mã, viết script tự động hóa, hiểu lỗi ứng dụng và phân tích hành vi hệ thống. Không phải vị trí nào cũng cần lập trình sâu, nhưng biết lập trình là lợi thế lớn."
+    ],
+    [
+      "AI có thay thế chuyên viên an ninh mạng không?",
+      "AI sẽ hỗ trợ mạnh trong phân tích cảnh báo, nhật ký, báo cáo và phát hiện bất thường. Tuy nhiên, đánh giá rủi ro, xử lý sự cố nghiêm trọng, quản trị chính sách và ra quyết định vẫn cần con người."
+    ],
+    [
+      "Mất bao lâu để lên quản lý an ninh thông tin?",
+      "Thông thường cần khoảng 7–12 năm, tùy năng lực kỹ thuật, kinh nghiệm sự cố, hiểu biết về rủi ro, tuân thủ, quản lý đội nhóm và khả năng làm việc với lãnh đạo."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Học viện Kỹ thuật Mật mã",
+      "strength": "Mạnh về an toàn thông tin, mật mã, bảo mật hệ thống và nền tảng kỹ thuật chuyên sâu.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghệ – Đại học Quốc gia Hà Nội",
+      "strength": "Có thế mạnh về công nghệ thông tin, khoa học máy tính, an toàn thông tin và nghiên cứu kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về khoa học máy tính, hệ thống thông tin, mạng, phần mềm và nền tảng kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng tốt về công nghệ thông tin, hệ thống, mạng, phần mềm và an toàn thông tin.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Công nghệ Bưu chính Viễn thông",
+      "strength": "Phù hợp người muốn theo mạng máy tính, an toàn thông tin, viễn thông và vận hành hệ thống.",
+      "url": ""
+    }
+  ],
+  "conclusion": "An ninh mạng là nghề có nhu cầu cao, thu nhập dài hạn tốt và vai trò ngày càng quan trọng trong mọi doanh nghiệp số. Tuy nhiên, đây cũng là nghề áp lực lớn, đòi hỏi học liên tục, tư duy điều tra, đạo đức nghề nghiệp và khả năng phối hợp nhiều bộ phận. Người muốn đi xa cần xây nền tảng vững về mạng, hệ điều hành, ứng dụng, đám mây, phản ứng sự cố, quản trị rủi ro, tiếng Anh và năng lực truyền đạt rủi ro cho lãnh đạo."
+}

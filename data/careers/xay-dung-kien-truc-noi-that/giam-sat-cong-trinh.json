@@ -1,0 +1,664 @@
+{
+  "context": {
+    "field": "Xây dựng – Kiến trúc – Nội thất",
+    "fieldUrl": "/linh-vuc/xay-dung-kien-truc-noi-that",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Giám sát công trình",
+  "lead": "Giám sát công trình là nghề phù hợp với người cẩn thận, có nền tảng kỹ thuật xây dựng, thích kiểm tra chất lượng thực tế và có khả năng làm việc độc lập giữa chủ đầu tư, nhà thầu và các bên liên quan. Đây là nghề giữ vai trò quan trọng trong việc đảm bảo công trình thi công đúng thiết kế, đúng tiêu chuẩn, đúng tiến độ, đúng an toàn và đúng hồ sơ nghiệm thu. Để đi xa, người làm giám sát cần vượt khỏi việc kiểm tra hiện trường đơn thuần, phát triển năng lực quản lý chất lượng, hồ sơ, pháp lý xây dựng, điều phối nhiều bên và tư vấn kỹ thuật cho chủ đầu tư.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "3/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Hiểu kỹ thuật thi công",
+        "ci-good"
+      ],
+      [
+        "Có chính kiến chuyên môn",
+        "ci-good"
+      ],
+      [
+        "Áp lực từ nhiều bên",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người dễ xuôi theo nhà thầu",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Tư duy kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Tính nguyên tắc",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Đọc bản vẽ tốt, hiểu tiêu chuẩn kỹ thuật, biện pháp thi công và quy trình nghiệm thu.",
+      "Có khả năng phát hiện sai sót hiện trường và yêu cầu khắc phục đúng cách.",
+      "Giữ được tính độc lập, khách quan khi làm việc với nhà thầu, chủ đầu tư và tư vấn thiết kế.",
+      "Biết lập biên bản, nhật ký, hồ sơ nghiệm thu và lưu vết vấn đề rõ ràng."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Giám sát công trình"
+    ],
+    [
+      "Tên quốc tế",
+      "Construction Supervision Consultant"
+    ],
+    [
+      "Lĩnh vực",
+      "Xây dựng – kiến trúc – nội thất"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, kiểm tra, nghiệm thu, quản lý chất lượng"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "27–45"
+    ],
+    [
+      "Môi trường",
+      "Công trường, văn phòng dự án, đơn vị tư vấn giám sát"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Chủ đầu tư, nhà thầu thi công, tư vấn thiết kế, QAQC, HSE, ban quản lý dự án, cơ quan nghiệm thu, nhà cung cấp vật tư"
+    ]
+  ],
+  "path": [
+    {
+      "key": "giam-sat-vien",
+      "title": "Giám sát viên",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề giám sát công trình, thường theo dõi một số hạng mục thi công, kiểm tra chất lượng, ghi nhận hiện trường và hỗ trợ hồ sơ nghiệm thu.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học cách đọc bản vẽ, kiểm tra hiện trường, ghi nhật ký, lập biên bản và hiểu quy trình nghiệm thu thay vì chỉ đứng quan sát công trường.",
+      "tasks": [
+        "Kiểm tra công việc thi công theo bản vẽ",
+        "Theo dõi chất lượng vật liệu và hạng mục thi công",
+        "Ghi nhật ký giám sát và báo cáo hiện trường",
+        "Hỗ trợ nghiệm thu công việc hoàn thành"
+      ],
+      "skills": [
+        "Đọc bản vẽ",
+        "Hiểu quy trình thi công",
+        "Ghi nhận hiện trường",
+        "Giao tiếp với nhà thầu"
+      ],
+      "next": [
+        "Nắm chắc các bước nghiệm thu cơ bản",
+        "Hiểu tiêu chuẩn kỹ thuật của hạng mục được giao",
+        "Biết lập biên bản hiện trường rõ ràng",
+        "Rèn tính độc lập và cẩn thận khi kiểm tra chất lượng"
+      ],
+      "fdi": {
+        "salary": "15–25 triệu/tháng",
+        "english": "Đọc hiểu bản vẽ, tiêu chuẩn kỹ thuật và email công việc bằng tiếng Anh là lợi thế.",
+        "skills": "AutoCAD, Excel, phần mềm quản lý hồ sơ, hiểu quy trình chất lượng và an toàn.",
+        "discipline": "Yêu cầu cao về báo cáo đúng hạn, tuân thủ quy trình, lưu vết hồ sơ và tính độc lập chuyên môn."
+      }
+    },
+    {
+      "key": "giam-sat-chinh",
+      "title": "Giám sát chính",
+      "income": "18–32 triệu/tháng",
+      "desc": "Phụ trách giám sát các hạng mục quan trọng hơn, có khả năng kiểm tra kỹ thuật, nghiệm thu, xử lý sai lệch và làm việc trực tiếp với nhà thầu, chủ đầu tư hoặc ban quản lý dự án.",
+      "insight": "Đây là bước chuyển từ giám sát theo hướng dẫn sang tự chịu trách nhiệm chuyên môn. Người làm tốt cần phát hiện rủi ro sớm và biết yêu cầu khắc phục bằng hồ sơ rõ ràng.",
+      "tasks": [
+        "Giám sát chất lượng các hạng mục chính",
+        "Kiểm tra biện pháp thi công và vật liệu đầu vào",
+        "Lập biên bản yêu cầu sửa lỗi hoặc khắc phục",
+        "Tham gia nghiệm thu với nhà thầu và chủ đầu tư"
+      ],
+      "skills": [
+        "Kiểm tra chất lượng",
+        "Nghiệm thu công trình",
+        "Lập biên bản hiện trường",
+        "Xử lý phát sinh kỹ thuật"
+      ],
+      "next": [
+        "Hiểu sâu tiêu chuẩn nghiệm thu và quy chuẩn xây dựng",
+        "Có khả năng kiểm tra hồ sơ chất lượng",
+        "Biết phối hợp với nhiều bộ phận tại công trường",
+        "Rèn kỹ năng hướng dẫn giám sát viên mới"
+      ],
+      "fdi": {
+        "salary": "25–45 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, quy trình chất lượng và trao đổi công việc cơ bản bằng tiếng Anh.",
+        "skills": "Quản lý hồ sơ chất lượng, kiểm tra hiện trường, AutoCAD, Excel, hiểu quy trình an toàn và nghiệm thu.",
+        "discipline": "Yêu cầu nghiêm ngặt về bằng chứng nghiệm thu, biên bản, hình ảnh, nhật ký và quy trình phê duyệt."
+      }
+    },
+    {
+      "key": "pho-truong-doan-giam-sat",
+      "title": "Phó trưởng đoàn giám sát",
+      "income": "30–50 triệu/tháng",
+      "desc": "Hỗ trợ trưởng đoàn giám sát quản lý đội ngũ giám sát, phân công công việc, rà soát hồ sơ nghiệm thu và xử lý các vấn đề kỹ thuật tại dự án.",
+      "insight": "Đây là giai đoạn chuyển từ chuyên môn cá nhân sang quản lý nhóm giám sát. Người ở vị trí này cần kiểm soát chất lượng công việc của người khác và giữ tính nhất quán trong hồ sơ.",
+      "tasks": [
+        "Phân công giám sát theo hạng mục",
+        "Kiểm tra báo cáo, nhật ký và hồ sơ nghiệm thu",
+        "Phối hợp với chủ đầu tư, nhà thầu và tư vấn thiết kế",
+        "Theo dõi các lỗi chất lượng, khuyến nghị khắc phục và tình trạng đóng lỗi"
+      ],
+      "skills": [
+        "Quản lý nhóm giám sát",
+        "Rà soát hồ sơ chất lượng",
+        "Điều phối công trường",
+        "Giao tiếp chuyên môn"
+      ],
+      "next": [
+        "Nắm chắc quy trình quản lý chất lượng toàn dự án",
+        "Có khả năng làm việc độc lập với chủ đầu tư và nhà thầu chính",
+        "Hiểu pháp lý nghiệm thu và trách nhiệm của tư vấn giám sát",
+        "Rèn kỹ năng quản lý rủi ro và xung đột tại công trường"
+      ],
+      "fdi": {
+        "salary": "45–75 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để họp kỹ thuật, đọc quy trình, viết báo cáo và phối hợp với chuyên gia nước ngoài.",
+        "skills": "Quản lý chất lượng, quản lý hồ sơ, quy trình nghiệm thu, phối hợp đa bên và báo cáo dự án.",
+        "discipline": "Áp lực cao về tính khách quan, hồ sơ đầy đủ, phản hồi đúng hạn và kiểm soát rủi ro chất lượng."
+      }
+    },
+    {
+      "key": "truong-doan-giam-sat",
+      "title": "Trưởng đoàn giám sát",
+      "income": "45–80 triệu/tháng",
+      "desc": "Người chịu trách nhiệm chính về hoạt động của đoàn tư vấn giám sát tại dự án, quản lý chất lượng, hồ sơ nghiệm thu, nhân sự giám sát và báo cáo cho chủ đầu tư.",
+      "insight": "Trưởng đoàn giám sát không chỉ kiểm tra kỹ thuật mà còn phải quản lý đội ngũ, giữ độc lập chuyên môn, kiểm soát rủi ro pháp lý và bảo vệ lợi ích hợp pháp của chủ đầu tư.",
+      "tasks": [
+        "Điều hành đoàn giám sát tại dự án",
+        "Phê duyệt hoặc kiểm tra hồ sơ nghiệm thu quan trọng",
+        "Làm việc với chủ đầu tư, nhà thầu, tư vấn thiết kế và cơ quan liên quan",
+        "Báo cáo chất lượng, tiến độ, rủi ro và kiến nghị xử lý"
+      ],
+      "skills": [
+        "Lãnh đạo đoàn giám sát",
+        "Quản lý chất lượng công trình",
+        "Pháp lý nghiệm thu",
+        "Xử lý tranh chấp kỹ thuật"
+      ],
+      "next": [
+        "Có chứng chỉ hành nghề giám sát phù hợp",
+        "Hiểu sâu pháp luật xây dựng, quy chuẩn và tiêu chuẩn nghiệm thu",
+        "Có năng lực tư vấn kỹ thuật cho chủ đầu tư",
+        "Phát triển tư duy quản lý dự án và quản trị rủi ro"
+      ],
+      "fdi": {
+        "salary": "70–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày, viết báo cáo và xử lý vấn đề với chủ đầu tư hoặc tư vấn quốc tế.",
+        "skills": "Quản lý chất lượng cấp dự án, quản lý rủi ro, hồ sơ nghiệm thu, phối hợp đa bên, hiểu hợp đồng xây dựng.",
+        "discipline": "Yêu cầu trách nhiệm cao, minh bạch, khách quan và chịu áp lực từ nhiều bên liên quan."
+      }
+    },
+    {
+      "key": "tu-van-truong",
+      "title": "Tư vấn trưởng",
+      "income": "70–180+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình giám sát và tư vấn xây dựng, chịu trách nhiệm định hướng chuyên môn, quản lý đội ngũ tư vấn, kiểm soát chất lượng dịch vụ và làm việc với chủ đầu tư cấp cao.",
+      "insight": "Ở cấp tư vấn trưởng, năng lực kỹ thuật chỉ là nền tảng. Điều quan trọng hơn là uy tín chuyên môn, khả năng tư vấn, quản lý rủi ro, xử lý tranh chấp và dẫn dắt đội ngũ tư vấn.",
+      "tasks": [
+        "Tư vấn chiến lược kiểm soát chất lượng cho dự án",
+        "Quản lý đội ngũ tư vấn giám sát hoặc tư vấn kỹ thuật",
+        "Làm việc với chủ đầu tư, ban quản lý dự án và các bên cấp cao",
+        "Xử lý vấn đề phức tạp về kỹ thuật, nghiệm thu, pháp lý và rủi ro"
+      ],
+      "skills": [
+        "Tư vấn kỹ thuật cấp cao",
+        "Quản trị rủi ro công trình",
+        "Lãnh đạo chuyên môn",
+        "Đàm phán và xử lý tranh chấp"
+      ],
+      "next": [
+        "Giám đốc tư vấn xây dựng",
+        "Giám đốc quản lý dự án",
+        "Chuyên gia độc lập về chất lượng công trình",
+        "Tham gia quản lý hoặc điều hành công ty tư vấn"
+      ],
+      "fdi": {
+        "salary": "120–250+ triệu/tháng tùy quy mô dự án và năng lực chuyên môn",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với chủ đầu tư, tư vấn quốc tế, nhà thầu nước ngoài và báo cáo cấp quản lý.",
+        "skills": "Tư vấn kỹ thuật, quản lý chất lượng, quản trị rủi ro, xử lý tranh chấp, quản lý đội ngũ và hiểu hợp đồng xây dựng.",
+        "discipline": "Áp lực rất cao về uy tín chuyên môn, trách nhiệm tư vấn, tính độc lập và chất lượng quyết định."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "giam-sat-vien-cong-trinh",
+      "title": "Giám sát viên công trình",
+      "short": "Theo dõi thi công thực tế, kiểm tra chất lượng, ghi nhận hiện trường và hỗ trợ nghiệm thu.",
+      "subtitle": "Vị trí khởi đầu phổ biến cho người mới theo nghề giám sát.",
+      "role": "Kiểm tra công việc thi công tại công trường để đảm bảo nhà thầu làm đúng bản vẽ, tiêu chuẩn kỹ thuật, quy trình an toàn và yêu cầu nghiệm thu.",
+      "responsibilities": [
+        "Đảm bảo hạng mục được giao thi công đúng thiết kế và tiêu chuẩn.",
+        "Ghi nhận vấn đề hiện trường đầy đủ, rõ ràng và có bằng chứng.",
+        "Hỗ trợ nghiệm thu, lập nhật ký và báo cáo cho giám sát chính hoặc trưởng đoàn."
+      ],
+      "tasks": [
+        "Kiểm tra vật liệu, nhân công, máy móc và điều kiện thi công.",
+        "Đối chiếu thi công thực tế với bản vẽ và biện pháp được duyệt.",
+        "Ghi nhật ký công trình, chụp ảnh hiện trường và lập báo cáo.",
+        "Nhắc nhở hoặc đề xuất xử lý khi phát hiện sai sót."
+      ],
+      "skills": [
+        "Đọc bản vẽ",
+        "Quan sát hiện trường",
+        "Ghi chép hồ sơ",
+        "Giao tiếp với nhà thầu"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành xây dựng, kỹ thuật công trình, cầu đường, hạ tầng, kiến trúc hoặc ngành liên quan.",
+        "Người mới nên có thời gian thực tập hoặc làm trợ lý tại công trường để hiểu quy trình thực tế."
+      ],
+      "day": [
+        "Sáng kiểm tra kế hoạch thi công, bản vẽ, vật tư và khu vực được phân công.",
+        "Trong ngày theo dõi công việc tại hiện trường, ghi nhận lỗi và phối hợp với nhà thầu.",
+        "Cuối ngày cập nhật nhật ký, hình ảnh, vấn đề tồn và báo cáo cho cấp trên."
+      ],
+      "next": "Muốn lên giám sát chính cần nắm chắc tiêu chuẩn nghiệm thu, biết lập biên bản, phát hiện sai sót và giao tiếp cứng rắn nhưng đúng mực."
+    },
+    {
+      "key": "tu-van-giam-sat",
+      "title": "Tư vấn giám sát",
+      "short": "Đại diện chuyên môn giám sát chất lượng, tiến độ, an toàn và hồ sơ nghiệm thu cho chủ đầu tư hoặc đơn vị tư vấn.",
+      "subtitle": "Vai trò yêu cầu tính độc lập, hồ sơ rõ ràng và trách nhiệm chuyên môn cao.",
+      "role": "Giám sát việc thi công của nhà thầu theo hợp đồng, bản vẽ, quy chuẩn, tiêu chuẩn và yêu cầu của chủ đầu tư.",
+      "responsibilities": [
+        "Kiểm soát chất lượng thi công và vật liệu đầu vào.",
+        "Xác nhận hoặc từ chối nghiệm thu khi công việc không đạt yêu cầu.",
+        "Báo cáo rủi ro, sai lệch, chậm tiến độ và kiến nghị xử lý cho chủ đầu tư."
+      ],
+      "tasks": [
+        "Rà soát hồ sơ thiết kế, biện pháp thi công và vật liệu trình duyệt.",
+        "Kiểm tra thi công hiện trường theo từng hạng mục.",
+        "Tham gia nghiệm thu công việc, nghiệm thu giai đoạn và nghiệm thu hoàn thành.",
+        "Lập biên bản hiện trường, yêu cầu khắc phục và báo cáo định kỳ."
+      ],
+      "skills": [
+        "Quản lý chất lượng",
+        "Nghiệm thu công trình",
+        "Hiểu quy chuẩn và tiêu chuẩn",
+        "Tư duy độc lập"
+      ],
+      "degree": [
+        "Đại học xây dựng, kỹ thuật công trình, hạ tầng, cầu đường, cơ điện hoặc ngành liên quan tùy loại công trình.",
+        "Các vị trí chính thức thường cần chứng chỉ hành nghề giám sát phù hợp theo hạng và lĩnh vực."
+      ],
+      "day": [
+        "Sáng kiểm tra kế hoạch thi công, hồ sơ trình duyệt và các điểm cần nghiệm thu.",
+        "Trong ngày giám sát hiện trường, kiểm tra chất lượng và xử lý các yêu cầu nghiệm thu.",
+        "Cuối ngày tổng hợp biên bản, nhật ký, ảnh hiện trường và báo cáo cho chủ đầu tư hoặc trưởng đoàn."
+      ],
+      "next": "Có thể phát triển lên giám sát chính, phó trưởng đoàn giám sát hoặc trưởng đoàn giám sát."
+    },
+    {
+      "key": "giam-sat-truong",
+      "title": "Giám sát trưởng",
+      "short": "Quản lý nhóm giám sát tại dự án, phân công kiểm tra, rà soát hồ sơ và làm việc với các bên liên quan.",
+      "subtitle": "Vị trí dành cho người có kinh nghiệm chuyên môn, kỹ năng quản lý và uy tín tại công trường.",
+      "role": "Điều phối hoạt động giám sát tại dự án, đảm bảo đội ngũ giám sát làm việc thống nhất, đúng quy trình và bảo vệ chất lượng công trình.",
+      "responsibilities": [
+        "Quản lý nhân sự giám sát theo từng hạng mục.",
+        "Rà soát biên bản, nhật ký, hồ sơ nghiệm thu và báo cáo chất lượng.",
+        "Làm việc với chủ đầu tư, nhà thầu và tư vấn thiết kế về các vấn đề kỹ thuật quan trọng."
+      ],
+      "tasks": [
+        "Phân công giám sát viên theo khu vực hoặc hạng mục.",
+        "Kiểm tra các điểm nghiệm thu quan trọng.",
+        "Tổ chức họp chất lượng và theo dõi lỗi tồn.",
+        "Báo cáo tình trạng chất lượng, tiến độ, an toàn và rủi ro cho chủ đầu tư."
+      ],
+      "skills": [
+        "Quản lý đội nhóm",
+        "Rà soát hồ sơ nghiệm thu",
+        "Xử lý tranh chấp kỹ thuật",
+        "Báo cáo và tư vấn"
+      ],
+      "degree": [
+        "Đại học chuyên ngành xây dựng hoặc kỹ thuật liên quan.",
+        "Thường cần chứng chỉ hành nghề giám sát và kinh nghiệm nhiều năm tại công trường."
+      ],
+      "day": [
+        "Sáng rà soát kế hoạch nghiệm thu, phân công nhân sự và các vấn đề tồn.",
+        "Trong ngày kiểm tra điểm nóng hiện trường, họp với nhà thầu và xử lý vướng mắc kỹ thuật.",
+        "Cuối ngày rà soát báo cáo, biên bản, tình trạng lỗi và kế hoạch ngày tiếp theo."
+      ],
+      "next": "Có thể phát triển thành trưởng đoàn giám sát, tư vấn trưởng hoặc chuyển sang quản lý dự án."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Đọc bản vẽ",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm tra chất lượng thi công",
+      "level": "93%",
+      "percent": "93%",
+      "url": ""
+    },
+    {
+      "name": "Nghiệm thu và hồ sơ công trình",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Quy chuẩn, tiêu chuẩn xây dựng",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp và xử lý xung đột hiện trường",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "AutoCAD",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Revit",
+          "url": ""
+        },
+        {
+          "text": "Navisworks",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý hồ sơ công trình",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý tiến độ",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ hành nghề giám sát thi công xây dựng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn lao động",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý dự án xây dựng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ đấu thầu",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh kỹ thuật xây dựng",
+          "url": ""
+        },
+        {
+          "text": "BIM",
+          "url": ""
+        },
+        {
+          "text": "Hiểu hợp đồng xây dựng",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng lập biên bản và báo cáo kỹ thuật",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Lập báo cáo giám sát cơ bản",
+      "Trung bình",
+      "AI có thể hỗ trợ tổng hợp ghi chú, hình ảnh, lỗi hiện trường và tạo báo cáo mẫu, nhưng dữ liệu đầu vào vẫn cần người kiểm tra tại công trường."
+    ],
+    [
+      "Kiểm tra bản vẽ và phát hiện xung đột",
+      "Trung bình",
+      "BIM và phần mềm kiểm tra mô hình có thể hỗ trợ phát hiện xung đột, nhưng quyết định nghiệm thu vẫn cần người có chuyên môn và trách nhiệm pháp lý."
+    ],
+    [
+      "Theo dõi lỗi chất lượng và hồ sơ nghiệm thu",
+      "Trung bình",
+      "Phần mềm có thể hỗ trợ quản lý danh sách lỗi, hình ảnh, biên bản và trạng thái khắc phục, nhưng không thay thế được đánh giá kỹ thuật thực tế."
+    ],
+    [
+      "Đánh giá chất lượng thi công tại hiện trường",
+      "Thấp",
+      "Chất lượng thi công phụ thuộc vào hiện trạng thực tế, vật liệu, tay nghề, điều kiện thi công và nhiều yếu tố cần người trực tiếp kiểm tra."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học sử dụng BIM, phần mềm quản lý hồ sơ, phần mềm quản lý lỗi và công cụ báo cáo số.",
+      "Nâng cấp từ giám sát bằng kinh nghiệm sang giám sát có bằng chứng, dữ liệu và hồ sơ rõ ràng.",
+      "Hiểu sâu quy chuẩn, tiêu chuẩn, nghiệm thu, pháp lý xây dựng và trách nhiệm của tư vấn giám sát.",
+      "Rèn kỹ năng giao tiếp, lập biên bản, xử lý xung đột và bảo vệ quan điểm chuyên môn.",
+      "Phát triển tiếng Anh kỹ thuật để tham gia dự án FDI hoặc làm việc với tư vấn, chủ đầu tư quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "Giám sát công trình sẽ số hóa mạnh hơn",
+      "Nhật ký điện tử, ảnh hiện trường, phần mềm quản lý lỗi, BIM và báo cáo số sẽ dần thay thế cách ghi chép thủ công."
+    ],
+    [
+      "Vai trò giám sát độc lập vẫn rất quan trọng",
+      "Công trường có nhiều biến động thực tế nên vẫn cần người trực tiếp kiểm tra, xác nhận, từ chối nghiệm thu và chịu trách nhiệm chuyên môn."
+    ],
+    [
+      "Người hiểu pháp lý và hồ sơ sẽ có lợi thế",
+      "Giám sát không chỉ là kiểm tra kỹ thuật mà còn liên quan đến nghiệm thu, trách nhiệm pháp lý, tranh chấp và bảo vệ lợi ích của chủ đầu tư."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Thi công hiện trường",
+      "url": "/nghe-nghiep/thi-cong-hien-truong",
+      "desc": "Phù hợp người muốn chuyển từ vai trò kiểm tra sang trực tiếp tổ chức thi công, quản lý tổ đội, tiến độ và nguồn lực công trường."
+    },
+    {
+      "title": "QAQC xây dựng",
+      "url": "/nghe-nghiep/qaqc-xay-dung",
+      "desc": "Gần với giám sát công trình ở phần kiểm soát chất lượng, hồ sơ nghiệm thu, tiêu chuẩn kỹ thuật và quy trình kiểm tra."
+    },
+    {
+      "title": "HSE công trình",
+      "url": "/nghe-nghiep/hse-cong-trinh",
+      "desc": "Phù hợp người muốn chuyên sâu về an toàn lao động, môi trường, nhận diện rủi ro và kiểm soát tuân thủ tại công trường."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhiều dự án dân dụng, cao tầng, hạ tầng, khu đô thị, nội thất, cải tạo công trình và dự án công nghiệp cần giám sát."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều dự án dân dụng, thương mại, hạ tầng, công trình công cộng và đơn vị tư vấn giám sát."
+    ],
+    [
+      "Bình Dương mới",
+      "Cao",
+      "Nhu cầu lớn từ nhà xưởng, khu công nghiệp, logistics, dự án FDI và công trình công nghiệp."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về công nghiệp, hạ tầng, logistics, sân bay, khu đô thị và chuỗi cung ứng."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có nhu cầu ở mảng dân dụng, khách sạn, du lịch, hạ tầng, nội thất và đô thị."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ việc phải giữ chất lượng trong khi nhà thầu thường chịu áp lực tiến độ và chi phí.",
+        "Giám sát có thể bị kéo vào mâu thuẫn giữa chủ đầu tư, nhà thầu, tư vấn thiết kế và ban quản lý dự án.",
+        "Sai sót trong nghiệm thu hoặc bỏ qua lỗi chất lượng có thể tạo rủi ro pháp lý và ảnh hưởng uy tín nghề nghiệp."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Dự án gần nhà và quy mô vừa thường cân bằng hơn so với dự án lớn hoặc công trình xa.",
+        "Giai đoạn nghiệm thu, đổ bê tông, hoàn thiện gấp hoặc bàn giao có thể phải làm thêm giờ.",
+        "Khi lên trưởng đoàn hoặc tư vấn trưởng, thời gian linh hoạt hơn nhưng trách nhiệm và áp lực ra quyết định cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc tại công trường có thể chịu nắng nóng, bụi, tiếng ồn và di chuyển nhiều.",
+        "Áp lực xung đột và trách nhiệm nghiệm thu có thể gây căng thẳng tinh thần.",
+        "Cần tuân thủ bảo hộ lao động, quản lý thời gian nghỉ ngơi và giữ sức bền khi theo dự án dài hạn."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Giám sát giỏi không phải là người dễ ký nghiệm thu mà là người biết kiểm tra đúng, góp ý đúng và lưu hồ sơ đúng.",
+        "Nếu thiếu bản lĩnh chuyên môn, giám sát rất dễ bị áp lực từ tiến độ hoặc quan hệ công trường làm lệch quyết định.",
+        "Muốn lên cao cần chứng chỉ hành nghề, uy tín thực tế, khả năng lập luận kỹ thuật và quản lý hồ sơ tốt."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ đứng quan sát công trường nhưng không kiểm tra theo bản vẽ, tiêu chuẩn và hồ sơ được duyệt.",
+    "Ký nghiệm thu khi chưa đủ điều kiện hoặc thiếu bằng chứng hiện trường.",
+    "Không ghi nhật ký, biên bản, hình ảnh và lưu vết vấn đề đầy đủ.",
+    "Quá mềm với nhà thầu hoặc quá cứng nhắc nhưng thiếu cơ sở chuyên môn.",
+    "Không cập nhật quy chuẩn, tiêu chuẩn, pháp lý xây dựng và yêu cầu chứng chỉ hành nghề."
+  ],
+  "faq": [
+    [
+      "Nghề giám sát công trình có dễ xin việc không?",
+      "Có. Đây là nghề có nhu cầu ổn định vì hầu hết công trình đều cần giám sát chất lượng, tiến độ, an toàn và hồ sơ nghiệm thu. Tuy nhiên, vị trí tốt thường yêu cầu kinh nghiệm công trường, đọc bản vẽ tốt và hiểu quy trình nghiệm thu."
+    ],
+    [
+      "Giám sát công trình khác thi công hiện trường như thế nào?",
+      "Thi công hiện trường tập trung tổ chức, điều phối và thực hiện công việc thi công. Giám sát công trình tập trung kiểm tra, xác nhận, yêu cầu khắc phục và bảo vệ chất lượng theo thiết kế, tiêu chuẩn và hợp đồng."
+    ],
+    [
+      "Làm giám sát công trình có cần chứng chỉ hành nghề không?",
+      "Với các vị trí chính thức và cấp trách nhiệm cao, chứng chỉ hành nghề giám sát thi công là lợi thế rất quan trọng và có thể là yêu cầu bắt buộc tùy loại công trình, hạng công trình và vai trò đảm nhận."
+    ],
+    [
+      "Mất bao lâu để lên trưởng đoàn giám sát?",
+      "Thông thường cần khoảng 6–10 năm, tùy năng lực chuyên môn, loại công trình, chứng chỉ hành nghề, kinh nghiệm xử lý hồ sơ và khả năng quản lý đội giám sát."
+    ],
+    [
+      "AI có thay thế giám sát công trình không?",
+      "Khó thay thế hoàn toàn. AI có thể hỗ trợ báo cáo, quản lý lỗi, kiểm tra hồ sơ và phân tích hình ảnh, nhưng việc đánh giá chất lượng thực tế, nghiệm thu và chịu trách nhiệm chuyên môn vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Xây dựng Hà Nội",
+      "strength": "Mạnh về xây dựng dân dụng, công nghiệp, quản lý xây dựng và kỹ thuật công trình.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kiến trúc TP.HCM",
+      "strength": "Phù hợp người muốn theo xây dựng, kiến trúc, nội thất và quản lý công trình.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng kỹ thuật mạnh, phù hợp với xây dựng, hạ tầng và quản lý kỹ thuật công trình.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Giao thông Vận tải",
+      "strength": "Mạnh về công trình giao thông, hạ tầng, cầu đường và các dự án tuyến.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Giám sát công trình là nghề có nhu cầu ổn định, vai trò rõ ràng và giá trị chuyên môn cao trong ngành xây dựng. Nghề này phù hợp với người cẩn thận, có bản lĩnh, hiểu kỹ thuật và giữ được tính độc lập khi làm việc với nhiều bên. Để đi xa, người làm giám sát cần nâng cấp từ kiểm tra hiện trường sang quản lý chất lượng, hồ sơ nghiệm thu, pháp lý xây dựng, chứng chỉ hành nghề, giao tiếp chuyên môn và tư vấn kỹ thuật cấp cao."
+}

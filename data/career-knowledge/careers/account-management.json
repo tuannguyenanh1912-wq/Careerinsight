@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "careerSlug": "account-management",
+  "careerTitle": "Account Management (Quản lý khách hàng)",
+  "fieldSlug": "ban-hang-phat-trien-kinh-doanh-dich-vu-khach-hang",
+  "status": "ready",
+  "positioning": "Account Management tập trung vào quản lý quan hệ khách hàng hiện hữu, bảo vệ doanh thu, gia hạn, bán thêm và phối hợp nội bộ để thực hiện cam kết.",
+  "employerExpectations": [
+    "Quản lý danh mục khách hàng và mức độ ưu tiên",
+    "Sử dụng CRM để theo dõi cam kết, rủi ro và cơ hội",
+    "Giữ chân khách hàng, gia hạn và phát triển doanh thu",
+    "Phối hợp sales, vận hành, kỹ thuật, tài chính và pháp lý"
+  ],
+  "fitSignals": [
+    "Thích giao tiếp và xây quan hệ dài hạn",
+    "Biết lắng nghe và quản lý kỳ vọng",
+    "Chịu được áp lực doanh thu và cam kết",
+    "Có khả năng phối hợp nhiều phòng ban"
+  ],
+  "avoidSignals": [
+    "Không thích giao tiếp khách hàng",
+    "Ngại xử lý xung đột",
+    "Không muốn theo dõi dữ liệu và cam kết",
+    "Thường hứa vượt khả năng thực thi"
+  ],
+  "keySkills": [
+    {
+      "key": "crm",
+      "title": "CRM",
+      "summary": "Theo dõi lịch sử, cam kết, rủi ro và cơ hội phát triển khách hàng.",
+      "examples": [
+        "Pipeline gia hạn",
+        "Risk log",
+        "Customer notes"
+      ]
+    },
+    {
+      "key": "negotiation",
+      "title": "Thương lượng",
+      "summary": "Cân bằng giá trị khách hàng với khả năng thực thi và lợi ích doanh nghiệp.",
+      "examples": [
+        "Gia hạn",
+        "Phạm vi dịch vụ",
+        "Bán thêm"
+      ]
+    },
+    {
+      "key": "retention",
+      "title": "Giữ chân khách hàng",
+      "summary": "Phát hiện rủi ro sớm và xây kế hoạch hành động phù hợp.",
+      "examples": [
+        "Health score",
+        "Renewal plan",
+        "Escalation"
+      ]
+    },
+    {
+      "key": "coordination",
+      "title": "Phối hợp nội bộ",
+      "summary": "Kết nối các bộ phận để hoàn thành cam kết với khách hàng.",
+      "examples": [
+        "Kick-off",
+        "Issue resolution",
+        "Delivery follow-up"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "title": "Case xử lý khách hàng khó",
+      "whyItMatters": "Cho thấy khả năng quản lý kỳ vọng, giao tiếp và phối hợp.",
+      "strongExample": "Mô tả rõ bối cảnh, rủi ro, hành động, bộ phận liên quan và kết quả.",
+      "weakExample": "Chỉ nói đã chăm sóc khách hàng tốt."
+    },
+    {
+      "title": "Kết quả giữ chân hoặc phát triển doanh thu",
+      "whyItMatters": "Chứng minh tác động kinh doanh của vai trò Account.",
+      "strongExample": "Nêu tỷ lệ gia hạn, doanh thu bán thêm hoặc số tài khoản được giữ lại.",
+      "weakExample": "Chỉ liệt kê số khách hàng đã phụ trách."
+    }
+  ],
+  "interview": [
+    {
+      "question": "Bạn xử lý thế nào khi khách hàng có nguy cơ rời bỏ?",
+      "employerIntent": "Kiểm tra khả năng phát hiện rủi ro, xây kế hoạch giữ chân và phối hợp.",
+      "preparationAdvice": "Chuẩn bị một case có dấu hiệu rủi ro, nguyên nhân, hành động và kết quả."
+    },
+    {
+      "question": "Bạn xử lý yêu cầu vượt phạm vi hợp đồng như thế nào?",
+      "employerIntent": "Đánh giá khả năng quản lý kỳ vọng và bảo vệ lợi ích doanh nghiệp.",
+      "preparationAdvice": "Nêu cách làm rõ nhu cầu, phạm vi, phương án thay thế và quy trình phê duyệt."
+    }
+  ],
+  "commonFailures": [
+    "CV chỉ mô tả chăm sóc khách hàng mà không nêu doanh thu hoặc tỷ lệ giữ chân",
+    "Không hiểu CRM hoặc cập nhật dữ liệu không đầy đủ",
+    "Hứa vượt khả năng thực thi",
+    "Nhầm Account Management với bán hàng mới hoặc chăm sóc khách hàng thuần túy"
+  ],
+  "portfolioGuidance": {
+    "priority": "low",
+    "summary": "Không cần portfolio hình thức; nên chuẩn bị 2–3 case khách hàng có cấu trúc rõ.",
+    "recommendedContents": [
+      "Case giữ chân",
+      "Case xử lý sự cố",
+      "Case bán thêm hoặc gia hạn"
+    ]
+  },
+  "certificateGuidance": {
+    "priority": "low",
+    "summary": "Chứng chỉ CRM hoặc customer success chỉ mang tính bổ trợ."
+  },
+  "englishGuidance": {
+    "priority": "medium",
+    "summary": "Tiếng Anh hữu ích khi đọc hợp đồng, email, tài liệu sản phẩm và làm việc với khách hàng quốc tế."
+  },
+  "networkingGuidance": {
+    "priority": "high",
+    "summary": "Mạng lưới khách hàng, đối tác và đồng nghiệp cũ có thể mở ra nhiều cơ hội phù hợp."
+  },
+  "aiGuidance": {
+    "priority": "medium",
+    "impact": "AI hỗ trợ tóm tắt cuộc họp, chuẩn bị email, phân tích tín hiệu rủi ro và gợi ý hành động.",
+    "preparation": [
+      "Dùng AI để chuẩn bị nhưng phải kiểm tra ngữ cảnh",
+      "Không đưa dữ liệu khách hàng nhạy cảm vào công cụ công cộng",
+      "Tập trung vào năng lực phán đoán và quan hệ"
+    ]
+  },
+  "careerSwitchGuidance": [
+    "Chuyển từ sales, customer service hoặc project coordination là hướng phổ biến",
+    "Cần chứng minh khả năng quản lý quan hệ dài hạn",
+    "Nên học CRM và quy trình gia hạn"
+  ],
+  "first90DaysFocus": [
+    "Hiểu danh mục khách hàng",
+    "Nắm cam kết và rủi ro",
+    "Xây quan hệ với đội nội bộ",
+    "Tạo kế hoạch chăm sóc và gia hạn"
+  ],
+  "sourceNotes": [
+    "Dữ liệu nghề Account Management trên CareerInsight.vn",
+    "Job Plan Account Management",
+    "Mẫu yêu cầu tuyển dụng B2B"
+  ],
+  "reviewedAt": "2026-07-15"
+}

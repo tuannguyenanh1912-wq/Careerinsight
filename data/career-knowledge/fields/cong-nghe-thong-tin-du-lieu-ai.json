@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "fieldSlug": "cong-nghe-thong-tin-du-lieu-ai",
+  "fieldName": "Công nghệ thông tin – Dữ liệu – AI",
+  "status": "ready",
+  "employerMindset": "Nhà tuyển dụng đánh giá nền tảng kỹ thuật, cách giải quyết vấn đề, chất lượng sản phẩm và khả năng tự học công nghệ mới. Ứng viên mạnh cần chứng minh mức độ hiểu nền tảng kỹ thuật, chất lượng sản phẩm và khả năng giải quyết vấn đề, giải thích rõ vai trò cá nhân và đưa ra kết quả có thể kiểm chứng. Nhà tuyển dụng thường đánh giá cao người biết liên hệ kiến thức với tình huống thực tế thay vì chỉ liệt kê công cụ hoặc bằng cấp.",
+  "hiringSignals": [
+    "Tư duy logic",
+    "Giải quyết vấn đề",
+    "Công cụ kỹ thuật",
+    "Làm việc theo quy trình",
+    "Khả năng giải thích quyết định liên quan đến nền tảng kỹ thuật, chất lượng sản phẩm và khả năng giải quyết vấn đề",
+    "Kỷ luật theo dõi công việc và cải thiện từ phản hồi"
+  ],
+  "fitSignals": [
+    "Quan tâm đến tư duy logic",
+    "Sẵn sàng phát triển giải quyết vấn đề",
+    "Có trách nhiệm với chất lượng đầu ra",
+    "Chủ động học từ phản hồi thực tế",
+    "Có thể duy trì chất lượng trong môi trường thực tế"
+  ],
+  "avoidSignals": [
+    "Chỉ quan tâm chức danh nhưng chưa hiểu công việc",
+    "Không muốn cập nhật kỹ năng",
+    "Ngại nhận phản hồi hoặc chịu trách nhiệm",
+    "Chỉ muốn học lý thuyết mà không thực hành"
+  ],
+  "coreSkills": [
+    {
+      "key": "skill-1",
+      "title": "Tư duy logic",
+      "summary": "Tư duy logic là năng lực thường được dùng để đánh giá mức độ sẵn sàng trong lĩnh vực Công nghệ thông tin – Dữ liệu – AI.",
+      "examples": [
+        "Ví dụ thực tế thể hiện tư duy logic",
+        "Kết quả có thể kiểm chứng liên quan đến tư duy logic",
+        "Ví dụ thực tế có bối cảnh và kết quả",
+        "Đầu ra có thể kiểm chứng"
+      ]
+    },
+    {
+      "key": "skill-2",
+      "title": "Giải quyết vấn đề",
+      "summary": "Giải quyết vấn đề là năng lực thường được dùng để đánh giá mức độ sẵn sàng trong lĩnh vực Công nghệ thông tin – Dữ liệu – AI.",
+      "examples": [
+        "Ví dụ thực tế thể hiện giải quyết vấn đề",
+        "Kết quả có thể kiểm chứng liên quan đến giải quyết vấn đề",
+        "Ví dụ thực tế có bối cảnh và kết quả",
+        "Đầu ra có thể kiểm chứng"
+      ]
+    },
+    {
+      "key": "skill-3",
+      "title": "Công cụ kỹ thuật",
+      "summary": "Công cụ kỹ thuật là năng lực thường được dùng để đánh giá mức độ sẵn sàng trong lĩnh vực Công nghệ thông tin – Dữ liệu – AI.",
+      "examples": [
+        "Ví dụ thực tế thể hiện công cụ kỹ thuật",
+        "Kết quả có thể kiểm chứng liên quan đến công cụ kỹ thuật",
+        "Ví dụ thực tế có bối cảnh và kết quả",
+        "Đầu ra có thể kiểm chứng"
+      ]
+    },
+    {
+      "key": "skill-4",
+      "title": "Làm việc theo quy trình",
+      "summary": "Làm việc theo quy trình là năng lực thường được dùng để đánh giá mức độ sẵn sàng trong lĩnh vực Công nghệ thông tin – Dữ liệu – AI.",
+      "examples": [
+        "Ví dụ thực tế thể hiện làm việc theo quy trình",
+        "Kết quả có thể kiểm chứng liên quan đến làm việc theo quy trình",
+        "Ví dụ thực tế có bối cảnh và kết quả",
+        "Đầu ra có thể kiểm chứng"
+      ]
+    }
+  ],
+  "evidencePrinciples": [
+    "Ưu tiên kết quả có thể kiểm chứng thay vì mô tả chung",
+    "Nêu rõ vai trò cá nhân, bối cảnh, hành động và kết quả",
+    "Chọn bằng chứng phù hợp với cấp độ vị trí mục tiêu",
+    "Gắn bằng chứng với yêu cầu xuất hiện lặp lại trong JD",
+    "Phân biệt rõ đóng góp cá nhân và kết quả của cả nhóm",
+    "Ưu tiên bằng chứng như sản phẩm, code, dữ liệu, kiểm thử và quyết định kỹ thuật"
+  ],
+  "interviewThemes": [
+    {
+      "question": "Hãy kể về một tình huống bạn giải quyết vấn đề thực tế.",
+      "employerIntent": "Kiểm tra tư duy, mức độ chủ động và trách nhiệm với kết quả.",
+      "preparationAdvice": "Chuẩn bị câu trả lời theo bối cảnh, hành động, kết quả và bài học."
+    },
+    {
+      "question": "Bạn học kỹ năng mới như thế nào?",
+      "employerIntent": "Đánh giá khả năng tự học và thích nghi.",
+      "preparationAdvice": "Nêu ví dụ cụ thể về cách học, thực hành và áp dụng."
+    },
+    {
+      "question": "Bạn từng nhận phản hồi khó và cải thiện ra sao?",
+      "employerIntent": "Đánh giá khả năng học hỏi, thích nghi và chịu trách nhiệm.",
+      "preparationAdvice": "Chuẩn bị một tình huống có thay đổi hành vi hoặc kết quả sau phản hồi."
+    }
+  ],
+  "commonFailures": [
+    "CV chỉ liệt kê nhiệm vụ mà không nêu kết quả",
+    "Ứng tuyển sai cấp độ so với kinh nghiệm",
+    "Không nghiên cứu JD và doanh nghiệp",
+    "Trả lời phỏng vấn chung chung, thiếu ví dụ",
+    "Không thể hiện mức độ thành thạo công cụ",
+    "Thiếu ví dụ cho kỹ năng cốt lõi"
+  ],
+  "portfolioGuidance": {
+    "priority": "high",
+    "summary": "Portfolio hoặc bằng chứng năng lực nên tập trung vào quy trình, vai trò cá nhân và chất lượng đầu ra. Mỗi sản phẩm nên làm rõ bối cảnh, vai trò, quy trình và kết quả liên quan đến nền tảng kỹ thuật, chất lượng sản phẩm và khả năng giải quyết vấn đề.",
+    "recommendedContents": [
+      "Bài thực hành hoặc dự án",
+      "Case study có bối cảnh và kết quả",
+      "Sản phẩm hoặc tài liệu minh họa",
+      "Case study có bài học",
+      "Bằng chứng vai trò cá nhân"
+    ]
+  },
+  "certificateGuidance": {
+    "priority": "low",
+    "summary": "Chứng chỉ chỉ có giá trị khi hỗ trợ đúng yêu cầu nghề và đi kèm khả năng áp dụng thực tế. Chỉ nên ưu tiên chứng chỉ xuất hiện thường xuyên trong JD và có thể áp dụng vào công việc."
+  },
+  "englishGuidance": {
+    "priority": "high",
+    "summary": "Tiếng Anh giúp đọc tài liệu, sử dụng công cụ và mở rộng cơ hội ở doanh nghiệp có yếu tố quốc tế. Nên luyện từ vựng và tình huống giao tiếp thực tế của lĩnh vực."
+  },
+  "networkingGuidance": {
+    "priority": "medium",
+    "summary": "Networking nên được dùng để hiểu thị trường và tiếp cận cơ hội phù hợp, không thay thế năng lực thực tế. Nên xây quan hệ bằng cách chia sẻ giá trị và tham gia cộng đồng chuyên môn."
+  },
+  "aiGuidance": {
+    "priority": "high",
+    "impact": "AI đang thay đổi cách thực hiện các nhiệm vụ lặp lại và nâng yêu cầu về tư duy, kiểm tra và ra quyết định.",
+    "preparation": [
+      "Học cách dùng AI để hỗ trợ nghiên cứu và chuẩn bị",
+      "Kiểm tra đầu ra thay vì phụ thuộc hoàn toàn",
+      "Phát triển năng lực khó tự động hóa",
+      "Ghi rõ phần nào do AI hỗ trợ và phần nào do bạn chịu trách nhiệm",
+      "Không đưa dữ liệu nhạy cảm vào công cụ công cộng"
+    ]
+  },
+  "careerSwitchGuidance": [
+    "Xác định kỹ năng có thể chuyển đổi",
+    "Chọn cấp độ thực tế",
+    "Tạo một bằng chứng liên quan trước khi ứng tuyển",
+    "Chuẩn bị câu chuyện chuyển nghề nhất quán",
+    "Đối chiếu kỹ năng chuyển đổi với JD mục tiêu"
+  ],
+  "first90DaysFocus": [
+    "Hiểu quy trình và tiêu chuẩn đầu ra",
+    "Xây quan hệ làm việc với các bên liên quan",
+    "Hoàn thành một đầu việc có kết quả rõ ràng",
+    "Xin phản hồi định kỳ và điều chỉnh cách làm",
+    "Hoàn thành một đầu việc có kết quả đo được"
+  ],
+  "sourceNotes": [
+    "Dữ liệu nghề nghiệp và Job Plan trên CareerInsight.vn",
+    "Mẫu yêu cầu thường gặp trong mô tả công việc theo lĩnh vực",
+    "Khung đánh giá năng lực, bằng chứng và phỏng vấn theo lĩnh vực"
+  ],
+  "reviewedAt": "2026-07-15"
+}

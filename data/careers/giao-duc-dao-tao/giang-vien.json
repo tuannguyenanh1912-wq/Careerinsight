@@ -1,0 +1,725 @@
+{
+  "context": {
+    "field": "Giáo dục – Đào tạo",
+    "fieldUrl": "/linh-vuc/giao-duc-dao-tao",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Giảng viên",
+  "lead": "Nghề giảng viên phù hợp với người có nền tảng học thuật tốt, yêu thích giảng dạy, nghiên cứu, hướng dẫn người học và đóng góp cho cộng đồng tri thức. Đây là nghề có tính ổn định cao trong hệ thống đại học, cao đẳng và học viện, nhưng để đi xa người làm giảng viên cần vượt khỏi việc đứng lớp đơn thuần, phát triển năng lực nghiên cứu khoa học, xây dựng chương trình đào tạo, hướng dẫn sinh viên, công bố học thuật, kết nối doanh nghiệp và quản trị đơn vị đào tạo. Trong bối cảnh giáo dục đại học đổi mới, tự chủ đại học, kiểm định chất lượng và trí tuệ nhân tạo phát triển nhanh, giảng viên có lợi thế khi biết kết hợp chuyên môn sâu, phương pháp sư phạm hiện đại, công nghệ giáo dục và năng lực nghiên cứu ứng dụng.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích giảng dạy",
+        "ci-good"
+      ],
+      [
+        "Ham học hỏi",
+        "ci-good"
+      ],
+      [
+        "Có tư duy nghiên cứu",
+        "ci-good"
+      ],
+      [
+        "Áp lực công bố và hồ sơ",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại học lâu dài",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy học thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Sáng tạo trong giảng dạy",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Có nền tảng chuyên môn vững và khả năng tự học lâu dài.",
+      "Biết diễn giải kiến thức phức tạp thành bài học dễ hiểu, có cấu trúc và có tính ứng dụng.",
+      "Chủ động nghiên cứu, viết bài, tham gia đề tài, hội thảo và cập nhật tri thức mới.",
+      "Có đạo đức nghề nghiệp, công bằng với người học và nghiêm túc trong đánh giá kết quả học tập.",
+      "Biết kết hợp công nghệ, học liệu số, dữ liệu học tập và phương pháp dạy học tích cực."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Giảng viên"
+    ],
+    [
+      "Tên quốc tế",
+      "Lecturer / University Lecturer"
+    ],
+    [
+      "Lĩnh vực",
+      "Giáo dục – đào tạo"
+    ],
+    [
+      "Nhóm tính chất",
+      "Giảng dạy, nghiên cứu, học thuật, phát triển con người"
+    ],
+    [
+      "Thời gian ổn định",
+      "4–7 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "28–50"
+    ],
+    [
+      "Môi trường",
+      "Trường đại học, trường cao đẳng, học viện, viện nghiên cứu, trung tâm đào tạo"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Khoa, bộ môn, viện nghiên cứu, doanh nghiệp, cựu sinh viên, hội nghề nghiệp, tạp chí khoa học, đối tác quốc tế, cơ quan quản lý giáo dục"
+    ]
+  ],
+  "path": [
+    {
+      "key": "lecturer",
+      "title": "Giảng viên",
+      "income": "10–25 triệu/tháng",
+      "desc": "Cấp khởi đầu hoặc cấp nền tảng trong nghề giảng viên, trực tiếp giảng dạy học phần, hướng dẫn sinh viên, tham gia sinh hoạt chuyên môn, nghiên cứu khoa học và các nhiệm vụ học thuật của bộ môn hoặc khoa.",
+      "insight": "Đây là giai đoạn xây nền học thuật và sư phạm. Người mới không nên chỉ tập trung đứng lớp mà cần học cách thiết kế học phần, đánh giá người học, viết nghiên cứu, tham gia đề tài và xây dựng uy tín chuyên môn.",
+      "tasks": [
+        "Giảng dạy học phần được phân công",
+        "Soạn đề cương, giáo án, học liệu và ngân hàng câu hỏi",
+        "Đánh giá bài tập, bài thi, đồ án hoặc khóa luận",
+        "Hướng dẫn sinh viên học tập, nghiên cứu hoặc thực tập",
+        "Tham gia nghiên cứu khoa học, hội thảo và hoạt động chuyên môn của bộ môn"
+      ],
+      "skills": [
+        "Chuyên môn ngành đào tạo",
+        "Phương pháp giảng dạy đại học",
+        "Thiết kế bài giảng",
+        "Đánh giá kết quả học tập",
+        "Kỹ năng nghiên cứu cơ bản"
+      ],
+      "next": [
+        "Hoàn thiện năng lực giảng dạy và quản lý lớp học",
+        "Có kế hoạch học sau đại học hoặc hoàn thành trình độ thạc sĩ, tiến sĩ tùy yêu cầu cơ sở đào tạo",
+        "Tham gia đề tài nghiên cứu, viết bài hội thảo hoặc bài báo khoa học",
+        "Xây dựng học liệu số, bài giảng có tính ứng dụng và phản hồi tốt từ người học",
+        "Rèn kỹ năng hướng dẫn sinh viên nghiên cứu, thực tập và làm đồ án"
+      ],
+      "fdi": {
+        "salary": "18–45 triệu/tháng tại trường quốc tế, chương trình liên kết hoặc cơ sở đào tạo có yếu tố nước ngoài",
+        "english": "Cần tiếng Anh học thuật để đọc tài liệu, giảng dạy một phần chương trình, viết nghiên cứu hoặc làm việc với đối tác quốc tế.",
+        "skills": "Giảng dạy bằng tiếng Anh, thiết kế học phần theo chuẩn đầu ra, nghiên cứu khoa học, công nghệ giáo dục và kiểm định chất lượng.",
+        "discipline": "Yêu cầu cao về chuẩn học thuật, hồ sơ giảng dạy, minh chứng đánh giá, đạo đức nghiên cứu và cam kết với người học."
+      }
+    },
+    {
+      "key": "senior-lecturer",
+      "title": "Giảng viên chính",
+      "income": "18–40 triệu/tháng",
+      "desc": "Cấp phát triển chuyên môn cao hơn, có năng lực giảng dạy độc lập, hướng dẫn người học, tham gia hoặc chủ trì một số hoạt động nghiên cứu, xây dựng chương trình và hỗ trợ giảng viên trẻ.",
+      "insight": "Giảng viên chính không chỉ dạy tốt mà phải có dấu ấn học thuật rõ hơn. Đây là giai đoạn cần tăng chất lượng công bố, đề tài, giáo trình, hướng dẫn sinh viên và đóng góp vào chương trình đào tạo.",
+      "tasks": [
+        "Giảng dạy các học phần chuyên sâu",
+        "Tham gia xây dựng hoặc cập nhật chương trình đào tạo",
+        "Hướng dẫn khóa luận, đồ án, luận văn hoặc đề tài sinh viên",
+        "Chủ trì hoặc tham gia đề tài nghiên cứu khoa học",
+        "Hỗ trợ bồi dưỡng giảng viên trẻ và cải tiến phương pháp giảng dạy"
+      ],
+      "skills": [
+        "Chuyên môn sâu",
+        "Nghiên cứu khoa học",
+        "Thiết kế chương trình đào tạo",
+        "Hướng dẫn học thuật",
+        "Viết học liệu và giáo trình"
+      ],
+      "next": [
+        "Có công bố khoa học, đề tài hoặc sản phẩm học thuật chất lượng",
+        "Hiểu chuẩn đầu ra, kiểm định chất lượng và cải tiến chương trình",
+        "Có năng lực hướng dẫn người học và hỗ trợ đồng nghiệp trẻ",
+        "Bắt đầu tham gia quản lý học phần, nhóm chuyên môn hoặc hoạt động của bộ môn",
+        "Xây dựng hồ sơ chuyên môn đủ mạnh cho vai trò trưởng bộ môn hoặc học hàm, học vị cao hơn"
+      ],
+      "fdi": {
+        "salary": "35–70 triệu/tháng tại các chương trình quốc tế, trường tư thục chất lượng cao hoặc cơ sở có hợp tác nước ngoài",
+        "english": "Cần tiếng Anh học thuật tốt để giảng dạy, viết bài, phản biện, tham gia hội thảo và hợp tác quốc tế.",
+        "skills": "Thiết kế học phần theo chuẩn quốc tế, nghiên cứu ứng dụng, kiểm định chương trình, cố vấn học thuật và hướng dẫn sinh viên.",
+        "discipline": "Yêu cầu minh chứng năng lực rõ ràng qua công bố, học liệu, phản hồi người học, đóng góp chương trình và kết quả nghiên cứu."
+      }
+    },
+    {
+      "key": "head-of-department",
+      "title": "Trưởng bộ môn",
+      "income": "25–55 triệu/tháng",
+      "desc": "Vai trò quản lý học thuật cấp bộ môn, phụ trách phân công giảng dạy, phát triển học phần, điều phối giảng viên, bảo đảm chất lượng chuyên môn và định hướng nghiên cứu trong nhóm ngành hẹp.",
+      "insight": "Trưởng bộ môn là bước chuyển từ cá nhân giảng dạy sang quản lý học thuật. Người làm tốt cần cân bằng giữa chuyên môn, con người, chương trình, lịch giảng, chất lượng đào tạo và định hướng nghiên cứu.",
+      "tasks": [
+        "Phân công giảng dạy trong bộ môn",
+        "Rà soát đề cương, học liệu, đề thi và chuẩn đầu ra học phần",
+        "Tổ chức sinh hoạt chuyên môn và cải tiến phương pháp giảng dạy",
+        "Định hướng nghiên cứu, đề tài và hoạt động học thuật của bộ môn",
+        "Phối hợp với khoa trong kiểm định, tuyển sinh, truyền thông và hợp tác doanh nghiệp"
+      ],
+      "skills": [
+        "Quản lý học thuật",
+        "Điều phối giảng viên",
+        "Kiểm soát chất lượng đào tạo",
+        "Cải tiến chương trình",
+        "Giao tiếp và giải quyết xung đột"
+      ],
+      "next": [
+        "Nắm vững quản trị chương trình đào tạo và kiểm định chất lượng",
+        "Xây dựng đội ngũ giảng viên có năng lực giảng dạy và nghiên cứu",
+        "Có khả năng kết nối doanh nghiệp, cựu sinh viên và đối tác học thuật",
+        "Biết quản lý kế hoạch giảng dạy, khối lượng công việc và rủi ro học vụ",
+        "Phát triển năng lực lãnh đạo khoa hoặc trung tâm đào tạo"
+      ],
+      "fdi": {
+        "salary": "50–90 triệu/tháng tại cơ sở đào tạo tư thục, quốc tế hoặc chương trình liên kết có quy mô lớn",
+        "english": "Cần tiếng Anh làm việc tốt để phối hợp với đối tác quốc tế, xử lý hồ sơ chương trình, kiểm định và báo cáo học thuật.",
+        "skills": "Quản trị chương trình, bảo đảm chất lượng, phát triển đội ngũ, quản lý dữ liệu học tập và hợp tác doanh nghiệp.",
+        "discipline": "Áp lực cao về chất lượng giảng dạy, sự hài lòng của người học, hồ sơ kiểm định, lịch giảng và kết quả đầu ra."
+      }
+    },
+    {
+      "key": "dean",
+      "title": "Trưởng khoa",
+      "income": "35–80 triệu/tháng",
+      "desc": "Vai trò quản lý cấp khoa, chịu trách nhiệm về chiến lược đào tạo, đội ngũ giảng viên, nghiên cứu khoa học, tuyển sinh, hợp tác doanh nghiệp, kiểm định chất lượng và hình ảnh học thuật của khoa.",
+      "insight": "Ở cấp trưởng khoa, năng lực giảng dạy chỉ là nền tảng. Điều quan trọng hơn là lãnh đạo học thuật, phát triển chương trình, quản trị con người, ngân sách, tuyển sinh, nghiên cứu và quan hệ bên ngoài.",
+      "tasks": [
+        "Xây dựng chiến lược phát triển khoa",
+        "Quản lý chương trình đào tạo và chất lượng giảng dạy",
+        "Phát triển đội ngũ giảng viên, nghiên cứu viên và cán bộ hỗ trợ",
+        "Đẩy mạnh nghiên cứu khoa học, hợp tác doanh nghiệp và quốc tế hóa",
+        "Tham gia tuyển sinh, truyền thông, kiểm định và quản trị nguồn lực của khoa"
+      ],
+      "skills": [
+        "Lãnh đạo học thuật",
+        "Quản trị khoa",
+        "Phát triển chương trình đào tạo",
+        "Quản lý nghiên cứu khoa học",
+        "Kết nối doanh nghiệp và đối tác"
+      ],
+      "next": [
+        "Có tầm nhìn phát triển ngành đào tạo theo nhu cầu xã hội và thị trường lao động",
+        "Biết quản trị ngân sách, nhân sự, chỉ tiêu đào tạo và hiệu quả hoạt động của khoa",
+        "Xây dựng hệ sinh thái hợp tác với doanh nghiệp, viện nghiên cứu và đối tác quốc tế",
+        "Phát triển năng lực quản trị cấp trường, truyền thông học thuật và xử lý khủng hoảng",
+        "Tạo được đội ngũ kế thừa gồm trưởng bộ môn, nhóm nghiên cứu và giảng viên chủ chốt"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng tại trường tư thục lớn, chương trình quốc tế hoặc cơ sở giáo dục có yếu tố nước ngoài",
+        "english": "Cần tiếng Anh chuyên nghiệp để đàm phán hợp tác, làm việc với kiểm định quốc tế, đối tác đào tạo và hội đồng học thuật.",
+        "skills": "Quản trị giáo dục đại học, phát triển chương trình, quản lý kiểm định, chiến lược tuyển sinh, nghiên cứu và hợp tác doanh nghiệp.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm về chất lượng đào tạo, uy tín khoa, người học, giảng viên và kết quả tài chính – học thuật."
+      }
+    },
+    {
+      "key": "vice-rector-rector",
+      "title": "Phó hiệu trưởng/Hiệu trưởng",
+      "income": "50–200+ triệu/tháng tùy loại hình và quy mô cơ sở đào tạo",
+      "desc": "Cấp lãnh đạo cao nhất trong lộ trình quản trị giáo dục, chịu trách nhiệm về chiến lược phát triển trường, chất lượng đào tạo, nghiên cứu, tài chính, nhân sự, kiểm định, thương hiệu, hợp tác quốc tế và tác động xã hội.",
+      "insight": "Ở cấp hiệu trưởng hoặc phó hiệu trưởng, giảng dạy và nghiên cứu là nền tảng uy tín. Điều quan trọng hơn là quản trị hệ thống, chiến lược giáo dục, tài chính, pháp lý, công nghệ, chất lượng và năng lực dẫn dắt thay đổi.",
+      "tasks": [
+        "Xây dựng chiến lược phát triển nhà trường",
+        "Quản trị chất lượng đào tạo, nghiên cứu khoa học và phục vụ cộng đồng",
+        "Quản lý ngân sách, nhân sự, cơ sở vật chất và chuyển đổi số",
+        "Làm việc với cơ quan quản lý, hội đồng trường, doanh nghiệp và đối tác quốc tế",
+        "Ra quyết định về mở ngành, kiểm định, tuyển sinh, hợp tác và định vị thương hiệu"
+      ],
+      "skills": [
+        "Quản trị giáo dục cấp cao",
+        "Chiến lược phát triển trường",
+        "Tài chính và pháp lý giáo dục",
+        "Lãnh đạo tổ chức",
+        "Quản trị thay đổi và chuyển đổi số"
+      ],
+      "next": [
+        "Tham gia hội đồng trường, hội đồng khoa học hoặc hội đồng chính sách giáo dục",
+        "Lãnh đạo hệ thống giáo dục nhiều cơ sở hoặc tập đoàn giáo dục",
+        "Tư vấn chiến lược giáo dục, kiểm định, chuyển đổi số hoặc phát triển đại học",
+        "Mở rộng ảnh hưởng học thuật, chính sách và cộng đồng",
+        "Xây dựng mô hình đại học đổi mới, gắn với nghiên cứu, doanh nghiệp và học tập suốt đời"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tại hệ thống giáo dục tư thục lớn, trường quốc tế hoặc đơn vị đào tạo có vốn đầu tư nước ngoài",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành để làm việc với hội đồng quản trị, đối tác quốc tế, cơ quan kiểm định và mạng lưới học thuật toàn cầu.",
+        "skills": "Chiến lược giáo dục, quản trị trường đại học, kiểm định chất lượng, tài chính giáo dục, chuyển đổi số, truyền thông và quản trị rủi ro.",
+        "discipline": "Áp lực rất cao về uy tín, pháp lý, chất lượng đào tạo, tuyển sinh, tài chính, nhân sự và trách nhiệm xã hội."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "giang-vien-dai-hoc",
+      "title": "Giảng viên đại học",
+      "short": "Giảng dạy, nghiên cứu khoa học, hướng dẫn sinh viên và tham gia phát triển chương trình đào tạo bậc đại học, sau đại học.",
+      "subtitle": "Phù hợp người có định hướng học thuật, nghiên cứu và phát triển chuyên môn dài hạn.",
+      "role": "Truyền đạt tri thức chuyên ngành, phát triển năng lực người học, tham gia nghiên cứu khoa học và đóng góp vào chất lượng đào tạo của trường đại học.",
+      "responsibilities": [
+        "Đảm bảo học phần được giảng dạy đúng chuẩn đầu ra và đề cương đã phê duyệt.",
+        "Đánh giá người học công bằng, minh bạch và có minh chứng.",
+        "Tham gia nghiên cứu khoa học, công bố, đề tài và hoạt động học thuật.",
+        "Hướng dẫn sinh viên học tập, nghiên cứu, thực tập, đồ án, khóa luận hoặc luận văn.",
+        "Đóng góp vào kiểm định chất lượng, cải tiến chương trình và hoạt động của khoa, bộ môn."
+      ],
+      "tasks": [
+        "Soạn bài giảng, học liệu, bài tập và tình huống học tập.",
+        "Giảng dạy trên lớp, trực tuyến hoặc kết hợp.",
+        "Chấm bài, phản hồi người học và quản lý điểm.",
+        "Viết bài nghiên cứu, tham gia hội thảo hoặc đề tài khoa học.",
+        "Tham gia họp bộ môn, kiểm định, tuyển sinh và cố vấn học tập."
+      ],
+      "skills": [
+        "Chuyên môn ngành",
+        "Sư phạm đại học",
+        "Nghiên cứu khoa học",
+        "Thiết kế học phần",
+        "Cố vấn học tập"
+      ],
+      "degree": [
+        "Thường cần tối thiểu trình độ thạc sĩ đối với nhiều vị trí giảng viên đại học; các ngành, trường và vị trí nghiên cứu mạnh thường ưu tiên hoặc yêu cầu tiến sĩ.",
+        "Với một số ngành thực hành, kinh nghiệm nghề nghiệp, chứng chỉ chuyên môn và năng lực hướng dẫn thực tế có thể là lợi thế lớn.",
+        "Muốn phát triển lâu dài nên có kế hoạch học tiến sĩ, công bố nghiên cứu và xây dựng hồ sơ học thuật."
+      ],
+      "day": [
+        "Sáng giảng dạy, chuẩn bị lớp học hoặc hướng dẫn sinh viên.",
+        "Giữa ngày xử lý email, chấm bài, cập nhật học liệu và tham gia họp chuyên môn.",
+        "Chiều nghiên cứu, viết bài, làm đề tài, cố vấn học tập hoặc tham gia hoạt động khoa, bộ môn."
+      ],
+      "next": "Muốn lên giảng viên chính cần nâng chất lượng giảng dạy, có công bố khoa học, tham gia đề tài, hoàn thiện học vị và đóng góp rõ ràng cho chương trình đào tạo."
+    },
+    {
+      "key": "giang-vien-cao-dang",
+      "title": "Giảng viên cao đẳng",
+      "short": "Giảng dạy theo hướng thực hành, nghề nghiệp, kỹ năng ứng dụng và hướng dẫn sinh viên đáp ứng yêu cầu việc làm.",
+      "subtitle": "Phù hợp người có chuyên môn thực tế, thích đào tạo nghề nghiệp ứng dụng và gần với thị trường lao động.",
+      "role": "Tổ chức giảng dạy, hướng dẫn thực hành, đánh giá năng lực nghề nghiệp và kết nối người học với yêu cầu công việc thực tế.",
+      "responsibilities": [
+        "Đảm bảo nội dung giảng dạy gắn với kỹ năng nghề và chuẩn đầu ra chương trình.",
+        "Hướng dẫn thực hành, thực tập, đồ án và sản phẩm ứng dụng.",
+        "Phối hợp với doanh nghiệp để cập nhật kỹ năng, thiết bị và yêu cầu tuyển dụng.",
+        "Tham gia xây dựng học liệu, ngân hàng đề, mô-đun đào tạo và hoạt động đảm bảo chất lượng."
+      ],
+      "tasks": [
+        "Giảng dạy lý thuyết gắn với thực hành.",
+        "Hướng dẫn phòng lab, xưởng thực hành hoặc bài tập dự án.",
+        "Đánh giá kỹ năng nghề, sản phẩm, hồ sơ thực tập và thái độ học tập.",
+        "Cập nhật bài giảng theo công nghệ, quy trình và yêu cầu doanh nghiệp.",
+        "Tham gia tuyển sinh, tư vấn nghề nghiệp và kết nối thực tập."
+      ],
+      "skills": [
+        "Kỹ năng nghề thực tế",
+        "Giảng dạy thực hành",
+        "Đánh giá năng lực",
+        "Kết nối doanh nghiệp",
+        "Thiết kế mô-đun đào tạo"
+      ],
+      "degree": [
+        "Thường cần bằng đại học trở lên phù hợp chuyên ngành; nhiều trường ưu tiên thạc sĩ hoặc người có kinh nghiệm thực tế mạnh.",
+        "Với nhóm ngành kỹ thuật, công nghệ, du lịch, y tế, thiết kế, kinh doanh, chứng chỉ nghề hoặc kinh nghiệm doanh nghiệp là lợi thế.",
+        "Cần bồi dưỡng nghiệp vụ sư phạm hoặc năng lực giảng dạy theo yêu cầu của cơ sở đào tạo."
+      ],
+      "day": [
+        "Sáng chuẩn bị thiết bị, học liệu, lớp thực hành hoặc bài tập tình huống.",
+        "Trong ngày giảng dạy, hướng dẫn thực hành, kiểm tra tiến độ sản phẩm hoặc kỹ năng.",
+        "Cuối ngày chấm bài, phản hồi sinh viên, cập nhật hồ sơ học tập và trao đổi với bộ môn."
+      ],
+      "next": "Muốn phát triển cần nâng năng lực chuyên môn thực tế, thiết kế chương trình ứng dụng, kết nối doanh nghiệp và có sản phẩm đào tạo đo được bằng năng lực người học."
+    },
+    {
+      "key": "giang-vien-hoc-vien",
+      "title": "Giảng viên học viện",
+      "short": "Giảng dạy và nghiên cứu trong các học viện chuyên ngành, thường gắn với lĩnh vực quản lý, chính sách, quốc phòng, an ninh, tài chính, ngân hàng, hành chính hoặc nghề nghiệp đặc thù.",
+      "subtitle": "Phù hợp người có chuyên môn sâu, tính kỷ luật cao và muốn làm trong môi trường đào tạo chuyên biệt.",
+      "role": "Đào tạo người học theo định hướng chuyên ngành sâu, kết hợp giảng dạy, nghiên cứu, bồi dưỡng nghiệp vụ và phục vụ yêu cầu đặc thù của học viện.",
+      "responsibilities": [
+        "Đảm bảo nội dung đào tạo phù hợp chuẩn chuyên môn và yêu cầu của ngành, lĩnh vực.",
+        "Tham gia nghiên cứu, tổng kết thực tiễn, biên soạn tài liệu hoặc giáo trình chuyên ngành.",
+        "Hướng dẫn học viên, sinh viên hoặc cán bộ học tập, nghiên cứu và ứng dụng vào công việc.",
+        "Tuân thủ quy định nội bộ, kỷ luật học thuật và yêu cầu bảo mật nếu lĩnh vực đào tạo có tính đặc thù."
+      ],
+      "tasks": [
+        "Giảng dạy các chuyên đề, học phần hoặc chương trình bồi dưỡng.",
+        "Biên soạn tài liệu, giáo trình, tình huống và câu hỏi đánh giá.",
+        "Tham gia đề tài, hội thảo, tọa đàm hoặc nghiên cứu ứng dụng.",
+        "Hướng dẫn học viên làm tiểu luận, đề án, luận văn hoặc báo cáo thực tế.",
+        "Phối hợp với đơn vị quản lý đào tạo, khoa và phòng chức năng của học viện."
+      ],
+      "skills": [
+        "Chuyên môn sâu",
+        "Nghiên cứu ứng dụng",
+        "Giảng dạy người đi làm",
+        "Kỷ luật học thuật",
+        "Biên soạn tài liệu chuyên ngành"
+      ],
+      "degree": [
+        "Thường cần trình độ sau đại học phù hợp chuyên ngành, đặc biệt với các học viện đào tạo chuyên sâu hoặc sau đại học.",
+        "Kinh nghiệm thực tiễn trong ngành, cơ quan, doanh nghiệp hoặc lĩnh vực chuyên môn là lợi thế lớn.",
+        "Một số học viện có yêu cầu riêng về lý lịch nghề nghiệp, chứng chỉ, tiêu chuẩn chức danh hoặc quy định nội bộ."
+      ],
+      "day": [
+        "Sáng giảng dạy chuyên đề, chuẩn bị tài liệu hoặc họp chuyên môn.",
+        "Trong ngày hướng dẫn học viên, xử lý hồ sơ đào tạo, nghiên cứu hoặc biên soạn tài liệu.",
+        "Chiều tham gia đề tài, hội thảo, sinh hoạt khoa học hoặc công việc của khoa, viện."
+      ],
+      "next": "Có thể phát triển lên giảng viên chính, trưởng bộ môn, lãnh đạo khoa hoặc chuyên gia đào tạo, nghiên cứu trong lĩnh vực chuyên sâu."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Chuyên môn ngành giảng dạy",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Phương pháp giảng dạy",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Nghiên cứu khoa học",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế chương trình và học liệu",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Công nghệ giáo dục",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ giảng dạy và học liệu",
+      "items": [
+        {
+          "text": "PowerPoint",
+          "url": ""
+        },
+        {
+          "text": "Google Workspace",
+          "url": ""
+        },
+        {
+          "text": "Microsoft 365",
+          "url": ""
+        },
+        {
+          "text": "Moodle",
+          "url": ""
+        },
+        {
+          "text": "Canvas",
+          "url": ""
+        },
+        {
+          "text": "Canva",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Công cụ nghiên cứu",
+      "items": [
+        {
+          "text": "Google Scholar",
+          "url": ""
+        },
+        {
+          "text": "Zotero",
+          "url": ""
+        },
+        {
+          "text": "Mendeley",
+          "url": ""
+        },
+        {
+          "text": "SPSS",
+          "url": ""
+        },
+        {
+          "text": "R",
+          "url": ""
+        },
+        {
+          "text": "NVivo",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Nghiệp vụ sư phạm đại học",
+          "url": ""
+        },
+        {
+          "text": "Tiến sĩ",
+          "url": ""
+        },
+        {
+          "text": "Phó giáo sư / Giáo sư",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ kiểm định chất lượng giáo dục",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh học thuật",
+          "url": ""
+        },
+        {
+          "text": "Thiết kế dạy học số",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Soạn dàn ý bài giảng và học liệu cơ bản",
+      "Cao",
+      "AI có thể hỗ trợ tạo đề cương, ví dụ, câu hỏi ôn tập, tình huống và tài liệu tham khảo ban đầu, nhưng giảng viên vẫn phải kiểm tra độ chính xác, nguồn trích dẫn và tính phù hợp với chuẩn đầu ra."
+    ],
+    [
+      "Chấm bài trắc nghiệm và phản hồi mẫu",
+      "Cao",
+      "Hệ thống học tập và AI có thể tự động hóa một phần đánh giá định lượng hoặc phản hồi cơ bản, nhưng đánh giá năng lực phức tạp, đạo đức học thuật và tư duy phản biện vẫn cần con người."
+    ],
+    [
+      "Tìm tài liệu và tổng hợp nghiên cứu",
+      "Trung bình – cao",
+      "AI hỗ trợ tìm hướng đọc, tóm tắt tài liệu và gợi ý cấu trúc nghiên cứu, nhưng không thay thế được năng lực đặt câu hỏi, phương pháp nghiên cứu và kiểm chứng nguồn học thuật."
+    ],
+    [
+      "Giảng dạy, truyền cảm hứng và cố vấn người học",
+      "Thấp – trung bình",
+      "AI có thể hỗ trợ cá nhân hóa học tập, nhưng vai trò định hướng, phản hồi sâu, xây dựng động lực và xử lý tình huống người học vẫn cần giảng viên."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng AI để thiết kế học liệu, câu hỏi, tình huống, phản hồi học tập và phân tích dữ liệu người học.",
+      "Nâng cấp từ truyền đạt kiến thức sang tổ chức trải nghiệm học tập, thảo luận, dự án, phản biện và ứng dụng thực tế.",
+      "Tăng năng lực nghiên cứu, công bố, phương pháp khoa học và đạo đức học thuật để không bị thay thế bởi nội dung tổng hợp tự động.",
+      "Biết kiểm tra nguồn, chống đạo văn, thiết kế đánh giá khó sao chép và yêu cầu người học chứng minh quá trình làm việc.",
+      "Phát triển năng lực kết nối doanh nghiệp, đưa tình huống thực tế vào lớp học và hướng dẫn người học xây dựng năng lực nghề nghiệp."
+    ]
+  },
+  "forecast": [
+    [
+      "Giảng dạy đại học chuyển mạnh sang mô hình kết hợp",
+      "Lớp học trực tiếp sẽ kết hợp học liệu số, hệ thống quản lý học tập, dữ liệu người học và AI hỗ trợ cá nhân hóa. Giảng viên cần biết thiết kế trải nghiệm học tập thay vì chỉ giảng bài một chiều."
+    ],
+    [
+      "Áp lực nghiên cứu và kiểm định tăng",
+      "Các cơ sở giáo dục đại học ngày càng chú trọng công bố khoa học, kiểm định chất lượng, chuẩn đầu ra và minh chứng đánh giá, khiến giảng viên phải quản lý hồ sơ chuyên môn bài bản hơn."
+    ],
+    [
+      "Nhu cầu giảng viên ứng dụng và liên ngành tăng",
+      "Những ngành gắn với công nghệ, dữ liệu, kinh doanh, y tế, kỹ thuật, giáo dục số, quản trị và kỹ năng nghề nghiệp sẽ cần giảng viên vừa có nền tảng học thuật vừa hiểu thực tiễn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Đào tạo doanh nghiệp",
+      "url": "/nghe-nghiep/dao-tao-doanh-nghiep",
+      "desc": "Phù hợp giảng viên muốn chuyển sang đào tạo nhân sự, thiết kế chương trình nội bộ, huấn luyện kỹ năng và phát triển năng lực trong doanh nghiệp."
+    },
+    {
+      "title": "Instructional Design (Thiết kế đào tạo)",
+      "url": "/nghe-nghiep/instructional-design",
+      "desc": "Phù hợp người mạnh về thiết kế trải nghiệm học tập, học liệu số, khóa học trực tuyến và công nghệ giáo dục; đây là thuật ngữ quốc tế phổ biến nên giữ nguyên tiếng Anh."
+    }
+  ],
+  "market": [
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Trung tâm lớn về đại học, học viện, viện nghiên cứu, cơ quan quản lý giáo dục và các chương trình sau đại học; nhu cầu mạnh ở giảng viên đại học, học viện, nghiên cứu và đào tạo liên kết."
+    ],
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Sau sắp xếp địa giới từ năm 2025, TP.HCM mở rộng là thị trường giáo dục lớn, tập trung nhiều trường đại học, cao đẳng, cơ sở tư thục, chương trình quốc tế và nhu cầu đào tạo gắn với doanh nghiệp."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Trung tâm giáo dục và dịch vụ của miền Trung, có nhu cầu giảng viên trong du lịch, công nghệ, kinh tế, kỹ thuật, ngoại ngữ và các chương trình ứng dụng."
+    ],
+    [
+      "Cần Thơ",
+      "Cao",
+      "Trung tâm giáo dục của Đồng bằng sông Cửu Long, có nhu cầu giảng viên trong nông nghiệp, thủy sản, y tế, kinh tế, giáo dục và phát triển vùng."
+    ],
+    [
+      "Huế",
+      "Trung bình – cao",
+      "Có truyền thống đại học, y dược, sư phạm, khoa học xã hội, nghệ thuật và nghiên cứu; phù hợp người theo hướng học thuật lâu dài."
+    ],
+    [
+      "Thái Nguyên",
+      "Trung bình – cao",
+      "Trung tâm đại học vùng phía Bắc, có nhu cầu ở nhóm sư phạm, kỹ thuật, nông lâm, y dược, kinh tế và đào tạo vùng."
+    ],
+    [
+      "Nghệ An",
+      "Trung bình – cao",
+      "Sau sắp xếp đơn vị hành chính cấp tỉnh, Nghệ An tiếp tục là thị trường giáo dục lớn ở Bắc Trung Bộ, có nhu cầu giảng viên cho đào tạo đại học, cao đẳng và nghề nghiệp ứng dụng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực không chỉ đến từ giờ giảng mà còn từ nghiên cứu, công bố, đề tài, kiểm định, hồ sơ học vụ và phản hồi của người học.",
+        "Giảng viên trẻ thường phải cân bằng giữa dạy nhiều, học sau đại học, viết nghiên cứu và tham gia việc khoa, bộ môn.",
+        "Giai đoạn kiểm định chương trình, tuyển sinh, thi cử, chấm bài hoặc làm đề tài có thể rất bận."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "So với nhiều nghề dịch vụ hoặc công trường, giảng viên có lịch làm việc ổn định hơn nhưng vẫn có nhiều việc ngoài giờ như soạn bài, chấm bài và nghiên cứu.",
+        "Người làm trong trường tư, chương trình quốc tế hoặc vị trí quản lý có thể chịu áp lực KPI, tuyển sinh, chất lượng và dịch vụ người học cao hơn.",
+        "Khi lên trưởng bộ môn, trưởng khoa hoặc lãnh đạo trường, thời gian cho quản trị và xử lý sự vụ tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Nói nhiều, đứng lớp, ngồi máy tính lâu và áp lực hồ sơ có thể gây mệt giọng, đau cổ vai gáy, mỏi mắt và căng thẳng tinh thần.",
+        "Áp lực công bố, học vị, kiểm định và cạnh tranh học thuật có thể kéo dài nhiều năm nếu không quản lý tốt kỳ vọng.",
+        "Cần duy trì lịch đọc, viết, nghỉ ngơi, vận động và bảo vệ giọng nói."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Giảng viên không chỉ là người đứng lớp; phần lớn giá trị nghề nghiệp đến từ nghiên cứu, học liệu, hướng dẫn người học, kiểm định và đóng góp học thuật.",
+        "Thu nhập khởi điểm có thể không cao bằng một số nghề doanh nghiệp, nhưng người có học vị, công bố, uy tín chuyên môn, khả năng đào tạo doanh nghiệp hoặc chương trình quốc tế có thể tăng thu nhập tốt.",
+        "Người không cập nhật kiến thức, công nghệ giáo dục và thực tiễn nghề nghiệp sẽ khó giữ sức hút với người học trong thời đại AI."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ giảng lại giáo trình cũ mà không cập nhật tri thức, ví dụ mới và tình huống thực tế.",
+    "Không đầu tư phương pháp giảng dạy, khiến lớp học nặng lý thuyết và thiếu tương tác.",
+    "Xem nhẹ nghiên cứu khoa học, công bố, đề tài và hồ sơ học thuật.",
+    "Không học công nghệ giáo dục, hệ thống quản lý học tập và công cụ AI hỗ trợ giảng dạy.",
+    "Đánh giá người học thiếu minh bạch, thiếu tiêu chí hoặc không có phản hồi giúp người học tiến bộ.",
+    "Không xây dựng mạng lưới với doanh nghiệp, cựu sinh viên, viện nghiên cứu và cộng đồng chuyên môn.",
+    "Quá tập trung vào bằng cấp nhưng thiếu năng lực truyền đạt, cố vấn và tạo ảnh hưởng tích cực đến người học."
+  ],
+  "faq": [
+    [
+      "Muốn làm giảng viên cần bằng cấp gì?",
+      "Tùy loại hình trường, ngành và vị trí. Nhiều vị trí giảng viên đại học cần tối thiểu thạc sĩ và ưu tiên tiến sĩ, đặc biệt ở các trường định hướng nghiên cứu hoặc chương trình sau đại học. Một số lĩnh vực ứng dụng đánh giá cao kinh nghiệm nghề nghiệp, chứng chỉ chuyên môn và năng lực thực hành."
+    ],
+    [
+      "Giảng viên đại học có cần nghiên cứu khoa học không?",
+      "Có. Nghiên cứu khoa học là một phần quan trọng của nghề giảng viên, nhất là trong cơ sở giáo dục đại học. Nghiên cứu giúp cập nhật tri thức, nâng chất lượng giảng dạy, phát triển học thuật và tạo điều kiện thăng hạng nghề nghiệp."
+    ],
+    [
+      "Nghề giảng viên có thu nhập cao không?",
+      "Thu nhập khởi điểm thường ở mức trung bình và phụ thuộc mạnh vào loại hình trường, học vị, ngành giảng dạy, số giờ giảng, nghiên cứu, phụ cấp, dự án, đào tạo doanh nghiệp và chương trình quốc tế. Thu nhập dài hạn tốt hơn khi có tiến sĩ, uy tín chuyên môn, năng lực nghiên cứu, giảng dạy bằng tiếng Anh hoặc vai trò quản lý."
+    ],
+    [
+      "AI có thay thế giảng viên không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các phần việc như soạn dàn ý, tạo câu hỏi, tóm tắt tài liệu, chấm trắc nghiệm và phản hồi cơ bản. Tuy nhiên, giảng viên vẫn cần thiết trong thiết kế trải nghiệm học tập, hướng dẫn tư duy, cố vấn người học, nghiên cứu, đánh giá sâu và truyền cảm hứng."
+    ],
+    [
+      "Làm giảng viên có cần tiếng Anh không?",
+      "Có lợi thế rất lớn. Tiếng Anh giúp đọc tài liệu học thuật, viết bài nghiên cứu, tham gia hội thảo, hợp tác quốc tế, giảng dạy chương trình liên kết và tiếp cận tri thức mới nhanh hơn."
+    ],
+    [
+      "Mất bao lâu để lên trưởng bộ môn hoặc trưởng khoa?",
+      "Thường cần nhiều năm tích lũy giảng dạy, nghiên cứu, học vị, uy tín chuyên môn và năng lực quản lý. Với trưởng bộ môn có thể mất khoảng 6–10 năm tùy môi trường; trưởng khoa thường cần hồ sơ học thuật và quản trị mạnh hơn."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Sư phạm Hà Nội",
+      "strength": "Mạnh về đào tạo sư phạm, khoa học giáo dục, nghiên cứu giáo dục và phát triển năng lực giảng dạy.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm TP.HCM",
+      "strength": "Phù hợp người muốn phát triển nền tảng sư phạm, giáo dục học, tâm lý học giáo dục và đào tạo giáo viên, giảng viên.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Giáo dục – Đại học Quốc gia Hà Nội",
+      "strength": "Có thế mạnh về khoa học giáo dục, quản lý giáo dục, công nghệ giáo dục và đào tạo sau đại học trong lĩnh vực giáo dục.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Quốc gia TP.HCM",
+      "strength": "Môi trường đại học lớn, đa ngành, mạnh về nghiên cứu, đào tạo sau đại học và phát triển đội ngũ giảng viên theo nhiều lĩnh vực chuyên môn.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Quốc gia Hà Nội",
+      "strength": "Mạnh về nghiên cứu, đào tạo sau đại học, khoa học cơ bản, khoa học xã hội, công nghệ, giáo dục và hợp tác quốc tế.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Giảng viên là nghề ổn định, có ý nghĩa xã hội cao và phù hợp với người muốn phát triển tri thức, con người và cộng đồng học thuật. Tuy nhiên, đây không phải nghề chỉ đứng lớp; để đi xa, giảng viên cần đầu tư dài hạn vào học vị, nghiên cứu, phương pháp giảng dạy, công nghệ giáo dục, kiểm định chất lượng, tiếng Anh học thuật và mạng lưới chuyên môn. Trong thời đại AI và giáo dục số, giảng viên có giá trị nhất là người biết kết hợp chuyên môn sâu, tư duy nghiên cứu, năng lực truyền cảm hứng và khả năng thiết kế trải nghiệm học tập có tính ứng dụng."
+}

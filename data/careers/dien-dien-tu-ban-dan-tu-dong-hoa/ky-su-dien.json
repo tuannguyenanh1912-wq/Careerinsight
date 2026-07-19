@@ -1,0 +1,674 @@
+{
+  "context": {
+    "field": "Điện – Điện tử – Bán dẫn – Tự động hóa",
+    "fieldUrl": "/linh-vuc/dien-dien-tu-ban-dan-tu-dong-hoa",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Kỹ sư điện",
+  "lead": "Nghề kỹ sư điện phù hợp với người có tư duy kỹ thuật, cẩn thận, thích hệ thống, thiết bị, năng lượng và môi trường công nghiệp. Đây là nghề có nhu cầu ổn định trong nhà máy, khu công nghiệp, tòa nhà, hạ tầng, năng lượng tái tạo, trung tâm dữ liệu, điện tử, bán dẫn và tự động hóa. Để đi xa, kỹ sư điện cần vượt khỏi việc xử lý sự cố đơn lẻ, phát triển năng lực thiết kế, vận hành, bảo trì, an toàn điện, quản lý hệ thống, tối ưu năng lượng và dẫn dắt đội ngũ kỹ thuật.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích kỹ thuật hệ thống",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận với an toàn",
+        "ci-good"
+      ],
+      [
+        "Chịu được ca kíp hoặc trực sự cố",
+        "ci-warn"
+      ],
+      [
+        "Phù hợp người thích nhà máy và hạ tầng",
+        "ci-good"
+      ],
+      [
+        "Không hợp người chủ quan với quy trình",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Tư duy kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Logic hệ thống",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp phối hợp",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo",
+        "Trung bình"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu nguyên lý điện, thiết bị điện, sơ đồ điện và tiêu chuẩn an toàn.",
+      "Cẩn thận, kỷ luật, tuân thủ quy trình khóa nguồn, thử điện và bảo hộ khi làm việc.",
+      "Biết phân tích nguyên nhân sự cố thay vì chỉ sửa tạm thời.",
+      "Có khả năng phối hợp với cơ khí, tự động hóa, sản xuất, bảo trì, nhà thầu và quản lý vận hành."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Kỹ sư điện"
+    ],
+    [
+      "Tên quốc tế",
+      "Electrical Engineer"
+    ],
+    [
+      "Lĩnh vực",
+      "Điện – điện tử – bán dẫn – tự động hóa"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, hệ thống, vận hành, an toàn"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Nhà máy, khu công nghiệp, tòa nhà, trạm điện, công trình, trung tâm dữ liệu"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Sản xuất, bảo trì, cơ khí, tự động hóa, an toàn lao động, nhà thầu điện, nhà cung cấp thiết bị, điện lực địa phương, tư vấn thiết kế"
+    ]
+  ],
+  "path": [
+    {
+      "key": "electrical-engineer",
+      "title": "Kỹ sư điện",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề kỹ sư điện, thường phụ trách kiểm tra hệ thống điện, hỗ trợ vận hành, xử lý sự cố, lập hồ sơ kỹ thuật và theo dõi thiết bị.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần nắm chắc nguyên lý điện, đọc sơ đồ, hiểu thiết bị, quy trình an toàn và cách ghi nhận dữ liệu vận hành thay vì chỉ làm theo hướng dẫn.",
+      "tasks": [
+        "Kiểm tra tủ điện, động cơ, máy biến áp, hệ thống cấp điện hoặc chiếu sáng",
+        "Hỗ trợ vận hành và bảo trì hệ thống điện",
+        "Đọc bản vẽ điện, sơ đồ nguyên lý và sơ đồ đấu nối",
+        "Ghi nhận thông số, sự cố và báo cáo kỹ thuật"
+      ],
+      "skills": [
+        "Đọc bản vẽ điện",
+        "An toàn điện",
+        "Đo kiểm điện",
+        "Hiểu thiết bị điện công nghiệp"
+      ],
+      "next": [
+        "Nắm chắc nguyên lý điện, thiết bị bảo vệ và hệ thống phân phối điện",
+        "Biết đọc sơ đồ một sợi, sơ đồ điều khiển và bản vẽ thi công điện",
+        "Hiểu quy trình bảo trì, vận hành và xử lý sự cố cơ bản",
+        "Rèn thói quen làm việc an toàn, ghi chép đầy đủ và báo cáo rõ ràng"
+      ],
+      "fdi": {
+        "salary": "15–25 triệu/tháng",
+        "english": "Đọc hiểu tài liệu thiết bị, hướng dẫn vận hành, email và thuật ngữ kỹ thuật điện cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Đọc bản vẽ điện, dùng đồng hồ đo, hiểu tủ điện, biến tần, thiết bị bảo vệ, phần mềm thiết kế điện cơ bản.",
+        "discipline": "Yêu cầu tuân thủ an toàn, quy trình bảo trì, ghi nhận dữ liệu và báo cáo sự cố chặt chẽ hơn doanh nghiệp nhỏ."
+      }
+    },
+    {
+      "key": "senior-electrical-engineer",
+      "title": "Kỹ sư điện cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách các hệ thống điện phức tạp hơn, có khả năng phân tích sự cố, đề xuất cải tiến, kiểm soát bảo trì và hướng dẫn kỹ sư hoặc kỹ thuật viên trẻ.",
+      "insight": "Đây là bước chuyển từ làm kỹ thuật theo yêu cầu sang chủ động kiểm soát độ tin cậy hệ thống. Người làm tốt cần biết tìm nguyên nhân gốc, tối ưu vận hành và giảm thời gian dừng máy.",
+      "tasks": [
+        "Phân tích nguyên nhân sự cố điện",
+        "Lập kế hoạch bảo trì phòng ngừa",
+        "Kiểm tra chất lượng lắp đặt, sửa chữa và thay thế thiết bị",
+        "Đề xuất cải tiến an toàn, tiết kiệm điện và độ ổn định hệ thống"
+      ],
+      "skills": [
+        "Phân tích sự cố",
+        "Bảo trì hệ thống điện",
+        "Quản lý thiết bị điện",
+        "Hướng dẫn kỹ thuật viên"
+      ],
+      "next": [
+        "Có khả năng làm chủ một khu vực hoặc một nhóm thiết bị quan trọng",
+        "Hiểu tiêu chuẩn an toàn, quy trình vận hành và hồ sơ kỹ thuật",
+        "Biết lập kế hoạch bảo trì và dự phòng vật tư thay thế",
+        "Rèn kỹ năng hướng dẫn người mới và phối hợp với nhiều bộ phận"
+      ],
+      "fdi": {
+        "salary": "28–50 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, tiêu chuẩn nội bộ và có thể trao đổi công việc bằng tiếng Anh ở mức khá.",
+        "skills": "Phân tích sự cố, quản lý bảo trì, biến tần, thiết bị đóng cắt, hệ thống giám sát, phần mềm quản lý bảo trì là lợi thế.",
+        "discipline": "Yêu cầu cao về an toàn, báo cáo nguyên nhân gốc, cải tiến liên tục và tuân thủ quy trình nhà máy."
+      }
+    },
+    {
+      "key": "electrical-technical-team-leader",
+      "title": "Trưởng nhóm kỹ thuật điện",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm kỹ sư, kỹ thuật viên điện hoặc một khu vực kỹ thuật, chịu trách nhiệm phân công công việc, xử lý sự cố, bảo trì và phối hợp với sản xuất hoặc vận hành.",
+      "insight": "Ở cấp này, năng lực kỹ thuật vẫn quan trọng nhưng chưa đủ. Người làm tốt cần biết tổ chức đội nhóm, ưu tiên công việc, kiểm soát rủi ro và truyền đạt rõ ràng trong tình huống áp lực.",
+      "tasks": [
+        "Phân công công việc cho nhóm kỹ thuật điện",
+        "Giám sát bảo trì, sửa chữa và xử lý sự cố",
+        "Kiểm soát an toàn điện và chất lượng công việc",
+        "Báo cáo tình trạng thiết bị, rủi ro và kế hoạch cải tiến"
+      ],
+      "skills": [
+        "Quản lý nhóm kỹ thuật",
+        "Lập kế hoạch bảo trì",
+        "Kiểm soát an toàn điện",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Nắm vững quản lý bảo trì và độ tin cậy thiết bị",
+        "Biết xây dựng quy trình làm việc an toàn cho nhóm",
+        "Có năng lực đào tạo, đánh giá và phát triển kỹ thuật viên",
+        "Hiểu chi phí bảo trì, tồn kho vật tư và ảnh hưởng của điện đến sản xuất"
+      ],
+      "fdi": {
+        "salary": "45–80 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, báo cáo, đọc tiêu chuẩn và trao đổi với chuyên gia nước ngoài khi cần.",
+        "skills": "Quản lý đội nhóm, quản lý bảo trì, phân tích dữ liệu vận hành, tiết kiệm năng lượng, cải tiến liên tục.",
+        "discipline": "Áp lực cao về an toàn, thời gian dừng máy, tiêu chuẩn kiểm toán kỹ thuật và năng lực dẫn dắt đội nhóm."
+      }
+    },
+    {
+      "key": "electrical-technical-manager",
+      "title": "Trưởng phòng kỹ thuật điện",
+      "income": "45–90 triệu/tháng",
+      "desc": "Quản lý bộ phận kỹ thuật điện, chịu trách nhiệm về vận hành hệ thống, bảo trì, an toàn, ngân sách, nhà thầu, cải tiến kỹ thuật và độ tin cậy của hệ thống điện.",
+      "insight": "Đây là giai đoạn chuyển mạnh sang quản lý. Trưởng phòng kỹ thuật điện cần hiểu kỹ thuật, con người, chi phí, quy trình, pháp lý an toàn và mục tiêu vận hành của doanh nghiệp.",
+      "tasks": [
+        "Quản lý đội ngũ kỹ thuật điện",
+        "Xây dựng kế hoạch bảo trì, sửa chữa và cải tiến hệ thống",
+        "Kiểm soát ngân sách, vật tư, nhà thầu và rủi ro kỹ thuật",
+        "Làm việc với ban giám đốc, sản xuất, an toàn và nhà cung cấp"
+      ],
+      "skills": [
+        "Quản lý phòng kỹ thuật",
+        "Quản trị ngân sách bảo trì",
+        "Quản lý nhà thầu",
+        "Tối ưu năng lượng và độ tin cậy hệ thống"
+      ],
+      "next": [
+        "Phát triển năng lực quản trị kỹ thuật cấp cao",
+        "Có khả năng xây dựng chiến lược vận hành, bảo trì và đầu tư thiết bị",
+        "Hiểu tiêu chuẩn kỹ thuật, an toàn, năng lượng và pháp lý liên quan",
+        "Rèn tư duy lãnh đạo, quản trị rủi ro và ra quyết định dựa trên dữ liệu"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt, có thể họp, trình bày, viết báo cáo kỹ thuật và làm việc với tập đoàn hoặc chuyên gia quốc tế.",
+        "skills": "Quản lý bảo trì, quản lý năng lượng, an toàn điện, quản lý dự án kỹ thuật, cải tiến liên tục, quản lý nhà thầu.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm về an toàn, độ ổn định hệ thống, ngân sách và hiệu quả vận hành."
+      }
+    },
+    {
+      "key": "electrical-technical-director",
+      "title": "Giám đốc kỹ thuật điện",
+      "income": "80–220+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong lộ trình kỹ thuật điện, phụ trách chiến lược kỹ thuật, đầu tư hệ thống, an toàn, năng lượng, tiêu chuẩn vận hành và năng lực đội ngũ kỹ thuật điện của doanh nghiệp hoặc cụm dự án.",
+      "insight": "Ở cấp giám đốc kỹ thuật điện, chuyên môn điện là nền tảng. Điều quan trọng hơn là năng lực chiến lược, quản trị rủi ro, đầu tư công nghệ, tối ưu chi phí năng lượng và đảm bảo hệ thống vận hành bền vững.",
+      "tasks": [
+        "Xây dựng chiến lược kỹ thuật điện và năng lượng",
+        "Quản lý đầu tư, nâng cấp và tiêu chuẩn hóa hệ thống điện",
+        "Kiểm soát rủi ro an toàn, pháp lý, vận hành và ngân sách",
+        "Lãnh đạo đội ngũ kỹ thuật, nhà thầu và các dự án cải tiến lớn"
+      ],
+      "skills": [
+        "Chiến lược kỹ thuật",
+        "Quản trị rủi ro hệ thống điện",
+        "Quản lý đầu tư kỹ thuật",
+        "Lãnh đạo cấp cao"
+      ],
+      "next": [
+        "Giám đốc vận hành kỹ thuật",
+        "Giám đốc nhà máy",
+        "Tư vấn kỹ thuật điện và năng lượng cấp cao",
+        "Tham gia quản trị đầu tư hạ tầng, năng lượng hoặc trung tâm dữ liệu"
+      ],
+      "fdi": {
+        "salary": "130–300+ triệu/tháng tùy quy mô nhà máy hoặc dự án",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, chuyên gia, nhà thầu, đơn vị kiểm toán và ban lãnh đạo quốc tế.",
+        "skills": "Chiến lược kỹ thuật, quản lý năng lượng, quản trị tài sản kỹ thuật, an toàn hệ thống, quản lý dự án lớn, lãnh đạo đa bộ phận.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, tuân thủ tiêu chuẩn, ra quyết định nhanh và chịu trách nhiệm toàn diện về hệ thống kỹ thuật điện."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-dien-cong-nghiep",
+      "title": "Kỹ sư điện công nghiệp",
+      "short": "Thiết kế, vận hành, bảo trì và xử lý sự cố hệ thống điện trong nhà máy, xưởng sản xuất hoặc khu công nghiệp.",
+      "subtitle": "Phù hợp người muốn làm trong môi trường sản xuất, thiết bị và hệ thống điện công suất lớn.",
+      "role": "Đảm bảo hệ thống điện công nghiệp vận hành ổn định, an toàn, đủ công suất và hỗ trợ sản xuất liên tục.",
+      "responsibilities": [
+        "Đảm bảo hệ thống cấp điện, tủ điện, động cơ và thiết bị điện hoạt động ổn định.",
+        "Phát hiện, xử lý và phòng ngừa sự cố điện trong sản xuất.",
+        "Phối hợp với bảo trì, sản xuất, cơ khí, tự động hóa và an toàn lao động."
+      ],
+      "tasks": [
+        "Kiểm tra tủ điện, máy biến áp, động cơ, biến tần và thiết bị bảo vệ.",
+        "Thực hiện bảo trì định kỳ và sửa chữa khi có sự cố.",
+        "Đọc bản vẽ điện, cập nhật hồ sơ kỹ thuật và thông số vận hành.",
+        "Đề xuất cải tiến để giảm dừng máy, tiết kiệm điện và tăng độ an toàn."
+      ],
+      "skills": [
+        "Điện công nghiệp",
+        "Đọc bản vẽ điện",
+        "Bảo trì thiết bị",
+        "An toàn điện"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành điện, điện công nghiệp, hệ thống điện, kỹ thuật điện, tự động hóa hoặc cơ điện.",
+        "Ưu tiên người có kinh nghiệm nhà máy, khu công nghiệp hoặc bảo trì thiết bị điện."
+      ],
+      "day": [
+        "Sáng kiểm tra tình trạng thiết bị, ca trực, thông số vận hành và các sự cố tồn đọng.",
+        "Trong ngày thực hiện bảo trì, xử lý yêu cầu từ sản xuất và kiểm tra thiết bị quan trọng.",
+        "Cuối ngày cập nhật báo cáo, nguyên nhân sự cố, vật tư thay thế và kế hoạch tiếp theo."
+      ],
+      "next": "Muốn phát triển cần học sâu quản lý bảo trì, phân tích sự cố, tiết kiệm năng lượng, hệ thống điều khiển và quản lý đội nhóm."
+    },
+    {
+      "key": "ky-su-dien-he-thong",
+      "title": "Kỹ sư điện hệ thống",
+      "short": "Quản lý, thiết kế, phân tích và vận hành hệ thống cấp điện, phân phối điện, trạm điện hoặc lưới điện nội bộ.",
+      "subtitle": "Phù hợp người mạnh về tư duy hệ thống, tính toán phụ tải và độ tin cậy nguồn điện.",
+      "role": "Đảm bảo hệ thống điện được thiết kế, vận hành và bảo vệ đúng tiêu chuẩn, đáp ứng nhu cầu phụ tải và an toàn vận hành.",
+      "responsibilities": [
+        "Đảm bảo hệ thống phân phối điện đáp ứng công suất, an toàn và độ tin cậy.",
+        "Kiểm tra sơ đồ một sợi, thiết bị bảo vệ, phụ tải và phương án cấp điện.",
+        "Phối hợp với tư vấn thiết kế, nhà thầu, điện lực và bộ phận vận hành."
+      ],
+      "tasks": [
+        "Tính toán phụ tải và kiểm tra phương án cấp điện.",
+        "Rà soát sơ đồ một sợi, tủ điện, máy biến áp, cáp và thiết bị bảo vệ.",
+        "Theo dõi chất lượng điện, tổn hao, công suất phản kháng và độ ổn định nguồn.",
+        "Tham gia nghiệm thu, đóng điện, kiểm định và xử lý sự cố hệ thống."
+      ],
+      "skills": [
+        "Hệ thống điện",
+        "Tính toán phụ tải",
+        "Bảo vệ rơ-le",
+        "Chất lượng điện năng"
+      ],
+      "degree": [
+        "Đại học ngành hệ thống điện, kỹ thuật điện, điện công nghiệp hoặc năng lượng.",
+        "Ưu tiên người biết phần mềm tính toán hệ thống điện và có kinh nghiệm trạm điện, nhà máy hoặc hạ tầng."
+      ],
+      "day": [
+        "Sáng kiểm tra thông số hệ thống, phụ tải, cảnh báo và tình trạng nguồn điện.",
+        "Trong ngày rà soát thiết kế, làm việc với nhà thầu, kiểm tra thiết bị hoặc xử lý vấn đề vận hành.",
+        "Cuối ngày cập nhật hồ sơ, báo cáo chất lượng điện và các khuyến nghị cải tiến."
+      ],
+      "next": "Có thể phát triển lên kỹ sư điện cấp cao, trưởng nhóm kỹ thuật điện, quản lý năng lượng hoặc chuyên gia hệ thống điện."
+    },
+    {
+      "key": "ky-su-dien-van-hanh",
+      "title": "Kỹ sư điện vận hành",
+      "short": "Theo dõi, vận hành, xử lý cảnh báo và duy trì hệ thống điện trong nhà máy, tòa nhà, trung tâm dữ liệu hoặc trạm kỹ thuật.",
+      "subtitle": "Phù hợp người kỷ luật, chịu được ca kíp và có khả năng phản ứng nhanh khi có sự cố.",
+      "role": "Đảm bảo hệ thống điện vận hành liên tục, an toàn, đúng thông số và xử lý kịp thời các bất thường.",
+      "responsibilities": [
+        "Theo dõi trạng thái hệ thống điện trong ca vận hành.",
+        "Xử lý cảnh báo, sự cố và phối hợp khôi phục hệ thống.",
+        "Ghi nhận dữ liệu vận hành, bàn giao ca và tuân thủ quy trình an toàn."
+      ],
+      "tasks": [
+        "Giám sát tủ điện, máy biến áp, máy phát điện, bộ lưu điện và hệ thống phân phối.",
+        "Kiểm tra thông số điện áp, dòng điện, nhiệt độ, tải và cảnh báo.",
+        "Thực hiện thao tác vận hành theo quy trình được phê duyệt.",
+        "Báo cáo sự cố, bàn giao ca và đề xuất bảo trì khi phát hiện bất thường."
+      ],
+      "skills": [
+        "Vận hành hệ thống điện",
+        "Xử lý cảnh báo",
+        "Tuân thủ quy trình",
+        "Phản ứng sự cố"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành điện, điện công nghiệp, hệ thống điện hoặc kỹ thuật liên quan.",
+        "Ưu tiên người có kinh nghiệm trực ca, vận hành nhà máy, tòa nhà, trạm điện hoặc trung tâm dữ liệu."
+      ],
+      "day": [
+        "Đầu ca nhận bàn giao, kiểm tra thông số, cảnh báo và tình trạng thiết bị.",
+        "Trong ca theo dõi hệ thống, tuần tra kỹ thuật, xử lý yêu cầu và ghi nhận dữ liệu.",
+        "Cuối ca lập báo cáo vận hành, bàn giao sự cố, việc tồn và khuyến nghị xử lý."
+      ],
+      "next": "Có thể phát triển lên kỹ sư điện cấp cao, trưởng ca vận hành, trưởng nhóm kỹ thuật điện hoặc quản lý vận hành kỹ thuật."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Đọc bản vẽ điện",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "An toàn điện",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Vận hành và bảo trì hệ thống điện",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích sự cố điện",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Tự động hóa và giám sát hệ thống",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm và công cụ",
+      "items": [
+        {
+          "text": "AutoCAD Electrical",
+          "url": ""
+        },
+        {
+          "text": "EPLAN",
+          "url": ""
+        },
+        {
+          "text": "ETAP",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý bảo trì",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống giám sát SCADA",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ an toàn điện",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ hành nghề thiết kế điện công trình",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ vận hành thiết bị điện theo yêu cầu từng đơn vị",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý năng lượng",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh kỹ thuật điện",
+          "url": ""
+        },
+        {
+          "text": "PLC",
+          "url": ""
+        },
+        {
+          "text": "Biến tần và điều khiển động cơ",
+          "url": ""
+        },
+        {
+          "text": "Tiêu chuẩn IEC",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Lập báo cáo vận hành và bảo trì cơ bản",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ tổng hợp dữ liệu, tạo báo cáo, phát hiện xu hướng bất thường và nhắc lịch bảo trì nếu dữ liệu đầu vào tốt."
+    ],
+    [
+      "Phân tích dữ liệu sự cố và cảnh báo",
+      "Trung bình",
+      "AI có thể hỗ trợ phát hiện mẫu lỗi, dự báo hư hỏng và gợi ý nguyên nhân, nhưng kỹ sư vẫn phải kiểm tra hiện trường và chịu trách nhiệm quyết định."
+    ],
+    [
+      "Thiết kế sơ bộ và kiểm tra bản vẽ",
+      "Trung bình",
+      "Phần mềm và AI có thể hỗ trợ tính toán, kiểm tra lỗi và tạo bản vẽ mẫu, nhưng cần kỹ sư kiểm tra tiêu chuẩn, tải thực tế và phương án an toàn."
+    ],
+    [
+      "Thao tác vận hành, cô lập nguồn và xử lý sự cố thực tế",
+      "Thấp",
+      "Các thao tác liên quan đến an toàn điện, thiết bị thật và rủi ro con người vẫn cần kỹ sư hoặc kỹ thuật viên được đào tạo trực tiếp thực hiện."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách dùng dữ liệu vận hành, phần mềm quản lý bảo trì và hệ thống giám sát để ra quyết định kỹ thuật.",
+      "Nâng cấp từ sửa chữa sự cố sang phân tích nguyên nhân gốc, bảo trì dự báo và cải tiến độ tin cậy hệ thống.",
+      "Hiểu tự động hóa, PLC, biến tần, cảm biến và hệ thống giám sát vì ranh giới giữa điện và tự động hóa ngày càng gần.",
+      "Phát triển kỹ năng an toàn điện, quản lý năng lượng và tối ưu chi phí vận hành.",
+      "Rèn tiếng Anh kỹ thuật để đọc tài liệu thiết bị, tiêu chuẩn quốc tế và làm việc trong doanh nghiệp FDI."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu kỹ sư điện tiếp tục ổn định",
+      "Nhà máy, khu công nghiệp, trung tâm dữ liệu, hạ tầng năng lượng, điện tử, bán dẫn và tự động hóa đều cần nhân sự kỹ thuật điện để vận hành, bảo trì và nâng cấp hệ thống."
+    ],
+    [
+      "Kỹ sư điện phải hiểu dữ liệu và tự động hóa nhiều hơn",
+      "Công việc không còn dừng ở sửa chữa thiết bị mà chuyển sang giám sát hệ thống, phân tích dữ liệu, bảo trì dự báo và tối ưu năng lượng."
+    ],
+    [
+      "An toàn điện và tiết kiệm năng lượng trở thành lợi thế lớn",
+      "Do chi phí năng lượng, yêu cầu tuân thủ và rủi ro vận hành tăng, kỹ sư biết quản lý năng lượng và an toàn hệ thống sẽ có giá trị cao hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kỹ sư cơ điện công trình",
+      "url": "/nghe-nghiep/ky-su-co-dien-cong-trinh",
+      "desc": "Phù hợp người muốn mở rộng từ điện sang hệ thống cơ điện trong tòa nhà, nhà máy, trung tâm thương mại hoặc công trình hạ tầng."
+    },
+    {
+      "title": "Tự động hóa công nghiệp",
+      "url": "/nghe-nghiep/tu-dong-hoa-cong-nghiep",
+      "desc": "Hướng chuyển tốt cho kỹ sư điện muốn làm sâu về PLC, cảm biến, biến tần, điều khiển máy móc và dây chuyền sản xuất."
+    },
+    {
+      "title": "Kỹ thuật nhiệt lạnh",
+      "url": "/nghe-nghiep/ky-thuat-nhiet-lanh",
+      "desc": "Phù hợp người muốn chuyển sang hệ thống lạnh công nghiệp, điều hòa trung tâm, kho lạnh, nhà máy thực phẩm hoặc trung tâm dữ liệu."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhu cầu lớn từ nhà máy, khu công nghiệp, tòa nhà, cảng, logistics, trung tâm dữ liệu, điện tử, tự động hóa và dịch vụ kỹ thuật."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều khu công nghiệp vệ tinh, tòa nhà, hạ tầng kỹ thuật, doanh nghiệp điện – điện tử, trung tâm nghiên cứu và nhà thầu kỹ thuật."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Rất cao",
+      "Mạnh về điện tử, bán dẫn, sản xuất FDI, khu công nghiệp và chuỗi cung ứng công nghệ cao nên nhu cầu kỹ sư điện, vận hành và bảo trì lớn."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Có cảng biển, logistics, khu công nghiệp, sản xuất công nghiệp và hạ tầng năng lượng cần nhân sự kỹ thuật điện ổn định."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về sản xuất, logistics, khu công nghiệp, hạ tầng và các dự án công nghiệp sau sáp nhập, phù hợp kỹ sư điện công nghiệp và vận hành."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có nhu cầu ở mảng tòa nhà, hạ tầng, khu công nghệ cao, dịch vụ kỹ thuật, năng lượng và các dự án đô thị."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh khi xảy ra mất điện, dừng máy, sự cố an toàn hoặc lỗi hệ thống ảnh hưởng đến sản xuất.",
+        "Một số vị trí phải trực ca, làm ngoài giờ, xử lý sự cố khẩn cấp hoặc làm việc trong kỳ bảo trì lớn.",
+        "Công việc đòi hỏi kỷ luật cao vì sai sót có thể gây nguy hiểm cho người, thiết bị và hoạt động doanh nghiệp."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Kỹ sư thiết kế hoặc kỹ thuật văn phòng thường ổn định hơn kỹ sư vận hành ca kíp.",
+        "Kỹ sư điện trong nhà máy, trung tâm dữ liệu hoặc hệ thống vận hành liên tục có thể phải trực đêm, trực cuối tuần hoặc trực ngày lễ.",
+        "Khi lên cấp quản lý, thời gian có thể chủ động hơn nhưng trách nhiệm sự cố và áp lực ra quyết định tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Môi trường nhà máy, phòng điện, công trình hoặc trạm kỹ thuật có thể có tiếng ồn, nhiệt, bụi và nguy cơ điện giật nếu không tuân thủ an toàn.",
+        "Trực ca và xử lý sự cố ngoài giờ có thể ảnh hưởng giấc ngủ và sức bền tinh thần.",
+        "Cần tuân thủ bảo hộ, kiểm tra nguồn điện, quy trình khóa nguồn và nghỉ ngơi hợp lý sau ca trực."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Kỹ sư điện giỏi không chỉ sửa được lỗi mà phải ngăn lỗi lặp lại.",
+        "Người xem nhẹ an toàn điện rất khó đi xa, dù chuyên môn tốt.",
+        "Muốn tăng thu nhập mạnh cần biết tự động hóa, quản lý bảo trì, quản lý năng lượng, tiếng Anh kỹ thuật và quản lý đội nhóm."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học lý thuyết mạch điện nhưng không biết đọc bản vẽ và thiết bị thực tế.",
+    "Chủ quan với an toàn điện, thao tác không đúng quy trình hoặc không kiểm tra cô lập nguồn.",
+    "Chỉ sửa sự cố tạm thời mà không phân tích nguyên nhân gốc.",
+    "Không cập nhật kiến thức về biến tần, PLC, hệ thống giám sát, tiết kiệm năng lượng và tiêu chuẩn mới.",
+    "Không ghi chép thông số, lịch sử sự cố và hồ sơ bảo trì khiến việc quản lý hệ thống bị phụ thuộc vào kinh nghiệm cá nhân."
+  ],
+  "faq": [
+    [
+      "Nghề kỹ sư điện có dễ xin việc không?",
+      "Có. Đây là nghề có nhu cầu ổn định vì nhà máy, khu công nghiệp, tòa nhà, hạ tầng, trung tâm dữ liệu, năng lượng và điện tử đều cần nhân sự kỹ thuật điện. Tuy nhiên, vị trí tốt thường yêu cầu đọc bản vẽ tốt, hiểu thiết bị thực tế, an toàn điện và có kinh nghiệm vận hành hoặc bảo trì."
+    ],
+    [
+      "Kỹ sư điện khác kỹ thuật viên điện như thế nào?",
+      "Kỹ thuật viên thường tập trung thao tác, lắp đặt, sửa chữa và bảo trì trực tiếp. Kỹ sư điện ngoài việc hiểu thực tế còn phải phân tích hệ thống, lập phương án, kiểm soát rủi ro, tối ưu vận hành và có thể quản lý đội nhóm hoặc dự án kỹ thuật."
+    ],
+    [
+      "Người mới học kỹ sư điện nên bắt đầu từ đâu?",
+      "Nên bắt đầu từ nguyên lý điện, đọc bản vẽ điện, thiết bị đóng cắt, máy biến áp, động cơ, biến tần, an toàn điện, đo kiểm điện và quy trình vận hành bảo trì. Nếu muốn vào nhà máy FDI nên học thêm tiếng Anh kỹ thuật và phần mềm chuyên ngành."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm kỹ thuật điện?",
+      "Thông thường cần khoảng 4–7 năm nếu có kinh nghiệm vận hành, bảo trì, xử lý sự cố, hướng dẫn kỹ thuật viên và hiểu hệ thống điện của nhà máy hoặc dự án. Người có năng lực quản lý nhóm và báo cáo tốt có thể lên nhanh hơn."
+    ],
+    [
+      "AI có làm kỹ sư điện mất việc không?",
+      "AI sẽ hỗ trợ mạnh trong báo cáo, phân tích dữ liệu, dự báo bảo trì và kiểm tra thiết kế. Tuy nhiên, các công việc liên quan đến an toàn điện, vận hành thiết bị thực tế, xử lý sự cố tại hiện trường và chịu trách nhiệm kỹ thuật vẫn rất cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về kỹ thuật điện, hệ thống điện, tự động hóa, điện tử và nền tảng kỹ thuật công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có thế mạnh về kỹ thuật điện, năng lượng, tự động hóa, điện tử và môi trường doanh nghiệp kỹ thuật phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Điện lực",
+      "strength": "Phù hợp người muốn theo hệ thống điện, điện lực, năng lượng, vận hành và quản lý kỹ thuật điện.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Mạnh về đào tạo ứng dụng, điện công nghiệp, tự động hóa, cơ điện tử và kỹ thuật thực hành.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp Hà Nội",
+      "strength": "Phù hợp người muốn theo điện công nghiệp, tự động hóa, bảo trì và kỹ thuật nhà máy.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Kỹ sư điện là nghề có độ ổn định cao, nhu cầu dài hạn tốt và vai trò quan trọng trong sản xuất, hạ tầng, năng lượng, điện tử, bán dẫn và tự động hóa. Nghề này phù hợp với người cẩn thận, có tư duy hệ thống, tôn trọng an toàn và muốn phát triển theo hướng kỹ thuật thực tế. Để đi xa, kỹ sư điện cần nâng cấp từ xử lý sự cố sang quản lý hệ thống, bảo trì dự báo, tối ưu năng lượng, tự động hóa, tiếng Anh kỹ thuật và lãnh đạo đội ngũ."
+}

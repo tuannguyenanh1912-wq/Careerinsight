@@ -1,0 +1,639 @@
+{
+  "context": {
+    "field": "Cơ khí – Chế tạo – Sản xuất công nghiệp",
+    "fieldUrl": "/linh-vuc/co-khi-che-tao-san-xuat-cong-nghiep",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Cải tiến sản xuất",
+  "lead": "Cải tiến sản xuất là nghề phù hợp với người có tư duy hệ thống, thích quan sát quy trình thực tế, phân tích dữ liệu vận hành và tìm cách làm cho sản xuất nhanh hơn, ổn định hơn, ít lỗi hơn và ít lãng phí hơn. Đây là vai trò quan trọng trong nhà máy hiện đại vì giúp doanh nghiệp nâng năng suất, giảm chi phí, cải thiện chất lượng, rút ngắn thời gian giao hàng và xây dựng văn hóa cải tiến liên tục. Để đi xa, người làm cải tiến sản xuất cần vượt khỏi việc đề xuất ý tưởng nhỏ lẻ, phát triển năng lực Lean, Kaizen, Six Sigma, phân tích dữ liệu, quản lý dự án cải tiến, phối hợp đa bộ phận và dẫn dắt thay đổi trong tổ chức.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Tư duy hệ thống",
+        "ci-good"
+      ],
+      [
+        "Thích tối ưu quy trình",
+        "ci-good"
+      ],
+      [
+        "Phân tích dữ liệu tốt",
+        "ci-good"
+      ],
+      [
+        "Cần kiên nhẫn với thay đổi",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người chỉ thích làm theo quy trình cũ",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Tư duy phân tích",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Tính cải tiến",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Quan sát hiện trường sản xuất tốt, nhận ra lãng phí, điểm nghẽn và thao tác không tạo giá trị.",
+      "Biết dùng dữ liệu để chứng minh vấn đề thay vì chỉ dựa vào cảm giác hoặc kinh nghiệm cá nhân.",
+      "Có khả năng làm việc với sản xuất, kỹ thuật, chất lượng, bảo trì, kho, kế hoạch và nhân sự.",
+      "Kiên trì triển khai thay đổi, đo kết quả, chuẩn hóa quy trình và duy trì cải tiến sau dự án."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Cải tiến sản xuất"
+    ],
+    [
+      "Tên quốc tế",
+      "Production Improvement Specialist / Continuous Improvement Engineer"
+    ],
+    [
+      "Lĩnh vực",
+      "Cơ khí – chế tạo – sản xuất công nghiệp"
+    ],
+    [
+      "Nhóm tính chất",
+      "Cải tiến quy trình, tối ưu vận hành, Lean, Kaizen, năng suất, dữ liệu sản xuất"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Nhà máy, xưởng sản xuất, văn phòng kỹ thuật, bộ phận vận hành, dự án cải tiến"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/quy trình",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Quản lý sản xuất, tổ trưởng chuyền, kỹ thuật, bảo trì, QAQC, kế hoạch sản xuất, kho, mua hàng, nhân sự, tài chính, ban giám đốc nhà máy"
+    ]
+  ],
+  "path": [
+    {
+      "key": "chuyen-vien-cai-tien",
+      "title": "Chuyên viên cải tiến",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề cải tiến sản xuất, thường tham gia quan sát quy trình, thu thập dữ liệu, hỗ trợ dự án Kaizen, lập báo cáo năng suất và đề xuất cải tiến nhỏ tại xưởng.",
+      "insight": "Đây là giai đoạn học cách nhìn nhà máy bằng dữ liệu và dòng chảy công việc. Người mới cần hiểu quy trình sản xuất thực tế, biết đo thời gian, nhận diện lãng phí và trình bày vấn đề rõ ràng.",
+      "tasks": [
+        "Quan sát quy trình sản xuất tại hiện trường",
+        "Thu thập dữ liệu về năng suất, lỗi, thời gian chờ và hao phí",
+        "Hỗ trợ triển khai Kaizen, 5S và cải tiến thao tác",
+        "Lập báo cáo trước – sau cải tiến cho cấp trên"
+      ],
+      "skills": [
+        "Quan sát hiện trường",
+        "Excel và phân tích dữ liệu cơ bản",
+        "5S và Kaizen",
+        "Giao tiếp với tổ sản xuất"
+      ],
+      "next": [
+        "Hiểu các loại lãng phí trong Lean",
+        "Biết đo thời gian thao tác và phân tích nguyên nhân gốc",
+        "Có khả năng làm báo cáo cải tiến rõ ràng bằng số liệu",
+        "Rèn kỹ năng thuyết phục người vận hành thay đổi cách làm"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Đọc hiểu tài liệu Lean, biểu mẫu cải tiến, hướng dẫn thao tác và email công việc bằng tiếng Anh là lợi thế.",
+        "skills": "Excel, PowerPoint, 5S, Kaizen, phân tích nguyên nhân, sơ đồ quy trình và kỹ năng quan sát hiện trường.",
+        "discipline": "Yêu cầu đúng giờ, đúng dữ liệu, báo cáo minh bạch và tuân thủ quy trình an toàn trong nhà máy."
+      }
+    },
+    {
+      "key": "chuyen-vien-cai-tien-cap-cao",
+      "title": "Chuyên viên cải tiến cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách các dự án cải tiến có phạm vi rõ ràng, phân tích nguyên nhân, đề xuất giải pháp, phối hợp triển khai với sản xuất, kỹ thuật, chất lượng và đo lường hiệu quả sau cải tiến.",
+      "insight": "Đây là bước chuyển từ hỗ trợ sang tự dẫn dắt dự án. Người làm tốt cần chứng minh cải tiến bằng kết quả cụ thể như tăng năng suất, giảm lỗi, giảm tồn kho, giảm thời gian đổi mã hoặc giảm chi phí.",
+      "tasks": [
+        "Phân tích điểm nghẽn trong dây chuyền hoặc khu vực sản xuất",
+        "Dẫn dắt dự án cải tiến năng suất, chất lượng hoặc chi phí",
+        "Xây dựng tiêu chuẩn thao tác và hướng dẫn vận hành mới",
+        "Theo dõi chỉ số cải tiến và báo cáo kết quả cho quản lý"
+      ],
+      "skills": [
+        "Lean Manufacturing",
+        "Phân tích nguyên nhân gốc",
+        "Quản lý dự án cải tiến",
+        "Trực quan hóa dữ liệu sản xuất"
+      ],
+      "next": [
+        "Làm chủ các công cụ Lean như VSM, 5 Why, Fishbone, SMED, Standard Work",
+        "Biết lượng hóa hiệu quả cải tiến bằng chi phí, thời gian, năng suất và chất lượng",
+        "Có khả năng phối hợp đa bộ phận để triển khai thay đổi",
+        "Rèn kỹ năng huấn luyện tổ trưởng và nhân viên sản xuất"
+      ],
+      "fdi": {
+        "salary": "28–55 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu cải tiến, báo cáo chỉ số, quy trình nhà máy và trao đổi công việc cơ bản bằng tiếng Anh.",
+        "skills": "Lean, Kaizen, Excel nâng cao, Power BI cơ bản, phân tích dữ liệu, quản lý dự án và đào tạo hiện trường.",
+        "discipline": "Yêu cầu cao về đo lường trước – sau cải tiến, lưu hồ sơ, duy trì tiêu chuẩn và phối hợp theo quy trình."
+      }
+    },
+    {
+      "key": "truong-nhom-cai-tien",
+      "title": "Trưởng nhóm cải tiến",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm cải tiến nhỏ, lựa chọn dự án ưu tiên, phân công nhân sự, hướng dẫn phương pháp Lean/Kaizen và phối hợp với các bộ phận để triển khai cải tiến trên nhiều khu vực sản xuất.",
+      "insight": "Đây là giai đoạn chuyển từ chuyên gia cá nhân sang người tạo năng lực cải tiến cho đội nhóm. Thành công không chỉ nằm ở ý tưởng tốt mà ở khả năng khiến cải tiến được áp dụng và duy trì.",
+      "tasks": [
+        "Xây dựng danh sách dự án cải tiến theo mục tiêu nhà máy",
+        "Phân công và huấn luyện chuyên viên cải tiến",
+        "Làm việc với sản xuất, chất lượng, bảo trì và kế hoạch để xử lý điểm nghẽn",
+        "Theo dõi hiệu quả, chuẩn hóa quy trình và nhân rộng mô hình cải tiến"
+      ],
+      "skills": [
+        "Lãnh đạo nhóm cải tiến",
+        "Lean và Kaizen nâng cao",
+        "Huấn luyện hiện trường",
+        "Quản lý thay đổi"
+      ],
+      "next": [
+        "Biết xây dựng lộ trình cải tiến theo mục tiêu sản xuất và tài chính",
+        "Có năng lực đào tạo Lean/Kaizen cho quản lý tuyến đầu",
+        "Kiểm soát danh mục dự án cải tiến và nguồn lực triển khai",
+        "Rèn kỹ năng xử lý phản kháng khi thay đổi quy trình"
+      ],
+      "fdi": {
+        "salary": "50–85 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để trình bày dự án, báo cáo KPI và phối hợp với chuyên gia hoặc quản lý nước ngoài.",
+        "skills": "Lean, Six Sigma cơ bản, quản lý dự án, Power BI, đào tạo nội bộ, quản lý thay đổi và phân tích hiệu quả tài chính.",
+        "discipline": "Áp lực cao về kết quả đo được, tiến độ triển khai, tính bền vững của cải tiến và chuẩn hóa toàn nhà máy."
+      }
+    },
+    {
+      "key": "truong-phong-cai-tien-san-xuat",
+      "title": "Trưởng phòng cải tiến sản xuất",
+      "income": "45–90 triệu/tháng",
+      "desc": "Chịu trách nhiệm chiến lược cải tiến sản xuất của nhà máy hoặc cụm nhà máy, quản lý đội ngũ cải tiến, thiết lập hệ thống Lean, theo dõi KPI vận hành và kết nối cải tiến với mục tiêu kinh doanh.",
+      "insight": "Ở cấp trưởng phòng, cải tiến không còn là vài dự án rời rạc mà trở thành hệ thống quản trị vận hành. Người ở vị trí này cần biết chọn đúng vấn đề, phân bổ nguồn lực và biến cải tiến thành văn hóa.",
+      "tasks": [
+        "Xây dựng chiến lược cải tiến sản xuất theo mục tiêu nhà máy",
+        "Quản lý danh mục dự án Lean, Kaizen, năng suất, chất lượng và chi phí",
+        "Thiết lập KPI, hệ thống báo cáo và cơ chế đánh giá hiệu quả cải tiến",
+        "Làm việc với ban giám đốc, sản xuất, chuỗi cung ứng, tài chính và nhân sự"
+      ],
+      "skills": [
+        "Chiến lược cải tiến vận hành",
+        "Quản lý phòng ban",
+        "Chuyển đổi Lean",
+        "KPI và hiệu quả tài chính"
+      ],
+      "next": [
+        "Làm chủ hệ thống quản trị vận hành cấp nhà máy",
+        "Hiểu sâu mối liên hệ giữa sản xuất, chất lượng, kế hoạch, kho và chuỗi cung ứng",
+        "Có khả năng trình bày hiệu quả cải tiến bằng ngôn ngữ tài chính",
+        "Phát triển năng lực lãnh đạo thay đổi và xây dựng văn hóa cải tiến liên tục"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp với ban quản lý, viết báo cáo, trình bày dự án và làm việc với tập đoàn quốc tế.",
+        "skills": "Chuyển đổi Lean, Six Sigma, quản lý KPI, quản lý ngân sách, phân tích tài chính vận hành, quản trị thay đổi và lãnh đạo đội ngũ.",
+        "discipline": "Yêu cầu trách nhiệm cao về kết quả vận hành, chuẩn hóa hệ thống, đào tạo nội bộ và duy trì cải tiến sau triển khai."
+      }
+    },
+    {
+      "key": "giam-doc-van-hanh-cai-tien",
+      "title": "Giám đốc vận hành cải tiến",
+      "income": "90–220+ triệu/tháng",
+      "desc": "Cấp lãnh đạo cao trong mảng cải tiến và vận hành, định hướng chiến lược tối ưu toàn bộ hệ thống sản xuất, năng suất, chi phí, chất lượng, dòng chảy vật tư và năng lực cạnh tranh của nhà máy.",
+      "insight": "Ở cấp giám đốc, năng lực quan trọng nhất không còn là dùng công cụ Lean đơn lẻ mà là thiết kế hệ thống vận hành tốt hơn, tạo văn hóa cải tiến, liên kết mục tiêu sản xuất với lợi nhuận và dẫn dắt nhiều phòng ban cùng thay đổi.",
+      "tasks": [
+        "Định hướng chiến lược cải tiến vận hành cấp nhà máy hoặc nhiều nhà máy",
+        "Phối hợp với sản xuất, supply chain, kỹ thuật, chất lượng, tài chính và nhân sự để tối ưu hệ thống",
+        "Quản trị các chương trình cải tiến lớn về năng suất, chi phí, chất lượng và giao hàng",
+        "Báo cáo hiệu quả vận hành, rủi ro và kế hoạch cải tiến cho tổng giám đốc hoặc tập đoàn"
+      ],
+      "skills": [
+        "Chiến lược vận hành",
+        "Lãnh đạo chuyển đổi",
+        "Quản trị hiệu quả nhà máy",
+        "Ra quyết định dựa trên dữ liệu"
+      ],
+      "next": [
+        "Giám đốc vận hành",
+        "Giám đốc nhà máy",
+        "Giám đốc chuỗi cung ứng",
+        "Tư vấn cải tiến vận hành độc lập hoặc lãnh đạo chuyển đổi sản xuất"
+      ],
+      "fdi": {
+        "salary": "150–300+ triệu/tháng tùy quy mô nhà máy, tập đoàn và phạm vi trách nhiệm",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, chuyên gia quốc tế, nhà cung cấp, khách hàng lớn và báo cáo cấp vùng.",
+        "skills": "Quản trị vận hành, chuyển đổi Lean, chiến lược sản xuất, quản lý tài chính vận hành, quản trị nhân sự, supply chain và chuyển đổi số nhà máy.",
+        "discipline": "Áp lực rất cao về kết quả kinh doanh, năng lực cạnh tranh, chi phí, chất lượng, giao hàng và văn hóa cải tiến dài hạn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-cai-tien-san-xuat",
+      "title": "Chuyên viên cải tiến sản xuất",
+      "short": "Phân tích quy trình sản xuất, nhận diện lãng phí, đề xuất và triển khai cải tiến nhằm tăng năng suất, giảm lỗi và giảm chi phí.",
+      "subtitle": "Vị trí nền tảng cho người muốn theo Lean, Kaizen và tối ưu vận hành trong nhà máy.",
+      "role": "Hỗ trợ hoặc trực tiếp triển khai các hoạt động cải tiến trong sản xuất để quy trình vận hành hiệu quả hơn, ổn định hơn và dễ kiểm soát hơn.",
+      "responsibilities": [
+        "Tìm vấn đề trong quy trình sản xuất bằng quan sát hiện trường và dữ liệu.",
+        "Đề xuất giải pháp cải tiến có thể đo lường được.",
+        "Phối hợp với các bộ phận để triển khai, chuẩn hóa và duy trì kết quả cải tiến."
+      ],
+      "tasks": [
+        "Đo thời gian thao tác, sản lượng, tỷ lệ lỗi và thời gian chờ.",
+        "Vẽ sơ đồ quy trình, nhận diện lãng phí và điểm nghẽn.",
+        "Tổ chức hoặc hỗ trợ hoạt động 5S, Kaizen, cải tiến layout và chuẩn hóa thao tác.",
+        "Lập báo cáo kết quả cải tiến và theo dõi chỉ số sau triển khai."
+      ],
+      "skills": [
+        "5S và Kaizen",
+        "Phân tích dữ liệu sản xuất",
+        "Quan sát quy trình",
+        "Báo cáo cải tiến"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành kỹ thuật công nghiệp, cơ khí, chế tạo, quản lý công nghiệp, tự động hóa, logistics hoặc ngành liên quan.",
+        "Người mới nên có thời gian thực tập hoặc làm việc tại nhà máy để hiểu nhịp vận hành thực tế."
+      ],
+      "day": [
+        "Sáng kiểm tra KPI sản xuất, vấn đề tồn và khu vực cần quan sát.",
+        "Trong ngày xuống xưởng đo dữ liệu, trao đổi với tổ trưởng, công nhân, kỹ thuật và chất lượng.",
+        "Cuối ngày tổng hợp số liệu, cập nhật tiến độ dự án cải tiến và chuẩn bị đề xuất hoặc báo cáo."
+      ],
+      "next": "Muốn lên chuyên viên cải tiến cấp cao cần tự dẫn dắt được dự án cải tiến, chứng minh hiệu quả bằng số liệu và phối hợp tốt với nhiều bộ phận."
+    },
+    {
+      "key": "chuyen-vien-toi-uu-van-hanh",
+      "title": "Chuyên viên tối ưu vận hành",
+      "short": "Tối ưu dòng chảy công việc, nhân lực, máy móc, vật tư và chỉ số vận hành để nhà máy hoạt động hiệu quả hơn.",
+      "subtitle": "Vai trò giao giữa cải tiến sản xuất, vận hành, kế hoạch và dữ liệu.",
+      "role": "Phân tích cách hệ thống vận hành đang hoạt động, tìm điểm nghẽn trong dòng chảy sản xuất và đề xuất giải pháp tối ưu về quy trình, nguồn lực, layout, lịch sản xuất hoặc phương pháp quản lý.",
+      "responsibilities": [
+        "Theo dõi các chỉ số vận hành như năng suất, OEE, lead time, WIP, tỷ lệ lỗi và chi phí.",
+        "Tìm nguyên nhân làm giảm hiệu quả vận hành.",
+        "Đề xuất phương án tối ưu quy trình, nguồn lực hoặc cách phối hợp giữa các bộ phận."
+      ],
+      "tasks": [
+        "Phân tích dữ liệu sản xuất, kế hoạch, tồn kho bán thành phẩm và thời gian chờ.",
+        "Xác định điểm nghẽn giữa các công đoạn hoặc bộ phận.",
+        "Đề xuất cải tiến layout, cân bằng chuyền, thay đổi phương án cấp liệu hoặc lịch sản xuất.",
+        "Theo dõi hiệu quả sau thay đổi và chuẩn hóa quy trình mới."
+      ],
+      "skills": [
+        "Phân tích vận hành",
+        "KPI sản xuất",
+        "Cân bằng chuyền",
+        "Tư duy hệ thống"
+      ],
+      "degree": [
+        "Đại học ngành kỹ thuật công nghiệp, quản lý công nghiệp, cơ khí, sản xuất, logistics, supply chain hoặc ngành liên quan.",
+        "Có nền tảng dữ liệu, Excel, Power BI hoặc phân tích quy trình là lợi thế lớn."
+      ],
+      "day": [
+        "Sáng xem dashboard vận hành, sản lượng, tồn WIP, lỗi và các khu vực nghẽn.",
+        "Trong ngày làm việc với sản xuất, kế hoạch, kho, kỹ thuật và chất lượng để kiểm tra nguyên nhân.",
+        "Cuối ngày mô phỏng phương án, cập nhật số liệu, báo cáo đề xuất và theo dõi hành động cải tiến."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm cải tiến, trưởng phòng cải tiến sản xuất, quản lý sản xuất hoặc vai trò tối ưu vận hành cấp nhà máy."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Lean Manufacturing",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Kaizen và cải tiến liên tục",
+      "level": "93%",
+      "percent": "93%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu sản xuất",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý dự án cải tiến",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp và quản lý thay đổi",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        },
+        {
+          "text": "Minitab",
+          "url": ""
+        },
+        {
+          "text": "ERP/MES",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm vẽ sơ đồ quy trình",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý dự án",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Lean Manufacturing",
+          "url": ""
+        },
+        {
+          "text": "Lean Six Sigma Yellow Belt",
+          "url": ""
+        },
+        {
+          "text": "Lean Six Sigma Green Belt",
+          "url": ""
+        },
+        {
+          "text": "Kaizen và 5S",
+          "url": ""
+        },
+        {
+          "text": "Quản lý sản xuất",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh sản xuất",
+          "url": ""
+        },
+        {
+          "text": "Power BI hoặc phân tích dữ liệu",
+          "url": ""
+        },
+        {
+          "text": "Hiểu OEE, TPM, SMED, VSM",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng đào tạo và dẫn dắt workshop cải tiến",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tổng hợp và phân tích dữ liệu sản xuất",
+      "Cao",
+      "AI có thể hỗ trợ làm sạch dữ liệu, phát hiện xu hướng, tạo báo cáo, gợi ý nguyên nhân bất thường và trực quan hóa chỉ số vận hành."
+    ],
+    [
+      "Lập báo cáo cải tiến và tài liệu chuẩn hóa",
+      "Cao",
+      "AI có thể hỗ trợ viết báo cáo, SOP, hướng dẫn thao tác, biên bản họp và tài liệu đào tạo dựa trên dữ liệu đầu vào."
+    ],
+    [
+      "Đề xuất ý tưởng cải tiến ban đầu",
+      "Trung bình",
+      "AI có thể gợi ý phương án theo Lean, Kaizen hoặc Six Sigma, nhưng cần người hiểu hiện trường đánh giá tính khả thi, rủi ro và tác động thực tế."
+    ],
+    [
+      "Dẫn dắt thay đổi tại nhà máy",
+      "Thấp",
+      "Việc thuyết phục con người, xử lý phản kháng, thay đổi thói quen vận hành và duy trì kỷ luật cải tiến vẫn phụ thuộc nhiều vào năng lực lãnh đạo của con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học phân tích dữ liệu sản xuất bằng Excel nâng cao, Power BI, SQL cơ bản hoặc công cụ dashboard nhà máy.",
+      "Kết hợp Lean/Kaizen với dữ liệu thực tế thay vì chỉ làm cải tiến theo cảm tính.",
+      "Hiểu MES, ERP, IoT công nghiệp, OEE và các hệ thống thu thập dữ liệu tại nhà máy.",
+      "Rèn kỹ năng quản lý thay đổi, thuyết phục, đào tạo và làm việc với đội ngũ vận hành.",
+      "Phát triển tiếng Anh chuyên ngành để làm việc trong nhà máy FDI, đọc tài liệu Lean/Six Sigma và báo cáo cho quản lý quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "Cải tiến sản xuất sẽ ngày càng gắn với dữ liệu",
+      "Nhà máy hiện đại sẽ dùng dashboard, MES, IoT, cảm biến và phân tích dữ liệu để phát hiện điểm nghẽn nhanh hơn thay vì chỉ dựa vào quan sát thủ công."
+    ],
+    [
+      "Lean và chuyển đổi số sẽ đi cùng nhau",
+      "Doanh nghiệp cần người vừa hiểu Lean, Kaizen, dòng chảy sản xuất vừa biết dùng công cụ số để đo lường, kiểm soát và duy trì cải tiến."
+    ],
+    [
+      "Vai trò quản lý thay đổi ngày càng quan trọng",
+      "Nhiều dự án cải tiến thất bại không phải vì thiếu ý tưởng mà vì không thay đổi được hành vi, tiêu chuẩn công việc và cách phối hợp giữa các bộ phận."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Quản lý sản xuất",
+      "url": "/nghe-nghiep/quan-ly-san-xuat",
+      "desc": "Phù hợp người muốn chuyển từ vai trò cải tiến sang trực tiếp quản lý sản lượng, nhân sự, tiến độ, chất lượng và hiệu quả vận hành hằng ngày của xưởng."
+    },
+    {
+      "title": "Supply Chain – Quản lý chuỗi cung ứng",
+      "url": "/nghe-nghiep/supply-chain-quan-ly-chuoi-cung-ung",
+      "desc": "Phù hợp người muốn mở rộng từ tối ưu trong nhà máy sang tối ưu dòng chảy vật tư, kế hoạch, tồn kho, mua hàng, logistics và giao hàng."
+    },
+    {
+      "title": "Kế hoạch sản xuất",
+      "url": "/nghe-nghiep/ke-hoach-san-xuat",
+      "desc": "Gần với cải tiến sản xuất ở phần phân tích năng lực, cân bằng nguồn lực, tối ưu lịch sản xuất, giảm thời gian chờ và phối hợp giữa nhiều bộ phận."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhiều nhà máy cơ khí, điện tử, thực phẩm, dệt may, nhựa, bao bì, logistics và doanh nghiệp FDI cần cải tiến năng suất, chất lượng và chi phí."
+    ],
+    [
+      "Bình Dương mới",
+      "Rất cao",
+      "Tập trung nhiều khu công nghiệp, nhà máy FDI, sản xuất linh kiện, cơ khí, gỗ, điện tử và hàng tiêu dùng có nhu cầu lớn về Lean và tối ưu vận hành."
+    ],
+    [
+      "Đồng Nai mới",
+      "Rất cao",
+      "Mạnh về công nghiệp, logistics, cơ khí, ô tô phụ trợ, sản xuất công nghiệp và các nhà máy cần tối ưu năng suất, tồn kho và dòng chảy sản xuất."
+    ],
+    [
+      "Hà Nội",
+      "Cao",
+      "Có nhu cầu từ nhà máy công nghiệp, doanh nghiệp sản xuất, điện tử, cơ khí, thiết bị và các đơn vị tư vấn cải tiến."
+    ],
+    [
+      "Hải Phòng",
+      "Cao",
+      "Phát triển mạnh khu công nghiệp, cảng, logistics, sản xuất FDI và chuỗi cung ứng nên cần nhân sự cải tiến vận hành trong nhà máy."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực lớn nhất đến từ việc cải tiến phải tạo ra kết quả đo được, không chỉ dừng ở khẩu hiệu hoặc ý tưởng.",
+        "Người làm cải tiến thường phải thuyết phục các bộ phận thay đổi cách làm quen thuộc, nên dễ gặp phản kháng.",
+        "Các dự án liên quan đến năng suất, chi phí, nhân sự hoặc layout có thể ảnh hưởng nhiều bên và cần xử lý khéo léo."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "So với vận hành sản xuất trực tiếp, công việc cải tiến thường có giờ hành chính ổn định hơn nhưng vẫn phải xuống xưởng thường xuyên.",
+        "Khi nhà máy có dự án lớn, audit, chuyển đổi layout hoặc chạy thử quy trình mới, có thể cần làm thêm ngoài giờ.",
+        "Ở cấp quản lý, thời gian linh hoạt hơn nhưng trách nhiệm về kết quả cải tiến và phối hợp đa phòng ban cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Công việc có thể phải đi lại nhiều trong nhà xưởng, đứng quan sát lâu và tiếp xúc môi trường ồn, nóng hoặc bụi tùy ngành.",
+        "Áp lực tinh thần đến từ KPI tiết kiệm chi phí, tăng năng suất và xử lý phản kháng khi thay đổi.",
+        "Cần giữ thói quen làm việc an toàn, quản lý thời gian và tránh để áp lực dự án kéo dài thành kiệt sức."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Cải tiến sản xuất không phải là chỉ treo bảng 5S hoặc hô khẩu hiệu Kaizen mà phải tạo ra thay đổi đo được.",
+        "Ý tưởng cải tiến hay nhưng không được vận hành chấp nhận thì rất khó duy trì lâu dài.",
+        "Người làm cải tiến giỏi phải hiểu cả con người, quy trình, dữ liệu, kỹ thuật và mục tiêu kinh doanh."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Đề xuất cải tiến khi chưa quan sát đủ hiện trường và chưa có dữ liệu đáng tin cậy.",
+    "Chỉ tập trung vào công cụ Lean/Six Sigma nhưng không hiểu vấn đề vận hành thật sự.",
+    "Không đo kết quả trước – sau cải tiến nên khó chứng minh hiệu quả.",
+    "Thiếu kỹ năng thuyết phục khiến giải pháp đúng nhưng không được đội sản xuất áp dụng.",
+    "Không chuẩn hóa quy trình sau cải tiến làm kết quả nhanh chóng quay lại như cũ."
+  ],
+  "faq": [
+    [
+      "Cải tiến sản xuất có phải là nghề kỹ thuật không?",
+      "Có, nhưng không thuần kỹ thuật cơ khí. Nghề này kết hợp kỹ thuật sản xuất, quản lý vận hành, dữ liệu, quy trình, Lean, Kaizen và kỹ năng làm việc với con người trong nhà máy."
+    ],
+    [
+      "Người học cơ khí có làm cải tiến sản xuất được không?",
+      "Rất phù hợp. Nền tảng cơ khí giúp hiểu máy móc, quy trình chế tạo, thao tác sản xuất và các vấn đề kỹ thuật tại xưởng. Tuy nhiên cần học thêm Lean, dữ liệu, quản lý sản xuất và kỹ năng cải tiến."
+    ],
+    [
+      "Cải tiến sản xuất khác quản lý sản xuất như thế nào?",
+      "Quản lý sản xuất chịu trách nhiệm vận hành hằng ngày về sản lượng, nhân sự, tiến độ và chất lượng. Cải tiến sản xuất tập trung phân tích vấn đề, tối ưu quy trình, giảm lãng phí và nâng hiệu quả hệ thống."
+    ],
+    [
+      "Nghề cải tiến sản xuất có cần tiếng Anh không?",
+      "Ở doanh nghiệp Việt Nam, tiếng Anh là lợi thế. Ở nhà máy FDI hoặc tập đoàn quốc tế, tiếng Anh thường rất quan trọng vì tài liệu Lean/Six Sigma, báo cáo KPI, audit và họp cải tiến có thể dùng tiếng Anh."
+    ],
+    [
+      "AI có thay thế nghề cải tiến sản xuất không?",
+      "AI có thể thay thế hoặc hỗ trợ mạnh các phần phân tích dữ liệu, viết báo cáo và gợi ý ý tưởng. Tuy nhiên việc hiểu hiện trường, thuyết phục con người, triển khai thay đổi và duy trì cải tiến vẫn cần người có năng lực vận hành thực tế."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về cơ khí, kỹ thuật công nghiệp, tự động hóa, sản xuất và nền tảng kỹ thuật cho nhà máy.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng tốt về cơ khí, kỹ thuật hệ thống công nghiệp, quản lý công nghiệp và sản xuất.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Phù hợp người muốn theo cơ khí, chế tạo, kỹ thuật công nghiệp, công nghệ sản xuất và cải tiến nhà máy.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp Hà Nội",
+      "strength": "Có thế mạnh về cơ khí, công nghệ kỹ thuật, tự động hóa và các ngành liên quan đến sản xuất công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp TP.HCM",
+      "strength": "Phù hợp với người muốn theo quản lý công nghiệp, kỹ thuật sản xuất, cơ khí và tối ưu vận hành trong doanh nghiệp.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Cải tiến sản xuất là nghề có nhu cầu ổn định và ngày càng quan trọng trong các nhà máy muốn tăng năng suất, giảm lãng phí, kiểm soát chi phí và cạnh tranh bằng hiệu quả vận hành. Nghề này phù hợp với người có tư duy hệ thống, thích dữ liệu, hiểu hiện trường và có khả năng thuyết phục người khác thay đổi cách làm. Để đi xa, người làm cải tiến cần nâng cấp từ cải tiến nhỏ lẻ sang quản trị dự án cải tiến, chuyển đổi Lean, phân tích dữ liệu, quản lý thay đổi, hiểu chuỗi cung ứng và tư duy vận hành cấp nhà máy."
+}

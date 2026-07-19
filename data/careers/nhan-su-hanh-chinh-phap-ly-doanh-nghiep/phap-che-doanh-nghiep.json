@@ -1,0 +1,659 @@
+{
+  "context": {
+    "field": "Nhân sự – Hành chính – Pháp lý doanh nghiệp",
+    "fieldUrl": "/linh-vuc/nhan-su-hanh-chinh-phap-ly-doanh-nghiep",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Pháp chế doanh nghiệp",
+  "lead": "Nghề pháp chế doanh nghiệp phù hợp với người cẩn thận, có tư duy logic, thích đọc – phân tích văn bản pháp luật và muốn làm việc gần với hoạt động kinh doanh của doanh nghiệp. Đây là vị trí quan trọng giúp doanh nghiệp kiểm soát rủi ro pháp lý trong hợp đồng, lao động, quản trị công ty, đầu tư, sở hữu trí tuệ, dữ liệu cá nhân, tuân thủ nội bộ và tranh chấp. Để đi xa, người làm pháp chế cần vượt khỏi việc soạn thảo văn bản đơn thuần, phát triển năng lực tư vấn chiến lược, quản trị rủi ro, đàm phán, hiểu mô hình kinh doanh và phối hợp với nhiều phòng ban.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Tư duy logic",
+        "ci-good"
+      ],
+      [
+        "Thích đọc và phân tích",
+        "ci-good"
+      ],
+      [
+        "Áp lực trách nhiệm cao",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại tranh luận",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic pháp lý",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Tư duy kinh doanh",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu pháp luật nhưng biết diễn giải thành khuyến nghị dễ hiểu cho kinh doanh.",
+      "Cẩn thận với điều khoản hợp đồng, hồ sơ nội bộ, thời hạn pháp lý và bằng chứng.",
+      "Biết cân bằng giữa kiểm soát rủi ro và hỗ trợ doanh nghiệp ra quyết định nhanh.",
+      "Chủ động cập nhật quy định mới về doanh nghiệp, lao động, thuế, dữ liệu cá nhân, đầu tư và ngành nghề kinh doanh của công ty."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Pháp chế doanh nghiệp"
+    ],
+    [
+      "Tên quốc tế",
+      "In-house Legal / Corporate Legal"
+    ],
+    [
+      "Lĩnh vực",
+      "Nhân sự – hành chính – pháp lý doanh nghiệp"
+    ],
+    [
+      "Nhóm tính chất",
+      "Văn phòng, pháp lý, hợp đồng, tuân thủ, quản trị rủi ro"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "26–45"
+    ],
+    [
+      "Môi trường",
+      "Doanh nghiệp, tập đoàn, ngân hàng, bất động sản, sản xuất, thương mại, công nghệ, logistics"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Ban lãnh đạo, kinh doanh, nhân sự, tài chính kế toán, mua hàng, đầu tư, vận hành, luật sư bên ngoài, công chứng, cơ quan nhà nước, đối tác và khách hàng"
+    ]
+  ],
+  "path": [
+    {
+      "key": "legal-specialist",
+      "title": "Chuyên viên pháp chế",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề pháp chế doanh nghiệp, thường hỗ trợ soạn thảo, rà soát hợp đồng, tra cứu quy định pháp luật, chuẩn bị hồ sơ nội bộ và theo dõi các thủ tục pháp lý cơ bản.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học cách đọc văn bản pháp luật, hiểu hoạt động doanh nghiệp và biết chuyển ngôn ngữ pháp lý thành khuyến nghị thực tế, thay vì chỉ sao chép điều luật.",
+      "tasks": [
+        "Rà soát hợp đồng đơn giản và biểu mẫu pháp lý",
+        "Tra cứu quy định pháp luật liên quan đến hoạt động doanh nghiệp",
+        "Chuẩn bị hồ sơ đăng ký doanh nghiệp, ủy quyền, biên bản, nghị quyết nội bộ",
+        "Lưu trữ, theo dõi và cập nhật hồ sơ pháp lý của công ty"
+      ],
+      "skills": [
+        "Tra cứu pháp luật",
+        "Soạn thảo văn bản",
+        "Rà soát hợp đồng cơ bản",
+        "Cẩn thận và bảo mật thông tin"
+      ],
+      "next": [
+        "Nắm chắc luật doanh nghiệp, hợp đồng, lao động và quy định ngành của công ty",
+        "Biết nhận diện rủi ro trong các điều khoản phổ biến",
+        "Viết ý kiến pháp lý ngắn gọn, rõ ràng và có căn cứ",
+        "Hiểu quy trình phê duyệt hợp đồng và lưu trữ hồ sơ nội bộ"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Cần đọc hiểu hợp đồng, email và tài liệu pháp lý cơ bản bằng tiếng Anh; biết giải thích thuật ngữ pháp lý song ngữ là lợi thế.",
+        "skills": "Rà soát hợp đồng song ngữ, quản lý hồ sơ pháp lý, hiểu quy trình phê duyệt nội bộ, kỹ năng viết email rõ ràng.",
+        "discipline": "Yêu cầu cao về bảo mật, thời hạn phản hồi, lưu vết hồ sơ và tuân thủ quy trình tập đoàn."
+      }
+    },
+    {
+      "key": "senior-legal-specialist",
+      "title": "Chuyên viên pháp chế cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách độc lập các nhóm việc pháp lý quan trọng hơn như hợp đồng thương mại, lao động, quản trị công ty, thủ tục đầu tư, tranh chấp bước đầu hoặc tuân thủ nội bộ.",
+      "insight": "Đây là bước chuyển từ hỗ trợ sang tư vấn độc lập. Người làm tốt cần biết đánh giá rủi ro, đề xuất phương án và phối hợp với các phòng ban để xử lý vấn đề pháp lý trước khi phát sinh tranh chấp.",
+      "tasks": [
+        "Rà soát và đàm phán hợp đồng có giá trị hoặc rủi ro cao hơn",
+        "Tư vấn pháp lý cho kinh doanh, nhân sự, mua hàng, tài chính và vận hành",
+        "Theo dõi thay đổi pháp luật ảnh hưởng đến doanh nghiệp",
+        "Hỗ trợ xử lý tranh chấp, khiếu nại, thanh tra hoặc kiểm tra"
+      ],
+      "skills": [
+        "Rà soát hợp đồng nâng cao",
+        "Tư vấn pháp lý nội bộ",
+        "Nhận diện rủi ro",
+        "Giao tiếp với phòng ban"
+      ],
+      "next": [
+        "Hiểu sâu ngành kinh doanh của doanh nghiệp",
+        "Biết cân nhắc rủi ro pháp lý, thương mại và vận hành",
+        "Có khả năng tự quản lý danh mục hợp đồng hoặc hồ sơ pháp lý",
+        "Rèn kỹ năng hướng dẫn chuyên viên mới và làm việc với luật sư bên ngoài"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần tiếng Anh pháp lý ở mức làm việc: đọc hợp đồng, trao đổi với đối tác, phản hồi email và tham gia họp nội bộ.",
+        "skills": "Hợp đồng thương mại, quản trị công ty, tuân thủ nội bộ, bảo vệ dữ liệu cá nhân, kỹ năng báo cáo rủi ro.",
+        "discipline": "Đòi hỏi tính chính xác cao, phản hồi có căn cứ, bảo mật thông tin và phối hợp đúng quy trình phê duyệt."
+      }
+    },
+    {
+      "key": "legal-team-leader",
+      "title": "Trưởng nhóm pháp chế",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý một nhóm pháp chế nhỏ hoặc phụ trách một mảng pháp lý lớn như hợp đồng, quản trị doanh nghiệp, pháp lý dự án, lao động, tuân thủ hoặc tranh chấp.",
+      "insight": "Trưởng nhóm pháp chế cần chuyển từ làm tốt phần việc cá nhân sang kiểm soát chất lượng tư vấn của cả nhóm. Đây là giai đoạn bắt đầu chịu trách nhiệm về quy trình, tiêu chuẩn hồ sơ và năng lực phối hợp liên phòng ban.",
+      "tasks": [
+        "Phân công và kiểm tra công việc của nhóm pháp chế",
+        "Rà soát hợp đồng, ý kiến pháp lý và hồ sơ quan trọng",
+        "Xây dựng biểu mẫu, quy trình pháp lý và hướng dẫn nội bộ",
+        "Báo cáo rủi ro pháp lý cho trưởng phòng hoặc ban lãnh đạo"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Kiểm soát chất lượng tư vấn pháp lý",
+        "Xây dựng quy trình",
+        "Đào tạo nội bộ"
+      ],
+      "next": [
+        "Có khả năng quản lý nhiều nhóm việc pháp lý cùng lúc",
+        "Biết xây dựng hệ thống kiểm soát rủi ro pháp lý cho doanh nghiệp",
+        "Hiểu tài chính, vận hành, nhân sự và chiến lược kinh doanh cơ bản",
+        "Rèn kỹ năng báo cáo cho lãnh đạo và xử lý tình huống nhạy cảm"
+      ],
+      "fdi": {
+        "salary": "50–85 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, viết báo cáo, xử lý hợp đồng và phối hợp với bộ phận pháp lý khu vực hoặc tập đoàn mẹ.",
+        "skills": "Quản lý hợp đồng, quản trị công ty, kiểm soát tuân thủ, đào tạo nội bộ, quản lý luật sư bên ngoài.",
+        "discipline": "Áp lực cao về thời hạn, tiêu chuẩn tư vấn, bảo mật và trách nhiệm trong các quyết định có rủi ro."
+      }
+    },
+    {
+      "key": "legal-manager",
+      "title": "Trưởng phòng pháp chế",
+      "income": "45–90 triệu/tháng",
+      "desc": "Vị trí quản lý cấp phòng, chịu trách nhiệm hệ thống pháp lý doanh nghiệp, hợp đồng, quản trị công ty, tuân thủ, tranh chấp, pháp lý lao động, pháp lý dự án và hỗ trợ ban lãnh đạo ra quyết định.",
+      "insight": "Trưởng phòng pháp chế không chỉ kiểm tra hợp đồng mà còn phải thiết kế cơ chế phòng ngừa rủi ro. Người làm tốt cần hiểu luật, kinh doanh, con người, quy trình và chiến lược phát triển của doanh nghiệp.",
+      "tasks": [
+        "Quản lý bộ phận pháp chế",
+        "Xây dựng hệ thống kiểm soát rủi ro pháp lý",
+        "Tư vấn cho ban lãnh đạo về hợp đồng, đầu tư, lao động, quản trị và tranh chấp",
+        "Làm việc với cơ quan nhà nước, luật sư bên ngoài, đối tác và các phòng ban"
+      ],
+      "skills": [
+        "Lãnh đạo phòng ban",
+        "Quản trị rủi ro pháp lý",
+        "Đàm phán và xử lý tranh chấp",
+        "Tư duy kinh doanh"
+      ],
+      "next": [
+        "Nắm vững chiến lược pháp lý của doanh nghiệp",
+        "Có khả năng xây dựng văn hóa tuân thủ trong tổ chức",
+        "Biết quản lý ngân sách pháp lý và nhà cung cấp dịch vụ luật",
+        "Phát triển năng lực cố vấn cấp cao cho hội đồng quản trị hoặc ban điều hành"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để tư vấn, họp, đàm phán, đọc hợp đồng phức tạp và báo cáo cho tập đoàn.",
+        "skills": "Quản trị pháp lý doanh nghiệp, kiểm soát tuân thủ, quản lý tranh chấp, quản trị dữ liệu cá nhân, quản lý đội ngũ.",
+        "discipline": "Chuẩn mực làm việc cao, yêu cầu minh bạch, bảo mật, phản ứng nhanh và chịu trách nhiệm rõ ràng."
+      }
+    },
+    {
+      "key": "legal-director",
+      "title": "Giám đốc pháp lý",
+      "income": "80–250+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình pháp chế doanh nghiệp, chịu trách nhiệm chiến lược pháp lý, quản trị rủi ro, tuân thủ, tranh chấp lớn, giao dịch quan trọng và tư vấn trực tiếp cho ban điều hành hoặc hội đồng quản trị.",
+      "insight": "Ở cấp giám đốc pháp lý, kiến thức luật là nền tảng nhưng chưa đủ. Điều quan trọng hơn là năng lực nhìn trước rủi ro, bảo vệ lợi ích doanh nghiệp, hỗ trợ chiến lược tăng trưởng và đưa pháp lý trở thành một phần của quản trị doanh nghiệp.",
+      "tasks": [
+        "Xây dựng chiến lược pháp lý và tuân thủ cho toàn doanh nghiệp",
+        "Tư vấn các giao dịch lớn, đầu tư, mua bán sáp nhập, tái cấu trúc hoặc tranh chấp trọng yếu",
+        "Quản lý đội ngũ pháp chế, luật sư bên ngoài và ngân sách pháp lý",
+        "Tham gia quyết định cấp cao liên quan đến rủi ro, quản trị, uy tín và trách nhiệm pháp lý"
+      ],
+      "skills": [
+        "Chiến lược pháp lý",
+        "Quản trị doanh nghiệp",
+        "Lãnh đạo cấp cao",
+        "Đàm phán và ra quyết định"
+      ],
+      "next": [
+        "Mở rộng sang vai trò cố vấn chiến lược cho hội đồng quản trị",
+        "Tham gia quản trị rủi ro cấp tập đoàn",
+        "Phát triển sang quản lý tuân thủ, quản trị doanh nghiệp hoặc điều hành khối hỗ trợ",
+        "Tư vấn pháp lý cấp cao, đầu tư hoặc quản trị doanh nghiệp"
+      ],
+      "fdi": {
+        "salary": "150–350+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh pháp lý và kinh doanh ở mức chuyên nghiệp, đủ để làm việc với tập đoàn, luật sư quốc tế, nhà đầu tư và đối tác nước ngoài.",
+        "skills": "Chiến lược pháp lý, quản trị rủi ro, quản trị công ty, mua bán sáp nhập, tranh chấp lớn, bảo vệ dữ liệu, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu bảo mật tuyệt đối, phán đoán tốt, trách nhiệm lớn và khả năng xử lý tình huống nhạy cảm."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-phap-che",
+      "title": "Chuyên viên pháp chế",
+      "short": "Rà soát hợp đồng, tra cứu pháp luật, chuẩn bị hồ sơ pháp lý và tư vấn nội bộ cơ bản.",
+      "subtitle": "Vị trí phổ biến nhất để bắt đầu trong pháp chế doanh nghiệp.",
+      "role": "Hỗ trợ doanh nghiệp xử lý các vấn đề pháp lý hằng ngày, đảm bảo hồ sơ, hợp đồng và hoạt động nội bộ có căn cứ pháp luật.",
+      "responsibilities": [
+        "Đảm bảo hợp đồng và hồ sơ pháp lý cơ bản được rà soát trước khi ký.",
+        "Cập nhật quy định pháp luật ảnh hưởng đến hoạt động doanh nghiệp.",
+        "Hỗ trợ các phòng ban hiểu và tuân thủ quy định nội bộ."
+      ],
+      "tasks": [
+        "Tra cứu quy định pháp luật.",
+        "Rà soát hợp đồng, thỏa thuận, công văn, biên bản.",
+        "Chuẩn bị hồ sơ đăng ký doanh nghiệp, thay đổi thông tin, ủy quyền.",
+        "Lưu trữ và quản lý hồ sơ pháp lý."
+      ],
+      "skills": [
+        "Tra cứu pháp luật",
+        "Soạn thảo văn bản",
+        "Đọc hiểu hợp đồng",
+        "Cẩn thận"
+      ],
+      "degree": [
+        "Đại học luật, luật kinh tế, luật thương mại hoặc ngành gần.",
+        "Ứng viên trái ngành rất khó đi xa nếu không có nền tảng pháp luật bài bản."
+      ],
+      "day": [
+        "Sáng kiểm tra email, yêu cầu rà soát hợp đồng và các việc pháp lý cần xử lý.",
+        "Trong ngày tra cứu quy định, rà soát hồ sơ, trao đổi với phòng ban và chỉnh sửa văn bản.",
+        "Cuối ngày cập nhật trạng thái hồ sơ, lưu trữ tài liệu và theo dõi việc cần phản hồi."
+      ],
+      "next": "Muốn lên chuyên viên pháp chế cấp cao cần nắm chắc hợp đồng, luật doanh nghiệp, lao động, quy trình nội bộ và biết tư vấn có phương án."
+    },
+    {
+      "key": "chuyen-vien-hop-dong",
+      "title": "Chuyên viên hợp đồng",
+      "short": "Soạn thảo, rà soát, đàm phán và theo dõi vòng đời hợp đồng của doanh nghiệp.",
+      "subtitle": "Phù hợp người cẩn thận, thích điều khoản, logic thương mại và kiểm soát rủi ro.",
+      "role": "Đảm bảo hợp đồng bảo vệ quyền lợi doanh nghiệp, giảm rủi ro pháp lý và phù hợp với giao dịch thực tế.",
+      "responsibilities": [
+        "Kiểm soát rủi ro trong điều khoản hợp đồng.",
+        "Hỗ trợ phòng kinh doanh, mua hàng, tài chính và vận hành trong quá trình đàm phán.",
+        "Theo dõi thời hạn, nghĩa vụ, gia hạn, chấm dứt và lưu trữ hợp đồng."
+      ],
+      "tasks": [
+        "Soạn thảo và rà soát hợp đồng mua bán, dịch vụ, thuê, hợp tác, đại lý, phân phối.",
+        "Đề xuất chỉnh sửa điều khoản thanh toán, phạt vi phạm, bồi thường, bảo mật và chấm dứt.",
+        "Trao đổi với đối tác về nội dung pháp lý của hợp đồng.",
+        "Quản lý phiên bản, hồ sơ ký kết và nghĩa vụ sau ký."
+      ],
+      "skills": [
+        "Rà soát hợp đồng",
+        "Đàm phán",
+        "Tư duy thương mại",
+        "Quản lý hồ sơ"
+      ],
+      "degree": [
+        "Đại học luật, luật kinh tế hoặc chuyên ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm trong doanh nghiệp thương mại, dịch vụ, bất động sản, sản xuất, ngân hàng hoặc công nghệ."
+      ],
+      "day": [
+        "Sáng phân loại hợp đồng theo mức độ gấp và rủi ro.",
+        "Trong ngày rà soát điều khoản, trao đổi với phòng ban và phản hồi đối tác.",
+        "Cuối ngày cập nhật trạng thái hợp đồng, lưu vết thay đổi và nhắc các mốc cần xử lý."
+      ],
+      "next": "Có thể phát triển lên chuyên viên pháp chế cấp cao, trưởng nhóm hợp đồng hoặc quản lý pháp chế."
+    },
+    {
+      "key": "chuyen-vien-phap-ly-noi-bo",
+      "title": "Chuyên viên pháp lý nội bộ",
+      "short": "Quản lý hồ sơ pháp lý doanh nghiệp, quy chế nội bộ, ủy quyền, quản trị công ty và tuân thủ vận hành.",
+      "subtitle": "Vai trò quan trọng trong doanh nghiệp có nhiều chi nhánh, công ty con hoặc quy trình phức tạp.",
+      "role": "Đảm bảo hệ thống pháp lý nội bộ, phân quyền, hồ sơ công ty và quy trình tuân thủ được thiết lập, cập nhật và vận hành đúng.",
+      "responsibilities": [
+        "Quản lý hồ sơ pháp lý, giấy phép, đăng ký doanh nghiệp và văn bản nội bộ.",
+        "Theo dõi phân quyền, ủy quyền, nghị quyết, biên bản và quy chế quản trị.",
+        "Hỗ trợ kiểm tra tuân thủ trong hoạt động nội bộ."
+      ],
+      "tasks": [
+        "Soạn thảo nghị quyết, quyết định, biên bản họp, giấy ủy quyền.",
+        "Theo dõi thay đổi đăng ký doanh nghiệp, ngành nghề, người đại diện, chi nhánh.",
+        "Cập nhật quy chế, quy trình và biểu mẫu nội bộ.",
+        "Phối hợp với nhân sự, hành chính, kế toán và vận hành để đảm bảo tuân thủ."
+      ],
+      "skills": [
+        "Luật doanh nghiệp",
+        "Quản trị công ty",
+        "Soạn thảo văn bản nội bộ",
+        "Kiểm soát quy trình"
+      ],
+      "degree": [
+        "Đại học luật, luật kinh tế, quản trị doanh nghiệp có nền tảng pháp lý hoặc ngành liên quan.",
+        "Ưu tiên người cẩn thận, hệ thống và có kinh nghiệm quản lý hồ sơ doanh nghiệp."
+      ],
+      "day": [
+        "Sáng kiểm tra hồ sơ nội bộ, yêu cầu ủy quyền, giấy phép hoặc thay đổi thông tin doanh nghiệp.",
+        "Trong ngày soạn văn bản, phối hợp phòng ban và làm việc với đơn vị dịch vụ hoặc cơ quan liên quan.",
+        "Cuối ngày cập nhật danh mục hồ sơ, hạn giấy phép và việc cần theo dõi."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm pháp chế, chuyên viên quản trị công ty hoặc quản lý tuân thủ."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Rà soát hợp đồng",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Tra cứu và cập nhật pháp luật",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Tư vấn pháp lý nội bộ",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Quản trị rủi ro pháp lý",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Đàm phán và giao tiếp liên phòng ban",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ tra cứu và làm việc",
+      "items": [
+        {
+          "text": "Cổng thông tin quốc gia về đăng ký doanh nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Cổng Pháp luật quốc gia",
+          "url": ""
+        },
+        {
+          "text": "Cơ sở dữ liệu văn bản pháp luật",
+          "url": ""
+        },
+        {
+          "text": "Word",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý hợp đồng",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và đào tạo",
+      "items": [
+        {
+          "text": "Chứng chỉ hành nghề luật sư",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo pháp chế doanh nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo quản trị công ty",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo kiểm soát tuân thủ",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh pháp lý",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức tài chính doanh nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Hiểu dữ liệu cá nhân và an toàn thông tin",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng đàm phán",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tra cứu văn bản pháp luật",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ tìm kiếm, tóm tắt và so sánh quy định nhanh hơn, nhưng người làm pháp chế vẫn phải kiểm tra hiệu lực, nguồn chính thống và bối cảnh áp dụng."
+    ],
+    [
+      "Soạn thảo hợp đồng mẫu",
+      "Trung bình",
+      "AI có thể tạo bản nháp hợp đồng hoặc điều khoản mẫu, nhưng rủi ro nằm ở chi tiết giao dịch, pháp luật áp dụng, bằng chứng, quyền lợi và khả năng thực thi."
+    ],
+    [
+      "Tóm tắt hồ sơ và văn bản dài",
+      "Cao",
+      "AI hỗ trợ tốt trong việc tóm tắt, lập bảng so sánh, rà lỗi câu chữ và chuẩn hóa tài liệu nội bộ."
+    ],
+    [
+      "Tư vấn pháp lý và ra quyết định rủi ro",
+      "Thấp – trung bình",
+      "Việc tư vấn cuối cùng cần người có chuyên môn chịu trách nhiệm, hiểu kinh doanh, mức độ chấp nhận rủi ro và hậu quả thực tế."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Sử dụng AI để tăng tốc tra cứu, tóm tắt, lập bảng so sánh và kiểm tra bản nháp, nhưng luôn kiểm chứng bằng nguồn pháp luật chính thống.",
+      "Nâng cấp từ soạn thảo văn bản sang tư vấn rủi ro, quản trị hợp đồng, tuân thủ và hỗ trợ quyết định kinh doanh.",
+      "Hiểu dữ liệu cá nhân, an toàn thông tin, thương mại điện tử và các vấn đề pháp lý mới của doanh nghiệp số.",
+      "Phát triển khả năng viết ý kiến pháp lý ngắn gọn, có phương án và dễ hiểu cho lãnh đạo không chuyên luật.",
+      "Rèn tiếng Anh pháp lý để xử lý hợp đồng song ngữ, dự án FDI, đầu tư và giao dịch với đối tác nước ngoài."
+    ]
+  },
+  "forecast": [
+    [
+      "Pháp chế ngày càng gắn với quản trị rủi ro",
+      "Doanh nghiệp cần pháp chế tham gia sớm vào hợp đồng, sản phẩm, dữ liệu, lao động, đầu tư và vận hành thay vì chỉ xử lý khi có tranh chấp."
+    ],
+    [
+      "Nhu cầu tuân thủ tăng",
+      "Quy định về dữ liệu cá nhân, quản trị doanh nghiệp, thuế, lao động, cạnh tranh, môi trường và ngành nghề có điều kiện làm tăng nhu cầu nhân sự pháp chế hiểu tuân thủ."
+    ],
+    [
+      "Công việc pháp lý lặp lại sẽ được tự động hóa một phần",
+      "Tra cứu, tóm tắt, tạo bản nháp và quản lý mẫu hợp đồng sẽ được hỗ trợ mạnh bởi công nghệ, nhưng năng lực phán đoán và chịu trách nhiệm vẫn là lợi thế của con người."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Compliance – Kiểm soát tuân thủ",
+      "url": "/nghe-nghiep/compliance-kiem-soat-tuan-thu",
+      "desc": "Phù hợp người muốn đi sâu vào hệ thống kiểm soát, quy trình, phòng chống rủi ro, đạo đức kinh doanh và tuân thủ nội bộ."
+    },
+    {
+      "title": "Đầu tư & phát triển dự án bất động sản",
+      "url": "/nghe-nghiep/dau-tu-phat-trien-du-an-bat-dong-san",
+      "desc": "Phù hợp người có nền tảng pháp lý dự án, đất đai, đầu tư, hợp đồng và muốn mở rộng sang phát triển dự án."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Tập trung nhiều tập đoàn, doanh nghiệp FDI, bất động sản, tài chính, công nghệ, thương mại, logistics và sản xuất; nhu cầu mạnh về hợp đồng, tuân thủ, đầu tư và pháp lý nội bộ."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều trụ sở tập đoàn, ngân hàng, công ty chứng khoán, bất động sản, cơ quan quản lý, văn phòng luật và doanh nghiệp lớn cần pháp chế có nền tảng quản trị."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Sau sắp xếp với Quảng Nam, khu vực này có thêm dư địa về đô thị, du lịch, công nghiệp, bất động sản và dịch vụ, kéo theo nhu cầu pháp lý doanh nghiệp và dự án."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Sau sắp xếp với Hải Dương, khu vực này mạnh về cảng biển, logistics, công nghiệp, sản xuất và FDI; cần pháp chế hợp đồng, lao động, đầu tư và tuân thủ."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Sau sắp xếp với Sóc Trăng và Hậu Giang, nhu cầu pháp chế tăng ở thương mại, nông nghiệp, logistics, bất động sản, năng lượng và doanh nghiệp vùng Đồng bằng sông Cửu Long."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ thời hạn hợp đồng, yêu cầu xử lý gấp của kinh doanh, tranh chấp, thanh tra, kiểm tra và quyết định có rủi ro cao.",
+        "Sai sót trong điều khoản, hồ sơ hoặc tư vấn có thể gây thiệt hại tài chính, tranh chấp hoặc ảnh hưởng uy tín doanh nghiệp.",
+        "Người làm pháp chế thường phải cân bằng giữa yêu cầu kiểm soát rủi ro và tốc độ ra quyết định của kinh doanh."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Ở doanh nghiệp ổn định, pháp chế thường có nhịp làm việc văn phòng tương đối đều.",
+        "Giai đoạn đàm phán hợp đồng lớn, xử lý tranh chấp, thanh tra, dự án đầu tư hoặc giao dịch quan trọng có thể phải làm thêm giờ.",
+        "Khi lên cấp quản lý, thời gian linh hoạt hơn nhưng trách nhiệm và áp lực ra quyết định tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi đọc tài liệu và làm việc với máy tính lâu dễ gây mỏi mắt, đau cổ, đau lưng.",
+        "Áp lực tinh thần cao khi xử lý tranh chấp, quyết định nhạy cảm hoặc rủi ro pháp lý lớn.",
+        "Cần xây thói quen quản lý thời hạn, phân loại rủi ro và nghỉ ngơi hợp lý để tránh quá tải."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Pháp chế doanh nghiệp không phải lúc nào cũng được nghe theo; người giỏi phải biết thuyết phục bằng rủi ro, phương án và ngôn ngữ kinh doanh.",
+        "Biết luật nhưng không hiểu mô hình kinh doanh sẽ khó trở thành cố vấn đáng tin cậy.",
+        "Muốn lên giám đốc pháp lý cần năng lực quản trị, lãnh đạo, đàm phán và tư duy chiến lược, không chỉ giỏi điều luật."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ trích dẫn điều luật mà không đưa ra phương án xử lý thực tế cho doanh nghiệp.",
+    "Rà soát hợp đồng quá máy móc, không hiểu bản chất giao dịch và lợi ích thương mại.",
+    "Không cập nhật quy định mới về doanh nghiệp, lao động, dữ liệu cá nhân, thuế, đầu tư và ngành nghề kinh doanh.",
+    "Không lưu vết quá trình đàm phán, phiên bản hợp đồng, ý kiến tư vấn và bằng chứng.",
+    "Thiếu kỹ năng giao tiếp với phòng kinh doanh, nhân sự, tài chính và ban lãnh đạo."
+  ],
+  "faq": [
+    [
+      "Nghề pháp chế doanh nghiệp có dễ xin việc không?",
+      "Có, đặc biệt ở doanh nghiệp vừa và lớn, tập đoàn, ngân hàng, bất động sản, sản xuất, thương mại, công nghệ và logistics. Tuy nhiên, vị trí tốt thường yêu cầu nền tảng luật vững, kỹ năng hợp đồng, giao tiếp nội bộ và kinh nghiệm thực tế."
+    ],
+    [
+      "Pháp chế doanh nghiệp khác luật sư như thế nào?",
+      "Pháp chế doanh nghiệp làm bên trong doanh nghiệp, theo sát hoạt động kinh doanh, hợp đồng, quản trị, tuân thủ và rủi ro nội bộ. Luật sư thường cung cấp dịch vụ tư vấn hoặc đại diện từ bên ngoài, tùy lĩnh vực hành nghề."
+    ],
+    [
+      "Người mới học luật có nên vào pháp chế doanh nghiệp không?",
+      "Có nếu muốn làm gần với kinh doanh, hợp đồng và quản trị doanh nghiệp. Người mới nên học kỹ luật doanh nghiệp, hợp đồng, lao động, soạn thảo văn bản, kỹ năng tra cứu và cách tư vấn ngắn gọn, thực tế."
+    ],
+    [
+      "Mất bao lâu để lên trưởng phòng pháp chế?",
+      "Thông thường cần khoảng 7–10 năm, tùy quy mô doanh nghiệp, ngành nghề và năng lực quản lý. Người có kinh nghiệm hợp đồng, tranh chấp, quản trị công ty, tuân thủ, tiếng Anh và lãnh đạo nhóm có thể tiến nhanh hơn."
+    ],
+    [
+      "AI có làm nghề pháp chế mất việc không?",
+      "AI sẽ hỗ trợ mạnh việc tra cứu, tóm tắt, tạo bản nháp và rà soát văn bản cơ bản. Nhưng tư vấn pháp lý, đánh giá rủi ro, đàm phán, bảo vệ lợi ích doanh nghiệp và chịu trách nhiệm quyết định vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Đại học Luật Hà Nội",
+      "strength": "Nền tảng mạnh về luật học, luật kinh tế, luật dân sự, thương mại và pháp lý doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Luật TP.HCM",
+      "strength": "Phù hợp người muốn theo luật kinh tế, pháp chế doanh nghiệp, hợp đồng, đầu tư và tranh chấp thương mại.",
+      "url": ""
+    },
+    {
+      "name": "Khoa Luật – Đại học Quốc gia Hà Nội",
+      "strength": "Có nền tảng học thuật tốt về pháp luật, quản trị, chính sách và pháp lý kinh doanh.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Kinh tế – Luật, Đại học Quốc gia TP.HCM",
+      "strength": "Mạnh về luật kinh tế, kinh doanh, tài chính, quản trị và pháp lý doanh nghiệp.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Pháp chế doanh nghiệp là nghề ổn định, có vai trò ngày càng quan trọng trong bối cảnh doanh nghiệp phải kiểm soát hợp đồng, tuân thủ, dữ liệu, lao động, đầu tư và rủi ro pháp lý. Đây là nghề phù hợp với người có tư duy logic, cẩn thận, giao tiếp tốt và muốn trở thành cố vấn nội bộ cho doanh nghiệp. Để đi xa, người làm pháp chế cần nâng cấp từ soạn thảo – rà soát văn bản sang tư vấn chiến lược, quản trị rủi ro, hiểu kinh doanh, tiếng Anh pháp lý và năng lực lãnh đạo."
+}

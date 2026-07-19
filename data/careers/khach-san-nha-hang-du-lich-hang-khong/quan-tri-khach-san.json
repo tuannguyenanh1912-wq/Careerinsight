@@ -1,0 +1,688 @@
+{
+  "context": {
+    "field": "Khách sạn – Nhà hàng – Du lịch – Hàng không",
+    "fieldUrl": "/linh-vuc/khach-san-nha-hang-du-lich-hang-khong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Quản trị khách sạn",
+  "lead": "Quản trị khách sạn là nghề phù hợp với người thích dịch vụ, giao tiếp, vận hành, trải nghiệm khách hàng và môi trường làm việc năng động. Đây là nghề có nhu cầu tăng trở lại mạnh cùng sự phục hồi của du lịch Việt Nam, đặc biệt tại các trung tâm du lịch, đô thị lớn, khu nghỉ dưỡng, khách sạn cao cấp và chuỗi lưu trú. Để đi xa, người làm quản trị khách sạn cần vượt khỏi vai trò phục vụ vận hành hằng ngày, phát triển năng lực quản lý con người, tiêu chuẩn dịch vụ, doanh thu phòng, kiểm soát chi phí, xử lý khủng hoảng và xây dựng trải nghiệm khách hàng nhất quán.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích giao tiếp",
+        "ci-good"
+      ],
+      [
+        "Tư duy dịch vụ",
+        "ci-good"
+      ],
+      [
+        "Chịu áp lực ca kíp",
+        "ci-good"
+      ],
+      [
+        "Cần ngoại ngữ",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại phục vụ khách",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Tư duy vận hành",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Sáng tạo dịch vụ",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Có thái độ dịch vụ tốt, lịch sự, kiên nhẫn và giữ bình tĩnh khi khách phàn nàn.",
+      "Biết phối hợp giữa lễ tân, buồng phòng, nhà hàng, bảo vệ, kỹ thuật và kinh doanh.",
+      "Chú ý chi tiết trong tiêu chuẩn phòng, quy trình đón khách, vệ sinh, an toàn và trải nghiệm lưu trú.",
+      "Có khả năng làm việc theo ca, chịu áp lực mùa cao điểm và xử lý tình huống nhanh."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Quản trị khách sạn"
+    ],
+    [
+      "Tên quốc tế",
+      "Hotel Management"
+    ],
+    [
+      "Lĩnh vực",
+      "Khách sạn – nhà hàng – du lịch – hàng không"
+    ],
+    [
+      "Nhóm tính chất",
+      "Dịch vụ, vận hành, trải nghiệm khách hàng, quản lý con người"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–42"
+    ],
+    [
+      "Môi trường",
+      "Khách sạn, khu nghỉ dưỡng, căn hộ dịch vụ, chuỗi lưu trú, khu du lịch"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Khách hàng, đại lý du lịch, nền tảng đặt phòng, nhà cung cấp, bộ phận kinh doanh, nhà hàng, buồng phòng, kỹ thuật, nhân sự, an ninh, địa phương du lịch"
+    ]
+  ],
+  "path": [
+    {
+      "key": "hotel-staff",
+      "title": "Nhân viên khách sạn",
+      "income": "7–12 triệu/tháng",
+      "desc": "Cấp khởi đầu trong ngành khách sạn, thường làm ở lễ tân, tiền sảnh, buồng phòng, đặt phòng, chăm sóc khách hàng hoặc hỗ trợ vận hành.",
+      "insight": "Đây là giai đoạn xây nền thái độ dịch vụ. Người mới cần học quy trình, tiêu chuẩn giao tiếp, cách xử lý yêu cầu của khách và kỷ luật vận hành thay vì chỉ làm đúng phần việc được giao.",
+      "tasks": [
+        "Đón tiếp, hướng dẫn hoặc hỗ trợ khách lưu trú",
+        "Thực hiện quy trình nhận phòng, trả phòng hoặc phục vụ buồng phòng",
+        "Ghi nhận yêu cầu, phàn nàn và chuyển thông tin cho bộ phận liên quan",
+        "Tuân thủ tiêu chuẩn vệ sinh, an toàn, bảo mật và tác phong dịch vụ"
+      ],
+      "skills": [
+        "Giao tiếp dịch vụ",
+        "Ngoại ngữ cơ bản",
+        "Sử dụng phần mềm khách sạn",
+        "Xử lý tình huống cơ bản"
+      ],
+      "next": [
+        "Nắm chắc quy trình vận hành của bộ phận",
+        "Rèn thái độ phục vụ chuyên nghiệp và khả năng xử lý phàn nàn",
+        "Cải thiện ngoại ngữ giao tiếp, đặc biệt là tiếng Anh",
+        "Hiểu cách phối hợp giữa lễ tân, buồng phòng, nhà hàng, kỹ thuật và an ninh"
+      ],
+      "fdi": {
+        "salary": "9–16 triệu/tháng",
+        "english": "Cần giao tiếp tiếng Anh cơ bản đến khá; biết thêm tiếng Hàn, Trung, Nhật hoặc Nga là lợi thế ở điểm đến du lịch quốc tế.",
+        "skills": "Tác phong chuẩn, phần mềm quản lý khách sạn, kỹ năng phục vụ, xử lý phàn nàn và tuân thủ quy trình.",
+        "discipline": "Yêu cầu cao về đúng giờ, đồng phục, tiêu chuẩn thương hiệu, bảo mật thông tin khách và thái độ phục vụ."
+      }
+    },
+    {
+      "key": "department-supervisor",
+      "title": "Giám sát bộ phận",
+      "income": "12–20 triệu/tháng",
+      "desc": "Quản lý ca hoặc nhóm nhỏ trong một bộ phận như lễ tân, tiền sảnh, buồng phòng, nhà hàng hoặc dịch vụ khách hàng.",
+      "insight": "Đây là bước chuyển từ làm dịch vụ trực tiếp sang giám sát chất lượng dịch vụ. Người làm tốt cần biết phân ca, kiểm tra tiêu chuẩn, huấn luyện nhân viên và xử lý tình huống khó.",
+      "tasks": [
+        "Giám sát nhân viên trong ca làm việc",
+        "Kiểm tra tiêu chuẩn phục vụ và chất lượng công việc",
+        "Xử lý phàn nàn ban đầu của khách",
+        "Báo cáo tình trạng vận hành, nhân sự, phòng và sự cố"
+      ],
+      "skills": [
+        "Giám sát ca",
+        "Huấn luyện nhân viên",
+        "Xử lý phàn nàn",
+        "Phối hợp liên bộ phận"
+      ],
+      "next": [
+        "Biết phân công nhân sự theo ca và theo công suất phòng",
+        "Nắm rõ tiêu chuẩn dịch vụ của khách sạn",
+        "Có khả năng huấn luyện nhân viên mới",
+        "Rèn kỹ năng báo cáo, kiểm soát lỗi và cải thiện trải nghiệm khách"
+      ],
+      "fdi": {
+        "salary": "16–28 triệu/tháng",
+        "english": "Cần tiếng Anh giao tiếp tốt để hỗ trợ khách quốc tế và báo cáo với quản lý nước ngoài nếu có.",
+        "skills": "Quản lý ca, kiểm soát tiêu chuẩn dịch vụ, phần mềm khách sạn, phối hợp vận hành và đào tạo nhân viên.",
+        "discipline": "Áp lực cao hơn về tiêu chuẩn thương hiệu, đánh giá khách hàng và xử lý sự cố trong ca."
+      }
+    },
+    {
+      "key": "department-manager",
+      "title": "Trưởng bộ phận",
+      "income": "20–40 triệu/tháng",
+      "desc": "Chịu trách nhiệm toàn bộ hoạt động của một bộ phận như lễ tân, tiền sảnh, buồng phòng, đặt phòng, nhà hàng hoặc dịch vụ khách hàng.",
+      "insight": "Trưởng bộ phận không chỉ xử lý khách mà còn quản lý con người, chi phí, lịch làm việc, tiêu chuẩn dịch vụ và hiệu quả vận hành. Đây là nền tảng quan trọng để lên cấp quản lý khách sạn.",
+      "tasks": [
+        "Quản lý nhân sự, lịch làm việc và hiệu suất bộ phận",
+        "Kiểm soát tiêu chuẩn dịch vụ, vệ sinh, an toàn và trải nghiệm khách",
+        "Theo dõi chi phí vận hành, vật tư và năng suất lao động",
+        "Phối hợp với các bộ phận khác để đảm bảo vận hành khách sạn trơn tru"
+      ],
+      "skills": [
+        "Quản lý bộ phận",
+        "Kiểm soát chất lượng dịch vụ",
+        "Quản lý chi phí vận hành",
+        "Đào tạo và đánh giá nhân sự"
+      ],
+      "next": [
+        "Hiểu chỉ số vận hành khách sạn như công suất phòng, giá phòng trung bình và doanh thu trên phòng",
+        "Biết lập ngân sách bộ phận và kiểm soát chi phí",
+        "Có khả năng quản lý mâu thuẫn nội bộ và phàn nàn nghiêm trọng",
+        "Phát triển tư duy vận hành toàn khách sạn thay vì chỉ nhìn bộ phận riêng"
+      ],
+      "fdi": {
+        "salary": "30–60 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, viết báo cáo, đào tạo và xử lý khách quốc tế.",
+        "skills": "Quản lý tiêu chuẩn thương hiệu, báo cáo vận hành, đào tạo đội ngũ, kiểm soát chi phí và cải thiện đánh giá khách hàng.",
+        "discipline": "Yêu cầu cao về chất lượng dịch vụ, kiểm soát quy trình, minh bạch báo cáo và giữ hình ảnh thương hiệu."
+      }
+    },
+    {
+      "key": "deputy-hotel-manager",
+      "title": "Phó giám đốc khách sạn",
+      "income": "35–80 triệu/tháng",
+      "desc": "Vai trò quản lý cấp cao, hỗ trợ giám đốc khách sạn điều hành nhiều bộ phận, kiểm soát vận hành, doanh thu, chi phí, chất lượng dịch vụ và trải nghiệm khách hàng.",
+      "insight": "Ở cấp này, người làm quản trị khách sạn cần chuyển mạnh từ quản lý bộ phận sang quản lý toàn hệ thống. Năng lực phối hợp, phân tích số liệu, xử lý khủng hoảng và lãnh đạo đội ngũ trở nên rất quan trọng.",
+      "tasks": [
+        "Điều phối hoạt động giữa các bộ phận trong khách sạn",
+        "Theo dõi doanh thu, công suất phòng, chi phí và đánh giá khách hàng",
+        "Xử lý sự cố vận hành, khách hàng quan trọng và tình huống khủng hoảng",
+        "Hỗ trợ tuyển dụng, đào tạo, kiểm tra tiêu chuẩn và cải tiến quy trình"
+      ],
+      "skills": [
+        "Quản lý vận hành khách sạn",
+        "Phân tích chỉ số kinh doanh",
+        "Lãnh đạo liên bộ phận",
+        "Quản lý khủng hoảng dịch vụ"
+      ],
+      "next": [
+        "Nắm vững tài chính vận hành khách sạn",
+        "Hiểu chiến lược giá phòng, kênh bán và quản trị doanh thu",
+        "Có khả năng làm việc với chủ đầu tư, thương hiệu quản lý, đại lý du lịch và đối tác",
+        "Phát triển năng lực điều hành cấp giám đốc"
+      ],
+      "fdi": {
+        "salary": "60–130 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để họp, trình bày, làm việc với khách quốc tế, chủ đầu tư hoặc tập đoàn quản lý.",
+        "skills": "Quản lý vận hành, quản trị doanh thu, kiểm soát chi phí, quản trị trải nghiệm khách hàng, lãnh đạo cấp cao.",
+        "discipline": "Áp lực cao về doanh thu, đánh giá khách hàng, tiêu chuẩn thương hiệu, hiệu suất nhân sự và xử lý khủng hoảng."
+      }
+    },
+    {
+      "key": "hotel-general-manager",
+      "title": "Giám đốc khách sạn",
+      "income": "60–200+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình quản trị khách sạn, chịu trách nhiệm toàn diện về doanh thu, lợi nhuận, tiêu chuẩn dịch vụ, thương hiệu, nhân sự, tài sản và quan hệ với chủ đầu tư.",
+      "insight": "Ở cấp giám đốc khách sạn, năng lực phục vụ chỉ là nền tảng. Điều quan trọng hơn là tư duy kinh doanh, quản trị tài sản lưu trú, lãnh đạo đội ngũ, kiểm soát tài chính, chiến lược thị trường và bảo vệ uy tín thương hiệu.",
+      "tasks": [
+        "Xây dựng chiến lược vận hành và kinh doanh khách sạn",
+        "Quản lý doanh thu, chi phí, lợi nhuận và chất lượng dịch vụ",
+        "Làm việc với chủ đầu tư, thương hiệu quản lý, đối tác du lịch và cơ quan liên quan",
+        "Lãnh đạo đội ngũ quản lý, xử lý khủng hoảng và bảo vệ hình ảnh khách sạn"
+      ],
+      "skills": [
+        "Lãnh đạo cấp cao",
+        "Quản trị doanh thu",
+        "Tài chính khách sạn",
+        "Chiến lược dịch vụ và thương hiệu"
+      ],
+      "next": [
+        "Quản lý cụm khách sạn hoặc khu nghỉ dưỡng",
+        "Giám đốc vận hành chuỗi lưu trú",
+        "Tư vấn vận hành khách sạn",
+        "Chuyển sang quản lý tài sản lưu trú hoặc đầu tư du lịch"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô và phân khúc khách sạn",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành; biết thêm ngoại ngữ thị trường khách trọng điểm là lợi thế lớn.",
+        "skills": "Chiến lược kinh doanh khách sạn, quản trị doanh thu, tài chính vận hành, quản lý thương hiệu, quan hệ chủ đầu tư, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, trách nhiệm doanh thu – lợi nhuận, tiêu chuẩn thương hiệu và năng lực xử lý khủng hoảng."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nhan-vien-le-tan",
+      "title": "Nhân viên lễ tân",
+      "short": "Đón tiếp khách, làm thủ tục nhận phòng – trả phòng, xử lý yêu cầu và là điểm chạm đầu tiên của khách sạn.",
+      "subtitle": "Phù hợp người giao tiếp tốt, ngoại hình chỉn chu, thích phục vụ và chịu được áp lực khách hàng.",
+      "role": "Đại diện hình ảnh khách sạn ở khu vực lễ tân, hỗ trợ khách trong suốt quá trình lưu trú và phối hợp với các bộ phận liên quan.",
+      "responsibilities": [
+        "Đảm bảo khách được đón tiếp chuyên nghiệp, đúng quy trình.",
+        "Thực hiện thủ tục nhận phòng, trả phòng, thanh toán và cập nhật thông tin khách chính xác.",
+        "Ghi nhận, xử lý hoặc chuyển tiếp yêu cầu, phàn nàn và sự cố của khách."
+      ],
+      "tasks": [
+        "Kiểm tra đặt phòng và chuẩn bị hồ sơ khách đến.",
+        "Làm thủ tục nhận phòng, trả phòng và thanh toán.",
+        "Hướng dẫn khách về dịch vụ khách sạn, điểm tham quan, phương tiện và quy định lưu trú.",
+        "Phối hợp với buồng phòng, kỹ thuật, an ninh và nhà hàng khi khách có yêu cầu."
+      ],
+      "skills": [
+        "Giao tiếp lịch sự",
+        "Tiếng Anh giao tiếp",
+        "Sử dụng phần mềm khách sạn",
+        "Xử lý phàn nàn"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học ngành quản trị khách sạn, du lịch, ngoại ngữ, nhà hàng – khách sạn.",
+        "Có thể trái ngành nếu có ngoại ngữ, thái độ dịch vụ tốt và được đào tạo nghiệp vụ lễ tân."
+      ],
+      "day": [
+        "Đầu ca kiểm tra danh sách khách đến, khách đi, phòng trống và thông tin bàn giao.",
+        "Trong ca làm thủ tục nhận phòng – trả phòng, trả lời điện thoại, hỗ trợ khách và cập nhật dữ liệu.",
+        "Cuối ca đối chiếu thanh toán, ghi nhận sự cố và bàn giao cho ca sau."
+      ],
+      "next": "Muốn lên giám sát lễ tân cần giỏi ngoại ngữ, nắm chắc quy trình, xử lý phàn nàn tốt và biết hỗ trợ đào tạo nhân viên mới."
+    },
+    {
+      "key": "nhan-vien-tien-sanh",
+      "title": "Nhân viên tiền sảnh",
+      "short": "Hỗ trợ khách tại khu vực sảnh, hành lý, cửa đón khách, thông tin dịch vụ và trải nghiệm ban đầu.",
+      "subtitle": "Quan trọng trong khách sạn cao cấp, khu nghỉ dưỡng và khách sạn có lượng khách quốc tế lớn.",
+      "role": "Tạo ấn tượng đầu tiên cho khách khi đến khách sạn, hỗ trợ hành lý, điều phối xe, hướng dẫn dịch vụ và chăm sóc khách tại khu vực sảnh.",
+      "responsibilities": [
+        "Đảm bảo khu vực tiền sảnh luôn chuyên nghiệp, trật tự và thân thiện.",
+        "Hỗ trợ khách di chuyển, hành lý, phương tiện và thông tin dịch vụ.",
+        "Phối hợp với lễ tân, bảo vệ, buồng phòng và chăm sóc khách hàng để xử lý yêu cầu nhanh."
+      ],
+      "tasks": [
+        "Chào đón khách tại cửa hoặc khu vực sảnh.",
+        "Hỗ trợ hành lý, hướng dẫn khách đến quầy lễ tân hoặc phòng.",
+        "Gọi xe, điều phối phương tiện và cung cấp thông tin địa phương.",
+        "Theo dõi khách quan trọng, đoàn khách và tình huống phát sinh tại sảnh."
+      ],
+      "skills": [
+        "Tác phong dịch vụ",
+        "Giao tiếp chủ động",
+        "Ngoại ngữ cơ bản",
+        "Quan sát và hỗ trợ khách"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học ngành khách sạn, du lịch, dịch vụ hoặc ngoại ngữ.",
+        "Ưu tiên người có ngoại hình chỉn chu, thể lực tốt và thái độ phục vụ tích cực."
+      ],
+      "day": [
+        "Đầu ca kiểm tra khu vực sảnh, thông tin khách đến và các sự kiện trong ngày.",
+        "Trong ca đón khách, hỗ trợ hành lý, điều phối xe và trả lời câu hỏi của khách.",
+        "Cuối ca bàn giao tình trạng khách, hành lý, sự cố và yêu cầu chưa hoàn thành."
+      ],
+      "next": "Có thể phát triển lên giám sát tiền sảnh, giám sát lễ tân hoặc chuyển sang chăm sóc khách hàng trong khách sạn."
+    },
+    {
+      "key": "giam-sat-buong-phong",
+      "title": "Giám sát buồng phòng",
+      "short": "Kiểm tra chất lượng phòng, phân công nhân viên buồng phòng, kiểm soát vệ sinh, vật tư và tiêu chuẩn lưu trú.",
+      "subtitle": "Phù hợp người cẩn thận, chịu khó, có khả năng kiểm tra chi tiết và quản lý nhóm.",
+      "role": "Đảm bảo phòng khách, khu vực tầng và tiêu chuẩn vệ sinh đạt yêu cầu trước khi bàn giao cho khách.",
+      "responsibilities": [
+        "Đảm bảo phòng sạch, đúng tiêu chuẩn và sẵn sàng bán.",
+        "Phân công, kiểm tra và huấn luyện nhân viên buồng phòng.",
+        "Theo dõi đồ vải, vật tư, đồ thất lạc, hỏng hóc và yêu cầu bảo trì."
+      ],
+      "tasks": [
+        "Kiểm tra danh sách phòng khách đi, khách đến, phòng đang ở và phòng cần vệ sinh.",
+        "Phân công nhân viên dọn phòng theo tầng hoặc khu vực.",
+        "Kiểm tra phòng sau khi dọn và cập nhật tình trạng phòng.",
+        "Báo cáo hỏng hóc, thiếu vật tư, đồ thất lạc và tình trạng vệ sinh."
+      ],
+      "skills": [
+        "Kiểm tra tiêu chuẩn phòng",
+        "Quản lý nhóm",
+        "Tổ chức công việc",
+        "Phối hợp với lễ tân và kỹ thuật"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học ngành khách sạn, du lịch, quản trị dịch vụ hoặc đã có kinh nghiệm buồng phòng.",
+        "Không bắt buộc bằng đại học nếu có kinh nghiệm thực tế tốt và thái độ chuyên nghiệp."
+      ],
+      "day": [
+        "Đầu ca nhận báo cáo tình trạng phòng và phân công nhân viên.",
+        "Trong ca kiểm tra chất lượng phòng, xử lý phòng ưu tiên, báo kỹ thuật và hỗ trợ nhân viên.",
+        "Cuối ca cập nhật tình trạng phòng, vật tư, đồ thất lạc và bàn giao cho ca sau."
+      ],
+      "next": "Muốn lên trưởng bộ phận buồng phòng cần biết quản lý nhân sự, kiểm soát vật tư, ngân sách, tiêu chuẩn vệ sinh và đào tạo đội ngũ."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Giao tiếp dịch vụ",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Ngoại ngữ",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý vận hành",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Xử lý phàn nàn khách hàng",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Quản trị doanh thu và chi phí",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Phần mềm quản lý khách sạn",
+          "url": ""
+        },
+        {
+          "text": "Opera",
+          "url": ""
+        },
+        {
+          "text": "Smile",
+          "url": ""
+        },
+        {
+          "text": "ezCloudhotel",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Công cụ quản lý đánh giá khách hàng trực tuyến",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ nghiệp vụ lễ tân khách sạn",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ nghiệp vụ buồng phòng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý khách sạn",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn vệ sinh và phòng cháy chữa cháy theo yêu cầu công việc",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh khách sạn",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Trung, Hàn, Nhật hoặc Nga",
+          "url": ""
+        },
+        {
+          "text": "Quản trị doanh thu phòng",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng xử lý khủng hoảng dịch vụ",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Trả lời câu hỏi lặp lại của khách",
+      "Cao",
+      "Trợ lý ảo, tin nhắn tự động và tổng đài thông minh có thể hỗ trợ trả lời thông tin cơ bản về đặt phòng, giờ nhận phòng, dịch vụ và chính sách khách sạn."
+    ],
+    [
+      "Nhập dữ liệu đặt phòng và báo cáo ca",
+      "Trung bình – cao",
+      "Phần mềm khách sạn và tự động hóa có thể giảm thao tác nhập liệu, đối chiếu và tổng hợp báo cáo cơ bản."
+    ],
+    [
+      "Gợi ý giá phòng và dự báo công suất",
+      "Trung bình",
+      "Công cụ phân tích dữ liệu có thể hỗ trợ dự báo nhu cầu, điều chỉnh giá và theo dõi kênh bán, nhưng vẫn cần quản lý ra quyết định."
+    ],
+    [
+      "Xử lý phàn nàn phức tạp và trải nghiệm cá nhân hóa",
+      "Thấp",
+      "Các tình huống nhạy cảm liên quan đến cảm xúc, văn hóa, bồi thường, an toàn và uy tín thương hiệu vẫn cần con người xử lý."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học sử dụng phần mềm quản lý khách sạn, công cụ đặt phòng trực tuyến và hệ thống chăm sóc khách hàng thay vì chỉ làm thủ công.",
+      "Nâng cấp ngoại ngữ, kỹ năng giao tiếp cảm xúc và xử lý phàn nàn vì đây là phần AI khó thay thế hoàn toàn.",
+      "Hiểu dữ liệu vận hành như công suất phòng, giá phòng, đánh giá khách hàng, tỷ lệ khách quay lại và chi phí bộ phận.",
+      "Biết phối hợp công nghệ với dịch vụ con người để tạo trải nghiệm nhanh, chính xác nhưng vẫn ấm áp.",
+      "Phát triển năng lực quản lý đội ngũ, đào tạo nhân viên và kiểm soát tiêu chuẩn dịch vụ."
+    ]
+  },
+  "forecast": [
+    [
+      "Du lịch Việt Nam phục hồi mạnh",
+      "Sau giai đoạn phục hồi, lượng khách quốc tế và nội địa tăng mạnh giúp nhu cầu nhân sự khách sạn, khu nghỉ dưỡng, căn hộ dịch vụ và chuỗi lưu trú tiếp tục tích cực."
+    ],
+    [
+      "Chất lượng dịch vụ quyết định sức cạnh tranh",
+      "Khách hàng ngày càng dễ so sánh giá, đánh giá và trải nghiệm qua nền tảng trực tuyến, khiến khách sạn phải đầu tư mạnh hơn vào tiêu chuẩn phục vụ."
+    ],
+    [
+      "Khách sạn số hóa nhanh hơn",
+      "Nhận phòng trực tuyến, khóa thông minh, trả lời tự động, quản lý đánh giá và phân tích dữ liệu doanh thu sẽ trở thành kỹ năng quan trọng."
+    ],
+    [
+      "Ngoại ngữ và quản trị doanh thu là lợi thế lớn",
+      "Người biết ngoại ngữ, hiểu thị trường khách quốc tế, kênh bán phòng và kiểm soát chi phí sẽ có cơ hội thăng tiến nhanh hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Quản lý & vận hành bất động sản",
+      "url": "/nghe-nghiep/quan-ly-van-hanh-bat-dong-san",
+      "desc": "Phù hợp người có kinh nghiệm vận hành tòa nhà, dịch vụ khách hàng, quản lý tài sản, tiêu chuẩn vệ sinh, an ninh và xử lý cư dân hoặc khách thuê."
+    },
+    {
+      "title": "Quản trị F&B",
+      "url": "/nghe-nghiep/quan-tri-fb",
+      "desc": "Gần với quản trị khách sạn ở phần dịch vụ, vận hành, trải nghiệm khách hàng, quản lý nhân sự và kiểm soát chi phí nhà hàng."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Trung tâm du lịch đô thị, sự kiện, công tác, y tế, mua sắm và lưu trú cao cấp; sau sắp xếp địa giới, vùng thị trường rộng hơn, liên kết mạnh với công nghiệp, logistics và dịch vụ."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhu cầu lớn từ khách công vụ, du lịch văn hóa, hội nghị, ngoại giao, giáo dục, sự kiện và chuỗi khách sạn đô thị."
+    ],
+    [
+      "Đà Nẵng",
+      "Rất cao",
+      "Điểm đến biển, nghỉ dưỡng, hội nghị, sự kiện và du lịch quốc tế; nhu cầu mạnh ở khách sạn, khu nghỉ dưỡng, căn hộ dịch vụ và vận hành cao cấp."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Cao",
+      "Thị trường mạnh về du lịch biển, nghỉ dưỡng và khách quốc tế, đặc biệt khu vực Nha Trang – Cam Ranh; cần nhân sự lễ tân, buồng phòng, tiền sảnh và quản lý vận hành."
+    ],
+    [
+      "Quảng Ninh",
+      "Cao",
+      "Mạnh về du lịch biển đảo, du thuyền, nghỉ dưỡng, vui chơi giải trí và khách đoàn; nhu cầu tốt ở khách sạn, khu nghỉ dưỡng và dịch vụ cao cấp."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Trung tâm dịch vụ, du lịch sông nước, hội nghị, thương mại và lưu trú của vùng Tây Nam Bộ sau sắp xếp đơn vị hành chính."
+    ],
+    [
+      "Lâm Đồng mới",
+      "Trung bình – cao",
+      "Có lợi thế du lịch nghỉ dưỡng khí hậu, thiên nhiên và trải nghiệm; nhu cầu tăng ở khách sạn, khu nghỉ dưỡng, homestay chuyên nghiệp và vận hành lưu trú."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng rõ vào mùa cao điểm du lịch, cuối tuần, dịp lễ, sự kiện lớn và khi khách sạn kín phòng.",
+        "Công việc thường theo ca, có thể làm tối, cuối tuần, ngày lễ và phải xử lý tình huống bất ngờ.",
+        "Một phàn nàn nhỏ của khách nếu xử lý không tốt có thể ảnh hưởng đến đánh giá trực tuyến và hình ảnh khách sạn."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nhân sự vận hành thường phải làm theo ca nên lịch sinh hoạt không cố định như công việc văn phòng.",
+        "Các vị trí quản lý có quyền chủ động hơn nhưng vẫn phải sẵn sàng xử lý sự cố ngoài giờ.",
+        "Khách sạn càng cao cấp hoặc càng đông khách quốc tế thì tiêu chuẩn phục vụ và áp lực phản hồi càng cao."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Lễ tân và tiền sảnh phải đứng nhiều, nói nhiều và giữ tác phong chuyên nghiệp trong thời gian dài.",
+        "Buồng phòng chịu áp lực thể lực, thao tác lặp lại, di chuyển nhiều và cần chú ý tư thế lao động.",
+        "Làm ca đêm hoặc xoay ca có thể ảnh hưởng giấc ngủ, ăn uống và sức khỏe tinh thần nếu không quản lý tốt."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Ngành khách sạn không chỉ cần nụ cười mà cần sức bền cảm xúc, kỷ luật và khả năng chịu phàn nàn.",
+        "Người chỉ làm nghiệp vụ mà không học ngoại ngữ, phần mềm và quản lý sẽ dễ bị kẹt ở cấp nhân viên.",
+        "Muốn lên giám đốc khách sạn cần hiểu tài chính, doanh thu, chi phí, nhân sự và chiến lược thị trường, không chỉ giỏi phục vụ khách."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Nghĩ quản trị khách sạn chỉ là giao tiếp đẹp và phục vụ khách mà không cần hiểu vận hành, doanh thu và chi phí.",
+    "Không đầu tư ngoại ngữ nên khó vào khách sạn quốc tế hoặc vị trí có thu nhập tốt.",
+    "Không học phần mềm quản lý khách sạn và công cụ đặt phòng trực tuyến.",
+    "Thiếu kiên nhẫn khi xử lý khách khó tính hoặc phàn nàn công khai.",
+    "Không rèn kỹ năng quản lý ca, đào tạo nhân viên và phối hợp liên bộ phận.",
+    "Chỉ nhìn nghề ở góc độ lễ tân mà bỏ qua cơ hội ở buồng phòng, tiền sảnh, đặt phòng, doanh thu, vận hành và quản lý tài sản lưu trú."
+  ],
+  "faq": [
+    [
+      "Nghề quản trị khách sạn có dễ xin việc không?",
+      "Có. Nhu cầu nhân sự khách sạn tăng cùng sự phục hồi của du lịch, đặc biệt tại đô thị lớn, điểm đến biển, khu nghỉ dưỡng và chuỗi lưu trú. Tuy nhiên, vị trí tốt thường yêu cầu ngoại ngữ, tác phong dịch vụ, kinh nghiệm vận hành và khả năng làm ca."
+    ],
+    [
+      "Học quản trị khách sạn có nhất thiết phải làm lễ tân không?",
+      "Không. Lễ tân là một lối vào phổ biến, nhưng người học quản trị khách sạn cũng có thể làm buồng phòng, tiền sảnh, đặt phòng, chăm sóc khách hàng, nhà hàng, kinh doanh khách sạn hoặc quản lý vận hành."
+    ],
+    [
+      "Ngành khách sạn có cần ngoại hình không?",
+      "Ngoại hình chỉn chu là lợi thế ở các vị trí tiếp xúc khách như lễ tân, tiền sảnh, chăm sóc khách hàng. Tuy nhiên, thái độ dịch vụ, ngoại ngữ, kỹ năng xử lý tình huống và kỷ luật nghề nghiệp quan trọng hơn về dài hạn."
+    ],
+    [
+      "Mất bao lâu để lên trưởng bộ phận khách sạn?",
+      "Thông thường cần khoảng 4–7 năm nếu đi từ nhân viên lên giám sát rồi trưởng bộ phận. Người có ngoại ngữ tốt, hiểu vận hành, xử lý khách tốt và biết quản lý đội nhóm có thể tiến nhanh hơn."
+    ],
+    [
+      "AI có làm nghề khách sạn mất việc không?",
+      "AI sẽ thay thế hoặc hỗ trợ nhiều việc lặp lại như trả lời câu hỏi cơ bản, đặt phòng, nhập dữ liệu và báo cáo. Nhưng các phần việc liên quan đến cảm xúc khách hàng, xử lý phàn nàn, phục vụ trực tiếp, lãnh đạo đội ngũ và quản lý khủng hoảng vẫn cần con người."
+    ],
+    [
+      "Người trái ngành có thể làm khách sạn không?",
+      "Có thể. Người trái ngành nên bắt đầu từ lễ tân, tiền sảnh, buồng phòng, chăm sóc khách hàng hoặc đặt phòng nếu có thái độ dịch vụ tốt, ngoại ngữ cơ bản và sẵn sàng học quy trình khách sạn."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng quản trị kinh doanh, du lịch, khách sạn và dịch vụ phù hợp với hướng quản lý.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Khoa học Xã hội và Nhân văn – Đại học Quốc gia Hà Nội",
+      "strength": "Mạnh về du lịch học, văn hóa, lữ hành và nền tảng dịch vụ du lịch.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Văn Lang",
+      "strength": "Có đào tạo về du lịch, nhà hàng – khách sạn, dịch vụ và môi trường thực hành tại TP.HCM.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Hoa Sen",
+      "strength": "Phù hợp người muốn học quản trị khách sạn, nhà hàng, dịch vụ và môi trường quốc tế.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Tôn Đức Thắng",
+      "strength": "Có nền tảng quản trị, du lịch, dịch vụ và môi trường học tập phù hợp với ngành khách sạn.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Du lịch Sài Gòn",
+      "strength": "Phù hợp người muốn học nghiệp vụ khách sạn, lễ tân, nhà hàng và du lịch theo hướng thực hành.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Quản trị khách sạn là nghề giàu cơ hội trong bối cảnh du lịch Việt Nam phục hồi mạnh, nhu cầu lưu trú tăng và các mô hình khách sạn, khu nghỉ dưỡng, căn hộ dịch vụ, chuỗi lưu trú ngày càng chuyên nghiệp. Đây là nghề phù hợp với người thích dịch vụ, giao tiếp, vận hành và quản lý con người. Để đi xa, người làm khách sạn cần nâng cấp từ nghiệp vụ phục vụ sang ngoại ngữ, công nghệ khách sạn, quản trị doanh thu, kiểm soát chi phí, đào tạo đội ngũ, xử lý khủng hoảng và tư duy kinh doanh dịch vụ."
+}

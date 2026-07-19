@@ -1,0 +1,674 @@
+{
+  "context": {
+    "field": "Logistics – Chuỗi cung ứng – Ngoại thương",
+    "fieldUrl": "/linh-vuc/logistics-chuoi-cung-ung-ngoai-thuong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Kho vận",
+  "lead": "Nghề kho vận phù hợp với người thực tế, cẩn thận, chịu được nhịp làm việc nhanh và thích tổ chức hàng hóa, con người, không gian kho, chứng từ và luồng vận hành. Đây là nghề có nhu cầu ổn định nhờ thương mại điện tử, bán lẻ, sản xuất, xuất nhập khẩu và hệ thống phân phối ngày càng phát triển. Tuy nhiên, để đi xa người làm kho vận cần vượt khỏi việc nhập – xuất – kiểm hàng đơn thuần, phát triển năng lực quản lý tồn kho, quy trình kho, hệ thống quản lý kho, năng suất lao động, an toàn, dữ liệu vận hành và phối hợp với vận tải, mua hàng, bán hàng, sản xuất và chuỗi cung ứng.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích vận hành thực tế",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận với hàng hóa",
+        "ci-good"
+      ],
+      [
+        "Chịu được ca kíp",
+        "ci-good"
+      ],
+      [
+        "Áp lực cao mùa cao điểm",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ghét quy trình",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Logic vận hành",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Sức bền công việc",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Cẩn thận với số lượng, mã hàng, vị trí lưu kho, chứng từ và tình trạng hàng hóa.",
+      "Biết tổ chức mặt bằng kho, luồng nhập – xuất – tồn và cách giảm thất thoát.",
+      "Chịu được áp lực đơn hàng, ca kíp, kiểm kê, giao nhận và mùa cao điểm.",
+      "Có tư duy cải tiến quy trình, tăng năng suất và giảm lỗi vận hành."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Kho vận"
+    ],
+    [
+      "Tên quốc tế",
+      "Warehouse Operations / Warehousing"
+    ],
+    [
+      "Lĩnh vực",
+      "Logistics – chuỗi cung ứng – ngoại thương"
+    ],
+    [
+      "Nhóm tính chất",
+      "Vận hành, hàng hóa, kho bãi, quy trình"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–42"
+    ],
+    [
+      "Môi trường",
+      "Kho hàng, trung tâm phân phối, nhà máy, kho thương mại điện tử, kho lạnh, kho ngoại quan"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/quy trình",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Vận tải, mua hàng, bán hàng, sản xuất, kế toán kho, kiểm soát chất lượng, an toàn lao động, nhà cung cấp, khách hàng, đơn vị giao nhận"
+    ]
+  ],
+  "path": [
+    {
+      "key": "warehouse-staff",
+      "title": "Nhân viên kho vận",
+      "income": "7–12 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề kho vận, thường phụ trách nhập hàng, xuất hàng, sắp xếp hàng hóa, kiểm đếm, dán nhãn, soạn đơn hoặc hỗ trợ kiểm kê.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên học cách nhận diện hàng hóa, hiểu quy trình nhập – xuất – tồn, kiểm soát chứng từ và làm việc đúng quy định an toàn thay vì chỉ làm theo thao tác lặp lại.",
+      "tasks": [
+        "Nhận hàng, kiểm đếm và sắp xếp hàng hóa",
+        "Soạn hàng, đóng gói và bàn giao đơn hàng",
+        "Cập nhật thông tin nhập – xuất – tồn theo hướng dẫn",
+        "Hỗ trợ kiểm kê, vệ sinh và sắp xếp khu vực kho"
+      ],
+      "skills": [
+        "Cẩn thận",
+        "Hiểu quy trình kho cơ bản",
+        "Sử dụng máy quét mã vạch",
+        "Làm việc theo ca và theo quy trình"
+      ],
+      "next": [
+        "Nắm chắc quy trình nhập hàng, xuất hàng, chuyển kho và kiểm kê",
+        "Hiểu mã hàng, vị trí lưu kho, lô hàng và hạn sử dụng nếu có",
+        "Biết dùng bảng tính và phần mềm quản lý kho cơ bản",
+        "Rèn tính kỷ luật, tốc độ xử lý và khả năng phối hợp với đội giao nhận"
+      ],
+      "fdi": {
+        "salary": "9–15 triệu/tháng",
+        "english": "Biết đọc nhãn hàng, mã hàng, chứng từ và thuật ngữ kho vận cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Sử dụng máy quét mã vạch, phần mềm quản lý kho, tuân thủ quy trình an toàn và tiêu chuẩn 5S.",
+        "discipline": "Yêu cầu đúng quy trình, đúng vị trí, đúng số lượng, đúng thời gian và tuân thủ an toàn cao hơn."
+      }
+    },
+    {
+      "key": "warehouse-supervisor",
+      "title": "Giám sát kho vận",
+      "income": "12–22 triệu/tháng",
+      "desc": "Phụ trách giám sát ca làm hoặc khu vực kho, phân công nhân sự, theo dõi năng suất, kiểm soát nhập – xuất – tồn và xử lý vấn đề phát sinh trong ngày.",
+      "insight": "Đây là bước chuyển từ làm thao tác sang quản lý vận hành. Người làm tốt cần biết kiểm soát đội nhóm, ưu tiên đơn hàng, xử lý sai lệch và giữ kho vận hành ổn định trong giờ cao điểm.",
+      "tasks": [
+        "Phân công nhân sự theo ca hoặc khu vực kho",
+        "Giám sát nhập hàng, xuất hàng, soạn hàng và kiểm kê",
+        "Theo dõi năng suất, lỗi vận hành và tình trạng tồn kho",
+        "Xử lý sai lệch số lượng, hư hỏng, thiếu hàng hoặc chậm đơn"
+      ],
+      "skills": [
+        "Quản lý ca làm",
+        "Kiểm soát tồn kho",
+        "Giải quyết vấn đề",
+        "Giao tiếp với đội vận hành"
+      ],
+      "next": [
+        "Biết lập kế hoạch nhân sự theo sản lượng đơn hàng",
+        "Hiểu chỉ số vận hành kho như độ chính xác tồn kho, năng suất soạn hàng và tỷ lệ lỗi",
+        "Biết đào tạo nhân viên mới và kiểm soát tuân thủ quy trình",
+        "Rèn kỹ năng báo cáo, phân tích nguyên nhân lỗi và đề xuất cải tiến"
+      ],
+      "fdi": {
+        "salary": "16–28 triệu/tháng",
+        "english": "Cần đọc hiểu quy trình, báo cáo, mã hàng và email công việc cơ bản bằng tiếng Anh.",
+        "skills": "Phần mềm quản lý kho, Excel, kiểm kê, 5S, an toàn kho, quản lý năng suất và xử lý sai lệch.",
+        "discipline": "Yêu cầu báo cáo rõ ràng, xử lý vấn đề nhanh, tuân thủ tiêu chuẩn vận hành và an toàn nghiêm ngặt."
+      }
+    },
+    {
+      "key": "warehouse-team-leader",
+      "title": "Trưởng nhóm kho vận",
+      "income": "18–30 triệu/tháng",
+      "desc": "Quản lý một nhóm hoặc một mảng vận hành trong kho như nhập hàng, xuất hàng, soạn đơn, kiểm kê, điều phối hàng hóa hoặc xử lý đơn thương mại điện tử.",
+      "insight": "Trưởng nhóm kho vận cần nhìn được luồng vận hành từ đầu vào đến đầu ra. Đây là giai đoạn quan trọng để phát triển năng lực quản lý năng suất, chất lượng, nhân sự và cải tiến quy trình.",
+      "tasks": [
+        "Quản lý nhóm nhân sự kho vận",
+        "Theo dõi tiến độ xử lý đơn hàng và luồng hàng hóa",
+        "Kiểm soát sai lệch, hàng hư hỏng, hàng chậm xử lý và hàng tồn lâu",
+        "Báo cáo năng suất, tồn kho, lỗi vận hành và đề xuất cải tiến"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Phân tích dữ liệu kho",
+        "Tối ưu quy trình",
+        "Kiểm soát chất lượng vận hành"
+      ],
+      "next": [
+        "Có khả năng quản lý nhiều khu vực kho cùng lúc",
+        "Hiểu liên kết giữa kho, vận tải, mua hàng, bán hàng và chăm sóc khách hàng",
+        "Biết phân tích dữ liệu tồn kho, năng suất và tỷ lệ lỗi",
+        "Rèn kỹ năng lập kế hoạch, đào tạo đội nhóm và cải tiến liên tục"
+      ],
+      "fdi": {
+        "salary": "25–40 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc ở mức đọc hiểu quy trình, báo cáo và trao đổi với quản lý hoặc khách hàng nước ngoài khi cần.",
+        "skills": "Excel nâng cao, phần mềm quản lý kho, quản lý năng suất, quản lý tồn kho, cải tiến quy trình và an toàn lao động.",
+        "discipline": "Áp lực cao về độ chính xác, tốc độ xử lý, tỷ lệ lỗi, an toàn và khả năng phối hợp đa bộ phận."
+      }
+    },
+    {
+      "key": "warehouse-manager",
+      "title": "Quản lý kho vận",
+      "income": "30–60 triệu/tháng",
+      "desc": "Chịu trách nhiệm quản lý toàn bộ hoạt động kho vận, bao gồm nhân sự, mặt bằng, quy trình, tồn kho, năng suất, chi phí, an toàn, hệ thống và phối hợp với các bộ phận liên quan.",
+      "insight": "Quản lý kho vận không chỉ kiểm soát hàng hóa mà còn phải quản trị hiệu quả vận hành. Người làm tốt cần biết cân bằng giữa tốc độ, chi phí, độ chính xác, an toàn và trải nghiệm khách hàng nội bộ hoặc bên ngoài.",
+      "tasks": [
+        "Quản lý toàn bộ hoạt động nhập – xuất – tồn",
+        "Tối ưu mặt bằng, luồng hàng, nhân sự và thiết bị kho",
+        "Kiểm soát chi phí kho, năng suất, tồn kho và mức độ chính xác",
+        "Làm việc với vận tải, mua hàng, bán hàng, sản xuất, tài chính và khách hàng"
+      ],
+      "skills": [
+        "Quản trị vận hành kho",
+        "Quản lý tồn kho",
+        "Quản lý chi phí",
+        "Lãnh đạo đội nhóm"
+      ],
+      "next": [
+        "Nắm vững chiến lược kho vận và mạng lưới phân phối",
+        "Biết xây dựng chỉ số vận hành, ngân sách và kế hoạch năng lực kho",
+        "Có khả năng triển khai phần mềm quản lý kho hoặc cải tiến hệ thống",
+        "Phát triển tư duy chuỗi cung ứng, tài chính vận hành và quản trị rủi ro"
+      ],
+      "fdi": {
+        "salary": "45–90 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để đọc quy trình, họp, viết báo cáo và phối hợp với hệ thống khu vực hoặc khách hàng quốc tế.",
+        "skills": "Quản lý kho, quản lý tồn kho, phần mềm quản lý kho, hệ thống hoạch định nguồn lực doanh nghiệp, an toàn, cải tiến tinh gọn và quản lý chi phí.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm về năng suất, tồn kho, chi phí, an toàn, kiểm toán nội bộ và mức độ phục vụ."
+      }
+    },
+    {
+      "key": "warehouse-director",
+      "title": "Giám đốc kho vận",
+      "income": "60–150+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong kho vận, chịu trách nhiệm chiến lược kho bãi, mạng lưới trung tâm phân phối, ngân sách, công nghệ, nhân sự, năng lực xử lý, dịch vụ khách hàng và hiệu quả vận hành toàn hệ thống.",
+      "insight": "Ở cấp giám đốc kho vận, năng lực thao tác kho chỉ là nền tảng. Điều quan trọng hơn là tư duy hệ thống, thiết kế mạng lưới kho, quản lý chi phí, công nghệ, dữ liệu, rủi ro và khả năng phối hợp với toàn bộ chuỗi cung ứng.",
+      "tasks": [
+        "Xây dựng chiến lược kho vận và mạng lưới phân phối",
+        "Quản lý ngân sách, năng lực xử lý, nhân sự và công nghệ kho",
+        "Tối ưu chi phí lưu kho, tốc độ xử lý, độ chính xác và mức độ phục vụ",
+        "Làm việc với ban lãnh đạo, chuỗi cung ứng, tài chính, thương mại điện tử, bán lẻ, sản xuất và đối tác logistics"
+      ],
+      "skills": [
+        "Chiến lược kho vận",
+        "Quản trị chuỗi cung ứng",
+        "Quản lý ngân sách vận hành",
+        "Lãnh đạo cấp cao"
+      ],
+      "next": [
+        "Giám đốc vận hành logistics",
+        "Giám đốc chuỗi cung ứng",
+        "Giám đốc vận hành doanh nghiệp bán lẻ hoặc thương mại điện tử",
+        "Tư vấn cải tiến kho vận và chuỗi cung ứng"
+      ],
+      "fdi": {
+        "salary": "100–250+ triệu/tháng tùy quy mô hệ thống",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, khách hàng quốc tế, nhà cung cấp công nghệ và đội ngũ khu vực.",
+        "skills": "Chiến lược mạng lưới kho, tự động hóa kho, quản lý chi phí, quản trị rủi ro, dữ liệu vận hành, lãnh đạo đa điểm kho.",
+        "discipline": "Áp lực rất cao về chi phí, năng suất, tồn kho, an toàn, kiểm toán, công nghệ và trách nhiệm với toàn hệ thống vận hành."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "thu-kho",
+      "title": "Thủ kho",
+      "short": "Quản lý hàng hóa, chứng từ, vị trí lưu kho, nhập – xuất – tồn và kiểm kê trong kho.",
+      "subtitle": "Vị trí nền tảng, quan trọng với doanh nghiệp sản xuất, bán lẻ, phân phối và thương mại điện tử.",
+      "role": "Theo dõi hàng hóa trong kho, đảm bảo nhập đúng, xuất đúng, tồn đúng và chứng từ đầy đủ.",
+      "responsibilities": [
+        "Đảm bảo hàng hóa được lưu trữ đúng vị trí, đúng số lượng và đúng tình trạng.",
+        "Kiểm soát chứng từ nhập kho, xuất kho, chuyển kho và kiểm kê.",
+        "Phát hiện sai lệch, hư hỏng, thiếu hụt hoặc hàng tồn bất thường."
+      ],
+      "tasks": [
+        "Nhận hàng và kiểm tra số lượng, tình trạng, mã hàng.",
+        "Sắp xếp hàng hóa theo khu vực, mã hàng, lô hàng hoặc hạn sử dụng.",
+        "Xuất hàng theo phiếu yêu cầu hoặc đơn hàng.",
+        "Tham gia kiểm kê định kỳ và xử lý sai lệch tồn kho."
+      ],
+      "skills": [
+        "Cẩn thận",
+        "Quản lý chứng từ kho",
+        "Hiểu mã hàng và vị trí lưu kho",
+        "Sử dụng phần mềm kho cơ bản"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng hoặc đại học logistics, quản trị kinh doanh, kế toán, vận hành hoặc ngành liên quan.",
+        "Có thể bắt đầu từ kinh nghiệm thực tế nếu có tính kỷ luật, cẩn thận và chịu được môi trường kho."
+      ],
+      "day": [
+        "Sáng kiểm tra tồn kho, đơn hàng cần xử lý và hàng chờ nhập.",
+        "Trong ngày nhận hàng, xuất hàng, cập nhật chứng từ và xử lý yêu cầu từ các bộ phận.",
+        "Cuối ngày đối chiếu số liệu, sắp xếp khu vực kho và báo cáo sai lệch nếu có."
+      ],
+      "next": "Muốn phát triển cần học kiểm soát tồn kho, phần mềm quản lý kho, Excel, an toàn kho và kỹ năng điều phối nhân sự."
+    },
+    {
+      "key": "dieu-phoi-kho",
+      "title": "Điều phối kho",
+      "short": "Sắp xếp đơn hàng, nhân sự, khu vực xử lý, lịch nhập – xuất và phối hợp với vận tải hoặc bộ phận liên quan.",
+      "subtitle": "Vai trò phù hợp với người nhanh nhạy, giao tiếp tốt và biết ưu tiên công việc.",
+      "role": "Điều phối luồng hàng, đơn hàng, nhân sự và thông tin để kho vận hành đúng tiến độ.",
+      "responsibilities": [
+        "Đảm bảo đơn hàng được xử lý đúng thứ tự ưu tiên và đúng thời gian.",
+        "Phối hợp giữa kho, vận tải, bán hàng, mua hàng và chăm sóc khách hàng.",
+        "Giảm ùn tắc, chậm đơn, thiếu hàng và sai lệch trong quá trình xử lý."
+      ],
+      "tasks": [
+        "Lập danh sách đơn hàng cần xử lý theo ca hoặc theo ngày.",
+        "Phân bổ đơn cho khu vực nhập, soạn, đóng gói hoặc xuất hàng.",
+        "Theo dõi xe giao nhận, lịch bốc dỡ và tình trạng bàn giao.",
+        "Cập nhật tiến độ xử lý đơn và cảnh báo rủi ro chậm."
+      ],
+      "skills": [
+        "Điều phối công việc",
+        "Giao tiếp nhanh và rõ",
+        "Quản lý thời gian",
+        "Theo dõi tiến độ đơn hàng"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học logistics, chuỗi cung ứng, quản trị kinh doanh, vận tải hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm kho, giao nhận, điều phối vận tải hoặc thương mại điện tử."
+      ],
+      "day": [
+        "Sáng rà soát lượng đơn, lịch nhập hàng, lịch xe và nhân sự trong ca.",
+        "Trong ngày theo dõi tiến độ xử lý, điều chỉnh ưu tiên và xử lý vướng mắc.",
+        "Cuối ngày tổng hợp đơn hoàn thành, đơn trễ, lỗi vận hành và việc cần bàn giao."
+      ],
+      "next": "Có thể phát triển lên giám sát kho vận, trưởng nhóm kho vận hoặc điều phối vận tải."
+    },
+    {
+      "key": "giam-sat-kho-van",
+      "title": "Giám sát kho vận",
+      "short": "Quản lý ca làm, nhân sự, năng suất, tồn kho, an toàn và chất lượng vận hành kho.",
+      "subtitle": "Bước chuyển từ nhân viên vận hành sang quản lý đội nhóm.",
+      "role": "Giám sát hoạt động kho trong ca hoặc khu vực được giao, đảm bảo đúng tiến độ, đúng quy trình, đúng số liệu và an toàn.",
+      "responsibilities": [
+        "Đảm bảo đội kho vận làm đúng quy trình và đạt năng suất.",
+        "Kiểm soát độ chính xác tồn kho, tỷ lệ lỗi và tình trạng hàng hóa.",
+        "Đào tạo nhân viên, xử lý vấn đề phát sinh và báo cáo cho quản lý kho."
+      ],
+      "tasks": [
+        "Phân công nhân sự theo khu vực hoặc theo đơn hàng.",
+        "Giám sát nhập hàng, soạn hàng, đóng gói, xuất hàng và kiểm kê.",
+        "Kiểm tra sai lệch số lượng, nhầm mã hàng, hàng hư hỏng hoặc hàng tồn lâu.",
+        "Báo cáo năng suất, lỗi vận hành, an toàn và đề xuất cải tiến."
+      ],
+      "skills": [
+        "Quản lý ca làm",
+        "Kiểm soát tồn kho",
+        "Đào tạo nhân viên",
+        "Phân tích lỗi vận hành"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học logistics, chuỗi cung ứng, quản trị vận hành, quản trị kinh doanh hoặc ngành liên quan.",
+        "Kinh nghiệm thực tế trong kho vận thường quan trọng hơn bằng cấp ở giai đoạn này."
+      ],
+      "day": [
+        "Sáng họp nhanh với đội nhóm, rà soát mục tiêu sản lượng và rủi ro trong ca.",
+        "Trong ngày giám sát tiến độ, xử lý sai lệch, hỗ trợ khu vực quá tải và kiểm tra an toàn.",
+        "Cuối ngày đối chiếu kết quả, ghi nhận lỗi, bàn giao ca và lập báo cáo."
+      ],
+      "next": "Muốn lên trưởng nhóm hoặc quản lý kho cần học chỉ số vận hành, kiểm soát chi phí, cải tiến quy trình, phần mềm quản lý kho và kỹ năng lãnh đạo."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Quản lý tồn kho",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Quy trình nhập – xuất – tồn",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Excel",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Phần mềm quản lý kho",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý đội nhóm vận hành",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý kho",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm hoạch định nguồn lực doanh nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Máy quét mã vạch",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống quản lý vận tải",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ logistics và chuỗi cung ứng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn lao động",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ vận hành xe nâng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý kho",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh logistics cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Quản lý tồn kho theo mã hàng, lô hàng, hạn sử dụng",
+          "url": ""
+        },
+        {
+          "text": "Cải tiến 5S và tinh gọn vận hành",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Nhập liệu và cập nhật tồn kho",
+      "Cao",
+      "Phần mềm quản lý kho, mã vạch, thiết bị tự động và AI có thể giảm mạnh thao tác nhập liệu thủ công nếu dữ liệu đầu vào chuẩn."
+    ],
+    [
+      "Dự báo nhu cầu và cảnh báo tồn kho",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ dự báo hàng bán, cảnh báo thiếu hàng, tồn lâu hoặc tồn vượt mức, nhưng vẫn cần người hiểu vận hành thực tế."
+    ],
+    [
+      "Sắp xếp vị trí hàng hóa",
+      "Trung bình",
+      "Hệ thống có thể gợi ý vị trí lưu kho tối ưu dựa trên tốc độ bán, kích thước, nhóm hàng và tần suất xuất nhập."
+    ],
+    [
+      "Quản lý con người và xử lý sự cố kho",
+      "Thấp – trung bình",
+      "Các tình huống như thiếu nhân sự, hàng hư hỏng, xe trễ, sai chứng từ, đơn gấp hoặc xung đột ca làm vẫn cần người quản lý quyết định."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học phần mềm quản lý kho, mã vạch, dữ liệu tồn kho và bảng điều khiển vận hành thay vì chỉ làm thao tác thủ công.",
+      "Hiểu chỉ số kho như độ chính xác tồn kho, tỷ lệ giao đúng, năng suất soạn hàng, thời gian xử lý đơn và tỷ lệ lỗi.",
+      "Biết phân tích nguyên nhân sai lệch, tồn lâu, thiếu hàng và chậm đơn để đề xuất cải tiến.",
+      "Phát triển kỹ năng quản lý ca làm, đào tạo nhân sự, an toàn lao động và xử lý xung đột.",
+      "Học thêm logistics, chuỗi cung ứng, thương mại điện tử và tiếng Anh chuyên ngành để mở rộng cơ hội."
+    ]
+  },
+  "forecast": [
+    [
+      "Kho vận tăng nhu cầu nhờ thương mại điện tử và phân phối hiện đại",
+      "Nhu cầu trung tâm phân phối, kho thương mại điện tử, kho lạnh, kho gần đô thị và giao hàng nhanh tiếp tục tạo việc làm cho nghề kho vận."
+    ],
+    [
+      "Kho thủ công sẽ giảm lợi thế",
+      "Các kho lớn ngày càng dùng phần mềm, mã vạch, dữ liệu, băng chuyền, robot hỗ trợ và tự động hóa một phần, khiến người chỉ biết thao tác tay khó tăng lương mạnh."
+    ],
+    [
+      "Quản lý kho biết dữ liệu sẽ có lợi thế",
+      "Người hiểu tồn kho, năng suất, chi phí, phần mềm quản lý kho, an toàn và cải tiến quy trình sẽ có cơ hội lên quản lý nhanh hơn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Logistics",
+      "url": "/nghe-nghiep/logistics",
+      "desc": "Phù hợp người muốn mở rộng từ kho sang vận tải, giao nhận, phân phối, điều phối đơn hàng và dịch vụ logistics tổng thể."
+    },
+    {
+      "title": "Supply Chain - Quản lý chuỗi cung ứng",
+      "url": "/nghe-nghiep/supply-chain-quan-ly-chuoi-cung-ung",
+      "desc": "Hướng chuyển tốt cho người muốn đi sâu vào kế hoạch nhu cầu, tồn kho, mua hàng, sản xuất, phân phối và tối ưu toàn chuỗi."
+    },
+    {
+      "title": "Thương mại điện tử",
+      "url": "/nghe-nghiep/thuong-mai-dien-tu",
+      "desc": "Phù hợp người có kinh nghiệm xử lý đơn hàng, hoàn tất đơn, tồn kho, giao hàng và vận hành kho thương mại điện tử."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Trung tâm lớn về thương mại điện tử, bán lẻ, cảng biển, kho bãi, phân phối, khu công nghiệp và logistics vùng phía Nam."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhu cầu lớn từ bán lẻ, thương mại điện tử, trung tâm phân phối, kho hàng tiêu dùng, dược phẩm và sản xuất phụ trợ."
+    ],
+    [
+      "Hải Phòng mới",
+      "Rất cao",
+      "Lợi thế cảng biển, khu công nghiệp, xuất nhập khẩu, kho ngoại quan, vận tải và phân phối hàng hóa khu vực phía Bắc."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Mạnh về sản xuất, điện tử, công nghiệp phụ trợ, kho nguyên vật liệu, kho thành phẩm và luồng hàng phục vụ nhà máy."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Tập trung nhiều khu công nghiệp, nhà máy, logistics, kho bãi và luồng hàng kết nối TP.HCM mở rộng, cảng biển và sân bay."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Trung bình – cao",
+      "Có vai trò trung chuyển miền Trung, phục vụ bán lẻ, du lịch, thương mại điện tử, kho phân phối và logistics khu vực."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh vào mùa cao điểm bán hàng, dịp lễ, kiểm kê, cuối tháng, cuối quý hoặc khi có chiến dịch thương mại điện tử.",
+        "Sai lệch nhỏ về mã hàng, số lượng, vị trí lưu kho hoặc chứng từ có thể gây chậm đơn, mất hàng hoặc ảnh hưởng doanh thu.",
+        "Công việc yêu cầu tốc độ, kỷ luật, phối hợp tốt và khả năng xử lý vấn đề ngay trong ca làm."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nhiều kho vận làm theo ca, có thể bao gồm ca tối, cuối tuần hoặc ngày lễ tùy mô hình doanh nghiệp.",
+        "Kho thương mại điện tử, bán lẻ và phân phối nhanh thường có mùa cao điểm rất bận.",
+        "Khi lên quản lý, thời gian có thể chủ động hơn nhưng trách nhiệm với nhân sự, tồn kho và sự cố vận hành tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc trong kho có thể phải đứng nhiều, đi lại nhiều, nâng hạ hàng hóa hoặc tiếp xúc với môi trường nóng, lạnh, bụi, tiếng ồn.",
+        "Làm ca kíp kéo dài có thể ảnh hưởng giấc ngủ và sức khỏe nếu không quản lý thời gian tốt.",
+        "Cần tuân thủ an toàn lao động, tư thế nâng hàng, bảo hộ cá nhân và quy định vận hành thiết bị."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Kho vận không chỉ là bốc xếp hàng hóa; vị trí tốt đòi hỏi hiểu số liệu, quy trình, phần mềm và quản lý con người.",
+        "Người chỉ làm thao tác lặp lại nhiều năm thường khó tăng lương mạnh.",
+        "Người hiểu tồn kho, dữ liệu, chi phí, năng suất và chuỗi cung ứng có thể phát triển lên quản lý khá nhanh."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Xem kho vận là công việc tay chân đơn giản nên không học quy trình và dữ liệu.",
+    "Không kiểm soát kỹ mã hàng, số lượng, lô hàng, hạn sử dụng và vị trí lưu kho.",
+    "Không biết dùng Excel, phần mềm quản lý kho hoặc công cụ quét mã vạch.",
+    "Không chú ý an toàn lao động, vệ sinh kho, phòng cháy chữa cháy và quy định 5S.",
+    "Không học thêm logistics, vận tải, chuỗi cung ứng và thương mại điện tử để mở rộng lộ trình."
+  ],
+  "faq": [
+    [
+      "Nghề kho vận có dễ xin việc không?",
+      "Có. Kho vận là nghề có nhu cầu ổn định trong sản xuất, bán lẻ, thương mại điện tử, logistics, xuất nhập khẩu và phân phối. Tuy nhiên, vị trí tốt thường yêu cầu kinh nghiệm thực tế, hiểu quy trình kho, biết phần mềm và chịu được áp lực vận hành."
+    ],
+    [
+      "Làm kho vận có phải chỉ là bốc xếp hàng không?",
+      "Không. Công việc kho vận hiện đại bao gồm quản lý tồn kho, nhập – xuất – tồn, soạn đơn, kiểm kê, chứng từ, phần mềm quản lý kho, điều phối nhân sự, an toàn và tối ưu quy trình."
+    ],
+    [
+      "Người mới nên bắt đầu từ vị trí nào?",
+      "Có thể bắt đầu từ nhân viên kho, phụ kho, thủ kho junior, nhân viên soạn hàng, nhân viên kiểm kê hoặc điều phối kho. Sau đó nên học phần mềm quản lý kho, Excel, quy trình tồn kho và kỹ năng giám sát ca làm."
+    ],
+    [
+      "Mất bao lâu để lên quản lý kho vận?",
+      "Thông thường cần khoảng 5–8 năm nếu đi từ nhân viên kho vận lên giám sát, trưởng nhóm và quản lý kho. Người có kỹ năng dữ liệu, phần mềm, quản lý nhân sự và cải tiến quy trình có thể phát triển nhanh hơn."
+    ],
+    [
+      "AI và tự động hóa có làm nghề kho vận mất việc không?",
+      "AI và tự động hóa sẽ giảm nhiều thao tác nhập liệu, kiểm hàng và sắp xếp lặp lại. Tuy nhiên, kho vẫn cần con người quản lý ca làm, xử lý sự cố, kiểm soát an toàn, cải tiến quy trình và ra quyết định vận hành."
+    ],
+    [
+      "Nghề kho vận có phù hợp với nữ không?",
+      "Có, tùy vị trí. Các vai trò như thủ kho, điều phối kho, kiểm kê, quản lý tồn kho, phân tích dữ liệu kho hoặc giám sát vận hành đều có thể phù hợp nếu có sức khỏe, kỷ luật và kỹ năng tổ chức tốt."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Giao thông Vận tải",
+      "strength": "Phù hợp người muốn học logistics, vận tải, khai thác vận tải và quản lý chuỗi cung ứng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Có thế mạnh về kinh doanh, logistics, chuỗi cung ứng, thương mại và quản trị vận hành.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Ngoại thương",
+      "strength": "Phù hợp người muốn phát triển trong logistics, ngoại thương, xuất nhập khẩu và chuỗi cung ứng quốc tế.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Hàng hải Việt Nam",
+      "strength": "Mạnh về logistics, cảng biển, vận tải biển, kho bãi, giao nhận và chuỗi cung ứng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp TP.HCM",
+      "strength": "Có các hướng học liên quan đến logistics, quản trị kinh doanh, công nghiệp và vận hành.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Kho vận là nghề có nhu cầu ổn định, dễ bắt đầu và có lộ trình phát triển rõ trong logistics, chuỗi cung ứng, sản xuất, bán lẻ và thương mại điện tử. Tuy nhiên, để đi xa, người làm kho vận cần vượt khỏi thao tác nhập – xuất hàng, nâng cấp lên quản lý tồn kho, phần mềm quản lý kho, dữ liệu vận hành, an toàn, cải tiến quy trình, quản lý đội nhóm và tư duy chuỗi cung ứng."
+}

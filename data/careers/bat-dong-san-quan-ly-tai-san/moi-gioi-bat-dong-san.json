@@ -1,0 +1,694 @@
+{
+  "context": {
+    "field": "Bất động sản – Quản lý tài sản",
+    "fieldUrl": "/linh-vuc/bat-dong-san-quan-ly-tai-san",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Môi giới bất động sản",
+  "lead": "Nghề môi giới bất động sản phù hợp với người thích kinh doanh, giao tiếp, tư vấn khách hàng và chịu được áp lực doanh số. Đây là nghề có khả năng tạo thu nhập cao nhưng biến động mạnh theo thị trường, sản phẩm, năng lực cá nhân và mạng lưới quan hệ. Để đi xa, người làm môi giới cần vượt khỏi cách bán hàng ngắn hạn, phát triển năng lực tư vấn tài sản, hiểu pháp lý, tài chính, thị trường, quy trình giao dịch và xây dựng uy tín cá nhân.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "6/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích kinh doanh",
+        "ci-good"
+      ],
+      [
+        "Giao tiếp tốt",
+        "ci-good"
+      ],
+      [
+        "Chịu áp lực doanh số",
+        "ci-good"
+      ],
+      [
+        "Thu nhập biến động",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại chủ động tìm khách",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Rất cao"
+      ],
+      [
+        "Tư duy thị trường",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Kiên trì",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Chủ động tìm kiếm, chăm sóc và duy trì quan hệ với khách hàng.",
+      "Hiểu sản phẩm, pháp lý, quy hoạch, giá thị trường và nhu cầu thật của người mua.",
+      "Biết tư vấn thay vì chỉ chào bán, giúp khách hàng ra quyết định an toàn hơn.",
+      "Có kỷ luật theo đuổi khách hàng dài hạn, chịu được từ chối và biến động thị trường."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Môi giới bất động sản"
+    ],
+    [
+      "Tên quốc tế",
+      "Real Estate Agent / Property Consultant"
+    ],
+    [
+      "Lĩnh vực",
+      "Bất động sản – quản lý tài sản"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kinh doanh, tư vấn, thị trường, giao dịch tài sản"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–45"
+    ],
+    [
+      "Môi trường",
+      "Sàn giao dịch, văn phòng kinh doanh, dự án, khu vực thị trường, gặp khách hàng thường xuyên"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Khách mua, chủ nhà, chủ đất, chủ đầu tư, ngân hàng, công chứng, pháp lý, marketing, quản lý sàn, nhà đầu tư"
+    ]
+  ],
+  "path": [
+    {
+      "key": "real-estate-agent",
+      "title": "Môi giới bất động sản",
+      "income": "8–20 triệu/tháng lương cứng hoặc hỗ trợ, hoa hồng tùy giao dịch",
+      "desc": "Cấp khởi đầu trong nghề môi giới, tập trung học sản phẩm, tìm khách hàng, tư vấn cơ bản và hỗ trợ giao dịch.",
+      "insight": "Đây là giai đoạn sàng lọc mạnh. Người mới dễ bỏ nghề nếu chỉ chờ khách có sẵn hoặc quá phụ thuộc vào quảng cáo. Cần học thị trường, quy trình giao dịch và xây dựng thói quen chăm sóc khách hàng hằng ngày.",
+      "tasks": [
+        "Tìm kiếm khách hàng tiềm năng",
+        "Tư vấn sản phẩm bất động sản phù hợp nhu cầu",
+        "Dẫn khách đi xem nhà, đất hoặc dự án",
+        "Hỗ trợ hồ sơ đặt cọc, ký hợp đồng và giao dịch"
+      ],
+      "skills": [
+        "Giao tiếp bán hàng",
+        "Hiểu sản phẩm",
+        "Chăm sóc khách hàng",
+        "Kiên trì theo đuổi cơ hội"
+      ],
+      "next": [
+        "Nắm chắc khu vực thị trường hoặc dòng sản phẩm đang bán",
+        "Hiểu quy trình giao dịch, đặt cọc, công chứng và thanh toán cơ bản",
+        "Biết phân loại khách hàng theo nhu cầu, tài chính và khả năng mua thật",
+        "Rèn kỷ luật gọi điện, nhắn tin, hẹn gặp và chăm sóc khách hàng"
+      ],
+      "fdi": {
+        "salary": "12–25 triệu/tháng lương cứng hoặc hỗ trợ, hoa hồng tùy chính sách",
+        "english": "Tiếng Anh giao tiếp là lợi thế khi bán cho khách nước ngoài, chuyên gia, nhà đầu tư hoặc dự án cao cấp.",
+        "skills": "Tư vấn chuyên nghiệp, hiểu pháp lý cơ bản, biết trình bày sản phẩm rõ ràng và sử dụng công cụ quản lý khách hàng.",
+        "discipline": "Yêu cầu tác phong chuyên nghiệp, minh bạch thông tin, tuân thủ quy trình bán hàng và bảo mật dữ liệu khách hàng."
+      }
+    },
+    {
+      "key": "senior-sales-consultant",
+      "title": "Chuyên viên kinh doanh cấp cao",
+      "income": "15–35 triệu/tháng lương cứng hoặc hỗ trợ, hoa hồng cao theo giao dịch",
+      "desc": "Vị trí dành cho môi giới đã có kinh nghiệm, có tệp khách hàng, hiểu thị trường và có khả năng chốt giao dịch độc lập.",
+      "insight": "Ở giai đoạn này, thu nhập không chỉ đến từ số lượng khách mới mà đến từ khả năng tư vấn đúng nhu cầu, xử lý phản đối, quản lý niềm tin và tái khai thác khách hàng cũ.",
+      "tasks": [
+        "Tư vấn chuyên sâu cho khách mua, bán hoặc đầu tư",
+        "Phân tích ưu nhược điểm sản phẩm và khu vực",
+        "Đàm phán giá, điều kiện thanh toán và thời điểm giao dịch",
+        "Quản lý tệp khách hàng cá nhân và nguồn hàng"
+      ],
+      "skills": [
+        "Tư vấn đầu tư cơ bản",
+        "Đàm phán",
+        "Phân tích thị trường",
+        "Xây dựng thương hiệu cá nhân"
+      ],
+      "next": [
+        "Có nguồn khách hàng ổn định và tỷ lệ chuyển đổi tốt",
+        "Hiểu pháp lý, quy hoạch, dòng tiền và rủi ro giao dịch",
+        "Biết đào tạo hoặc hỗ trợ người mới",
+        "Rèn kỹ năng quản lý nhóm nhỏ và chia sẻ nguồn lực bán hàng"
+      ],
+      "fdi": {
+        "salary": "25–50 triệu/tháng hoặc hơn tùy hoa hồng",
+        "english": "Tiếng Anh khá giúp làm việc với khách thuê, khách mua, nhà đầu tư nước ngoài hoặc dự án hạng sang.",
+        "skills": "Quản lý khách hàng, tư vấn tài sản, thuyết trình sản phẩm, phân tích tài chính cá nhân cơ bản.",
+        "discipline": "Cần chuẩn hóa quy trình tư vấn, lưu trữ thông tin khách hàng và cam kết trung thực về sản phẩm."
+      }
+    },
+    {
+      "key": "sales-team-leader",
+      "title": "Trưởng nhóm kinh doanh",
+      "income": "25–60 triệu/tháng, gồm lương, thưởng nhóm và hoa hồng",
+      "desc": "Quản lý nhóm môi giới, hỗ trợ tuyển dụng, đào tạo, phân bổ khách hàng, thúc đẩy doanh số và xử lý các giao dịch khó.",
+      "insight": "Trưởng nhóm không chỉ bán giỏi mà phải biết làm cho người khác bán được. Đây là bước chuyển từ cá nhân tạo doanh số sang quản lý năng suất đội nhóm.",
+      "tasks": [
+        "Quản lý chỉ tiêu và hoạt động của nhóm kinh doanh",
+        "Hỗ trợ thành viên tư vấn, chăm sóc và chốt khách",
+        "Đào tạo kỹ năng bán hàng, sản phẩm và quy trình giao dịch",
+        "Theo dõi nguồn khách, nguồn hàng và tỷ lệ chuyển đổi"
+      ],
+      "skills": [
+        "Quản lý nhóm bán hàng",
+        "Huấn luyện nhân sự",
+        "Theo dõi chỉ tiêu",
+        "Xử lý giao dịch khó"
+      ],
+      "next": [
+        "Biết xây dựng quy trình bán hàng cho nhóm",
+        "Có khả năng tuyển, giữ và phát triển nhân sự kinh doanh",
+        "Quản lý dữ liệu khách hàng, nguồn hàng và hiệu quả quảng cáo",
+        "Rèn kỹ năng phối hợp với marketing, pháp lý, ngân hàng và chủ đầu tư"
+      ],
+      "fdi": {
+        "salary": "40–80 triệu/tháng hoặc hơn tùy quy mô nhóm và hoa hồng",
+        "english": "Tiếng Anh là lợi thế lớn ở phân khúc căn hộ cao cấp, văn phòng, bất động sản cho thuê hoặc khách nước ngoài.",
+        "skills": "Quản lý đội nhóm, báo cáo doanh số, đào tạo tư vấn, kiểm soát quy trình và dữ liệu khách hàng.",
+        "discipline": "Yêu cầu minh bạch chỉ tiêu, quản lý khách hàng đúng quy định và giữ hình ảnh thương hiệu."
+      }
+    },
+    {
+      "key": "sales-manager",
+      "title": "Trưởng phòng kinh doanh",
+      "income": "40–100 triệu/tháng, gồm lương, thưởng phòng và hoa hồng",
+      "desc": "Quản lý phòng kinh doanh, chịu trách nhiệm doanh số, nhân sự, chiến dịch bán hàng, nguồn hàng, nguồn khách và hiệu quả vận hành đội ngũ.",
+      "insight": "Ở cấp trưởng phòng, năng lực bán hàng cá nhân chỉ là nền tảng. Điều quan trọng hơn là xây hệ thống bán hàng, quản trị nhân sự, ngân sách marketing, dữ liệu khách hàng và chiến lược sản phẩm.",
+      "tasks": [
+        "Xây dựng kế hoạch doanh số cho phòng kinh doanh",
+        "Quản lý đội nhóm, chỉ tiêu, tuyển dụng và đào tạo",
+        "Phối hợp marketing để tạo nguồn khách",
+        "Làm việc với chủ đầu tư, đối tác, ngân hàng và bộ phận pháp lý"
+      ],
+      "skills": [
+        "Quản trị bán hàng",
+        "Lập kế hoạch doanh số",
+        "Quản lý ngân sách quảng cáo",
+        "Lãnh đạo phòng ban"
+      ],
+      "next": [
+        "Nắm vững vận hành sàn giao dịch hoặc phòng kinh doanh quy mô lớn",
+        "Biết xây dựng hệ thống quản lý khách hàng và quy trình bán hàng",
+        "Có năng lực kiểm soát rủi ro pháp lý, truyền thông và uy tín",
+        "Phát triển tư duy điều hành kinh doanh cấp cao"
+      ],
+      "fdi": {
+        "salary": "70–150 triệu/tháng hoặc hơn tùy doanh số",
+        "english": "Cần tiếng Anh làm việc nếu quản lý phân khúc quốc tế, khách thuê nước ngoài hoặc dự án có chủ đầu tư nước ngoài.",
+        "skills": "Chiến lược bán hàng, quản trị đội ngũ, phân tích dữ liệu khách hàng, quản lý ngân sách và đối tác.",
+        "discipline": "Áp lực cao về doanh số, tuân thủ quy trình, minh bạch thông tin và kiểm soát rủi ro thương hiệu."
+      }
+    },
+    {
+      "key": "real-estate-agency-director",
+      "title": "Giám đốc sàn giao dịch",
+      "income": "80–300+ triệu/tháng tùy quy mô sàn, thị trường và doanh số",
+      "desc": "Cấp quản lý cao trong lộ trình môi giới, chịu trách nhiệm vận hành sàn, chiến lược kinh doanh, nguồn hàng, nhân sự, thương hiệu, pháp lý và lợi nhuận.",
+      "insight": "Ở cấp giám đốc sàn, môi giới không còn là người bán một sản phẩm mà là người xây hệ thống phân phối bất động sản. Năng lực quan trọng gồm chiến lược, quản trị, pháp lý, tài chính, marketing và quan hệ đối tác.",
+      "tasks": [
+        "Điều hành hoạt động sàn giao dịch bất động sản",
+        "Xây dựng chiến lược sản phẩm, doanh số và thị trường",
+        "Quản lý đội ngũ kinh doanh, marketing, pháp lý và vận hành",
+        "Làm việc với chủ đầu tư, đối tác, ngân hàng và các kênh phân phối"
+      ],
+      "skills": [
+        "Điều hành kinh doanh",
+        "Chiến lược phân phối bất động sản",
+        "Quản lý tài chính và lợi nhuận",
+        "Xây dựng thương hiệu và quan hệ đối tác"
+      ],
+      "next": [
+        "Mở sàn giao dịch riêng",
+        "Phát triển công ty tư vấn bất động sản",
+        "Tham gia đầu tư và phát triển dự án",
+        "Mở rộng sang quản lý tài sản hoặc phân phối dự án quy mô lớn"
+      ],
+      "fdi": {
+        "salary": "150–500+ triệu/tháng tùy mô hình và hiệu quả kinh doanh",
+        "english": "Tiếng Anh chuyên nghiệp là lợi thế khi làm với quỹ đầu tư, chủ đầu tư nước ngoài, khách hàng quốc tế hoặc phân khúc tài sản cao cấp.",
+        "skills": "Chiến lược kinh doanh, quản trị sàn, kiểm soát rủi ro pháp lý, tài chính, thương hiệu và dữ liệu khách hàng.",
+        "discipline": "Áp lực rất cao về doanh số, lợi nhuận, uy tín, tuân thủ pháp lý và trách nhiệm với đội ngũ."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-tu-van-bat-dong-san",
+      "title": "Chuyên viên tư vấn bất động sản",
+      "short": "Tư vấn khách hàng mua, bán, thuê hoặc đầu tư bất động sản phù hợp nhu cầu và tài chính.",
+      "subtitle": "Vị trí phổ biến nhất cho người mới bắt đầu trong nghề môi giới.",
+      "role": "Kết nối khách hàng với sản phẩm bất động sản phù hợp, hỗ trợ thông tin, xem sản phẩm, đàm phán và giao dịch.",
+      "responsibilities": [
+        "Hiểu nhu cầu thật, ngân sách và mục tiêu của khách hàng.",
+        "Tư vấn sản phẩm rõ ràng, trung thực và phù hợp.",
+        "Theo dõi khách hàng từ giai đoạn quan tâm đến khi giao dịch hoàn tất."
+      ],
+      "tasks": [
+        "Gọi điện, nhắn tin và chăm sóc khách hàng tiềm năng.",
+        "Cập nhật sản phẩm, giá, chính sách bán hàng và thông tin pháp lý cơ bản.",
+        "Dẫn khách đi xem nhà, căn hộ, đất hoặc dự án.",
+        "Hỗ trợ đặt cọc, ký hợp đồng và theo dõi thanh toán."
+      ],
+      "skills": [
+        "Giao tiếp",
+        "Tư vấn bán hàng",
+        "Chăm sóc khách hàng",
+        "Hiểu thị trường"
+      ],
+      "degree": [
+        "Không bắt buộc đúng ngành, nhưng các ngành kinh doanh, marketing, tài chính, luật, xây dựng hoặc bất động sản là lợi thế.",
+        "Nên có chứng chỉ hành nghề môi giới bất động sản theo quy định khi hoạt động chuyên nghiệp."
+      ],
+      "day": [
+        "Sáng cập nhật sản phẩm, giá, chính sách và danh sách khách cần chăm sóc.",
+        "Trong ngày gọi điện, nhắn tin, đăng tin, tư vấn và hẹn khách đi xem sản phẩm.",
+        "Chiều hoặc tối theo lịch khách để dẫn xem, đàm phán hoặc chốt bước tiếp theo."
+      ],
+      "next": "Muốn lên chuyên viên cấp cao cần có tệp khách hàng riêng, hiểu khu vực thị trường, biết tư vấn tài chính và xử lý giao dịch độc lập."
+    },
+    {
+      "key": "moi-gioi-can-ho",
+      "title": "Môi giới căn hộ",
+      "short": "Tư vấn mua bán, cho thuê hoặc đầu tư căn hộ chung cư, căn hộ cao cấp và căn hộ dự án.",
+      "subtitle": "Phù hợp người thích sản phẩm rõ ràng, dễ so sánh và có nhu cầu giao dịch thường xuyên.",
+      "role": "Tư vấn căn hộ theo vị trí, giá, pháp lý, tiện ích, dòng tiền cho thuê, nhu cầu ở thật hoặc đầu tư.",
+      "responsibilities": [
+        "Nắm rõ rổ hàng, giá thị trường, phí quản lý, pháp lý và tình trạng căn hộ.",
+        "So sánh sản phẩm để giúp khách chọn phương án phù hợp.",
+        "Hỗ trợ khách xem nhà, đặt cọc, ký hợp đồng và bàn giao."
+      ],
+      "tasks": [
+        "Cập nhật giỏ hàng căn hộ bán hoặc cho thuê.",
+        "Tư vấn giá, tầng, hướng, diện tích, pháp lý và tiện ích.",
+        "Dẫn khách xem căn hộ thực tế hoặc nhà mẫu.",
+        "Hỗ trợ đàm phán giá, phí, lịch thanh toán và điều kiện bàn giao."
+      ],
+      "skills": [
+        "Hiểu thị trường căn hộ",
+        "So sánh sản phẩm",
+        "Tư vấn tài chính cá nhân",
+        "Đàm phán"
+      ],
+      "degree": [
+        "Không bắt buộc đúng ngành, nhưng kinh doanh, tài chính, marketing, quản trị hoặc bất động sản là lợi thế.",
+        "Cần học pháp lý căn hộ, hợp đồng mua bán, sổ hồng, phí vận hành và quy trình chuyển nhượng."
+      ],
+      "day": [
+        "Sáng cập nhật giỏ hàng, giá bán, giá thuê và sản phẩm mới.",
+        "Trong ngày tư vấn khách, gửi thông tin căn phù hợp và đặt lịch xem.",
+        "Ngoài giờ hành chính thường dẫn khách xem căn hộ hoặc xử lý đàm phán."
+      ],
+      "next": "Có thể phát triển thành chuyên viên cấp cao, trưởng nhóm hoặc chuyển sang quản lý cho thuê, quản lý tài sản."
+    },
+    {
+      "key": "moi-gioi-dat-nen",
+      "title": "Môi giới đất nền",
+      "short": "Tư vấn mua bán đất nền, đất thổ cư, đất dự án hoặc đất đầu tư theo khu vực.",
+      "subtitle": "Thu nhập có thể cao nhưng rủi ro pháp lý, quy hoạch và thị trường lớn hơn.",
+      "role": "Tìm kiếm, kiểm tra và tư vấn giao dịch đất nền dựa trên vị trí, pháp lý, quy hoạch, giá và tiềm năng tăng trưởng.",
+      "responsibilities": [
+        "Kiểm tra thông tin pháp lý, quy hoạch và hiện trạng đất ở mức cơ bản.",
+        "Tư vấn trung thực về rủi ro, thanh khoản và tiềm năng đầu tư.",
+        "Hỗ trợ khách xem đất, đặt cọc, công chứng và sang tên."
+      ],
+      "tasks": [
+        "Khảo sát khu vực, giá giao dịch và nguồn hàng.",
+        "Kiểm tra sổ, vị trí, đường, hạ tầng và quy hoạch cơ bản.",
+        "Dẫn khách đi xem đất thực tế.",
+        "Hỗ trợ đàm phán, đặt cọc, công chứng và thủ tục sang tên."
+      ],
+      "skills": [
+        "Hiểu pháp lý đất đai cơ bản",
+        "Đọc quy hoạch cơ bản",
+        "Khảo sát thị trường",
+        "Đàm phán"
+      ],
+      "degree": [
+        "Không bắt buộc đúng ngành, nhưng luật, đất đai, kinh doanh, tài chính hoặc xây dựng là lợi thế.",
+        "Cần học kỹ về sổ đỏ, quy hoạch, chuyển mục đích sử dụng đất, đặt cọc và công chứng."
+      ],
+      "day": [
+        "Sáng cập nhật nguồn hàng, giá khu vực và thông tin quy hoạch.",
+        "Trong ngày gọi khách, khảo sát đất, chụp hình, quay video và kiểm tra thông tin.",
+        "Cuối ngày chăm sóc khách, xử lý đàm phán và chuẩn bị hồ sơ giao dịch."
+      ],
+      "next": "Có thể phát triển lên chuyên viên đầu tư khu vực, trưởng nhóm kinh doanh hoặc chuyển sang đầu tư bất động sản."
+    },
+    {
+      "key": "moi-gioi-du-an",
+      "title": "Môi giới dự án",
+      "short": "Phân phối sản phẩm từ chủ đầu tư như căn hộ, nhà phố, đất nền, biệt thự hoặc bất động sản nghỉ dưỡng.",
+      "subtitle": "Phù hợp người thích bán hàng theo chiến dịch, sự kiện mở bán và chính sách sản phẩm rõ ràng.",
+      "role": "Tư vấn sản phẩm dự án, chính sách bán hàng, tiến độ thanh toán, ưu đãi, pháp lý và tiềm năng đầu tư cho khách hàng.",
+      "responsibilities": [
+        "Nắm rõ thông tin dự án, chủ đầu tư, pháp lý, tiến độ và chính sách bán hàng.",
+        "Tạo nguồn khách cho các đợt mở bán hoặc sự kiện.",
+        "Hỗ trợ khách đặt chỗ, đặt cọc, ký văn bản thỏa thuận hoặc hợp đồng."
+      ],
+      "tasks": [
+        "Học sản phẩm, bảng hàng, chính sách và tài liệu bán hàng.",
+        "Tìm kiếm khách qua quảng cáo, dữ liệu cũ, quan hệ và sự kiện.",
+        "Tư vấn nhà mẫu, sa bàn, tiện ích và phương án thanh toán.",
+        "Theo dõi đặt chỗ, đặt cọc, ký hợp đồng và tiến độ thanh toán."
+      ],
+      "skills": [
+        "Thuyết trình sản phẩm",
+        "Tạo nguồn khách",
+        "Quản lý chiến dịch bán hàng",
+        "Chốt giao dịch"
+      ],
+      "degree": [
+        "Không bắt buộc đúng ngành, nhưng kinh doanh, marketing, truyền thông, tài chính hoặc bất động sản là lợi thế.",
+        "Cần nắm chắc pháp lý dự án, chính sách bán hàng, tiến độ thanh toán và quy trình ký hợp đồng."
+      ],
+      "day": [
+        "Sáng cập nhật bảng hàng, chính sách và danh sách khách tiềm năng.",
+        "Trong ngày gọi khách, tư vấn dự án, gửi tài liệu và mời tham dự sự kiện hoặc xem nhà mẫu.",
+        "Giai đoạn mở bán thường làm cuối tuần, buổi tối và theo lịch sự kiện."
+      ],
+      "next": "Có thể phát triển lên chuyên viên kinh doanh cấp cao, trưởng nhóm, trưởng phòng hoặc giám đốc sàn."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tư vấn bán hàng",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp và đàm phán",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu thị trường bất động sản",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Pháp lý giao dịch cơ bản",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Tạo nguồn khách hàng",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ làm việc",
+      "items": [
+        {
+          "text": "Excel hoặc Google Sheets",
+          "url": ""
+        },
+        {
+          "text": "Công cụ quản lý khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Zalo",
+          "url": ""
+        },
+        {
+          "text": "Facebook",
+          "url": ""
+        },
+        {
+          "text": "TikTok",
+          "url": ""
+        },
+        {
+          "text": "Các nền tảng đăng tin bất động sản",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ hành nghề môi giới bất động sản",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý sàn giao dịch bất động sản",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo pháp lý giao dịch bất động sản",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo tư vấn tài chính cá nhân",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Marketing số",
+          "url": ""
+        },
+        {
+          "text": "Quay video và xây dựng thương hiệu cá nhân",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức tài chính và vay mua nhà",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo nội dung đăng tin",
+      "Cao",
+      "AI có thể hỗ trợ viết mô tả sản phẩm, tiêu đề quảng cáo, kịch bản video và nội dung chăm sóc khách hàng."
+    ],
+    [
+      "Phân loại khách hàng tiềm năng",
+      "Trung bình – cao",
+      "Công cụ quản lý khách hàng và AI có thể hỗ trợ chấm điểm khách, nhắc lịch chăm sóc và phân loại nhu cầu."
+    ],
+    [
+      "Phân tích giá và thị trường cơ bản",
+      "Trung bình",
+      "AI có thể hỗ trợ tổng hợp dữ liệu, so sánh giá và xu hướng, nhưng cần người kiểm tra nguồn tin và bối cảnh địa phương."
+    ],
+    [
+      "Tư vấn niềm tin và chốt giao dịch",
+      "Thấp",
+      "Giao dịch bất động sản có giá trị lớn, cần sự tin tưởng, đàm phán, xử lý cảm xúc và trách nhiệm cá nhân của môi giới."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng AI để viết nội dung, chăm sóc khách hàng, tóm tắt thông tin sản phẩm và quản lý lịch theo dõi khách.",
+      "Xây dựng thương hiệu cá nhân đáng tin cậy thay vì chỉ đăng tin hàng loạt.",
+      "Hiểu pháp lý, tài chính, quy hoạch, vay ngân hàng và rủi ro giao dịch để tư vấn có chiều sâu.",
+      "Biết dùng dữ liệu thị trường để so sánh giá, phân tích thanh khoản và thuyết phục khách hàng.",
+      "Phát triển kỹ năng quay video, tư vấn trực tuyến và chăm sóc khách hàng dài hạn."
+    ]
+  },
+  "forecast": [
+    [
+      "Môi giới đăng tin đơn thuần sẽ giảm lợi thế",
+      "Khách hàng ngày càng có nhiều nguồn thông tin, AI và nền tảng số có thể tự động hóa một phần đăng tin, lọc sản phẩm và trả lời câu hỏi cơ bản."
+    ],
+    [
+      "Niềm tin và chuyên môn sẽ quyết định thu nhập",
+      "Người hiểu pháp lý, thị trường, tài chính và biết tư vấn trung thực sẽ có lợi thế hơn người chỉ tập trung chốt nhanh."
+    ],
+    [
+      "Thị trường phân hóa mạnh theo chu kỳ",
+      "Thu nhập nghề môi giới có thể rất cao trong giai đoạn thị trường tốt nhưng giảm mạnh khi thanh khoản thấp, vì vậy cần kỷ luật tài chính cá nhân và nguồn khách dài hạn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Bán hàng doanh nghiệp (B2B Sales)",
+      "url": "/nghe-nghiep/ban-hang-doanh-nghiep-b2b",
+      "desc": "Phù hợp người mạnh về bán hàng giá trị cao, quan hệ doanh nghiệp, đàm phán và chu kỳ bán hàng dài."
+    },
+    {
+      "title": "Bán hàng tiêu dùng (B2C Sales)",
+      "url": "/nghe-nghiep/ban-hang-tieu-dung-b2c",
+      "desc": "Gần với môi giới ở kỹ năng tư vấn, chăm sóc khách hàng cá nhân và chốt giao dịch."
+    },
+    {
+      "title": "Business Development (phát triển kinh doanh)",
+      "url": "/nghe-nghiep/business-development",
+      "desc": "Phù hợp người muốn mở rộng sang phát triển đối tác, thị trường, kênh phân phối và cơ hội kinh doanh mới."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhu cầu lớn ở căn hộ, nhà phố, đất nền vùng ven, cho thuê, đầu tư và dự án đô thị."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Thị trường lớn với căn hộ, nhà phố, đất thổ cư, dự án vùng ven và nhu cầu đầu tư dài hạn."
+    ],
+    [
+      "Bình Dương mới",
+      "Cao",
+      "Nhiều khu công nghiệp, chuyên gia, nhà ở, căn hộ cho thuê và nhu cầu đầu tư theo hạ tầng."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Có tiềm năng từ hạ tầng, sân bay, khu công nghiệp, đất nền và bất động sản đô thị."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có nhu cầu ở căn hộ, nhà phố, bất động sản du lịch, cho thuê và đầu tư nghỉ dưỡng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực lớn nhất đến từ doanh số, hoa hồng, cạnh tranh và sự biến động của thị trường.",
+        "Thời gian làm việc phụ thuộc vào khách hàng, thường phải đi gặp khách buổi tối, cuối tuần hoặc ngày nghỉ.",
+        "Một giao dịch có thể mất nhiều tuần hoặc nhiều tháng chăm sóc nhưng vẫn có khả năng không chốt."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nghề có tính linh hoạt cao nhưng khó tách bạch giờ làm và giờ nghỉ.",
+        "Giai đoạn mở bán, chốt giao dịch hoặc thị trường nóng có thể rất bận.",
+        "Người lên quản lý có thể chủ động hơn về lịch làm việc nhưng chịu áp lực đội nhóm và doanh số lớn hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Áp lực thu nhập không ổn định dễ gây căng thẳng tinh thần.",
+        "Di chuyển nhiều, gặp khách liên tục và làm việc ngoài giờ có thể gây mệt mỏi.",
+        "Cần quản lý tài chính cá nhân, lịch làm việc và sức khỏe để không bị kiệt sức trong chu kỳ thị trường khó."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Thu nhập cao không đến đều hằng tháng, cần có khoản dự phòng tài chính.",
+        "Môi giới mất uy tín rất nhanh nếu tư vấn sai, nói quá hoặc che giấu rủi ro.",
+        "Người đi xa trong nghề thường có tệp khách hàng tin tưởng, hiểu pháp lý và biết tư vấn như một chuyên gia tài sản."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ đăng tin hàng loạt mà không xây dựng năng lực tư vấn thật.",
+    "Không kiểm tra kỹ pháp lý, quy hoạch, tình trạng sản phẩm và điều kiện giao dịch.",
+    "Hứa quá mức với khách hàng để chốt nhanh.",
+    "Không chăm sóc khách hàng dài hạn sau khi giao dịch hoặc sau khi khách chưa mua.",
+    "Không quản lý tài chính cá nhân trong giai đoạn thị trường chậm."
+  ],
+  "faq": [
+    [
+      "Nghề môi giới bất động sản có dễ kiếm tiền không?",
+      "Không dễ. Nghề có thể tạo thu nhập cao nhưng phụ thuộc mạnh vào thị trường, nguồn khách, sản phẩm, kỹ năng tư vấn và khả năng chốt giao dịch. Người mới thường cần thời gian xây tệp khách hàng và chịu được giai đoạn thu nhập thấp."
+    ],
+    [
+      "Người mới có nên làm môi giới bất động sản không?",
+      "Có thể, nếu chịu được áp lực, thích kinh doanh, giao tiếp tốt và có kỷ luật tìm khách mỗi ngày. Người mới nên chọn đội nhóm có đào tạo sản phẩm, pháp lý và quy trình giao dịch rõ ràng."
+    ],
+    [
+      "Môi giới bất động sản cần bằng cấp gì?",
+      "Không nhất thiết phải học đúng ngành, nhưng nên có kiến thức về kinh doanh, tài chính, pháp lý và thị trường. Khi hành nghề chuyên nghiệp, chứng chỉ hành nghề môi giới bất động sản là yếu tố quan trọng."
+    ],
+    [
+      "Môi giới căn hộ và môi giới đất nền khác nhau thế nào?",
+      "Môi giới căn hộ thường có sản phẩm dễ so sánh, thông tin rõ hơn và nhu cầu ở thật hoặc cho thuê ổn định. Môi giới đất nền có thể tạo lợi nhuận cao hơn nhưng rủi ro pháp lý, quy hoạch và thanh khoản thường lớn hơn."
+    ],
+    [
+      "AI có thay thế môi giới bất động sản không?",
+      "AI có thể thay thế một phần đăng tin, trả lời câu hỏi cơ bản và phân loại khách hàng. Tuy nhiên, tư vấn giao dịch giá trị lớn, xây dựng niềm tin, đàm phán và xử lý rủi ro vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp người muốn học nền tảng kinh doanh, tài chính, marketing và bất động sản.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về kinh tế, quản trị kinh doanh, marketing và bất động sản.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Tài chính – Marketing",
+      "strength": "Phù hợp người muốn phát triển kỹ năng bán hàng, marketing, tài chính và tư vấn khách hàng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Xây dựng Hà Nội",
+      "strength": "Có lợi thế với người muốn hiểu bất động sản từ góc độ xây dựng, dự án, quy hoạch và kỹ thuật công trình.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Môi giới bất động sản là nghề có khả năng tạo thu nhập cao, lộ trình thăng tiến rõ và cơ hội mở rộng sang quản lý kinh doanh, phát triển dự án hoặc đầu tư. Tuy nhiên, đây là nghề biến động mạnh, cạnh tranh cao và đòi hỏi kỷ luật cá nhân lớn. Người muốn đi xa cần xây dựng uy tín, hiểu pháp lý, thị trường, tài chính, quy trình giao dịch và biết tư vấn khách hàng như một chuyên gia tài sản thay vì chỉ là người bán hàng."
+}

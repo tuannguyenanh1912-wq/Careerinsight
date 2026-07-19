@@ -1,0 +1,694 @@
+{
+  "context": {
+    "field": "Nghề kỹ thuật – Lao động tay nghề",
+    "fieldUrl": "/linh-vuc/nghe-ky-thuat-lao-dong-tay-nghe",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Hàn",
+  "lead": "Nghề hàn phù hợp với người khéo tay, chịu được môi trường xưởng hoặc công trường, thích tạo ra sản phẩm hữu hình và muốn có tay nghề có thể kiếm việc ổn định trong cơ khí, đóng tàu, xây dựng, kết cấu thép, sản xuất công nghiệp và bảo trì. Đây là nghề không đòi hỏi bằng đại học để bắt đầu, nhưng để đi xa người thợ hàn cần vượt khỏi hàn cơ bản, thành thạo nhiều phương pháp hàn, đọc bản vẽ, hiểu vật liệu, an toàn lao động, kiểm tra mối hàn và có chứng chỉ tay nghề phù hợp với ngành.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Khéo tay",
+        "ci-good"
+      ],
+      [
+        "Chịu được môi trường xưởng",
+        "ci-good"
+      ],
+      [
+        "Thích kỹ thuật thực hành",
+        "ci-good"
+      ],
+      [
+        "Cần bảo hộ nghiêm túc",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người sợ nóng, bụi, tia hàn",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy kỹ thuật",
+        "Cao"
+      ],
+      [
+        "Sức bền thể chất",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình"
+      ]
+    ],
+    "success_traits": [
+      "Cẩn thận, kiên nhẫn và giữ tay nghề ổn định qua từng mối hàn.",
+      "Tuân thủ an toàn lao động, bảo hộ mắt, da, hô hấp và phòng cháy nổ.",
+      "Biết đọc bản vẽ cơ khí, ký hiệu mối hàn và yêu cầu kỹ thuật.",
+      "Chủ động học thêm hàn TIG, MIG/MAG, hàn ống, hàn áp lực, kiểm tra khuyết tật và tiêu chuẩn chất lượng."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Hàn"
+    ],
+    [
+      "Tên quốc tế",
+      "Welder"
+    ],
+    [
+      "Lĩnh vực",
+      "Nghề kỹ thuật – lao động tay nghề"
+    ],
+    [
+      "Nhóm tính chất",
+      "Tay nghề, cơ khí, sản xuất, công nghiệp"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–45"
+    ],
+    [
+      "Môi trường",
+      "Xưởng cơ khí, nhà máy, công trường, nhà máy đóng tàu, dự án công nghiệp"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật tiêu chuẩn/kỹ thuật",
+      "Trung bình – cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Tổ trưởng sản xuất, kỹ sư cơ khí, QAQC, an toàn lao động, nhà máy cơ khí, nhà thầu kết cấu thép, đơn vị đóng tàu, trung tâm đào tạo nghề"
+    ]
+  ],
+  "path": [
+    {
+      "key": "welder",
+      "title": "Thợ hàn",
+      "income": "9–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề hàn, thực hiện các mối hàn cơ bản theo hướng dẫn tại xưởng cơ khí, công trình, nhà máy hoặc xưởng gia công.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên học đúng tư thế, an toàn, đọc bản vẽ cơ bản và tạo mối hàn đều, ngấu, ít lỗi thay vì chỉ chạy theo số lượng.",
+      "tasks": [
+        "Chuẩn bị vật liệu, gá lắp và làm sạch bề mặt trước khi hàn",
+        "Thực hiện hàn que, hàn CO2 hoặc các phương pháp hàn cơ bản",
+        "Mài, làm sạch và kiểm tra ngoại quan mối hàn",
+        "Tuân thủ quy định bảo hộ, an toàn điện, an toàn cháy nổ"
+      ],
+      "skills": [
+        "Hàn que cơ bản",
+        "Hàn CO2/MIG-MAG cơ bản",
+        "Đọc bản vẽ đơn giản",
+        "An toàn lao động"
+      ],
+      "next": [
+        "Làm chủ ít nhất 1–2 phương pháp hàn phổ biến",
+        "Đọc được bản vẽ chi tiết và ký hiệu mối hàn cơ bản",
+        "Giảm lỗi rỗ khí, cháy cạnh, không ngấu, cong vênh",
+        "Học quy trình kiểm tra chất lượng mối hàn và bảo quản thiết bị"
+      ],
+      "fdi": {
+        "salary": "12–20 triệu/tháng",
+        "english": "Không bắt buộc ở mọi vị trí, nhưng biết thuật ngữ vật liệu, bản vẽ, an toàn và quy trình bằng tiếng Anh là lợi thế.",
+        "skills": "Tay nghề ổn định, tuân thủ quy trình, đọc bản vẽ, biết dùng máy hàn công nghiệp và dụng cụ đo cơ bản.",
+        "discipline": "Yêu cầu cao về đúng giờ, an toàn, vệ sinh công nghiệp, chất lượng mối hàn và làm việc theo quy trình."
+      }
+    },
+    {
+      "key": "senior-welder",
+      "title": "Thợ hàn cấp cao",
+      "income": "15–25 triệu/tháng",
+      "desc": "Thợ hàn có tay nghề vững, xử lý được mối hàn khó hơn, vật liệu dày hơn, tư thế khó hơn hoặc yêu cầu kỹ thuật cao hơn.",
+      "insight": "Đây là bước nâng cấp quan trọng. Thu nhập nghề hàn tăng mạnh khi người thợ làm được việc khó như hàn TIG, hàn ống, hàn áp lực, hàn inox, nhôm hoặc kết cấu quan trọng.",
+      "tasks": [
+        "Thực hiện các mối hàn yêu cầu cao về độ bền và thẩm mỹ",
+        "Hàn ở nhiều tư thế, vị trí hoặc vật liệu khác nhau",
+        "Hỗ trợ kiểm tra, sửa lỗi và hướng dẫn thợ mới",
+        "Phối hợp với kỹ thuật, QAQC và tổ trưởng sản xuất"
+      ],
+      "skills": [
+        "Hàn TIG/MIG-MAG nâng cao",
+        "Hàn nhiều tư thế",
+        "Đọc bản vẽ kỹ thuật",
+        "Kiểm soát biến dạng và khuyết tật mối hàn"
+      ],
+      "next": [
+        "Thi chứng chỉ tay nghề hoặc chứng nhận hàn phù hợp ngành",
+        "Học cách hướng dẫn thợ mới và phân chia công việc nhỏ",
+        "Hiểu tiêu chuẩn nghiệm thu mối hàn",
+        "Rèn kỹ năng báo cáo lỗi, nguyên nhân và phương án khắc phục"
+      ],
+      "fdi": {
+        "salary": "20–35 triệu/tháng",
+        "english": "Đọc hiểu quy trình hàn, bản vẽ, ký hiệu kỹ thuật và tài liệu an toàn bằng tiếng Anh là lợi thế rõ.",
+        "skills": "Hàn TIG, MIG/MAG, đọc bản vẽ, kiểm tra ngoại quan, tuân thủ tiêu chuẩn chất lượng và 5S.",
+        "discipline": "Yêu cầu tính ổn định cao, ít lỗi, làm việc theo tiêu chuẩn và chịu kiểm tra chất lượng nghiêm ngặt."
+      }
+    },
+    {
+      "key": "welding-team-leader",
+      "title": "Tổ trưởng hàn",
+      "income": "22–35 triệu/tháng",
+      "desc": "Quản lý một nhóm thợ hàn, phân công công việc, theo dõi tiến độ, kiểm tra chất lượng ban đầu và phối hợp với bộ phận sản xuất hoặc công trường.",
+      "insight": "Tổ trưởng hàn bắt đầu chuyển từ tay nghề cá nhân sang quản lý nhóm. Người làm tốt phải biết vừa giữ chất lượng mối hàn, vừa kiểm soát năng suất, an toàn và kỷ luật tổ.",
+      "tasks": [
+        "Phân công thợ hàn theo năng lực và hạng mục",
+        "Theo dõi tiến độ, chất lượng và năng suất của tổ",
+        "Kiểm tra lỗi mối hàn cơ bản trước khi chuyển QAQC",
+        "Đào tạo thợ mới và nhắc nhở an toàn lao động"
+      ],
+      "skills": [
+        "Quản lý tổ nhóm",
+        "Kiểm tra chất lượng mối hàn",
+        "Lập kế hoạch sản xuất ngắn hạn",
+        "Giao tiếp và xử lý vấn đề"
+      ],
+      "next": [
+        "Biết đọc kế hoạch sản xuất và phân bổ nhân lực",
+        "Hiểu định mức vật tư, thời gian và năng suất",
+        "Rèn kỹ năng làm việc với QAQC, kỹ thuật, kho và quản đốc",
+        "Nâng năng lực quản lý an toàn, thiết bị và kỷ luật xưởng"
+      ],
+      "fdi": {
+        "salary": "30–50 triệu/tháng",
+        "english": "Giao tiếp cơ bản và đọc hiểu biểu mẫu sản xuất, tiêu chuẩn chất lượng bằng tiếng Anh là lợi thế.",
+        "skills": "Quản lý ca/tổ, kiểm soát chất lượng, 5S, Lean cơ bản, an toàn lao động và báo cáo sản xuất.",
+        "discipline": "Chịu trách nhiệm về năng suất, lỗi kỹ thuật, an toàn và thái độ làm việc của tổ."
+      }
+    },
+    {
+      "key": "welding-workshop-manager",
+      "title": "Quản đốc xưởng hàn",
+      "income": "35–60 triệu/tháng",
+      "desc": "Quản lý hoạt động của xưởng hàn hoặc khu vực hàn trong nhà máy, chịu trách nhiệm về nhân sự, tiến độ, chất lượng, thiết bị, vật tư và an toàn.",
+      "insight": "Ở cấp quản đốc, tay nghề hàn vẫn quan trọng nhưng không đủ. Người quản lý cần hiểu sản xuất, kế hoạch, chi phí, bảo trì thiết bị, chất lượng và năng suất tổng thể.",
+      "tasks": [
+        "Quản lý nhiều tổ hàn hoặc nhiều ca sản xuất",
+        "Theo dõi kế hoạch sản xuất, tiến độ và năng suất",
+        "Phối hợp với kỹ thuật, QAQC, kho, bảo trì và an toàn",
+        "Kiểm soát vật tư hàn, thiết bị, lỗi sản phẩm và chi phí sản xuất"
+      ],
+      "skills": [
+        "Quản lý sản xuất",
+        "Quản lý chất lượng",
+        "Điều phối nhân sự",
+        "Kiểm soát chi phí và năng suất"
+      ],
+      "next": [
+        "Hiểu sâu quy trình sản xuất cơ khí và dòng chảy vật tư",
+        "Biết phân tích năng suất, tỷ lệ lỗi và chi phí sửa lỗi",
+        "Rèn kỹ năng lập kế hoạch sản xuất và cải tiến quy trình",
+        "Phát triển tư duy quản lý cấp phòng/xưởng"
+      ],
+      "fdi": {
+        "salary": "50–90 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc ở mức đọc báo cáo, họp sản xuất cơ bản và trao đổi với kỹ sư hoặc quản lý nước ngoài.",
+        "skills": "Quản lý sản xuất, Lean/5S, ISO, QAQC, an toàn, ERP/MES cơ bản và quản lý đội ngũ.",
+        "discipline": "Áp lực cao về sản lượng, chất lượng, giao hàng, an toàn và tuân thủ tiêu chuẩn nhà máy."
+      }
+    },
+    {
+      "key": "mechanical-production-director",
+      "title": "Giám đốc sản xuất cơ khí",
+      "income": "60–150+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong lộ trình nghề hàn – cơ khí, phụ trách chiến lược sản xuất, năng suất, chất lượng, chi phí, nhân sự, thiết bị và cải tiến vận hành.",
+      "insight": "Ở cấp giám đốc sản xuất, kỹ năng hàn là nền tảng nghề nghiệp, còn năng lực quyết định là quản trị sản xuất, tài chính vận hành, nhân sự, hệ thống chất lượng và cải tiến liên tục.",
+      "tasks": [
+        "Xây dựng kế hoạch sản xuất và mục tiêu năng suất",
+        "Quản lý chất lượng, chi phí, tiến độ giao hàng và an toàn",
+        "Điều hành các xưởng cơ khí, hàn, gia công, lắp ráp hoặc bảo trì",
+        "Tham gia quyết định đầu tư máy móc, tự động hóa và cải tiến nhà máy"
+      ],
+      "skills": [
+        "Lãnh đạo sản xuất",
+        "Quản trị vận hành",
+        "Quản lý chất lượng và chi phí",
+        "Cải tiến quy trình và tự động hóa"
+      ],
+      "next": [
+        "Mở rộng sang giám đốc vận hành nhà máy",
+        "Quản lý chuỗi cung ứng hoặc kỹ thuật sản xuất",
+        "Tư vấn sản xuất cơ khí, tự động hóa hoặc chất lượng",
+        "Phát triển năng lực quản trị doanh nghiệp sản xuất"
+      ],
+      "fdi": {
+        "salary": "100–250+ triệu/tháng tùy quy mô nhà máy",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, khách hàng, nhà cung cấp máy móc và chuyên gia nước ngoài.",
+        "skills": "Operations Management, Lean Manufacturing, Quality System, Cost Control, Automation Strategy.",
+        "discipline": "Áp lực rất cao về KPI sản xuất, giao hàng, chất lượng, an toàn, chi phí và phát triển đội ngũ kế thừa."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "tho-han",
+      "title": "Thợ hàn",
+      "short": "Thực hiện các mối hàn trên kim loại trong xưởng, nhà máy, công trường hoặc cơ sở gia công.",
+      "subtitle": "Vị trí nền tảng, có thể bắt đầu từ học nghề hoặc trung cấp nghề.",
+      "role": "Gia công, nối, sửa chữa hoặc lắp ráp các chi tiết kim loại bằng các phương pháp hàn phù hợp.",
+      "responsibilities": [
+        "Đảm bảo mối hàn đúng yêu cầu kỹ thuật, an toàn và thẩm mỹ.",
+        "Chuẩn bị vật liệu, thiết bị, que hàn, dây hàn, khí bảo vệ và dụng cụ bảo hộ.",
+        "Phát hiện lỗi cơ bản và báo cho tổ trưởng hoặc kỹ thuật phụ trách."
+      ],
+      "tasks": [
+        "Đọc yêu cầu công việc và chuẩn bị chi tiết cần hàn.",
+        "Gá lắp, căn chỉnh và cố định vật liệu trước khi hàn.",
+        "Thực hiện hàn que, hàn CO2, hàn TIG hoặc phương pháp được phân công.",
+        "Mài, làm sạch, kiểm tra ngoại quan và sửa lỗi nếu cần."
+      ],
+      "skills": [
+        "Hàn que",
+        "Hàn CO2/MIG-MAG",
+        "An toàn lao động",
+        "Đọc bản vẽ cơ bản"
+      ],
+      "degree": [
+        "Sơ cấp nghề, trung cấp nghề hoặc học nghề thực tế tại xưởng.",
+        "Không bắt buộc đại học, nhưng chứng chỉ nghề và tay nghề thực tế rất quan trọng."
+      ],
+      "day": [
+        "Sáng nhận lệnh sản xuất, kiểm tra vật tư, máy hàn và bảo hộ.",
+        "Trong ngày thực hiện hàn, gá lắp, mài sửa và phối hợp với tổ đội.",
+        "Cuối ca vệ sinh khu vực làm việc, bàn giao sản phẩm và báo cáo lỗi nếu có."
+      ],
+      "next": "Muốn lên thợ hàn cấp cao cần thành thạo nhiều tư thế hàn, đọc bản vẽ tốt hơn, giảm lỗi mối hàn và học thêm TIG, MIG/MAG hoặc hàn ống."
+    },
+    {
+      "key": "ky-thuat-vien-han-cong-nghiep",
+      "title": "Kỹ thuật viên hàn công nghiệp",
+      "short": "Vận hành quy trình hàn trong môi trường công nghiệp, hỗ trợ kỹ thuật, chất lượng và thiết bị hàn.",
+      "subtitle": "Phù hợp người có nền tảng nghề hàn tốt và muốn đi sâu vào kỹ thuật sản xuất.",
+      "role": "Thiết lập thông số hàn, hỗ trợ thợ hàn, kiểm soát quy trình và xử lý lỗi kỹ thuật trong sản xuất công nghiệp.",
+      "responsibilities": [
+        "Đảm bảo quy trình hàn ổn định và phù hợp yêu cầu kỹ thuật.",
+        "Hỗ trợ lựa chọn phương pháp hàn, vật tư hàn và thông số máy.",
+        "Phối hợp với QAQC để giảm lỗi, cải thiện chất lượng và năng suất."
+      ],
+      "tasks": [
+        "Cài đặt dòng hàn, điện áp, tốc độ cấp dây, lưu lượng khí và thông số liên quan.",
+        "Hướng dẫn thợ hàn thực hiện đúng quy trình.",
+        "Theo dõi lỗi mối hàn, phân tích nguyên nhân và đề xuất khắc phục.",
+        "Hỗ trợ bảo trì cơ bản máy hàn, đồ gá và thiết bị phụ trợ."
+      ],
+      "skills": [
+        "Thông số hàn",
+        "Quy trình hàn",
+        "Đọc bản vẽ kỹ thuật",
+        "Kiểm tra chất lượng mối hàn"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng nghề hàn, cơ khí, chế tạo máy hoặc kỹ thuật công nghiệp.",
+        "Ưu tiên có chứng chỉ hàn, kinh nghiệm xưởng và hiểu tiêu chuẩn chất lượng."
+      ],
+      "day": [
+        "Sáng kiểm tra kế hoạch sản xuất, máy hàn, vật tư và quy trình áp dụng.",
+        "Trong ngày hỗ trợ thợ hàn, xử lý lỗi thông số, kiểm tra sản phẩm và làm việc với QAQC.",
+        "Cuối ngày tổng hợp lỗi, nguyên nhân, đề xuất cải tiến và bàn giao ca."
+      ],
+      "next": "Có thể phát triển lên tổ trưởng hàn, giám sát hàn, kỹ thuật sản xuất hoặc QAQC hàn."
+    },
+    {
+      "key": "giam-sat-han",
+      "title": "Giám sát hàn",
+      "short": "Theo dõi chất lượng, tiến độ, an toàn và tuân thủ quy trình hàn trong xưởng hoặc công trình.",
+      "subtitle": "Vai trò cầu nối giữa thợ hàn, QAQC, kỹ thuật và quản lý sản xuất.",
+      "role": "Giám sát quá trình hàn, đảm bảo thợ hàn thực hiện đúng quy trình, tiêu chuẩn, tiến độ và yêu cầu an toàn.",
+      "responsibilities": [
+        "Đảm bảo mối hàn đạt yêu cầu trước khi chuyển bước kiểm tra hoặc lắp ráp.",
+        "Theo dõi năng suất, lỗi, tiến độ và kỷ luật của đội hàn.",
+        "Phối hợp với QAQC, HSE, kỹ thuật và quản đốc để xử lý vấn đề."
+      ],
+      "tasks": [
+        "Kiểm tra vật liệu, gá lắp và điều kiện trước khi hàn.",
+        "Giám sát thợ hàn trong quá trình làm việc.",
+        "Ghi nhận lỗi, tiến độ, khối lượng và tình trạng an toàn.",
+        "Hướng dẫn thợ sửa lỗi và cải thiện thao tác hàn."
+      ],
+      "skills": [
+        "Giám sát sản xuất",
+        "Kiểm tra mối hàn",
+        "An toàn lao động",
+        "Giao tiếp tổ đội"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng nghề hàn, cơ khí hoặc kinh nghiệm thực tế lâu năm trong nghề hàn.",
+        "Chứng chỉ giám sát, an toàn hoặc kiểm tra chất lượng là lợi thế."
+      ],
+      "day": [
+        "Sáng rà soát nhân lực, kế hoạch sản xuất, vật tư và các điểm rủi ro.",
+        "Trong ngày đi kiểm tra khu vực hàn, nhắc an toàn, xử lý lỗi và cập nhật tiến độ.",
+        "Cuối ngày báo cáo năng suất, lỗi kỹ thuật, tình trạng an toàn và việc cần xử lý."
+      ],
+      "next": "Có thể phát triển lên tổ trưởng hàn, quản đốc xưởng hàn hoặc chuyển sang QAQC hàn."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Kỹ thuật hàn thực hành",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "An toàn lao động",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Đọc bản vẽ cơ khí",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm tra chất lượng mối hàn",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý tổ đội sản xuất",
+      "level": "70%",
+      "percent": "70%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Thiết bị và dụng cụ",
+      "items": [
+        {
+          "text": "Máy hàn que",
+          "url": ""
+        },
+        {
+          "text": "Máy hàn MIG/MAG",
+          "url": ""
+        },
+        {
+          "text": "Máy hàn TIG",
+          "url": ""
+        },
+        {
+          "text": "Máy cắt plasma",
+          "url": ""
+        },
+        {
+          "text": "Máy mài",
+          "url": ""
+        },
+        {
+          "text": "Đồ gá và dụng cụ đo cơ khí",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ nghề hàn",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ hàn 3G/4G/6G",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn lao động",
+          "url": ""
+        },
+        {
+          "text": "Chứng nhận thợ hàn theo tiêu chuẩn doanh nghiệp hoặc dự án",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Đọc bản vẽ cơ khí",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kỹ thuật cơ khí",
+          "url": ""
+        },
+        {
+          "text": "Kiểm tra không phá hủy cơ bản",
+          "url": ""
+        },
+        {
+          "text": "5S và Lean trong sản xuất",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Hàn sản phẩm lặp lại trong nhà máy",
+      "Trung bình – cao",
+      "Robot hàn và tự động hóa có thể thay thế một phần các mối hàn lặp lại, tiêu chuẩn hóa và sản lượng lớn."
+    ],
+    [
+      "Hàn sửa chữa, hàn công trình, hàn vị trí khó",
+      "Thấp",
+      "Các công việc biến động theo hiện trường, vật liệu, tư thế và điều kiện làm việc vẫn cần thợ có tay nghề thực tế."
+    ],
+    [
+      "Kiểm tra ngoại quan và phát hiện lỗi",
+      "Trung bình",
+      "Camera, cảm biến và AI có thể hỗ trợ phát hiện lỗi bề mặt, nhưng nhiều quyết định chất lượng vẫn cần người hiểu tiêu chuẩn và bối cảnh."
+    ],
+    [
+      "Lập báo cáo sản xuất và chất lượng",
+      "Trung bình",
+      "AI có thể hỗ trợ tổng hợp lỗi, năng suất và báo cáo, nhưng dữ liệu đầu vào vẫn cần giám sát hoặc kỹ thuật viên xác nhận."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ học hàn cơ bản; cần nâng cấp lên hàn TIG, MIG/MAG, hàn ống, hàn áp lực hoặc vật liệu đặc biệt.",
+      "Học đọc bản vẽ cơ khí, ký hiệu mối hàn và tiêu chuẩn nghiệm thu.",
+      "Biết vận hành hoặc phối hợp với robot hàn, đồ gá, máy cắt và hệ thống sản xuất tự động.",
+      "Phát triển năng lực kiểm tra chất lượng, phân tích lỗi và cải tiến quy trình.",
+      "Rèn kỷ luật an toàn, làm việc theo tiêu chuẩn và kỹ năng hướng dẫn thợ mới."
+    ]
+  },
+  "forecast": [
+    [
+      "Tay nghề cao tiếp tục có nhu cầu",
+      "Cơ khí chế tạo, đóng tàu, kết cấu thép, năng lượng, xây dựng công nghiệp và bảo trì vẫn cần thợ hàn có tay nghề ổn định."
+    ],
+    [
+      "Robot hàn tăng trong sản xuất hàng loạt",
+      "Các nhà máy sản xuất linh kiện, khung thép, ô tô, xe máy hoặc sản phẩm lặp lại sẽ tăng dùng robot hàn và đồ gá tự động."
+    ],
+    [
+      "Chứng chỉ và chất lượng quyết định thu nhập",
+      "Người có chứng chỉ, hàn được vị trí khó, đọc bản vẽ tốt và ít lỗi sẽ có lợi thế hơn thợ chỉ làm việc phổ thông."
+    ],
+    [
+      "Cơ hội xuất khẩu lao động và làm dự án quốc tế",
+      "Thợ hàn giỏi có thể tìm cơ hội tại các thị trường cần lao động kỹ thuật như Nhật Bản, Hàn Quốc, Đài Loan hoặc các dự án FDI tại Việt Nam."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Gia công CNC",
+      "url": "/nghe-nghiep/gia-cong-cnc",
+      "desc": "Phù hợp người có nền tảng cơ khí, thích máy móc, bản vẽ và muốn chuyển sang gia công chính xác."
+    },
+    {
+      "title": "Kỹ sư cơ khí",
+      "url": "/nghe-nghiep/ky-su-co-khi",
+      "desc": "Phù hợp người muốn nâng cấp từ tay nghề thực hành lên thiết kế, kỹ thuật sản xuất, cải tiến và quản lý kỹ thuật."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhu cầu lớn từ cơ khí chế tạo, khu công nghiệp, nhà xưởng, xây dựng, bảo trì và sản xuất công nghiệp."
+    ],
+    [
+      "Hà Nội",
+      "Cao",
+      "Có nhu cầu ở xưởng cơ khí, sản xuất công nghiệp, xây dựng, bảo trì thiết bị và các nhà máy vùng ven."
+    ],
+    [
+      "Hải Phòng mới",
+      "Rất cao",
+      "Mạnh về cảng biển, logistics, đóng tàu, cơ khí, khu công nghiệp và chuỗi cung ứng sản xuất."
+    ],
+    [
+      "Quảng Ninh",
+      "Cao",
+      "Có nhu cầu trong cơ khí, đóng tàu, khai khoáng, năng lượng, cảng biển và công trình công nghiệp."
+    ],
+    [
+      "Đồng Nai mới",
+      "Rất cao",
+      "Tập trung nhiều khu công nghiệp, nhà máy cơ khí, sản xuất, logistics và dự án FDI."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Mạnh về sản xuất công nghiệp, điện tử, cơ khí phụ trợ và chuỗi cung ứng nhà máy."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Trung bình – cao",
+      "Có nhu cầu ở cơ khí, đóng tàu, xây dựng, hạ tầng, dịch vụ kỹ thuật và công nghiệp miền Trung."
+    ],
+    [
+      "Khánh Hòa mới",
+      "Trung bình – cao",
+      "Có nhu cầu trong đóng tàu, cơ khí biển, công trình, du lịch – hạ tầng và bảo trì kỹ thuật."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Nhu cầu từ cơ khí nông nghiệp, nhà máy chế biến, bảo trì, công trình và sản xuất vùng Đồng bằng sông Cửu Long."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ tiến độ sản xuất, yêu cầu chất lượng mối hàn, kiểm tra lỗi và thời hạn giao hàng.",
+        "Một số công việc hàn công trình, đóng tàu, kết cấu thép hoặc bảo trì có thể phải làm ca, làm ngoài trời hoặc làm trong không gian hẹp.",
+        "Sai sót mối hàn có thể gây tốn chi phí sửa lỗi, chậm tiến độ hoặc ảnh hưởng an toàn kết cấu."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Xưởng ổn định thường có ca làm rõ ràng hơn, nhưng nhà máy chạy đơn hàng lớn có thể tăng ca.",
+        "Công trình, đóng tàu hoặc dự án xa nhà có thể phải di chuyển và làm theo tiến độ dự án.",
+        "Khi lên tổ trưởng, quản đốc, thời gian linh hoạt hơn nhưng trách nhiệm và áp lực nhân sự tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Tia hàn, khói hàn, bụi kim loại, tiếng ồn và nhiệt độ cao là rủi ro cần kiểm soát nghiêm túc.",
+        "Làm việc sai tư thế dễ gây đau lưng, mỏi vai gáy, đau cổ tay hoặc mỏi mắt.",
+        "Cần dùng kính hàn, mặt nạ, găng tay, áo bảo hộ, giày bảo hộ, hút khói và tuân thủ quy định an toàn."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Thợ hàn thu nhập tốt thường không phải người hàn nhanh nhất mà là người hàn ít lỗi, ổn định và làm được việc khó.",
+        "Người không học bản vẽ, tiêu chuẩn và an toàn dễ bị kẹt ở mức thợ phổ thông.",
+        "Tay nghề hàn cần luyện liên tục; nghỉ lâu hoặc làm một dạng mối hàn quá lâu có thể làm giảm độ linh hoạt nghề nghiệp.",
+        "Muốn lên quản lý xưởng phải học thêm sản xuất, con người, năng suất và chi phí, không chỉ dựa vào tay nghề."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Không tuân thủ bảo hộ vì nghĩ công việc quen tay là đủ an toàn.",
+    "Chỉ học một kiểu hàn cơ bản, không nâng cấp lên TIG, MIG/MAG, hàn ống hoặc hàn vị trí khó.",
+    "Không biết đọc bản vẽ và ký hiệu mối hàn.",
+    "Không kiểm soát biến dạng, rỗ khí, cháy cạnh, không ngấu và các lỗi thường gặp.",
+    "Không ghi nhận nguyên nhân lỗi nên sửa đi sửa lại mà không cải thiện tay nghề.",
+    "Không học kỹ năng tổ chức công việc, khiến khó lên tổ trưởng hoặc quản đốc."
+  ],
+  "faq": [
+    [
+      "Nghề hàn có dễ xin việc không?",
+      "Có. Nghề hàn có nhu cầu ổn định trong cơ khí, xây dựng, đóng tàu, kết cấu thép, sản xuất công nghiệp và bảo trì. Tuy nhiên, vị trí tốt thường yêu cầu tay nghề thực tế, kỷ luật an toàn và khả năng đọc bản vẽ."
+    ],
+    [
+      "Học nghề hàn mất bao lâu?",
+      "Có thể học cơ bản trong vài tháng, nhưng để làm vững, ít lỗi và có thu nhập tốt thường cần 1–3 năm luyện tay nghề thực tế. Các kỹ thuật khó như hàn ống, hàn TIG đẹp, hàn áp lực hoặc hàn chứng chỉ cần thời gian dài hơn."
+    ],
+    [
+      "Nghề hàn có độc hại không?",
+      "Có rủi ro về tia hàn, khói hàn, bụi kim loại, tiếng ồn, nhiệt và tư thế làm việc. Mức độ ảnh hưởng phụ thuộc nhiều vào bảo hộ, hút khói, thông gió, quy trình an toàn và thói quen làm việc."
+    ],
+    [
+      "Thợ hàn có cần bằng đại học không?",
+      "Không bắt buộc. Nghề này coi trọng tay nghề, chứng chỉ nghề, kinh nghiệm thực tế và chất lượng mối hàn. Nếu muốn lên kỹ thuật, quản lý sản xuất hoặc kỹ sư cơ khí, học cao đẳng, đại học hoặc bổ sung kiến thức kỹ thuật sẽ có lợi thế."
+    ],
+    [
+      "AI và robot hàn có làm thợ hàn mất việc không?",
+      "Robot hàn sẽ thay thế một phần công việc lặp lại trong nhà máy, nhưng khó thay thế hoàn toàn các việc sửa chữa, hàn công trình, hàn vị trí khó, hàn đa dạng vật liệu và xử lý phát sinh thực tế. Thợ biết vận hành thiết bị, đọc bản vẽ và kiểm soát chất lượng sẽ có lợi thế hơn."
+    ],
+    [
+      "Thợ hàn muốn tăng lương nên học gì?",
+      "Nên học hàn TIG, MIG/MAG, hàn ống, hàn 6G, đọc bản vẽ, kiểm tra mối hàn, an toàn lao động, tiếng Anh kỹ thuật cơ bản và kỹ năng làm việc theo tiêu chuẩn nhà máy."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Cao đẳng nghề Công nghiệp Hà Nội",
+      "strength": "Phù hợp học nghề hàn, cơ khí, chế tạo và kỹ thuật công nghiệp tại khu vực phía Bắc.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Kỹ thuật Cao Thắng",
+      "strength": "Có nền tảng mạnh về cơ khí, kỹ thuật và đào tạo thực hành tại TP.HCM.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng LILAMA 2",
+      "strength": "Mạnh về đào tạo nghề kỹ thuật, cơ khí, hàn, lắp máy và công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng nghề Bách khoa Hà Nội",
+      "strength": "Phù hợp người muốn học nghề kỹ thuật, cơ khí và nâng cấp nền tảng thực hành.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Công nghệ Quốc tế LILAMA 1",
+      "strength": "Có thế mạnh về nghề hàn, cơ khí, lắp máy và đào tạo kỹ thuật cho công nghiệp.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Hàn là nghề tay nghề có tính thực dụng cao, dễ bắt đầu hơn nhiều nghề kỹ thuật khác và có nhu cầu ổn định trong sản xuất, cơ khí, đóng tàu, xây dựng và bảo trì. Nhưng để có thu nhập tốt và đi xa, người làm nghề không nên dừng ở hàn phổ thông. Cần nâng cấp lên tay nghề khó, chứng chỉ phù hợp, đọc bản vẽ, kiểm tra chất lượng, an toàn lao động và quản lý tổ đội. Trong tương lai, robot hàn sẽ tăng ở các dây chuyền lặp lại, nhưng thợ hàn giỏi thực chiến, biết tiêu chuẩn và có khả năng xử lý tình huống vẫn rất có giá trị."
+}

@@ -1,0 +1,683 @@
+{
+  "context": {
+    "field": "Logistics – Chuỗi cung ứng – Ngoại thương",
+    "fieldUrl": "/linh-vuc/logistics-chuoi-cung-ung-ngoai-thuong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Kế hoạch sản xuất",
+  "lead": "Nghề kế hoạch sản xuất phù hợp với người có tư duy hệ thống, thích sắp xếp nguồn lực, làm việc với số liệu, tiến độ, vật tư và năng lực sản xuất. Đây là vị trí kết nối giữa bán hàng, mua hàng, kho, sản xuất, kỹ thuật và tài chính để đảm bảo nhà máy sản xuất đúng đơn hàng, đúng thời điểm, đúng năng lực và tối ưu chi phí. Để đi xa, người làm kế hoạch sản xuất cần vượt khỏi việc lập lịch đơn thuần, phát triển năng lực dự báo nhu cầu, cân đối vật tư, quản lý năng lực nhà máy, dữ liệu vận hành, hệ thống ERP/MRP và tư duy chuỗi cung ứng.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích lập kế hoạch",
+        "ci-good"
+      ],
+      [
+        "Giỏi số liệu",
+        "ci-good"
+      ],
+      [
+        "Tư duy hệ thống",
+        "ci-good"
+      ],
+      [
+        "Áp lực thay đổi đơn hàng",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người thiếu kiên nhẫn",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Logic số liệu",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp phối hợp",
+        "Cao"
+      ],
+      [
+        "Sáng tạo",
+        "Trung bình"
+      ]
+    ],
+    "success_traits": [
+      "Biết cân đối giữa đơn hàng, nguyên vật liệu, nhân lực, máy móc và thời gian giao hàng.",
+      "Có khả năng làm việc với nhiều phòng ban và xử lý thay đổi nhanh.",
+      "Giỏi Excel, hệ thống ERP/MRP và tư duy dữ liệu vận hành.",
+      "Hiểu thực tế sản xuất, năng lực máy móc, tồn kho, định mức và điểm nghẽn trong nhà máy."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Kế hoạch sản xuất"
+    ],
+    [
+      "Tên quốc tế",
+      "Production Planning"
+    ],
+    [
+      "Lĩnh vực",
+      "Logistics – chuỗi cung ứng – ngoại thương"
+    ],
+    [
+      "Nhóm tính chất",
+      "Văn phòng nhà máy, số liệu, vận hành, điều phối"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–42"
+    ],
+    [
+      "Môi trường",
+      "Nhà máy, văn phòng sản xuất, khu công nghiệp, doanh nghiệp xuất khẩu"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật hệ thống/quy trình",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Sản xuất, mua hàng, kho, bán hàng, xuất nhập khẩu, kỹ thuật, chất lượng, tài chính, nhà cung cấp"
+    ]
+  ],
+  "path": [
+    {
+      "key": "production-planning-specialist",
+      "title": "Chuyên viên kế hoạch sản xuất",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề kế hoạch sản xuất, thường phụ trách lập kế hoạch đơn hàng, theo dõi tiến độ sản xuất, cập nhật dữ liệu và phối hợp với kho, mua hàng, sản xuất.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên hiểu quy trình sản xuất, định mức vật tư, năng lực máy móc, tồn kho và cách đơn hàng đi qua nhà máy thay vì chỉ cập nhật bảng kế hoạch.",
+      "tasks": [
+        "Lập kế hoạch sản xuất theo đơn hàng hoặc dự báo nhu cầu",
+        "Theo dõi tiến độ sản xuất hằng ngày",
+        "Kiểm tra tình trạng nguyên vật liệu và tồn kho",
+        "Phối hợp với sản xuất, kho, mua hàng và bán hàng"
+      ],
+      "skills": [
+        "Excel",
+        "Tư duy lập kế hoạch",
+        "Hiểu quy trình sản xuất",
+        "Giao tiếp phối hợp"
+      ],
+      "next": [
+        "Hiểu rõ luồng đơn hàng từ bán hàng đến sản xuất và giao hàng",
+        "Nắm được định mức vật tư, thời gian sản xuất và năng lực dây chuyền",
+        "Biết theo dõi tồn kho, thiếu vật tư và rủi ro trễ đơn",
+        "Rèn kỹ năng báo cáo tiến độ và cảnh báo vấn đề sớm"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Đọc hiểu email, đơn hàng, lịch giao hàng, thuật ngữ sản xuất và chuỗi cung ứng bằng tiếng Anh là lợi thế.",
+        "skills": "Excel tốt, ERP/MRP cơ bản, báo cáo tiến độ, phối hợp đa phòng ban.",
+        "discipline": "Yêu cầu đúng dữ liệu, đúng thời hạn, tuân thủ quy trình và phản hồi nhanh khi có thay đổi."
+      }
+    },
+    {
+      "key": "senior-production-planning-specialist",
+      "title": "Chuyên viên cấp cao",
+      "income": "18–32 triệu/tháng",
+      "desc": "Phụ trách nhóm sản phẩm, dây chuyền hoặc khách hàng quan trọng; có khả năng cân đối kế hoạch sản xuất, vật tư, tồn kho và tiến độ giao hàng.",
+      "insight": "Đây là bước chuyển từ theo dõi kế hoạch sang chủ động tối ưu kế hoạch. Người làm tốt cần biết dự báo rủi ro, xử lý thiếu vật tư, thay đổi đơn hàng và điểm nghẽn sản xuất.",
+      "tasks": [
+        "Cân đối kế hoạch sản xuất theo năng lực nhà máy",
+        "Theo dõi thiếu hụt vật tư và đề xuất phương án xử lý",
+        "Phân tích chênh lệch giữa kế hoạch và thực tế",
+        "Làm việc với mua hàng, kho, sản xuất và bán hàng để đảm bảo tiến độ"
+      ],
+      "skills": [
+        "Phân tích dữ liệu sản xuất",
+        "Quản lý tồn kho",
+        "ERP/MRP",
+        "Xử lý vấn đề"
+      ],
+      "next": [
+        "Có khả năng lập kế hoạch theo tuần, tháng và quý",
+        "Biết phân tích năng lực sản xuất, tồn kho an toàn và điểm đặt hàng",
+        "Hiểu mối liên hệ giữa kế hoạch sản xuất, vật tư, kho và giao hàng",
+        "Bắt đầu hướng dẫn nhân sự mới hoặc điều phối nhóm nhỏ"
+      ],
+      "fdi": {
+        "salary": "28–45 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu, email và báo cáo bằng tiếng Anh; giao tiếp cơ bản là lợi thế lớn.",
+        "skills": "ERP/MRP, Excel nâng cao, phân tích tồn kho, lập kế hoạch theo năng lực sản xuất.",
+        "discipline": "Áp lực cao về độ chính xác dữ liệu, thời hạn giao hàng và phối hợp với các bộ phận quốc tế."
+      }
+    },
+    {
+      "key": "production-planning-team-leader",
+      "title": "Trưởng nhóm kế hoạch sản xuất",
+      "income": "28–50 triệu/tháng",
+      "desc": "Quản lý nhóm kế hoạch sản xuất, phân công công việc, kiểm soát kế hoạch tổng thể, theo dõi tiến độ đơn hàng và xử lý các vấn đề liên phòng ban.",
+      "insight": "Trưởng nhóm kế hoạch sản xuất cần chuyển từ làm tốt phần việc cá nhân sang kiểm soát hệ thống kế hoạch của cả nhóm. Đây là bước quan trọng để tiến lên quản lý phòng kế hoạch sản xuất.",
+      "tasks": [
+        "Phân công và kiểm tra công việc của nhóm kế hoạch",
+        "Rà soát kế hoạch sản xuất tổng thể",
+        "Điều phối xử lý thiếu vật tư, quá tải dây chuyền hoặc thay đổi đơn hàng",
+        "Báo cáo tiến độ, rủi ro và năng lực sản xuất cho quản lý"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Điều phối liên phòng ban",
+        "Phân tích năng lực sản xuất",
+        "Báo cáo vận hành"
+      ],
+      "next": [
+        "Biết thiết kế quy trình lập kế hoạch và kiểm soát thay đổi",
+        "Có khả năng quản lý nhiều nhóm sản phẩm hoặc dây chuyền",
+        "Hiểu chỉ số vận hành như tỷ lệ giao hàng đúng hạn, tồn kho, hiệu suất kế hoạch",
+        "Rèn kỹ năng quản lý xung đột giữa bán hàng, sản xuất, kho và mua hàng"
+      ],
+      "fdi": {
+        "salary": "45–75 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, viết báo cáo và trao đổi với khách hàng hoặc nhà máy trong chuỗi cung ứng quốc tế.",
+        "skills": "ERP/MRP, lập kế hoạch tổng thể, quản lý tồn kho, phân tích dữ liệu, cải tiến quy trình.",
+        "discipline": "Yêu cầu chuẩn hóa quy trình, báo cáo minh bạch và chịu trách nhiệm cao về tiến độ giao hàng."
+      }
+    },
+    {
+      "key": "production-planning-manager",
+      "title": "Trưởng phòng kế hoạch sản xuất",
+      "income": "45–90 triệu/tháng",
+      "desc": "Vị trí quản lý phòng kế hoạch sản xuất, chịu trách nhiệm về kế hoạch tổng thể, năng lực nhà máy, vật tư, tồn kho, tiến độ giao hàng và phối hợp giữa các bộ phận vận hành.",
+      "insight": "Ở cấp trưởng phòng, người làm kế hoạch sản xuất không chỉ lập lịch mà phải quản trị toàn bộ cân bằng giữa nhu cầu thị trường, năng lực sản xuất, vật tư và chi phí vận hành.",
+      "tasks": [
+        "Xây dựng kế hoạch sản xuất tổng thể",
+        "Quản lý đội ngũ kế hoạch sản xuất và kế hoạch vật tư",
+        "Kiểm soát tồn kho, thiếu vật tư, quá tải và chậm giao hàng",
+        "Làm việc với sản xuất, mua hàng, kho, bán hàng, tài chính và ban giám đốc"
+      ],
+      "skills": [
+        "Quản trị kế hoạch sản xuất",
+        "Quản lý tồn kho và vật tư",
+        "Lãnh đạo phòng ban",
+        "Cải tiến quy trình vận hành"
+      ],
+      "next": [
+        "Nắm vững chiến lược vận hành và chuỗi cung ứng",
+        "Có khả năng xây dựng hệ thống chỉ số hiệu quả kế hoạch",
+        "Biết tối ưu tồn kho, năng lực sản xuất và dòng vật tư",
+        "Phát triển tư duy điều hành cấp cao trong nhà máy hoặc chuỗi cung ứng"
+      ],
+      "fdi": {
+        "salary": "70–130 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt, có thể họp, trình bày và viết báo cáo vận hành bằng tiếng Anh.",
+        "skills": "Lập kế hoạch sản xuất tổng thể, ERP/MRP, quản lý tồn kho, cải tiến quy trình, quản lý đội nhóm.",
+        "discipline": "Áp lực cao về giao hàng đúng hạn, tồn kho, chi phí và phối hợp với hệ thống tập đoàn."
+      }
+    },
+    {
+      "key": "operations-planning-director",
+      "title": "Giám đốc kế hoạch vận hành",
+      "income": "80–200+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình kế hoạch sản xuất, tập trung vào chiến lược kế hoạch vận hành, năng lực sản xuất, chuỗi cung ứng, tồn kho, dòng vật tư và hiệu quả phục vụ khách hàng.",
+      "insight": "Ở cấp giám đốc, năng lực lập kế hoạch chỉ là nền tảng. Điều quan trọng hơn là tư duy chiến lược vận hành, quản trị chuỗi cung ứng, ra quyết định dựa trên dữ liệu và năng lực phối hợp nhiều nhà máy hoặc nhiều đơn vị kinh doanh.",
+      "tasks": [
+        "Xây dựng chiến lược kế hoạch vận hành",
+        "Quản trị năng lực sản xuất, tồn kho và dòng vật tư",
+        "Điều phối kế hoạch giữa bán hàng, sản xuất, mua hàng, kho vận và tài chính",
+        "Tham gia quyết định về mở rộng năng lực, tối ưu mạng lưới sản xuất và cải tiến chuỗi cung ứng"
+      ],
+      "skills": [
+        "Chiến lược vận hành",
+        "Quản trị chuỗi cung ứng",
+        "Lãnh đạo cấp cao",
+        "Ra quyết định dựa trên dữ liệu"
+      ],
+      "next": [
+        "Mở rộng sang giám đốc chuỗi cung ứng",
+        "Phát triển lên giám đốc vận hành nhà máy hoặc doanh nghiệp sản xuất",
+        "Tham gia hoạch định chiến lược cung ứng, sản xuất và tồn kho cấp tập đoàn",
+        "Dẫn dắt chuyển đổi số trong kế hoạch vận hành"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, khách hàng quốc tế, nhà cung cấp và các nhà máy trong khu vực.",
+        "skills": "Quản trị kế hoạch vận hành, chuỗi cung ứng, hệ thống ERP, phân tích dữ liệu, quản trị thay đổi và lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch dữ liệu, tốc độ ra quyết định, kiểm soát rủi ro và trách nhiệm lớn với hiệu quả vận hành."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-ke-hoach-san-xuat",
+      "title": "Chuyên viên kế hoạch sản xuất",
+      "short": "Lập kế hoạch sản xuất, theo dõi tiến độ đơn hàng, cân đối năng lực và phối hợp với các bộ phận nhà máy.",
+      "subtitle": "Vị trí nền tảng trong bộ phận kế hoạch của doanh nghiệp sản xuất.",
+      "role": "Lập và theo dõi kế hoạch sản xuất để đảm bảo đơn hàng được sản xuất đúng tiến độ, đúng năng lực và phù hợp tình trạng vật tư.",
+      "responsibilities": [
+        "Đảm bảo kế hoạch sản xuất phản ánh đúng đơn hàng, năng lực và vật tư.",
+        "Cảnh báo sớm rủi ro trễ tiến độ, thiếu vật tư hoặc quá tải dây chuyền.",
+        "Phối hợp với sản xuất, kho, mua hàng, bán hàng và chất lượng."
+      ],
+      "tasks": [
+        "Nhận đơn hàng hoặc dự báo nhu cầu từ bộ phận liên quan.",
+        "Lập lịch sản xuất theo ngày, tuần hoặc tháng.",
+        "Theo dõi tiến độ thực tế và cập nhật thay đổi.",
+        "Báo cáo tình trạng đơn hàng, vật tư và năng lực sản xuất."
+      ],
+      "skills": [
+        "Excel",
+        "Lập kế hoạch",
+        "Hiểu quy trình sản xuất",
+        "Giao tiếp phối hợp"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành logistics, quản lý chuỗi cung ứng, quản trị kinh doanh, kỹ thuật công nghiệp, quản lý công nghiệp hoặc ngành liên quan.",
+        "Có thể trái ngành nếu đã có kinh nghiệm nhà máy, kho, mua hàng hoặc điều phối sản xuất."
+      ],
+      "day": [
+        "Sáng kiểm tra đơn hàng, tiến độ sản xuất, tồn kho và tình trạng vật tư.",
+        "Trong ngày cập nhật kế hoạch, làm việc với sản xuất, kho, mua hàng và bán hàng.",
+        "Cuối ngày tổng hợp tiến độ, rủi ro và việc cần xử lý cho ngày tiếp theo."
+      ],
+      "next": "Muốn lên chuyên viên cấp cao cần hiểu sâu năng lực sản xuất, định mức, tồn kho, thiếu vật tư, dữ liệu ERP/MRP và cách xử lý thay đổi đơn hàng."
+    },
+    {
+      "key": "dieu-phoi-san-xuat",
+      "title": "Điều phối sản xuất",
+      "short": "Điều phối công việc giữa kế hoạch, chuyền sản xuất, kho, kỹ thuật và chất lượng để đảm bảo tiến độ.",
+      "subtitle": "Phù hợp người giao tiếp tốt, xử lý nhanh và hiểu nhịp vận hành nhà máy.",
+      "role": "Theo dõi và điều phối hoạt động sản xuất hằng ngày để kế hoạch được thực hiện đúng, giảm tắc nghẽn và xử lý phát sinh kịp thời.",
+      "responsibilities": [
+        "Đảm bảo thông tin giữa kế hoạch và hiện trường sản xuất được cập nhật liên tục.",
+        "Phát hiện điểm nghẽn về nhân lực, máy móc, vật tư hoặc chất lượng.",
+        "Hỗ trợ điều chỉnh thứ tự sản xuất khi có thay đổi ưu tiên."
+      ],
+      "tasks": [
+        "Theo dõi tiến độ sản xuất trong ca hoặc trong ngày.",
+        "Làm việc với tổ trưởng sản xuất, kho, kỹ thuật và chất lượng.",
+        "Cập nhật vấn đề phát sinh và đề xuất phương án điều chỉnh.",
+        "Báo cáo tiến độ đơn hàng và trạng thái dây chuyền."
+      ],
+      "skills": [
+        "Điều phối công việc",
+        "Giao tiếp hiện trường",
+        "Xử lý vấn đề",
+        "Hiểu quy trình nhà máy"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành quản lý công nghiệp, kỹ thuật, logistics, quản trị sản xuất hoặc ngành liên quan.",
+        "Ưu tiên người từng làm trong môi trường sản xuất, kho hoặc quản lý chuyền."
+      ],
+      "day": [
+        "Sáng rà soát kế hoạch trong ngày và các đơn hàng ưu tiên.",
+        "Trong ngày theo dõi tiến độ thực tế, xử lý thiếu vật tư hoặc nghẽn chuyền.",
+        "Cuối ca cập nhật kết quả, vấn đề tồn và đề xuất điều chỉnh kế hoạch."
+      ],
+      "next": "Có thể phát triển thành chuyên viên kế hoạch sản xuất cấp cao, trưởng nhóm kế hoạch hoặc quản lý sản xuất nếu hiểu sâu vận hành."
+    },
+    {
+      "key": "chuyen-vien-lap-ke-hoach-vat-tu",
+      "title": "Chuyên viên lập kế hoạch vật tư",
+      "short": "Tính toán nhu cầu vật tư, theo dõi tồn kho, điểm đặt hàng và đảm bảo vật tư sẵn sàng cho sản xuất.",
+      "subtitle": "Vai trò quan trọng để tránh thiếu nguyên liệu, tồn kho cao hoặc gián đoạn sản xuất.",
+      "role": "Lập kế hoạch nhu cầu vật tư dựa trên đơn hàng, định mức, tồn kho, thời gian mua hàng và kế hoạch sản xuất.",
+      "responsibilities": [
+        "Đảm bảo vật tư đủ cho kế hoạch sản xuất.",
+        "Giảm rủi ro thiếu vật tư, tồn kho dư thừa hoặc mua hàng trễ.",
+        "Phối hợp chặt chẽ với mua hàng, kho, kế hoạch sản xuất và nhà cung cấp."
+      ],
+      "tasks": [
+        "Tính nhu cầu vật tư theo đơn hàng và định mức.",
+        "Kiểm tra tồn kho, hàng đang mua và thời gian giao hàng.",
+        "Đề xuất kế hoạch mua hoặc điều chỉnh vật tư.",
+        "Theo dõi vật tư chậm, thiếu, lỗi hoặc thay đổi thiết kế."
+      ],
+      "skills": [
+        "Quản lý tồn kho",
+        "Định mức vật tư",
+        "ERP/MRP",
+        "Phân tích số liệu"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành logistics, chuỗi cung ứng, quản lý công nghiệp, kỹ thuật, kế toán quản trị hoặc ngành liên quan.",
+        "Ưu tiên người cẩn thận, giỏi Excel và hiểu dữ liệu tồn kho."
+      ],
+      "day": [
+        "Sáng kiểm tra kế hoạch sản xuất, tồn kho và danh sách vật tư thiếu.",
+        "Trong ngày làm việc với mua hàng, kho và sản xuất để cập nhật tình trạng vật tư.",
+        "Cuối ngày cập nhật nhu cầu, cảnh báo thiếu hụt và kế hoạch xử lý."
+      ],
+      "next": "Có thể phát triển lên kế hoạch sản xuất cấp cao, quản lý vật tư, mua hàng hoặc quản lý chuỗi cung ứng."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Excel",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Lập kế hoạch sản xuất",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý tồn kho và vật tư",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "ERP/MRP",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Phối hợp liên phòng ban",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "ERP",
+          "url": ""
+        },
+        {
+          "text": "MRP",
+          "url": ""
+        },
+        {
+          "text": "SAP",
+          "url": ""
+        },
+        {
+          "text": "Oracle NetSuite",
+          "url": ""
+        },
+        {
+          "text": "Power BI",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ quản lý chuỗi cung ứng",
+          "url": ""
+        },
+        {
+          "text": "APICS CPIM",
+          "url": ""
+        },
+        {
+          "text": "APICS CSCP",
+          "url": ""
+        },
+        {
+          "text": "Lean Six Sigma",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuỗi cung ứng",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu vận hành",
+          "url": ""
+        },
+        {
+          "text": "Hiểu quản lý sản xuất tinh gọn",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tổng hợp dữ liệu kế hoạch",
+      "Cao",
+      "AI và phần mềm có thể tự động tổng hợp đơn hàng, tồn kho, tiến độ và tạo báo cáo nhanh hơn nếu dữ liệu đầu vào chuẩn."
+    ],
+    [
+      "Lập lịch sản xuất cơ bản",
+      "Trung bình – cao",
+      "Hệ thống ERP/MRP và thuật toán tối ưu có thể hỗ trợ lập lịch, nhưng vẫn cần người kiểm tra ràng buộc thực tế của nhà máy."
+    ],
+    [
+      "Dự báo nhu cầu và cảnh báo thiếu vật tư",
+      "Trung bình",
+      "AI có thể hỗ trợ dự báo, phát hiện bất thường và cảnh báo rủi ro, nhưng cần người hiểu bối cảnh khách hàng, nhà cung cấp và sản xuất."
+    ],
+    [
+      "Điều phối phát sinh giữa các phòng ban",
+      "Thấp – trung bình",
+      "Các quyết định khi thiếu vật tư, đổi lịch, nghẽn chuyền hoặc ưu tiên đơn hàng vẫn cần con người thương lượng và chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học Excel nâng cao, Power BI, ERP/MRP và tư duy dữ liệu thay vì chỉ cập nhật kế hoạch thủ công.",
+      "Hiểu bản chất định mức, tồn kho, năng lực sản xuất, thời gian giao hàng và điểm nghẽn nhà máy.",
+      "Biết phân tích dữ liệu kế hoạch để dự báo rủi ro, cảnh báo thiếu vật tư và tối ưu lịch sản xuất.",
+      "Phát triển kỹ năng phối hợp với bán hàng, mua hàng, kho, sản xuất, chất lượng và tài chính.",
+      "Nâng cấp tiếng Anh chuỗi cung ứng để làm việc trong doanh nghiệp FDI, xuất khẩu hoặc chuỗi cung ứng khu vực."
+    ]
+  },
+  "forecast": [
+    [
+      "Kế hoạch sản xuất ngày càng dựa trên dữ liệu",
+      "Doanh nghiệp sản xuất sẽ tăng dùng ERP, MRP, phần mềm lập lịch, bảng điều khiển dữ liệu và tự động hóa báo cáo để kiểm soát tiến độ."
+    ],
+    [
+      "Công việc nhập liệu thủ công sẽ giảm giá trị",
+      "Người chỉ cập nhật file, gửi báo cáo và theo dõi đơn hàng thủ công sẽ dễ bị thay thế bởi hệ thống và tự động hóa."
+    ],
+    [
+      "Người hiểu chuỗi cung ứng sẽ có lợi thế",
+      "Kế hoạch sản xuất đang gắn chặt hơn với mua hàng, tồn kho, kho vận, bán hàng, xuất khẩu và năng lực nhà máy."
+    ],
+    [
+      "Nhà máy FDI và xuất khẩu tiếp tục cần nhân sự kế hoạch tốt",
+      "Các cụm công nghiệp, khu công nghiệp và doanh nghiệp xuất khẩu cần người lập kế hoạch chính xác, biết hệ thống và giao tiếp được với nhiều bên."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Supply Chain - Quản lý chuỗi cung ứng",
+      "url": "/nghe-nghiep/supply-chain-quan-ly-chuoi-cung-ung",
+      "desc": "Hướng chuyển phù hợp vì kế hoạch sản xuất là một phần quan trọng của chuỗi cung ứng, liên quan đến nhu cầu, vật tư, tồn kho và giao hàng."
+    },
+    {
+      "title": "Quản lý sản xuất",
+      "url": "/nghe-nghiep/quan-ly-san-xuat",
+      "desc": "Phù hợp người muốn chuyển từ lập kế hoạch sang quản lý trực tiếp năng lực, nhân sự, chuyền sản xuất và hiệu suất nhà máy."
+    },
+    {
+      "title": "Kho vận",
+      "url": "/nghe-nghiep/kho-van",
+      "desc": "Gần với kế hoạch sản xuất ở phần tồn kho, vật tư, thành phẩm, giao nhận nội bộ và kiểm soát dòng hàng trong nhà máy."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Tập trung nhiều doanh nghiệp sản xuất, thương mại, xuất khẩu, kho vận, khu công nghiệp và văn phòng điều phối chuỗi cung ứng."
+    ],
+    [
+      "Hà Nội",
+      "Cao",
+      "Có nhiều nhà máy vệ tinh, doanh nghiệp thương mại, trung tâm điều phối, công ty sản xuất và chuỗi cung ứng miền Bắc."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Rất cao",
+      "Mạnh về điện tử, linh kiện, công nghiệp hỗ trợ, FDI và chuỗi cung ứng sản xuất."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Mạnh về cảng biển, logistics, công nghiệp, xuất nhập khẩu và sản xuất tại khu công nghiệp."
+    ],
+    [
+      "Đồng Nai mới",
+      "Rất cao",
+      "Tập trung nhiều nhà máy, khu công nghiệp, logistics, sản xuất xuất khẩu và chuỗi cung ứng phía Nam."
+    ],
+    [
+      "Tây Ninh mới",
+      "Cao",
+      "Có nhu cầu từ sản xuất công nghiệp, dệt may, thực phẩm, cơ khí, logistics và doanh nghiệp gần vùng kinh tế TP.HCM mới."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Phù hợp với doanh nghiệp sản xuất, thương mại, logistics miền Trung và các nhà máy quy mô vừa."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh khi đơn hàng thay đổi, vật tư thiếu, máy hỏng, chuyền quá tải hoặc khách hàng yêu cầu giao gấp.",
+        "Sai lệch nhỏ trong kế hoạch có thể ảnh hưởng đến sản xuất, tồn kho, mua hàng, giao hàng và doanh thu.",
+        "Công việc đòi hỏi khả năng theo dõi nhiều đầu việc cùng lúc và phản ứng nhanh với thay đổi."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Doanh nghiệp có hệ thống kế hoạch tốt thường cân bằng hơn so với môi trường sản xuất thường xuyên cháy đơn.",
+        "Giai đoạn cao điểm đơn hàng, cuối tháng, cuối quý hoặc mùa xuất khẩu có thể phải làm thêm giờ.",
+        "Khi lên quản lý, áp lực trách nhiệm tăng nhưng có quyền chủ động cao hơn trong xây dựng quy trình và phân bổ nguồn lực."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính và theo dõi số liệu nhiều dễ gây mỏi mắt, đau cổ, đau lưng.",
+        "Áp lực liên tục từ nhiều phòng ban có thể gây căng thẳng tinh thần.",
+        "Cần biết ưu tiên công việc, kiểm soát thông tin và xây dựng thói quen kiểm tra dữ liệu có hệ thống."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Kế hoạch sản xuất thường bị kẹt giữa bán hàng, sản xuất, mua hàng và kho nên cần kỹ năng giao tiếp rất tốt.",
+        "Người chỉ biết làm file kế hoạch nhưng không hiểu nhà máy sẽ khó xử lý khi có phát sinh.",
+        "Thu nhập tăng mạnh khi người làm kế hoạch hiểu được dữ liệu, hệ thống, tồn kho, vật tư và chiến lược chuỗi cung ứng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ cập nhật file kế hoạch mà không hiểu thực tế sản xuất.",
+    "Không kiểm tra tồn kho, định mức vật tư và thời gian mua hàng trước khi lập kế hoạch.",
+    "Không cảnh báo sớm rủi ro thiếu vật tư, quá tải hoặc trễ đơn.",
+    "Giao tiếp yếu với sản xuất, kho, mua hàng và bán hàng.",
+    "Không học ERP/MRP, Excel nâng cao, Power BI hoặc tư duy phân tích dữ liệu."
+  ],
+  "faq": [
+    [
+      "Nghề kế hoạch sản xuất có dễ xin việc không?",
+      "Có. Các doanh nghiệp sản xuất, nhà máy FDI, công ty xuất khẩu, thực phẩm, dệt may, điện tử, cơ khí, nhựa, gỗ, bao bì và hàng tiêu dùng đều cần nhân sự kế hoạch sản xuất. Tuy nhiên, vị trí tốt thường yêu cầu Excel tốt, hiểu sản xuất, biết ERP/MRP và giao tiếp phối hợp tốt."
+    ],
+    [
+      "Kế hoạch sản xuất khác quản lý sản xuất như thế nào?",
+      "Kế hoạch sản xuất tập trung lập kế hoạch, cân đối đơn hàng, vật tư, tồn kho và năng lực. Quản lý sản xuất tập trung điều hành trực tiếp con người, máy móc, chuyền sản xuất và hiệu suất tại xưởng."
+    ],
+    [
+      "Người mới nên học gì để làm kế hoạch sản xuất?",
+      "Nên học Excel, quy trình sản xuất, định mức vật tư, quản lý tồn kho, ERP/MRP, cách đọc đơn hàng, cách theo dõi tiến độ và kỹ năng giao tiếp liên phòng ban."
+    ],
+    [
+      "Mất bao lâu để lên trưởng phòng kế hoạch sản xuất?",
+      "Thông thường cần khoảng 6–10 năm nếu có kinh nghiệm lập kế hoạch, quản lý vật tư, điều phối liên phòng ban, hiểu hệ thống ERP/MRP và có năng lực quản lý nhóm."
+    ],
+    [
+      "AI có thay thế nghề kế hoạch sản xuất không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các phần việc nhập liệu, tổng hợp báo cáo, cảnh báo bất thường và lập lịch cơ bản. Nhưng việc cân đối thực tế giữa đơn hàng, vật tư, con người, máy móc, ưu tiên khách hàng và rủi ro vận hành vẫn cần con người."
+    ],
+    [
+      "Làm kế hoạch sản xuất có cần tiếng Anh không?",
+      "Nếu làm doanh nghiệp Việt Nam nhỏ và vừa thì tiếng Anh không luôn bắt buộc. Nhưng trong doanh nghiệp FDI, xuất khẩu hoặc chuỗi cung ứng quốc tế, tiếng Anh giúp đọc đơn hàng, trao đổi lịch giao hàng, làm việc với khách hàng và tăng cơ hội thăng tiến."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp với nền tảng logistics, chuỗi cung ứng, quản trị vận hành và kinh doanh quốc tế.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Ngoại thương",
+      "strength": "Mạnh về ngoại thương, logistics, chuỗi cung ứng, xuất nhập khẩu và kinh doanh quốc tế.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Giao thông Vận tải",
+      "strength": "Có nền tảng tốt về logistics, vận tải, kho vận và quản lý chuỗi cung ứng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Phù hợp với quản lý công nghiệp, kỹ thuật hệ thống, sản xuất và tối ưu vận hành.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp TP.HCM",
+      "strength": "Có thế mạnh ứng dụng trong quản lý công nghiệp, sản xuất, logistics và vận hành nhà máy.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Kế hoạch sản xuất là nghề quan trọng trong doanh nghiệp sản xuất, đặc biệt khi chuỗi cung ứng ngày càng phụ thuộc vào dữ liệu, tốc độ giao hàng và khả năng phối hợp giữa nhiều bộ phận. Đây là nghề phù hợp với người giỏi số liệu, có tư duy hệ thống, kiên nhẫn và giao tiếp tốt. Để đi xa, người làm kế hoạch sản xuất cần nâng cấp từ lập lịch thủ công sang quản trị kế hoạch vận hành, vật tư, tồn kho, ERP/MRP, dữ liệu và chuỗi cung ứng tổng thể."
+}

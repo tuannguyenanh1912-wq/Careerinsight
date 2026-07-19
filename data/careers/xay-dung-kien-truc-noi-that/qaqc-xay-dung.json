@@ -1,0 +1,694 @@
+{
+  "context": {
+    "field": "Xây dựng – Kiến trúc – Nội thất",
+    "fieldUrl": "/linh-vuc/xay-dung-kien-truc-noi-that",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "QAQC xây dựng",
+  "lead": "QAQC xây dựng phù hợp với người cẩn thận, có tư duy kỹ thuật, thích kiểm tra chất lượng, hồ sơ nghiệm thu và tiêu chuẩn thi công. Đây là nghề giữ vai trò quan trọng trong việc đảm bảo công trình được thi công đúng bản vẽ, đúng quy chuẩn, đúng yêu cầu kỹ thuật và có đầy đủ hồ sơ chất lượng. Để đi xa, người làm QAQC cần vượt khỏi việc kiểm tra lỗi đơn thuần, phát triển năng lực xây dựng quy trình chất lượng, quản lý nghiệm thu, kiểm soát rủi ro kỹ thuật, phối hợp hiện trường và bảo vệ chất lượng dự án trước chủ đầu tư, tư vấn giám sát và cơ quan kiểm tra.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Thích kiểm tra chất lượng",
+        "ci-good"
+      ],
+      [
+        "Đọc bản vẽ tốt",
+        "ci-good"
+      ],
+      [
+        "Áp lực nghiệm thu và hồ sơ",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người làm qua loa",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Tính kỷ luật",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Đọc bản vẽ, tiêu chuẩn kỹ thuật và biện pháp thi công một cách chắc chắn.",
+      "Cẩn thận với hồ sơ nghiệm thu, biên bản, chứng chỉ vật liệu và quy trình kiểm tra.",
+      "Có khả năng phát hiện sai lỗi trước khi lỗi trở thành vấn đề lớn về chất lượng hoặc chi phí.",
+      "Biết phối hợp với thi công, tư vấn giám sát, chủ đầu tư, nhà thầu phụ và bộ phận hồ sơ."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "QAQC xây dựng"
+    ],
+    [
+      "Tên quốc tế",
+      "Construction Quality Assurance and Quality Control"
+    ],
+    [
+      "Lĩnh vực",
+      "Xây dựng – kiến trúc – nội thất"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, chất lượng, nghiệm thu, hồ sơ"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–42"
+    ],
+    [
+      "Môi trường",
+      "Công trường, văn phòng dự án, phòng chất lượng"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Thi công, tư vấn giám sát, chủ đầu tư, phòng kỹ thuật, phòng hồ sơ, phòng thí nghiệm, nhà cung cấp vật liệu, HSE, QS"
+    ]
+  ],
+  "path": [
+    {
+      "key": "qaqc",
+      "title": "QAQC",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề kiểm soát chất lượng xây dựng, thường phụ trách kiểm tra hiện trường, hồ sơ nghiệm thu, vật liệu đầu vào và các biểu mẫu chất lượng.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên hiểu bản vẽ, tiêu chuẩn kỹ thuật, quy trình nghiệm thu và cách ghi nhận lỗi chất lượng thay vì chỉ chạy theo biểu mẫu.",
+      "tasks": [
+        "Kiểm tra chất lượng công việc tại hiện trường",
+        "Hỗ trợ lập hồ sơ nghiệm thu",
+        "Kiểm tra vật liệu đầu vào và chứng chỉ liên quan",
+        "Ghi nhận lỗi chất lượng và theo dõi khắc phục"
+      ],
+      "skills": [
+        "Đọc bản vẽ",
+        "Hiểu tiêu chuẩn kỹ thuật",
+        "Lập hồ sơ nghiệm thu",
+        "Giao tiếp hiện trường"
+      ],
+      "next": [
+        "Nắm chắc quy trình nghiệm thu từng hạng mục",
+        "Biết kiểm tra vật liệu, mẫu thử và chứng chỉ chất lượng",
+        "Hiểu sai lỗi thường gặp trong thi công",
+        "Rèn kỹ năng làm việc với kỹ sư hiện trường và tư vấn giám sát"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Đọc hiểu bản vẽ, tiêu chuẩn kỹ thuật, biểu mẫu chất lượng và email tiếng Anh là lợi thế.",
+        "skills": "AutoCAD, Excel, biểu mẫu chất lượng, quy trình nghiệm thu, hiểu hệ thống ISO là lợi thế.",
+        "discipline": "Yêu cầu cao về tính chính xác, lưu trữ hồ sơ, báo cáo lỗi và tuân thủ quy trình chất lượng."
+      }
+    },
+    {
+      "key": "senior-qaqc",
+      "title": "QAQC cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách kiểm soát chất lượng các hạng mục quan trọng, rà soát hồ sơ nghiệm thu, xử lý lỗi kỹ thuật và làm việc trực tiếp với tư vấn giám sát hoặc chủ đầu tư.",
+      "insight": "Đây là bước chuyển từ kiểm tra đơn lẻ sang kiểm soát hệ thống chất lượng của một hạng mục hoặc khu vực thi công.",
+      "tasks": [
+        "Rà soát hồ sơ chất lượng và nghiệm thu",
+        "Kiểm tra việc tuân thủ tiêu chuẩn kỹ thuật",
+        "Theo dõi lỗi chất lượng và biện pháp khắc phục",
+        "Phối hợp nghiệm thu với tư vấn giám sát và chủ đầu tư"
+      ],
+      "skills": [
+        "Kiểm soát chất lượng",
+        "Nghiệm thu công trình",
+        "Phân tích lỗi kỹ thuật",
+        "Giải trình hồ sơ"
+      ],
+      "next": [
+        "Hiểu sâu hệ thống quản lý chất lượng dự án",
+        "Biết xây dựng kế hoạch kiểm tra chất lượng",
+        "Có khả năng hướng dẫn QAQC junior",
+        "Rèn kỹ năng xử lý tranh luận kỹ thuật và bảo vệ hồ sơ"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần đọc hiểu tiêu chuẩn kỹ thuật, quy trình chất lượng và có thể trao đổi công việc bằng tiếng Anh.",
+        "skills": "Quản lý hồ sơ chất lượng, kiểm tra vật liệu, nghiệm thu, ISO, BIM là lợi thế.",
+        "discipline": "Yêu cầu nghiêm ngặt về bằng chứng chất lượng, quy trình phê duyệt và kiểm soát lỗi."
+      }
+    },
+    {
+      "key": "qaqc-team-leader",
+      "title": "Trưởng nhóm QAQC",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm QAQC, phân công kiểm tra chất lượng, kiểm soát hồ sơ nghiệm thu và phối hợp với các bộ phận thi công, kỹ thuật, HSE và chủ đầu tư.",
+      "insight": "Trưởng nhóm QAQC cần chuyển từ người kiểm tra chất lượng sang người tổ chức hệ thống chất lượng cho đội nhóm và nhiều hạng mục.",
+      "tasks": [
+        "Phân công công việc cho nhóm QAQC",
+        "Rà soát kế hoạch kiểm tra và nghiệm thu",
+        "Kiểm soát hồ sơ chất lượng toàn nhóm",
+        "Báo cáo lỗi, rủi ro và tình trạng nghiệm thu cho ban dự án"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Xây dựng quy trình kiểm tra",
+        "Kiểm soát hồ sơ chất lượng",
+        "Phối hợp đa bộ phận"
+      ],
+      "next": [
+        "Biết xây dựng kế hoạch chất lượng cho dự án",
+        "Hiểu mối liên hệ giữa chất lượng, tiến độ, chi phí và an toàn",
+        "Có khả năng làm việc với chủ đầu tư ở cấp quản lý",
+        "Rèn kỹ năng đào tạo đội ngũ và chuẩn hóa biểu mẫu"
+      ],
+      "fdi": {
+        "salary": "50–80 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, viết báo cáo, xử lý hồ sơ và trao đổi với tư vấn hoặc chủ đầu tư nước ngoài.",
+        "skills": "Kế hoạch chất lượng, hệ thống ISO, quản lý lỗi chất lượng, nghiệm thu, kiểm tra nhà cung cấp.",
+        "discipline": "Áp lực cao về hồ sơ, quy trình, chuẩn chất lượng và trách nhiệm khi có lỗi nghiêm trọng."
+      }
+    },
+    {
+      "key": "project-quality-manager",
+      "title": "Quản lý chất lượng dự án",
+      "income": "45–90 triệu/tháng",
+      "desc": "Vai trò quản lý cấp dự án, chịu trách nhiệm xây dựng và vận hành hệ thống quản lý chất lượng, kế hoạch kiểm tra, nghiệm thu, kiểm soát lỗi và báo cáo chất lượng.",
+      "insight": "Ở cấp này, QAQC không chỉ kiểm tra công việc đã làm mà phải thiết kế hệ thống phòng ngừa lỗi, kiểm soát rủi ro chất lượng và đảm bảo dự án đạt yêu cầu bàn giao.",
+      "tasks": [
+        "Xây dựng kế hoạch quản lý chất lượng dự án",
+        "Quản lý quy trình nghiệm thu và hồ sơ chất lượng",
+        "Làm việc với chủ đầu tư, tư vấn giám sát và nhà thầu phụ về chất lượng",
+        "Phân tích lỗi, nguyên nhân gốc và biện pháp phòng ngừa"
+      ],
+      "skills": [
+        "Quản lý chất lượng dự án",
+        "Phân tích nguyên nhân lỗi",
+        "Quản lý quy trình nghiệm thu",
+        "Lãnh đạo đội ngũ QAQC"
+      ],
+      "next": [
+        "Nắm vững quản trị chất lượng cấp doanh nghiệp",
+        "Biết chuẩn hóa hệ thống kiểm tra và biểu mẫu cho nhiều dự án",
+        "Có năng lực xử lý khiếu nại chất lượng và tranh chấp kỹ thuật",
+        "Phát triển tư duy quản lý phòng ban"
+      ],
+      "fdi": {
+        "salary": "80–140 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với chủ đầu tư, tư vấn quốc tế, nhà thầu nước ngoài và báo cáo cấp vùng.",
+        "skills": "Quản lý hệ thống chất lượng, ISO, kiểm toán chất lượng nội bộ, quản lý rủi ro và báo cáo chất lượng.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm lớn về chất lượng bàn giao, hồ sơ và uy tín dự án."
+      }
+    },
+    {
+      "key": "qaqc-manager",
+      "title": "Trưởng phòng QAQC",
+      "income": "60–150+ triệu/tháng",
+      "desc": "Cấp quản lý phòng ban, chịu trách nhiệm hệ thống QAQC của doanh nghiệp hoặc nhiều dự án, bao gồm tiêu chuẩn chất lượng, quy trình, nhân sự, kiểm tra nội bộ và cải tiến hệ thống.",
+      "insight": "Trưởng phòng QAQC cần kết hợp năng lực kỹ thuật, quy trình, quản lý con người và chiến lược chất lượng. Đây là vị trí ảnh hưởng trực tiếp đến uy tín, chi phí sửa lỗi và năng lực bàn giao của doanh nghiệp xây dựng.",
+      "tasks": [
+        "Xây dựng hệ thống quản lý chất lượng cho doanh nghiệp",
+        "Chuẩn hóa quy trình, biểu mẫu và tiêu chuẩn kiểm tra",
+        "Quản lý đội ngũ QAQC tại nhiều dự án",
+        "Kiểm tra nội bộ, đánh giá rủi ro và cải tiến chất lượng"
+      ],
+      "skills": [
+        "Quản trị chất lượng cấp doanh nghiệp",
+        "Lãnh đạo phòng ban",
+        "Kiểm toán chất lượng nội bộ",
+        "Cải tiến quy trình"
+      ],
+      "next": [
+        "Giám đốc chất lượng",
+        "Giám đốc kỹ thuật",
+        "Tư vấn hệ thống quản lý chất lượng",
+        "Quản lý vận hành hoặc quản lý dự án cấp cao"
+      ],
+      "fdi": {
+        "salary": "120–250+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp để xây dựng quy trình, báo cáo hệ thống, làm việc với tập đoàn, khách hàng và đơn vị kiểm tra quốc tế.",
+        "skills": "Chiến lược chất lượng, quản lý hệ thống ISO, kiểm toán nội bộ, quản lý nhân sự, cải tiến quy trình.",
+        "discipline": "Áp lực rất cao về uy tín chất lượng, trách nhiệm hệ thống, chi phí lỗi và tiêu chuẩn bàn giao."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-qaqc",
+      "title": "Kỹ sư QAQC",
+      "short": "Kiểm tra chất lượng thi công, hỗ trợ nghiệm thu và theo dõi hồ sơ chất lượng tại dự án.",
+      "subtitle": "Vị trí nền tảng cho người muốn theo nghề kiểm soát chất lượng xây dựng.",
+      "role": "Theo dõi chất lượng thi công, kiểm tra vật liệu, ghi nhận lỗi và phối hợp nghiệm thu với các bên liên quan.",
+      "responsibilities": [
+        "Đảm bảo công việc thi công được kiểm tra theo đúng quy trình.",
+        "Ghi nhận và theo dõi lỗi chất lượng đến khi khắc phục xong.",
+        "Hỗ trợ chuẩn bị hồ sơ nghiệm thu, biểu mẫu và tài liệu chất lượng."
+      ],
+      "tasks": [
+        "Kiểm tra công việc thi công tại hiện trường.",
+        "Đối chiếu bản vẽ, tiêu chuẩn kỹ thuật và thực tế thi công.",
+        "Ghi nhận lỗi chất lượng và yêu cầu khắc phục.",
+        "Hỗ trợ nghiệm thu nội bộ và nghiệm thu với tư vấn giám sát."
+      ],
+      "skills": [
+        "Đọc bản vẽ",
+        "Hiểu tiêu chuẩn kỹ thuật",
+        "Kiểm tra hiện trường",
+        "Giao tiếp với tổ đội"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành xây dựng dân dụng, xây dựng công nghiệp, hạ tầng, cầu đường, kiến trúc hoặc ngành kỹ thuật liên quan.",
+        "Có kinh nghiệm thi công hiện trường là lợi thế lớn."
+      ],
+      "day": [
+        "Sáng rà soát kế hoạch kiểm tra, nghiệm thu và các hạng mục thi công trong ngày.",
+        "Trong ngày kiểm tra chất lượng hiện trường, ghi nhận lỗi và phối hợp với kỹ sư thi công.",
+        "Cuối ngày cập nhật hồ sơ, ảnh hiện trường, biên bản và tình trạng khắc phục lỗi."
+      ],
+      "next": "Muốn lên QAQC cấp cao cần hiểu sâu tiêu chuẩn kỹ thuật, quy trình nghiệm thu, hồ sơ chất lượng và lỗi thường gặp trong thi công."
+    },
+    {
+      "key": "ky-su-kiem-soat-chat-luong",
+      "title": "Kỹ sư kiểm soát chất lượng",
+      "short": "Kiểm soát chất lượng vật liệu, quy trình thi công, tiêu chuẩn kỹ thuật và lỗi phát sinh tại công trình.",
+      "subtitle": "Vai trò thiên về kiểm tra, phòng ngừa lỗi và đảm bảo chất lượng thực tế.",
+      "role": "Kiểm tra việc tuân thủ tiêu chuẩn chất lượng trong thi công, vật liệu, thiết bị và quy trình thực hiện.",
+      "responsibilities": [
+        "Đảm bảo vật liệu và công việc thi công đạt yêu cầu kỹ thuật.",
+        "Phát hiện sai lỗi trước khi chuyển sang bước thi công tiếp theo.",
+        "Theo dõi biện pháp khắc phục và phòng ngừa lỗi lặp lại."
+      ],
+      "tasks": [
+        "Kiểm tra vật liệu đầu vào và chứng chỉ chất lượng.",
+        "Kiểm tra từng giai đoạn thi công theo quy trình.",
+        "Lập phiếu ghi nhận lỗi hoặc yêu cầu khắc phục.",
+        "Theo dõi kết quả thí nghiệm, kiểm định và nghiệm thu."
+      ],
+      "skills": [
+        "Kiểm soát chất lượng",
+        "Hiểu vật liệu xây dựng",
+        "Phân tích lỗi kỹ thuật",
+        "Theo dõi khắc phục lỗi"
+      ],
+      "degree": [
+        "Đại học xây dựng, vật liệu xây dựng, hạ tầng kỹ thuật hoặc ngành kỹ thuật liên quan.",
+        "Ưu tiên người có kinh nghiệm hiện trường và hiểu tiêu chuẩn nghiệm thu."
+      ],
+      "day": [
+        "Sáng kiểm tra danh sách vật liệu, công việc cần kiểm tra và hồ sơ liên quan.",
+        "Trong ngày kiểm tra hiện trường, đối chiếu tiêu chuẩn và ghi nhận lỗi.",
+        "Chiều làm việc với thi công, phòng thí nghiệm hoặc nhà cung cấp để xử lý vấn đề chất lượng."
+      ],
+      "next": "Có thể phát triển thành QAQC cấp cao, trưởng nhóm QAQC hoặc chuyên viên quản lý hệ thống chất lượng."
+    },
+    {
+      "key": "ky-su-nghiem-thu",
+      "title": "Kỹ sư nghiệm thu",
+      "short": "Chuẩn bị, kiểm tra và phối hợp nghiệm thu công việc xây dựng với tư vấn giám sát, chủ đầu tư và các bên liên quan.",
+      "subtitle": "Phù hợp người cẩn thận với hồ sơ, quy trình và bằng chứng chất lượng.",
+      "role": "Tổ chức nghiệm thu công việc xây dựng, đảm bảo hồ sơ, hiện trường và điều kiện nghiệm thu đáp ứng yêu cầu.",
+      "responsibilities": [
+        "Đảm bảo công việc chỉ được nghiệm thu khi đạt yêu cầu.",
+        "Chuẩn bị đầy đủ biên bản, bản vẽ, ảnh, chứng chỉ và tài liệu liên quan.",
+        "Phối hợp với hiện trường để xử lý các điểm chưa đạt trước khi nghiệm thu."
+      ],
+      "tasks": [
+        "Kiểm tra điều kiện nghiệm thu trước khi mời các bên.",
+        "Chuẩn bị biên bản nghiệm thu và tài liệu kèm theo.",
+        "Phối hợp nghiệm thu tại hiện trường.",
+        "Theo dõi các điểm cần sửa sau nghiệm thu."
+      ],
+      "skills": [
+        "Hồ sơ nghiệm thu",
+        "Kiểm tra hiện trường",
+        "Giao tiếp với tư vấn giám sát",
+        "Quản lý tài liệu"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng xây dựng, quản lý xây dựng hoặc ngành kỹ thuật liên quan.",
+        "Ưu tiên người có kinh nghiệm QAQC, thi công hoặc hồ sơ công trình."
+      ],
+      "day": [
+        "Sáng rà soát lịch nghiệm thu, hồ sơ và điều kiện hiện trường.",
+        "Trong ngày phối hợp nghiệm thu, ghi nhận ý kiến và yêu cầu chỉnh sửa.",
+        "Cuối ngày cập nhật biên bản, danh sách tồn tại và tình trạng hoàn thiện hồ sơ."
+      ],
+      "next": "Có thể phát triển lên QAQC cấp cao, trưởng nhóm QAQC hoặc kỹ sư hồ sơ chất lượng cấp cao."
+    },
+    {
+      "key": "ky-su-ho-so-chat-luong",
+      "title": "Kỹ sư hồ sơ chất lượng",
+      "short": "Quản lý hồ sơ chất lượng, biên bản nghiệm thu, chứng chỉ vật liệu, kết quả thí nghiệm và tài liệu bàn giao.",
+      "subtitle": "Vai trò quan trọng để dự án được thanh toán, nghiệm thu và bàn giao đúng quy định.",
+      "role": "Tổ chức, kiểm tra, lưu trữ và hoàn thiện toàn bộ hồ sơ chất lượng của dự án.",
+      "responsibilities": [
+        "Đảm bảo hồ sơ chất lượng đầy đủ, đúng mẫu, đúng trình tự và dễ truy xuất.",
+        "Theo dõi chứng chỉ vật liệu, kết quả thí nghiệm, biên bản nghiệm thu và hồ sơ hoàn công.",
+        "Phối hợp với QAQC hiện trường, thi công, QS và chủ đầu tư để hoàn thiện hồ sơ."
+      ],
+      "tasks": [
+        "Lập danh mục hồ sơ chất lượng.",
+        "Kiểm tra biên bản nghiệm thu và tài liệu đính kèm.",
+        "Theo dõi chứng chỉ, kết quả thí nghiệm và bản vẽ hoàn công.",
+        "Chuẩn bị hồ sơ bàn giao hoặc hồ sơ phục vụ thanh quyết toán."
+      ],
+      "skills": [
+        "Quản lý hồ sơ",
+        "Excel",
+        "Hiểu quy trình nghiệm thu",
+        "Cẩn thận và hệ thống"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học xây dựng, quản lý xây dựng, văn thư kỹ thuật hoặc ngành liên quan.",
+        "Phù hợp người cẩn thận, ngăn nắp và có khả năng kiểm soát tài liệu."
+      ],
+      "day": [
+        "Sáng kiểm tra danh sách hồ sơ cần hoàn thiện và tài liệu còn thiếu.",
+        "Trong ngày cập nhật biên bản, chứng chỉ, kết quả thí nghiệm và bản vẽ liên quan.",
+        "Cuối ngày lưu trữ, đối chiếu danh mục và nhắc các bên bổ sung hồ sơ còn thiếu."
+      ],
+      "next": "Có thể phát triển lên QAQC cấp cao, trưởng nhóm hồ sơ chất lượng hoặc quản lý chất lượng dự án."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Đọc bản vẽ",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Tiêu chuẩn kỹ thuật & nghiệm thu",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Hồ sơ chất lượng",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm soát lỗi thi công",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp với các bên dự án",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "AutoCAD",
+          "url": ""
+        },
+        {
+          "text": "Revit",
+          "url": ""
+        },
+        {
+          "text": "Navisworks",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý tài liệu dự án",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý lỗi và nghiệm thu",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ hành nghề giám sát thi công",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý chất lượng công trình",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn lao động",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo hệ thống ISO 9001",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "BIM phục vụ kiểm tra xung đột và chất lượng",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kỹ thuật xây dựng",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng kiểm toán chất lượng nội bộ",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Kiểm tra hồ sơ chất lượng",
+      "Trung bình",
+      "AI có thể hỗ trợ rà soát thiếu tài liệu, lỗi biểu mẫu, sai ngày tháng hoặc thiếu chữ ký, nhưng vẫn cần người hiểu quy trình nghiệm thu để xác nhận."
+    ],
+    [
+      "Phát hiện xung đột bản vẽ và lỗi thiết kế",
+      "Trung bình",
+      "BIM và phần mềm kiểm tra xung đột có thể phát hiện nhiều lỗi kỹ thuật, nhưng quyết định xử lý vẫn cần kỹ sư hiểu thi công thực tế."
+    ],
+    [
+      "Lập báo cáo lỗi và tình trạng nghiệm thu",
+      "Trung bình",
+      "AI có thể hỗ trợ tổng hợp ảnh, danh sách lỗi và báo cáo, nhưng dữ liệu đầu vào và kết luận chất lượng vẫn cần người kiểm tra."
+    ],
+    [
+      "Đánh giá chất lượng thi công tại hiện trường",
+      "Thấp",
+      "Công việc phụ thuộc vào hiện trạng thực tế, kinh nghiệm kỹ thuật, điều kiện thi công và trách nhiệm nghiệm thu nên khó tự động hóa hoàn toàn."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học BIM, công cụ quản lý lỗi, phần mềm quản lý tài liệu và hệ thống hồ sơ số.",
+      "Nâng cấp từ kiểm tra lỗi sang xây dựng quy trình phòng ngừa lỗi chất lượng.",
+      "Hiểu kỹ thuật thi công để đánh giá đúng nguyên nhân lỗi và biện pháp khắc phục.",
+      "Biết phân tích dữ liệu lỗi để cải tiến chất lượng, giảm sửa chữa và tránh lỗi lặp lại.",
+      "Phát triển tiếng Anh kỹ thuật để làm việc với dự án FDI, nhà thầu quốc tế hoặc tiêu chuẩn nước ngoài."
+    ]
+  },
+  "forecast": [
+    [
+      "Hồ sơ chất lượng sẽ ngày càng số hóa",
+      "Biên bản, ảnh nghiệm thu, chứng chỉ vật liệu, kết quả thí nghiệm và hồ sơ bàn giao sẽ dần được quản lý trên nền tảng số."
+    ],
+    [
+      "QAQC chỉ làm hồ sơ sẽ giảm lợi thế",
+      "Người chỉ sắp xếp biểu mẫu mà không hiểu kỹ thuật, tiêu chuẩn và lỗi thi công sẽ khó tăng thu nhập mạnh."
+    ],
+    [
+      "QAQC hiểu hệ thống chất lượng sẽ tăng giá trị",
+      "Doanh nghiệp cần người biết phòng ngừa lỗi, kiểm soát rủi ro, chuẩn hóa quy trình và bảo vệ chất lượng bàn giao."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Thi công hiện trường",
+      "url": "/nghe-nghiep/thi-cong-hien-truong",
+      "desc": "Phù hợp người muốn chuyển từ kiểm soát chất lượng sang tổ chức thi công, tiến độ, tổ đội và xử lý hiện trường."
+    },
+    {
+      "title": "HSE công trình",
+      "url": "/nghe-nghiep/hse-cong-trinh",
+      "desc": "Gần với QAQC ở tư duy kiểm soát rủi ro, quy trình, kiểm tra hiện trường và tuân thủ tiêu chuẩn."
+    },
+    {
+      "title": "Giám sát công trình",
+      "url": "/nghe-nghiep/giam-sat-cong-trinh",
+      "desc": "Phù hợp người muốn chuyển sang vai trò kiểm tra độc lập chất lượng, tiến độ và khối lượng cho chủ đầu tư hoặc tư vấn."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhiều dự án dân dụng, cao tầng, khu đô thị, nội thất, hạ tầng và nhà xưởng cần kỹ sư QAQC, nghiệm thu và hồ sơ chất lượng."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều tổng thầu, chủ đầu tư, công ty tư vấn, dự án dân dụng, hạ tầng và công trình công cộng."
+    ],
+    [
+      "Bình Dương mới",
+      "Cao",
+      "Nhu cầu lớn từ nhà xưởng, khu công nghiệp, logistics và dự án FDI yêu cầu hệ thống chất lượng chặt chẽ."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về công nghiệp, hạ tầng, logistics, sân bay, khu đô thị và chuỗi cung ứng."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Nhiều dự án cảng biển, logistics, công nghiệp, hạ tầng và FDI cần QAQC có kỷ luật hồ sơ tốt."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao vào giai đoạn nghiệm thu, bàn giao, kiểm tra chất lượng hoặc xử lý lỗi lớn.",
+        "Sai sót trong hồ sơ hoặc bỏ sót lỗi thi công có thể ảnh hưởng đến thanh toán, bàn giao và uy tín dự án.",
+        "Công việc thường phải cân bằng giữa yêu cầu chất lượng và áp lực tiến độ từ hiện trường."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "QAQC công trường có thể phải theo lịch thi công, nghiệm thu và bàn giao nên giờ giấc không luôn cố định.",
+        "Kỹ sư hồ sơ chất lượng thường ổn định hơn nhưng giai đoạn hoàn công, bàn giao có thể làm thêm giờ nhiều.",
+        "Khi lên quản lý chất lượng dự án hoặc trưởng phòng QAQC, áp lực trách nhiệm tăng nhưng quyền chủ động và thu nhập cũng tốt hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "QAQC hiện trường phải di chuyển nhiều, tiếp xúc nắng nóng, bụi, tiếng ồn và môi trường công trường.",
+        "QAQC hồ sơ dễ mỏi mắt, đau cổ, đau lưng do làm việc nhiều với máy tính và tài liệu.",
+        "Áp lực tranh luận lỗi chất lượng, nghiệm thu và deadline hồ sơ có thể gây căng thẳng tinh thần."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "QAQC giỏi thường không được chú ý khi mọi thứ suôn sẻ, nhưng chịu áp lực lớn khi xảy ra lỗi chất lượng.",
+        "Người quá mềm dễ bị cuốn theo tiến độ, người quá cứng lại dễ xung đột với thi công; nghề này cần sự cân bằng.",
+        "Muốn đi xa cần hiểu thi công, tiêu chuẩn, hồ sơ, con người và cách bảo vệ quan điểm kỹ thuật bằng bằng chứng."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ kiểm tra theo cảm tính mà không bám bản vẽ, tiêu chuẩn và quy trình nghiệm thu.",
+    "Làm hồ sơ đối phó, thiếu lưu vết, thiếu ảnh, thiếu chứng chỉ hoặc thiếu căn cứ kỹ thuật.",
+    "Không hiểu trình tự thi công nên phát hiện lỗi quá muộn.",
+    "Giao tiếp kém với kỹ sư hiện trường, tổ đội, tư vấn giám sát và chủ đầu tư.",
+    "Chỉ tập trung bắt lỗi mà không đề xuất biện pháp phòng ngừa và cải tiến chất lượng."
+  ],
+  "faq": [
+    [
+      "Nghề QAQC xây dựng có dễ xin việc không?",
+      "Có. Hầu hết dự án xây dựng dân dụng, công nghiệp, hạ tầng và nội thất đều cần QAQC để kiểm soát chất lượng, nghiệm thu và hồ sơ. Tuy nhiên, vị trí tốt thường yêu cầu hiểu kỹ thuật, bản vẽ, tiêu chuẩn nghiệm thu và hồ sơ chất lượng."
+    ],
+    [
+      "QAQC khác giám sát công trình như thế nào?",
+      "QAQC thường thuộc nhà thầu hoặc ban dự án, tập trung vào hệ thống chất lượng, kiểm tra nội bộ, hồ sơ và nghiệm thu. Giám sát công trình thường đại diện cho chủ đầu tư hoặc tư vấn để kiểm tra độc lập chất lượng, tiến độ và khối lượng."
+    ],
+    [
+      "Người mới học QAQC nên bắt đầu từ đâu?",
+      "Nên bắt đầu từ đọc bản vẽ, tiêu chuẩn nghiệm thu, quy trình thi công, hồ sơ chất lượng, vật liệu xây dựng, Excel và kỹ năng kiểm tra hiện trường."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm QAQC?",
+      "Thông thường cần khoảng 4–7 năm nếu có kinh nghiệm ở nhiều hạng mục, hiểu hồ sơ nghiệm thu, biết kiểm soát lỗi, hướng dẫn người khác và làm việc tốt với các bên dự án."
+    ],
+    [
+      "AI có thay thế QAQC xây dựng không?",
+      "AI có thể hỗ trợ kiểm tra hồ sơ, tổng hợp báo cáo, phát hiện lỗi dữ liệu và kiểm tra xung đột bản vẽ. Tuy nhiên, việc đánh giá chất lượng thực tế, nghiệm thu hiện trường, xử lý lỗi và chịu trách nhiệm kỹ thuật vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Xây dựng Hà Nội",
+      "strength": "Mạnh về xây dựng dân dụng, công nghiệp, quản lý xây dựng, kỹ thuật công trình và quản lý chất lượng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng kỹ thuật tốt, phù hợp với xây dựng, hạ tầng, vật liệu và quản lý chất lượng công trình.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kiến trúc TP.HCM",
+      "strength": "Phù hợp người muốn theo xây dựng, kiến trúc, nội thất, quản lý công trình và hồ sơ chất lượng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Giao thông Vận tải",
+      "strength": "Mạnh về công trình giao thông, cầu đường, hạ tầng và kiểm soát chất lượng thi công tuyến.",
+      "url": ""
+    }
+  ],
+  "conclusion": "QAQC xây dựng là nghề phù hợp với người cẩn thận, có tư duy kỹ thuật, thích kiểm tra chất lượng, nghiệm thu và hồ sơ công trình. Đây là vị trí quan trọng giúp dự án giảm lỗi, đảm bảo chất lượng bàn giao và tránh rủi ro pháp lý, kỹ thuật, chi phí. Để đi xa, người làm QAQC cần nâng cấp từ kiểm tra lỗi và làm hồ sơ sang quản lý hệ thống chất lượng, phân tích nguyên nhân lỗi, phòng ngừa rủi ro, chuẩn hóa quy trình và phối hợp hiệu quả với các bên trong dự án."
+}

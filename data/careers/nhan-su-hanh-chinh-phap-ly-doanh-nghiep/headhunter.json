@@ -1,0 +1,664 @@
+{
+  "context": {
+    "field": "Nhân sự – Hành chính – Pháp lý doanh nghiệp",
+    "fieldUrl": "/linh-vuc/nhan-su-hanh-chinh-phap-ly-doanh-nghiep",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Headhunter (Săn nhân tài)",
+  "lead": "Headhunter là nghề phù hợp với người giao tiếp tốt, có khả năng bán hàng, tìm kiếm ứng viên, hiểu thị trường lao động và chịu được áp lực doanh số. Đây là nghề nằm giữa tuyển dụng, tư vấn nhân sự và phát triển khách hàng doanh nghiệp. Người làm tốt không chỉ gửi hồ sơ ứng viên mà phải biết phân tích nhu cầu tuyển dụng, tiếp cận nhân sự phù hợp, tư vấn mức lương, quản lý kỳ vọng của doanh nghiệp và thuyết phục ứng viên ở các vị trí khó tuyển.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích giao tiếp",
+        "ci-good"
+      ],
+      [
+        "Có tố chất bán hàng",
+        "ci-good"
+      ],
+      [
+        "Kiên trì theo đuổi mục tiêu",
+        "ci-good"
+      ],
+      [
+        "Áp lực doanh số cao",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại gọi điện và từ chối",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Tư duy kinh doanh",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Rất cao"
+      ],
+      [
+        "Logic dữ liệu",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Biết lắng nghe nhu cầu tuyển dụng của doanh nghiệp và chuyển thành tiêu chí tìm ứng viên rõ ràng.",
+      "Có khả năng tìm kiếm, tiếp cận và xây dựng quan hệ với ứng viên thụ động.",
+      "Chịu được việc bị từ chối, thay đổi yêu cầu tuyển dụng và áp lực chỉ tiêu.",
+      "Hiểu thị trường lương, ngành nghề, động lực chuyển việc và tâm lý ứng viên."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Headhunter"
+    ],
+    [
+      "Tên tiếng Việt",
+      "Chuyên viên săn đầu người / Tư vấn tuyển dụng"
+    ],
+    [
+      "Tên quốc tế",
+      "Headhunter / Recruitment Consultant"
+    ],
+    [
+      "Lĩnh vực",
+      "Nhân sự – hành chính – pháp lý doanh nghiệp"
+    ],
+    [
+      "Nhóm tính chất",
+      "Tư vấn, tuyển dụng, bán hàng dịch vụ, phát triển quan hệ"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–38"
+    ],
+    [
+      "Môi trường",
+      "Công ty dịch vụ tuyển dụng, công ty săn đầu người, công ty tư vấn nhân sự, doanh nghiệp có nhu cầu tuyển dụng cấp cao"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật thị trường lao động",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Ứng viên cấp chuyên viên đến quản lý, giám đốc nhân sự, trưởng bộ phận, chủ doanh nghiệp, cộng đồng ngành nghề, trường đào tạo, hiệp hội nghề nghiệp"
+    ]
+  ],
+  "path": [
+    {
+      "key": "recruitment-consultant",
+      "title": "Tư vấn tuyển dụng",
+      "income": "8–18 triệu/tháng + hoa hồng",
+      "desc": "Cấp khởi đầu trong nghề headhunter, phụ trách tìm kiếm ứng viên, gọi điện sàng lọc, gửi hồ sơ và hỗ trợ quy trình phỏng vấn.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học cách hiểu mô tả công việc, tìm ứng viên, gọi điện hiệu quả và theo sát quy trình tuyển dụng thay vì chỉ gửi nhiều hồ sơ.",
+      "tasks": [
+        "Tìm kiếm ứng viên từ mạng lưới, nền tảng tuyển dụng và giới thiệu nội bộ",
+        "Gọi điện sàng lọc ứng viên",
+        "Cập nhật hồ sơ ứng viên và tình trạng tuyển dụng",
+        "Hỗ trợ đặt lịch phỏng vấn và theo dõi phản hồi"
+      ],
+      "skills": [
+        "Tìm kiếm ứng viên",
+        "Gọi điện tư vấn",
+        "Sàng lọc hồ sơ",
+        "Quản lý dữ liệu ứng viên"
+      ],
+      "next": [
+        "Hiểu quy trình tuyển dụng đầu cuối",
+        "Biết phân tích mô tả công việc và tiêu chí ứng viên",
+        "Xây dựng nguồn ứng viên cho một số ngành chính",
+        "Rèn kỹ năng gọi điện, đặt câu hỏi và ghi chú thông tin chính xác"
+      ],
+      "fdi": {
+        "salary": "12–25 triệu/tháng + hoa hồng",
+        "english": "Cần đọc hiểu mô tả công việc, trao đổi email và phỏng vấn sơ bộ bằng tiếng Anh ở mức cơ bản đến khá.",
+        "skills": "Tìm kiếm ứng viên, quản lý dữ liệu, giao tiếp chuyên nghiệp, hiểu văn hóa tuyển dụng doanh nghiệp nước ngoài.",
+        "discipline": "Yêu cầu cao về tốc độ phản hồi, bảo mật thông tin ứng viên, cập nhật dữ liệu và tác phong chuyên nghiệp."
+      }
+    },
+    {
+      "key": "senior-recruitment-consultant",
+      "title": "Tư vấn tuyển dụng cấp cao",
+      "income": "18–35 triệu/tháng + hoa hồng",
+      "desc": "Phụ trách các vị trí khó hơn, làm việc sâu hơn với khách hàng doanh nghiệp và có khả năng tư vấn thị trường, mức lương, nguồn ứng viên và chiến lược tiếp cận.",
+      "insight": "Đây là bước chuyển từ người tìm ứng viên sang người tư vấn tuyển dụng. Người làm tốt cần hiểu ngành, hiểu khách hàng, biết quản lý kỳ vọng và tăng tỷ lệ tuyển thành công.",
+      "tasks": [
+        "Tiếp nhận và phân tích yêu cầu tuyển dụng từ khách hàng",
+        "Tìm kiếm và tiếp cận ứng viên thụ động",
+        "Tư vấn mức lương, thị trường và độ khó của vị trí",
+        "Theo dõi phỏng vấn, thương lượng đề nghị nhận việc và ngày đi làm"
+      ],
+      "skills": [
+        "Tư vấn tuyển dụng",
+        "Tìm kiếm ứng viên cấp cao",
+        "Đàm phán lương",
+        "Quản lý khách hàng"
+      ],
+      "next": [
+        "Xây dựng nhóm ngành chuyên môn rõ ràng",
+        "Có tệp ứng viên chất lượng và được cập nhật thường xuyên",
+        "Biết xử lý từ chối, phản đề nghị và thay đổi yêu cầu",
+        "Bắt đầu hướng dẫn tư vấn viên mới"
+      ],
+      "fdi": {
+        "salary": "25–50 triệu/tháng + hoa hồng",
+        "english": "Cần tiếng Anh làm việc tốt để trao đổi với quản lý tuyển dụng, ứng viên cấp cao và khách hàng nước ngoài.",
+        "skills": "Tư vấn thị trường, tìm kiếm nhân sự cấp cao, quản lý quy trình tuyển dụng, thương lượng đề nghị nhận việc.",
+        "discipline": "Yêu cầu chuyên nghiệp trong bảo mật, phản hồi đúng hạn, theo dõi dữ liệu và giữ uy tín với cả khách hàng lẫn ứng viên."
+      }
+    },
+    {
+      "key": "headhunt-team-leader",
+      "title": "Trưởng nhóm headhunt",
+      "income": "30–60 triệu/tháng + thưởng nhóm",
+      "desc": "Quản lý một nhóm tư vấn tuyển dụng, chịu trách nhiệm phân bổ vị trí, huấn luyện thành viên, kiểm soát tiến độ tuyển dụng và đảm bảo doanh số nhóm.",
+      "insight": "Trưởng nhóm không chỉ tuyển tốt mà phải giúp người khác tuyển tốt. Vai trò này cần năng lực huấn luyện, quản lý chỉ tiêu, phân tích phễu tuyển dụng và duy trì chất lượng dịch vụ.",
+      "tasks": [
+        "Phân bổ khách hàng và vị trí tuyển dụng cho thành viên",
+        "Theo dõi chỉ tiêu, tỷ lệ gửi hồ sơ, phỏng vấn và nhận việc",
+        "Huấn luyện kỹ năng tìm kiếm, gọi điện, tư vấn và đàm phán",
+        "Hỗ trợ xử lý các vị trí khó hoặc khách hàng quan trọng"
+      ],
+      "skills": [
+        "Quản lý nhóm tuyển dụng",
+        "Huấn luyện nhân viên",
+        "Quản lý chỉ tiêu",
+        "Phân tích phễu tuyển dụng"
+      ],
+      "next": [
+        "Biết xây dựng quy trình làm việc cho nhóm",
+        "Có khả năng dự báo doanh số và rủi ro tuyển dụng",
+        "Quản lý quan hệ với khách hàng lớn",
+        "Rèn năng lực tuyển dụng, đào tạo và giữ chân tư vấn viên"
+      ],
+      "fdi": {
+        "salary": "45–80 triệu/tháng + thưởng nhóm",
+        "english": "Cần tiếng Anh tốt để họp với khách hàng, báo cáo kết quả và huấn luyện nhóm phục vụ các tài khoản quốc tế.",
+        "skills": "Quản lý nhóm, phân tích dữ liệu tuyển dụng, quản lý tài khoản khách hàng, đào tạo tư vấn viên.",
+        "discipline": "Áp lực cao về chỉ tiêu, chất lượng hồ sơ, bảo mật dữ liệu và trải nghiệm ứng viên."
+      }
+    },
+    {
+      "key": "headhunt-manager",
+      "title": "Quản lý headhunt",
+      "income": "50–100 triệu/tháng + thưởng kinh doanh",
+      "desc": "Quản lý hoạt động headhunt ở cấp bộ phận hoặc nhóm ngành, chịu trách nhiệm doanh thu, khách hàng, chất lượng dịch vụ, đội ngũ tư vấn và chiến lược phát triển thị trường.",
+      "insight": "Ở cấp quản lý, năng lực tuyển dụng chỉ là nền tảng. Điều quan trọng hơn là phát triển khách hàng, quản trị đội ngũ, thiết kế dịch vụ, kiểm soát doanh thu và xây dựng uy tín thị trường.",
+      "tasks": [
+        "Xây dựng kế hoạch doanh thu và phát triển khách hàng",
+        "Quản lý đội ngũ tư vấn tuyển dụng",
+        "Thiết lập quy trình dịch vụ, báo cáo và chăm sóc khách hàng",
+        "Giải quyết các trường hợp khó về khách hàng, ứng viên, bảo hành tuyển dụng và phí dịch vụ"
+      ],
+      "skills": [
+        "Quản lý kinh doanh dịch vụ tuyển dụng",
+        "Phát triển khách hàng doanh nghiệp",
+        "Quản trị đội ngũ",
+        "Xây dựng quy trình dịch vụ"
+      ],
+      "next": [
+        "Nắm vững chiến lược ngành và phân khúc khách hàng",
+        "Có khả năng quản lý lợi nhuận, chi phí và năng suất đội ngũ",
+        "Xây dựng thương hiệu tuyển dụng chuyên ngành cho công ty",
+        "Phát triển năng lực điều hành cấp cao"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng + thưởng kinh doanh",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với khách hàng khu vực, tập đoàn đa quốc gia và ứng viên cấp quản lý.",
+        "skills": "Quản lý tài khoản lớn, phát triển kinh doanh, quản trị hiệu suất, xây dựng đội ngũ và quy trình dịch vụ.",
+        "discipline": "Chịu trách nhiệm rõ ràng về doanh thu, lợi nhuận, chất lượng dịch vụ và rủi ro uy tín."
+      }
+    },
+    {
+      "key": "headhunt-director",
+      "title": "Giám đốc headhunt",
+      "income": "80–250+ triệu/tháng + thưởng lợi nhuận",
+      "desc": "Cấp cao trong lộ trình headhunter, chịu trách nhiệm chiến lược kinh doanh, định vị dịch vụ, phát triển thị trường, quản trị đội ngũ, khách hàng lớn và lợi nhuận của mảng săn đầu người.",
+      "insight": "Ở cấp giám đốc, headhunter trở thành nhà điều hành dịch vụ nhân sự. Thành công phụ thuộc vào chiến lược thị trường, thương hiệu, mạng lưới lãnh đạo, chất lượng đội ngũ và khả năng tạo doanh thu bền vững.",
+      "tasks": [
+        "Xây dựng chiến lược phát triển mảng headhunt",
+        "Quản lý doanh thu, lợi nhuận và danh mục khách hàng",
+        "Thiết lập quan hệ với lãnh đạo doanh nghiệp và đối tác chiến lược",
+        "Phát triển đội ngũ quản lý, tiêu chuẩn dịch vụ và thương hiệu thị trường"
+      ],
+      "skills": [
+        "Chiến lược kinh doanh dịch vụ nhân sự",
+        "Lãnh đạo cấp cao",
+        "Quản trị lợi nhuận",
+        "Xây dựng mạng lưới lãnh đạo doanh nghiệp"
+      ],
+      "next": [
+        "Mở công ty headhunt riêng",
+        "Phát triển sang tư vấn nhân sự cấp cao",
+        "Điều hành công ty dịch vụ nhân sự",
+        "Trở thành cố vấn nhân sự hoặc cố vấn tuyển dụng cho doanh nghiệp"
+      ],
+      "fdi": {
+        "salary": "150–350+ triệu/tháng tùy quy mô doanh nghiệp và kết quả kinh doanh",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành để làm việc với tập đoàn, lãnh đạo khu vực và khách hàng quốc tế.",
+        "skills": "Chiến lược dịch vụ, quản trị kinh doanh, phát triển khách hàng lớn, thương hiệu, lãnh đạo và kiểm soát lợi nhuận.",
+        "discipline": "Áp lực rất cao về tăng trưởng, uy tín, chất lượng dịch vụ, bảo mật thông tin và giữ chân đội ngũ chủ lực."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-san-dau-nguoi",
+      "title": "Chuyên viên săn đầu người",
+      "short": "Tìm kiếm, tiếp cận và thuyết phục ứng viên phù hợp cho các vị trí khó tuyển.",
+      "subtitle": "Phù hợp người giao tiếp tốt, kiên trì và thích kết nối con người.",
+      "role": "Chủ động tìm kiếm ứng viên đang đi làm, đánh giá mức độ phù hợp và kết nối họ với cơ hội nghề nghiệp phù hợp.",
+      "responsibilities": [
+        "Tạo nguồn ứng viên chất lượng cho các vị trí được giao.",
+        "Tiếp cận và duy trì quan hệ với ứng viên tiềm năng.",
+        "Cung cấp thông tin trung thực, rõ ràng về cơ hội việc làm."
+      ],
+      "tasks": [
+        "Tìm ứng viên trên nền tảng tuyển dụng, mạng xã hội nghề nghiệp và nguồn giới thiệu.",
+        "Gọi điện hoặc nhắn tin tiếp cận ứng viên.",
+        "Sàng lọc kinh nghiệm, mức lương, động lực chuyển việc và kỳ vọng nghề nghiệp.",
+        "Cập nhật dữ liệu ứng viên và theo dõi tiến độ ứng tuyển."
+      ],
+      "skills": [
+        "Tìm kiếm ứng viên",
+        "Gọi điện tiếp cận",
+        "Đặt câu hỏi sàng lọc",
+        "Quản lý dữ liệu ứng viên"
+      ],
+      "degree": [
+        "Đại học các ngành nhân sự, quản trị kinh doanh, tâm lý, ngoại ngữ, truyền thông hoặc ngành liên quan là lợi thế.",
+        "Có thể trái ngành nếu có kỹ năng giao tiếp, bán hàng và học nhanh về thị trường lao động."
+      ],
+      "day": [
+        "Sáng rà soát vị trí cần tuyển, danh sách ứng viên và kế hoạch tiếp cận.",
+        "Trong ngày tìm kiếm ứng viên, gọi điện, ghi chú thông tin và gửi hồ sơ phù hợp.",
+        "Cuối ngày cập nhật hệ thống, theo dõi phản hồi và chuẩn bị nguồn ứng viên mới."
+      ],
+      "next": "Muốn phát triển cần học tư vấn tuyển dụng, phân tích nhu cầu khách hàng, đàm phán lương và quản lý quy trình tuyển dụng."
+    },
+    {
+      "key": "tu-van-tuyen-dung",
+      "title": "Tư vấn tuyển dụng",
+      "short": "Tư vấn cho doanh nghiệp và ứng viên trong quá trình tuyển dụng, phỏng vấn, thương lượng và nhận việc.",
+      "subtitle": "Vai trò trung tâm trong công ty headhunt.",
+      "role": "Kết nối nhu cầu tuyển dụng của doanh nghiệp với ứng viên phù hợp, đồng thời tư vấn để hai bên ra quyết định hiệu quả.",
+      "responsibilities": [
+        "Hiểu đúng yêu cầu tuyển dụng và văn hóa doanh nghiệp.",
+        "Tư vấn ứng viên về cơ hội, lộ trình và kỳ vọng lương.",
+        "Theo sát quy trình từ tiếp nhận yêu cầu đến khi ứng viên nhận việc."
+      ],
+      "tasks": [
+        "Trao đổi với khách hàng về yêu cầu tuyển dụng.",
+        "Lọc hồ sơ, phỏng vấn sơ bộ và đánh giá mức độ phù hợp.",
+        "Gửi hồ sơ ứng viên và theo dõi lịch phỏng vấn.",
+        "Hỗ trợ thương lượng lương, ngày nhận việc và xử lý từ chối."
+      ],
+      "skills": [
+        "Tư vấn khách hàng",
+        "Phỏng vấn sơ bộ",
+        "Đánh giá ứng viên",
+        "Theo dõi quy trình tuyển dụng"
+      ],
+      "degree": [
+        "Đại học nhân sự, quản trị kinh doanh, kinh tế, ngoại ngữ, tâm lý hoặc ngành liên quan.",
+        "Kinh nghiệm bán hàng, chăm sóc khách hàng hoặc tuyển dụng nội bộ là lợi thế."
+      ],
+      "day": [
+        "Sáng kiểm tra tiến độ các vị trí, phản hồi của khách hàng và ứng viên.",
+        "Trong ngày phỏng vấn sơ bộ, gửi hồ sơ, đặt lịch và xử lý tình huống phát sinh.",
+        "Cuối ngày cập nhật trạng thái tuyển dụng và báo cáo kết quả."
+      ],
+      "next": "Có thể phát triển lên tư vấn tuyển dụng cấp cao nếu có khả năng xử lý vị trí khó, tư vấn thị trường và đạt chỉ tiêu ổn định."
+    },
+    {
+      "key": "chuyen-vien-tuyen-dung-cap-cao",
+      "title": "Chuyên viên tuyển dụng cấp cao",
+      "short": "Phụ trách các vị trí chuyên môn cao, quản lý cấp trung hoặc vị trí khó tuyển.",
+      "subtitle": "Cần hiểu ngành, hiểu lương, biết tư vấn và có mạng lưới ứng viên tốt.",
+      "role": "Tìm kiếm, đánh giá và tư vấn tuyển dụng cho các vị trí có yêu cầu cao về kinh nghiệm, kỹ năng hoặc độ hiếm trên thị trường.",
+      "responsibilities": [
+        "Đảm bảo nguồn ứng viên chất lượng cho vị trí khó.",
+        "Tư vấn khách hàng về độ khó, mức lương và chiến lược tuyển dụng.",
+        "Quản lý kỳ vọng của ứng viên và doanh nghiệp trong toàn bộ quy trình."
+      ],
+      "tasks": [
+        "Phân tích thị trường ứng viên cho từng vị trí.",
+        "Tiếp cận ứng viên thụ động hoặc ứng viên cấp quản lý.",
+        "Đánh giá năng lực, động lực, mức lương và mức độ phù hợp văn hóa.",
+        "Hỗ trợ thương lượng đề nghị nhận việc và giữ ứng viên đến ngày đi làm."
+      ],
+      "skills": [
+        "Tìm kiếm nhân sự cấp cao",
+        "Tư vấn thị trường lương",
+        "Đàm phán",
+        "Quản lý quan hệ ứng viên"
+      ],
+      "degree": [
+        "Đại học nhân sự, kinh tế, quản trị kinh doanh, ngoại ngữ hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm trong một nhóm ngành cụ thể như công nghệ, sản xuất, tài chính, bán hàng, xây dựng hoặc chăm sóc sức khỏe."
+      ],
+      "day": [
+        "Sáng rà soát các vị trí ưu tiên, nguồn ứng viên và phản hồi từ khách hàng.",
+        "Trong ngày gọi ứng viên cấp cao, trao đổi sâu về cơ hội và xử lý các điểm nghẽn trong quy trình.",
+        "Cuối ngày cập nhật dữ liệu, dự báo khả năng chốt và kế hoạch tiếp cận tiếp theo."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm headhunt nếu biết huấn luyện người mới, quản lý chỉ tiêu và xây dựng nguồn ứng viên bền vững."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tìm kiếm ứng viên",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp và thuyết phục",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Tư vấn tuyển dụng",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Phát triển khách hàng doanh nghiệp",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý dữ liệu tuyển dụng",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ",
+      "items": [
+        {
+          "text": "LinkedIn",
+          "url": ""
+        },
+        {
+          "text": "VietnamWorks",
+          "url": ""
+        },
+        {
+          "text": "CareerViet",
+          "url": ""
+        },
+        {
+          "text": "TopCV",
+          "url": ""
+        },
+        {
+          "text": "Google Sheets / Excel",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống quản lý ứng viên",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ nhân sự",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ tuyển dụng chuyên nghiệp",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ phỏng vấn theo năng lực",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ bán hàng B2B",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh tuyển dụng",
+          "url": ""
+        },
+        {
+          "text": "Hiểu luật lao động cơ bản",
+          "url": ""
+        },
+        {
+          "text": "Xây dựng thương hiệu cá nhân trong ngành tuyển dụng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tìm kiếm và lọc hồ sơ cơ bản",
+      "Cao",
+      "AI có thể hỗ trợ tìm hồ sơ, đọc hồ sơ, tóm tắt kinh nghiệm và gợi ý mức độ phù hợp ban đầu."
+    ],
+    [
+      "Viết tin nhắn tiếp cận ứng viên",
+      "Cao",
+      "AI có thể hỗ trợ viết tin nhắn, email, mô tả công việc và kịch bản gọi điện, nhưng vẫn cần con người cá nhân hóa và xử lý phản hồi."
+    ],
+    [
+      "Quản lý dữ liệu và báo cáo tuyển dụng",
+      "Trung bình – cao",
+      "Hệ thống tuyển dụng và AI có thể tự động hóa báo cáo, nhắc việc, phân loại ứng viên và dự báo điểm nghẽn trong quy trình."
+    ],
+    [
+      "Tư vấn, thuyết phục và đàm phán",
+      "Thấp – trung bình",
+      "AI hỗ trợ thông tin, nhưng việc xây dựng niềm tin, xử lý từ chối, thương lượng và đọc động lực ứng viên vẫn phụ thuộc nhiều vào con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng AI để tăng tốc tìm kiếm, soạn tin nhắn, tóm tắt hồ sơ và quản lý dữ liệu thay vì làm thủ công toàn bộ.",
+      "Nâng cấp từ người gửi hồ sơ sang tư vấn tuyển dụng có hiểu biết ngành, lương, thị trường và tâm lý ứng viên.",
+      "Xây dựng mạng lưới ứng viên chất lượng, đặc biệt là ứng viên thụ động và nhân sự cấp quản lý.",
+      "Phát triển kỹ năng bán hàng doanh nghiệp B2B, phát triển khách hàng và chăm sóc tài khoản doanh nghiệp.",
+      "Tăng năng lực bảo mật thông tin, đánh giá ứng viên và tư vấn đạo đức nghề nghiệp."
+    ]
+  },
+  "forecast": [
+    [
+      "Tuyển dụng ngày càng dựa trên dữ liệu",
+      "Doanh nghiệp sẽ ưu tiên tốc độ, chất lượng nguồn ứng viên, tỷ lệ nhận việc, chi phí tuyển dụng và trải nghiệm ứng viên thay vì chỉ số lượng hồ sơ."
+    ],
+    [
+      "AI làm giảm giá trị của headhunter chỉ biết tìm hồ sơ",
+      "Các phần việc tìm kiếm, lọc hồ sơ và viết tin nhắn sẽ được tự động hóa nhiều hơn, khiến người làm nghề phải nâng cấp lên tư vấn, đàm phán và quản lý quan hệ."
+    ],
+    [
+      "Nhu cầu tuyển nhân sự khó vẫn duy trì",
+      "Các vị trí cấp cao, vị trí hiếm, vị trí cần bảo mật hoặc cần tiếp cận ứng viên thụ động vẫn cần headhunter có mạng lưới và kỹ năng thuyết phục."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Tuyển dụng – Talent Acquisition",
+      "url": "/nghe-nghiep/tuyen-dung-talent-acquisition",
+      "desc": "Phù hợp người muốn chuyển vào doanh nghiệp, tập trung xây dựng nguồn ứng viên, thương hiệu tuyển dụng và quy trình tuyển dụng nội bộ."
+    },
+    {
+      "title": "Bán hàng doanh nghiệp (B2B Sales)",
+      "url": "/nghe-nghiep/ban-hang-doanh-nghiep-b2b",
+      "desc": "Phù hợp người mạnh về tư vấn, gọi điện, phát triển khách hàng doanh nghiệp và chốt hợp đồng dịch vụ."
+    },
+    {
+      "title": "Business Development (Phát triển kinh doanh)",
+      "url": "/nghe-nghiep/business-development",
+      "desc": "Hướng chuyển tốt cho người muốn mở rộng sang phát triển thị trường, đối tác, khách hàng lớn và chiến lược tăng trưởng."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Thị trường lớn nhất cho headhunter nhờ tập trung nhiều doanh nghiệp dịch vụ, công nghệ, tài chính, sản xuất, bán lẻ, bất động sản, logistics và khu công nghiệp sau sáp nhập."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhu cầu mạnh từ tập đoàn, ngân hàng, công nghệ, thương mại, giáo dục, dịch vụ chuyên nghiệp và các vị trí quản lý cấp trung – cấp cao."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Nhiều doanh nghiệp sản xuất, điện tử, FDI và chuỗi cung ứng tạo nhu cầu tuyển dụng kỹ sư, quản lý nhà máy, nhân sự chất lượng và vị trí song ngữ."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về công nghiệp, logistics, sản xuất, hạ tầng và chuỗi cung ứng, phù hợp với headhunter chuyên nhóm ngành kỹ thuật, vận hành và quản lý nhà máy."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Có nhu cầu từ cảng biển, logistics, công nghiệp, sản xuất, hạ tầng và doanh nghiệp FDI."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao vì nghề gắn với chỉ tiêu doanh thu, số lượng vị trí tuyển thành công và tốc độ phản hồi.",
+        "Ứng viên có thể đổi ý, nhận phản đề nghị hoặc bỏ phỏng vấn, khiến quy trình kéo dài.",
+        "Khách hàng có thể thay đổi yêu cầu, dừng tuyển hoặc kỳ vọng quá cao so với thị trường."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Thời gian làm việc có thể kéo dài ngoài giờ hành chính vì ứng viên thường rảnh vào buổi tối hoặc cuối tuần.",
+        "Giai đoạn gần chốt ứng viên, thương lượng lương hoặc xử lý từ chối thường cần phản hồi rất nhanh.",
+        "Khi lên quản lý, áp lực doanh số tăng nhưng có quyền chủ động hơn về khách hàng, đội ngũ và chiến lược."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Gọi điện nhiều, làm việc với áp lực chỉ tiêu và bị từ chối thường xuyên có thể gây căng thẳng tinh thần.",
+        "Ngồi máy tính lâu để tìm ứng viên, cập nhật dữ liệu và theo dõi quy trình dễ gây mỏi mắt, đau cổ và đau lưng.",
+        "Cần quản lý cảm xúc tốt để không bị cuốn vào thất bại từng hồ sơ hoặc từng vị trí."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Headhunter không chỉ là tuyển dụng mà còn là bán hàng dịch vụ tuyển dụng.",
+        "Người chỉ biết gửi hồ sơ sẽ khó đi xa; người hiểu khách hàng, ứng viên và thị trường mới có thu nhập cao.",
+        "Uy tín cá nhân rất quan trọng vì ứng viên và khách hàng thường nhớ cách bạn tư vấn, bảo mật và xử lý vấn đề."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ gửi nhiều hồ sơ mà không hiểu nhu cầu thật của khách hàng.",
+    "Không cập nhật dữ liệu ứng viên, làm mất dấu quy trình và cơ hội chốt.",
+    "Tiếp cận ứng viên quá máy móc, thiếu cá nhân hóa và thiếu tôn trọng bảo mật.",
+    "Không hiểu ngành nghề đang tuyển nên đánh giá sai ứng viên.",
+    "Chỉ tập trung vào hoa hồng ngắn hạn mà bỏ qua uy tín với ứng viên và khách hàng."
+  ],
+  "faq": [
+    [
+      "Headhunter có phải là nhân sự nội bộ không?",
+      "Không hoàn toàn. Headhunter thường làm trong công ty dịch vụ tuyển dụng hoặc công ty săn đầu người, nhận yêu cầu từ doanh nghiệp khách hàng và tìm ứng viên phù hợp. Nhân sự nội bộ tuyển cho chính công ty của mình."
+    ],
+    [
+      "Nghề headhunter có dễ xin việc không?",
+      "Có cơ hội cho người mới, đặc biệt nếu có giao tiếp tốt, chịu áp lực và có tố chất bán hàng. Tuy nhiên, để trụ lâu cần đạt chỉ tiêu, xây dựng nguồn ứng viên và xử lý tốt mối quan hệ với khách hàng."
+    ],
+    [
+      "Thu nhập headhunter có cao không?",
+      "Có thể cao nếu làm tốt vì nhiều công ty có hoa hồng theo kết quả tuyển dụng. Tuy nhiên thu nhập biến động mạnh theo năng lực, ngành phụ trách, số lượng vị trí chốt thành công và chính sách thưởng."
+    ],
+    [
+      "Người trái ngành có làm headhunter được không?",
+      "Có. Người từng làm bán hàng, chăm sóc khách hàng, tư vấn, giáo dục, truyền thông hoặc nhân sự đều có thể chuyển sang nếu chịu học về tuyển dụng, thị trường lao động và kỹ năng tìm ứng viên."
+    ],
+    [
+      "AI có thay thế headhunter không?",
+      "AI sẽ thay thế nhiều phần việc tìm hồ sơ, lọc dữ liệu và viết tin nhắn cơ bản. Nhưng các phần việc cần niềm tin, tư vấn, thuyết phục, đàm phán và xử lý tình huống vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng mạnh về quản trị nhân lực, kinh tế, quản trị kinh doanh và thị trường lao động.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Phù hợp người muốn theo nhân sự, quản trị kinh doanh, tư vấn, bán hàng doanh nghiệp B2B và dịch vụ chuyên nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Thương mại",
+      "strength": "Có nền tảng tốt về quản trị kinh doanh, thương mại, nhân sự và dịch vụ khách hàng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Lao động – Xã hội",
+      "strength": "Phù hợp người muốn học sâu về quản trị nhân lực, lao động, tiền lương và quan hệ lao động.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Headhunter là nghề có thu nhập dài hạn hấp dẫn nhưng áp lực cao, phù hợp với người giao tiếp tốt, kiên trì, có tố chất bán hàng và thích làm việc với con người. Để phát triển bền vững, người làm nghề cần vượt khỏi việc tìm và gửi hồ sơ, nâng cấp lên tư vấn tuyển dụng, phát triển khách hàng, xây dựng mạng lưới ứng viên, sử dụng dữ liệu và AI hiệu quả, đồng thời giữ uy tín nghề nghiệp với cả doanh nghiệp lẫn ứng viên."
+}

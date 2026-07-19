@@ -1,0 +1,696 @@
+{
+  "context": {
+    "field": "Công nghệ thông tin – Dữ liệu – AI",
+    "fieldUrl": "/linh-vuc/cong-nghe-thong-tin-du-lieu-ai",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Data Scientist (Khoa học dữ liệu)",
+  "lead": "Data Scientist là nghề phù hợp với người mạnh về tư duy phân tích, thống kê, lập trình và muốn dùng dữ liệu để xây dựng mô hình dự đoán, hệ thống gợi ý, phát hiện bất thường hoặc ứng dụng AI vào bài toán kinh doanh. Đây là nghề có giá trị cao trong công nghệ, tài chính, thương mại điện tử, ngân hàng, bảo hiểm, logistics, y tế, sản xuất và các doanh nghiệp chuyển đổi số. Tuy nhiên, để đi xa, Data Scientist cần vượt khỏi việc thử mô hình đơn lẻ, phát triển năng lực hiểu bài toán kinh doanh, thiết kế thí nghiệm, đánh giá mô hình, triển khai mô hình vào thực tế, quản trị rủi ro AI và phối hợp với kỹ thuật, sản phẩm, dữ liệu và lãnh đạo.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "8/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Giỏi tư duy phân tích",
+        "ci-good"
+      ],
+      [
+        "Thích mô hình và dữ liệu",
+        "ci-good"
+      ],
+      [
+        "Kiên trì thử nghiệm",
+        "ci-good"
+      ],
+      [
+        "Yêu cầu nền tảng toán – lập trình",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người chỉ muốn làm báo cáo đơn giản",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic số liệu",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy nghiên cứu",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu bài toán kinh doanh trước khi chọn mô hình.",
+      "Có nền tảng thống kê, xác suất, học máy và lập trình đủ vững.",
+      "Biết kiểm tra chất lượng dữ liệu, sai lệch dữ liệu và giới hạn của mô hình.",
+      "Không chỉ tạo mô hình tốt trên dữ liệu thử nghiệm mà biết đưa mô hình vào sử dụng thực tế.",
+      "Có khả năng giải thích kết quả mô hình cho người không chuyên kỹ thuật."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Data Scientist"
+    ],
+    [
+      "Tên quốc tế",
+      "Data Scientist"
+    ],
+    [
+      "Lĩnh vực",
+      "Công nghệ thông tin – dữ liệu – AI"
+    ],
+    [
+      "Nhóm tính chất",
+      "Dữ liệu, thống kê, học máy, AI ứng dụng, mô hình dự đoán"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–42"
+    ],
+    [
+      "Môi trường",
+      "Công ty công nghệ, ngân hàng, tài chính, thương mại điện tử, phòng dữ liệu, phòng AI, trung tâm phân tích nâng cao"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật công nghệ",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Data Analyst, kỹ sư dữ liệu, AI Engineer, kỹ sư phần mềm, Product Manager, Business Analyst, chuyên gia nghiệp vụ, quản lý sản phẩm, quản lý rủi ro, lãnh đạo kinh doanh"
+    ]
+  ],
+  "path": [
+    {
+      "key": "data-scientist",
+      "title": "Data Scientist",
+      "income": "20–40 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề khoa học dữ liệu, thường phụ trách khai phá dữ liệu, xây dựng mô hình dự đoán cơ bản, phân tích dữ liệu nâng cao và hỗ trợ các phòng ban ứng dụng dữ liệu vào quyết định.",
+      "insight": "Đây là giai đoạn xây nền. Người mới không nên chỉ chạy mô hình theo thư viện có sẵn mà cần hiểu dữ liệu, thống kê, cách đánh giá mô hình và bài toán kinh doanh phía sau.",
+      "tasks": [
+        "Khám phá và làm sạch dữ liệu",
+        "Xây dựng mô hình học máy cơ bản",
+        "Đánh giá độ chính xác và độ tin cậy của mô hình",
+        "Phân tích dữ liệu nâng cao theo yêu cầu kinh doanh",
+        "Trình bày kết quả mô hình cho nhóm dữ liệu hoặc phòng ban liên quan"
+      ],
+      "skills": [
+        "Python",
+        "SQL",
+        "Thống kê ứng dụng",
+        "Học máy cơ bản",
+        "Trực quan hóa dữ liệu"
+      ],
+      "next": [
+        "Nắm chắc Python, SQL, xác suất, thống kê và học máy cơ bản",
+        "Hiểu quy trình xử lý dữ liệu từ đầu vào đến đánh giá mô hình",
+        "Biết chọn chỉ số đánh giá mô hình phù hợp với bài toán",
+        "Có khả năng giải thích kết quả mô hình bằng ngôn ngữ kinh doanh",
+        "Xây dựng được dự án thực tế có dữ liệu, mô hình, đánh giá và khuyến nghị rõ ràng"
+      ],
+      "fdi": {
+        "salary": "35–70 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, bài nghiên cứu, mô tả bài toán, yêu cầu dữ liệu và báo cáo bằng tiếng Anh.",
+        "skills": "Python, SQL, thống kê, học máy, xử lý dữ liệu, trực quan hóa dữ liệu và khả năng trình bày phân tích.",
+        "discipline": "Yêu cầu cao về kiểm chứng kết quả, lưu vết thí nghiệm, bảo mật dữ liệu và phối hợp với nhóm kỹ thuật quốc tế."
+      }
+    },
+    {
+      "key": "senior-data-scientist",
+      "title": "Data Scientist cấp cao",
+      "income": "45–90 triệu/tháng",
+      "desc": "Vị trí có khả năng xử lý bài toán phức tạp hơn, thiết kế phương pháp phân tích, xây dựng mô hình nâng cao, đánh giá rủi ro mô hình và hướng dẫn thành viên mới.",
+      "insight": "Đây là bước chuyển từ người chạy mô hình sang người thiết kế giải pháp khoa học dữ liệu. Data Scientist cấp cao cần biết đánh đổi giữa độ chính xác, khả năng giải thích, chi phí triển khai và giá trị kinh doanh.",
+      "tasks": [
+        "Thiết kế giải pháp mô hình cho bài toán kinh doanh phức tạp",
+        "Xây dựng và so sánh nhiều phương án mô hình",
+        "Kiểm tra sai lệch dữ liệu, sai lệch mô hình và rủi ro khi triển khai",
+        "Hướng dẫn Data Scientist junior",
+        "Phối hợp với kỹ sư dữ liệu và AI Engineer để đưa mô hình vào môi trường sử dụng thực tế"
+      ],
+      "skills": [
+        "Học máy nâng cao",
+        "Thiết kế thí nghiệm",
+        "Đánh giá mô hình",
+        "Python nâng cao",
+        "Giải thích mô hình"
+      ],
+      "next": [
+        "Hiểu sâu vòng đời mô hình từ dữ liệu đến triển khai",
+        "Biết thiết kế thí nghiệm và kiểm chứng giả thuyết rõ ràng",
+        "Có khả năng hướng dẫn người mới và rà soát phương pháp phân tích",
+        "Hiểu rủi ro đạo đức, sai lệch dữ liệu, bảo mật và tuân thủ khi dùng AI",
+        "Rèn kỹ năng làm việc với sản phẩm, kỹ thuật và lãnh đạo kinh doanh"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để đọc tài liệu chuyên sâu, viết tài liệu kỹ thuật, họp với nhóm quốc tế và trình bày kết quả mô hình.",
+        "skills": "Học máy nâng cao, học sâu cơ bản, xử lý ngôn ngữ tự nhiên hoặc thị giác máy tính tùy lĩnh vực, triển khai mô hình, kiểm soát chất lượng mô hình.",
+        "discipline": "Áp lực cao về độ tin cậy mô hình, tính giải thích được, khả năng tái lập kết quả và tác động đến quyết định kinh doanh."
+      }
+    },
+    {
+      "key": "data-science-team-lead",
+      "title": "Trưởng nhóm khoa học dữ liệu",
+      "income": "80–140 triệu/tháng",
+      "desc": "Quản lý nhóm khoa học dữ liệu, phân công bài toán, định hướng phương pháp, kiểm soát chất lượng mô hình và phối hợp với các bộ phận để tạo giá trị từ dữ liệu.",
+      "insight": "Trưởng nhóm khoa học dữ liệu cần chuyển từ chuyên gia cá nhân sang người xây năng lực mô hình hóa cho cả nhóm. Vai trò này đòi hỏi năng lực kỹ thuật, quản lý con người và hiểu ưu tiên kinh doanh.",
+      "tasks": [
+        "Phân công bài toán cho các thành viên trong nhóm",
+        "Rà soát phương pháp phân tích và chất lượng mô hình",
+        "Xây dựng chuẩn thí nghiệm, đánh giá và tài liệu mô hình",
+        "Làm việc với kỹ thuật, sản phẩm, dữ liệu và phòng ban nghiệp vụ",
+        "Huấn luyện thành viên về thống kê, học máy, triển khai và tư duy kinh doanh"
+      ],
+      "skills": [
+        "Lãnh đạo kỹ thuật dữ liệu",
+        "Quản lý nhóm",
+        "Kiểm soát chất lượng mô hình",
+        "Ưu tiên bài toán theo giá trị kinh doanh",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Biết xây dựng quy trình làm khoa học dữ liệu trong doanh nghiệp",
+        "Hiểu quản trị mô hình, quản trị dữ liệu và rủi ro AI",
+        "Có khả năng chọn bài toán có tác động kinh doanh lớn thay vì chỉ tối ưu mô hình",
+        "Rèn kỹ năng quản lý hiệu suất và phát triển năng lực đội nhóm",
+        "Biết kết nối khoa học dữ liệu với sản phẩm, vận hành, marketing, tài chính hoặc rủi ro"
+      ],
+      "fdi": {
+        "salary": "120–220 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày chiến lược mô hình, viết tài liệu và phối hợp với nhóm quốc tế.",
+        "skills": "Quản lý nhóm khoa học dữ liệu, quản trị mô hình, học máy ứng dụng, triển khai mô hình, quản lý dự án dữ liệu và AI.",
+        "discipline": "Yêu cầu chuẩn hóa cao, chịu trách nhiệm với chất lượng mô hình, tiến độ nhóm, bảo mật dữ liệu và khả năng đưa mô hình vào thực tế."
+      }
+    },
+    {
+      "key": "data-science-manager",
+      "title": "Quản lý khoa học dữ liệu",
+      "income": "120–240 triệu/tháng",
+      "desc": "Vai trò quản lý cấp trung, chịu trách nhiệm chiến lược khoa học dữ liệu, danh mục bài toán AI, đội ngũ khoa học dữ liệu, chất lượng mô hình và tác động đến mục tiêu kinh doanh.",
+      "insight": "Ở cấp quản lý, Data Scientist không chỉ trả lời câu hỏi bằng mô hình mà phải chọn đúng bài toán đáng làm. Vai trò này cần kết nối AI với tăng trưởng, hiệu quả vận hành, trải nghiệm khách hàng, rủi ro và chiến lược doanh nghiệp.",
+      "tasks": [
+        "Xây dựng chiến lược khoa học dữ liệu cho phòng ban hoặc doanh nghiệp",
+        "Quản lý đội ngũ Data Scientist và các dự án mô hình",
+        "Ưu tiên bài toán AI theo giá trị kinh doanh",
+        "Phối hợp với công nghệ, dữ liệu, sản phẩm và lãnh đạo",
+        "Theo dõi hiệu quả mô hình sau khi triển khai"
+      ],
+      "skills": [
+        "Chiến lược AI ứng dụng",
+        "Quản lý con người",
+        "Quản trị mô hình",
+        "Phân tích kinh doanh",
+        "Ra quyết định dựa trên dữ liệu"
+      ],
+      "next": [
+        "Hiểu chiến lược doanh nghiệp và mô hình tài chính",
+        "Biết quản trị dữ liệu, quản trị mô hình, bảo mật và tuân thủ AI",
+        "Có khả năng làm việc trực tiếp với lãnh đạo cấp cao",
+        "Phát triển năng lực dẫn dắt chuyển đổi AI trong tổ chức",
+        "Biết xây dựng danh mục dự án khoa học dữ liệu có tác động thật đến kinh doanh"
+      ],
+      "fdi": {
+        "salary": "180–350 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để quản lý nhóm quốc tế, trình bày chiến lược AI và báo cáo cho lãnh đạo nước ngoài.",
+        "skills": "Chiến lược khoa học dữ liệu, quản trị mô hình, quản lý đội nhóm, quản lý dự án AI, tư duy kinh doanh và quản trị rủi ro.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm với chất lượng mô hình, bảo mật dữ liệu, chi phí triển khai và tác động đến quyết định kinh doanh."
+      }
+    },
+    {
+      "key": "chief-data-science-officer",
+      "title": "Giám đốc khoa học dữ liệu",
+      "income": "250–700+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình khoa học dữ liệu, chịu trách nhiệm định hướng năng lực khoa học dữ liệu, AI ứng dụng, quản trị mô hình, hệ sinh thái dữ liệu và tác động của AI đến chiến lược doanh nghiệp.",
+      "insight": "Ở cấp giám đốc khoa học dữ liệu, kỹ năng mô hình chỉ là nền tảng. Điều quan trọng hơn là tầm nhìn AI, hiểu kinh doanh, xây tổ chức khoa học dữ liệu, quản trị rủi ro mô hình và tạo ảnh hưởng ở cấp chiến lược.",
+      "tasks": [
+        "Xây dựng tầm nhìn và chiến lược khoa học dữ liệu",
+        "Quản lý đội ngũ khoa học dữ liệu, AI và phân tích nâng cao",
+        "Thiết lập chuẩn quản trị mô hình, đạo đức AI và đánh giá rủi ro",
+        "Làm việc với ban lãnh đạo để biến AI thành năng lực cạnh tranh",
+        "Định hướng danh mục dự án AI có tác động lớn đến tăng trưởng, vận hành và khách hàng"
+      ],
+      "skills": [
+        "Lãnh đạo khoa học dữ liệu cấp cao",
+        "Chiến lược AI",
+        "Quản trị mô hình",
+        "Chiến lược kinh doanh",
+        "Quản trị thay đổi"
+      ],
+      "next": [
+        "Mở rộng phạm vi lãnh đạo sang chiến lược AI và dữ liệu toàn doanh nghiệp",
+        "Xây dựng hệ thống quản trị AI, quản trị mô hình, bảo mật dữ liệu và tuân thủ dữ liệu cấp tổ chức",
+        "Tham gia hoạch định chiến lược tăng trưởng, sản phẩm, khách hàng và vận hành dựa trên AI",
+        "Xây dựng văn hóa ra quyết định dựa trên dữ liệu và thử nghiệm trong toàn tổ chức",
+        "Phát triển năng lực điều hành cấp cao để tạo ảnh hưởng ở ban lãnh đạo hoặc hội đồng tư vấn chiến lược"
+      ],
+      "fdi": {
+        "salary": "400–1000+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành, có thể trình bày chiến lược AI với tập đoàn, nhà đầu tư, đối tác công nghệ và lãnh đạo quốc tế.",
+        "skills": "Chiến lược AI, quản trị mô hình, quản trị dữ liệu, phân tích nâng cao, lãnh đạo tổ chức, quản trị rủi ro và chuyển đổi số.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, bảo mật, trách nhiệm với rủi ro AI, chi phí đầu tư công nghệ và khả năng tạo giá trị kinh doanh từ mô hình."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-khoa-hoc-du-lieu",
+      "title": "Chuyên viên khoa học dữ liệu",
+      "short": "Phân tích dữ liệu nâng cao, xây dựng mô hình dự đoán và tạo insight hỗ trợ quyết định kinh doanh.",
+      "subtitle": "Vị trí phổ biến nhất cho người bắt đầu theo hướng Data Scientist.",
+      "role": "Sử dụng thống kê, lập trình và học máy để phân tích dữ liệu, xây dựng mô hình và hỗ trợ doanh nghiệp giải quyết các bài toán dự đoán, phân loại, tối ưu hoặc phát hiện bất thường.",
+      "responsibilities": [
+        "Đảm bảo dữ liệu được xử lý đúng trước khi đưa vào mô hình.",
+        "Xây dựng mô hình phù hợp với bài toán kinh doanh.",
+        "Đánh giá kết quả mô hình và giải thích ý nghĩa thực tế.",
+        "Phối hợp với Data Analyst, kỹ sư dữ liệu, sản phẩm và phòng ban nghiệp vụ."
+      ],
+      "tasks": [
+        "Khám phá và làm sạch dữ liệu.",
+        "Xây dựng đặc trưng dữ liệu cho mô hình.",
+        "Huấn luyện và đánh giá mô hình học máy.",
+        "Trình bày kết quả phân tích và khuyến nghị cho nhóm liên quan."
+      ],
+      "skills": [
+        "Python",
+        "SQL",
+        "Thống kê ứng dụng",
+        "Học máy",
+        "Trực quan hóa dữ liệu"
+      ],
+      "degree": [
+        "Đại học hoặc cao học ngành khoa học dữ liệu, công nghệ thông tin, khoa học máy tính, toán ứng dụng, thống kê, hệ thống thông tin hoặc ngành liên quan.",
+        "Có thể xuất phát từ Data Analyst nếu có nền tảng Python, thống kê, học máy và dự án mô hình thực tế."
+      ],
+      "day": [
+        "Sáng kiểm tra dữ liệu, yêu cầu bài toán và kết quả thí nghiệm trước đó.",
+        "Trong ngày xử lý dữ liệu, thử mô hình, kiểm tra chỉ số đánh giá và trao đổi với nhóm kỹ thuật hoặc nghiệp vụ.",
+        "Cuối ngày ghi lại kết quả thử nghiệm, cập nhật tài liệu và chuẩn bị bước kiểm chứng tiếp theo."
+      ],
+      "next": "Muốn phát triển cần học sâu thống kê, học máy, Python, triển khai mô hình, kiểm tra sai lệch dữ liệu và kỹ năng giải thích mô hình."
+    },
+    {
+      "key": "ky-su-hoc-may",
+      "title": "Kỹ sư học máy",
+      "short": "Xây dựng, tối ưu và triển khai mô hình học máy vào sản phẩm hoặc hệ thống vận hành thực tế.",
+      "subtitle": "Phù hợp người mạnh cả mô hình dữ liệu và kỹ thuật phần mềm.",
+      "role": "Biến mô hình học máy từ thử nghiệm thành hệ thống có thể chạy ổn định, đo lường được và phục vụ người dùng hoặc quy trình kinh doanh.",
+      "responsibilities": [
+        "Đưa mô hình học máy vào môi trường vận hành.",
+        "Tối ưu hiệu năng, độ trễ, chi phí và độ ổn định của mô hình.",
+        "Theo dõi mô hình sau triển khai để phát hiện suy giảm chất lượng.",
+        "Phối hợp với kỹ sư phần mềm, kỹ sư dữ liệu và Data Scientist."
+      ],
+      "tasks": [
+        "Đóng gói mô hình thành dịch vụ.",
+        "Xây dựng quy trình huấn luyện và triển khai mô hình.",
+        "Theo dõi chất lượng mô hình sau khi chạy thực tế.",
+        "Tối ưu tốc độ xử lý và chi phí hạ tầng."
+      ],
+      "skills": [
+        "Python",
+        "Học máy",
+        "Triển khai mô hình",
+        "Điện toán đám mây",
+        "Kỹ thuật phần mềm"
+      ],
+      "degree": [
+        "Công nghệ thông tin, khoa học máy tính, kỹ thuật phần mềm, khoa học dữ liệu hoặc ngành liên quan.",
+        "Ưu tiên người có nền tảng lập trình tốt và hiểu quy trình phát triển phần mềm."
+      ],
+      "day": [
+        "Sáng kiểm tra trạng thái mô hình, cảnh báo hệ thống và chất lượng dự đoán.",
+        "Trong ngày tối ưu mã, triển khai mô hình, phối hợp với kỹ thuật và kiểm tra dữ liệu đầu vào.",
+        "Cuối ngày cập nhật tài liệu triển khai, theo dõi chỉ số và chuẩn bị bản phát hành tiếp theo."
+      ],
+      "next": "Có thể phát triển thành AI Engineer, Data Scientist cấp cao, trưởng nhóm học máy hoặc kiến trúc sư AI."
+    }    
+  ],
+  "skills": [
+    {
+      "name": "Python",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "SQL",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Thống kê ứng dụng",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Học máy",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Đánh giá và giải thích mô hình",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Tư duy kinh doanh",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ và thư viện phân tích",
+      "items": [
+        {
+          "text": "Python",
+          "url": ""
+        },
+        {
+          "text": "Jupyter Notebook",
+          "url": ""
+        },
+        {
+          "text": "Pandas",
+          "url": ""
+        },
+        {
+          "text": "NumPy",
+          "url": ""
+        },
+        {
+          "text": "Scikit-learn",
+          "url": ""
+        },
+        {
+          "text": "Matplotlib / Seaborn",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Công cụ AI và triển khai mô hình",
+      "items": [
+        {
+          "text": "TensorFlow",
+          "url": ""
+        },
+        {
+          "text": "PyTorch",
+          "url": ""
+        },
+        {
+          "text": "MLflow",
+          "url": ""
+        },
+        {
+          "text": "Docker",
+          "url": ""
+        },
+        {
+          "text": "Git",
+          "url": ""
+        },
+        {
+          "text": "AWS / Azure / Google Cloud",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Google Advanced Data Analytics",
+          "url": ""
+        },
+        {
+          "text": "IBM Data Science",
+          "url": ""
+        },
+        {
+          "text": "Microsoft Azure AI Engineer",
+          "url": ""
+        },
+        {
+          "text": "AWS Machine Learning",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh dữ liệu và AI",
+          "url": ""
+        },
+        {
+          "text": "Tư duy sản phẩm AI",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết mã xử lý dữ liệu cơ bản",
+      "Cao",
+      "AI có thể hỗ trợ viết mã Python, làm sạch dữ liệu, tạo biểu đồ, kiểm tra lỗi và gợi ý cách xử lý dữ liệu nhanh hơn."
+    ],
+    [
+      "Thử mô hình mẫu",
+      "Cao",
+      "AI có thể gợi ý mô hình, tạo mã huấn luyện và đề xuất cách đánh giá ban đầu, đặc biệt với bài toán phổ biến."
+    ],
+    [
+      "Giải thích kết quả và viết báo cáo phân tích",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ tạo bản nháp giải thích, nhưng người làm vẫn phải kiểm tra logic, dữ liệu, giả định và tác động kinh doanh."
+    ],
+    [
+      "Thiết kế giải pháp mô hình cho bài toán phức tạp",
+      "Trung bình",
+      "AI hỗ trợ tham khảo phương pháp, nhưng việc chọn cách tiếp cận phù hợp phụ thuộc vào dữ liệu, ràng buộc thực tế và mục tiêu kinh doanh."
+    ],
+    [
+      "Quản trị rủi ro mô hình và chiến lược AI",
+      "Thấp",
+      "Các quyết định liên quan đến rủi ro, đạo đức AI, triển khai, chi phí và tác động chiến lược vẫn cần con người chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ biết chạy mô hình mà phải hiểu thống kê, dữ liệu, rủi ro và mục tiêu kinh doanh.",
+      "Biết dùng AI để tăng tốc viết mã, đọc tài liệu, tạo thí nghiệm và kiểm tra kết quả, nhưng không phụ thuộc mù quáng vào AI.",
+      "Học cách đánh giá mô hình, phát hiện sai lệch dữ liệu, giải thích mô hình và theo dõi mô hình sau triển khai.",
+      "Phát triển năng lực triển khai mô hình thực tế thay vì chỉ làm mô hình trên notebook.",
+      "Rèn kỹ năng giao tiếp với sản phẩm, kỹ thuật, rủi ro, vận hành và lãnh đạo để mô hình tạo giá trị thật.",
+      "Cập nhật xu hướng AI ứng dụng, mô hình ngôn ngữ lớn, học sâu và quản trị AI có trách nhiệm."
+    ]
+  },
+  "forecast": [
+    [
+      "Data Scientist chỉ biết thử mô hình sẽ bị cạnh tranh mạnh",
+      "AI và thư viện tự động hóa có thể hỗ trợ nhiều phần việc thử mô hình, viết mã mẫu và đánh giá ban đầu."
+    ],
+    [
+      "Nhu cầu với Data Scientist hiểu triển khai sẽ tăng",
+      "Doanh nghiệp cần người không chỉ tạo mô hình mà còn đưa mô hình vào sản phẩm, vận hành và đo hiệu quả sau triển khai."
+    ],
+    [
+      "Khoa học dữ liệu sẽ gắn chặt hơn với AI ứng dụng",
+      "Các bài toán xử lý ngôn ngữ, thị giác máy tính, gợi ý, tự động hóa và trợ lý AI sẽ tạo nhiều nhánh chuyên môn mới."
+    ],
+    [
+      "Quản trị mô hình và AI có trách nhiệm ngày càng quan trọng",
+      "Doanh nghiệp sẽ cần kiểm soát sai lệch, bảo mật, tính minh bạch và tác động của mô hình đến người dùng và kinh doanh."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "AI Engineer (Kỹ sư AI)",
+      "url": "/nghe-nghiep/ai-engineer",
+      "desc": "Phù hợp người muốn chuyển từ nghiên cứu và mô hình hóa sang xây dựng, triển khai và vận hành hệ thống AI trong sản phẩm thực tế."
+    },
+    {
+      "title": "Data Analyst (Phân tích dữ liệu)",
+      "url": "/nghe-nghiep/data-analyst",
+      "desc": "Phù hợp người muốn tập trung hơn vào phân tích kinh doanh, báo cáo, trực quan hóa dữ liệu và hỗ trợ ra quyết định."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Nhu cầu lớn trong công nghệ, thương mại điện tử, tài chính, ngân hàng, bán lẻ, logistics, giáo dục, marketing và các doanh nghiệp chuyển đổi số."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhiều ngân hàng, tập đoàn công nghệ, công ty viễn thông, tài chính, bảo hiểm, cơ quan nghiên cứu và doanh nghiệp lớn cần khoa học dữ liệu."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có nhu cầu tăng trong dịch vụ phần mềm, công nghệ, du lịch, thương mại điện tử, AI ứng dụng và làm việc từ xa."
+    ],
+    [
+      "Làm việc từ xa",
+      "Cao",
+      "Data Scientist có thể làm từ xa nếu quy trình dữ liệu, môi trường thí nghiệm, tài liệu và bảo mật được chuẩn hóa."
+    ],
+    [
+      "Thị trường quốc tế",
+      "Cao",
+      "Người có tiếng Anh tốt, nền tảng học máy vững và kinh nghiệm triển khai mô hình có cơ hội làm việc cho công ty nước ngoài hoặc dự án khu vực."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ dữ liệu không sạch, kết quả mô hình không ổn định, kỳ vọng cao từ lãnh đạo và yêu cầu chứng minh giá trị kinh doanh.",
+        "Nhiều bài toán không có đáp án rõ ngay từ đầu, cần thử nghiệm nhiều hướng và chấp nhận thất bại.",
+        "Sai lệch trong dữ liệu hoặc mô hình có thể dẫn đến quyết định sai, đặc biệt trong tài chính, rủi ro, y tế hoặc sản phẩm lớn.",
+        "Áp lực lớn nhất không phải chỉ là độ chính xác mô hình, mà là mô hình có dùng được trong thực tế hay không."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Data Scientist thường có môi trường làm việc linh hoạt hơn nhiều nghề hiện trường, đặc biệt trong công ty công nghệ.",
+        "Giai đoạn chạy dự án quan trọng, kiểm thử mô hình hoặc chuẩn bị triển khai có thể phải làm thêm giờ.",
+        "Các vị trí nghiên cứu có nhịp làm việc khác với vị trí sản phẩm hoặc vận hành AI.",
+        "Khi lên quản lý, thời gian làm mô hình trực tiếp giảm nhưng áp lực họp, ưu tiên bài toán và chịu trách nhiệm kết quả tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau cổ, đau lưng và giảm vận động.",
+        "Áp lực từ lỗi dữ liệu, mô hình không đạt kỳ vọng và học công nghệ liên tục có thể gây căng thẳng tinh thần.",
+        "Cần chủ động nghỉ mắt, vận động, quản lý thời gian và tránh làm việc kéo dài với thí nghiệm không có kế hoạch.",
+        "Người làm khoa học dữ liệu nên ghi chép thí nghiệm rõ ràng để giảm căng thẳng do mất dấu kết quả."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Data Scientist không chỉ là người dùng mô hình phức tạp; nhiều giá trị đến từ việc hiểu đúng dữ liệu và bài toán.",
+        "Mô hình chính xác cao trên dữ liệu thử nghiệm chưa chắc tạo giá trị trong sản phẩm thật.",
+        "Người có khả năng giải thích mô hình và làm việc với kinh doanh thường đi xa hơn người chỉ giỏi thuật toán.",
+        "AI hỗ trợ rất mạnh, nhưng cũng khiến thị trường khắt khe hơn với người chỉ biết chạy mã mẫu."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học thuật toán mà không hiểu thống kê và dữ liệu đầu vào.",
+    "Chạy mô hình theo thư viện có sẵn nhưng không hiểu giả định, chỉ số đánh giá và giới hạn của mô hình.",
+    "Không kiểm tra chất lượng dữ liệu, sai lệch dữ liệu và rò rỉ dữ liệu trước khi huấn luyện.",
+    "Tối ưu độ chính xác mô hình nhưng không quan tâm chi phí triển khai, khả năng giải thích và giá trị kinh doanh.",
+    "Không học SQL, kỹ thuật dữ liệu và triển khai mô hình nên khó đưa mô hình vào thực tế.",
+    "Không ghi chép thí nghiệm khiến kết quả khó tái lập.",
+    "Không rèn kỹ năng trình bày nên khó thuyết phục sản phẩm, kỹ thuật hoặc lãnh đạo sử dụng mô hình."
+  ],
+  "faq": [
+    [
+      "Data Scientist có dễ xin việc không?",
+      "Có nhu cầu tốt nhưng cạnh tranh cao. Vị trí tốt thường yêu cầu Python, SQL, thống kê, học máy, dự án thực tế và khả năng giải thích giá trị kinh doanh của mô hình."
+    ],
+    [
+      "Data Scientist khác Data Analyst như thế nào?",
+      "Data Analyst tập trung phân tích dữ liệu hiện có, báo cáo và hỗ trợ quyết định. Data Scientist đi sâu hơn vào thống kê, mô hình dự đoán, học máy, AI ứng dụng và bài toán tối ưu hoặc tự động hóa."
+    ],
+    [
+      "Data Scientist có cần giỏi toán không?",
+      "Cần nền tảng toán và thống kê tốt hơn Data Analyst. Không nhất thiết phải là nhà toán học, nhưng cần hiểu xác suất, thống kê, tối ưu, đánh giá mô hình và sai lệch dữ liệu."
+    ],
+    [
+      "Người trái ngành có học Data Scientist được không?",
+      "Có thể, nhưng khó hơn Data Analyst. Người trái ngành nên đi từ Excel, SQL, Python, thống kê, Data Analyst, sau đó học học máy, dự án mô hình và triển khai mô hình thực tế."
+    ],
+    [
+      "AI có làm Data Scientist mất việc không?",
+      "AI sẽ thay thế nhiều phần việc viết mã mẫu, thử mô hình cơ bản và tạo báo cáo kết quả. Nhưng người hiểu dữ liệu, bài toán, đánh giá mô hình, triển khai, rủi ro và chiến lược AI vẫn rất cần thiết."
+    ],
+    [
+      "Nên học Python hay R để làm Data Scientist?",
+      "Python thường phổ biến hơn trong doanh nghiệp công nghệ và triển khai mô hình. R vẫn hữu ích trong thống kê, nghiên cứu và một số môi trường phân tích chuyên sâu."
+    ],
+    [
+      "Data Scientist có cần biết triển khai mô hình không?",
+      "Rất nên biết ở mức cơ bản. Người có thể đưa mô hình vào sản phẩm hoặc phối hợp tốt với kỹ sư học máy và AI Engineer thường có giá trị cao hơn."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về công nghệ thông tin, khoa học dữ liệu, khoa học máy tính, toán ứng dụng và nền tảng kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghệ – Đại học Quốc gia Hà Nội",
+      "strength": "Có thế mạnh về công nghệ thông tin, khoa học máy tính, dữ liệu, AI và nghiên cứu kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Mạnh về kỹ thuật, khoa học máy tính, hệ thống, dữ liệu, AI và tư duy giải quyết vấn đề.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn học thực hành công nghệ, dữ liệu, AI, tiếng Anh và làm dự án sớm.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Khoa học Tự nhiên – Đại học Quốc gia TP.HCM",
+      "strength": "Mạnh về khoa học máy tính, toán tin, dữ liệu, AI và nền tảng nghiên cứu.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Data Scientist là nghề có tiềm năng thu nhập cao và vai trò ngày càng quan trọng trong kỷ nguyên AI. Tuy nhiên, đây không phải nghề chỉ cần biết chạy mô hình hoặc dùng công cụ. Người muốn đi xa cần có nền tảng thống kê, Python, SQL, học máy, hiểu dữ liệu, hiểu kinh doanh, biết đánh giá mô hình, giải thích kết quả và đưa mô hình vào sử dụng thực tế. Trong tương lai, Data Scientist có giá trị nhất sẽ là người kết nối được dữ liệu, AI, sản phẩm, kỹ thuật và chiến lược doanh nghiệp."
+}

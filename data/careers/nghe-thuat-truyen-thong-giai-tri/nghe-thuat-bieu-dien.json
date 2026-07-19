@@ -1,0 +1,677 @@
+{
+  "context": {
+    "field": "Nghệ thuật – Truyền thông – Giải trí",
+    "fieldUrl": "/linh-vuc/nghe-thuat-truyen-thong-giai-tri",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Nghệ thuật biểu diễn",
+  "lead": "Nghệ thuật biểu diễn là nghề dành cho người có năng khiếu thể hiện, cảm xúc mạnh, kỷ luật rèn luyện cao và mong muốn sống bằng sân khấu, điện ảnh, sự kiện hoặc các hoạt động trình diễn trước công chúng. Đây là nghề có sức hấp dẫn lớn nhưng cạnh tranh khốc liệt, thu nhập không đều ở giai đoạn đầu và phụ thuộc nhiều vào năng lực cá nhân, hình ảnh, mạng lưới quan hệ, sức bền nghề nghiệp và khả năng thích nghi với thị trường giải trí số. Để đi xa, nghệ sĩ biểu diễn cần vượt khỏi việc chỉ chờ vai diễn hay suất diễn, phát triển năng lực diễn xuất, luyện giọng, hình thể, xây dựng thương hiệu cá nhân, làm việc chuyên nghiệp với ê-kíp và hiểu cách ngành giải trí vận hành.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "5/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích biểu diễn",
+        "ci-good"
+      ],
+      [
+        "Cảm xúc tốt",
+        "ci-good"
+      ],
+      [
+        "Kỷ luật luyện tập",
+        "ci-good"
+      ],
+      [
+        "Thu nhập giai đoạn đầu bấp bênh",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người sợ bị đánh giá công khai",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Cao"
+      ],
+      [
+        "Cảm thụ nghệ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Sức bền tinh thần",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Có khả năng biểu đạt cảm xúc, giọng nói, ánh mắt, hình thể và nhịp diễn tốt.",
+      "Kỷ luật luyện tập cao, chịu được lịch tập dày, casting, thử vai, biểu diễn đêm và áp lực công chúng.",
+      "Biết làm việc với đạo diễn, biên đạo, bạn diễn, quản lý, nhà sản xuất và ê-kíp truyền thông.",
+      "Có tư duy xây dựng hình ảnh cá nhân, giữ đạo đức nghề nghiệp và thích nghi với nền tảng số."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Nghệ thuật biểu diễn"
+    ],
+    [
+      "Tên quốc tế",
+      "Performing Artist"
+    ],
+    [
+      "Lĩnh vực",
+      "Nghệ thuật – giải trí – biểu diễn"
+    ],
+    [
+      "Nhóm tính chất",
+      "Sáng tạo, biểu diễn, cảm xúc, công chúng"
+    ],
+    [
+      "Thời gian ổn định",
+      "5–8 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "20–45"
+    ],
+    [
+      "Môi trường",
+      "Sân khấu, phim trường, sự kiện, truyền hình, nền tảng số, đoàn nghệ thuật"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật xu hướng/thị trường",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Đạo diễn, biên kịch, nhà sản xuất, quản lý nghệ sĩ, đoàn phim, sân khấu, đơn vị tổ chức sự kiện, truyền thông, người hâm mộ"
+    ]
+  ],
+  "path": [
+    {
+      "key": "performing-artist",
+      "title": "Nghệ sĩ biểu diễn",
+      "income": "5–20 triệu/tháng, có thể biến động theo suất diễn hoặc dự án",
+      "desc": "Cấp khởi đầu trong nghề biểu diễn, thường tham gia vai phụ, vai quần chúng có thoại, tiết mục sân khấu, biểu diễn sự kiện, nhóm nghệ thuật hoặc dự án độc lập.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần ưu tiên rèn kỹ thuật biểu diễn, luyện giọng, hình thể, tác phong chuyên nghiệp và hồ sơ cá nhân thay vì chỉ chờ cơ hội nổi tiếng.",
+      "tasks": [
+        "Tham gia casting, thử vai hoặc tuyển chọn tiết mục",
+        "Tập thoại, luyện giọng, hình thể và cảm xúc nhân vật",
+        "Biểu diễn trong sân khấu, phim ngắn, sự kiện hoặc chương trình nghệ thuật",
+        "Làm việc theo lịch tập, lịch quay và yêu cầu của đạo diễn hoặc trưởng nhóm"
+      ],
+      "skills": [
+        "Diễn xuất cơ bản",
+        "Luyện giọng",
+        "Biểu cảm hình thể",
+        "Kỷ luật tập luyện"
+      ],
+      "next": [
+        "Xây dựng hồ sơ biểu diễn gồm ảnh, video giới thiệu và các vai từng tham gia",
+        "Rèn khả năng đọc kịch bản, phân tích nhân vật và ghi nhớ thoại",
+        "Tích lũy kinh nghiệm sân khấu, phim ngắn, sự kiện hoặc nhóm biểu diễn",
+        "Tạo mạng lưới quan hệ nghề nghiệp với đạo diễn, quản lý tuyển vai và ê-kíp sản xuất"
+      ],
+      "fdi": {
+        "salary": "10–35 triệu/tháng hoặc theo dự án, tùy chương trình, sự kiện và hợp đồng",
+        "english": "Tiếng Anh giao tiếp là lợi thế khi tham gia dự án quốc tế, sự kiện cho thương hiệu nước ngoài hoặc biểu diễn phục vụ khách quốc tế.",
+        "skills": "Tác phong đúng giờ, hồ sơ cá nhân chuyên nghiệp, khả năng làm việc đa văn hóa, biết quay video tự giới thiệu và gửi hồ sơ tuyển chọn.",
+        "discipline": "Yêu cầu cao về đúng lịch, bản quyền hình ảnh, bảo mật nội dung, tuân thủ hợp đồng và quy chuẩn ứng xử."
+      }
+    },
+    {
+      "key": "senior-performing-artist",
+      "title": "Nghệ sĩ cấp cao",
+      "income": "20–60 triệu/tháng, có thể cao hơn nếu có vai chính, lịch diễn đều hoặc hợp đồng thương mại",
+      "desc": "Nghệ sĩ có kinh nghiệm, có khả năng đảm nhận vai quan trọng, tiết mục chính hoặc vị trí nổi bật trong đoàn biểu diễn, sân khấu, phim ảnh hoặc sự kiện.",
+      "insight": "Đây là bước chuyển từ người đi tìm cơ hội sang người có giá trị nghề nghiệp rõ ràng. Nghệ sĩ cấp cao cần có phong cách riêng, năng lực ổn định và uy tín với ê-kíp.",
+      "tasks": [
+        "Đảm nhận vai diễn hoặc tiết mục có yêu cầu cao hơn",
+        "Phân tích nhân vật, phối hợp bạn diễn và đóng góp ý tưởng cho phần biểu diễn",
+        "Tham gia quảng bá tác phẩm, phỏng vấn hoặc hoạt động truyền thông",
+        "Hỗ trợ nghệ sĩ trẻ trong quá trình tập luyện hoặc biểu diễn"
+      ],
+      "skills": [
+        "Diễn xuất nâng cao",
+        "Làm chủ sân khấu",
+        "Phân tích kịch bản",
+        "Giao tiếp truyền thông"
+      ],
+      "next": [
+        "Xây dựng phong cách biểu diễn và hình ảnh cá nhân nhất quán",
+        "Mở rộng từ sân khấu sang phim, sự kiện, truyền hình hoặc nội dung số nếu phù hợp",
+        "Rèn kỹ năng làm việc với truyền thông, người hâm mộ và thương hiệu",
+        "Bắt đầu phát triển khả năng hướng dẫn nhóm nhỏ hoặc hỗ trợ dàn dựng tiết mục"
+      ],
+      "fdi": {
+        "salary": "30–90 triệu/tháng hoặc theo hợp đồng dự án",
+        "english": "Cần tiếng Anh giao tiếp khá nếu làm trong chương trình quốc tế, liên hoan nghệ thuật hoặc dự án hợp tác nước ngoài.",
+        "skills": "Kỹ thuật biểu diễn ổn định, quản lý hình ảnh cá nhân, hiểu hợp đồng biểu diễn, bản quyền và truyền thông.",
+        "discipline": "Áp lực cao về hình ảnh, lịch trình, chuẩn mực ứng xử, bảo mật dự án và chất lượng biểu diễn."
+      }
+    },
+    {
+      "key": "performance-team-leader",
+      "title": "Trưởng nhóm biểu diễn",
+      "income": "30–80 triệu/tháng, tùy quy mô nhóm, lịch diễn, dự án và thương hiệu cá nhân",
+      "desc": "Người dẫn dắt nhóm biểu diễn, điều phối lịch tập, chất lượng tiết mục, phối hợp với đạo diễn, biên đạo, nhà sản xuất hoặc đơn vị tổ chức.",
+      "insight": "Ở cấp này, nghệ sĩ không chỉ biểu diễn tốt mà còn phải biết quản lý con người, giữ tinh thần nhóm, phân vai, sửa lỗi và đảm bảo tiết mục đạt yêu cầu.",
+      "tasks": [
+        "Phân công vai trò, lịch tập và trách nhiệm trong nhóm",
+        "Theo dõi chất lượng biểu diễn của từng thành viên",
+        "Làm việc với đạo diễn, biên đạo, quản lý chương trình hoặc khách hàng",
+        "Giải quyết xung đột, thay đổi nhân sự và sự cố trước giờ diễn"
+      ],
+      "skills": [
+        "Lãnh đạo nhóm",
+        "Dàn dựng tiết mục cơ bản",
+        "Điều phối lịch tập",
+        "Xử lý tình huống sân khấu"
+      ],
+      "next": [
+        "Hiểu cấu trúc chương trình, nhịp sân khấu và yêu cầu khán giả",
+        "Biết quản lý ngân sách nhỏ, trang phục, đạo cụ và lịch diễn",
+        "Rèn kỹ năng phản hồi nghệ thuật mà không làm tổn thương tinh thần thành viên",
+        "Phát triển năng lực làm việc với nhà sản xuất, đơn vị tổ chức và thương hiệu"
+      ],
+      "fdi": {
+        "salary": "50–120 triệu/tháng hoặc theo mùa dự án",
+        "english": "Tiếng Anh làm việc là lợi thế lớn khi điều phối nhóm trong sự kiện quốc tế, khách sạn, du lịch, sân khấu thương mại hoặc chương trình có ê-kíp nước ngoài.",
+        "skills": "Quản lý nhóm, điều phối sản xuất biểu diễn, hiểu hợp đồng biểu diễn, lịch trình và tiêu chuẩn dịch vụ.",
+        "discipline": "Yêu cầu cao về đúng giờ, đồng bộ đội hình, an toàn biểu diễn, hình ảnh tập thể và trách nhiệm với khách hàng."
+      }
+    },
+    {
+      "key": "performance-director",
+      "title": "Giám đốc biểu diễn",
+      "income": "50–150 triệu/tháng, có thể cao hơn theo chương trình lớn, tour diễn hoặc hợp đồng dài hạn",
+      "desc": "Vai trò quản lý chất lượng biểu diễn, đội ngũ nghệ sĩ, lịch tập, sân khấu, dàn dựng và trải nghiệm khán giả trong một chương trình hoặc đơn vị biểu diễn.",
+      "insight": "Giám đốc biểu diễn cần kết hợp mắt nghệ thuật, năng lực tổ chức và khả năng chịu trách nhiệm về kết quả sân khấu. Đây là cấp chuyển từ nghệ sĩ sang nhà quản lý biểu diễn.",
+      "tasks": [
+        "Xây dựng tiêu chuẩn biểu diễn cho chương trình hoặc đoàn nghệ thuật",
+        "Quản lý nghệ sĩ, trưởng nhóm, lịch tập, lịch diễn và thay thế nhân sự",
+        "Phối hợp với đạo diễn, âm thanh, ánh sáng, sân khấu, trang phục và sản xuất",
+        "Kiểm soát chất lượng biểu diễn, rủi ro sân khấu và trải nghiệm khán giả"
+      ],
+      "skills": [
+        "Quản lý biểu diễn",
+        "Dàn dựng chương trình",
+        "Lãnh đạo nghệ sĩ",
+        "Kiểm soát chất lượng sân khấu"
+      ],
+      "next": [
+        "Nắm vững quy trình sản xuất chương trình biểu diễn",
+        "Có khả năng quản lý ngân sách, nhân sự và rủi ro vận hành",
+        "Biết phát triển phong cách chương trình phù hợp thị trường và khán giả",
+        "Mở rộng năng lực chiến lược để tiến lên giám đốc nghệ thuật"
+      ],
+      "fdi": {
+        "salary": "100–250 triệu/tháng tùy quy mô chương trình và đơn vị",
+        "english": "Cần tiếng Anh làm việc tốt nếu quản lý chương trình quốc tế, du lịch giải trí, sân khấu khách sạn, công viên chủ đề hoặc liên hoan nghệ thuật.",
+        "skills": "Quản lý chương trình, điều phối ê-kíp, quản trị rủi ro biểu diễn, quản lý hợp đồng nghệ sĩ và tiêu chuẩn trải nghiệm khán giả.",
+        "discipline": "Áp lực rất cao về chất lượng biểu diễn, an toàn, lịch trình, ngân sách, hình ảnh nghệ sĩ và trách nhiệm với đơn vị tổ chức."
+      }
+    },
+    {
+      "key": "artistic-director",
+      "title": "Giám đốc nghệ thuật",
+      "income": "80–300+ triệu/tháng, tùy danh tiếng, quy mô chương trình, tổ chức và hợp đồng sáng tạo",
+      "desc": "Cấp cao trong lộ trình nghệ thuật biểu diễn, chịu trách nhiệm định hướng sáng tạo, ngôn ngữ nghệ thuật, chất lượng nội dung, lựa chọn ê-kíp và giá trị thương hiệu của chương trình hoặc đơn vị nghệ thuật.",
+      "insight": "Ở cấp giám đốc nghệ thuật, năng lực biểu diễn chỉ là nền tảng. Điều quan trọng hơn là tầm nhìn nghệ thuật, khả năng dẫn dắt sáng tạo, hiểu công chúng, quản trị thương hiệu và kết nối giữa nghệ thuật với thị trường.",
+      "tasks": [
+        "Xây dựng định hướng nghệ thuật và phong cách sáng tạo",
+        "Lựa chọn kịch bản, tiết mục, nghệ sĩ, đạo diễn, biên đạo và ê-kíp sáng tạo",
+        "Đảm bảo chất lượng nghệ thuật, thông điệp và trải nghiệm khán giả",
+        "Làm việc với nhà sản xuất, nhà tài trợ, truyền thông và đối tác chiến lược"
+      ],
+      "skills": [
+        "Tầm nhìn nghệ thuật",
+        "Chiến lược nội dung",
+        "Lãnh đạo sáng tạo",
+        "Quản trị thương hiệu nghệ thuật"
+      ],
+      "next": [
+        "Mở rộng sang sáng lập đoàn nghệ thuật, công ty giải trí hoặc trung tâm đào tạo",
+        "Tham gia hội đồng nghệ thuật, liên hoan, cố vấn sáng tạo hoặc giám tuyển chương trình",
+        "Phát triển dự án nghệ thuật liên ngành kết hợp sân khấu, điện ảnh, âm nhạc, múa và công nghệ",
+        "Xây dựng di sản nghề nghiệp thông qua đào tạo thế hệ nghệ sĩ kế tiếp"
+      ],
+      "fdi": {
+        "salary": "150–500+ triệu/tháng hoặc theo hợp đồng dự án lớn",
+        "english": "Cần tiếng Anh chuyên nghiệp nếu làm với liên hoan quốc tế, nhà sản xuất nước ngoài, thương hiệu toàn cầu hoặc dự án hợp tác đa quốc gia.",
+        "skills": "Chiến lược nghệ thuật, quản lý sáng tạo, phát triển chương trình, làm việc với nhà tài trợ, đối tác truyền thông và ê-kíp quốc tế.",
+        "discipline": "Chịu trách nhiệm rất lớn về tầm nhìn, hình ảnh, ngân sách sáng tạo, chất lượng nghệ thuật và uy tín của tổ chức."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "dien-vien-san-khau",
+      "title": "Diễn viên sân khấu",
+      "short": "Biểu diễn trực tiếp trước khán giả trong kịch nói, cải lương, chèo, tuồng, nhạc kịch, hài kịch hoặc sân khấu thử nghiệm.",
+      "subtitle": "Phù hợp người có giọng nói tốt, hình thể linh hoạt, cảm xúc mạnh và chịu được áp lực biểu diễn trực tiếp.",
+      "role": "Hóa thân vào nhân vật trên sân khấu, truyền tải câu chuyện, cảm xúc và thông điệp nghệ thuật qua lời thoại, hình thể, nhịp diễn và tương tác trực tiếp với khán giả.",
+      "responsibilities": [
+        "Đảm bảo vai diễn đúng tinh thần kịch bản và yêu cầu đạo diễn.",
+        "Tập luyện đều đặn, giữ giọng, giữ hình thể và phối hợp tốt với bạn diễn.",
+        "Giữ kỷ luật sân khấu, đúng giờ, đúng vị trí, đúng nhịp và xử lý sự cố khi biểu diễn trực tiếp."
+      ],
+      "tasks": [
+        "Đọc kịch bản, phân tích nhân vật và học thoại.",
+        "Tham gia tập luyện với đạo diễn, bạn diễn, âm thanh, ánh sáng và hậu đài.",
+        "Biểu diễn trực tiếp theo lịch diễn.",
+        "Giao lưu khán giả, tham gia quảng bá vở diễn hoặc hoạt động của sân khấu."
+      ],
+      "skills": [
+        "Diễn xuất sân khấu",
+        "Luyện giọng",
+        "Biểu cảm hình thể",
+        "Tương tác bạn diễn"
+      ],
+      "degree": [
+        "Đại học, cao đẳng hoặc trung cấp sân khấu – điện ảnh, nghệ thuật biểu diễn, kịch hát dân tộc hoặc ngành liên quan là lợi thế.",
+        "Có thể đi lên từ câu lạc bộ, đoàn nghệ thuật, nhóm kịch độc lập hoặc sân khấu trẻ nếu có năng khiếu và rèn luyện nghiêm túc."
+      ],
+      "day": [
+        "Sáng hoặc chiều luyện giọng, luyện hình thể, đọc kịch bản và tập phân đoạn.",
+        "Trước giờ diễn kiểm tra trang phục, hóa trang, đạo cụ, vị trí sân khấu và tâm lý nhân vật.",
+        "Sau buổi diễn nhận góp ý, rút kinh nghiệm, giao lưu khán giả hoặc chuẩn bị cho suất diễn tiếp theo."
+      ],
+      "next": "Muốn phát triển cần mở rộng biên độ vai diễn, rèn kỹ thuật sân khấu, xây dựng uy tín với đạo diễn và có khả năng tham gia phim, truyền hình hoặc sự kiện."
+    },
+    {
+      "key": "dien-vien-dien-anh",
+      "title": "Diễn viên điện ảnh",
+      "short": "Thể hiện nhân vật trước máy quay trong phim điện ảnh, phim truyền hình, phim ngắn, quảng cáo hoặc nội dung số.",
+      "subtitle": "Cần khả năng diễn tinh tế, kiểm soát biểu cảm nhỏ, hiểu máy quay và làm việc tốt với đoàn phim.",
+      "role": "Hóa thân vào nhân vật trong môi trường quay phim, truyền tải cảm xúc qua ánh mắt, nét mặt, giọng nói, hành động và sự nhất quán giữa các cảnh quay.",
+      "responsibilities": [
+        "Chuẩn bị nhân vật kỹ trước khi quay.",
+        "Tuân thủ lịch quay, yêu cầu đạo diễn và quy trình đoàn phim.",
+        "Giữ tính liên tục của cảm xúc, phục trang, hành động và tâm lý nhân vật giữa các cảnh."
+      ],
+      "tasks": [
+        "Tham gia tuyển vai, đọc kịch bản và thử vai.",
+        "Nghiên cứu nhân vật, bối cảnh, quan hệ nhân vật và đường dây cảm xúc.",
+        "Làm việc trên phim trường với đạo diễn, quay phim, hóa trang, phục trang và bạn diễn.",
+        "Tham gia quảng bá phim, phỏng vấn hoặc hoạt động truyền thông khi cần."
+      ],
+      "skills": [
+        "Diễn xuất trước máy quay",
+        "Phân tích nhân vật",
+        "Kiểm soát biểu cảm",
+        "Làm việc với đoàn phim"
+      ],
+      "degree": [
+        "Đào tạo sân khấu – điện ảnh là lợi thế lớn.",
+        "Người trái ngành có thể tham gia lớp diễn xuất, nhóm phim ngắn, dự án độc lập và xây dựng hồ sơ thử vai."
+      ],
+      "day": [
+        "Trước ngày quay học thoại, chuẩn bị tâm lý nhân vật và trao đổi với đạo diễn nếu cần.",
+        "Trong ngày quay chờ set quay, ghi nhớ phân đoạn, giữ cảm xúc và quay nhiều lần cho cùng một cảnh.",
+        "Sau cảnh quay kiểm tra phản hồi, điều chỉnh diễn xuất và chuẩn bị cảnh tiếp theo."
+      ],
+      "next": "Muốn đi xa cần có hồ sơ diễn xuất tốt, vai diễn đa dạng, kỷ luật phim trường, khả năng giữ hình ảnh và quan hệ nghề nghiệp bền vững."
+    },
+    {
+      "key": "nghe-si-bieu-dien",
+      "title": "Nghệ sĩ biểu diễn",
+      "short": "Biểu diễn trong chương trình nghệ thuật, sự kiện, sân khấu thương mại, du lịch giải trí, truyền hình hoặc nền tảng số.",
+      "subtitle": "Phù hợp người đa năng, có khả năng trình diễn, tương tác khán giả và thích nghi nhiều loại sân khấu.",
+      "role": "Thực hiện tiết mục hoặc phần trình diễn trước công chúng, có thể kết hợp diễn xuất, múa, hát, hoạt náo, hình thể, kể chuyện hoặc trình diễn nhân vật.",
+      "responsibilities": [
+        "Đảm bảo tiết mục đúng kịch bản, đúng thời lượng và đúng tinh thần chương trình.",
+        "Giữ năng lượng biểu diễn, hình ảnh cá nhân và sự chuyên nghiệp trước khán giả.",
+        "Phối hợp với đạo diễn chương trình, biên đạo, âm thanh, ánh sáng, hậu đài và các nghệ sĩ khác."
+      ],
+      "tasks": [
+        "Tập luyện tiết mục theo yêu cầu chương trình.",
+        "Thử sân khấu, kiểm tra âm thanh, ánh sáng, trang phục và đạo cụ.",
+        "Biểu diễn trong sự kiện, chương trình, sân khấu, lễ hội hoặc nội dung ghi hình.",
+        "Điều chỉnh phần trình diễn theo đối tượng khán giả và không gian sân khấu."
+      ],
+      "skills": [
+        "Làm chủ sân khấu",
+        "Tương tác khán giả",
+        "Hình thể biểu diễn",
+        "Ứng biến"
+      ],
+      "degree": [
+        "Có thể học từ trường nghệ thuật, đoàn biểu diễn, trung tâm đào tạo, câu lạc bộ hoặc kinh nghiệm thực tế.",
+        "Người có thêm kỹ năng hát, múa, võ thuật, xiếc, nhạc cụ hoặc ngoại ngữ sẽ có lợi thế."
+      ],
+      "day": [
+        "Luyện tập kỹ thuật cá nhân, hình thể, giọng nói hoặc tiết mục.",
+        "Tham gia tổng duyệt, thử sân khấu và kiểm tra trang phục.",
+        "Biểu diễn, giao tiếp với khán giả và rút kinh nghiệm sau chương trình."
+      ],
+      "next": "Có thể phát triển thành nghệ sĩ cấp cao, trưởng nhóm biểu diễn, đạo diễn sân khấu nhỏ hoặc chuyển sang MC, điện ảnh, đào tạo biểu diễn."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Diễn xuất",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Luyện giọng và phát âm",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Biểu cảm hình thể",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Cảm thụ kịch bản và nhân vật",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Xây dựng hình ảnh cá nhân",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ nghề nghiệp",
+      "items": [
+        {
+          "text": "Hồ sơ nghệ sĩ",
+          "url": ""
+        },
+        {
+          "text": "Video giới thiệu năng lực",
+          "url": ""
+        },
+        {
+          "text": "Ảnh chân dung và ảnh biểu diễn",
+          "url": ""
+        },
+        {
+          "text": "Kịch bản và sổ ghi chú nhân vật",
+          "url": ""
+        },
+        {
+          "text": "Micro thu âm luyện giọng",
+          "url": ""
+        },
+        {
+          "text": "Trang cá nhân hoặc kênh nội dung số",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Đào tạo/chứng nhận",
+      "items": [
+        {
+          "text": "Đào tạo diễn xuất sân khấu – điện ảnh",
+          "url": ""
+        },
+        {
+          "text": "Lớp luyện giọng và tiếng nói sân khấu",
+          "url": ""
+        },
+        {
+          "text": "Lớp hình thể biểu diễn",
+          "url": ""
+        },
+        {
+          "text": "Lớp phân tích kịch bản và nhân vật",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Ca hát",
+          "url": ""
+        },
+        {
+          "text": "Múa hoặc vũ đạo",
+          "url": ""
+        },
+        {
+          "text": "Võ thuật hoặc hành động",
+          "url": ""
+        },
+        {
+          "text": "Ngoại ngữ",
+          "url": ""
+        },
+        {
+          "text": "Kỹ năng dẫn chương trình",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo nội dung thử vai và hồ sơ cá nhân",
+      "Trung bình",
+      "AI có thể hỗ trợ viết giới thiệu bản thân, gợi ý kịch bản thử vai, biên tập video ngắn và tối ưu hồ sơ nghệ sĩ."
+    ],
+    [
+      "Luyện thoại, phát âm và phân tích kịch bản",
+      "Trung bình",
+      "AI có thể hỗ trợ đọc kịch bản, gợi ý phân tích nhân vật, luyện thoại và phản hồi cấu trúc câu, nhưng không thay thế cảm xúc sống và trải nghiệm biểu diễn."
+    ],
+    [
+      "Hình ảnh số và nhân vật ảo",
+      "Trung bình – cao",
+      "Công nghệ tạo hình, giọng nói tổng hợp và nhân vật ảo có thể cạnh tranh ở một số nội dung quảng cáo, trò chơi, hoạt hình hoặc nền tảng số."
+    ],
+    [
+      "Biểu diễn trực tiếp trước khán giả",
+      "Thấp",
+      "Sân khấu trực tiếp, tương tác khán giả, năng lượng hiện trường và khả năng ứng biến vẫn phụ thuộc mạnh vào con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Xây dựng năng lực biểu diễn thật: giọng nói, hình thể, cảm xúc, nhịp diễn và tương tác khán giả.",
+      "Biết dùng công cụ số để tạo hồ sơ nghệ sĩ, video giới thiệu, nội dung hậu trường và kênh cá nhân.",
+      "Phát triển phong cách riêng để không bị thay thế bởi hình ảnh số hoặc nội dung đại trà.",
+      "Hiểu bản quyền hình ảnh, giọng nói, hợp đồng sử dụng chân dung và rủi ro giả mạo bằng công nghệ.",
+      "Mở rộng kỹ năng sang dẫn chương trình, điện ảnh, đào tạo, sáng tạo nội dung hoặc đạo diễn biểu diễn."
+    ]
+  },
+  "forecast": [
+    [
+      "Cạnh tranh chú ý ngày càng mạnh",
+      "Nghệ sĩ biểu diễn không chỉ cạnh tranh trên sân khấu hoặc phim trường mà còn cạnh tranh trên mạng xã hội, nền tảng video ngắn và các hình thức giải trí số."
+    ],
+    [
+      "Nghệ sĩ đa năng có lợi thế",
+      "Người biết kết hợp diễn xuất, giọng nói, hình thể, dẫn chương trình, sáng tạo nội dung và xây dựng cộng đồng sẽ có nhiều nguồn thu hơn."
+    ],
+    [
+      "Biểu diễn trực tiếp vẫn có giá trị riêng",
+      "Dù công nghệ phát triển, khán giả vẫn cần trải nghiệm sân khấu, cảm xúc thật, sự hiện diện và tương tác trực tiếp với nghệ sĩ."
+    ],
+    [
+      "Bản quyền hình ảnh trở thành vấn đề lớn",
+      "Nghệ sĩ cần hiểu hợp đồng, quyền sử dụng hình ảnh, giọng nói, dữ liệu cá nhân và giới hạn khai thác nội dung do công nghệ tạo ra."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Điện ảnh",
+      "url": "/nghe-nghiep/dien-anh",
+      "desc": "Phù hợp nghệ sĩ muốn chuyển sâu sang phim điện ảnh, phim truyền hình, phim ngắn, quảng cáo hoặc sản xuất nội dung hình ảnh."
+    },
+    {
+      "title": "MC – Dẫn chương trình",
+      "url": "/nghe-nghiep/mc-dan-chuong-trinh",
+      "desc": "Phù hợp người có giọng nói tốt, phản xạ sân khấu, khả năng kết nối khán giả và dẫn dắt chương trình."
+    }
+  ],
+  "market": [
+    [
+      "Thành phố Hồ Chí Minh mới",
+      "Rất cao",
+      "Trung tâm lớn của phim ảnh, sân khấu thương mại, truyền hình, quảng cáo, sự kiện, âm nhạc, giải trí số và hoạt động biểu diễn phục vụ thương hiệu."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Mạnh về sân khấu chính thống, truyền hình, nghệ thuật truyền thống, đào tạo nghệ thuật, sự kiện văn hóa và các đơn vị nghệ thuật công lập."
+    ],
+    [
+      "Thành phố Đà Nẵng mới",
+      "Cao",
+      "Có nhu cầu biểu diễn trong du lịch, sự kiện, lễ hội, khách sạn, sân khấu ngoài trời, truyền thông địa phương và các chương trình văn hóa."
+    ],
+    [
+      "Thành phố Cần Thơ mới",
+      "Trung bình – cao",
+      "Trung tâm văn hóa, truyền hình, sự kiện và biểu diễn của vùng Tây Nam Bộ sau sắp xếp đơn vị hành chính."
+    ],
+    [
+      "Thành phố Hải Phòng mới",
+      "Trung bình – cao",
+      "Có tiềm năng từ sự kiện đô thị, du lịch, lễ hội, biểu diễn cộng đồng, truyền thông địa phương và kết nối với thị trường Hà Nội."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực lớn đến từ casting, thử vai, lịch tập, lịch diễn, lịch quay, đánh giá công khai và sự cạnh tranh hình ảnh.",
+        "Thu nhập có thể không đều, đặc biệt khi mới vào nghề hoặc chưa có vai diễn, nhóm biểu diễn hoặc nguồn việc ổn định.",
+        "Nghệ sĩ phải chấp nhận bị từ chối nhiều lần và liên tục cải thiện năng lực để giữ cơ hội."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Lịch diễn, quay phim, sự kiện thường rơi vào buổi tối, cuối tuần, ngày lễ hoặc kéo dài nhiều ngày.",
+        "Giai đoạn tập vở, quay phim hoặc chạy chương trình có thể phải xa nhà, đổi lịch liên tục và khó giữ nhịp sinh hoạt cố định.",
+        "Khi đã có tên tuổi, nghệ sĩ có thể chủ động chọn dự án hơn nhưng trách nhiệm hình ảnh và lịch trình cũng nặng hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Cần giữ giọng, thể lực, ngoại hình, tinh thần và khả năng tập trung trong thời gian dài.",
+        "Lịch làm việc thất thường, thiếu ngủ, áp lực dư luận và cường độ tập luyện có thể ảnh hưởng sức khỏe thể chất lẫn tinh thần.",
+        "Nên duy trì luyện thanh, luyện hình thể, nghỉ ngơi, dinh dưỡng và chăm sóc sức khỏe tâm lý."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Tài năng là điều kiện cần, nhưng kỷ luật, quan hệ nghề nghiệp và sự bền bỉ mới quyết định đường dài.",
+        "Không phải ai học biểu diễn cũng trở thành ngôi sao; nhiều người phát triển tốt ở sân khấu, sự kiện, đào tạo, lồng tiếng, quảng cáo hoặc nội dung số.",
+        "Hình ảnh cá nhân, thái độ làm việc và uy tín với ê-kíp có thể quan trọng không kém khả năng diễn."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ trông chờ vào năng khiếu mà không rèn kỹ thuật biểu diễn, giọng nói và hình thể.",
+    "Không xây dựng hồ sơ nghệ sĩ, video giới thiệu và mạng lưới quan hệ nghề nghiệp.",
+    "Thiếu kỷ luật giờ giấc, thái độ làm việc và khả năng phối hợp với ê-kíp.",
+    "Không hiểu hợp đồng biểu diễn, quyền hình ảnh, thù lao, điều khoản truyền thông và bản quyền.",
+    "Chạy theo nổi tiếng nhanh trên mạng xã hội nhưng bỏ qua nền tảng nghề nghiệp dài hạn.",
+    "Không chăm sóc sức khỏe tinh thần khi đối mặt với từ chối, phê bình hoặc dư luận."
+  ],
+  "faq": [
+    [
+      "Nghề nghệ thuật biểu diễn có dễ xin việc không?",
+      "Không dễ theo nghĩa truyền thống. Cơ hội có nhiều ở sân khấu, phim ảnh, sự kiện, quảng cáo, truyền hình và nền tảng số, nhưng cạnh tranh cao và thu nhập không đều. Người có hồ sơ tốt, kỹ năng thật và quan hệ nghề nghiệp sẽ có lợi thế hơn."
+    ],
+    [
+      "Có bắt buộc phải học trường nghệ thuật mới làm nghề được không?",
+      "Không bắt buộc tuyệt đối, nhưng đào tạo bài bản giúp rút ngắn thời gian, xây nền kỹ thuật và mở rộng quan hệ. Người không học chính quy vẫn có thể vào nghề qua lớp diễn xuất, nhóm kịch, phim ngắn, câu lạc bộ, sự kiện hoặc nền tảng số."
+    ],
+    [
+      "Mất bao lâu để ổn định trong nghề biểu diễn?",
+      "Thường cần 5–8 năm để có năng lực, mạng lưới và nguồn việc tương đối ổn định. Một số người nổi nhanh hơn, nhưng duy trì nghề lâu dài thường cần kỷ luật, thái độ chuyên nghiệp và khả năng thích nghi."
+    ],
+    [
+      "AI có thay thế nghệ sĩ biểu diễn không?",
+      "AI có thể ảnh hưởng đến quảng cáo, nhân vật ảo, giọng nói tổng hợp và một số nội dung số. Tuy nhiên, biểu diễn trực tiếp, diễn xuất có chiều sâu, tương tác khán giả và uy tín cá nhân vẫn rất khó thay thế hoàn toàn."
+    ],
+    [
+      "Người mới nên chuẩn bị gì để theo nghề?",
+      "Nên chuẩn bị kỹ thuật diễn xuất, luyện giọng, hình thể, hồ sơ ảnh, video giới thiệu, kinh nghiệm sân khấu hoặc phim ngắn, thái độ chuyên nghiệp và khả năng chịu áp lực bị từ chối."
+    ],
+    [
+      "Nghệ sĩ biểu diễn có thể có nguồn thu nào?",
+      "Nguồn thu có thể đến từ suất diễn, vai diễn, quảng cáo, sự kiện, dẫn chương trình, dạy kỹ năng biểu diễn, nội dung số, hợp đồng thương hiệu, lồng tiếng hoặc tham gia chương trình truyền hình."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Đại học Sân khấu – Điện ảnh Hà Nội",
+      "strength": "Mạnh về đào tạo diễn viên sân khấu, điện ảnh, đạo diễn, biên kịch và các ngành nghệ thuật biểu diễn.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Sân khấu – Điện ảnh TP.HCM",
+      "strength": "Phù hợp người muốn theo diễn xuất, đạo diễn, sân khấu, điện ảnh và hoạt động biểu diễn tại thị trường phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Âm nhạc Quốc gia Việt Nam",
+      "strength": "Phù hợp người muốn phát triển biểu diễn âm nhạc, thanh nhạc, nhạc cụ và nền tảng nghệ thuật chuyên nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Nhạc viện TP.HCM",
+      "strength": "Có thế mạnh về thanh nhạc, biểu diễn âm nhạc, sân khấu âm nhạc và môi trường nghệ thuật tại TP.HCM mới.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Văn hóa Hà Nội",
+      "strength": "Phù hợp người quan tâm đến văn hóa, tổ chức sự kiện, hoạt động nghệ thuật cộng đồng và quản lý văn hóa.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Nghệ thuật biểu diễn là nghề giàu cảm xúc, nhiều cơ hội tỏa sáng nhưng cũng rất cạnh tranh và bấp bênh nếu thiếu nền tảng. Người muốn đi xa cần rèn kỹ thuật biểu diễn, giọng nói, hình thể, kỷ luật làm việc, khả năng xây dựng hình ảnh cá nhân và hiểu hợp đồng, truyền thông, bản quyền trong thời đại số. Đây là nghề phù hợp với người thật sự bền bỉ, yêu sân khấu, dám đối mặt với đánh giá công khai và có khả năng biến tài năng thành giá trị nghề nghiệp lâu dài."
+}

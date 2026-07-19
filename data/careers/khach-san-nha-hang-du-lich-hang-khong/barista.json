@@ -1,0 +1,630 @@
+{
+  "context": {
+    "field": "Khách sạn – Nhà hàng – Du lịch – Hàng không",
+    "fieldUrl": "/linh-vuc/khach-san-nha-hang-du-lich-hang-khong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Barista",
+  "lead": "Barista là nghề pha chế cà phê và đồ uống nền cà phê, phù hợp với người yêu dịch vụ, thích hương vị, có gu thẩm mỹ, giao tiếp tốt và chịu được nhịp làm việc nhanh. Đây là nghề có nhu cầu ổn định trong chuỗi cà phê, nhà hàng, khách sạn, khu du lịch, sân bay và mô hình đồ uống mang đi. Để đi xa, barista cần vượt khỏi việc pha đồ theo công thức, phát triển năng lực kiểm soát chất lượng, phục vụ khách hàng, quản lý ca, đào tạo nhân viên, tối ưu vận hành và hiểu kinh doanh đồ uống.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích dịch vụ khách hàng",
+        "ci-good"
+      ],
+      [
+        "Yêu cà phê và đồ uống",
+        "ci-good"
+      ],
+      [
+        "Tay nghề tỉ mỉ",
+        "ci-good"
+      ],
+      [
+        "Ca kíp và giờ cao điểm",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại giao tiếp",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Cảm nhận hương vị",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Kỷ luật quy trình",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Có tinh thần phục vụ tốt, giữ thái độ chuyên nghiệp trong giờ cao điểm.",
+      "Pha chế ổn định theo công thức, định lượng và tiêu chuẩn chất lượng.",
+      "Biết cảm nhận hương vị, kiểm soát cà phê, sữa, đá, nhiệt độ và thời gian chiết xuất.",
+      "Chủ động học về nguyên liệu, máy pha, vệ sinh an toàn thực phẩm và vận hành cửa hàng."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Barista"
+    ],
+    [
+      "Tên tiếng Việt",
+      "Nhân viên pha chế cà phê"
+    ],
+    [
+      "Lĩnh vực",
+      "Khách sạn – nhà hàng – du lịch – hàng không"
+    ],
+    [
+      "Nhóm tính chất",
+      "Dịch vụ, pha chế, vận hành cửa hàng, trải nghiệm khách hàng"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "20–35"
+    ],
+    [
+      "Môi trường",
+      "Quán cà phê, chuỗi đồ uống, nhà hàng, khách sạn, khu du lịch, sân bay"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật xu hướng thị trường",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Quản lý cửa hàng, đầu bếp/pha chế, nhà cung cấp cà phê, sữa, nguyên liệu, chuyên gia rang xay, cộng đồng cà phê, khách hàng thân thiết"
+    ]
+  ],
+  "path": [
+    {
+      "key": "barista",
+      "title": "Barista",
+      "income": "6–10 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề pha chế cà phê, thường phụ trách chuẩn bị nguyên liệu, pha đồ theo công thức, phục vụ khách và giữ khu vực quầy sạch sẽ.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên học quy trình, định lượng, thao tác máy, vệ sinh quầy, giao tiếp với khách và khả năng giữ chất lượng đồ uống ổn định thay vì chỉ làm theo công thức.",
+      "tasks": [
+        "Chuẩn bị cà phê, sữa, trà, topping và nguyên liệu đầu ca",
+        "Pha chế đồ uống theo công thức của cửa hàng",
+        "Vận hành máy xay, máy pha cà phê và dụng cụ pha chế cơ bản",
+        "Giữ vệ sinh quầy, thiết bị và khu vực phục vụ"
+      ],
+      "skills": [
+        "Pha chế cà phê cơ bản",
+        "Định lượng nguyên liệu",
+        "Giao tiếp khách hàng",
+        "Vệ sinh an toàn thực phẩm"
+      ],
+      "next": [
+        "Nắm chắc menu, công thức và tiêu chuẩn phục vụ",
+        "Biết điều chỉnh xay, nén và chiết xuất cà phê ở mức cơ bản",
+        "Làm việc tốt trong giờ cao điểm mà vẫn giữ chất lượng đồ uống",
+        "Rèn kỹ năng giao tiếp, bán thêm món và xử lý phàn nàn cơ bản"
+      ],
+      "fdi": {
+        "salary": "8–13 triệu/tháng",
+        "english": "Tiếng Anh giao tiếp cơ bản là lợi thế khi làm trong khách sạn, sân bay, khu du lịch hoặc chuỗi quốc tế.",
+        "skills": "Tuân thủ công thức, tiêu chuẩn thương hiệu, vệ sinh an toàn thực phẩm, thao tác máy ổn định.",
+        "discipline": "Yêu cầu đúng quy trình, đúng giờ, sạch sẽ, đồng nhất chất lượng và thái độ phục vụ chuyên nghiệp."
+      }
+    },
+    {
+      "key": "senior-barista",
+      "title": "Barista cấp cao",
+      "income": "9–15 triệu/tháng",
+      "desc": "Barista có tay nghề vững, xử lý tốt giờ cao điểm, kiểm soát chất lượng đồ uống và hỗ trợ đào tạo nhân viên mới.",
+      "insight": "Giai đoạn này người làm nghề cần chuyển từ pha đúng sang pha ổn định, hiểu nguyên nhân đồ uống sai vị, biết điều chỉnh máy và hỗ trợ vận hành ca.",
+      "tasks": [
+        "Kiểm soát chất lượng cà phê và đồ uống trong ca",
+        "Điều chỉnh máy xay, máy pha và quy trình chiết xuất khi cần",
+        "Hướng dẫn nhân viên mới thao tác pha chế",
+        "Theo dõi nguyên liệu, hao hụt và tình trạng thiết bị"
+      ],
+      "skills": [
+        "Chiết xuất cà phê",
+        "Cảm nhận hương vị",
+        "Đào tạo nhân viên mới",
+        "Kiểm soát chất lượng"
+      ],
+      "next": [
+        "Biết đánh giá chất lượng espresso, sữa đánh nóng và đồ uống lạnh",
+        "Hiểu nguyên nhân sai lệch hương vị do xay, nén, nhiệt độ, thời gian hoặc nguyên liệu",
+        "Có khả năng kèm cặp nhân viên mới trong ca",
+        "Bắt đầu học quản lý tồn kho, ca làm và doanh thu cơ bản"
+      ],
+      "fdi": {
+        "salary": "12–20 triệu/tháng",
+        "english": "Cần giao tiếp với khách nước ngoài ở mức cơ bản đến khá, đặc biệt trong môi trường khách sạn, sân bay hoặc khu du lịch.",
+        "skills": "Kiểm soát chất lượng, đào tạo nội bộ, hiểu tiêu chuẩn thương hiệu, biết xử lý tình huống dịch vụ.",
+        "discipline": "Áp lực cao về chất lượng đồng nhất, tốc độ phục vụ, vệ sinh và trải nghiệm khách hàng."
+      }
+    },
+    {
+      "key": "shift-leader",
+      "title": "Trưởng ca pha chế",
+      "income": "12–20 triệu/tháng",
+      "desc": "Người phụ trách vận hành một ca làm việc, phân công nhân sự, kiểm soát quầy pha chế, xử lý tình huống và đảm bảo chất lượng phục vụ.",
+      "insight": "Đây là bước chuyển từ tay nghề cá nhân sang quản lý ca. Trưởng ca giỏi không chỉ pha tốt mà còn biết điều phối người, kiểm soát hàng hóa, xử lý khách và giữ nhịp vận hành ổn định.",
+      "tasks": [
+        "Phân công công việc cho nhân viên trong ca",
+        "Kiểm tra nguyên liệu, thiết bị, vệ sinh và khu vực quầy",
+        "Xử lý phàn nàn, đơn hàng lỗi và tình huống phát sinh",
+        "Bàn giao doanh thu, tồn kho và việc tồn cuối ca"
+      ],
+      "skills": [
+        "Điều phối ca làm",
+        "Quản lý tồn kho cơ bản",
+        "Xử lý phàn nàn khách hàng",
+        "Kèm cặp nhân viên"
+      ],
+      "next": [
+        "Biết lập kế hoạch nhân sự theo khung giờ cao điểm",
+        "Hiểu chỉ số doanh thu, hao hụt, tỷ lệ hủy đơn và đánh giá khách hàng",
+        "Rèn kỹ năng giao tiếp với quản lý, nhân viên và khách hàng",
+        "Học quy trình đặt hàng, kiểm kê, báo cáo và kiểm soát chi phí"
+      ],
+      "fdi": {
+        "salary": "18–28 triệu/tháng",
+        "english": "Tiếng Anh giao tiếp khá là lợi thế khi xử lý khách quốc tế hoặc báo cáo trong chuỗi nước ngoài.",
+        "skills": "Quản lý ca, huấn luyện nhân viên, kiểm soát chất lượng, kiểm kê, báo cáo vận hành.",
+        "discipline": "Yêu cầu tuân thủ quy trình chặt chẽ, báo cáo rõ ràng, xử lý nhanh và đảm bảo trải nghiệm khách hàng."
+      }
+    },
+    {
+      "key": "store-manager",
+      "title": "Quản lý cửa hàng",
+      "income": "18–35 triệu/tháng",
+      "desc": "Vị trí quản lý toàn bộ hoạt động của một cửa hàng đồ uống, từ nhân sự, doanh thu, chất lượng, chi phí, tồn kho đến trải nghiệm khách hàng.",
+      "insight": "Ở cấp quản lý cửa hàng, tay nghề pha chế chỉ là nền tảng. Điều quan trọng hơn là vận hành, nhân sự, doanh thu, chi phí và khả năng xây dựng đội nhóm ổn định.",
+      "tasks": [
+        "Quản lý nhân sự, ca làm và hiệu suất cửa hàng",
+        "Theo dõi doanh thu, chi phí, tồn kho và hao hụt",
+        "Đảm bảo chất lượng sản phẩm và dịch vụ khách hàng",
+        "Triển khai chương trình bán hàng, khuyến mãi và tiêu chuẩn thương hiệu"
+      ],
+      "skills": [
+        "Quản lý cửa hàng",
+        "Quản trị nhân sự tuyến đầu",
+        "Kiểm soát chi phí",
+        "Dịch vụ khách hàng"
+      ],
+      "next": [
+        "Nắm vững báo cáo doanh thu, lợi nhuận gộp và chi phí vận hành",
+        "Biết tuyển dụng, đào tạo, đánh giá và giữ chân nhân viên",
+        "Có khả năng xử lý khủng hoảng dịch vụ và duy trì chất lượng thương hiệu",
+        "Phát triển tư duy vận hành nhiều điểm bán"
+      ],
+      "fdi": {
+        "salary": "28–50 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc ở mức khá đến tốt nếu làm tại chuỗi quốc tế, khách sạn hoặc khu du lịch cao cấp.",
+        "skills": "Quản lý nhân sự, doanh thu, tồn kho, chi phí, dịch vụ khách hàng và tiêu chuẩn thương hiệu.",
+        "discipline": "Chuẩn mực cao về số liệu, quy trình, dịch vụ, kiểm soát tiền mặt và báo cáo vận hành."
+      }
+    },
+    {
+      "key": "beverage-chain-operations-manager",
+      "title": "Quản lý vận hành chuỗi đồ uống",
+      "income": "35–100+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong lộ trình barista, chịu trách nhiệm vận hành nhiều cửa hàng hoặc một khu vực, bao gồm doanh thu, chất lượng, nhân sự, quy trình, chi phí và tăng trưởng hệ thống.",
+      "insight": "Ở cấp này, nghề barista đã chuyển thành quản trị vận hành. Người làm tốt cần hiểu sản phẩm, con người, dữ liệu bán hàng, quy trình chuỗi, trải nghiệm khách hàng và hiệu quả kinh doanh.",
+      "tasks": [
+        "Quản lý hiệu quả vận hành nhiều cửa hàng",
+        "Theo dõi doanh thu, chi phí, chất lượng và đánh giá khách hàng",
+        "Chuẩn hóa quy trình pha chế, phục vụ, đào tạo và kiểm soát tồn kho",
+        "Phối hợp với marketing, mua hàng, nhân sự và phát triển mặt bằng"
+      ],
+      "skills": [
+        "Quản lý vận hành chuỗi",
+        "Phân tích doanh thu và chi phí",
+        "Chuẩn hóa quy trình",
+        "Lãnh đạo đội ngũ quản lý cửa hàng"
+      ],
+      "next": [
+        "Mở rộng sang giám đốc vận hành ngành đồ uống",
+        "Phát triển thương hiệu cà phê hoặc mô hình kinh doanh riêng",
+        "Tư vấn vận hành chuỗi đồ uống",
+        "Tham gia quản lý cấp cao trong hệ thống nhà hàng – khách sạn – đồ uống"
+      ],
+      "fdi": {
+        "salary": "60–150+ triệu/tháng tùy quy mô chuỗi",
+        "english": "Cần tiếng Anh làm việc tốt để họp, đọc báo cáo, làm việc với đối tác, nhà cung cấp hoặc hệ thống quốc tế.",
+        "skills": "Quản lý vận hành đa điểm, phân tích dữ liệu bán hàng, quản lý chi phí, đào tạo, tiêu chuẩn thương hiệu.",
+        "discipline": "Áp lực cao về doanh thu, chất lượng đồng nhất, nhân sự, chi phí và tốc độ mở rộng."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nhan-vien-pha-che-ca-phe",
+      "title": "Nhân viên pha chế cà phê",
+      "short": "Pha chế cà phê và đồ uống theo công thức, phục vụ khách và giữ quầy sạch sẽ.",
+      "subtitle": "Vị trí khởi đầu phổ biến trong quán cà phê, chuỗi đồ uống, nhà hàng, khách sạn và khu du lịch.",
+      "role": "Chuẩn bị nguyên liệu, pha chế đồ uống, phục vụ khách hàng và đảm bảo khu vực quầy vận hành sạch, nhanh, đúng tiêu chuẩn.",
+      "responsibilities": [
+        "Đảm bảo đồ uống đúng công thức, đúng định lượng và ổn định chất lượng.",
+        "Giữ khu vực quầy, máy móc, ly tách và dụng cụ sạch sẽ.",
+        "Phục vụ khách hàng lịch sự, nhanh nhẹn và đúng quy trình."
+      ],
+      "tasks": [
+        "Chuẩn bị cà phê, sữa, trà, syrup, topping và đá trước ca.",
+        "Pha chế espresso, cà phê sữa, latte, cappuccino, cold brew hoặc đồ uống theo menu.",
+        "Nhận đơn, gọi món, đóng gói đồ mang đi và hỗ trợ thu ngân khi cần.",
+        "Vệ sinh máy pha, máy xay, quầy bar và kiểm tra nguyên liệu cuối ca."
+      ],
+      "skills": [
+        "Pha chế cơ bản",
+        "Giao tiếp khách hàng",
+        "Làm việc nhanh trong giờ cao điểm",
+        "Vệ sinh an toàn thực phẩm"
+      ],
+      "degree": [
+        "Không bắt buộc đại học; tốt nghiệp trung học phổ thông, trung cấp, cao đẳng hoặc học nghề đều có thể bắt đầu.",
+        "Ưu tiên người có chứng chỉ pha chế, kinh nghiệm dịch vụ hoặc từng làm trong quán cà phê, nhà hàng, khách sạn."
+      ],
+      "day": [
+        "Đầu ca kiểm tra máy móc, nguyên liệu, ly tách, đá và khu vực quầy.",
+        "Giờ cao điểm tập trung nhận đơn, pha đồ, giao đồ và giữ tốc độ phục vụ.",
+        "Cuối ca vệ sinh thiết bị, kiểm kê nguyên liệu, bàn giao việc tồn và hỗ trợ chốt ca."
+      ],
+      "next": "Muốn lên barista cấp cao cần pha ổn định, hiểu hương vị cà phê, biết điều chỉnh máy và xử lý tốt khách hàng."
+    },
+    {
+      "key": "truong-ca-pha-che",
+      "title": "Trưởng ca pha chế",
+      "short": "Điều phối nhân viên trong ca, kiểm soát chất lượng đồ uống, xử lý tình huống và bàn giao cuối ca.",
+      "subtitle": "Bước chuyển quan trọng từ tay nghề pha chế sang quản lý vận hành.",
+      "role": "Quản lý một ca làm việc tại quầy pha chế hoặc cửa hàng, đảm bảo nhân sự, nguyên liệu, thiết bị, chất lượng và dịch vụ vận hành trơn tru.",
+      "responsibilities": [
+        "Đảm bảo ca làm đủ người, đúng quy trình và đúng tiêu chuẩn chất lượng.",
+        "Kiểm soát nguyên liệu, hao hụt, thiết bị và vệ sinh khu vực quầy.",
+        "Hỗ trợ quản lý xử lý phàn nàn, đào tạo nhân viên và cải thiện vận hành."
+      ],
+      "tasks": [
+        "Phân công vị trí pha chế, thu ngân, giao đồ và dọn quầy trong ca.",
+        "Kiểm tra chất lượng đồ uống, tốc độ phục vụ và thái độ nhân viên.",
+        "Xử lý đơn sai, khách phàn nàn, thiếu nguyên liệu hoặc sự cố thiết bị cơ bản.",
+        "Bàn giao doanh thu, tồn kho, lỗi vận hành và đề xuất đặt hàng."
+      ],
+      "skills": [
+        "Quản lý ca",
+        "Kèm cặp nhân viên",
+        "Kiểm soát chất lượng đồ uống",
+        "Xử lý tình huống dịch vụ"
+      ],
+      "degree": [
+        "Không bắt buộc đại học nhưng cần kinh nghiệm pha chế thực tế và hiểu quy trình cửa hàng.",
+        "Ưu tiên người từng làm barista cấp cao, có kỹ năng giao tiếp và khả năng tổ chức công việc."
+      ],
+      "day": [
+        "Đầu ca họp nhanh, phân công nhân sự và kiểm tra nguyên liệu.",
+        "Trong ca theo dõi tốc độ phục vụ, chất lượng đồ uống và xử lý phát sinh.",
+        "Cuối ca kiểm tra vệ sinh, hàng tồn, doanh thu, việc tồn và bàn giao cho ca sau hoặc quản lý."
+      ],
+      "next": "Muốn lên quản lý cửa hàng cần học quản lý doanh thu, chi phí, nhân sự, tồn kho, đánh giá khách hàng và tiêu chuẩn thương hiệu."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Pha chế cà phê",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Dịch vụ khách hàng",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm soát chất lượng đồ uống",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Vệ sinh an toàn thực phẩm",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý ca và tồn kho",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Thiết bị và dụng cụ",
+      "items": [
+        {
+          "text": "Máy pha cà phê espresso",
+          "url": ""
+        },
+        {
+          "text": "Máy xay cà phê",
+          "url": ""
+        },
+        {
+          "text": "Cân điện tử",
+          "url": ""
+        },
+        {
+          "text": "Tamper",
+          "url": ""
+        },
+        {
+          "text": "Ca đánh sữa",
+          "url": ""
+        },
+        {
+          "text": "Dụng cụ pha thủ công",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ pha chế cà phê",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ vệ sinh an toàn thực phẩm",
+          "url": ""
+        },
+        {
+          "text": "Chứng nhận nghề barista theo hệ thống đào tạo cà phê quốc tế",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý nhà hàng – khách sạn",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh giao tiếp ngành dịch vụ",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức rang xay cà phê",
+          "url": ""
+        },
+        {
+          "text": "Nghệ thuật tạo hình trên cà phê sữa",
+          "url": ""
+        },
+        {
+          "text": "Quản lý bán hàng và tồn kho",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Gợi ý công thức đồ uống",
+      "Trung bình",
+      "AI có thể hỗ trợ tạo ý tưởng công thức, mô tả menu và kết hợp hương vị, nhưng cần người thử vị, điều chỉnh nguyên liệu và kiểm soát khả năng bán thực tế."
+    ],
+    [
+      "Nhận đơn và chăm sóc khách hàng cơ bản",
+      "Trung bình – cao",
+      "Màn hình tự gọi món, ứng dụng đặt hàng và chatbot có thể giảm một phần việc nhận đơn, hỏi đáp và gợi ý món."
+    ],
+    [
+      "Pha chế thủ công và kiểm soát hương vị",
+      "Thấp – trung bình",
+      "Máy móc có thể tự động hóa một số thao tác, nhưng trải nghiệm thủ công, giao tiếp và xử lý tình huống tại quầy vẫn cần con người."
+    ],
+    [
+      "Quản lý ca và đào tạo nhân viên",
+      "Thấp",
+      "AI có thể hỗ trợ báo cáo, lịch ca và tài liệu đào tạo, nhưng việc điều phối con người, xử lý khách và giữ văn hóa dịch vụ vẫn cần quản lý trực tiếp."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ học pha đồ theo công thức, cần hiểu hương vị, nguyên liệu, kỹ thuật chiết xuất và trải nghiệm khách hàng.",
+      "Biết sử dụng hệ thống bán hàng, ứng dụng đặt món, phần mềm quản lý ca và báo cáo doanh thu.",
+      "Phát triển kỹ năng giao tiếp, bán thêm món, xử lý phàn nàn và chăm sóc khách hàng thân thiết.",
+      "Học quản lý tồn kho, hao hụt, chi phí nguyên liệu và tiêu chuẩn vận hành để lên quản lý.",
+      "Cập nhật xu hướng cà phê đặc sản, đồ uống lành mạnh, đồ uống mang đi và mô hình chuỗi."
+    ]
+  },
+  "forecast": [
+    [
+      "Chuỗi cà phê và đồ uống tiếp tục mở rộng",
+      "Nhu cầu tuyển barista vẫn ổn định tại đô thị lớn, khu du lịch, trung tâm thương mại, sân bay, khách sạn và mô hình đồ uống mang đi."
+    ],
+    [
+      "Cạnh tranh tăng ở vị trí cơ bản",
+      "Người chỉ biết pha theo công thức sẽ dễ bị thay thế bởi nhân sự mới hoặc máy móc bán tự động; người có dịch vụ tốt, tay nghề ổn và biết vận hành sẽ có lợi thế."
+    ],
+    [
+      "Tay nghề cộng vận hành quyết định thu nhập",
+      "Thu nhập dài hạn tốt hơn thuộc về người biết quản lý ca, kiểm soát chất lượng, đào tạo nhân viên, đọc số liệu bán hàng và quản lý cửa hàng."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Bartender",
+      "url": "/nghe-nghiep/bartender",
+      "desc": "Phù hợp người muốn mở rộng từ cà phê sang pha chế đồ uống có cồn, cocktail, quầy bar khách sạn, nhà hàng và giải trí."
+    },
+    {
+      "title": "Quản trị F&B",
+      "url": "/nghe-nghiep/quan-tri-fb",
+      "desc": "Hướng chuyển tốt cho người muốn đi từ pha chế sang quản lý nhà hàng, quán cà phê, chuỗi đồ uống và dịch vụ ẩm thực."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Sau sắp xếp đơn vị hành chính cấp tỉnh từ 1/7/2025, TP.HCM mở rộng là thị trường rất lớn cho chuỗi cà phê, nhà hàng, khách sạn, khu du lịch, văn phòng, trung tâm thương mại và sân bay."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhu cầu cao từ chuỗi đồ uống, quán cà phê độc lập, khách sạn, nhà hàng, trung tâm thương mại, khu văn phòng và khách du lịch."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Thị trường mạnh nhờ du lịch, khách sạn, nhà hàng, quán cà phê, dịch vụ ven biển và nhóm khách quốc tế."
+    ],
+    [
+      "Khánh Hòa",
+      "Cao",
+      "Nhu cầu tốt tại Nha Trang, Cam Ranh và các khu du lịch biển, resort, khách sạn, sân bay và mô hình đồ uống phục vụ khách du lịch."
+    ],
+    [
+      "Quảng Ninh",
+      "Trung bình – cao",
+      "Có nhu cầu từ du lịch Hạ Long, khách sạn, nhà hàng, khu vui chơi, cảng tàu du lịch và dịch vụ cuối tuần."
+    ],
+    [
+      "Lâm Đồng",
+      "Trung bình – cao",
+      "Có lợi thế đặc biệt về vùng nguyên liệu cà phê, du lịch Đà Lạt, quán cà phê trải nghiệm và mô hình cà phê đặc sản."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh vào giờ cao điểm sáng, trưa, cuối tuần, ngày lễ và các dịp khuyến mãi.",
+        "Sai sót nhỏ trong định lượng, nhiệt độ, thời gian hoặc thứ tự đơn có thể ảnh hưởng trực tiếp đến trải nghiệm khách hàng.",
+        "Công việc yêu cầu đứng lâu, thao tác nhanh, giao tiếp liên tục và giữ thái độ tích cực ngay cả khi đông khách."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nghề thường làm theo ca, có thể làm sáng sớm, tối muộn, cuối tuần và ngày lễ.",
+        "Chuỗi lớn thường có lịch ca rõ hơn, nhưng cửa hàng nhỏ có thể linh hoạt hoặc biến động nhiều.",
+        "Khi lên quản lý cửa hàng hoặc vận hành chuỗi, thời gian chủ động hơn nhưng trách nhiệm và áp lực doanh thu cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Đứng lâu dễ gây đau chân, đau lưng và mỏi vai gáy.",
+        "Tiếp xúc liên tục với tiếng ồn, máy móc, hơi nóng, nước đá và áp lực khách hàng có thể gây mệt mỏi.",
+        "Cần chú ý giày phù hợp, tư thế đứng, vệ sinh tay, nghỉ ngắn giữa ca và kiểm soát lượng caffeine nạp vào cơ thể."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Barista không chỉ là pha cà phê đẹp mắt; phần khó là giữ chất lượng ổn định khi đông khách.",
+        "Người có thái độ dịch vụ tốt thường đi xa hơn người chỉ có kỹ thuật pha chế nhưng khó làm việc nhóm.",
+        "Muốn tăng thu nhập mạnh cần học vận hành cửa hàng, quản lý chi phí, đào tạo nhân viên và doanh thu, không chỉ học tạo hình trên cà phê sữa."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học tạo hình trên cà phê sữa mà bỏ qua nền tảng chiết xuất, định lượng và vệ sinh.",
+    "Không hiểu nguyên liệu nên không biết vì sao đồ uống bị chua, đắng, nhạt, tách lớp hoặc sai vị.",
+    "Giao tiếp kém với khách hàng trong giờ cao điểm.",
+    "Không ghi nhớ công thức, quy trình và tiêu chuẩn của cửa hàng.",
+    "Không học quản lý ca, tồn kho, hao hụt và doanh thu nên khó lên quản lý."
+  ],
+  "faq": [
+    [
+      "Nghề barista có cần bằng đại học không?",
+      "Không bắt buộc. Nhiều người bắt đầu từ học nghề, đào tạo nội bộ hoặc kinh nghiệm làm tại quán. Tuy nhiên, nếu muốn lên quản lý cửa hàng hoặc vận hành chuỗi, kiến thức về dịch vụ, quản trị, tiếng Anh và tài chính cơ bản sẽ rất có lợi."
+    ],
+    [
+      "Mất bao lâu để trở thành barista giỏi?",
+      "Thông thường cần 6–12 tháng để làm vững công việc cơ bản và 2–3 năm để có tay nghề ổn, hiểu hương vị, xử lý giờ cao điểm, hỗ trợ đào tạo và bắt đầu lên trưởng ca."
+    ],
+    [
+      "Thu nhập barista có cao không?",
+      "Mức khởi điểm không quá cao, nhưng có thể tăng khi lên barista cấp cao, trưởng ca, quản lý cửa hàng hoặc vận hành chuỗi. Thu nhập cũng tốt hơn ở khách sạn, sân bay, khu du lịch, chuỗi lớn hoặc môi trường quốc tế."
+    ],
+    [
+      "AI và máy pha tự động có thay thế barista không?",
+      "Một phần công việc nhận đơn, gợi ý món và pha chế tiêu chuẩn có thể được tự động hóa. Tuy nhiên, barista có tay nghề, giao tiếp tốt, hiểu hương vị, biết phục vụ khách và quản lý vận hành vẫn khó bị thay thế hoàn toàn."
+    ],
+    [
+      "Người hướng nội có làm barista được không?",
+      "Có, nếu vẫn có thể giao tiếp lịch sự, làm việc nhóm và giữ thái độ tốt với khách. Tuy nhiên, nghề này phù hợp hơn với người không ngại tương tác và chịu được nhịp phục vụ nhanh."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Cao đẳng Du lịch Sài Gòn",
+      "strength": "Phù hợp người muốn học nghiệp vụ nhà hàng, khách sạn, pha chế và dịch vụ du lịch.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Du lịch Hà Nội",
+      "strength": "Có nền tảng đào tạo du lịch, khách sạn, nhà hàng và nghiệp vụ phục vụ.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng nghề Du lịch Huế",
+      "strength": "Phù hợp người muốn theo ngành du lịch, khách sạn, nhà hàng tại khu vực miền Trung.",
+      "url": ""
+    },
+    {
+      "name": "Các trung tâm đào tạo pha chế chuyên nghiệp",
+      "strength": "Phù hợp người muốn học nhanh kỹ thuật pha chế cà phê, đồ uống, vệ sinh quầy và vận hành cơ bản.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Barista là nghề phù hợp với người yêu cà phê, thích dịch vụ và muốn bắt đầu nhanh trong ngành nhà hàng – khách sạn – du lịch – đồ uống. Nghề có nhu cầu ổn định nhưng cạnh tranh cao ở cấp cơ bản. Để đi xa, người làm barista cần nâng cấp từ pha chế theo công thức sang kiểm soát chất lượng, trải nghiệm khách hàng, quản lý ca, đào tạo nhân viên, kiểm soát chi phí và vận hành cửa hàng hoặc chuỗi đồ uống."
+}

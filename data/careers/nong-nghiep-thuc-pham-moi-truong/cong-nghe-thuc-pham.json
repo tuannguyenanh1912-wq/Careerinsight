@@ -1,0 +1,683 @@
+{
+  "context": {
+    "field": "Nông nghiệp – Thực phẩm – Môi trường",
+    "fieldUrl": "/linh-vuc/nong-nghiep-thuc-pham-moi-truong",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Công nghệ thực phẩm",
+  "lead": "Nghề công nghệ thực phẩm phù hợp với người yêu thích khoa học ứng dụng, quy trình sản xuất, an toàn thực phẩm và cải tiến sản phẩm. Đây là nghề có nhu cầu ổn định trong nhà máy chế biến, đồ uống, sữa, bánh kẹo, thủy sản, nông sản, thực phẩm đóng gói, thực phẩm chức năng và chuỗi cung ứng thực phẩm. Để đi xa, người làm công nghệ thực phẩm cần vượt khỏi vai trò vận hành hoặc kiểm tra đơn giản, phát triển năng lực quản lý chất lượng, tối ưu quy trình, tiêu chuẩn an toàn thực phẩm, cải tiến sản xuất, quản lý đội nhóm và tư duy dữ liệu nhà máy.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích khoa học ứng dụng",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận với quy trình",
+        "ci-good"
+      ],
+      [
+        "Quan tâm an toàn thực phẩm",
+        "ci-good"
+      ],
+      [
+        "Có thể làm ca sản xuất",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại mùi, lạnh, nóng hoặc môi trường nhà máy",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic quy trình",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo sản phẩm",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu nguyên liệu, công thức, quy trình chế biến và các điểm kiểm soát an toàn thực phẩm.",
+      "Cẩn thận khi theo dõi thông số sản xuất, hồ sơ chất lượng và kết quả kiểm nghiệm.",
+      "Biết phối hợp với sản xuất, chất lượng, nghiên cứu phát triển, bảo trì, kho, mua hàng và kinh doanh.",
+      "Có tư duy cải tiến để giảm lỗi, giảm hao hụt, ổn định chất lượng và nâng hiệu suất dây chuyền."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Công nghệ thực phẩm"
+    ],
+    [
+      "Tên quốc tế",
+      "Food Technology / Food Engineering"
+    ],
+    [
+      "Lĩnh vực",
+      "Nông nghiệp – thực phẩm – môi trường"
+    ],
+    [
+      "Nhóm tính chất",
+      "Khoa học ứng dụng, sản xuất, chất lượng, an toàn thực phẩm"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–42"
+    ],
+    [
+      "Môi trường",
+      "Nhà máy, phòng thí nghiệm, phòng chất lượng, khu sản xuất, kho lạnh hoặc dây chuyền chế biến"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Sản xuất, QAQC, nghiên cứu phát triển, bảo trì, kho vận, mua hàng, nhà cung cấp nguyên liệu, cơ quan kiểm nghiệm, đơn vị chứng nhận, khách hàng doanh nghiệp"
+    ]
+  ],
+  "path": [
+    {
+      "key": "food-engineer",
+      "title": "Kỹ sư thực phẩm",
+      "income": "9–16 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề công nghệ thực phẩm, thường tham gia theo dõi quy trình sản xuất, kiểm tra thông số, hỗ trợ kiểm soát chất lượng, thử nghiệm sản phẩm hoặc cải tiến công đoạn.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên hiểu nguyên liệu, quy trình chế biến, vệ sinh nhà xưởng, hồ sơ sản xuất và các điểm kiểm soát chất lượng thay vì chỉ làm theo biểu mẫu.",
+      "tasks": [
+        "Theo dõi thông số sản xuất và điều kiện chế biến",
+        "Hỗ trợ kiểm tra chất lượng nguyên liệu, bán thành phẩm và thành phẩm",
+        "Ghi nhận hồ sơ sản xuất, hồ sơ vệ sinh và hồ sơ kiểm soát chất lượng",
+        "Phối hợp xử lý lỗi cơ bản trên dây chuyền"
+      ],
+      "skills": [
+        "Công nghệ chế biến thực phẩm",
+        "Vi sinh thực phẩm cơ bản",
+        "Hóa học thực phẩm",
+        "Ghi chép hồ sơ sản xuất"
+      ],
+      "next": [
+        "Nắm chắc quy trình sản xuất của ít nhất một nhóm sản phẩm",
+        "Hiểu nguyên tắc vệ sinh, an toàn thực phẩm và phòng nhiễm chéo",
+        "Biết đọc tiêu chuẩn chất lượng, phiếu kiểm nghiệm và hồ sơ lô sản xuất",
+        "Rèn kỹ năng làm việc với công nhân, tổ trưởng và bộ phận chất lượng"
+      ],
+      "fdi": {
+        "salary": "12–22 triệu/tháng",
+        "english": "Đọc hiểu hướng dẫn công việc, tiêu chuẩn chất lượng, hồ sơ kiểm nghiệm và thuật ngữ sản xuất cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Tuân thủ quy trình, ghi chép hồ sơ đúng chuẩn, hiểu HACCP, GMP, ISO 22000 cơ bản và biết sử dụng Excel.",
+        "discipline": "Yêu cầu cao về vệ sinh, an toàn thực phẩm, truy xuất nguồn gốc, đúng giờ và tuân thủ quy trình nhà máy."
+      }
+    },
+    {
+      "key": "senior-food-engineer",
+      "title": "Kỹ sư thực phẩm cấp cao",
+      "income": "16–28 triệu/tháng",
+      "desc": "Phụ trách sâu hơn một dây chuyền, nhóm sản phẩm hoặc công đoạn sản xuất; có khả năng phân tích lỗi, tối ưu quy trình, phối hợp với chất lượng và nghiên cứu phát triển.",
+      "insight": "Đây là bước chuyển từ làm kỹ thuật cơ bản sang kiểm soát quy trình. Người làm tốt cần hiểu nguyên nhân lỗi, điểm kiểm soát tới hạn, năng suất, hao hụt và ổn định chất lượng sản phẩm.",
+      "tasks": [
+        "Giám sát quy trình chế biến và thông số công nghệ",
+        "Phân tích lỗi chất lượng và đề xuất hành động khắc phục",
+        "Hỗ trợ cải tiến năng suất, giảm hao hụt và giảm phế phẩm",
+        "Đào tạo nhân viên mới về quy trình, vệ sinh và tiêu chuẩn sản xuất"
+      ],
+      "skills": [
+        "Phân tích nguyên nhân lỗi",
+        "Kiểm soát quy trình",
+        "HACCP",
+        "Excel và báo cáo sản xuất"
+      ],
+      "next": [
+        "Biết đánh giá rủi ro an toàn thực phẩm theo từng công đoạn",
+        "Có khả năng cải tiến quy trình dựa trên dữ liệu sản xuất",
+        "Hiểu quan hệ giữa công thức, thiết bị, nhiệt độ, thời gian và chất lượng sản phẩm",
+        "Rèn kỹ năng quản lý nhóm nhỏ và phối hợp liên phòng ban"
+      ],
+      "fdi": {
+        "salary": "22–40 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, tiêu chuẩn nội bộ, báo cáo chất lượng và có thể trao đổi công việc cơ bản bằng tiếng Anh.",
+        "skills": "HACCP, GMP, ISO 22000, kiểm soát quy trình, phân tích lỗi, cải tiến năng suất và báo cáo dữ liệu.",
+        "discipline": "Yêu cầu chuẩn hóa hồ sơ, truy xuất rõ ràng, xử lý sai lệch có bằng chứng và tuân thủ đánh giá nội bộ."
+      }
+    },
+    {
+      "key": "food-production-team-leader",
+      "title": "Trưởng nhóm sản xuất thực phẩm",
+      "income": "25–45 triệu/tháng",
+      "desc": "Quản lý một nhóm sản xuất, ca sản xuất hoặc khu vực dây chuyền; chịu trách nhiệm về sản lượng, chất lượng, vệ sinh, an toàn lao động, nhân sự và hiệu suất vận hành.",
+      "insight": "Đây là bước chuyển từ kỹ sư sang quản lý tuyến đầu. Người làm tốt không chỉ hiểu công nghệ mà còn phải quản lý con người, ca kíp, thiết bị, năng suất, hao hụt và kỷ luật sản xuất.",
+      "tasks": [
+        "Phân công nhân sự và điều phối ca sản xuất",
+        "Theo dõi sản lượng, hiệu suất, hao hụt và lỗi chất lượng",
+        "Phối hợp với QAQC, bảo trì, kho và kế hoạch sản xuất",
+        "Đào tạo, nhắc nhở và kiểm soát tuân thủ quy trình"
+      ],
+      "skills": [
+        "Quản lý ca sản xuất",
+        "Điều phối nhân sự",
+        "Kiểm soát năng suất",
+        "An toàn thực phẩm và an toàn lao động"
+      ],
+      "next": [
+        "Có khả năng quản lý nhiều dây chuyền hoặc nhiều ca sản xuất",
+        "Hiểu sâu các chỉ số sản xuất như năng suất, hao hụt, thời gian dừng máy và tỷ lệ lỗi",
+        "Biết phối hợp với chất lượng để xử lý sai lệch và khiếu nại",
+        "Rèn tư duy quản lý chi phí, kế hoạch và cải tiến liên tục"
+      ],
+      "fdi": {
+        "salary": "35–65 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc ở mức đọc hiểu quy trình, báo cáo và giao tiếp cơ bản với quản lý hoặc chuyên gia nước ngoài.",
+        "skills": "Quản lý sản xuất, kiểm soát năng suất, an toàn thực phẩm, cải tiến liên tục, 5S và quản lý con người.",
+        "discipline": "Áp lực cao về sản lượng, chất lượng, vệ sinh, an toàn, hồ sơ và giao ca đúng chuẩn."
+      }
+    },
+    {
+      "key": "food-quality-manager",
+      "title": "Trưởng phòng chất lượng thực phẩm",
+      "income": "35–80 triệu/tháng",
+      "desc": "Quản lý hệ thống chất lượng và an toàn thực phẩm của nhà máy, bao gồm kiểm nghiệm, kiểm soát quá trình, hồ sơ, đánh giá nội bộ, xử lý sai lệch, khiếu nại và tiêu chuẩn chứng nhận.",
+      "insight": "Ở cấp này, người làm nghề cần chuyển mạnh sang tư duy hệ thống. Chất lượng không chỉ là kiểm tra sản phẩm cuối mà là xây dựng cơ chế phòng lỗi, kiểm soát rủi ro và bảo vệ uy tín thương hiệu.",
+      "tasks": [
+        "Quản lý đội QAQC và hệ thống hồ sơ chất lượng",
+        "Duy trì HACCP, GMP, ISO 22000 hoặc các tiêu chuẩn tương đương",
+        "Xử lý sai lệch, khiếu nại, thu hồi sản phẩm nếu có",
+        "Làm việc với đoàn đánh giá, khách hàng, cơ quan kiểm nghiệm và nhà cung cấp"
+      ],
+      "skills": [
+        "Quản lý hệ thống chất lượng",
+        "An toàn thực phẩm",
+        "Đánh giá nội bộ",
+        "Xử lý sai lệch và khiếu nại"
+      ],
+      "next": [
+        "Nắm vững pháp luật an toàn thực phẩm và yêu cầu công bố sản phẩm",
+        "Có khả năng quản lý rủi ro chất lượng trên toàn chuỗi cung ứng",
+        "Biết xây dựng văn hóa chất lượng trong nhà máy",
+        "Phát triển năng lực làm việc với khách hàng lớn, đơn vị chứng nhận và ban lãnh đạo"
+      ],
+      "fdi": {
+        "salary": "60–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để xử lý tiêu chuẩn, đánh giá khách hàng, báo cáo tập đoàn và làm việc với chuyên gia nước ngoài.",
+        "skills": "HACCP, GMP, ISO 22000, FSSC 22000, đánh giá nội bộ, quản lý rủi ro, truy xuất nguồn gốc và quản lý đội nhóm.",
+        "discipline": "Chuẩn mực cao về hồ sơ, bằng chứng, tính nhất quán, minh bạch dữ liệu và phản ứng nhanh với rủi ro an toàn thực phẩm."
+      }
+    },
+    {
+      "key": "food-production-director",
+      "title": "Giám đốc sản xuất thực phẩm",
+      "income": "70–200+ triệu/tháng",
+      "desc": "Cấp quản lý cao chịu trách nhiệm toàn diện về sản xuất, chất lượng, năng suất, chi phí, nhân sự, an toàn, kế hoạch, thiết bị và hiệu quả vận hành của nhà máy thực phẩm.",
+      "insight": "Ở cấp giám đốc sản xuất, chuyên môn công nghệ thực phẩm chỉ là nền tảng. Điều quan trọng hơn là năng lực điều hành nhà máy, quản trị chi phí, quản lý chất lượng, tối ưu chuỗi cung ứng và phát triển đội ngũ.",
+      "tasks": [
+        "Xây dựng chiến lược sản xuất và kế hoạch vận hành nhà máy",
+        "Quản lý sản lượng, chất lượng, chi phí, nhân sự và an toàn",
+        "Phối hợp với kinh doanh, chuỗi cung ứng, nghiên cứu phát triển và tài chính",
+        "Ra quyết định về đầu tư thiết bị, cải tiến quy trình và mở rộng công suất"
+      ],
+      "skills": [
+        "Điều hành nhà máy",
+        "Quản trị sản xuất",
+        "Quản lý chi phí",
+        "Lãnh đạo cấp cao"
+      ],
+      "next": [
+        "Giám đốc vận hành",
+        "Tổng giám đốc nhà máy hoặc cụm nhà máy",
+        "Tư vấn vận hành sản xuất thực phẩm",
+        "Phát triển doanh nghiệp sản xuất hoặc thương hiệu thực phẩm"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô nhà máy",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành, làm việc với tập đoàn, chuyên gia, khách hàng quốc tế và hệ thống báo cáo khu vực.",
+        "skills": "Quản trị sản xuất, quản lý chất lượng, tối ưu chi phí, quản lý rủi ro, chuyển đổi số nhà máy và lãnh đạo đa phòng ban.",
+        "discipline": "Áp lực rất cao về sản lượng, lợi nhuận, tuân thủ, an toàn thực phẩm, nhân sự và trách nhiệm thương hiệu."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-thuc-pham",
+      "title": "Kỹ sư thực phẩm",
+      "short": "Theo dõi quy trình chế biến, thông số sản xuất, chất lượng sản phẩm và cải tiến công đoạn.",
+      "subtitle": "Vị trí nền tảng cho người mới vào ngành công nghệ thực phẩm.",
+      "role": "Ứng dụng kiến thức công nghệ thực phẩm vào sản xuất, kiểm soát quy trình, đảm bảo sản phẩm đạt yêu cầu chất lượng và an toàn.",
+      "responsibilities": [
+        "Đảm bảo quy trình sản xuất được thực hiện đúng hướng dẫn.",
+        "Theo dõi thông số công nghệ và tình trạng sản phẩm.",
+        "Phối hợp với chất lượng, sản xuất, bảo trì và nghiên cứu phát triển."
+      ],
+      "tasks": [
+        "Kiểm tra nguyên liệu, bán thành phẩm và thành phẩm theo phạm vi được giao.",
+        "Theo dõi nhiệt độ, thời gian, độ ẩm, áp suất, độ Brix, độ pH hoặc chỉ tiêu liên quan.",
+        "Ghi nhận hồ sơ lô sản xuất và các điểm bất thường.",
+        "Đề xuất cải tiến nhỏ để giảm lỗi hoặc ổn định chất lượng."
+      ],
+      "skills": [
+        "Công nghệ chế biến",
+        "Hóa học thực phẩm",
+        "Vi sinh thực phẩm",
+        "Ghi chép và đọc hồ sơ sản xuất"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành công nghệ thực phẩm, kỹ thuật thực phẩm, công nghệ sinh học, hóa thực phẩm hoặc ngành gần.",
+        "Ưu tiên người có thực tập hoặc kinh nghiệm tại nhà máy thực phẩm."
+      ],
+      "day": [
+        "Sáng kiểm tra kế hoạch sản xuất, nguyên liệu, thiết bị và thông số cần theo dõi.",
+        "Trong ca sản xuất ghi nhận thông số, kiểm tra sản phẩm và phối hợp xử lý lỗi.",
+        "Cuối ca cập nhật hồ sơ, báo cáo bất thường và bàn giao cho ca sau hoặc cấp quản lý."
+      ],
+      "next": "Muốn phát triển cần học sâu quy trình sản xuất, an toàn thực phẩm, phân tích lỗi, cải tiến và quản lý dữ liệu sản xuất."
+    },
+    {
+      "key": "ky-su-kiem-soat-chat-luong-thuc-pham",
+      "title": "Kỹ sư kiểm soát chất lượng thực phẩm",
+      "short": "Kiểm tra nguyên liệu, quy trình, thành phẩm, hồ sơ chất lượng và tuân thủ tiêu chuẩn an toàn thực phẩm.",
+      "subtitle": "Phù hợp người cẩn thận, thích tiêu chuẩn, kiểm nghiệm và kiểm soát rủi ro.",
+      "role": "Đảm bảo sản phẩm và quá trình sản xuất đáp ứng tiêu chuẩn chất lượng, vệ sinh, an toàn thực phẩm và yêu cầu khách hàng.",
+      "responsibilities": [
+        "Phát hiện và ngăn ngừa lỗi chất lượng trong quá trình sản xuất.",
+        "Kiểm soát hồ sơ, tiêu chuẩn, điều kiện vệ sinh và truy xuất nguồn gốc.",
+        "Phối hợp xử lý sai lệch, khiếu nại và hành động khắc phục."
+      ],
+      "tasks": [
+        "Lấy mẫu và kiểm tra chỉ tiêu chất lượng theo kế hoạch.",
+        "Giám sát vệ sinh nhà xưởng, thiết bị, nhân sự và phòng nhiễm chéo.",
+        "Kiểm tra hồ sơ sản xuất, hồ sơ kiểm nghiệm và hồ sơ truy xuất.",
+        "Lập báo cáo sai lệch và theo dõi hành động khắc phục."
+      ],
+      "skills": [
+        "QAQC thực phẩm",
+        "HACCP",
+        "GMP",
+        "Kiểm nghiệm cơ bản"
+      ],
+      "degree": [
+        "Đại học công nghệ thực phẩm, hóa thực phẩm, sinh học, công nghệ sinh học, dinh dưỡng hoặc ngành liên quan.",
+        "Ưu tiên người hiểu HACCP, ISO 22000, GMP và có kinh nghiệm phòng kiểm nghiệm hoặc nhà máy."
+      ],
+      "day": [
+        "Sáng kiểm tra kế hoạch kiểm soát chất lượng, mẫu cần lấy và hồ sơ lô.",
+        "Trong ngày kiểm tra sản phẩm, điều kiện vệ sinh, kết quả kiểm nghiệm và sai lệch nếu có.",
+        "Cuối ngày tổng hợp báo cáo, cập nhật hồ sơ và nhắc các bộ phận hoàn tất hành động khắc phục."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm QAQC, trưởng phòng chất lượng thực phẩm hoặc chuyên gia hệ thống an toàn thực phẩm."
+    },
+    {
+      "key": "ky-su-san-xuat-thuc-pham",
+      "title": "Kỹ sư sản xuất thực phẩm",
+      "short": "Tổ chức sản xuất, theo dõi dây chuyền, điều phối nhân sự, kiểm soát năng suất, hao hụt và chất lượng trong ca.",
+      "subtitle": "Phù hợp người thích môi trường nhà máy, quản lý quy trình và làm việc trực tiếp với đội sản xuất.",
+      "role": "Quản lý vận hành sản xuất theo kế hoạch, đảm bảo sản lượng, chất lượng, vệ sinh, an toàn và hiệu suất dây chuyền.",
+      "responsibilities": [
+        "Đảm bảo sản xuất đúng kế hoạch, đúng công thức và đúng quy trình.",
+        "Kiểm soát năng suất, thời gian dừng máy, hao hụt và tỷ lệ lỗi.",
+        "Phối hợp với bảo trì, kho, QAQC và kế hoạch sản xuất."
+      ],
+      "tasks": [
+        "Chuẩn bị nhân sự, nguyên liệu, bao bì và thiết bị trước ca.",
+        "Theo dõi vận hành dây chuyền và xử lý sự cố cơ bản.",
+        "Kiểm tra sản lượng, hao hụt, tỷ lệ lỗi và chất lượng trong ca.",
+        "Ghi nhận báo cáo sản xuất và đề xuất cải tiến."
+      ],
+      "skills": [
+        "Quản lý dây chuyền",
+        "Điều phối ca sản xuất",
+        "Kiểm soát năng suất",
+        "Giải quyết vấn đề"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng công nghệ thực phẩm, kỹ thuật thực phẩm, cơ điện thực phẩm, quản lý công nghiệp hoặc ngành liên quan.",
+        "Ưu tiên người chịu được làm ca, môi trường nhà máy và áp lực sản lượng."
+      ],
+      "day": [
+        "Đầu ca kiểm tra kế hoạch sản xuất, nhân sự, nguyên liệu, thiết bị và điều kiện vệ sinh.",
+        "Trong ca theo dõi dây chuyền, xử lý lỗi, điều phối công nhân và phối hợp QAQC.",
+        "Cuối ca chốt sản lượng, hao hụt, lỗi phát sinh, vệ sinh cuối ca và bàn giao."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm sản xuất, quản đốc phân xưởng hoặc giám đốc sản xuất thực phẩm."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Công nghệ chế biến thực phẩm",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "An toàn thực phẩm",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm soát chất lượng",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý quy trình sản xuất",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu sản xuất",
+      "level": "72%",
+      "percent": "72%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm và công cụ",
+      "items": [
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý sản xuất",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm truy xuất nguồn gốc",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị đo pH",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị đo độ Brix",
+          "url": ""
+        },
+        {
+          "text": "Thiết bị kiểm nghiệm vi sinh và hóa lý",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Tiêu chuẩn và chứng chỉ",
+      "items": [
+        {
+          "text": "HACCP",
+          "url": ""
+        },
+        {
+          "text": "GMP",
+          "url": ""
+        },
+        {
+          "text": "ISO 22000",
+          "url": ""
+        },
+        {
+          "text": "FSSC 22000",
+          "url": ""
+        },
+        {
+          "text": "Đánh giá nội bộ hệ thống an toàn thực phẩm",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành thực phẩm",
+          "url": ""
+        },
+        {
+          "text": "Cải tiến liên tục",
+          "url": ""
+        },
+        {
+          "text": "Truy xuất nguồn gốc",
+          "url": ""
+        },
+        {
+          "text": "Phân tích nguyên nhân lỗi",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Ghi nhận và tổng hợp báo cáo sản xuất",
+      "Cao",
+      "AI và phần mềm nhà máy có thể hỗ trợ nhập, tổng hợp, cảnh báo bất thường và tạo báo cáo nhanh hơn nếu dữ liệu đầu vào chuẩn."
+    ],
+    [
+      "Kiểm tra hồ sơ chất lượng cơ bản",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ phát hiện thiếu hồ sơ, sai định dạng, bất thường trong thông số hoặc lô sản xuất, nhưng vẫn cần người xác minh thực tế."
+    ],
+    [
+      "Phân tích lỗi sản xuất",
+      "Trung bình",
+      "AI có thể hỗ trợ tìm mẫu lỗi từ dữ liệu sản xuất, nhưng kỹ sư cần hiểu nguyên liệu, thiết bị, thao tác và điều kiện nhà máy để kết luận."
+    ],
+    [
+      "Quản lý an toàn thực phẩm và ra quyết định thu hồi",
+      "Thấp",
+      "Các quyết định liên quan đến rủi ro an toàn thực phẩm, khách hàng, pháp lý và thương hiệu vẫn cần chuyên gia và lãnh đạo chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học cách sử dụng dữ liệu sản xuất, dữ liệu chất lượng và phần mềm truy xuất nguồn gốc thay vì chỉ ghi chép thủ công.",
+      "Hiểu sâu HACCP, GMP, ISO 22000 và logic kiểm soát rủi ro để kiểm tra được kết quả do phần mềm tạo ra.",
+      "Biết phân tích nguyên nhân lỗi, đọc xu hướng dữ liệu và đề xuất cải tiến có bằng chứng.",
+      "Phát triển kỹ năng phối hợp liên phòng ban giữa sản xuất, chất lượng, bảo trì, kho, mua hàng và kinh doanh.",
+      "Cập nhật xu hướng tự động hóa, cảm biến, truy xuất nguồn gốc, bao bì bền vững và thực phẩm tốt cho sức khỏe."
+    ]
+  },
+  "forecast": [
+    [
+      "An toàn thực phẩm và truy xuất nguồn gốc ngày càng quan trọng",
+      "Doanh nghiệp thực phẩm phải kiểm soát chặt hơn nguyên liệu, hồ sơ, quy trình, nhà cung cấp và khả năng truy xuất khi có sự cố."
+    ],
+    [
+      "Nhà máy thực phẩm chuyển dần sang quản trị bằng dữ liệu",
+      "Cảm biến, phần mềm sản xuất, mã lô, kiểm nghiệm số và báo cáo tự động sẽ làm thay đổi cách kỹ sư thực phẩm làm việc."
+    ],
+    [
+      "Nhu cầu nhân lực vẫn ổn định nhưng yêu cầu cao hơn",
+      "Người chỉ làm kiểm tra thủ công sẽ khó tăng thu nhập mạnh; người hiểu quy trình, chất lượng, dữ liệu, cải tiến và tiêu chuẩn quốc tế sẽ có lợi thế rõ."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "QAQC nhà máy",
+      "url": "/nghe-nghiep/qaqc-nha-may",
+      "desc": "Phù hợp người mạnh về kiểm soát chất lượng, hồ sơ, tiêu chuẩn, đánh giá nội bộ và xử lý sai lệch."
+    },
+    {
+      "title": "Dinh dưỡng",
+      "url": "/nghe-nghiep/dinh-duong",
+      "desc": "Phù hợp người muốn mở rộng sang giá trị dinh dưỡng, phát triển sản phẩm tốt cho sức khỏe, tư vấn hoặc truyền thông dinh dưỡng."
+    },
+    {
+      "title": "Nông nghiệp công nghệ cao",
+      "url": "/nghe-nghiep/nong-nghiep-cong-nghe-cao",
+      "desc": "Phù hợp người muốn kết nối nguyên liệu, sản xuất nông nghiệp, kiểm soát chất lượng đầu vào và chuỗi cung ứng thực phẩm sạch."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Tập trung nhiều doanh nghiệp thực phẩm, đồ uống, thương mại, nghiên cứu phát triển, kho vận lạnh, chuỗi bán lẻ và nhà máy ở vùng công nghiệp lân cận sau sắp xếp đơn vị hành chính."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Nhu cầu lớn từ doanh nghiệp thực phẩm, đồ uống, kiểm nghiệm, phân phối, chuỗi bán lẻ, cơ quan quản lý và thị trường tiêu dùng phía Bắc."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về khu công nghiệp, chế biến thực phẩm, đồ uống, chăn nuôi, thức ăn chăn nuôi, logistics và vùng nguyên liệu."
+    ],
+    [
+      "Cần Thơ mới",
+      "Cao",
+      "Trung tâm quan trọng của vùng Đồng bằng sông Cửu Long, gắn với thủy sản, gạo, trái cây, nông sản chế biến và chuỗi lạnh."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Có lợi thế cảng biển, logistics, công nghiệp chế biến, thực phẩm xuất khẩu, kho lạnh và kết nối thị trường phía Bắc."
+    ],
+    [
+      "Tây Ninh mới",
+      "Trung bình – cao",
+      "Có lợi thế nông sản, chế biến thực phẩm, khu công nghiệp, cửa khẩu và chuỗi cung ứng từ vùng nguyên liệu đến thị trường tiêu dùng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng vào mùa cao điểm sản xuất, kiểm tra nhà máy, đánh giá chứng nhận, xử lý khiếu nại hoặc sự cố chất lượng.",
+        "Sai sót trong quy trình, vệ sinh, ghi chép hồ sơ hoặc kiểm soát lô có thể ảnh hưởng đến an toàn thực phẩm và uy tín thương hiệu.",
+        "Vị trí sản xuất thường chịu áp lực sản lượng, ca kíp, dừng máy, hao hụt và nhân sự vận hành."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Kỹ sư sản xuất có thể phải làm ca, trực nhà máy hoặc xử lý sự cố ngoài giờ.",
+        "Vị trí chất lượng và nghiên cứu phát triển thường ổn định hơn nhưng vẫn bận khi đánh giá, kiểm nghiệm, ra sản phẩm mới hoặc xử lý khiếu nại.",
+        "Khi lên quản lý, thời gian chủ động hơn nhưng trách nhiệm về chất lượng, con người, sản lượng và pháp lý cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Môi trường nhà máy có thể có nhiệt độ thấp, nóng, ẩm, mùi nguyên liệu, tiếng ồn hoặc phải đứng lâu.",
+        "Làm ca đêm hoặc đổi ca liên tục có thể ảnh hưởng giấc ngủ và sức khỏe lâu dài.",
+        "Cần tuân thủ bảo hộ, vệ sinh cá nhân, nghỉ ngơi hợp lý và chú ý sức khỏe khi làm trong kho lạnh hoặc khu sản xuất đặc thù."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Công nghệ thực phẩm không chỉ là nấu ăn hay sáng tạo món mới; phần lớn công việc liên quan đến quy trình, tiêu chuẩn, hồ sơ và kiểm soát rủi ro.",
+        "Người chỉ biết lý thuyết nhưng không hiểu nhà máy sẽ khó xử lý lỗi thực tế.",
+        "Muốn lên quản lý cần hiểu sản xuất, chất lượng, chi phí, con người và dữ liệu, không chỉ biết công thức sản phẩm."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học lý thuyết công nghệ thực phẩm mà không hiểu vận hành nhà máy thực tế.",
+    "Không nắm chắc vệ sinh, phòng nhiễm chéo, truy xuất nguồn gốc và hồ sơ lô sản xuất.",
+    "Xem nhẹ HACCP, GMP, ISO 22000 và các tiêu chuẩn an toàn thực phẩm.",
+    "Không học Excel, phân tích dữ liệu sản xuất hoặc phần mềm quản lý nhà máy.",
+    "Ngại môi trường sản xuất, ca kíp, mùi nguyên liệu hoặc áp lực sản lượng.",
+    "Không rèn kỹ năng giao tiếp với công nhân, tổ trưởng, QAQC, bảo trì và kho."
+  ],
+  "faq": [
+    [
+      "Nghề công nghệ thực phẩm có dễ xin việc không?",
+      "Có. Đây là ngành có nhu cầu ổn định vì Việt Nam có nhiều doanh nghiệp chế biến thực phẩm, đồ uống, thủy sản, nông sản, sữa, bánh kẹo, thực phẩm đóng gói và chuỗi bán lẻ. Tuy nhiên, vị trí tốt thường yêu cầu hiểu quy trình nhà máy, an toàn thực phẩm, kiểm soát chất lượng và tiêu chuẩn chứng nhận."
+    ],
+    [
+      "Công nghệ thực phẩm có phải chỉ làm trong phòng thí nghiệm không?",
+      "Không. Người học công nghệ thực phẩm có thể làm ở nhà máy sản xuất, bộ phận chất lượng, nghiên cứu phát triển, kiểm nghiệm, hồ sơ công bố, mua nguyên liệu, chuỗi cung ứng hoặc tư vấn hệ thống an toàn thực phẩm."
+    ],
+    [
+      "Mất bao lâu để lên trưởng phòng chất lượng thực phẩm?",
+      "Thông thường cần khoảng 6–10 năm nếu có kinh nghiệm QAQC, hiểu hệ thống an toàn thực phẩm, từng tham gia đánh giá, xử lý sai lệch, khiếu nại và quản lý đội nhóm."
+    ],
+    [
+      "AI có làm nghề công nghệ thực phẩm mất việc không?",
+      "AI sẽ hỗ trợ mạnh các phần việc ghi chép, tổng hợp báo cáo, cảnh báo bất thường và phân tích dữ liệu. Nhưng kiểm soát an toàn thực phẩm, xử lý sự cố, đánh giá rủi ro, cải tiến quy trình và quản lý nhà máy vẫn cần con người."
+    ],
+    [
+      "Người mới nên học gì để theo nghề công nghệ thực phẩm?",
+      "Nên học công nghệ chế biến, vi sinh thực phẩm, hóa học thực phẩm, HACCP, GMP, ISO 22000, Excel, kỹ năng đọc hồ sơ sản xuất, kiểm nghiệm cơ bản và kỹ năng làm việc trong nhà máy."
+    ],
+    [
+      "Làm công nghệ thực phẩm có cần tiếng Anh không?",
+      "Có lợi thế lớn, đặc biệt ở doanh nghiệp FDI, xuất khẩu hoặc nhà máy dùng tiêu chuẩn quốc tế. Tiếng Anh giúp đọc tiêu chuẩn, hồ sơ kỹ thuật, kết quả kiểm nghiệm, yêu cầu khách hàng và tài liệu đánh giá."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về kỹ thuật thực phẩm, công nghệ chế biến, kỹ thuật quá trình và nền tảng kỹ thuật sản xuất.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng mạnh về công nghệ thực phẩm, kỹ thuật, sản xuất và nghiên cứu ứng dụng trong doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Công Thương TP.HCM",
+      "strength": "Phù hợp người muốn theo công nghệ thực phẩm, đảm bảo chất lượng, chế biến và phát triển sản phẩm.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Nông Lâm TP.HCM",
+      "strength": "Mạnh về nông sản, thủy sản, bảo quản, chế biến và chuỗi giá trị thực phẩm.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Nông nghiệp Việt Nam",
+      "strength": "Có thế mạnh về công nghệ thực phẩm, nông sản, dinh dưỡng, an toàn thực phẩm và chuỗi cung ứng nông nghiệp.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Công nghệ thực phẩm là nghề có tính ứng dụng cao, nhu cầu ổn định và nhiều hướng phát triển trong sản xuất, chất lượng, nghiên cứu phát triển, kiểm nghiệm, dinh dưỡng, chuỗi cung ứng và quản lý nhà máy. Đây không phải nghề chỉ dành cho người thích nấu ăn, mà là nghề cần tư duy khoa học, quy trình, an toàn thực phẩm, dữ liệu và trách nhiệm với sức khỏe người tiêu dùng. Người muốn đi xa cần nâng cấp từ kỹ thuật cơ bản lên quản lý chất lượng, quản trị sản xuất, cải tiến, tiêu chuẩn quốc tế, tiếng Anh chuyên ngành và năng lực điều hành."
+}

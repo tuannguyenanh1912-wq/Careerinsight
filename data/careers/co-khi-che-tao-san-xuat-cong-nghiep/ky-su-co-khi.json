@@ -1,0 +1,721 @@
+{
+  "context": {
+    "field": "Cơ khí – Chế tạo – Sản xuất công nghiệp",
+    "fieldUrl": "/linh-vuc/co-khi-che-tao-san-xuat-cong-nghiep",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Kỹ sư cơ khí",
+  "lead": "Kỹ sư cơ khí là nghề phù hợp với người có tư duy kỹ thuật, thích máy móc, kết cấu, chuyển động, vật liệu và cách biến ý tưởng thành sản phẩm hoặc hệ thống vận hành thực tế. Đây là nghề giữ vai trò nền tảng trong chế tạo máy, nhà máy sản xuất, bảo trì công nghiệp, ô tô, thiết bị, khuôn mẫu, tự động hóa cơ khí và quản lý kỹ thuật. Để đi xa, kỹ sư cơ khí cần vượt khỏi việc vẽ bản vẽ hay sửa máy đơn lẻ, phát triển năng lực thiết kế kỹ thuật, phân tích lỗi, cải tiến quy trình, quản lý dự án, quản lý đội nhóm, tiêu chuẩn chất lượng và phối hợp với sản xuất, điện – tự động hóa, mua hàng, QAQC và ban vận hành.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "5/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Tư duy kỹ thuật",
+        "ci-good"
+      ],
+      [
+        "Thích máy móc và hệ thống",
+        "ci-good"
+      ],
+      [
+        "Kiên trì xử lý lỗi",
+        "ci-good"
+      ],
+      [
+        "Áp lực tiến độ và sự cố",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại xưởng, máy móc và chi tiết kỹ thuật",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Tư duy kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Tính hệ thống",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu nguyên lý cơ học, vật liệu, dung sai, bản vẽ kỹ thuật, chi tiết máy và quy trình gia công.",
+      "Có khả năng phân tích nguyên nhân lỗi, đề xuất giải pháp và kiểm chứng bằng dữ liệu hoặc thử nghiệm thực tế.",
+      "Biết phối hợp với sản xuất, bảo trì, điện – tự động hóa, QAQC, mua hàng, nhà cung cấp và quản lý nhà máy.",
+      "Cẩn thận trong tính toán, thiết kế, lựa chọn vật liệu, lập hồ sơ kỹ thuật và kiểm soát thay đổi kỹ thuật."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Kỹ sư cơ khí"
+    ],
+    [
+      "Tên quốc tế",
+      "Mechanical Engineer"
+    ],
+    [
+      "Lĩnh vực",
+      "Cơ khí – chế tạo – sản xuất công nghiệp"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, thiết kế, chế tạo, bảo trì, cải tiến sản xuất"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Nhà máy, xưởng sản xuất, phòng kỹ thuật, phòng thiết kế, công trường lắp đặt, trung tâm R&D, doanh nghiệp chế tạo"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ/tiêu chuẩn",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Sản xuất, bảo trì, QAQC, điện – tự động hóa, kho vật tư, mua hàng, nhà cung cấp, nhà thầu lắp đặt, khách hàng kỹ thuật, ban quản lý nhà máy"
+    ]
+  ],
+  "path": [
+    {
+      "key": "ky-su-co-khi",
+      "title": "Kỹ sư cơ khí",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề cơ khí, thường phụ trách thiết kế chi tiết đơn giản, hỗ trợ chế tạo, theo dõi bảo trì, kiểm tra bản vẽ, xử lý lỗi kỹ thuật cơ bản hoặc cải tiến nhỏ trong sản xuất.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học cách đọc bản vẽ, hiểu máy móc thực tế, nắm quy trình gia công, biết đo kiểm, hiểu vật liệu và không chỉ làm việc trên phần mềm thiết kế.",
+      "tasks": [
+        "Thiết kế hoặc chỉnh sửa bản vẽ cơ khí",
+        "Theo dõi gia công, lắp ráp hoặc bảo trì thiết bị",
+        "Hỗ trợ xử lý lỗi kỹ thuật trong sản xuất",
+        "Lập tài liệu kỹ thuật, danh mục vật tư và báo cáo công việc"
+      ],
+      "skills": [
+        "Đọc bản vẽ kỹ thuật",
+        "AutoCAD/SolidWorks cơ bản",
+        "Hiểu chi tiết máy",
+        "Đo kiểm và ghi nhận lỗi"
+      ],
+      "next": [
+        "Nắm chắc nguyên lý cơ học, vật liệu, dung sai và lắp ghép",
+        "Sử dụng thành thạo ít nhất một phần mềm CAD 2D/3D",
+        "Hiểu quy trình gia công, lắp ráp, bảo trì và an toàn máy",
+        "Biết phân tích lỗi cơ bản và trình bày giải pháp rõ ràng"
+      ],
+      "fdi": {
+        "salary": "15–25 triệu/tháng",
+        "english": "Đọc hiểu bản vẽ, tài liệu máy, catalogue thiết bị và email kỹ thuật bằng tiếng Anh là lợi thế lớn.",
+        "skills": "SolidWorks, AutoCAD, Inventor hoặc CATIA; Excel kỹ thuật; đọc tiêu chuẩn; hiểu 5S, Kaizen, TPM hoặc bảo trì cơ bản.",
+        "discipline": "Yêu cầu cao về tuân thủ quy trình, an toàn, báo cáo đúng hạn, kiểm soát thay đổi bản vẽ và phối hợp liên phòng ban."
+      }
+    },
+    {
+      "key": "ky-su-co-khi-cap-cao",
+      "title": "Kỹ sư cơ khí cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách các hạng mục kỹ thuật phức tạp hơn như thiết kế cụm máy, cải tiến thiết bị, phân tích lỗi lặp lại, tối ưu quy trình gia công hoặc dẫn dắt kỹ thuật cho một nhóm nhỏ.",
+      "insight": "Đây là bước chuyển từ làm theo yêu cầu sang tự chịu trách nhiệm kỹ thuật. Người làm tốt cần biết đánh giá rủi ro thiết kế, chi phí chế tạo, độ bền, bảo trì, tính an toàn và khả năng sản xuất hàng loạt.",
+      "tasks": [
+        "Thiết kế cụm chi tiết, đồ gá, máy hoặc hệ thống cơ khí",
+        "Phân tích lỗi thiết bị và đề xuất cải tiến",
+        "Rà soát bản vẽ, BOM, dung sai và tiêu chuẩn kỹ thuật",
+        "Làm việc với sản xuất, bảo trì, QAQC và nhà cung cấp"
+      ],
+      "skills": [
+        "Thiết kế cơ khí 3D",
+        "Phân tích lỗi",
+        "Dung sai và lắp ghép",
+        "Cải tiến kỹ thuật"
+      ],
+      "next": [
+        "Có khả năng kiểm tra thiết kế của kỹ sư khác",
+        "Biết tính toán lựa chọn vật liệu, truyền động, ổ trục, kết cấu và cơ cấu",
+        "Hiểu chi phí chế tạo, khả năng gia công và bảo trì",
+        "Rèn kỹ năng hướng dẫn kỹ sư mới và phối hợp đa bộ phận"
+      ],
+      "fdi": {
+        "salary": "25–50 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, tiêu chuẩn, manual máy và trao đổi công việc bằng tiếng Anh ở mức khá.",
+        "skills": "CAD 3D nâng cao, đọc tiêu chuẩn quốc tế, phân tích lỗi, cải tiến thiết bị, TPM/PM, Lean/Kaizen và quản lý thay đổi kỹ thuật.",
+        "discipline": "Yêu cầu rõ về bằng chứng kỹ thuật, kiểm soát phiên bản bản vẽ, nghiệm thu cải tiến, tuân thủ an toàn và phối hợp theo quy trình."
+      }
+    },
+    {
+      "key": "truong-nhom-ky-thuat-co-khi",
+      "title": "Trưởng nhóm kỹ thuật cơ khí",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm kỹ sư hoặc kỹ thuật viên cơ khí, phân công công việc thiết kế, bảo trì, chế tạo, cải tiến và chịu trách nhiệm chất lượng kỹ thuật của nhóm.",
+      "insight": "Đây là giai đoạn chuyển từ chuyên môn cá nhân sang quản lý nhóm. Người ở vị trí này cần kiểm soát tiến độ, chất lượng thiết kế, năng lực nhân sự, rủi ro kỹ thuật và sự phối hợp với sản xuất hoặc dự án.",
+      "tasks": [
+        "Phân công kỹ sư theo dự án hoặc hạng mục kỹ thuật",
+        "Rà soát bản vẽ, phương án thiết kế, kế hoạch bảo trì hoặc cải tiến",
+        "Theo dõi tiến độ xử lý lỗi và triển khai giải pháp",
+        "Đào tạo, hướng dẫn và đánh giá năng lực kỹ thuật của thành viên"
+      ],
+      "skills": [
+        "Quản lý nhóm kỹ thuật",
+        "Rà soát thiết kế",
+        "Lập kế hoạch kỹ thuật",
+        "Phối hợp sản xuất"
+      ],
+      "next": [
+        "Xây dựng quy trình kỹ thuật chuẩn cho nhóm",
+        "Biết quản lý tiến độ, chi phí, chất lượng và an toàn",
+        "Có khả năng làm việc với quản lý sản xuất, QAQC, mua hàng và nhà cung cấp",
+        "Rèn năng lực báo cáo, ra quyết định và xử lý xung đột kỹ thuật"
+      ],
+      "fdi": {
+        "salary": "45–80 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá để họp kỹ thuật, viết báo cáo, trao đổi với chuyên gia và nhà cung cấp nước ngoài.",
+        "skills": "Quản lý nhóm, quản lý dự án kỹ thuật, CAD/PDM, Lean/Kaizen, TPM, RCA, FMEA cơ bản và kiểm soát thay đổi kỹ thuật.",
+        "discipline": "Áp lực cao về tiến độ, downtime, chất lượng thiết kế, an toàn máy và tính minh bạch trong báo cáo kỹ thuật."
+      }
+    },
+    {
+      "key": "truong-phong-ky-thuat-co-khi",
+      "title": "Trưởng phòng kỹ thuật cơ khí",
+      "income": "50–90 triệu/tháng",
+      "desc": "Quản lý toàn bộ hoạt động kỹ thuật cơ khí trong doanh nghiệp hoặc nhà máy, bao gồm thiết kế, chế tạo, bảo trì, cải tiến thiết bị, tiêu chuẩn kỹ thuật, nhân sự và ngân sách kỹ thuật.",
+      "insight": "Trưởng phòng kỹ thuật cơ khí không chỉ giỏi chuyên môn mà còn phải quản trị hệ thống. Vị trí này cần cân bằng giữa độ tin cậy thiết bị, chi phí, năng suất, an toàn, chất lượng và chiến lược nâng cấp công nghệ.",
+      "tasks": [
+        "Xây dựng kế hoạch kỹ thuật, bảo trì, cải tiến và đầu tư thiết bị",
+        "Quản lý đội ngũ kỹ sư, kỹ thuật viên và nhà thầu kỹ thuật",
+        "Phê duyệt phương án thiết kế, chế tạo, lắp đặt hoặc cải tiến quan trọng",
+        "Báo cáo hiệu suất thiết bị, rủi ro kỹ thuật, ngân sách và kế hoạch nâng cấp"
+      ],
+      "skills": [
+        "Quản trị phòng kỹ thuật",
+        "Chiến lược bảo trì và cải tiến",
+        "Quản lý ngân sách",
+        "Quản lý rủi ro kỹ thuật"
+      ],
+      "next": [
+        "Xây dựng hệ thống tiêu chuẩn kỹ thuật và bảo trì cấp nhà máy",
+        "Nắm vững quản trị tài sản thiết bị, an toàn máy và hiệu suất sản xuất",
+        "Phát triển năng lực quản lý ngân sách, nhà cung cấp và dự án đầu tư",
+        "Mở rộng tư duy sang tự động hóa, chuyển đổi số nhà máy và vận hành sản xuất"
+      ],
+      "fdi": {
+        "salary": "75–130 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để báo cáo cấp quản lý, họp với tập đoàn, làm việc với chuyên gia và nhà cung cấp quốc tế.",
+        "skills": "Quản trị bảo trì, quản lý dự án kỹ thuật, TPM, Lean Manufacturing, OEE, CAPEX/OPEX, quản lý nhà thầu và tiêu chuẩn an toàn máy.",
+        "discipline": "Yêu cầu trách nhiệm cao về downtime, chi phí bảo trì, an toàn, chất lượng thiết bị, tuân thủ audit và năng lực đội ngũ."
+      }
+    },
+    {
+      "key": "giam-doc-ky-thuat",
+      "title": "Giám đốc kỹ thuật",
+      "income": "80–200+ triệu/tháng",
+      "desc": "Cấp lãnh đạo cao chịu trách nhiệm định hướng kỹ thuật, năng lực công nghệ, tiêu chuẩn thiết bị, chiến lược bảo trì, đầu tư máy móc, đổi mới sản xuất và đội ngũ kỹ thuật của doanh nghiệp.",
+      "insight": "Ở cấp giám đốc kỹ thuật, năng lực cơ khí là nền tảng nhưng chưa đủ. Điều quan trọng hơn là chiến lược công nghệ, quản trị rủi ro, tối ưu chi phí vòng đời thiết bị, dẫn dắt đội ngũ, phối hợp với sản xuất – tài chính – mua hàng và tạo lợi thế cạnh tranh cho doanh nghiệp.",
+      "tasks": [
+        "Xây dựng chiến lược kỹ thuật và lộ trình nâng cấp công nghệ",
+        "Quản lý ngân sách đầu tư thiết bị, bảo trì và cải tiến",
+        "Dẫn dắt các dự án kỹ thuật lớn, tự động hóa hoặc mở rộng nhà máy",
+        "Tư vấn cho ban lãnh đạo về rủi ro kỹ thuật, năng lực sản xuất và hiệu quả đầu tư"
+      ],
+      "skills": [
+        "Chiến lược kỹ thuật",
+        "Quản trị công nghệ",
+        "Lãnh đạo tổ chức kỹ thuật",
+        "Quản trị đầu tư và rủi ro"
+      ],
+      "next": [
+        "Mở rộng vai trò sang Giám đốc vận hành hoặc Giám đốc nhà máy",
+        "Tham gia hoạch định chiến lược sản xuất và chuỗi cung ứng",
+        "Xây dựng năng lực R&D, tự động hóa và chuyển đổi số công nghiệp",
+        "Phát triển đội ngũ kế thừa và hệ thống quản trị kỹ thuật cấp doanh nghiệp"
+      ],
+      "fdi": {
+        "salary": "130–300+ triệu/tháng tùy quy mô nhà máy và phạm vi trách nhiệm",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, chuyên gia quốc tế, nhà cung cấp thiết bị, khách hàng kỹ thuật và ban điều hành.",
+        "skills": "Chiến lược kỹ thuật, quản trị tài sản thiết bị, quản lý CAPEX, Lean/TPM, tự động hóa, chuyển đổi số nhà máy, quản trị rủi ro và lãnh đạo đa phòng ban.",
+        "discipline": "Áp lực rất cao về hiệu quả đầu tư, độ tin cậy hệ thống, an toàn, tuân thủ, năng suất, chi phí và năng lực cạnh tranh dài hạn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-thiet-ke-co-khi",
+      "title": "Kỹ sư thiết kế cơ khí",
+      "short": "Thiết kế chi tiết, cụm máy, đồ gá, khuôn, kết cấu hoặc thiết bị cơ khí bằng bản vẽ 2D/3D.",
+      "subtitle": "Phù hợp người thích tư duy hình học, kết cấu, bản vẽ và biến ý tưởng thành sản phẩm có thể chế tạo.",
+      "role": "Thiết kế và phát triển giải pháp cơ khí đáp ứng yêu cầu kỹ thuật, khả năng gia công, chi phí, độ bền, an toàn và tiêu chuẩn sản xuất.",
+      "responsibilities": [
+        "Đảm bảo thiết kế đúng yêu cầu kỹ thuật, dễ gia công, dễ lắp ráp và dễ bảo trì.",
+        "Lập bản vẽ, BOM, tài liệu kỹ thuật và kiểm soát thay đổi thiết kế.",
+        "Phối hợp với chế tạo, mua hàng, QAQC và khách hàng kỹ thuật để hoàn thiện sản phẩm."
+      ],
+      "tasks": [
+        "Dựng mô hình 3D và xuất bản vẽ 2D.",
+        "Tính toán lựa chọn vật liệu, truyền động, kết cấu, dung sai và lắp ghép.",
+        "Rà soát khả năng gia công, lắp ráp, chi phí và độ bền.",
+        "Cập nhật bản vẽ theo phản hồi từ xưởng, khách hàng hoặc thử nghiệm."
+      ],
+      "skills": [
+        "SolidWorks/Inventor/CATIA",
+        "Đọc và lập bản vẽ",
+        "Dung sai và lắp ghép",
+        "Tư duy thiết kế chế tạo"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành cơ khí, chế tạo máy, cơ điện tử, kỹ thuật ô tô, kỹ thuật công nghiệp hoặc ngành liên quan.",
+        "Nên có nền tảng tốt về chi tiết máy, vật liệu, sức bền vật liệu, nguyên lý máy, công nghệ chế tạo và phần mềm CAD."
+      ],
+      "day": [
+        "Sáng rà soát yêu cầu thiết kế, phản hồi bản vẽ và kế hoạch ưu tiên.",
+        "Trong ngày dựng mô hình, tính toán, trao đổi với xưởng hoặc nhà cung cấp về khả năng chế tạo.",
+        "Cuối ngày cập nhật bản vẽ, BOM, ghi chú thay đổi và báo cáo tiến độ."
+      ],
+      "next": "Muốn lên kỹ sư cấp cao cần thiết kế được cụm phức tạp, hiểu chi phí chế tạo, biết kiểm tra thiết kế và giải quyết lỗi phát sinh từ sản xuất."
+    },
+    {
+      "key": "ky-su-bao-tri-co-khi",
+      "title": "Kỹ sư bảo trì cơ khí",
+      "short": "Đảm bảo máy móc, dây chuyền và thiết bị cơ khí vận hành ổn định, an toàn và giảm thời gian dừng máy.",
+      "subtitle": "Vai trò quan trọng trong nhà máy sản xuất, đặc biệt ở doanh nghiệp có dây chuyền liên tục hoặc thiết bị đắt tiền.",
+      "role": "Lập kế hoạch bảo trì, xử lý sự cố, phân tích nguyên nhân hư hỏng và cải tiến độ tin cậy của thiết bị cơ khí trong nhà máy.",
+      "responsibilities": [
+        "Giảm downtime và đảm bảo thiết bị vận hành an toàn.",
+        "Xây dựng kế hoạch bảo trì phòng ngừa, bảo trì định kỳ và quản lý phụ tùng.",
+        "Phân tích lỗi lặp lại và đề xuất cải tiến để tăng độ tin cậy thiết bị."
+      ],
+      "tasks": [
+        "Kiểm tra tình trạng máy, bạc đạn, truyền động, bơm, van, khí nén, thủy lực và kết cấu cơ khí.",
+        "Xử lý sự cố cơ khí khẩn cấp trong sản xuất.",
+        "Lập kế hoạch bảo trì, checklist, lịch dừng máy và danh mục phụ tùng.",
+        "Phân tích nguyên nhân gốc và triển khai cải tiến phòng ngừa lỗi tái diễn."
+      ],
+      "skills": [
+        "Bảo trì cơ khí",
+        "Phân tích sự cố",
+        "Thủy lực – khí nén",
+        "TPM/PM"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học ngành cơ khí, chế tạo máy, bảo trì công nghiệp, cơ điện tử hoặc ngành liên quan.",
+        "Kinh nghiệm thực tế với máy móc, dây chuyền, hệ thống truyền động, bơm, van, thủy lực, khí nén và an toàn máy là lợi thế lớn."
+      ],
+      "day": [
+        "Sáng kiểm tra tình trạng máy, sự cố tồn, kế hoạch bảo trì và yêu cầu từ sản xuất.",
+        "Trong ngày xử lý lỗi, giám sát bảo trì, làm việc với kỹ thuật viên và cập nhật tình trạng thiết bị.",
+        "Cuối ngày ghi nhận nguyên nhân lỗi, phụ tùng sử dụng, thời gian dừng máy và đề xuất phòng ngừa."
+      ],
+      "next": "Có thể phát triển lên kỹ sư cơ khí cấp cao, trưởng nhóm bảo trì, trưởng phòng kỹ thuật hoặc quản lý bảo trì nhà máy."
+    },
+    {
+      "key": "ky-su-che-tao",
+      "title": "Kỹ sư chế tạo",
+      "short": "Tổ chức, tối ưu và kiểm soát quá trình gia công, lắp ráp, chế tạo chi tiết, đồ gá, máy hoặc sản phẩm cơ khí.",
+      "subtitle": "Phù hợp người thích xưởng, quy trình sản xuất, máy gia công, độ chính xác và cải tiến năng suất.",
+      "role": "Biến bản vẽ và yêu cầu kỹ thuật thành quy trình chế tạo thực tế, đảm bảo sản phẩm đạt chất lượng, đúng tiến độ và tối ưu chi phí.",
+      "responsibilities": [
+        "Xây dựng quy trình gia công, lắp ráp, kiểm tra và nghiệm thu sản phẩm cơ khí.",
+        "Tối ưu năng suất, độ chính xác, tỷ lệ lỗi và chi phí chế tạo.",
+        "Phối hợp với thiết kế, QAQC, sản xuất và nhà cung cấp để xử lý vấn đề kỹ thuật."
+      ],
+      "tasks": [
+        "Lập quy trình công nghệ, lựa chọn phương pháp gia công và dụng cụ cắt.",
+        "Theo dõi gia công CNC, tiện, phay, hàn, cắt, chấn, lắp ráp hoặc xử lý bề mặt.",
+        "Kiểm tra sai lệch, dung sai, chất lượng bề mặt và khả năng lắp ráp.",
+        "Cải tiến đồ gá, thao tác, layout hoặc quy trình để giảm lỗi và tăng năng suất."
+      ],
+      "skills": [
+        "Công nghệ chế tạo máy",
+        "Gia công CNC",
+        "Quy trình sản xuất",
+        "Kiểm soát chất lượng cơ khí"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành cơ khí chế tạo, công nghệ chế tạo máy, kỹ thuật sản xuất, cơ điện tử hoặc ngành liên quan.",
+        "Nên có kiến thức về vật liệu, dung sai, máy gia công, đồ gá, đo kiểm, quy trình sản xuất và an toàn xưởng."
+      ],
+      "day": [
+        "Sáng kiểm tra kế hoạch sản xuất, bản vẽ, vật tư, máy và tình trạng đơn hàng.",
+        "Trong ngày theo dõi gia công, xử lý lỗi kỹ thuật, làm việc với tổ trưởng xưởng và QAQC.",
+        "Cuối ngày cập nhật tiến độ, lỗi phát sinh, kết quả đo kiểm và đề xuất cải tiến."
+      ],
+      "next": "Muốn lên cao cần hiểu sâu quy trình chế tạo, kiểm soát chất lượng, chi phí sản xuất, cải tiến năng suất và quản lý đội nhóm xưởng."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Đọc và lập bản vẽ kỹ thuật",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế cơ khí 2D/3D",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Dung sai, lắp ghép và vật liệu",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích lỗi và cải tiến thiết bị",
+      "level": "86%",
+      "percent": "86%",
+      "url": ""
+    },
+    {
+      "name": "Quy trình gia công, chế tạo và bảo trì",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "AutoCAD",
+          "url": ""
+        },
+        {
+          "text": "SolidWorks",
+          "url": ""
+        },
+        {
+          "text": "Autodesk Inventor",
+          "url": ""
+        },
+        {
+          "text": "CATIA",
+          "url": ""
+        },
+        {
+          "text": "Siemens NX",
+          "url": ""
+        },
+        {
+          "text": "Ansys hoặc phần mềm mô phỏng CAE",
+          "url": ""
+        },
+        {
+          "text": "Mastercam hoặc phần mềm CAM",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "CMMS hoặc phần mềm quản lý bảo trì",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ CAD/CAM/CAE",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ SolidWorks hoặc Inventor",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn lao động",
+          "url": ""
+        },
+        {
+          "text": "Lean Six Sigma Yellow/Green Belt",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ bảo trì công nghiệp hoặc TPM",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ hàn, CNC hoặc đo lường cơ khí tùy định hướng",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh kỹ thuật",
+          "url": ""
+        },
+        {
+          "text": "Hiểu điện – tự động hóa cơ bản",
+          "url": ""
+        },
+        {
+          "text": "PLC và cảm biến ở mức phối hợp kỹ thuật",
+          "url": ""
+        },
+        {
+          "text": "5S, Kaizen, TPM, Lean Manufacturing",
+          "url": ""
+        },
+        {
+          "text": "FMEA, RCA, OEE và quản lý rủi ro thiết bị",
+          "url": ""
+        },
+        {
+          "text": "Kinh nghiệm xưởng, nhà máy hoặc dự án lắp đặt thực tế",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo bản vẽ, mô hình và ý tưởng thiết kế",
+      "Trung bình – cao",
+      "AI và phần mềm CAD thông minh có thể hỗ trợ tạo ý tưởng, đề xuất hình dạng, tối ưu kết cấu và tự động hóa một phần thao tác thiết kế, nhưng kỹ sư vẫn phải kiểm tra khả năng chế tạo, an toàn và tiêu chuẩn."
+    ],
+    [
+      "Phân tích dữ liệu bảo trì và dự báo lỗi",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ phân tích dữ liệu rung động, nhiệt độ, downtime và lịch sử sự cố để dự báo hư hỏng, nhưng việc xác nhận nguyên nhân và xử lý tại máy vẫn cần kỹ sư có kinh nghiệm."
+    ],
+    [
+      "Lập quy trình, checklist và báo cáo kỹ thuật",
+      "Cao",
+      "AI có thể hỗ trợ soạn checklist bảo trì, báo cáo sự cố, tài liệu hướng dẫn, bảng so sánh phương án và tổng hợp dữ liệu kỹ thuật nhanh hơn."
+    ],
+    [
+      "Đánh giá an toàn, chịu trách nhiệm thiết kế và nghiệm thu thiết bị",
+      "Thấp – trung bình",
+      "Các quyết định liên quan đến an toàn máy, nghiệm thu thiết bị, lựa chọn vật liệu và trách nhiệm kỹ thuật vẫn cần con người chịu trách nhiệm chuyên môn."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Thành thạo CAD 3D, CAM, mô phỏng CAE và các công cụ thiết kế có hỗ trợ AI.",
+      "Nâng cấp từ vẽ bản vẽ sang tư duy thiết kế có tính toán, khả năng chế tạo, chi phí và bảo trì.",
+      "Biết sử dụng dữ liệu sản xuất, dữ liệu bảo trì, OEE, downtime và phân tích nguyên nhân gốc để ra quyết định.",
+      "Hiểu tự động hóa, cảm biến, IIoT và chuyển đổi số nhà máy ở mức phối hợp kỹ thuật.",
+      "Phát triển tiếng Anh kỹ thuật để đọc manual, tiêu chuẩn, catalogue và làm việc trong môi trường FDI."
+    ]
+  },
+  "forecast": [
+    [
+      "Kỹ sư cơ khí sẽ gắn chặt hơn với tự động hóa và dữ liệu",
+      "Nhà máy hiện đại cần kỹ sư cơ khí hiểu máy móc nhưng cũng biết phối hợp với điện, điều khiển, cảm biến, phần mềm quản lý bảo trì và dữ liệu vận hành."
+    ],
+    [
+      "Thiết kế cơ khí sẽ chuyển sang mô hình số nhiều hơn",
+      "CAD 3D, mô phỏng, quản lý dữ liệu sản phẩm, in 3D, CAM và thiết kế tối ưu sẽ làm thay đổi cách kỹ sư thiết kế, kiểm thử và đưa sản phẩm vào sản xuất."
+    ],
+    [
+      "Bảo trì và độ tin cậy thiết bị ngày càng quan trọng",
+      "Doanh nghiệp sản xuất cần giảm downtime, tiết kiệm năng lượng, kéo dài tuổi thọ thiết bị và kiểm soát chi phí vòng đời máy móc."
+    ],
+    [
+      "Người chỉ biết vẽ hoặc sửa máy đơn lẻ sẽ bị giới hạn",
+      "Lợi thế thuộc về kỹ sư hiểu hệ thống sản xuất, chi phí, chất lượng, an toàn, cải tiến và có khả năng làm việc liên ngành."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kỹ thuật chế tạo máy",
+      "url": "/nghe-nghiep/ky-thuat-che-tao-may",
+      "desc": "Phù hợp người muốn chuyên sâu vào thiết kế máy, quy trình gia công, đồ gá, CNC, lắp ráp và tối ưu chế tạo sản phẩm cơ khí."
+    },
+    {
+      "title": "Bảo trì công nghiệp",
+      "url": "/nghe-nghiep/bao-tri-cong-nghiep",
+      "desc": "Gần với kỹ sư cơ khí ở mảng thiết bị, dây chuyền, phân tích sự cố, bảo trì phòng ngừa, phụ tùng và độ tin cậy máy móc."
+    },
+    {
+      "title": "Kỹ thuật ô tô",
+      "url": "/nghe-nghiep/ky-thuat-o-to",
+      "desc": "Phù hợp người muốn chuyển sang thiết kế, bảo trì, chẩn đoán, sản xuất, kiểm định hoặc dịch vụ kỹ thuật liên quan đến ô tô và phương tiện."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhu cầu lớn từ nhà máy, khu công nghiệp, doanh nghiệp chế tạo, thực phẩm, bao bì, cơ điện, thiết bị, ô tô, logistics và tự động hóa."
+    ],
+    [
+      "Bình Dương mới",
+      "Rất cao",
+      "Tập trung nhiều nhà máy FDI, khu công nghiệp, cơ khí chính xác, gỗ, điện tử, bao bì, thực phẩm và bảo trì dây chuyền."
+    ],
+    [
+      "Đồng Nai mới",
+      "Rất cao",
+      "Mạnh về công nghiệp, chế tạo, ô tô, logistics, vật liệu, nhà máy quy mô lớn và dự án hạ tầng sản xuất."
+    ],
+    [
+      "Hà Nội",
+      "Cao",
+      "Có nhu cầu từ doanh nghiệp chế tạo, cơ khí, thiết bị, sản xuất công nghiệp, viện nghiên cứu, nhà máy và đơn vị kỹ thuật."
+    ],
+    [
+      "Hải Phòng",
+      "Cao",
+      "Nhu cầu tốt trong sản xuất công nghiệp, ô tô, cảng biển, logistics, khu công nghiệp và doanh nghiệp FDI."
+    ],
+    [
+      "Bắc Ninh – Bắc Giang",
+      "Cao",
+      "Mạnh về điện tử, thiết bị, phụ trợ công nghiệp, nhà máy FDI và bảo trì sản xuất."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có nhu cầu ở mảng cơ khí, chế tạo, bảo trì, thiết bị, hạ tầng và sản xuất quy mô vừa."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực đến từ tiến độ thiết kế, sản xuất, lắp đặt, sự cố máy và yêu cầu giảm thời gian dừng chuyền.",
+        "Kỹ sư cơ khí thường phải cân bằng giữa chất lượng, chi phí, khả năng gia công, an toàn và yêu cầu của nhiều bộ phận.",
+        "Khi thiết bị hỏng hoặc dây chuyền dừng, áp lực xử lý nhanh có thể rất lớn, đặc biệt trong nhà máy sản xuất liên tục."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Vị trí thiết kế cơ khí thường ổn định giờ hơn so với bảo trì hoặc lắp đặt dự án.",
+        "Kỹ sư bảo trì có thể phải trực ca, xử lý sự cố ngoài giờ hoặc làm trong kỳ bảo trì tổng thể.",
+        "Khi lên quản lý, thời gian có thể linh hoạt hơn nhưng trách nhiệm về downtime, ngân sách và nhân sự cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Làm việc tại xưởng hoặc nhà máy có thể tiếp xúc tiếng ồn, dầu mỡ, bụi kim loại, nhiệt, máy quay và rủi ro an toàn nếu không tuân thủ quy trình.",
+        "Công việc thiết kế có thể ngồi máy tính nhiều, dễ mỏi mắt, đau cổ vai gáy và áp lực deadline.",
+        "Cần sử dụng bảo hộ lao động, tuân thủ lockout/tagout, giữ sức bền và không chủ quan khi làm gần thiết bị đang vận hành."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Kỹ sư cơ khí giỏi không chỉ biết vẽ đẹp mà phải hiểu sản phẩm có gia công được, lắp được, chạy bền và sửa được hay không.",
+        "Người có kinh nghiệm xưởng thực tế thường tiến nhanh hơn người chỉ biết phần mềm nhưng không hiểu máy móc thật.",
+        "Muốn lên cao cần hiểu sản xuất, chi phí, an toàn, chất lượng, con người và dữ liệu vận hành chứ không chỉ chuyên môn cơ khí."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học phần mềm CAD nhưng yếu nền tảng cơ học, vật liệu, dung sai, lắp ghép và công nghệ chế tạo.",
+    "Thiết kế đẹp trên màn hình nhưng khó gia công, khó lắp ráp, khó bảo trì hoặc chi phí quá cao.",
+    "Sửa lỗi theo kinh nghiệm mà không phân tích nguyên nhân gốc và không lưu hồ sơ sự cố.",
+    "Bỏ qua an toàn máy, bảo hộ lao động, quy trình khóa nguồn và kiểm soát rủi ro khi làm việc tại xưởng.",
+    "Không học tiếng Anh kỹ thuật, khiến việc đọc manual, tiêu chuẩn, catalogue và làm việc với FDI bị hạn chế.",
+    "Thiếu kỹ năng phối hợp với sản xuất, QAQC, điện – tự động hóa, mua hàng và nhà cung cấp."
+  ],
+  "faq": [
+    [
+      "Nghề kỹ sư cơ khí có dễ xin việc không?",
+      "Có. Đây là nghề có nhu cầu ổn định vì hầu hết nhà máy, doanh nghiệp chế tạo, bảo trì, thiết bị, ô tô, cơ điện và sản xuất công nghiệp đều cần kỹ sư cơ khí. Tuy nhiên, vị trí tốt thường yêu cầu nền tảng kỹ thuật chắc, biết phần mềm, có kinh nghiệm xưởng hoặc hiểu quy trình sản xuất."
+    ],
+    [
+      "Kỹ sư cơ khí nên học phần mềm nào trước?",
+      "Nên học AutoCAD để đọc và xử lý bản vẽ 2D, sau đó học một phần mềm 3D như SolidWorks, Inventor, CATIA hoặc NX tùy ngành. Nếu theo chế tạo nên học thêm CAM; nếu theo thiết kế nâng cao nên biết mô phỏng CAE."
+    ],
+    [
+      "Kỹ sư thiết kế cơ khí khác kỹ sư chế tạo như thế nào?",
+      "Kỹ sư thiết kế tập trung tạo mô hình, bản vẽ, tính toán và giải pháp kỹ thuật. Kỹ sư chế tạo tập trung biến bản vẽ thành quy trình gia công, lắp ráp, đo kiểm và sản phẩm thực tế đạt chất lượng, tiến độ, chi phí."
+    ],
+    [
+      "Kỹ sư bảo trì cơ khí có phải chỉ đi sửa máy không?",
+      "Không. Ở cấp tốt, kỹ sư bảo trì phải xây dựng kế hoạch bảo trì phòng ngừa, phân tích nguyên nhân lỗi, quản lý phụ tùng, cải tiến độ tin cậy thiết bị và giảm downtime cho nhà máy."
+    ],
+    [
+      "AI có thay thế kỹ sư cơ khí không?",
+      "AI có thể hỗ trợ thiết kế, mô phỏng, báo cáo, phân tích dữ liệu bảo trì và tối ưu một số thao tác. Tuy nhiên, việc chịu trách nhiệm thiết kế, an toàn máy, nghiệm thu thiết bị, xử lý sự cố thực tế và ra quyết định kỹ thuật vẫn cần kỹ sư có chuyên môn."
+    ],
+    [
+      "Mất bao lâu để lên trưởng phòng kỹ thuật cơ khí?",
+      "Thông thường cần khoảng 8–12 năm, tùy năng lực chuyên môn, kinh nghiệm nhà máy, khả năng quản lý đội nhóm, hiểu sản xuất, bảo trì, ngân sách, an toàn và cải tiến kỹ thuật."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về cơ khí, chế tạo máy, cơ điện tử, kỹ thuật ô tô, vật liệu và kỹ thuật công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng kỹ thuật mạnh, phù hợp với cơ khí, chế tạo, cơ điện tử, ô tô và sản xuất công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Mạnh về đào tạo ứng dụng, cơ khí chế tạo máy, cơ điện tử, ô tô, CNC và kỹ thuật sản xuất.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp Hà Nội",
+      "strength": "Phù hợp người theo cơ khí, chế tạo, kỹ thuật ô tô, tự động hóa và sản xuất công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp TP.HCM",
+      "strength": "Có nhiều chương trình liên quan đến cơ khí, chế tạo máy, bảo trì, ô tô và kỹ thuật công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Giao thông Vận tải",
+      "strength": "Phù hợp với định hướng cơ khí, ô tô, máy xây dựng, thiết bị giao thông và kỹ thuật vận hành.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Kỹ sư cơ khí là nghề nền tảng của sản xuất công nghiệp, chế tạo máy, bảo trì thiết bị, ô tô và nhiều ngành kỹ thuật liên quan. Nghề này phù hợp với người có tư duy kỹ thuật, thích máy móc, cẩn thận, kiên trì và muốn tạo ra giải pháp vận hành trong thế giới thực. Để đi xa, người làm cơ khí cần nâng cấp từ vẽ bản vẽ hoặc sửa máy đơn lẻ sang thiết kế có tính toán, chế tạo hiệu quả, bảo trì dựa trên dữ liệu, quản lý rủi ro, hiểu sản xuất, an toàn, chi phí, tự động hóa và lãnh đạo đội ngũ kỹ thuật."
+}

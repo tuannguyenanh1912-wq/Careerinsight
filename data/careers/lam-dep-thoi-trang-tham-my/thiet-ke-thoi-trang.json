@@ -1,0 +1,462 @@
+{
+  "context": {
+    "field": "Làm đẹp – Thời trang – Thẩm mỹ",
+    "fieldUrl": "/linh-vuc/lam-dep-thoi-trang-tham-my",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Thiết kế thời trang",
+  "lead": "Nghề thiết kế thời trang phù hợp với người có gu thẩm mỹ, thích sáng tạo, quan sát xu hướng, hiểu chất liệu, phom dáng và nhu cầu người mặc. Đây là nghề kết hợp giữa nghệ thuật, kỹ thuật may mặc, nghiên cứu thị trường và năng lực thương mại. Để đi xa, nhà thiết kế thời trang không chỉ cần vẽ đẹp hay có ý tưởng độc đáo, mà còn phải hiểu khách hàng, cấu trúc sản phẩm, chi phí sản xuất, định vị thương hiệu, chuỗi cung ứng, truyền thông hình ảnh và công nghệ thiết kế mới.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {"icon": "ci-icon-stability", "value": "6/10", "label": "Độ ổn định"},
+    {"icon": "ci-icon-income", "value": "8/10", "label": "Thu nhập dài hạn"},
+    {"icon": "ci-icon-ai", "value": "7/10", "label": "AI ảnh hưởng"},
+    {"icon": "ci-icon-competition", "value": "9/10", "label": "Áp lực cạnh tranh"}
+  ],
+  "fit": {
+    "chips": [
+      ["Có gu thẩm mỹ", "ci-good"],
+      ["Thích sáng tạo", "ci-good"],
+      ["Quan sát xu hướng tốt", "ci-good"],
+      ["Áp lực thị hiếu và mùa vụ", "ci-warn"],
+      ["Không hợp người ngại sửa đi sửa lại", "ci-risk"]
+    ],
+    "scores": [
+      ["Sáng tạo", "Rất cao"],
+      ["Cảm nhận thẩm mỹ", "Rất cao"],
+      ["Tư duy thương mại", "Cao"],
+      ["Kỹ thuật sản phẩm", "Cao"]
+    ],
+    "success_traits": [
+      "Có khả năng biến ý tưởng thành sản phẩm mặc được, sản xuất được và bán được.",
+      "Hiểu chất liệu, phom dáng, rập, kỹ thuật may và quy trình phát triển mẫu.",
+      "Biết nghiên cứu khách hàng, xu hướng, văn hóa thị giác và định vị thương hiệu.",
+      "Chịu được việc chỉnh sửa mẫu nhiều lần, phản hồi từ thị trường và áp lực ra bộ sưu tập đúng hạn."
+    ]
+  },
+  "profile": [
+    ["Tên nghề", "Thiết kế thời trang"],
+    ["Tên quốc tế", "Fashion Designer"],
+    ["Lĩnh vực", "Làm đẹp – thời trang – thẩm mỹ"],
+    ["Nhóm tính chất", "Sáng tạo, thẩm mỹ, sản phẩm, thương mại"],
+    ["Thời gian ổn định", "4–7 năm"],
+    ["Độ tuổi phát triển mạnh", "23–40"],
+    ["Môi trường", "Xưởng thiết kế, thương hiệu thời trang, công ty may mặc, phòng mẫu, studio, sàn diễn, thương mại điện tử"],
+    ["Mức độ căng thẳng", "Trung bình – cao"],
+    ["Cập nhật xu hướng/công nghệ", "Rất cao"],
+    ["Mạng lưới quan hệ cần xây dựng", "Thợ rập, thợ may mẫu, nhà cung cấp vải, nhiếp ảnh gia, stylist, người mẫu, đội truyền thông, nhà bán lẻ, xưởng sản xuất, nhà phân phối, người ảnh hưởng thời trang"]
+  ],
+  "path": [
+    {
+      "key": "fashion-designer",
+      "title": "Nhà thiết kế thời trang",
+      "income": "8–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề, thường tham gia nghiên cứu xu hướng, phác thảo ý tưởng, chọn chất liệu, làm bảng cảm hứng, phối hợp với thợ rập và thợ may mẫu để phát triển sản phẩm.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên học cách biến ý tưởng thành mẫu thật, hiểu kỹ thuật may, phom dáng, chất liệu và phản hồi của khách hàng thay vì chỉ tập trung vào bản vẽ đẹp.",
+      "tasks": [
+        "Nghiên cứu xu hướng, khách hàng và phong cách thương hiệu",
+        "Phác thảo mẫu trang phục và xây dựng bảng cảm hứng",
+        "Chọn chất liệu, màu sắc, phụ liệu và chi tiết trang trí",
+        "Phối hợp làm rập, may mẫu, thử mẫu và chỉnh sửa sản phẩm"
+      ],
+      "skills": [
+        "Vẽ thời trang",
+        "Cảm nhận màu sắc và chất liệu",
+        "Hiểu phom dáng cơ bản",
+        "Giao tiếp với thợ rập và thợ may mẫu"
+      ],
+      "next": [
+        "Nắm chắc quy trình phát triển mẫu từ ý tưởng đến sản phẩm hoàn thiện",
+        "Hiểu chất liệu, kỹ thuật may và lỗi thường gặp khi lên mẫu",
+        "Biết làm hồ sơ kỹ thuật sản phẩm cơ bản",
+        "Xây dựng hồ sơ năng lực cá nhân và phong cách thiết kế rõ ràng"
+      ],
+      "fdi": {
+        "salary": "12–25 triệu/tháng",
+        "english": "Đọc hiểu tài liệu xu hướng, mô tả sản phẩm, bảng màu, chất liệu và email công việc bằng tiếng Anh là lợi thế.",
+        "skills": "Biết phần mềm thiết kế, vẽ kỹ thuật, hồ sơ kỹ thuật sản phẩm, phối hợp với phòng mẫu và sản xuất.",
+        "discipline": "Yêu cầu cao về đúng thời hạn, đúng quy trình phát triển mẫu, lưu trữ phiên bản thiết kế và làm việc theo tiêu chuẩn thương hiệu."
+      }
+    },
+    {
+      "key": "senior-fashion-designer",
+      "title": "Nhà thiết kế cấp cao",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách nhóm sản phẩm hoặc dòng hàng cụ thể, có khả năng định hình ý tưởng, kiểm soát mẫu, làm việc với sản xuất và đảm bảo sản phẩm phù hợp thị trường.",
+      "insight": "Đây là bước chuyển từ người thiết kế mẫu riêng lẻ sang người chịu trách nhiệm về tính nhất quán, tính bán được và hiệu quả sản phẩm trong một dòng hàng.",
+      "tasks": [
+        "Xây dựng ý tưởng cho dòng sản phẩm hoặc nhóm khách hàng",
+        "Kiểm soát phom dáng, chất liệu, màu sắc và chi tiết thiết kế",
+        "Làm việc với thợ rập, phòng mẫu, mua hàng và sản xuất",
+        "Phân tích phản hồi bán hàng để điều chỉnh thiết kế"
+      ],
+      "skills": [
+        "Phát triển sản phẩm thời trang",
+        "Hiểu thị trường và khách hàng",
+        "Kiểm soát mẫu thử",
+        "Tư duy thương mại sản phẩm"
+      ],
+      "next": [
+        "Có khả năng dẫn dắt một nhóm sản phẩm từ ý tưởng đến bán hàng",
+        "Biết cân bằng giữa sáng tạo, chi phí, thời gian và khả năng sản xuất",
+        "Hiểu dữ liệu bán hàng, tỷ lệ bán hết và phản hồi khách hàng",
+        "Rèn kỹ năng hướng dẫn nhà thiết kế trẻ và làm việc đa bộ phận"
+      ],
+      "fdi": {
+        "salary": "25–50 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu thương hiệu, trao đổi với bộ phận mua hàng, phát triển sản phẩm hoặc đối tác nước ngoài bằng tiếng Anh.",
+        "skills": "Thiết kế theo định hướng thương hiệu, hồ sơ kỹ thuật sản phẩm, phần mềm thiết kế, hiểu chuỗi sản xuất may mặc.",
+        "discipline": "Yêu cầu báo cáo rõ ràng, quản lý phiên bản mẫu, tuân thủ lịch ra mẫu và tiêu chuẩn chất lượng."
+      }
+    },
+    {
+      "key": "fashion-design-team-leader",
+      "title": "Trưởng nhóm thiết kế thời trang",
+      "income": "30–60 triệu/tháng",
+      "desc": "Quản lý nhóm thiết kế, phân công phát triển mẫu, kiểm soát định hướng bộ sưu tập, phối hợp với sản xuất, mua hàng, bán hàng và truyền thông.",
+      "insight": "Trưởng nhóm thiết kế không chỉ giỏi sáng tạo mà còn phải biết tổ chức công việc, kiểm soát chất lượng ý tưởng, tiến độ mẫu và hiệu quả sản phẩm theo mục tiêu kinh doanh.",
+      "tasks": [
+        "Lên định hướng thiết kế cho mùa hoặc dòng sản phẩm",
+        "Phân công và kiểm tra công việc của nhóm thiết kế",
+        "Duyệt mẫu, chỉnh mẫu và kiểm soát tính nhất quán của bộ sưu tập",
+        "Phối hợp với sản xuất, bán hàng, truyền thông và thương mại điện tử"
+      ],
+      "skills": [
+        "Quản lý nhóm sáng tạo",
+        "Định hướng bộ sưu tập",
+        "Kiểm soát tiến độ phát triển mẫu",
+        "Phân tích khách hàng và doanh số"
+      ],
+      "next": [
+        "Biết xây dựng lịch phát triển bộ sưu tập theo mùa",
+        "Có khả năng quản lý đội thiết kế, phòng mẫu và nguồn lực liên quan",
+        "Hiểu chiến lược sản phẩm, giá bán, biên lợi nhuận và tồn kho",
+        "Rèn năng lực trình bày ý tưởng với ban lãnh đạo và các bộ phận kinh doanh"
+      ],
+      "fdi": {
+        "salary": "45–80 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày ý tưởng, đọc tài liệu xu hướng và phối hợp với đội quốc tế.",
+        "skills": "Quản lý bộ sưu tập, phát triển sản phẩm, quản lý lịch mẫu, phân tích dữ liệu bán hàng, hiểu tiêu chuẩn chất lượng.",
+        "discipline": "Áp lực cao về tiến độ mùa vụ, tỷ lệ mẫu được duyệt, tính thương mại và phối hợp nhiều bộ phận."
+      }
+    },
+    {
+      "key": "fashion-design-director",
+      "title": "Giám đốc thiết kế thời trang",
+      "income": "50–120 triệu/tháng",
+      "desc": "Vị trí quản lý cấp cao chịu trách nhiệm định hướng thiết kế, chiến lược sản phẩm, hình ảnh bộ sưu tập và năng lực sáng tạo của đội thiết kế.",
+      "insight": "Ở cấp giám đốc thiết kế, năng lực cá nhân không còn đủ. Điều quan trọng là xây dựng hệ thống sáng tạo, định hướng sản phẩm đúng thị trường và bảo vệ bản sắc thương hiệu.",
+      "tasks": [
+        "Xây dựng định hướng thiết kế dài hạn cho thương hiệu",
+        "Quản lý đội thiết kế, phòng mẫu và quy trình phát triển sản phẩm",
+        "Duyệt bộ sưu tập, màu sắc, chất liệu, phom dáng và hình ảnh sản phẩm",
+        "Phối hợp với kinh doanh, truyền thông, sản xuất và ban lãnh đạo"
+      ],
+      "skills": [
+        "Chiến lược thiết kế",
+        "Quản trị đội sáng tạo",
+        "Định vị thương hiệu thời trang",
+        "Tư duy sản phẩm và kinh doanh"
+      ],
+      "next": [
+        "Mở rộng ảnh hưởng từ thiết kế sang chiến lược thương hiệu",
+        "Hiểu sâu hành vi khách hàng, định vị giá và hệ thống phân phối",
+        "Xây dựng đội ngũ kế thừa và quy trình sáng tạo ổn định",
+        "Phát triển năng lực ra quyết định cấp cao về hình ảnh, sản phẩm và thị trường"
+      ],
+      "fdi": {
+        "salary": "80–180 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, đối tác quốc tế, nhà cung cấp, đội mua hàng và truyền thông khu vực.",
+        "skills": "Chiến lược sản phẩm, quản lý thương hiệu, quản lý bộ sưu tập, phân tích thị trường, lãnh đạo sáng tạo.",
+        "discipline": "Yêu cầu cao về hiệu quả bộ sưu tập, ngân sách thiết kế, tiêu chuẩn thương hiệu và kết quả kinh doanh."
+      }
+    },
+    {
+      "key": "fashion-creative-director",
+      "title": "Giám đốc sáng tạo thời trang",
+      "income": "80–250+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình sáng tạo thời trang, chịu trách nhiệm tầm nhìn sáng tạo tổng thể, bản sắc thương hiệu, hình ảnh chiến dịch, bộ sưu tập chủ lực và ảnh hưởng văn hóa của thương hiệu.",
+      "insight": "Ở cấp giám đốc sáng tạo, thiết kế trang phục chỉ là một phần. Vai trò này cần năng lực kể chuyện thương hiệu, định hình văn hóa thẩm mỹ, dẫn dắt đội ngũ và tạo khác biệt trên thị trường.",
+      "tasks": [
+        "Xây dựng tầm nhìn sáng tạo và bản sắc thẩm mỹ của thương hiệu",
+        "Định hướng bộ sưu tập, chiến dịch hình ảnh, sàn diễn và trải nghiệm thương hiệu",
+        "Làm việc với ban lãnh đạo, truyền thông, bán lẻ, thương mại điện tử và đối tác sáng tạo",
+        "Ra quyết định về phong cách, thông điệp, hình ảnh và định vị dài hạn"
+      ],
+      "skills": [
+        "Tầm nhìn sáng tạo",
+        "Kể chuyện thương hiệu",
+        "Lãnh đạo cấp cao",
+        "Chiến lược hình ảnh và thị trường"
+      ],
+      "next": [
+        "Xây dựng hoặc đồng sáng lập thương hiệu thời trang riêng",
+        "Mở rộng sang tư vấn sáng tạo cho thương hiệu, bán lẻ hoặc truyền thông thời trang",
+        "Tham gia điều hành thương hiệu ở cấp chiến lược",
+        "Phát triển ảnh hưởng cá nhân trong ngành thời trang, văn hóa và phong cách sống"
+      ],
+      "fdi": {
+        "salary": "150–400+ triệu/tháng tùy thương hiệu và quy mô thị trường",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức trình bày chiến lược, làm việc quốc tế, truyền thông thương hiệu và đàm phán cấp cao.",
+        "skills": "Định hướng sáng tạo, chiến lược thương hiệu, lãnh đạo đa bộ phận, hiểu thị trường thời trang quốc tế và văn hóa tiêu dùng.",
+        "discipline": "Áp lực rất cao về bản sắc thương hiệu, sức hút thị trường, doanh thu bộ sưu tập và uy tín cá nhân."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "nha-thiet-ke-thoi-trang",
+      "title": "Nhà thiết kế thời trang",
+      "short": "Sáng tạo mẫu trang phục, phát triển ý tưởng, chọn chất liệu và phối hợp làm mẫu thật.",
+      "subtitle": "Vai trò cốt lõi trong các thương hiệu thời trang, xưởng thiết kế và công ty may mặc.",
+      "role": "Biến ý tưởng, xu hướng và nhu cầu khách hàng thành mẫu trang phục có tính thẩm mỹ, khả năng sản xuất và giá trị thương mại.",
+      "responsibilities": [
+        "Đảm bảo thiết kế phù hợp định vị thương hiệu và nhóm khách hàng.",
+        "Phối hợp để mẫu thiết kế có thể may, thử, chỉnh và sản xuất.",
+        "Cập nhật xu hướng màu sắc, chất liệu, phom dáng và thị hiếu tiêu dùng."
+      ],
+      "tasks": [
+        "Nghiên cứu xu hướng và xây dựng bảng cảm hứng.",
+        "Phác thảo mẫu trang phục và phối màu.",
+        "Chọn vải, phụ liệu, chi tiết trang trí và kỹ thuật hoàn thiện.",
+        "Làm việc với thợ rập, thợ may mẫu và bộ phận sản xuất."
+      ],
+      "skills": [
+        "Vẽ thời trang",
+        "Cảm nhận chất liệu",
+        "Tư duy phom dáng",
+        "Giao tiếp với phòng mẫu"
+      ],
+      "degree": [
+        "Đại học, cao đẳng hoặc trung cấp ngành thiết kế thời trang, mỹ thuật ứng dụng, công nghệ may hoặc ngành liên quan.",
+        "Người trái ngành vẫn có thể theo nghề nếu có hồ sơ năng lực tốt, học kỹ thuật may, rập, chất liệu và quy trình phát triển mẫu."
+      ],
+      "day": [
+        "Sáng cập nhật xu hướng, rà soát mẫu đang phát triển và nhận phản hồi từ trưởng nhóm.",
+        "Trong ngày phác thảo, chọn chất liệu, làm việc với phòng mẫu và chỉnh sửa thiết kế.",
+        "Cuối ngày cập nhật tiến độ mẫu, lưu phiên bản thiết kế và chuẩn bị việc cho buổi thử mẫu tiếp theo."
+      ],
+      "next": "Muốn lên nhà thiết kế cấp cao cần có phong cách rõ, hiểu sản xuất, biết phân tích khách hàng và tạo ra sản phẩm bán được."
+    },
+    {
+      "key": "thiet-ke-trang-phuc",
+      "title": "Thiết kế trang phục",
+      "short": "Thiết kế trang phục theo mục đích sử dụng như công sở, dạ hội, biểu diễn, đồng phục, cưới hoặc thường ngày.",
+      "subtitle": "Phù hợp người muốn chuyên sâu vào từng dòng sản phẩm hoặc nhóm khách hàng cụ thể.",
+      "role": "Tạo ra mẫu trang phục phù hợp bối cảnh sử dụng, vóc dáng người mặc, chất liệu, chi phí và định vị thương hiệu.",
+      "responsibilities": [
+        "Đảm bảo trang phục đẹp, mặc được, đúng mục đích và phù hợp khách hàng.",
+        "Kiểm soát chi tiết kỹ thuật như phom, đường cắt, độ rủ, độ co giãn và độ thoải mái.",
+        "Phối hợp thử mẫu, chỉnh sửa và hoàn thiện sản phẩm trước khi bán hoặc trình diễn."
+      ],
+      "tasks": [
+        "Xác định mục đích sử dụng và chân dung người mặc.",
+        "Phác thảo kiểu dáng, chọn chất liệu và màu sắc.",
+        "Làm việc với thợ rập để dựng phom và thử mẫu.",
+        "Chỉnh sửa mẫu dựa trên phản hồi thử đồ hoặc phản hồi thị trường."
+      ],
+      "skills": [
+        "Hiểu vóc dáng người mặc",
+        "Kỹ thuật phom dáng",
+        "Chọn chất liệu",
+        "Thử và chỉnh mẫu"
+      ],
+      "degree": [
+        "Thiết kế thời trang, công nghệ may, mỹ thuật ứng dụng hoặc đào tạo nghề chuyên sâu về may đo – thiết kế.",
+        "Kinh nghiệm thực tế với khách hàng, fitting và phòng mẫu rất quan trọng."
+      ],
+      "day": [
+        "Sáng xem yêu cầu thiết kế, số đo, chất liệu hoặc phản hồi mẫu cũ.",
+        "Trong ngày phác thảo, chỉnh mẫu, thử đồ và trao đổi với thợ rập hoặc thợ may.",
+        "Cuối ngày cập nhật chi tiết cần sửa, hình ảnh mẫu và thông số sản phẩm."
+      ],
+      "next": "Có thể phát triển lên thiết kế cấp cao, chuyên gia dòng sản phẩm hoặc mở nhãn hàng riêng."
+    },
+    {
+      "key": "thiet-ke-bo-suu-tap",
+      "title": "Thiết kế bộ sưu tập",
+      "short": "Xây dựng ý tưởng, màu sắc, chất liệu, phom dáng và câu chuyện cho một nhóm sản phẩm theo mùa hoặc chiến dịch.",
+      "subtitle": "Vai trò phù hợp với người có tư duy tổng thể, gu thẩm mỹ mạnh và khả năng kể chuyện bằng sản phẩm.",
+      "role": "Tạo nên một bộ sưu tập có tính nhất quán về ý tưởng, hình ảnh, nhóm khách hàng, giá bán và khả năng triển khai thương mại.",
+      "responsibilities": [
+        "Đảm bảo bộ sưu tập có câu chuyện, tính nhận diện và khả năng bán hàng.",
+        "Cân bằng giữa mẫu chủ lực, mẫu dễ bán và mẫu tạo hình ảnh thương hiệu.",
+        "Phối hợp với truyền thông, chụp ảnh, bán hàng và thương mại điện tử để ra mắt bộ sưu tập."
+      ],
+      "tasks": [
+        "Nghiên cứu xu hướng, văn hóa, khách hàng và định hướng mùa vụ.",
+        "Xây dựng bảng màu, chất liệu, phom dáng và câu chuyện bộ sưu tập.",
+        "Chọn danh mục mẫu, kiểm soát tiến độ phát triển và duyệt mẫu.",
+        "Phối hợp sản xuất hình ảnh, trình diễn, bán hàng và truyền thông ra mắt."
+      ],
+      "skills": [
+        "Định hướng bộ sưu tập",
+        "Kể chuyện bằng hình ảnh",
+        "Quản lý danh mục sản phẩm",
+        "Phối hợp truyền thông và bán hàng"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng thiết kế thời trang, mỹ thuật ứng dụng, truyền thông thời trang hoặc ngành liên quan.",
+        "Cần kinh nghiệm phát triển mẫu, làm việc với phòng mẫu và hiểu phản ứng thị trường."
+      ],
+      "day": [
+        "Sáng rà soát định hướng bộ sưu tập, bảng mẫu và tiến độ từng sản phẩm.",
+        "Trong ngày làm việc với thiết kế, phòng mẫu, truyền thông và bán hàng để chỉnh ý tưởng hoặc duyệt mẫu.",
+        "Cuối ngày cập nhật danh mục mẫu, trạng thái sản phẩm và các quyết định về hình ảnh bộ sưu tập."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm thiết kế, giám đốc thiết kế hoặc giám đốc sáng tạo thời trang."
+    }
+  ],
+  "skills": [
+    {"name": "Cảm nhận thẩm mỹ", "level": "95%", "percent": "95%", "url": ""},
+    {"name": "Vẽ và diễn đạt ý tưởng thời trang", "level": "90%", "percent": "90%", "url": ""},
+    {"name": "Hiểu chất liệu, phom dáng và kỹ thuật may", "level": "88%", "percent": "88%", "url": ""},
+    {"name": "Nghiên cứu xu hướng và khách hàng", "level": "85%", "percent": "85%", "url": ""},
+    {"name": "Tư duy thương mại sản phẩm", "level": "78%", "percent": "78%", "url": ""}
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {"text": "Adobe Illustrator", "url": ""},
+        {"text": "Adobe Photoshop", "url": ""},
+        {"text": "CLO 3D", "url": ""},
+        {"text": "Browzwear", "url": ""},
+        {"text": "CorelDRAW", "url": ""},
+        {"text": "Procreate", "url": ""}
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {"text": "Chứng chỉ thiết kế thời trang", "url": ""},
+        {"text": "Chứng chỉ thiết kế rập", "url": ""},
+        {"text": "Chứng chỉ công nghệ may", "url": ""},
+        {"text": "Chứng chỉ thiết kế thời trang 3D", "url": ""}
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {"text": "Tiếng Anh thời trang", "url": ""},
+        {"text": "Nhiếp ảnh và tạo dáng sản phẩm", "url": ""},
+        {"text": "Thương mại điện tử thời trang", "url": ""},
+        {"text": "Xây dựng thương hiệu cá nhân", "url": ""}
+      ]
+    }
+  ],
+  "ai": [
+    ["Tạo ý tưởng hình ảnh ban đầu", "Cao", "AI có thể hỗ trợ tạo hình ảnh tham khảo, bảng cảm hứng, phối màu và gợi ý phong cách rất nhanh."],
+    ["Phác thảo mẫu và biến thể thiết kế", "Trung bình – cao", "AI có thể tạo nhiều phương án thiết kế, nhưng nhà thiết kế vẫn cần chọn lọc, chỉnh sửa và đảm bảo mẫu có thể may thật."],
+    ["Làm hồ sơ kỹ thuật sản phẩm", "Trung bình", "AI và phần mềm có thể hỗ trợ mô tả chi tiết, bảng thông số và ghi chú kỹ thuật, nhưng vẫn cần người hiểu rập, may và sản xuất kiểm tra."],
+    ["Xây dựng bản sắc thương hiệu và quyết định sáng tạo", "Thấp – trung bình", "AI hỗ trợ tham khảo, nhưng bản sắc thẩm mỹ, câu chuyện thương hiệu, lựa chọn cuối cùng và trách nhiệm thị trường vẫn thuộc về con người."]
+  ],
+  "ai_future": {
+    "survival": [
+      "Dùng AI như công cụ tham khảo ý tưởng, không thay thế tư duy thiết kế và gu cá nhân.",
+      "Học thiết kế thời trang 3D, mô phỏng trang phục, hồ sơ kỹ thuật sản phẩm và quy trình phát triển mẫu số.",
+      "Hiểu sâu chất liệu, phom dáng, rập, kỹ thuật may và sản xuất để kiểm tra được ý tưởng do AI gợi ý.",
+      "Phát triển bản sắc thiết kế riêng, khả năng kể chuyện thương hiệu và cảm nhận văn hóa thị giác.",
+      "Kết hợp thiết kế với dữ liệu bán hàng, thương mại điện tử và phản hồi khách hàng để tăng tính thương mại."
+    ]
+  },
+  "forecast": [
+    ["Thiết kế thời trang số phát triển mạnh", "Công cụ thiết kế 3D, mô phỏng chất liệu, thử đồ ảo, AI tạo ý tưởng và thương mại điện tử sẽ làm thay đổi quy trình phát triển mẫu."],
+    ["Thị trường cần thiết kế có tính thương mại hơn", "Người tiêu dùng thay đổi nhanh, thương hiệu cần nhà thiết kế hiểu khách hàng, giá bán, vòng đời sản phẩm và kênh bán hàng."],
+    ["Thời trang bền vững và sản xuất có trách nhiệm tăng vai trò", "Chất liệu thân thiện hơn, tái thiết kế, sản xuất theo nhu cầu và giảm tồn kho sẽ ảnh hưởng đến cách thiết kế bộ sưu tập."],
+    ["Cạnh tranh sáng tạo ngày càng cao", "AI làm ý tưởng phổ thông trở nên dễ tạo hơn, nên nhà thiết kế cần bản sắc riêng, hiểu kỹ thuật và có khả năng tạo sản phẩm thật sự khác biệt."]
+  ],
+  "transitions": [
+    {
+      "title": "Stylist",
+      "url": "/nghe-nghiep/stylist",
+      "desc": "Phù hợp người mạnh về phối đồ, hình ảnh cá nhân, xu hướng, chụp ảnh, biểu diễn và truyền thông thời trang."
+    },
+    {
+      "title": "Thiết kế đồ họa",
+      "url": "/nghe-nghiep/thiet-ke-do-hoa",
+      "desc": "Phù hợp người có nền tảng thẩm mỹ, bố cục, màu sắc và muốn chuyển sang thiết kế hình ảnh, nhận diện hoặc truyền thông thương hiệu."
+    }
+  ],
+  "market": [
+    ["TP.HCM mở rộng", "Rất cao", "Trung tâm lớn về thương hiệu thời trang, bán lẻ, thương mại điện tử, xưởng may, studio, truyền thông hình ảnh và chuỗi cung ứng may mặc sau sắp xếp địa giới từ 01/7/2025."],
+    ["Hà Nội", "Rất cao", "Nhiều thương hiệu thiết kế, thời trang công sở, thời trang ứng dụng, đào tạo mỹ thuật – thiết kế và thị trường khách hàng có sức mua tốt."],
+    ["Đà Nẵng mới", "Trung bình – cao", "Có dư địa ở thời trang du lịch, đồng phục, thiết kế ứng dụng, bán lẻ và dịch vụ sáng tạo gắn với du lịch – phong cách sống."],
+    ["Hưng Yên mới", "Cao", "Khu vực có lợi thế sản xuất, may mặc, gia công và kết nối với thị trường Hà Nội, phù hợp các vai trò thiết kế sản phẩm, phát triển mẫu và kỹ thuật may."],
+    ["Đồng Nai mới", "Cao", "Có nền tảng công nghiệp, logistics, nhà máy và chuỗi cung ứng, phù hợp mảng phát triển mẫu, đồng phục, thời trang sản xuất số lượng lớn và thương hiệu ứng dụng."]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực lớn đến từ mùa ra bộ sưu tập, lịch chụp ảnh, sự kiện, phản hồi khách hàng và doanh số.",
+        "Thiết kế thường phải sửa nhiều lần vì mẫu lên thật có thể khác bản vẽ, chất liệu không phù hợp hoặc chi phí vượt kế hoạch.",
+        "Cạnh tranh cao vì thị hiếu thay đổi nhanh, xu hướng dễ bị sao chép và mạng xã hội tạo áp lực hình ảnh liên tục."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Làm trong thương hiệu ổn định thường có lịch làm việc dễ dự đoán hơn, nhưng mùa ra mắt bộ sưu tập có thể phải làm thêm giờ.",
+        "Người làm tự do hoặc có thương hiệu riêng có quyền chủ động cao hơn nhưng phải tự chịu áp lực khách hàng, sản xuất và bán hàng.",
+        "Các giai đoạn chụp hình, trình diễn, hoàn thiện mẫu hoặc chạy chiến dịch có thể làm lịch làm việc thất thường."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi vẽ, làm máy tính, chỉnh mẫu và theo dõi sản xuất lâu dễ gây mỏi mắt, đau cổ, đau lưng.",
+        "Áp lực sáng tạo liên tục có thể gây căng thẳng tinh thần, bí ý tưởng hoặc kiệt sức sáng tạo.",
+        "Người làm với xưởng, chất liệu, keo, hóa chất hoặc bụi vải cần chú ý môi trường làm việc và bảo hộ phù hợp."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Thiết kế thời trang không chỉ là vẽ đẹp; sản phẩm phải mặc được, sản xuất được, bán được và có biên lợi nhuận hợp lý.",
+        "Người không hiểu rập, may, chất liệu và chi phí thường khó làm việc hiệu quả với xưởng sản xuất.",
+        "Gu cá nhân quan trọng, nhưng đi xa cần hiểu khách hàng, thương hiệu, dữ liệu bán hàng và cách kể chuyện bằng hình ảnh."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung vào bản vẽ mà không hiểu chất liệu, rập, phom dáng và kỹ thuật may.",
+    "Sao chép xu hướng quá nhiều khiến thiết kế thiếu bản sắc riêng.",
+    "Không quan tâm chi phí sản xuất, giá bán, tồn kho và khả năng thương mại của sản phẩm.",
+    "Không xây dựng hồ sơ năng lực, hình ảnh cá nhân và mạng lưới trong ngành.",
+    "Không học công cụ thiết kế số, thiết kế 3D, AI hỗ trợ sáng tạo và thương mại điện tử thời trang."
+  ],
+  "faq": [
+    ["Nghề thiết kế thời trang có dễ xin việc không?", "Có cơ hội, nhưng cạnh tranh cao. Người có hồ sơ năng lực tốt, hiểu kỹ thuật may, chất liệu, phần mềm thiết kế và có sản phẩm thật sẽ dễ có cơ hội hơn người chỉ có bản vẽ ý tưởng."],
+    ["Có cần học đại học thiết kế thời trang không?", "Không bắt buộc tuyệt đối, nhưng học chính quy giúp có nền tảng về mỹ thuật, chất liệu, rập, công nghệ may và quy trình thiết kế. Người trái ngành vẫn có thể vào nghề nếu học nghiêm túc và xây dựng được hồ sơ năng lực mạnh."],
+    ["Mất bao lâu để trở thành nhà thiết kế giỏi?", "Thông thường cần 4–7 năm để có nền tảng vững nếu được làm thực tế với mẫu, xưởng, khách hàng và bộ sưu tập. Để lên quản lý sáng tạo có thể cần 8–12 năm hoặc hơn."],
+    ["AI có làm nghề thiết kế thời trang mất việc không?", "AI sẽ ảnh hưởng mạnh đến khâu tạo ý tưởng, hình ảnh tham khảo và biến thể thiết kế. Tuy nhiên, người hiểu chất liệu, phom dáng, kỹ thuật may, thương hiệu và khách hàng vẫn có lợi thế lớn."],
+    ["Người mới nên học gì để theo nghề thiết kế thời trang?", "Nên học vẽ thời trang, màu sắc, chất liệu, rập cơ bản, kỹ thuật may, phần mềm thiết kế, thiết kế 3D, nghiên cứu xu hướng và cách xây dựng hồ sơ năng lực."],
+    ["Thiết kế thời trang có thu nhập cao không?", "Có thể cao nếu lên vị trí thiết kế cấp cao, trưởng nhóm, giám đốc thiết kế, giám đốc sáng tạo hoặc xây dựng thương hiệu riêng. Giai đoạn đầu thu nhập thường không quá cao và phụ thuộc nhiều vào năng lực thực tế."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kiến trúc TP.HCM",
+      "strength": "Có nền tảng mỹ thuật ứng dụng, thiết kế, tư duy tạo hình và môi trường sáng tạo phù hợp với thời trang.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Mỹ thuật Công nghiệp",
+      "strength": "Mạnh về mỹ thuật ứng dụng, thiết kế sản phẩm, màu sắc, bố cục và tư duy tạo hình.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp và Thương mại Hà Nội",
+      "strength": "Phù hợp người muốn học thiết kế thời trang gắn với công nghệ may, sản xuất và chuỗi ngành dệt may.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Có lợi thế về công nghệ may, kỹ thuật sản phẩm và ứng dụng trong sản xuất thời trang.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Thiết kế thời trang là nghề hấp dẫn với người có gu thẩm mỹ, sáng tạo và yêu thích sản phẩm may mặc, nhưng đây không phải nghề chỉ dựa vào cảm hứng. Để phát triển bền vững, nhà thiết kế cần kết hợp sáng tạo với kỹ thuật may, chất liệu, rập, sản xuất, thương hiệu, dữ liệu bán hàng và công nghệ mới. Trong bối cảnh AI và thiết kế số phát triển nhanh, lợi thế dài hạn thuộc về người có bản sắc riêng, hiểu sản phẩm thật, hiểu khách hàng và biết biến ý tưởng thành giá trị thương mại."
+}

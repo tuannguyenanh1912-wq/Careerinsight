@@ -1,0 +1,724 @@
+{
+  "context": {
+    "field": "Nghề kỹ thuật – Lao động tay nghề",
+    "fieldUrl": "/linh-vuc/nghe-ky-thuat-lao-dong-tay-nghe",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Điện lạnh",
+  "lead": "Nghề điện lạnh phù hợp với người thích sửa chữa thiết bị, làm việc thực tế, không ngại di chuyển và muốn có tay nghề tạo thu nhập ổn định. Đây là nghề có nhu cầu bền vững vì điều hòa, tủ lạnh, kho lạnh, hệ thống lạnh thương mại và hệ thống làm mát công nghiệp ngày càng phổ biến trong gia đình, cửa hàng, khách sạn, nhà máy, trung tâm thương mại và chuỗi bán lẻ. Để đi xa, người làm điện lạnh cần vượt khỏi sửa chữa đơn lẻ, nắm chắc nguyên lý nhiệt lạnh, điện điều khiển, an toàn gas lạnh, bảo trì phòng ngừa, chẩn đoán lỗi bằng dữ liệu và quản lý đội kỹ thuật.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "3/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích sửa chữa thực tế",
+        "ci-good"
+      ],
+      [
+        "Khéo tay, cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Không ngại di chuyển",
+        "ci-good"
+      ],
+      [
+        "Mùa nóng rất áp lực",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người sợ điện, độ cao hoặc môi trường bụi nóng",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình"
+      ],
+      [
+        "Tư duy kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp khách hàng",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo",
+        "Trung bình"
+      ]
+    ],
+    "success_traits": [
+      "Nắm chắc nguyên lý làm lạnh, điện dân dụng, điện điều khiển và an toàn lao động.",
+      "Chẩn đoán lỗi có hệ thống thay vì sửa theo kinh nghiệm rời rạc.",
+      "Giữ uy tín bằng báo giá minh bạch, sửa đúng lỗi, bảo hành rõ ràng và giao tiếp lịch sự.",
+      "Biết bảo trì phòng ngừa, xử lý gas lạnh đúng quy định và cập nhật công nghệ điều hòa inverter, hệ thống lạnh thông minh.",
+      "Có thể làm việc trong mùa cao điểm nắng nóng, ca gấp, công trình xa hoặc môi trường kho lạnh, nhà máy."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Điện lạnh"
+    ],
+    [
+      "Tên quốc tế",
+      "HVACR Technician / Refrigeration Technician"
+    ],
+    [
+      "Lĩnh vực",
+      "Nghề kỹ thuật – lao động tay nghề"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, sửa chữa, bảo trì, dịch vụ hiện trường"
+    ],
+    [
+      "Thời gian ổn định",
+      "2–4 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–45"
+    ],
+    [
+      "Môi trường",
+      "Nhà dân, cửa hàng, văn phòng, khách sạn, nhà máy, kho lạnh, công trình"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Trung bình – cao, đặc biệt về an toàn điện, môi chất lạnh và bảo vệ môi trường"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Đại lý điện máy, hãng điều hòa, chủ nhà, quản lý tòa nhà, nhà hàng, khách sạn, nhà máy, đội cơ điện, nhà thầu MEP, nhà cung cấp vật tư lạnh"
+    ]
+  ],
+  "path": [
+    {
+      "key": "refrigeration-technician",
+      "title": "Kỹ thuật viên điện lạnh",
+      "income": "8–15 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề điện lạnh, thường thực hiện lắp đặt, vệ sinh, bảo trì và sửa lỗi cơ bản cho điều hòa, tủ lạnh, máy lạnh dân dụng hoặc thiết bị lạnh nhỏ.",
+      "insight": "Đây là giai đoạn xây nền tay nghề. Người mới cần học đúng nguyên lý điện lạnh, an toàn điện, cách dùng đồng hồ đo, hút chân không, nạp gas và quy trình bảo trì chuẩn thay vì chỉ học mẹo sửa nhanh.",
+      "tasks": [
+        "Lắp đặt và vệ sinh điều hòa dân dụng",
+        "Kiểm tra nguồn điện, tụ điện, quạt, bo mạch và cảm biến cơ bản",
+        "Kiểm tra rò rỉ gas, hút chân không và nạp gas theo hướng dẫn",
+        "Bảo trì tủ lạnh, máy lạnh dân dụng, máy giặt sấy có liên quan hệ thống lạnh",
+        "Ghi nhận lỗi, tư vấn phương án sửa chữa và báo cáo công việc"
+      ],
+      "skills": [
+        "Điện dân dụng cơ bản",
+        "Nguyên lý lạnh cơ bản",
+        "Dùng đồng hồ đo điện và đồng hồ áp suất",
+        "An toàn lao động",
+        "Giao tiếp khách hàng"
+      ],
+      "next": [
+        "Nắm chắc chu trình lạnh và nguyên nhân lỗi phổ biến",
+        "Làm đúng quy trình hút chân không, thử kín, nạp gas và kiểm tra áp suất",
+        "Biết đọc sơ đồ điện cơ bản của điều hòa, tủ lạnh",
+        "Rèn kỹ năng báo giá, giải thích lỗi và bảo hành rõ ràng",
+        "Tích lũy kinh nghiệm nhiều dòng máy khác nhau"
+      ],
+      "fdi": {
+        "salary": "12–20 triệu/tháng",
+        "english": "Đọc hiểu tên linh kiện, mã lỗi, tài liệu kỹ thuật và hướng dẫn bảo trì bằng tiếng Anh là lợi thế.",
+        "skills": "An toàn điện, quy trình bảo trì, đọc mã lỗi, kiểm tra thiết bị bằng dụng cụ đo, ghi chép biên bản công việc.",
+        "discipline": "Yêu cầu đúng quy trình, đúng giờ, tuân thủ an toàn và báo cáo rõ ràng hơn dịch vụ nhỏ lẻ."
+      }
+    },
+    {
+      "key": "senior-refrigeration-technician",
+      "title": "Kỹ thuật viên cấp cao",
+      "income": "15–25 triệu/tháng",
+      "desc": "Kỹ thuật viên có khả năng xử lý lỗi phức tạp hơn, phụ trách hệ thống điều hòa thương mại, máy lạnh âm trần, tủ đông, kho lạnh nhỏ, thiết bị lạnh nhà hàng hoặc bảo trì theo hợp đồng.",
+      "insight": "Đây là bước chuyển từ thợ sửa đơn lẻ sang kỹ thuật viên có năng lực chẩn đoán. Người làm tốt cần hiểu điện điều khiển, bo mạch, inverter, lưu lượng gió, tải lạnh và cách phòng lỗi tái diễn.",
+      "tasks": [
+        "Chẩn đoán lỗi điều hòa inverter, máy lạnh thương mại và tủ lạnh công nghiệp nhỏ",
+        "Kiểm tra bo mạch, cảm biến, máy nén, van tiết lưu, quạt và hệ thống điện điều khiển",
+        "Thực hiện bảo trì định kỳ cho cửa hàng, văn phòng, nhà hàng, khách sạn nhỏ",
+        "Hướng dẫn kỹ thuật viên mới trong các ca sửa chữa",
+        "Đề xuất thay thế linh kiện, cải thiện hiệu suất và giảm lỗi lặp lại"
+      ],
+      "skills": [
+        "Điện điều khiển",
+        "Chẩn đoán lỗi hệ thống lạnh",
+        "Điều hòa inverter",
+        "Bảo trì phòng ngừa",
+        "Đọc tài liệu kỹ thuật"
+      ],
+      "next": [
+        "Có khả năng xử lý lỗi phức tạp độc lập",
+        "Hiểu tải lạnh, lưu lượng gió và nguyên nhân hao điện",
+        "Biết lập checklist bảo trì và hướng dẫn kỹ thuật viên mới",
+        "Rèn kỹ năng quản lý lịch bảo trì, vật tư và linh kiện",
+        "Nâng cấp sang hệ thống lạnh thương mại hoặc cơ điện công trình"
+      ],
+      "fdi": {
+        "salary": "20–35 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, mã lỗi, quy trình bảo trì và có thể giao tiếp công việc cơ bản bằng tiếng Anh.",
+        "skills": "Inverter, điều khiển điện, cảm biến, kiểm tra hiệu suất, bảo trì hệ thống lạnh thương mại.",
+        "discipline": "Yêu cầu cao về biên bản kỹ thuật, quy trình an toàn, kiểm soát vật tư và chất lượng dịch vụ."
+      }
+    },
+    {
+      "key": "technical-team-leader",
+      "title": "Trưởng nhóm kỹ thuật",
+      "income": "22–40 triệu/tháng",
+      "desc": "Quản lý một nhóm kỹ thuật viên, phân công lịch bảo trì, kiểm tra chất lượng sửa chữa, xử lý ca khó và chịu trách nhiệm về tiến độ, an toàn, vật tư và sự hài lòng của khách hàng.",
+      "insight": "Đây là giai đoạn chuyển từ tay nghề cá nhân sang quản lý đội. Thu nhập tăng không chỉ nhờ sửa giỏi mà nhờ tổ chức tốt, giảm lỗi bảo hành, tối ưu lịch làm việc và giữ uy tín dịch vụ.",
+      "tasks": [
+        "Phân công kỹ thuật viên theo khu vực, ca việc hoặc hợp đồng bảo trì",
+        "Kiểm tra chất lượng sửa chữa và nghiệm thu dịch vụ",
+        "Hỗ trợ xử lý sự cố khó hoặc khiếu nại kỹ thuật",
+        "Quản lý vật tư, linh kiện, dụng cụ và chi phí sửa chữa",
+        "Đào tạo kỹ thuật viên mới về quy trình, an toàn và giao tiếp khách hàng"
+      ],
+      "skills": [
+        "Quản lý đội kỹ thuật",
+        "Lập lịch bảo trì",
+        "Kiểm soát chất lượng dịch vụ",
+        "Xử lý khiếu nại",
+        "Quản lý vật tư"
+      ],
+      "next": [
+        "Biết xây dựng quy trình bảo trì và tiêu chuẩn nghiệm thu",
+        "Theo dõi tỷ lệ lỗi bảo hành, chi phí linh kiện và hiệu suất đội nhóm",
+        "Rèn kỹ năng đào tạo, đánh giá kỹ thuật viên và xử lý xung đột",
+        "Hiểu hợp đồng dịch vụ, cam kết thời gian phản hồi và chi phí vận hành",
+        "Có khả năng làm việc với khách hàng doanh nghiệp"
+      ],
+      "fdi": {
+        "salary": "35–55 triệu/tháng",
+        "english": "Cần đọc hiểu quy trình kỹ thuật, báo cáo dịch vụ và giao tiếp công việc với quản lý hoặc khách hàng nước ngoài.",
+        "skills": "Quản lý dịch vụ kỹ thuật, an toàn, bảo trì phòng ngừa, báo cáo KPI, quản lý phụ tùng.",
+        "discipline": "Yêu cầu chuẩn hóa quy trình, kiểm soát chi phí, báo cáo hiệu suất và kỷ luật đội nhóm."
+      }
+    },
+    {
+      "key": "refrigeration-technical-manager",
+      "title": "Quản lý kỹ thuật điện lạnh",
+      "income": "35–70 triệu/tháng",
+      "desc": "Quản lý bộ phận kỹ thuật điện lạnh cho doanh nghiệp dịch vụ, chuỗi bán lẻ, khách sạn, nhà máy, kho lạnh hoặc đơn vị bảo trì hệ thống lạnh.",
+      "insight": "Ở cấp quản lý, năng lực kỹ thuật vẫn quan trọng nhưng chưa đủ. Người làm tốt cần biết quản trị chi phí, hợp đồng bảo trì, năng lực đội ngũ, rủi ro an toàn và chất lượng vận hành hệ thống.",
+      "tasks": [
+        "Quản lý đội kỹ thuật điện lạnh và kế hoạch bảo trì toàn hệ thống",
+        "Xây dựng quy trình kiểm tra, sửa chữa, nghiệm thu và bảo hành",
+        "Kiểm soát chi phí vật tư, linh kiện, nhân công và nhà thầu phụ",
+        "Phối hợp với vận hành, mua hàng, an toàn, cơ điện và khách hàng doanh nghiệp",
+        "Phân tích dữ liệu lỗi để giảm downtime và tối ưu hiệu suất thiết bị"
+      ],
+      "skills": [
+        "Quản lý vận hành kỹ thuật",
+        "Quản trị bảo trì",
+        "Kiểm soát chi phí",
+        "Đào tạo đội ngũ",
+        "Phân tích dữ liệu sự cố"
+      ],
+      "next": [
+        "Nắm vững quản trị vận hành hệ thống lạnh quy mô lớn",
+        "Có năng lực xây dựng ngân sách bảo trì và kế hoạch đầu tư thiết bị",
+        "Hiểu tiêu chuẩn an toàn, môi chất lạnh và hiệu suất năng lượng",
+        "Biết quản lý nhà thầu, hợp đồng dịch vụ và KPI vận hành",
+        "Phát triển tư duy điều hành liên phòng ban"
+      ],
+      "fdi": {
+        "salary": "55–100 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để đọc tài liệu, họp kỹ thuật, làm báo cáo và phối hợp với chuyên gia hoặc nhà cung cấp quốc tế.",
+        "skills": "Maintenance Management, Service Operation, Energy Efficiency, Contract Management, Team Leadership.",
+        "discipline": "Áp lực cao về uptime, an toàn, chi phí, báo cáo và tuân thủ tiêu chuẩn tập đoàn."
+      }
+    },
+    {
+      "key": "cooling-technical-operations-director",
+      "title": "Giám đốc vận hành kỹ thuật lạnh",
+      "income": "70–180+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong lộ trình điện lạnh, chịu trách nhiệm chiến lược vận hành, hiệu suất hệ thống lạnh, ngân sách kỹ thuật, đội ngũ, nhà thầu, rủi ro an toàn và chất lượng dịch vụ trên quy mô nhiều cơ sở hoặc nhiều dự án.",
+      "insight": "Ở cấp giám đốc vận hành, tay nghề là nền tảng nhưng giá trị chính nằm ở năng lực quản trị hệ thống, tài chính vận hành, chuẩn hóa dịch vụ, tiết kiệm năng lượng và kiểm soát rủi ro kỹ thuật.",
+      "tasks": [
+        "Xây dựng chiến lược vận hành và bảo trì hệ thống lạnh",
+        "Quản lý ngân sách kỹ thuật, chi phí năng lượng, phụ tùng và nhà thầu",
+        "Thiết lập KPI về thời gian hoạt động, tốc độ xử lý sự cố, chi phí và chất lượng dịch vụ",
+        "Ra quyết định đầu tư, thay thế, nâng cấp hoặc tối ưu hệ thống lạnh",
+        "Làm việc với ban lãnh đạo, chủ đầu tư, nhà cung cấp, kiểm toán năng lượng và đối tác kỹ thuật"
+      ],
+      "skills": [
+        "Chiến lược vận hành kỹ thuật",
+        "Quản trị ngân sách",
+        "Hiệu suất năng lượng",
+        "Quản trị rủi ro",
+        "Lãnh đạo cấp cao"
+      ],
+      "next": [
+        "Mở rộng sang giám đốc vận hành cơ sở vật chất",
+        "Điều hành doanh nghiệp dịch vụ kỹ thuật điện lạnh",
+        "Tư vấn vận hành hệ thống lạnh, kho lạnh hoặc MEP",
+        "Tham gia phát triển dự án tiết kiệm năng lượng và chuyển đổi xanh",
+        "Xây dựng hệ thống đào tạo kỹ thuật viên và tiêu chuẩn dịch vụ quy mô lớn"
+      ],
+      "fdi": {
+        "salary": "120–250+ triệu/tháng tùy quy mô doanh nghiệp và hệ thống",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, nhà cung cấp thiết bị, tư vấn quốc tế và báo cáo cấp điều hành.",
+        "skills": "Operations Strategy, Energy Management, Asset Management, Risk Management, Vendor Management.",
+        "discipline": "Yêu cầu minh bạch, dữ liệu vận hành rõ ràng, kiểm soát an toàn nghiêm ngặt và trách nhiệm lớn về chi phí, uptime và chất lượng dịch vụ."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-thuat-vien-dien-lanh",
+      "title": "Kỹ thuật viên điện lạnh",
+      "short": "Lắp đặt, vệ sinh, bảo trì và sửa chữa các thiết bị điện lạnh dân dụng, thương mại nhỏ.",
+      "subtitle": "Phù hợp người mới học nghề hoặc muốn bắt đầu bằng tay nghề thực tế.",
+      "role": "Thực hiện các công việc kỹ thuật trực tiếp với điều hòa, tủ lạnh, tủ đông, máy lạnh dân dụng và thiết bị lạnh phổ biến.",
+      "responsibilities": [
+        "Đảm bảo thiết bị được lắp đặt, vệ sinh, bảo trì và sửa chữa đúng kỹ thuật.",
+        "Phát hiện nguyên nhân lỗi thay vì chỉ thay linh kiện theo cảm tính.",
+        "Tư vấn khách hàng cách sử dụng, bảo dưỡng và phòng tránh hư hỏng."
+      ],
+      "tasks": [
+        "Lắp đặt điều hòa treo tường, vệ sinh dàn nóng và dàn lạnh.",
+        "Kiểm tra nguồn điện, tụ, quạt, cảm biến, máy nén và đường ống.",
+        "Hút chân không, kiểm tra rò rỉ và nạp gas theo yêu cầu kỹ thuật.",
+        "Sửa lỗi tủ lạnh, tủ đông, máy lạnh dân dụng cơ bản.",
+        "Ghi nhận tình trạng thiết bị và lập phiếu bảo hành, bảo trì."
+      ],
+      "skills": [
+        "Điện dân dụng",
+        "Nguyên lý lạnh",
+        "Dùng dụng cụ đo",
+        "An toàn lao động",
+        "Giao tiếp khách hàng"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng nghề điện lạnh, kỹ thuật nhiệt lạnh, cơ điện hoặc điện công nghiệp.",
+        "Có thể học nghề thực tế qua trung tâm đào tạo, xưởng dịch vụ hoặc làm phụ kỹ thuật, nhưng nên học bài bản về an toàn điện và môi chất lạnh."
+      ],
+      "day": [
+        "Sáng nhận lịch việc, kiểm tra dụng cụ, vật tư và thông tin thiết bị.",
+        "Trong ngày di chuyển đến nhà khách hoặc cơ sở kinh doanh để lắp đặt, bảo trì, sửa chữa.",
+        "Cuối ngày cập nhật phiếu việc, vật tư đã dùng, tình trạng bảo hành và lịch hẹn tiếp theo."
+      ],
+      "next": "Muốn lên kỹ thuật viên cấp cao cần học sâu hơn về điện điều khiển, inverter, bo mạch, chẩn đoán lỗi và bảo trì hệ thống lạnh thương mại."
+    },
+    {
+      "key": "ky-thuat-vien-dieu-hoa",
+      "title": "Kỹ thuật viên điều hòa",
+      "short": "Chuyên lắp đặt, bảo trì, sửa chữa điều hòa dân dụng, thương mại và một số hệ thống điều hòa trung tâm.",
+      "subtitle": "Nhu cầu cao vào mùa nóng, phù hợp người thích dịch vụ hiện trường.",
+      "role": "Đảm bảo hệ thống điều hòa hoạt động đúng công suất, tiết kiệm điện, an toàn và ổn định cho nhà ở, văn phòng, cửa hàng, khách sạn hoặc tòa nhà nhỏ.",
+      "responsibilities": [
+        "Lắp đặt điều hòa đúng vị trí, đúng kỹ thuật và an toàn.",
+        "Bảo trì định kỳ để giảm hao điện, giảm chảy nước, giảm bám bụi và kéo dài tuổi thọ máy.",
+        "Chẩn đoán lỗi máy lạnh, điều hòa inverter, điều hòa âm trần, tủ đứng hoặc multi."
+      ],
+      "tasks": [
+        "Khảo sát vị trí lắp đặt, chiều dài ống đồng và tải lạnh cơ bản.",
+        "Lắp đặt dàn nóng, dàn lạnh, đường ống đồng, ống thoát nước và dây điện.",
+        "Vệ sinh dàn lạnh, dàn nóng, kiểm tra áp suất, dòng điện và độ lạnh.",
+        "Xử lý lỗi chảy nước, kém lạnh, mất nguồn, báo mã lỗi, rò gas, hỏng quạt hoặc máy nén.",
+        "Tư vấn bảo trì định kỳ và sử dụng điều hòa tiết kiệm điện."
+      ],
+      "skills": [
+        "Lắp đặt điều hòa",
+        "Đọc mã lỗi",
+        "Kiểm tra áp suất và dòng điện",
+        "Làm việc trên cao",
+        "Tư vấn khách hàng"
+      ],
+      "degree": [
+        "Trung cấp, cao đẳng nghề điện lạnh hoặc được đào tạo thực tế bởi hãng, đại lý, trung tâm bảo hành.",
+        "Cần chứng nhận hoặc huấn luyện an toàn nếu làm công trình, tòa nhà hoặc vị trí trên cao."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch lắp đặt, bảo trì hoặc sửa chữa theo khu vực.",
+        "Trong ngày thực hiện dịch vụ tại nhà khách, văn phòng, cửa hàng hoặc công trình.",
+        "Cuối ngày nghiệm thu, hướng dẫn sử dụng, thu hồi vật tư thừa và cập nhật bảo hành."
+      ],
+      "next": "Có thể phát triển lên kỹ thuật viên cấp cao, trưởng nhóm dịch vụ điều hòa hoặc chuyển sang hệ thống HVAC trong tòa nhà."
+    },
+    {
+      "key": "ky-thuat-vien-bao-tri-lanh",
+      "title": "Kỹ thuật viên bảo trì lạnh",
+      "short": "Bảo trì hệ thống lạnh thương mại, kho lạnh, tủ đông, máy làm đá, hệ thống lạnh nhà hàng, siêu thị hoặc nhà máy.",
+      "subtitle": "Phù hợp người muốn đi sâu vào hệ thống lạnh có giá trị cao và hợp đồng dài hạn.",
+      "role": "Đảm bảo hệ thống lạnh vận hành ổn định, hạn chế dừng máy, giảm thất thoát hàng hóa và tối ưu chi phí điện năng.",
+      "responsibilities": [
+        "Theo dõi tình trạng vận hành của hệ thống lạnh theo lịch bảo trì.",
+        "Phát hiện sớm dấu hiệu rò rỉ, thiếu gas, quá tải, đóng tuyết, lỗi cảm biến hoặc giảm hiệu suất.",
+        "Ghi nhận dữ liệu vận hành và đề xuất xử lý trước khi sự cố lớn xảy ra."
+      ],
+      "tasks": [
+        "Kiểm tra áp suất hút, áp suất đẩy, dòng điện, nhiệt độ và tình trạng dàn trao đổi nhiệt.",
+        "Vệ sinh dàn ngưng, dàn bay hơi, quạt, phin lọc và đường thoát nước.",
+        "Kiểm tra rò rỉ môi chất lạnh, tình trạng dầu máy nén và van tiết lưu.",
+        "Bảo trì kho lạnh, tủ đông, tủ mát, máy làm đá hoặc hệ thống lạnh công nghiệp nhỏ.",
+        "Lập biên bản bảo trì, cảnh báo rủi ro và đề xuất thay thế linh kiện."
+      ],
+      "skills": [
+        "Hệ thống lạnh thương mại",
+        "Bảo trì phòng ngừa",
+        "Đọc thông số vận hành",
+        "An toàn môi chất lạnh",
+        "Ghi chép kỹ thuật"
+      ],
+      "degree": [
+        "Trung cấp hoặc cao đẳng ngành điện lạnh, kỹ thuật nhiệt lạnh, điện công nghiệp, cơ điện.",
+        "Ưu tiên người có kinh nghiệm kho lạnh, siêu thị, nhà hàng, khách sạn hoặc nhà máy thực phẩm."
+      ],
+      "day": [
+        "Sáng kiểm tra lịch bảo trì và tình trạng vận hành hệ thống.",
+        "Trong ngày đo thông số, vệ sinh thiết bị, kiểm tra rò rỉ và xử lý lỗi phát sinh.",
+        "Cuối ngày cập nhật biên bản, đề xuất vật tư và cảnh báo rủi ro dừng máy."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm kỹ thuật, quản lý bảo trì lạnh hoặc chuyên sâu kỹ thuật nhiệt lạnh."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Nguyên lý nhiệt lạnh",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Điện dân dụng và điện điều khiển",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Chẩn đoán lỗi thiết bị lạnh",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "An toàn điện, gas lạnh và làm việc trên cao",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Giao tiếp khách hàng và bảo hành dịch vụ",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Dụng cụ và thiết bị",
+      "items": [
+        {
+          "text": "Đồng hồ đo điện",
+          "url": ""
+        },
+        {
+          "text": "Đồng hồ áp suất gas lạnh",
+          "url": ""
+        },
+        {
+          "text": "Máy hút chân không",
+          "url": ""
+        },
+        {
+          "text": "Máy hàn ống đồng",
+          "url": ""
+        },
+        {
+          "text": "Máy dò rò rỉ gas lạnh",
+          "url": ""
+        },
+        {
+          "text": "Cân điện tử nạp gas",
+          "url": ""
+        },
+        {
+          "text": "Nhiệt kế, ampe kìm, đồng hồ đo cách điện",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ sơ cấp/trung cấp nghề điện lạnh",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn điện",
+          "url": ""
+        },
+        {
+          "text": "Huấn luyện an toàn lao động",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo kỹ thuật từ hãng điều hòa hoặc trung tâm bảo hành",
+          "url": ""
+        },
+        {
+          "text": "Chứng nhận vận hành, bảo trì hệ thống lạnh công nghiệp nếu làm nhà máy/kho lạnh",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Đọc mã lỗi điều hòa inverter",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kỹ thuật điện lạnh",
+          "url": ""
+        },
+        {
+          "text": "Hiểu hệ thống HVAC tòa nhà",
+          "url": ""
+        },
+        {
+          "text": "Bảo trì phòng ngừa",
+          "url": ""
+        },
+        {
+          "text": "Quản lý lịch bảo trì bằng phần mềm",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tra mã lỗi và hướng dẫn sửa chữa",
+      "Cao",
+      "AI, ứng dụng hãng và tài liệu số có thể hỗ trợ tra mã lỗi, gợi ý nguyên nhân và quy trình kiểm tra, nhưng kỹ thuật viên vẫn phải đo kiểm thực tế."
+    ],
+    [
+      "Lập lịch bảo trì và nhắc việc",
+      "Cao",
+      "Phần mềm quản lý bảo trì có thể tự động nhắc lịch, lưu lịch sử thiết bị, phân ca kỹ thuật viên và theo dõi vật tư."
+    ],
+    [
+      "Chẩn đoán lỗi từ dữ liệu cảm biến",
+      "Trung bình",
+      "Hệ thống lạnh thông minh có thể cảnh báo bất thường về nhiệt độ, áp suất, dòng điện hoặc tiêu thụ điện, nhưng cần người kiểm tra, sửa chữa và chịu trách nhiệm an toàn."
+    ],
+    [
+      "Sửa chữa, thay linh kiện và xử lý hiện trường",
+      "Thấp",
+      "Các thao tác cơ khí, điện, đường ống, leo cao, hàn ống đồng, nạp gas và xử lý khách hàng vẫn phụ thuộc lớn vào tay nghề con người."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học chẩn đoán lỗi theo dữ liệu đo thay vì sửa theo kinh nghiệm cảm tính.",
+      "Biết dùng ứng dụng hãng, mã lỗi, tài liệu kỹ thuật số và phần mềm quản lý bảo trì.",
+      "Nắm chắc điều hòa inverter, cảm biến, bo mạch, điều khiển thông minh và hệ thống tiết kiệm năng lượng.",
+      "Hiểu môi chất lạnh mới, quy định giảm phát thải và cách thu hồi, tái chế, xử lý gas lạnh an toàn.",
+      "Phát triển kỹ năng dịch vụ khách hàng, báo giá minh bạch và quản lý bảo hành.",
+      "Nâng cấp từ sửa chữa dân dụng sang bảo trì hệ thống lạnh thương mại, kho lạnh, HVAC tòa nhà hoặc quản lý đội kỹ thuật."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu làm mát tiếp tục tăng",
+      "Khí hậu nóng hơn, đô thị hóa, nhà ở chung cư, văn phòng, cửa hàng tiện lợi, siêu thị, nhà hàng, khách sạn, kho lạnh và nhà máy làm tăng nhu cầu lắp đặt, bảo trì và sửa chữa điện lạnh."
+    ],
+    [
+      "Dịch vụ sau bán hàng ngày càng quan trọng",
+      "Người dùng và doanh nghiệp không chỉ cần lắp máy mà cần bảo trì định kỳ, tiết kiệm điện, xử lý nhanh mùa cao điểm và bảo hành uy tín."
+    ],
+    [
+      "Công nghệ inverter, IoT và quản lý năng lượng tạo khoảng cách thu nhập",
+      "Kỹ thuật viên biết đọc dữ liệu, xử lý bo mạch, cảm biến, điều khiển thông minh và tối ưu hiệu suất sẽ có lợi thế hơn người chỉ biết vệ sinh hoặc nạp gas."
+    ],
+    [
+      "Môi chất lạnh chịu kiểm soát chặt hơn",
+      "Việt Nam đang giảm dần tiêu thụ các môi chất lạnh được kiểm soát, vì vậy kỹ thuật viên cần cập nhật quy trình thu hồi, tái sử dụng, thay thế và xử lý gas lạnh an toàn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kỹ thuật nhiệt lạnh",
+      "url": "/nghe-nghiep/ky-thuat-nhiet-lanh",
+      "desc": "Phù hợp người muốn đi sâu hơn vào nguyên lý nhiệt, hệ thống lạnh thương mại, kho lạnh, nhà máy và thiết kế/vận hành hệ thống lạnh."
+    },
+    {
+      "title": "Kỹ sư cơ điện công trình",
+      "url": "/nghe-nghiep/ky-su-co-dien-cong-trinh",
+      "desc": "Hướng tốt cho người muốn mở rộng từ điện lạnh sang hệ thống MEP, HVAC, điện, nước, phòng cháy chữa cháy và vận hành tòa nhà."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhu cầu lớn từ dân cư đô thị, chung cư, văn phòng, trung tâm thương mại, khách sạn, nhà hàng, chuỗi bán lẻ, kho lạnh và nhà máy. Đây là thị trường mạnh cho cả điện lạnh dân dụng, thương mại và bảo trì theo hợp đồng."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều chung cư, tòa nhà văn phòng, khách sạn, cơ sở dịch vụ, bệnh viện, trường học và hệ thống bán lẻ cần kỹ thuật viên điều hòa, bảo trì lạnh và vận hành HVAC."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Sau sắp xếp địa giới, khu vực Đà Nẵng mới có tiềm năng từ du lịch, khách sạn, căn hộ, dịch vụ, hạ tầng đô thị và các công trình thương mại cần bảo trì điều hòa, kho lạnh và hệ thống lạnh."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Mạnh về khu công nghiệp, nhà máy, logistics, kho lạnh, chuỗi cung ứng và khu dân cư vệ tinh; phù hợp kỹ thuật viên bảo trì lạnh, điều hòa công nghiệp và hệ thống lạnh thương mại."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Tập trung công nghiệp điện tử, nhà máy, khu công nghiệp và ký túc xá công nhân; nhu cầu tốt với bảo trì điều hòa, hệ thống lạnh, phòng sạch, kho mát và vận hành kỹ thuật."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Có cảng biển, logistics, công nghiệp, kho lạnh, thủy sản, khách sạn và đô thị phát triển; nhu cầu ổn định cho điện lạnh thương mại, kho lạnh và bảo trì nhà máy."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Trung tâm vùng Tây Nam Bộ, có nhu cầu từ dân dụng, siêu thị, kho lạnh nông sản, thủy sản, nhà hàng, khách sạn và dịch vụ sau bán hàng."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh vào mùa nóng, đặc biệt với kỹ thuật viên điều hòa dân dụng và dịch vụ sửa chữa tại nhà.",
+        "Công việc có nhiều ca gấp vì khách hàng cần khôi phục làm mát nhanh, nhất là nhà hàng, siêu thị, kho lạnh và văn phòng.",
+        "Sai sót khi nạp gas, đấu điện, lắp đặt thoát nước hoặc xử lý đường ống có thể gây hỏng máy, rò rỉ, mất an toàn hoặc phát sinh bảo hành."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Làm dịch vụ dân dụng có thể phải đi làm cuối tuần, buổi tối hoặc ngày lễ trong mùa cao điểm.",
+        "Làm bảo trì theo hợp đồng tại tòa nhà, nhà máy hoặc chuỗi cửa hàng thường có lịch ổn định hơn nhưng vẫn có ca trực sự cố.",
+        "Khi lên trưởng nhóm hoặc quản lý kỹ thuật, thời gian cá nhân có thể chủ động hơn nhưng trách nhiệm xử lý sự cố lớn cũng cao hơn."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Công việc thường phải leo thang, làm ngoài trời, tiếp xúc nắng nóng, bụi, tiếng ồn và không gian hẹp.",
+        "Rủi ro gồm điện giật, ngã cao, bỏng khi hàn ống đồng, lạnh sâu trong kho lạnh và tiếp xúc môi chất lạnh không đúng cách.",
+        "Cần dùng bảo hộ đầy đủ, tuân thủ khóa nguồn điện, thông gió khi thao tác gas lạnh và giữ thể lực tốt."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Người chỉ làm vệ sinh điều hòa hoặc nạp gas đơn giản sẽ khó tăng thu nhập mạnh lâu dài.",
+        "Uy tín nghề điện lạnh phụ thuộc rất nhiều vào sự trung thực khi báo lỗi, báo giá và bảo hành.",
+        "Kỹ thuật viên biết điện điều khiển, inverter, kho lạnh, bảo trì doanh nghiệp và quản lý đội nhóm thường đi xa hơn.",
+        "Khách hàng doanh nghiệp trả tốt hơn nhưng yêu cầu quy trình, hồ sơ, an toàn và thời gian phản hồi nghiêm ngặt hơn."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Học sửa theo mẹo mà không hiểu nguyên lý lạnh và điện điều khiển.",
+    "Nạp gas khi chưa kiểm tra rò rỉ, chưa hút chân không hoặc chưa xác định đúng nguyên nhân kém lạnh.",
+    "Không tuân thủ an toàn điện, làm việc trên cao và quy trình khóa nguồn.",
+    "Báo giá mập mờ, thay linh kiện không rõ lý do hoặc không ghi nhận bảo hành.",
+    "Không cập nhật điều hòa inverter, mã lỗi hãng, bo mạch, cảm biến và hệ thống điều khiển thông minh.",
+    "Không ghi chép lịch sử sửa chữa, thông số vận hành và linh kiện đã thay.",
+    "Bỏ qua quy định và trách nhiệm môi trường khi thu hồi, xả hoặc xử lý môi chất lạnh."
+  ],
+  "faq": [
+    [
+      "Nghề điện lạnh có dễ xin việc không?",
+      "Có. Đây là nghề có nhu cầu ổn định vì gia đình, cửa hàng, văn phòng, nhà hàng, khách sạn, siêu thị, kho lạnh và nhà máy đều cần lắp đặt, bảo trì, sửa chữa thiết bị lạnh. Người có tay nghề thật, thái độ tốt và làm đúng quy trình thường không khó tìm việc."
+    ],
+    [
+      "Học điện lạnh mất bao lâu để đi làm được?",
+      "Nếu học tập trung và thực hành tốt, có thể bắt đầu làm phụ kỹ thuật hoặc kỹ thuật viên cơ bản sau khoảng 6–12 tháng. Để tự xử lý lỗi phức tạp, thường cần 2–3 năm kinh nghiệm thực tế."
+    ],
+    [
+      "Nghề điện lạnh thu nhập có cao không?",
+      "Thu nhập khởi điểm thường ở mức trung bình khá, nhưng có thể tăng tốt nếu làm được điều hòa inverter, hệ thống lạnh thương mại, kho lạnh, bảo trì doanh nghiệp hoặc tự xây đội dịch vụ uy tín. Mùa cao điểm có thể có thêm thu nhập theo ca việc."
+    ],
+    [
+      "AI có làm nghề điện lạnh mất việc không?",
+      "AI có thể hỗ trợ tra mã lỗi, lập lịch bảo trì, phân tích dữ liệu cảm biến và hướng dẫn kiểm tra. Tuy nhiên, lắp đặt, đo kiểm, sửa chữa, hàn ống đồng, nạp gas, xử lý điện và giao tiếp tại hiện trường vẫn cần kỹ thuật viên có tay nghề."
+    ],
+    [
+      "Người trái ngành có học điện lạnh được không?",
+      "Có thể. Người trái ngành nên học từ điện cơ bản, an toàn lao động, nguyên lý lạnh, dụng cụ đo, lắp đặt điều hòa, vệ sinh bảo trì và làm phụ kỹ thuật để tích lũy kinh nghiệm thực tế."
+    ],
+    [
+      "Nên theo điện lạnh dân dụng hay bảo trì lạnh công nghiệp?",
+      "Điện lạnh dân dụng dễ bắt đầu, nhiều việc và nhanh có thu nhập. Bảo trì lạnh công nghiệp, kho lạnh hoặc HVAC tòa nhà khó hơn nhưng có cơ hội thu nhập và lộ trình quản lý tốt hơn nếu học bài bản."
+    ],
+    [
+      "Nghề điện lạnh có phù hợp để tự kinh doanh không?",
+      "Có. Sau khi có tay nghề, uy tín, dụng cụ, nguồn linh kiện và tệp khách hàng, kỹ thuật viên có thể mở dịch vụ riêng. Tuy nhiên cần quản lý bảo hành, báo giá, lịch hẹn, nhân sự và chất lượng dịch vụ rất chặt."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Trường Cao đẳng Kỹ thuật Cao Thắng",
+      "strength": "Phù hợp người muốn học điện lạnh, điện công nghiệp, cơ điện và kỹ thuật thực hành tại TP.HCM.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Lý Tự Trọng TP.HCM",
+      "strength": "Có thế mạnh đào tạo nghề kỹ thuật, điện, điện lạnh, cơ khí và bảo trì thiết bị.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Cơ điện Hà Nội",
+      "strength": "Phù hợp người muốn học nghề điện, điện lạnh, cơ điện và kỹ thuật bảo trì tại khu vực phía Bắc.",
+      "url": ""
+    },
+    {
+      "name": "Trường Cao đẳng Nghề Công nghiệp Hà Nội",
+      "strength": "Đào tạo các nhóm nghề kỹ thuật ứng dụng, phù hợp người muốn đi theo điện lạnh và bảo trì công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Trường Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Phù hợp người muốn học sâu hơn về kỹ thuật nhiệt, điện, cơ điện và có nền tảng để phát triển lên kỹ sư hoặc quản lý kỹ thuật.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Điện lạnh là nghề tay nghề có nhu cầu bền vững, dễ bắt đầu hơn nhiều nghề kỹ thuật khác và có khả năng tạo thu nhập tốt nếu người học chịu khó thực hành. Tuy nhiên, để đi xa, kỹ thuật viên không nên dừng ở vệ sinh, lắp đặt hoặc nạp gas đơn giản mà cần nâng cấp lên chẩn đoán lỗi, điện điều khiển, inverter, bảo trì phòng ngừa, hệ thống lạnh thương mại, an toàn môi chất lạnh và quản lý đội kỹ thuật. Trong bối cảnh nhu cầu làm mát tăng, công trường và tòa nhà số hóa, môi chất lạnh bị kiểm soát chặt hơn, người có tay nghề chuẩn, thái độ tốt và biết công nghệ sẽ có lợi thế rõ rệt."
+}

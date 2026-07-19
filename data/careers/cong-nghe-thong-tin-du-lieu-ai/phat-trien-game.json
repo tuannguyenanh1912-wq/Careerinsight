@@ -1,0 +1,677 @@
+{
+  "context": {
+    "field": "Công nghệ thông tin – Dữ liệu – AI",
+    "fieldUrl": "/linh-vuc/cong-nghe-thong-tin-du-lieu-ai",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Phát triển game",
+  "lead": "Phát triển game là nghề phù hợp với người yêu thích trò chơi, có tư duy logic, khả năng sáng tạo, kiên trì tối ưu trải nghiệm và chịu được áp lực sản phẩm cao. Đây là nghề kết hợp giữa lập trình, thiết kế gameplay, kỹ thuật đồ họa, âm thanh, dữ liệu người chơi và vận hành sản phẩm. Để đi xa, người làm phát triển game không chỉ cần biết viết mã hoặc làm tính năng, mà còn phải hiểu cảm giác chơi, hiệu năng, hành vi người dùng, mô hình kinh doanh game, quy trình sản xuất và khả năng phối hợp với họa sĩ, thiết kế, âm thanh, kiểm thử và phát hành.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "7/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Yêu thích game",
+        "ci-good"
+      ],
+      [
+        "Tư duy logic",
+        "ci-good"
+      ],
+      [
+        "Sáng tạo trải nghiệm",
+        "ci-good"
+      ],
+      [
+        "Áp lực sản phẩm cao",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại sửa đi sửa lại",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Sáng tạo",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu game như một sản phẩm trải nghiệm, không chỉ là phần mềm chạy được.",
+      "Có khả năng tối ưu hiệu năng, cảm giác điều khiển, độ mượt và phản hồi của trò chơi.",
+      "Biết phối hợp với họa sĩ game, thiết kế gameplay, âm thanh, kiểm thử và quản lý sản phẩm.",
+      "Chịu được vòng lặp thử nghiệm, sửa lỗi, cân bằng game và thay đổi yêu cầu liên tục."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Phát triển game"
+    ],
+    [
+      "Tên quốc tế",
+      "Game Development"
+    ],
+    [
+      "Lĩnh vực",
+      "Công nghệ thông tin – dữ liệu – AI"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, sáng tạo, sản phẩm số, giải trí tương tác"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "22–38"
+    ],
+    [
+      "Môi trường",
+      "Studio game, công ty công nghệ, nhóm sản phẩm, làm việc từ xa, dự án quốc tế"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật công nghệ",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Lập trình viên game, họa sĩ game, thiết kế gameplay, thiết kế màn chơi, kỹ thuật game, kiểm thử game, quản lý sản phẩm game, phát hành game, cộng đồng người chơi"
+    ]
+  ],
+  "path": [
+    {
+      "key": "game-programmer",
+      "title": "Lập trình viên game",
+      "income": "12–25 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề phát triển game, thường phụ trách xây dựng tính năng, nhân vật, điều khiển, giao diện, vật lý, hiệu ứng hoặc logic gameplay theo yêu cầu.",
+      "insight": "Đây là giai đoạn xây nền. Người mới nên ưu tiên hiểu một công cụ làm game chính, tư duy lập trình, cấu trúc dữ liệu, xử lý va chạm, vòng lặp game, tối ưu hiệu năng và cách phối hợp với nhóm sản xuất.",
+      "tasks": [
+        "Viết mã cho tính năng gameplay",
+        "Xử lý điều khiển nhân vật, vật lý, va chạm và giao diện trong game",
+        "Sửa lỗi và tối ưu hiệu năng cơ bản",
+        "Phối hợp với họa sĩ, thiết kế gameplay và kiểm thử game"
+      ],
+      "skills": [
+        "Lập trình C# hoặc C++",
+        "Unity hoặc Unreal Engine",
+        "Tư duy gameplay",
+        "Sửa lỗi và tối ưu hiệu năng cơ bản"
+      ],
+      "next": [
+        "Nắm chắc một công cụ làm game chính",
+        "Hiểu vòng lặp game, xử lý khung hình, va chạm và điều khiển",
+        "Biết đọc tài liệu kỹ thuật và tự sửa lỗi",
+        "Có ít nhất một vài sản phẩm game nhỏ để chứng minh năng lực"
+      ],
+      "fdi": {
+        "salary": "20–40 triệu/tháng",
+        "english": "Đọc hiểu tài liệu kỹ thuật, mô tả tính năng, lỗi game và trao đổi công việc cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "Unity, Unreal Engine, Git, tối ưu hiệu năng, kiểm thử cơ bản và phối hợp theo quy trình sản xuất.",
+        "discipline": "Yêu cầu cao về cập nhật tiến độ, quản lý phiên bản, chất lượng mã và khả năng phối hợp với nhóm đa chuyên môn."
+      }
+    },
+    {
+      "key": "senior-game-programmer",
+      "title": "Lập trình viên game cấp cao",
+      "income": "30–65 triệu/tháng",
+      "desc": "Vị trí có khả năng xử lý hệ thống game phức tạp, tối ưu hiệu năng, thiết kế kiến trúc kỹ thuật và hỗ trợ các thành viên mới trong nhóm.",
+      "insight": "Đây là bước chuyển từ người làm tính năng sang người thiết kế giải pháp kỹ thuật cho game. Người làm tốt cần hiểu hiệu năng, công cụ, quy trình sản xuất, cảm giác chơi và rủi ro kỹ thuật.",
+      "tasks": [
+        "Thiết kế hệ thống gameplay phức tạp",
+        "Tối ưu hiệu năng trên nhiều thiết bị",
+        "Rà soát mã nguồn và hướng dẫn lập trình viên mới",
+        "Làm việc với thiết kế gameplay để chuyển ý tưởng thành tính năng khả thi"
+      ],
+      "skills": [
+        "Kiến trúc hệ thống game",
+        "Tối ưu hiệu năng",
+        "Rà soát mã nguồn",
+        "Thiết kế công cụ nội bộ"
+      ],
+      "next": [
+        "Hiểu sâu kiến trúc game và cách tổ chức mã nguồn dài hạn",
+        "Biết tối ưu bộ nhớ, tốc độ khung hình và tải tài nguyên",
+        "Có khả năng hướng dẫn người khác và kiểm soát chất lượng kỹ thuật",
+        "Rèn kỹ năng giao tiếp với thiết kế, họa sĩ, kiểm thử và sản phẩm"
+      ],
+      "fdi": {
+        "salary": "50–100 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu chuyên sâu, viết tài liệu kỹ thuật và trao đổi trực tiếp với nhóm quốc tế.",
+        "skills": "Tối ưu hiệu năng, kiến trúc game, công cụ nội bộ, hệ thống nhiều người chơi, kiểm thử tự động và quản lý mã nguồn.",
+        "discipline": "Yêu cầu cao về chất lượng kỹ thuật, khả năng xử lý lỗi khó, trách nhiệm với hiệu năng và tiến độ phát hành."
+      }
+    },
+    {
+      "key": "game-team-lead",
+      "title": "Trưởng nhóm game",
+      "income": "50–100 triệu/tháng",
+      "desc": "Người dẫn dắt nhóm phát triển game, chịu trách nhiệm phân chia công việc, định hướng kỹ thuật, chất lượng tính năng, tiến độ sản xuất và phối hợp đa bộ phận.",
+      "insight": "Đây là bước ngoặt từ cá nhân giỏi kỹ thuật sang người dẫn dắt sản xuất. Trưởng nhóm game cần cân bằng giữa chất lượng kỹ thuật, trải nghiệm chơi, tiến độ và năng lực của từng thành viên.",
+      "tasks": [
+        "Phân chia công việc cho lập trình viên và kỹ thuật game",
+        "Định hướng giải pháp kỹ thuật cho các tính năng chính",
+        "Theo dõi tiến độ phát triển game",
+        "Phối hợp với thiết kế gameplay, họa sĩ, kiểm thử và quản lý sản phẩm"
+      ],
+      "skills": [
+        "Lãnh đạo kỹ thuật",
+        "Quản lý tiến độ sản xuất",
+        "Kiểm soát chất lượng game",
+        "Giao tiếp đa bộ phận"
+      ],
+      "next": [
+        "Biết lập kế hoạch phát triển theo mốc sản phẩm",
+        "Có khả năng cân bằng giữa kỹ thuật, gameplay và nguồn lực",
+        "Hiểu dữ liệu người chơi và phản hồi cộng đồng",
+        "Rèn kỹ năng quản lý đội nhóm và ra quyết định sản phẩm"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày giải pháp, viết tài liệu và phối hợp với nhóm quốc tế.",
+        "skills": "Lãnh đạo nhóm game, quản lý mốc phát hành, tối ưu sản xuất, thiết kế hệ thống và phân tích dữ liệu game.",
+        "discipline": "Áp lực cao về tiến độ, chất lượng, phối hợp đội nhóm và trách nhiệm với trải nghiệm người chơi."
+      }
+    },
+    {
+      "key": "game-product-manager",
+      "title": "Quản lý sản phẩm game",
+      "income": "70–160 triệu/tháng",
+      "desc": "Vai trò quản lý sản phẩm, chịu trách nhiệm định hướng tính năng, trải nghiệm người chơi, chỉ số vận hành, doanh thu, lịch phát hành và phối hợp đội sản xuất.",
+      "insight": "Ở cấp này, năng lực kỹ thuật là nền tảng nhưng chưa đủ. Người quản lý sản phẩm game cần hiểu người chơi, dữ liệu, mô hình kiếm tiền, thị trường, vận hành live game và cách ra quyết định dựa trên chỉ số.",
+      "tasks": [
+        "Xây dựng kế hoạch tính năng và lộ trình sản phẩm",
+        "Theo dõi chỉ số người chơi, giữ chân người dùng và doanh thu",
+        "Phối hợp với lập trình, thiết kế gameplay, họa sĩ, kiểm thử và marketing",
+        "Ra quyết định về cân bằng game, sự kiện, cập nhật và phát hành"
+      ],
+      "skills": [
+        "Quản lý sản phẩm game",
+        "Phân tích dữ liệu người chơi",
+        "Tư duy vận hành game",
+        "Ưu tiên tính năng và ra quyết định"
+      ],
+      "next": [
+        "Hiểu sâu mô hình kinh doanh game và hành vi người chơi",
+        "Biết quản lý vòng đời sản phẩm game sau phát hành",
+        "Có năng lực điều phối nhiều nhóm sản xuất",
+        "Phát triển tư duy chiến lược sản phẩm và thị trường"
+      ],
+      "fdi": {
+        "salary": "120–250 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với nhóm phát hành, đối tác, dữ liệu, marketing và lãnh đạo quốc tế.",
+        "skills": "Quản lý sản phẩm, phân tích dữ liệu, vận hành live game, chiến lược tính năng, mô hình doanh thu và nghiên cứu thị trường.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm về chỉ số sản phẩm, doanh thu, trải nghiệm người chơi và lịch phát hành."
+      }
+    },
+    {
+      "key": "game-production-director",
+      "title": "Giám đốc sản xuất game",
+      "income": "150–500+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong ngành game, chịu trách nhiệm chiến lược sản xuất, ngân sách, nhân sự, danh mục sản phẩm, lịch phát hành, chất lượng và hiệu quả kinh doanh của game.",
+      "insight": "Ở cấp giám đốc sản xuất game, hiểu kỹ thuật chỉ là một phần. Điều quan trọng hơn là năng lực xây đội, chọn hướng sản phẩm, quản trị ngân sách, kiểm soát rủi ro, ra quyết định phát hành và kết nối sản xuất với kinh doanh.",
+      "tasks": [
+        "Xây dựng chiến lược sản xuất và phát hành game",
+        "Quản lý ngân sách, nhân sự và tiến độ sản phẩm",
+        "Ra quyết định về danh mục game, ưu tiên phát triển và thị trường mục tiêu",
+        "Làm việc với lãnh đạo, nhà đầu tư, đối tác phát hành và các nhóm sản xuất"
+      ],
+      "skills": [
+        "Chiến lược sản xuất game",
+        "Lãnh đạo cấp cao",
+        "Quản lý ngân sách sản phẩm",
+        "Tư duy thị trường và kinh doanh game"
+      ],
+      "next": [
+        "Giám đốc studio game",
+        "Nhà sáng lập studio game",
+        "Cố vấn sản xuất game",
+        "Giám đốc sản phẩm hoặc giám đốc công nghệ trong công ty giải trí số"
+      ],
+      "fdi": {
+        "salary": "250–800+ triệu/tháng tùy quy mô studio",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành, có thể trình bày chiến lược sản phẩm với tập đoàn, nhà đầu tư, đối tác phát hành và đội quốc tế.",
+        "skills": "Chiến lược sản phẩm, quản trị danh mục game, vận hành studio, quản lý ngân sách, dữ liệu người chơi, phát hành và thương mại hóa game.",
+        "discipline": "Áp lực rất cao, yêu cầu ra quyết định nhanh, chịu trách nhiệm với chất lượng, doanh thu, thương hiệu và năng lực sản xuất dài hạn."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "lap-trinh-vien-game",
+      "title": "Lập trình viên game",
+      "short": "Viết mã cho tính năng game, điều khiển nhân vật, giao diện, vật lý, hiệu ứng và hệ thống gameplay.",
+      "subtitle": "Vị trí nền tảng cho người muốn đi sâu vào kỹ thuật phát triển game.",
+      "role": "Xây dựng các tính năng giúp trò chơi hoạt động đúng, mượt, ổn định và tạo được trải nghiệm chơi mong muốn.",
+      "responsibilities": [
+        "Đảm bảo tính năng game hoạt động đúng theo thiết kế.",
+        "Sửa lỗi, tối ưu hiệu năng và hỗ trợ kiểm thử.",
+        "Phối hợp với thiết kế gameplay, họa sĩ, âm thanh và quản lý sản phẩm."
+      ],
+      "tasks": [
+        "Viết mã điều khiển nhân vật, vật thể, giao diện và tương tác.",
+        "Tích hợp tài nguyên hình ảnh, âm thanh và hiệu ứng vào game.",
+        "Sửa lỗi phát sinh trong quá trình kiểm thử.",
+        "Tối ưu hiệu năng trên thiết bị mục tiêu."
+      ],
+      "skills": [
+        "C# hoặc C++",
+        "Unity hoặc Unreal Engine",
+        "Tư duy lập trình",
+        "Tối ưu hiệu năng"
+      ],
+      "degree": [
+        "Đại học, cao đẳng ngành công nghệ thông tin, kỹ thuật phần mềm, khoa học máy tính hoặc ngành liên quan.",
+        "Có thể tự học nếu có sản phẩm game thực tế, hồ sơ dự án rõ ràng và nền tảng lập trình tốt."
+      ],
+      "day": [
+        "Sáng kiểm tra nhiệm vụ, lỗi game và yêu cầu tính năng mới.",
+        "Trong ngày viết mã, tích hợp tài nguyên, phối hợp với thiết kế gameplay và kiểm thử.",
+        "Cuối ngày chạy thử, sửa lỗi, cập nhật tiến độ và đưa mã lên hệ thống quản lý phiên bản."
+      ],
+      "next": "Muốn phát triển cần học sâu công cụ làm game, tối ưu hiệu năng, kiến trúc game, kiểm thử và phối hợp sản xuất."
+    },
+    {
+      "key": "nha-thiet-ke-gameplay",
+      "title": "Nhà thiết kế gameplay",
+      "short": "Thiết kế luật chơi, cơ chế, nhiệm vụ, độ khó, cảm giác điều khiển và trải nghiệm cốt lõi của trò chơi.",
+      "subtitle": "Phù hợp người yêu game, thích phân tích cảm giác chơi và biết biến ý tưởng thành hệ thống rõ ràng.",
+      "role": "Xây dựng cách trò chơi vận hành, người chơi tương tác ra sao, mục tiêu là gì và điều gì làm trò chơi hấp dẫn lâu dài.",
+      "responsibilities": [
+        "Đảm bảo gameplay dễ hiểu, hấp dẫn và phù hợp người chơi mục tiêu.",
+        "Viết tài liệu thiết kế gameplay rõ ràng cho nhóm sản xuất.",
+        "Phối hợp với lập trình, họa sĩ, âm thanh và kiểm thử để hoàn thiện trải nghiệm."
+      ],
+      "tasks": [
+        "Thiết kế cơ chế chơi, luật chơi và vòng lặp trải nghiệm.",
+        "Cân bằng độ khó, phần thưởng, nhiệm vụ và tiến trình người chơi.",
+        "Viết tài liệu thiết kế tính năng.",
+        "Chơi thử, thu thập phản hồi và điều chỉnh gameplay."
+      ],
+      "skills": [
+        "Tư duy thiết kế game",
+        "Viết tài liệu thiết kế",
+        "Phân tích hành vi người chơi",
+        "Cân bằng gameplay"
+      ],
+      "degree": [
+        "Có thể học từ công nghệ thông tin, thiết kế, truyền thông, mỹ thuật đa phương tiện hoặc các ngành sáng tạo.",
+        "Quan trọng nhất là có sản phẩm, bản thiết kế game, khả năng phân tích trò chơi và hiểu người chơi."
+      ],
+      "day": [
+        "Sáng rà soát phản hồi người chơi, lỗi gameplay và yêu cầu tính năng.",
+        "Trong ngày viết tài liệu, thử nghiệm cơ chế, làm việc với lập trình và họa sĩ.",
+        "Cuối ngày chơi thử bản dựng, ghi nhận vấn đề và đề xuất điều chỉnh."
+      ],
+      "next": "Có thể phát triển thành thiết kế gameplay cấp cao, trưởng nhóm game hoặc quản lý sản phẩm game."
+    },
+    {
+      "key": "ky-thuat-game",
+      "title": "Kỹ thuật game",
+      "short": "Xây dựng công cụ, quy trình kỹ thuật, hệ thống tối ưu và hỗ trợ đội sản xuất game làm việc hiệu quả hơn.",
+      "subtitle": "Vai trò cầu nối giữa lập trình, công cụ sản xuất, hiệu năng và quy trình nội bộ.",
+      "role": "Phát triển công cụ, hệ thống kỹ thuật và quy trình giúp nhóm làm game tạo nội dung nhanh hơn, ổn định hơn và ít lỗi hơn.",
+      "responsibilities": [
+        "Đảm bảo công cụ nội bộ hỗ trợ tốt cho lập trình, họa sĩ và thiết kế.",
+        "Tối ưu quy trình nhập tài nguyên, dựng màn chơi và kiểm tra lỗi.",
+        "Giải quyết các vấn đề kỹ thuật khó trong quá trình sản xuất."
+      ],
+      "tasks": [
+        "Xây dựng công cụ nội bộ cho nhóm sản xuất.",
+        "Tối ưu luồng nhập tài nguyên hình ảnh, âm thanh, hoạt ảnh và dữ liệu.",
+        "Hỗ trợ họa sĩ và thiết kế xử lý vấn đề kỹ thuật.",
+        "Kiểm tra hiệu năng, bộ nhớ và khả năng vận hành trên thiết bị mục tiêu."
+      ],
+      "skills": [
+        "Công cụ làm game",
+        "Lập trình công cụ nội bộ",
+        "Tối ưu quy trình sản xuất",
+        "Hiểu đồ họa và hiệu năng"
+      ],
+      "degree": [
+        "Đại học, cao đẳng công nghệ thông tin, kỹ thuật phần mềm, khoa học máy tính hoặc đồ họa máy tính.",
+        "Ưu tiên người có nền tảng lập trình tốt và hiểu quy trình sản xuất nội dung game."
+      ],
+      "day": [
+        "Sáng kiểm tra vấn đề kỹ thuật từ nhóm lập trình, họa sĩ hoặc thiết kế.",
+        "Trong ngày xây công cụ, tối ưu quy trình, sửa lỗi kỹ thuật và hỗ trợ nhóm sản xuất.",
+        "Cuối ngày kiểm tra hiệu quả công cụ, cập nhật tài liệu và ghi nhận yêu cầu cải tiến."
+      ],
+      "next": "Có thể phát triển lên lập trình viên game cấp cao, trưởng nhóm kỹ thuật game hoặc kiến trúc sư hệ thống game."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tư duy lập trình",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Unity / Unreal Engine",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế gameplay",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Tối ưu hiệu năng",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Làm việc nhóm sản xuất game",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ làm game",
+      "items": [
+        {
+          "text": "Unity",
+          "url": ""
+        },
+        {
+          "text": "Unreal Engine",
+          "url": ""
+        },
+        {
+          "text": "Godot",
+          "url": ""
+        },
+        {
+          "text": "Cocos Creator",
+          "url": ""
+        },
+        {
+          "text": "Blender",
+          "url": ""
+        },
+        {
+          "text": "Spine",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Ngôn ngữ và kỹ thuật",
+      "items": [
+        {
+          "text": "C#",
+          "url": ""
+        },
+        {
+          "text": "C++",
+          "url": ""
+        },
+        {
+          "text": "Lua",
+          "url": ""
+        },
+        {
+          "text": "Git",
+          "url": ""
+        },
+        {
+          "text": "Shader",
+          "url": ""
+        },
+        {
+          "text": "Kiểm thử hiệu năng",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh kỹ thuật game",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu người chơi",
+          "url": ""
+        },
+        {
+          "text": "Thiết kế kinh tế trong game",
+          "url": ""
+        },
+        {
+          "text": "Vận hành live game",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo mã mẫu và tính năng đơn giản",
+      "Cao",
+      "AI có thể hỗ trợ viết mã mẫu, tạo logic cơ bản, giải thích lỗi và gợi ý cách triển khai tính năng phổ biến."
+    ],
+    [
+      "Tạo ý tưởng gameplay và nội dung phụ",
+      "Trung bình – cao",
+      "AI có thể gợi ý ý tưởng nhiệm vụ, vật phẩm, hội thoại, cấp độ hoặc biến thể gameplay, nhưng vẫn cần con người kiểm tra tính vui và tính cân bằng."
+    ],
+    [
+      "Tạo hình ảnh, âm thanh và tài nguyên nháp",
+      "Cao",
+      "AI hỗ trợ mạnh trong giai đoạn phác thảo ý tưởng, tạo tài nguyên nháp hoặc tăng tốc thử nghiệm, nhưng sản phẩm thương mại vẫn cần kiểm soát phong cách, bản quyền và chất lượng."
+    ],
+    [
+      "Thiết kế trải nghiệm chơi hoàn chỉnh",
+      "Thấp – trung bình",
+      "AI có thể hỗ trợ đề xuất, nhưng cảm giác chơi, cân bằng, nhịp độ, cộng đồng và chiến lược sản phẩm vẫn cần con người quyết định."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ học công cụ làm game mà phải hiểu nền tảng lập trình, hiệu năng, thiết kế hệ thống và trải nghiệm người chơi.",
+      "Biết dùng AI để tăng tốc tạo mẫu, viết mã, kiểm thử và phác thảo nội dung, nhưng phải kiểm soát chất lượng và bản quyền.",
+      "Phát triển năng lực thiết kế gameplay, phân tích dữ liệu người chơi và vận hành sản phẩm sau phát hành.",
+      "Hiểu quy trình sản xuất game, phối hợp với họa sĩ, âm thanh, kiểm thử, sản phẩm và marketing.",
+      "Rèn tiếng Anh kỹ thuật để đọc tài liệu, tham gia cộng đồng quốc tế và làm việc với studio nước ngoài."
+    ]
+  },
+  "forecast": [
+    [
+      "AI làm tăng tốc giai đoạn tạo mẫu",
+      "Việc tạo mã mẫu, ý tưởng, hình ảnh nháp, hội thoại và tài liệu thiết kế sẽ nhanh hơn, khiến vòng thử nghiệm game ngắn hơn."
+    ],
+    [
+      "Cạnh tranh tăng với vị trí cấp thấp",
+      "Người mới chỉ biết làm tính năng đơn giản sẽ chịu cạnh tranh mạnh vì công cụ và AI giúp nhiều người tạo game dễ hơn."
+    ],
+    [
+      "Nhu cầu cao với người hiểu sản phẩm game toàn diện",
+      "Người biết kết hợp kỹ thuật, gameplay, dữ liệu người chơi, vận hành và mô hình doanh thu sẽ có lợi thế dài hạn."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Lập trình phần mềm",
+      "url": "/nghe-nghiep/lap-trinh-phan-mem",
+      "desc": "Phù hợp người muốn chuyển từ kỹ thuật game sang phát triển phần mềm, hệ thống web, ứng dụng hoặc sản phẩm số rộng hơn."
+    },
+    {
+      "title": "Game Art",
+      "url": "/nghe-nghiep/game-art",
+      "desc": "Phù hợp người có thiên hướng hình ảnh, mỹ thuật, nhân vật, môi trường, hoạt ảnh và phong cách thị giác trong game."
+    },
+    {
+      "title": "UI UX Design",
+      "url": "/nghe-nghiep/ui-ux-design",
+      "desc": "Phù hợp người muốn chuyển sang thiết kế giao diện, trải nghiệm người dùng, luồng tương tác và sản phẩm số."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Tập trung nhiều studio game, công ty công nghệ, sản phẩm di động, game giải trí, game giáo dục và dự án quốc tế."
+    ],
+    [
+      "Hà Nội",
+      "Cao",
+      "Có nhiều công ty game, công ty phần mềm, studio sản phẩm số, nhóm phát triển game di động và dự án thuê ngoài."
+    ],
+    [
+      "Đà Nẵng",
+      "Trung bình – cao",
+      "Có cơ hội trong công ty phần mềm, studio nhỏ, dự án game độc lập và làm việc từ xa."
+    ],
+    [
+      "Làm việc từ xa",
+      "Cao",
+      "Nhiều vị trí lập trình game, kỹ thuật game, thiết kế gameplay và hỗ trợ sản xuất có thể làm từ xa nếu có sản phẩm và tiếng Anh tốt."
+    ],
+    [
+      "Thị trường quốc tế",
+      "Cao",
+      "Người có hồ sơ sản phẩm mạnh, tiếng Anh tốt và kinh nghiệm Unity, Unreal Engine hoặc game di động có thể tìm cơ hội ở studio nước ngoài."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao vào giai đoạn gần phát hành, sửa lỗi lớn, tối ưu hiệu năng hoặc cập nhật sự kiện trong game.",
+        "Game là sản phẩm trải nghiệm nên tính năng chạy đúng chưa đủ, còn phải vui, mượt, dễ hiểu và giữ chân người chơi.",
+        "Yêu cầu có thể thay đổi nhiều sau khi chơi thử, nhận dữ liệu người dùng hoặc phản hồi cộng đồng."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Một số studio có môi trường sáng tạo và linh hoạt, nhưng giai đoạn phát hành có thể phải làm thêm giờ.",
+        "Dự án live game có thể cần theo dõi sự cố, sự kiện và phản hồi người chơi ngoài giờ hành chính.",
+        "Khi lên quản lý sản phẩm hoặc giám đốc sản xuất, áp lực giảm ở việc viết mã nhưng tăng ở trách nhiệm doanh thu, đội nhóm và quyết định sản phẩm."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi lâu, nhìn màn hình nhiều và kiểm thử lặp lại dễ gây mỏi mắt, đau lưng, đau cổ.",
+        "Áp lực phát hành, sửa lỗi và phản hồi tiêu cực từ người chơi có thể gây căng thẳng tinh thần.",
+        "Cần quản lý thời gian chơi thử, nghỉ mắt, vận động và tránh làm việc liên tục trong giai đoạn cao điểm."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Thích chơi game không đồng nghĩa với phù hợp làm game; làm game đòi hỏi kỷ luật, kỹ thuật và chịu sửa đi sửa lại rất nhiều.",
+        "Một game hay không chỉ nhờ ý tưởng mà phụ thuộc mạnh vào thực thi, cảm giác chơi, dữ liệu, tối ưu và phát hành.",
+        "Người hiểu cả kỹ thuật, gameplay và người chơi thường đi xa hơn người chỉ biết một mảng hẹp."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học công cụ làm game mà không nắm chắc nền tảng lập trình.",
+    "Tập trung vào ý tưởng lớn nhưng không làm được bản chơi thử nhỏ và hoàn chỉnh.",
+    "Không tối ưu hiệu năng, khiến game giật, nóng máy hoặc lỗi trên thiết bị thật.",
+    "Không biết làm việc với họa sĩ, thiết kế gameplay, kiểm thử và quản lý sản phẩm.",
+    "Không kiểm tra bản quyền tài nguyên, âm thanh, hình ảnh hoặc mã nguồn sử dụng trong game."
+  ],
+  "faq": [
+    [
+      "Nghề phát triển game có dễ xin việc không?",
+      "Có cơ hội, nhưng cạnh tranh cao. Nhà tuyển dụng thường đánh giá mạnh qua sản phẩm thực tế, khả năng dùng công cụ làm game, tư duy lập trình, tối ưu hiệu năng và hiểu gameplay."
+    ],
+    [
+      "Thích chơi game có đủ để theo nghề này không?",
+      "Không đủ. Thích chơi game là lợi thế ban đầu, nhưng làm game cần kỹ thuật, kỷ luật, khả năng thử nghiệm, sửa lỗi, phối hợp nhóm và hiểu người chơi."
+    ],
+    [
+      "Nên học Unity hay Unreal Engine?",
+      "Unity phù hợp nhiều với game di động, game 2D, 3D vừa và nhỏ, học nhanh hơn với người mới. Unreal Engine mạnh với game 3D chất lượng cao, đồ họa nặng và dự án lớn. Người mới nên chọn một công cụ chính để làm sản phẩm hoàn chỉnh trước."
+    ],
+    [
+      "AI có làm nghề phát triển game mất việc không?",
+      "AI sẽ hỗ trợ mạnh việc tạo mã mẫu, ý tưởng, tài nguyên nháp và tài liệu. Nhưng thiết kế trải nghiệm chơi, tối ưu hiệu năng, ra quyết định sản phẩm, vận hành cộng đồng và kiểm soát chất lượng vẫn cần con người."
+    ],
+    [
+      "Người mới nên làm gì để có hồ sơ xin việc tốt?",
+      "Nên làm vài game nhỏ nhưng hoàn chỉnh, có thể chơi được, có mã nguồn sạch, mô tả vai trò rõ ràng và nếu có thể thì đưa sản phẩm lên nền tảng công khai để chứng minh năng lực."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn học công nghệ phần mềm, làm dự án sớm, tiếng Anh và môi trường gần doanh nghiệp công nghệ.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Mạnh về nền tảng kỹ thuật, khoa học máy tính, kỹ thuật phần mềm và tư duy hệ thống.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Có nền tảng tốt về khoa học máy tính, kỹ thuật phần mềm, đồ họa máy tính và hệ thống.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Công nghệ Bưu chính Viễn thông",
+      "strength": "Phù hợp với công nghệ thông tin, phần mềm, mạng, hệ thống và sản phẩm số.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghệ Thông tin – Đại học Quốc gia TP.HCM",
+      "strength": "Có thế mạnh về công nghệ phần mềm, khoa học máy tính, trí tuệ nhân tạo và các hướng sản phẩm công nghệ.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Phát triển game là nghề hấp dẫn nhưng cạnh tranh cao, kết hợp giữa kỹ thuật, sáng tạo và tư duy sản phẩm. Người muốn đi xa cần vượt khỏi việc chỉ biết dùng công cụ hoặc viết tính năng đơn giản, mà phải hiểu gameplay, hiệu năng, dữ liệu người chơi, quy trình sản xuất, vận hành sau phát hành và mô hình kinh doanh game. Đây là hướng nghề phù hợp với người kiên trì, yêu sản phẩm tương tác và sẵn sàng học liên tục trong môi trường thay đổi nhanh."
+}

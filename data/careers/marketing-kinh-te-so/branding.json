@@ -1,0 +1,664 @@
+{
+  "context": {
+    "field": "Marketing – Kinh tế số",
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Branding (Xây dựng thương hiệu)",
+  "lead": "Branding, hay quản trị thương hiệu, phù hợp với người có tư duy chiến lược, hiểu khách hàng, yêu thích truyền thông, sản phẩm, hình ảnh và cách một thương hiệu tạo niềm tin trên thị trường. Đây là nghề nằm giữa marketing, kinh doanh, truyền thông, sản phẩm và trải nghiệm khách hàng. Để đi xa, người làm thương hiệu không chỉ biết làm chiến dịch đẹp mà cần hiểu định vị, ngành hàng, doanh thu, thị phần, hành vi người tiêu dùng, dữ liệu thị trường và hiệu quả kinh doanh.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "7/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "9/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "6/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích chiến lược thương hiệu",
+        "ci-good"
+      ],
+      [
+        "Hiểu khách hàng",
+        "ci-good"
+      ],
+      [
+        "Tư duy sáng tạo",
+        "ci-good"
+      ],
+      [
+        "Áp lực mục tiêu kinh doanh",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người chỉ thích làm theo brief",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng ngoại",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy chiến lược",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Phân tích dữ liệu",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu khách hàng, thị trường, đối thủ và lý do người tiêu dùng chọn một thương hiệu.",
+      "Biết kết nối sáng tạo với mục tiêu kinh doanh, doanh thu, thị phần và sức khỏe thương hiệu.",
+      "Có khả năng làm việc với nhiều bên như quảng cáo, truyền thông, bán hàng, sản phẩm, nghiên cứu thị trường và ban lãnh đạo.",
+      "Biết đánh giá hiệu quả thương hiệu bằng cả cảm nhận thị trường và số liệu thực tế."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Branding"
+    ],
+    [
+      "Tên tiếng Việt",
+      "Quản trị thương hiệu"
+    ],
+    [
+      "Tên quốc tế",
+      "Branding / Brand Management"
+    ],
+    [
+      "Lĩnh vực",
+      "Marketing – truyền thông – kinh tế số"
+    ],
+    [
+      "Nhóm tính chất",
+      "Chiến lược, sáng tạo, khách hàng, kinh doanh"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–40"
+    ],
+    [
+      "Môi trường",
+      "Doanh nghiệp, tập đoàn, công ty hàng tiêu dùng, công nghệ, bán lẻ, dịch vụ, agency"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật xu hướng thị trường",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Marketing, truyền thông, bán hàng, nghiên cứu thị trường, sản phẩm, thiết kế, quảng cáo, thương mại điện tử, đối tác truyền thông"
+    ]
+  ],
+  "path": [
+    {
+      "key": "brand-executive",
+      "title": "Chuyên viên thương hiệu",
+      "income": "12–22 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề thương hiệu, thường hỗ trợ triển khai chiến dịch, quản lý tài liệu thương hiệu, theo dõi hoạt động truyền thông và phối hợp với các bộ phận liên quan.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học cách thương hiệu được xây dựng từ định vị, khách hàng mục tiêu, thông điệp, hình ảnh, kênh truyền thông đến kết quả kinh doanh.",
+      "tasks": [
+        "Hỗ trợ triển khai chiến dịch thương hiệu",
+        "Theo dõi nội dung, hình ảnh và tài liệu nhận diện thương hiệu",
+        "Phối hợp với thiết kế, truyền thông, quảng cáo và bán hàng",
+        "Tổng hợp báo cáo chiến dịch, thị trường và đối thủ"
+      ],
+      "skills": [
+        "Viết brief",
+        "Hiểu thương hiệu cơ bản",
+        "Theo dõi chiến dịch",
+        "Giao tiếp và phối hợp"
+      ],
+      "next": [
+        "Hiểu định vị thương hiệu và khách hàng mục tiêu",
+        "Biết viết brief rõ ràng cho thiết kế, nội dung hoặc agency",
+        "Biết đọc số liệu chiến dịch cơ bản",
+        "Rèn kỹ năng quản lý tiến độ, ngân sách nhỏ và phối hợp nhiều bên"
+      ],
+      "fdi": {
+        "salary": "18–35 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu thương hiệu, email, báo cáo và brief bằng tiếng Anh; giao tiếp tiếng Anh là lợi thế lớn.",
+        "skills": "Quản lý chiến dịch, nghiên cứu thị trường cơ bản, phân tích đối thủ, trình bày báo cáo, làm việc đúng quy trình.",
+        "discipline": "Yêu cầu cao về tính nhất quán thương hiệu, đúng hạn, quy trình phê duyệt và khả năng làm việc đa phòng ban."
+      }
+    },
+    {
+      "key": "brand-manager",
+      "title": "Brand Manager",
+      "income": "30–60 triệu/tháng",
+      "desc": "Vị trí quản lý thương hiệu, chịu trách nhiệm xây dựng kế hoạch thương hiệu, triển khai chiến dịch, quản lý ngân sách và theo dõi hiệu quả theo mục tiêu kinh doanh.",
+      "insight": "Brand Manager không chỉ làm hình ảnh đẹp mà phải hiểu ngành hàng, khách hàng, doanh số, thị phần, kênh bán và sức khỏe thương hiệu.",
+      "tasks": [
+        "Xây dựng kế hoạch thương hiệu theo quý hoặc năm",
+        "Quản lý chiến dịch truyền thông và ra mắt sản phẩm",
+        "Theo dõi ngân sách, hiệu quả chiến dịch và chỉ số thương hiệu",
+        "Làm việc với bán hàng, sản phẩm, truyền thông, nghiên cứu thị trường và agency"
+      ],
+      "skills": [
+        "Chiến lược thương hiệu",
+        "Quản lý chiến dịch",
+        "Phân tích người tiêu dùng",
+        "Quản lý ngân sách marketing"
+      ],
+      "next": [
+        "Có khả năng xây dựng kế hoạch thương hiệu gắn với doanh thu và thị phần",
+        "Biết phân tích dữ liệu bán hàng, khách hàng và truyền thông",
+        "Quản lý agency và đối tác hiệu quả",
+        "Rèn kỹ năng lãnh đạo nhóm và ra quyết định theo dữ liệu"
+      ],
+      "fdi": {
+        "salary": "50–90 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, viết kế hoạch, trình bày chiến lược và báo cáo cho quản lý khu vực hoặc tập đoàn.",
+        "skills": "Lập kế hoạch thương hiệu, quản lý ngân sách, nghiên cứu thị trường, phân tích dữ liệu, quản lý agency.",
+        "discipline": "Áp lực cao về mục tiêu kinh doanh, chỉ số thương hiệu, ngân sách và tiêu chuẩn báo cáo."
+      }
+    },
+    {
+      "key": "category-manager",
+      "title": "Trưởng ngành hàng",
+      "income": "50–100 triệu/tháng",
+      "desc": "Quản lý một nhóm sản phẩm hoặc ngành hàng, chịu trách nhiệm về chiến lược tăng trưởng, danh mục sản phẩm, định vị, giá, kênh bán, truyền thông và hiệu quả kinh doanh.",
+      "insight": "Ở cấp trưởng ngành hàng, tư duy thương hiệu phải gắn chặt với thương mại. Người làm tốt cần hiểu cả khách hàng, sản phẩm, cạnh tranh, kênh phân phối và lợi nhuận.",
+      "tasks": [
+        "Xây dựng chiến lược tăng trưởng ngành hàng",
+        "Quản lý danh mục sản phẩm, định vị, giá và truyền thông",
+        "Phối hợp với bán hàng, thương mại điện tử, sản phẩm và tài chính",
+        "Theo dõi doanh thu, thị phần, lợi nhuận và sức khỏe thương hiệu"
+      ],
+      "skills": [
+        "Quản trị ngành hàng",
+        "Chiến lược tăng trưởng",
+        "Phân tích thị trường",
+        "Quản lý danh mục sản phẩm"
+      ],
+      "next": [
+        "Hiểu sâu hành vi người tiêu dùng và động lực tăng trưởng ngành hàng",
+        "Có khả năng quản lý nhiều thương hiệu hoặc nhiều dòng sản phẩm",
+        "Biết cân bằng tăng trưởng, lợi nhuận, hình ảnh thương hiệu và hiệu quả kênh bán",
+        "Phát triển năng lực lãnh đạo liên phòng ban"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với đội ngũ khu vực, báo cáo ngành hàng và trình bày kế hoạch tăng trưởng.",
+        "skills": "Quản trị ngành hàng, phân tích dữ liệu bán hàng, chiến lược giá, quản lý danh mục, lập kế hoạch thương mại.",
+        "discipline": "Chịu áp lực cao về doanh số, thị phần, lợi nhuận và hiệu quả đầu tư marketing."
+      }
+    },
+    {
+      "key": "brand-director",
+      "title": "Giám đốc thương hiệu",
+      "income": "80–180 triệu/tháng",
+      "desc": "Cấp lãnh đạo thương hiệu, chịu trách nhiệm định hướng chiến lược thương hiệu, kiến trúc thương hiệu, danh mục thương hiệu, truyền thông lớn và tăng trưởng dài hạn.",
+      "insight": "Giám đốc thương hiệu cần nhìn thương hiệu như một tài sản kinh doanh. Vai trò này đòi hỏi năng lực chiến lược, lãnh đạo, quản trị ngân sách lớn và ảnh hưởng đến toàn tổ chức.",
+      "tasks": [
+        "Xây dựng chiến lược thương hiệu dài hạn",
+        "Quản lý danh mục thương hiệu và kiến trúc thương hiệu",
+        "Dẫn dắt các chiến dịch lớn và định hướng truyền thông",
+        "Làm việc với ban lãnh đạo, bán hàng, sản phẩm, tài chính và đối tác chiến lược"
+      ],
+      "skills": [
+        "Chiến lược thương hiệu cấp cao",
+        "Lãnh đạo đội ngũ",
+        "Quản trị danh mục thương hiệu",
+        "Ra quyết định dựa trên dữ liệu và thị trường"
+      ],
+      "next": [
+        "Mở rộng sang quản trị marketing toàn diện",
+        "Nắm vững tăng trưởng doanh thu, thương mại, dữ liệu khách hàng và hiệu quả đầu tư",
+        "Xây dựng năng lực lãnh đạo cấp công ty",
+        "Phát triển tư duy điều hành và quản trị thay đổi"
+      ],
+      "fdi": {
+        "salary": "150–300+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức lãnh đạo, có thể trình bày chiến lược với tập đoàn, khu vực và đối tác quốc tế.",
+        "skills": "Chiến lược thương hiệu, quản trị danh mục, nghiên cứu thị trường, lãnh đạo, quản trị ngân sách lớn.",
+        "discipline": "Áp lực rất cao về tăng trưởng, hình ảnh thương hiệu, quản trị rủi ro truyền thông và hiệu quả kinh doanh."
+      }
+    },
+    {
+      "key": "marketing-director",
+      "title": "Giám đốc Marketing",
+      "income": "120–350+ triệu/tháng",
+      "desc": "Cấp cao nhất trong lộ trình branding – marketing, chịu trách nhiệm toàn bộ chiến lược marketing, tăng trưởng khách hàng, thương hiệu, truyền thông, kênh số, ngân sách và hiệu quả kinh doanh.",
+      "insight": "Ở cấp Giám đốc Marketing, thương hiệu chỉ là một phần của bài toán tăng trưởng. Điều quan trọng hơn là năng lực dẫn dắt chiến lược, dữ liệu, doanh thu, khách hàng, sản phẩm và tổ chức marketing.",
+      "tasks": [
+        "Xây dựng chiến lược marketing tổng thể",
+        "Quản lý thương hiệu, truyền thông, digital, khách hàng và ngân sách",
+        "Làm việc với ban điều hành, bán hàng, sản phẩm, tài chính và đối tác",
+        "Ra quyết định về tăng trưởng, định vị, thị trường và hiệu quả đầu tư marketing"
+      ],
+      "skills": [
+        "Chiến lược marketing",
+        "Lãnh đạo cấp cao",
+        "Tăng trưởng kinh doanh",
+        "Quản trị dữ liệu khách hàng"
+      ],
+      "next": [
+        "Mở rộng sang vai trò điều hành tăng trưởng",
+        "Tham gia ban điều hành doanh nghiệp",
+        "Phát triển năng lực quản trị doanh nghiệp, sản phẩm và khách hàng",
+        "Tư vấn chiến lược thương hiệu hoặc marketing cấp cao"
+      ],
+      "fdi": {
+        "salary": "200–500+ triệu/tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở cấp điều hành, làm việc với tập đoàn, khu vực, đối tác chiến lược và ban lãnh đạo quốc tế.",
+        "skills": "Chiến lược marketing, quản trị tăng trưởng, dữ liệu khách hàng, quản trị thương hiệu, lãnh đạo tổ chức.",
+        "discipline": "Áp lực rất cao về tăng trưởng, ngân sách, hiệu quả đầu tư, quản trị rủi ro và trách nhiệm trước ban điều hành."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-thuong-hieu",
+      "title": "Chuyên viên thương hiệu",
+      "short": "Hỗ trợ triển khai hoạt động thương hiệu, chiến dịch truyền thông và quản lý tài liệu nhận diện.",
+      "subtitle": "Phù hợp người mới bắt đầu trong mảng thương hiệu.",
+      "role": "Hỗ trợ xây dựng, triển khai và theo dõi các hoạt động giúp thương hiệu xuất hiện nhất quán trên thị trường.",
+      "responsibilities": [
+        "Đảm bảo tài liệu, hình ảnh và thông điệp thương hiệu được sử dụng đúng chuẩn.",
+        "Hỗ trợ các chiến dịch truyền thông, ra mắt sản phẩm hoặc hoạt động kích hoạt thương hiệu.",
+        "Theo dõi đối thủ, xu hướng thị trường và phản hồi của khách hàng."
+      ],
+      "tasks": [
+        "Chuẩn bị brief cho thiết kế, nội dung hoặc đối tác.",
+        "Theo dõi tiến độ các hạng mục trong chiến dịch.",
+        "Kiểm tra nội dung, hình ảnh và tài liệu nhận diện thương hiệu.",
+        "Tổng hợp báo cáo chiến dịch, thị trường và đối thủ."
+      ],
+      "skills": [
+        "Viết brief",
+        "Giao tiếp",
+        "Theo dõi chiến dịch",
+        "Hiểu nhận diện thương hiệu"
+      ],
+      "degree": [
+        "Đại học marketing, truyền thông, quản trị kinh doanh, thương mại, kinh tế hoặc ngành liên quan.",
+        "Có thể trái ngành nếu có kinh nghiệm nội dung, truyền thông, thiết kế, nghiên cứu thị trường hoặc bán hàng."
+      ],
+      "day": [
+        "Sáng kiểm tra tiến độ chiến dịch, email, lịch duyệt và tài liệu cần xử lý.",
+        "Trong ngày phối hợp với thiết kế, nội dung, digital, bán hàng hoặc agency.",
+        "Cuối ngày cập nhật tình trạng công việc, phản hồi thị trường và báo cáo cho quản lý."
+      ],
+      "next": "Muốn lên Brand Manager cần hiểu chiến lược thương hiệu, khách hàng mục tiêu, số liệu bán hàng, ngân sách và hiệu quả chiến dịch."
+    },
+    {
+      "key": "brand-executive",
+      "title": "Brand Executive",
+      "short": "Triển khai kế hoạch thương hiệu, phối hợp chiến dịch và theo dõi hiệu quả truyền thông.",
+      "subtitle": "Tên chức danh phổ biến trong doanh nghiệp và tập đoàn.",
+      "role": "Phụ trách thực thi các hoạt động thương hiệu theo kế hoạch, đảm bảo đúng thông điệp, đúng tiến độ và đúng ngân sách.",
+      "responsibilities": [
+        "Đảm bảo chiến dịch thương hiệu được triển khai đúng kế hoạch.",
+        "Phối hợp với agency, truyền thông, bán hàng và các bộ phận nội bộ.",
+        "Theo dõi chỉ số chiến dịch, nhận diện thương hiệu và phản hồi khách hàng."
+      ],
+      "tasks": [
+        "Triển khai chiến dịch thương hiệu hoặc ra mắt sản phẩm.",
+        "Làm việc với agency, nhà cung cấp và đội nội bộ.",
+        "Theo dõi ngân sách, timeline và hạng mục thực hiện.",
+        "Tổng hợp báo cáo hiệu quả truyền thông và đề xuất cải thiện."
+      ],
+      "skills": [
+        "Quản lý chiến dịch",
+        "Làm việc với agency",
+        "Báo cáo marketing",
+        "Tư duy khách hàng"
+      ],
+      "degree": [
+        "Đại học marketing, truyền thông, kinh tế, quản trị kinh doanh hoặc ngành liên quan.",
+        "Ưu tiên người từng thực tập hoặc làm trong marketing, truyền thông, digital hoặc nghiên cứu thị trường."
+      ],
+      "day": [
+        "Sáng rà soát kế hoạch chiến dịch, ngân sách và các đầu việc cần duyệt.",
+        "Trong ngày họp với agency, kiểm tra nội dung, hình ảnh, kênh triển khai và phản hồi nội bộ.",
+        "Cuối ngày cập nhật tiến độ, số liệu và vấn đề phát sinh."
+      ],
+      "next": "Có thể phát triển lên Brand Manager nếu biết lập kế hoạch, phân tích dữ liệu và quản lý ngân sách tốt hơn."
+    },
+    {
+      "key": "brand-specialist",
+      "title": "Brand Specialist",
+      "short": "Chuyên sâu về một mảng thương hiệu như định vị, nhận diện, nội dung, trải nghiệm hoặc nghiên cứu khách hàng.",
+      "subtitle": "Phù hợp người muốn phát triển chuyên môn sâu trước khi lên quản lý.",
+      "role": "Phân tích, đề xuất và tối ưu các yếu tố giúp thương hiệu rõ ràng, nhất quán và khác biệt hơn trong tâm trí khách hàng.",
+      "responsibilities": [
+        "Đảm bảo thương hiệu được thể hiện nhất quán trên nhiều điểm chạm.",
+        "Phân tích khách hàng, đối thủ và xu hướng để hỗ trợ định vị thương hiệu.",
+        "Đề xuất cải thiện thông điệp, hình ảnh, trải nghiệm hoặc nội dung thương hiệu."
+      ],
+      "tasks": [
+        "Rà soát nhận diện và thông điệp thương hiệu.",
+        "Phân tích đối thủ, khách hàng và xu hướng ngành.",
+        "Hỗ trợ xây dựng sổ tay thương hiệu, thông điệp và hướng dẫn triển khai.",
+        "Đánh giá hiệu quả các hoạt động thương hiệu."
+      ],
+      "skills": [
+        "Định vị thương hiệu",
+        "Nghiên cứu khách hàng",
+        "Tư duy nội dung",
+        "Phân tích đối thủ"
+      ],
+      "degree": [
+        "Đại học marketing, truyền thông, thiết kế, quản trị kinh doanh, xã hội học, tâm lý học tiêu dùng hoặc ngành liên quan.",
+        "Ưu tiên người có năng lực phân tích, viết tốt và hiểu trải nghiệm khách hàng."
+      ],
+      "day": [
+        "Sáng đọc báo cáo, phản hồi khách hàng, xu hướng và hoạt động của đối thủ.",
+        "Trong ngày làm việc với thiết kế, nội dung, sản phẩm hoặc digital để kiểm tra tính nhất quán thương hiệu.",
+        "Cuối ngày tổng hợp đề xuất, nhận xét hoặc tài liệu hướng dẫn thương hiệu."
+      ],
+      "next": "Có thể phát triển lên Brand Manager, chiến lược thương hiệu, quản lý trải nghiệm khách hàng hoặc tư vấn thương hiệu."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Chiến lược thương hiệu",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Hiểu khách hàng",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Viết brief",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích thị trường",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý chiến dịch",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Công cụ",
+      "items": [
+        {
+          "text": "Google Trends",
+          "url": ""
+        },
+        {
+          "text": "Google Analytics",
+          "url": ""
+        },
+        {
+          "text": "Meta Business Suite",
+          "url": ""
+        },
+        {
+          "text": "TikTok Creative Center",
+          "url": ""
+        },
+        {
+          "text": "Canva",
+          "url": ""
+        },
+        {
+          "text": "PowerPoint",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Nền tảng và dữ liệu",
+      "items": [
+        {
+          "text": "Nghiên cứu thị trường",
+          "url": ""
+        },
+        {
+          "text": "Khảo sát khách hàng",
+          "url": ""
+        },
+        {
+          "text": "Báo cáo bán hàng",
+          "url": ""
+        },
+        {
+          "text": "Lắng nghe mạng xã hội",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh marketing",
+          "url": ""
+        },
+        {
+          "text": "Tư duy dữ liệu",
+          "url": ""
+        },
+        {
+          "text": "Hiểu sản phẩm và ngành hàng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết nháp nội dung thương hiệu",
+      "Cao",
+      "AI có thể hỗ trợ tạo ý tưởng, viết nháp thông điệp, khẩu hiệu, nội dung mạng xã hội và bản trình bày nhanh hơn."
+    ],
+    [
+      "Phân tích phản hồi khách hàng",
+      "Trung bình – cao",
+      "AI có thể gom nhóm ý kiến, phát hiện chủ đề lặp lại và hỗ trợ phân tích cảm xúc từ dữ liệu khách hàng."
+    ],
+    [
+      "Theo dõi xu hướng và đối thủ",
+      "Trung bình",
+      "AI hỗ trợ tổng hợp thông tin thị trường, nhưng người làm thương hiệu vẫn cần đánh giá bối cảnh, văn hóa và chiến lược."
+    ],
+    [
+      "Xây dựng định vị thương hiệu",
+      "Thấp – trung bình",
+      "AI có thể gợi ý hướng đi, nhưng quyết định định vị cần hiểu sâu khách hàng, sản phẩm, cạnh tranh và mục tiêu kinh doanh."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Biết dùng AI để nghiên cứu nhanh, tạo ý tưởng, viết nháp và kiểm tra nhiều phương án thông điệp.",
+      "Không phụ thuộc vào AI ở phần chiến lược; cần tự hiểu khách hàng, ngành hàng, sản phẩm và cạnh tranh.",
+      "Rèn năng lực phân tích dữ liệu thương hiệu, dữ liệu bán hàng và phản hồi khách hàng.",
+      "Phát triển kỹ năng viết brief, đánh giá sáng tạo và quản lý agency.",
+      "Nâng cấp tư duy kinh doanh để chứng minh thương hiệu đóng góp vào tăng trưởng, không chỉ tạo hình ảnh đẹp."
+    ]
+  },
+  "forecast": [
+    [
+      "Thương hiệu phải gắn với tăng trưởng",
+      "Doanh nghiệp ngày càng yêu cầu branding chứng minh tác động đến doanh thu, khách hàng, thị phần và lòng trung thành."
+    ],
+    [
+      "AI làm tăng tốc phần sản xuất nội dung",
+      "Nhiều việc như viết nháp, tạo ý tưởng, tổng hợp phản hồi và phân tích xu hướng sẽ nhanh hơn, làm giảm lợi thế của người chỉ biết thực thi."
+    ],
+    [
+      "Người hiểu khách hàng và dữ liệu sẽ có lợi thế",
+      "Branding trong kinh tế số cần kết hợp sáng tạo, dữ liệu, trải nghiệm khách hàng, thương mại điện tử và truyền thông đa kênh."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "PR – Quan hệ công chúng",
+      "url": "/nghe-nghiep/pr-quan-he-cong-chung",
+      "desc": "Phù hợp người mạnh về câu chuyện thương hiệu, truyền thông, báo chí, xử lý hình ảnh và quan hệ công chúng."
+    },
+    {
+      "title": "Digital Marketing (Tiếp thị số)",
+      "url": "/nghe-nghiep/digital-marketing",
+      "desc": "Phù hợp người muốn chuyển sang kênh số, quảng cáo, nội dung, dữ liệu và tối ưu hiệu quả chiến dịch."
+    },
+    {
+      "title": "Product Manager (Quản lý sản phẩm)",
+      "url": "/nghe-nghiep/product-manager",
+      "desc": "Phù hợp người muốn đi sâu vào sản phẩm, khách hàng, trải nghiệm, định vị giá trị và tăng trưởng người dùng."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Trung tâm lớn về tiêu dùng, bán lẻ, thương mại điện tử, công nghệ, tài chính, bất động sản, dịch vụ và agency; sau sáp nhập với Bình Dương và Bà Rịa – Vũng Tàu, thị trường thương hiệu có thêm dư địa ở công nghiệp, logistics, du lịch và đô thị."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều tập đoàn, ngân hàng, công nghệ, giáo dục, bán lẻ, agency, cơ quan truyền thông và thương hiệu lớn."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Có tiềm năng ở du lịch, dịch vụ, bất động sản, giáo dục, công nghệ và thương hiệu địa phương mở rộng sau sắp xếp đơn vị hành chính."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Có cơ hội trong hàng tiêu dùng, nông sản, bán lẻ, du lịch, giáo dục và thương hiệu vùng Đồng bằng sông Cửu Long."
+    ],
+    [
+      "Hải Phòng mới",
+      "Trung bình – cao",
+      "Nhu cầu tăng ở logistics, cảng biển, công nghiệp, bất động sản, dịch vụ, bán lẻ và thương hiệu B2B."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng rõ vào mùa ra mắt sản phẩm, chiến dịch lớn, tái định vị thương hiệu hoặc khi doanh số không đạt mục tiêu.",
+        "Người làm thương hiệu thường phải cân bằng giữa sáng tạo, ngân sách, quan điểm lãnh đạo, dữ liệu thị trường và phản hồi của khách hàng.",
+        "Sai định vị, sai thông điệp hoặc xử lý truyền thông kém có thể ảnh hưởng lớn đến hình ảnh doanh nghiệp."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Ở cấp chuyên viên, thời gian tương đối ổn định nhưng có thể làm thêm khi chạy chiến dịch hoặc sự kiện.",
+        "Khi lên Brand Manager trở lên, áp lực tăng vì phải chịu trách nhiệm ngân sách, hiệu quả chiến dịch và mục tiêu kinh doanh.",
+        "Môi trường agency thường biến động và deadline dày hơn doanh nghiệp nội bộ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Áp lực sáng tạo, phản hồi nhiều vòng và deadline có thể gây căng thẳng tinh thần.",
+        "Ngồi máy tính, họp nhiều và theo dõi chiến dịch liên tục dễ gây mỏi mắt, đau cổ, mất tập trung.",
+        "Cần biết quản lý thời gian, giới hạn công việc và phân bổ năng lượng trong mùa cao điểm."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Branding không chỉ là làm logo, màu sắc, slogan hay bài đăng đẹp.",
+        "Người làm thương hiệu giỏi phải hiểu kinh doanh, khách hàng, sản phẩm, kênh bán và tài chính marketing.",
+        "Ý tưởng sáng tạo chỉ có giá trị khi giải quyết đúng vấn đề thương hiệu và tạo tác động thực tế."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Nghĩ branding chỉ là thiết kế nhận diện hoặc làm hình ảnh đẹp.",
+    "Không hiểu khách hàng mục tiêu và lý do họ chọn thương hiệu.",
+    "Không biết đọc dữ liệu bán hàng, thị trường và hiệu quả chiến dịch.",
+    "Viết brief mơ hồ khiến thiết kế, nội dung hoặc agency triển khai sai hướng.",
+    "Chạy theo xu hướng truyền thông nhưng không giữ được định vị thương hiệu nhất quán."
+  ],
+  "faq": [
+    [
+      "Branding là gì?",
+      "Branding là quá trình xây dựng và quản trị cách một thương hiệu được nhận biết, ghi nhớ, tin tưởng và lựa chọn trên thị trường. Công việc này bao gồm định vị, thông điệp, nhận diện, trải nghiệm, truyền thông và quản trị hình ảnh thương hiệu."
+    ],
+    [
+      "Branding có phải chỉ là thiết kế logo không?",
+      "Không. Logo chỉ là một phần nhỏ của nhận diện thương hiệu. Branding còn bao gồm chiến lược, khách hàng mục tiêu, lời hứa thương hiệu, thông điệp, trải nghiệm, truyền thông và cách thương hiệu tạo giá trị kinh doanh."
+    ],
+    [
+      "Người mới muốn làm Branding nên học gì?",
+      "Nên học marketing căn bản, hành vi người tiêu dùng, định vị thương hiệu, viết brief, nghiên cứu thị trường, phân tích đối thủ, quản lý chiến dịch và kỹ năng trình bày."
+    ],
+    [
+      "Mất bao lâu để lên Brand Manager?",
+      "Thông thường cần khoảng 3–6 năm nếu có kinh nghiệm triển khai chiến dịch, hiểu khách hàng, biết quản lý ngân sách, phân tích số liệu và làm việc tốt với nhiều bộ phận."
+    ],
+    [
+      "AI có làm nghề Branding mất việc không?",
+      "AI sẽ thay thế hoặc hỗ trợ mạnh các phần việc lặp lại như viết nháp nội dung, tạo ý tưởng ban đầu, tổng hợp dữ liệu và phân tích xu hướng. Tuy nhiên, chiến lược thương hiệu, định vị, ra quyết định, quản lý con người và hiểu bối cảnh kinh doanh vẫn cần con người."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kinh tế TP.HCM",
+      "strength": "Mạnh về marketing, kinh doanh, quản trị thương hiệu và môi trường doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kinh tế Quốc dân",
+      "strength": "Có nền tảng tốt về marketing, quản trị kinh doanh, nghiên cứu thị trường và hành vi người tiêu dùng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Ngoại thương",
+      "strength": "Phù hợp người muốn theo thương hiệu, marketing, kinh doanh quốc tế và môi trường doanh nghiệp lớn.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Báo chí và Tuyên truyền",
+      "strength": "Có lợi thế về truyền thông, quan hệ công chúng, nội dung và quản trị hình ảnh.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Branding là nghề có tính chiến lược cao trong marketing, phù hợp với người vừa sáng tạo vừa có tư duy kinh doanh. Đây không phải nghề chỉ làm hình ảnh đẹp, mà là công việc xây dựng niềm tin, định vị, trải nghiệm và giá trị dài hạn cho thương hiệu. Để đi xa, người làm Branding cần hiểu khách hàng, thị trường, sản phẩm, dữ liệu, truyền thông, doanh thu và biết chứng minh thương hiệu đóng góp vào tăng trưởng kinh doanh."
+}

@@ -1,0 +1,701 @@
+{
+  "context": {
+    "field": "Điện – Điện tử – Bán dẫn – Tự động hóa",
+    "fieldUrl": "/linh-vuc/dien-dien-tu-ban-dan-tu-dong-hoa",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Kỹ thuật nhiệt lạnh",
+  "lead": "Kỹ thuật nhiệt lạnh là nghề dành cho người thích kỹ thuật ứng dụng, hệ thống điều hòa không khí, thông gió, làm lạnh, tiết kiệm năng lượng và vận hành công trình. Nghề này có nhu cầu ổn định trong tòa nhà, nhà máy, trung tâm thương mại, bệnh viện, khách sạn, kho lạnh, trung tâm dữ liệu và nhà máy công nghệ cao. Để đi xa, người làm nhiệt lạnh cần vượt khỏi việc thiết kế hoặc giám sát lắp đặt đơn lẻ, phát triển năng lực tính toán tải lạnh, chọn thiết bị, điều phối thi công cơ điện, chạy thử – nghiệm thu, vận hành, tối ưu năng lượng và quản lý đội nhóm.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "8/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích kỹ thuật ứng dụng",
+        "ci-good"
+      ],
+      [
+        "Tư duy hệ thống",
+        "ci-good"
+      ],
+      [
+        "Cẩn thận khi tính toán",
+        "ci-good"
+      ],
+      [
+        "Có thể đi công trình/nhà máy",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại bản vẽ và thiết bị",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Logic kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp phối hợp",
+        "Cao"
+      ],
+      [
+        "Sáng tạo giải pháp",
+        "Trung bình – cao"
+      ]
+    ],
+    "success_traits": [
+      "Hiểu nguyên lý nhiệt, lạnh, thông gió, điều hòa không khí và cân bằng năng lượng.",
+      "Đọc tốt bản vẽ cơ điện, sơ đồ nguyên lý, thông số thiết bị và hồ sơ kỹ thuật.",
+      "Biết phối hợp với điện, nước, phòng cháy chữa cháy, kiến trúc, kết cấu, tự động hóa và vận hành công trình.",
+      "Có tư duy tiết kiệm năng lượng, an toàn, chất lượng không khí trong nhà và độ tin cậy của hệ thống."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Kỹ thuật nhiệt lạnh"
+    ],
+    [
+      "Tên quốc tế",
+      "HVAC Engineer / Refrigeration Engineer"
+    ],
+    [
+      "Lĩnh vực",
+      "Điện – điện tử – bán dẫn – tự động hóa"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật hệ thống, cơ điện, thiết bị, công trình"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–42"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng thiết kế, công trường, nhà máy, tòa nhà, trung tâm dữ liệu, kho lạnh"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật tiêu chuẩn/quy chuẩn",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Chủ đầu tư, tư vấn thiết kế, nhà thầu cơ điện, nhà cung cấp thiết bị, đội thi công, vận hành tòa nhà, tự động hóa, điện, phòng cháy chữa cháy"
+    ]
+  ],
+  "path": [
+    {
+      "key": "hvac-engineer",
+      "title": "Kỹ sư nhiệt lạnh (HVAC Engineer)",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề nhiệt lạnh, thường tham gia đọc bản vẽ, tính toán cơ bản, chọn thiết bị, giám sát lắp đặt hoặc hỗ trợ vận hành hệ thống điều hòa không khí, thông gió và làm lạnh.",
+      "insight": "Đây là giai đoạn xây nền kỹ thuật. Người mới nên học chắc nguyên lý nhiệt lạnh, đọc bản vẽ, hiểu thiết bị và quy trình thi công thay vì chỉ sao chép bản vẽ hoặc làm theo file mẫu.",
+      "tasks": [
+        "Đọc bản vẽ hệ thống điều hòa không khí, thông gió và lạnh công nghiệp",
+        "Hỗ trợ tính tải lạnh, lưu lượng gió, đường ống gió và đường ống nước lạnh",
+        "Giám sát lắp đặt thiết bị, ống gió, ống đồng, ống nước lạnh và phụ kiện",
+        "Lập báo cáo công việc, kiểm tra khối lượng và hỗ trợ nghiệm thu"
+      ],
+      "skills": [
+        "Đọc bản vẽ cơ điện",
+        "AutoCAD",
+        "Nguyên lý nhiệt lạnh",
+        "Excel kỹ thuật"
+      ],
+      "next": [
+        "Nắm chắc nguyên lý điều hòa không khí, thông gió và chu trình lạnh",
+        "Biết tính tải lạnh và chọn thiết bị ở mức cơ bản",
+        "Hiểu quy trình lắp đặt, thử kín, thử áp, cân chỉnh và nghiệm thu",
+        "Rèn kỹ năng phối hợp với điện, nước, phòng cháy chữa cháy và kiến trúc"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Đọc hiểu bản vẽ, thông số thiết bị, tài liệu kỹ thuật và email cơ bản bằng tiếng Anh là lợi thế.",
+        "skills": "AutoCAD, Revit cơ điện, Excel, hiểu tiêu chuẩn kỹ thuật và quy trình an toàn.",
+        "discipline": "Yêu cầu đúng quy trình, báo cáo rõ ràng, tuân thủ an toàn, chất lượng và thời hạn."
+      }
+    },
+    {
+      "key": "senior-hvac-engineer",
+      "title": "Kỹ sư nhiệt lạnh cấp cao (Senior HVAC Engineer)",
+      "income": "18–35 triệu/tháng",
+      "desc": "Phụ trách thiết kế, kiểm tra kỹ thuật hoặc quản lý thi công các hạng mục nhiệt lạnh phức tạp hơn, có khả năng xử lý phát sinh và làm việc trực tiếp với tư vấn, chủ đầu tư, nhà thầu phụ hoặc vận hành.",
+      "insight": "Đây là bước chuyển từ làm kỹ thuật đơn lẻ sang kiểm soát giải pháp hệ thống. Người làm tốt cần hiểu hiệu suất, vận hành, chi phí đầu tư, chi phí điện năng và rủi ro kỹ thuật.",
+      "tasks": [
+        "Tính toán tải lạnh, lưu lượng gió, áp suất, đường ống và chọn thiết bị",
+        "Rà soát bản vẽ thiết kế, bản vẽ thi công và hồ sơ kỹ thuật",
+        "Xử lý xung đột kỹ thuật giữa hệ nhiệt lạnh và các bộ môn khác",
+        "Hỗ trợ chạy thử, cân chỉnh, nghiệm thu và bàn giao hệ thống"
+      ],
+      "skills": [
+        "Tính toán hệ thống nhiệt lạnh",
+        "Revit cơ điện",
+        "Phối hợp kỹ thuật đa bộ môn",
+        "Xử lý sự cố hệ thống"
+      ],
+      "next": [
+        "Hiểu sâu hệ thống nước lạnh trung tâm, thông gió, cấp khí tươi và điều khiển",
+        "Biết đánh giá hiệu suất năng lượng và chi phí vận hành",
+        "Có khả năng kiểm tra bản vẽ, thông số thiết bị và hồ sơ nghiệm thu",
+        "Rèn kỹ năng hướng dẫn kỹ sư mới và phối hợp với nhiều bên"
+      ],
+      "fdi": {
+        "salary": "30–55 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, tiêu chuẩn, bản vẽ và có thể trao đổi công việc bằng tiếng Anh.",
+        "skills": "Revit cơ điện, Navisworks, phần mềm tính tải lạnh, hiểu hệ thống điều khiển tòa nhà và tiêu chuẩn quốc tế.",
+        "discipline": "Yêu cầu cao về chuẩn hóa hồ sơ, quản lý thay đổi, an toàn và kiểm soát chất lượng."
+      }
+    },
+    {
+      "key": "hvac-team-leader",
+      "title": "Trưởng nhóm HVAC",
+      "income": "30–55 triệu/tháng",
+      "desc": "Quản lý nhóm kỹ sư nhiệt lạnh, phân công thiết kế hoặc thi công, kiểm tra giải pháp kỹ thuật, tiến độ, chất lượng hồ sơ và phối hợp với các bộ môn cơ điện khác.",
+      "insight": "Trưởng nhóm HVAC cần chuyển từ giỏi kỹ thuật cá nhân sang kiểm soát chất lượng đầu ra của cả nhóm. Đây là bước quan trọng để tiến lên quản lý hạng mục hoặc quản lý cơ điện dự án.",
+      "tasks": [
+        "Phân công công việc cho kỹ sư trong nhóm",
+        "Kiểm tra bản vẽ, tính toán, chọn thiết bị và hồ sơ kỹ thuật",
+        "Phối hợp với điện, cấp thoát nước, phòng cháy chữa cháy, tự động hóa và kiến trúc",
+        "Báo cáo tiến độ, rủi ro kỹ thuật và đề xuất phương án xử lý"
+      ],
+      "skills": [
+        "Quản lý nhóm kỹ thuật",
+        "Kiểm soát chất lượng hồ sơ",
+        "Phối hợp cơ điện",
+        "Lập kế hoạch và báo cáo"
+      ],
+      "next": [
+        "Biết quản lý nhiều hạng mục nhiệt lạnh cùng lúc",
+        "Hiểu tiến độ dự án, ngân sách thiết bị và chi phí thi công",
+        "Rèn kỹ năng làm việc với chủ đầu tư, tư vấn và nhà cung cấp",
+        "Nâng cấp năng lực quản lý rủi ro, thay đổi thiết kế và nghiệm thu"
+      ],
+      "fdi": {
+        "salary": "50–85 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp kỹ thuật, viết báo cáo, xử lý tài liệu và trao đổi với chuyên gia nước ngoài.",
+        "skills": "Quản lý nhóm, Revit cơ điện, phối hợp mô hình BIM, kiểm soát thiết kế, chạy thử – nghiệm thu và quản lý rủi ro.",
+        "discipline": "Áp lực cao về tiến độ, chất lượng hồ sơ, phối hợp đa bộ môn và trách nhiệm kỹ thuật."
+      }
+    },
+    {
+      "key": "hvac-project-manager",
+      "title": "Quản lý HVAC dự án",
+      "income": "45–90 triệu/tháng",
+      "desc": "Quản lý toàn bộ hạng mục nhiệt lạnh trong dự án, từ thiết kế, mua sắm thiết bị, thi công, chạy thử, nghiệm thu đến bàn giao và hỗ trợ vận hành.",
+      "insight": "Ở cấp này, kỹ thuật chỉ là nền tảng. Người quản lý HVAC dự án cần biết tiến độ, chi phí, hợp đồng, nhân sự, nhà cung cấp, rủi ro và yêu cầu vận hành sau bàn giao.",
+      "tasks": [
+        "Lập kế hoạch triển khai hạng mục nhiệt lạnh",
+        "Quản lý thiết kế, vật tư, thiết bị, thi công và chạy thử",
+        "Làm việc với chủ đầu tư, tư vấn, nhà thầu phụ và nhà cung cấp",
+        "Kiểm soát tiến độ, chất lượng, an toàn, chi phí và hồ sơ nghiệm thu"
+      ],
+      "skills": [
+        "Quản lý dự án cơ điện",
+        "Kiểm soát tiến độ và chi phí",
+        "Quản lý nhà thầu phụ",
+        "Đàm phán kỹ thuật – thương mại"
+      ],
+      "next": [
+        "Nắm vững quản lý dự án cơ điện tổng thể",
+        "Hiểu hợp đồng, mua sắm thiết bị và kiểm soát ngân sách",
+        "Biết quản lý chạy thử, bàn giao và vận hành sau bàn giao",
+        "Phát triển tư duy điều hành phòng cơ điện lạnh hoặc phòng cơ điện"
+      ],
+      "fdi": {
+        "salary": "80–150 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để họp, đàm phán, báo cáo và xử lý hồ sơ với chủ đầu tư hoặc nhà thầu quốc tế.",
+        "skills": "Quản lý dự án, quản lý hợp đồng, kiểm soát chi phí, quản lý rủi ro, hệ thống điều khiển tòa nhà, BIM.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm lớn về tiến độ, chất lượng, an toàn, ngân sách và hiệu quả vận hành."
+      }
+    },
+    {
+      "key": "mep-hvac-department-head",
+      "title": "Trưởng phòng cơ điện lạnh",
+      "income": "60–180+ triệu/tháng",
+      "desc": "Cấp quản lý phòng ban, chịu trách nhiệm chiến lược kỹ thuật, nhân sự, tiêu chuẩn thiết kế – thi công, hiệu quả vận hành, phát triển năng lực đội ngũ và chất lượng các dự án cơ điện lạnh.",
+      "insight": "Trưởng phòng cơ điện lạnh không chỉ quản lý kỹ thuật HVAC mà còn phải xây dựng năng lực tổ chức, chuẩn hóa quy trình, kiểm soát rủi ro, tối ưu chi phí và nâng cao năng lực cạnh tranh của doanh nghiệp.",
+      "tasks": [
+        "Xây dựng tiêu chuẩn kỹ thuật và quy trình làm việc của phòng cơ điện lạnh",
+        "Quản lý nhân sự, năng lực kỹ thuật và chất lượng đầu ra",
+        "Thẩm định giải pháp kỹ thuật, chi phí, thiết bị và rủi ro dự án",
+        "Phối hợp với ban lãnh đạo, kinh doanh, đấu thầu, thi công và vận hành"
+      ],
+      "skills": [
+        "Lãnh đạo phòng kỹ thuật",
+        "Chiến lược cơ điện lạnh",
+        "Quản trị nhân sự kỹ thuật",
+        "Tối ưu chi phí và năng lượng"
+      ],
+      "next": [
+        "Giám đốc cơ điện",
+        "Giám đốc kỹ thuật",
+        "Tư vấn giải pháp cơ điện lạnh cấp cao",
+        "Quản lý vận hành hạ tầng kỹ thuật cho tòa nhà, nhà máy hoặc trung tâm dữ liệu"
+      ],
+      "fdi": {
+        "salary": "120–250+ triệu/tháng tùy quy mô doanh nghiệp và dự án",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với tập đoàn, chuyên gia, nhà cung cấp và khách hàng quốc tế.",
+        "skills": "Chiến lược kỹ thuật, quản trị phòng ban, quản lý danh mục dự án, tối ưu năng lượng, quản lý rủi ro và phát triển đội ngũ.",
+        "discipline": "Áp lực rất cao về năng lực tổ chức, chất lượng kỹ thuật, chi phí, tiến độ, an toàn và uy tín doanh nghiệp."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-hvac",
+      "title": "Kỹ sư HVAC",
+      "short": "Thiết kế, giám sát, kiểm tra hoặc vận hành hệ thống điều hòa không khí, thông gió và cấp khí tươi.",
+      "subtitle": "Vị trí phổ biến trong tòa nhà, nhà máy, trung tâm thương mại, khách sạn, bệnh viện và trung tâm dữ liệu.",
+      "role": "Đảm bảo hệ thống điều hòa không khí và thông gió được thiết kế, lắp đặt, vận hành đúng yêu cầu kỹ thuật, an toàn và hiệu quả năng lượng.",
+      "responsibilities": [
+        "Đảm bảo hệ thống đáp ứng tải lạnh, lưu lượng gió, chất lượng không khí và điều kiện vận hành.",
+        "Phối hợp với các bộ môn cơ điện, kiến trúc, kết cấu, phòng cháy chữa cháy và tự động hóa.",
+        "Hỗ trợ nghiệm thu, chạy thử, bàn giao và xử lý sự cố kỹ thuật."
+      ],
+      "tasks": [
+        "Tính tải lạnh và lưu lượng gió.",
+        "Lập hoặc kiểm tra bản vẽ hệ thống điều hòa không khí và thông gió.",
+        "Chọn thiết bị như máy lạnh trung tâm, dàn lạnh, quạt, bơm, van, miệng gió và cảm biến.",
+        "Giám sát lắp đặt, chạy thử, cân chỉnh và nghiệm thu."
+      ],
+      "skills": [
+        "Nguyên lý điều hòa không khí",
+        "Đọc bản vẽ cơ điện",
+        "AutoCAD/Revit",
+        "Tính toán kỹ thuật"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng ngành kỹ thuật nhiệt, nhiệt lạnh, cơ điện, cơ khí, năng lượng hoặc ngành kỹ thuật liên quan.",
+        "Có thể phát triển từ kỹ thuật viên lạnh nếu có kinh nghiệm thực tế và học bổ sung thiết kế, bản vẽ, tính toán."
+      ],
+      "day": [
+        "Sáng kiểm tra bản vẽ, yêu cầu kỹ thuật, tiến độ hoặc tình trạng hệ thống.",
+        "Trong ngày tính toán, kiểm tra hồ sơ, phối hợp công trường hoặc xử lý vấn đề kỹ thuật.",
+        "Cuối ngày cập nhật báo cáo, danh sách việc tồn, thay đổi kỹ thuật và kế hoạch ngày tiếp theo."
+      ],
+      "next": "Muốn phát triển cần học sâu hệ thống nước lạnh trung tâm, thông gió, điều khiển, tiết kiệm năng lượng và quản lý nghiệm thu."
+    },
+    {
+      "key": "ky-su-he-thong-lanh",
+      "title": "Kỹ sư hệ thống lạnh",
+      "short": "Thiết kế, lắp đặt, vận hành và xử lý sự cố hệ thống làm lạnh trong kho lạnh, nhà máy thực phẩm, dược phẩm, logistics và công nghiệp.",
+      "subtitle": "Phù hợp người thích thiết bị, vận hành, chu trình lạnh và hệ thống công nghiệp.",
+      "role": "Đảm bảo hệ thống lạnh hoạt động ổn định, đạt nhiệt độ yêu cầu, an toàn, tiết kiệm năng lượng và phù hợp quy trình sản xuất hoặc bảo quản.",
+      "responsibilities": [
+        "Đảm bảo nhiệt độ, độ ẩm và năng suất làm lạnh theo yêu cầu.",
+        "Kiểm soát rủi ro môi chất lạnh, áp suất, thiết bị nén, dàn ngưng, dàn bay hơi và hệ thống điều khiển.",
+        "Phối hợp với vận hành, bảo trì, sản xuất, an toàn và nhà cung cấp thiết bị."
+      ],
+      "tasks": [
+        "Tính toán công suất lạnh và chọn thiết bị.",
+        "Kiểm tra máy nén, dàn ngưng, dàn lạnh, van tiết lưu và hệ thống điều khiển.",
+        "Giám sát lắp đặt đường ống, thử kín, hút chân không, nạp môi chất và chạy thử.",
+        "Phân tích sự cố như thiếu lạnh, đóng băng, rò rỉ môi chất, áp suất bất thường hoặc tiêu thụ điện cao."
+      ],
+      "skills": [
+        "Chu trình lạnh",
+        "Thiết bị lạnh công nghiệp",
+        "Xử lý sự cố",
+        "An toàn môi chất lạnh"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng kỹ thuật nhiệt lạnh, cơ khí, năng lượng, điện công nghiệp hoặc ngành liên quan.",
+        "Ưu tiên người có kinh nghiệm kho lạnh, nhà máy thực phẩm, dược phẩm, logistics lạnh hoặc bảo trì thiết bị."
+      ],
+      "day": [
+        "Sáng kiểm tra thông số nhiệt độ, áp suất, dòng điện, tình trạng máy nén và cảnh báo.",
+        "Trong ngày xử lý sự cố, kiểm tra thiết bị, giám sát bảo trì hoặc hỗ trợ vận hành.",
+        "Cuối ngày ghi nhận thông số, báo cáo tình trạng hệ thống và đề xuất cải thiện."
+      ],
+      "next": "Có thể phát triển lên kỹ sư nhiệt lạnh cấp cao, quản lý bảo trì lạnh, quản lý HVAC dự án hoặc chuyên gia tối ưu năng lượng."
+    },
+    {
+      "key": "ky-su-co-dien-lanh",
+      "title": "Kỹ sư cơ điện lạnh",
+      "short": "Phối hợp hệ thống nhiệt lạnh với điện, điều khiển, cấp thoát nước, phòng cháy chữa cháy và các hệ cơ điện khác.",
+      "subtitle": "Vai trò giao thoa giữa HVAC, cơ điện công trình và quản lý thi công.",
+      "role": "Triển khai, phối hợp và kiểm soát hệ cơ điện lạnh trong dự án tòa nhà, nhà máy hoặc công trình kỹ thuật.",
+      "responsibilities": [
+        "Đảm bảo hệ cơ điện lạnh phối hợp tốt với các hệ thống cơ điện khác.",
+        "Giảm xung đột bản vẽ, xung đột không gian kỹ thuật và lỗi thi công.",
+        "Hỗ trợ quản lý tiến độ, chất lượng, an toàn và nghiệm thu cơ điện."
+      ],
+      "tasks": [
+        "Rà soát bản vẽ cơ điện lạnh và phối hợp với các bộ môn khác.",
+        "Theo dõi thi công ống gió, ống nước lạnh, thiết bị, điện cấp nguồn và điều khiển.",
+        "Kiểm tra khối lượng, vật tư, bản vẽ hoàn công và hồ sơ nghiệm thu.",
+        "Phối hợp chạy thử liên động giữa hệ nhiệt lạnh, điện và điều khiển."
+      ],
+      "skills": [
+        "Phối hợp cơ điện",
+        "Đọc bản vẽ đa bộ môn",
+        "Quản lý thi công",
+        "Chạy thử – nghiệm thu"
+      ],
+      "degree": [
+        "Đại học hoặc cao đẳng cơ điện, kỹ thuật nhiệt, cơ khí, điện, tự động hóa hoặc quản lý xây dựng.",
+        "Ưu tiên người có kinh nghiệm dự án cơ điện, nhà thầu thi công hoặc tư vấn giám sát."
+      ],
+      "day": [
+        "Sáng kiểm tra tiến độ, bản vẽ, vật tư và khu vực thi công.",
+        "Trong ngày phối hợp các đội điện, nước, thông gió, lạnh, điều khiển và xử lý xung đột hiện trường.",
+        "Cuối ngày cập nhật khối lượng, nghiệm thu, việc tồn và rủi ro ảnh hưởng tiến độ."
+      ],
+      "next": "Có thể phát triển lên trưởng nhóm HVAC, quản lý HVAC dự án, quản lý cơ điện hoặc chuyển ngang sang kỹ sư cơ điện công trình."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Đọc bản vẽ cơ điện",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Nguyên lý nhiệt lạnh",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Tính tải lạnh và chọn thiết bị",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Chạy thử – nghiệm thu",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý tiến độ và phối hợp cơ điện",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "AutoCAD",
+          "url": ""
+        },
+        {
+          "text": "Revit",
+          "url": ""
+        },
+        {
+          "text": "Navisworks",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "HAP",
+          "url": ""
+        },
+        {
+          "text": "MS Project",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ hành nghề thiết kế cơ điện",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ giám sát lắp đặt thiết bị công trình",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ an toàn lao động",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý năng lượng",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "BIM cơ điện",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kỹ thuật nhiệt lạnh",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống điều khiển tòa nhà",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức tiết kiệm năng lượng",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tính toán và lập bảng kỹ thuật cơ bản",
+      "Trung bình",
+      "AI có thể hỗ trợ lập bảng, kiểm tra công thức, gợi ý thông số và soát lỗi sơ bộ, nhưng kỹ sư vẫn phải kiểm tra giả định thiết kế và điều kiện thực tế."
+    ],
+    [
+      "Tạo bản vẽ, ghi chú và hồ sơ mẫu",
+      "Trung bình – cao",
+      "Công cụ thiết kế, BIM và AI có thể hỗ trợ tạo ghi chú, kiểm tra xung đột và chuẩn hóa hồ sơ, đặc biệt với công việc lặp lại."
+    ],
+    [
+      "Chẩn đoán sự cố hệ thống",
+      "Trung bình",
+      "AI có thể hỗ trợ phân tích dữ liệu cảm biến, nhiệt độ, áp suất, dòng điện và cảnh báo, nhưng cần kỹ sư hiểu thiết bị và hiện trường để xác nhận nguyên nhân."
+    ],
+    [
+      "Quản lý chạy thử, phối hợp hiện trường và ra quyết định",
+      "Thấp",
+      "Các quyết định liên quan đến an toàn, tiến độ, vận hành, nghiệm thu và phối hợp nhiều bên vẫn cần con người chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học BIM cơ điện, Revit, Navisworks và công cụ kiểm tra xung đột thay vì chỉ vẽ 2D.",
+      "Biết dùng dữ liệu vận hành để phân tích hiệu suất, cảnh báo sự cố và tối ưu năng lượng.",
+      "Hiểu hệ thống điều khiển tòa nhà, cảm biến, biến tần, van điều khiển và liên động với hệ điện.",
+      "Nâng cấp từ thiết kế hoặc giám sát đơn lẻ sang quản lý hệ thống, chạy thử, nghiệm thu và vận hành.",
+      "Phát triển tiếng Anh kỹ thuật để đọc tài liệu thiết bị, tiêu chuẩn và làm việc với dự án FDI."
+    ]
+  },
+  "forecast": [
+    [
+      "Nhu cầu nhiệt lạnh tăng theo công trình xanh và tiết kiệm năng lượng",
+      "Tòa nhà, nhà máy và trung tâm dữ liệu ngày càng quan tâm đến hiệu suất năng lượng, chất lượng không khí trong nhà và chi phí vận hành."
+    ],
+    [
+      "Trung tâm dữ liệu và sản xuất công nghệ cao tạo nhu cầu mới",
+      "Các dự án trung tâm dữ liệu, điện tử, bán dẫn, kho lạnh và nhà máy sạch cần hệ thống làm mát ổn định, chính xác và có độ tin cậy cao."
+    ],
+    [
+      "Kỹ sư chỉ biết lắp đặt sẽ giảm lợi thế",
+      "Người biết thiết kế, điều khiển, dữ liệu vận hành, tiết kiệm năng lượng, BIM và quản lý dự án sẽ có lợi thế thu nhập rõ hơn."
+    ],
+    [
+      "Quy chuẩn môi chất lạnh và môi trường sẽ ngày càng quan trọng",
+      "Xu hướng giảm phát thải, tiết kiệm điện và quản lý môi chất lạnh khiến kỹ sư cần cập nhật tiêu chuẩn an toàn, môi trường và hiệu suất thiết bị."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kỹ sư cơ điện công trình",
+      "url": "/nghe-nghiep/ky-su-co-dien-cong-trinh",
+      "desc": "Gần với nhiệt lạnh, mở rộng sang toàn bộ hệ cơ điện như điện, nước, phòng cháy chữa cháy, thông gió, điều khiển và phối hợp công trình."
+    },
+    {
+      "title": "Kỹ sư điện",
+      "url": "/nghe-nghiep/ky-su-dien",
+      "desc": "Phù hợp người muốn chuyển sâu sang hệ cấp nguồn, tủ điện, điều khiển, động cơ, biến tần và vận hành điện cho thiết bị."
+    },
+    {
+      "title": "Tự động hóa công nghiệp",
+      "url": "/nghe-nghiep/tu-dong-hoa-cong-nghiep",
+      "desc": "Phù hợp người thích cảm biến, điều khiển, giám sát hệ thống, dữ liệu vận hành và tối ưu nhà máy hoặc tòa nhà thông minh."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mới",
+      "Rất cao",
+      "Nhu cầu lớn từ tòa nhà, trung tâm thương mại, bệnh viện, khách sạn, nhà máy, kho lạnh, trung tâm dữ liệu và các dự án công nghiệp – dịch vụ sau mở rộng địa giới."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều tòa nhà văn phòng, bệnh viện, trung tâm thương mại, dự án công cộng, khu công nghiệp vệ tinh và trung tâm dữ liệu."
+    ],
+    [
+      "Bắc Ninh mới",
+      "Cao",
+      "Khu vực công nghiệp điện tử, bán dẫn, nhà máy FDI và chuỗi cung ứng phía Bắc tạo nhu cầu lớn về HVAC, phòng sạch, thông gió và làm mát thiết bị."
+    ],
+    [
+      "Thái Nguyên mới",
+      "Cao",
+      "Sau sáp nhập, khu vực này tiếp tục có vai trò mạnh trong công nghiệp điện tử, sản xuất công nghệ cao và nhu cầu kỹ thuật cơ điện lạnh cho nhà máy."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Mạnh về cảng biển, logistics, công nghiệp, kho lạnh, nhà xưởng và các dự án hạ tầng – đô thị cần kỹ sư cơ điện lạnh."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Trung bình – cao",
+      "Nhu cầu từ du lịch, khách sạn, bệnh viện, đô thị, công trình dịch vụ và hạ tầng công nghệ tại miền Trung."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Nhiều khu công nghiệp, logistics, nhà máy, kho lạnh và dự án hạ tầng lớn cần hệ thống HVAC và lạnh công nghiệp."
+    ],
+    [
+      "Cần Thơ mới",
+      "Trung bình – cao",
+      "Khu vực trung tâm Đồng bằng sông Cửu Long, có nhu cầu từ bệnh viện, thương mại, chế biến thực phẩm, kho lạnh và logistics nông sản."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực tăng mạnh ở giai đoạn thiết kế gấp, thi công chồng chéo, chạy thử, nghiệm thu và bàn giao công trình.",
+        "Sai sót trong tính toán tải lạnh, chọn thiết bị, đường ống, ống gió hoặc điều khiển có thể gây tốn điện, thiếu lạnh, ồn, đọng sương hoặc khó vận hành.",
+        "Công việc đòi hỏi phối hợp nhiều bên nên kỹ sư cần giao tiếp rõ ràng và theo sát hồ sơ kỹ thuật."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Kỹ sư thiết kế hoặc văn phòng thường cân bằng hơn kỹ sư công trường, nhưng vẫn có giai đoạn cao điểm theo dự án.",
+        "Kỹ sư công trường, chạy thử hoặc bảo trì hệ thống lạnh có thể phải làm ngoài giờ, trực sự cố hoặc đi công tác.",
+        "Khi lên quản lý dự án hoặc trưởng phòng, thời gian chủ động hơn nhưng áp lực trách nhiệm, ngân sách và nhân sự tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Công trường có thể có bụi, tiếng ồn, nóng, khu vực cao, phòng máy và rủi ro an toàn lao động.",
+        "Làm việc với hệ lạnh cần chú ý áp suất, điện, môi chất lạnh, không gian kín và quy trình an toàn.",
+        "Ngồi máy tính lâu khi thiết kế dễ gây mỏi mắt, đau cổ, đau lưng; cần quản lý thời gian và vận động."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Kỹ sư nhiệt lạnh giỏi không chỉ biết máy lạnh mà phải hiểu toàn bộ hệ thống: tải lạnh, gió, nước, điện, điều khiển, vận hành và bảo trì.",
+        "Nhiều lỗi hệ thống không nằm ở thiết bị mà nằm ở phối hợp bản vẽ, thi công, cân chỉnh và vận hành.",
+        "Người biết tối ưu năng lượng, điều khiển và dữ liệu vận hành thường có lợi thế lớn hơn người chỉ biết lắp đặt."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học vẽ bản vẽ mà không hiểu nguyên lý nhiệt lạnh và điều kiện vận hành thực tế.",
+    "Không kiểm tra kỹ tải lạnh, lưu lượng gió, áp suất, đường ống và lựa chọn thiết bị.",
+    "Thiếu kiến thức về điều khiển, cảm biến, biến tần và liên động hệ thống.",
+    "Không chú ý đến tiếng ồn, đọng sương, thoát nước ngưng, bảo trì và không gian thao tác thiết bị.",
+    "Không cập nhật BIM, hệ thống điều khiển tòa nhà, tiết kiệm năng lượng và tiêu chuẩn an toàn môi chất lạnh."
+  ],
+  "faq": [
+    [
+      "Nghề kỹ thuật nhiệt lạnh có dễ xin việc không?",
+      "Có. Nhu cầu khá ổn định vì tòa nhà, nhà máy, kho lạnh, bệnh viện, khách sạn, trung tâm thương mại, trung tâm dữ liệu và công trình công nghiệp đều cần hệ thống điều hòa, thông gió hoặc làm lạnh. Vị trí tốt thường yêu cầu đọc bản vẽ tốt, hiểu hệ thống, biết phần mềm và có kinh nghiệm dự án."
+    ],
+    [
+      "Kỹ sư HVAC khác kỹ sư hệ thống lạnh như thế nào?",
+      "Kỹ sư HVAC thường tập trung vào điều hòa không khí, thông gió, cấp khí tươi và tiện nghi trong tòa nhà hoặc nhà máy. Kỹ sư hệ thống lạnh tập trung hơn vào kho lạnh, cấp đông, lạnh công nghiệp, bảo quản thực phẩm, dược phẩm hoặc quy trình sản xuất cần nhiệt độ thấp."
+    ],
+    [
+      "Người mới nên học gì để theo nghề này?",
+      "Nên học nguyên lý nhiệt lạnh, điều hòa không khí, đọc bản vẽ cơ điện, AutoCAD, Revit, Excel kỹ thuật, tính tải lạnh, chọn thiết bị, quy trình thi công, chạy thử – nghiệm thu và an toàn điện – áp suất – môi chất lạnh."
+    ],
+    [
+      "Mất bao lâu để lên trưởng nhóm HVAC?",
+      "Thông thường cần khoảng 4–7 năm nếu có nền tảng kỹ thuật tốt, từng tham gia nhiều dự án, biết kiểm tra hồ sơ, xử lý phát sinh, phối hợp đa bộ môn và hướng dẫn kỹ sư trẻ."
+    ],
+    [
+      "AI có làm nghề kỹ thuật nhiệt lạnh mất việc không?",
+      "AI sẽ hỗ trợ mạnh ở phần tính toán lặp lại, tạo báo cáo, kiểm tra bản vẽ và phân tích dữ liệu vận hành. Tuy nhiên, thiết kế giải pháp, xử lý hiện trường, chạy thử, nghiệm thu, an toàn và tối ưu vận hành vẫn cần kỹ sư có kinh nghiệm chịu trách nhiệm."
+    ],
+    [
+      "Nghề này có phù hợp với nữ không?",
+      "Có. Nữ kỹ sư có thể làm tốt ở mảng thiết kế, tư vấn, quản lý hồ sơ, tối ưu năng lượng, vận hành kỹ thuật, quản lý dự án hoặc điều phối cơ điện. Nếu làm công trường hoặc bảo trì, cần chuẩn bị tốt về sức khỏe, an toàn và khả năng di chuyển."
+    ],
+    [
+      "Nghề kỹ thuật nhiệt lạnh có liên quan đến bán dẫn không?",
+      "Có liên quan ở mảng nhà máy sạch, kiểm soát nhiệt độ – độ ẩm, thông gió, lọc khí, làm mát thiết bị, trung tâm dữ liệu và hạ tầng sản xuất công nghệ cao. Đây là hướng có tiềm năng nếu kỹ sư học thêm phòng sạch, điều khiển, tiêu chuẩn nhà máy và tiếng Anh kỹ thuật."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về kỹ thuật nhiệt, năng lượng, cơ khí, điện và tự động hóa; phù hợp người muốn theo thiết kế, nghiên cứu hoặc kỹ thuật hệ thống.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Có nền tảng kỹ thuật mạnh về nhiệt lạnh, cơ khí, năng lượng, điện – điện tử và tự động hóa; gần thị trường công nghiệp phía Nam.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM",
+      "strength": "Phù hợp người muốn học kỹ thuật ứng dụng, cơ điện lạnh, điện công nghiệp, tự động hóa và thực hành thiết bị.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp Hà Nội",
+      "strength": "Có thế mạnh đào tạo kỹ thuật ứng dụng, điện, cơ khí, nhiệt lạnh và công nghệ công nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghiệp TP.HCM",
+      "strength": "Phù hợp người muốn theo cơ điện lạnh, điện công nghiệp, tự động hóa, vận hành và bảo trì hệ thống trong doanh nghiệp.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Xây dựng Hà Nội",
+      "strength": "Phù hợp người muốn đi theo hướng cơ điện công trình, HVAC tòa nhà, thiết kế – thi công – quản lý dự án cơ điện.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Kỹ thuật nhiệt lạnh là nghề có nhu cầu ổn định và ngày càng quan trọng trong bối cảnh tòa nhà tiết kiệm năng lượng, nhà máy công nghệ cao, trung tâm dữ liệu, kho lạnh và hạ tầng công nghiệp phát triển. Người làm nghề này có thể đi theo hướng thiết kế, thi công, vận hành, bảo trì, tối ưu năng lượng hoặc quản lý dự án cơ điện. Để đi xa, kỹ sư cần kết hợp nền tảng nhiệt lạnh với BIM, điều khiển, dữ liệu vận hành, tiêu chuẩn an toàn, tiếng Anh kỹ thuật và năng lực quản lý hệ thống."
+}

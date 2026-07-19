@@ -1,0 +1,693 @@
+{
+  "context": {
+    "field": "Y tế – Dược – Chăm sóc sức khỏe",
+    "fieldUrl": "/linh-vuc/y-te-cham-soc-suc-khoe",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Dược sĩ",
+  "lead": "Nghề dược sĩ phù hợp với người cẩn thận, có trách nhiệm, thích khoa học sức khỏe, giao tiếp với người bệnh và muốn làm việc trong hệ thống chăm sóc sức khỏe. Đây là nghề có tính ổn định cao vì nhu cầu thuốc, tư vấn sử dụng thuốc và quản lý dược luôn hiện diện trong nhà thuốc, bệnh viện, chuỗi bán lẻ dược phẩm và doanh nghiệp dược. Tuy nhiên, để đi xa, dược sĩ cần vượt khỏi vai trò bán thuốc hoặc cấp phát đơn thuần, phát triển năng lực tư vấn dùng thuốc an toàn, dược lâm sàng, quản lý nhà thuốc, quản trị khoa dược, tuân thủ pháp lý và quản lý chất lượng dược.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "9/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "8/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Cẩn thận",
+        "ci-good"
+      ],
+      [
+        "Thích chăm sóc sức khỏe",
+        "ci-good"
+      ],
+      [
+        "Giao tiếp rõ ràng",
+        "ci-good"
+      ],
+      [
+        "Áp lực trách nhiệm chuyên môn",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người chủ quan với thuốc",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình"
+      ],
+      [
+        "Logic khoa học",
+        "Cao"
+      ],
+      [
+        "Giao tiếp",
+        "Cao"
+      ],
+      [
+        "Trách nhiệm pháp lý",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Luôn kiểm tra tên thuốc, hàm lượng, liều dùng, chống chỉ định và tương tác thuốc trước khi tư vấn hoặc cấp phát.",
+      "Biết giải thích dễ hiểu cho người bệnh, không chỉ đọc tên thuốc hay hướng dẫn máy móc.",
+      "Cập nhật quy định dược, danh mục thuốc, hướng dẫn điều trị, cảnh giác dược và tiêu chuẩn thực hành tốt nhà thuốc.",
+      "Giữ đạo đức nghề nghiệp, không lạm dụng bán thuốc, không tư vấn vượt quá phạm vi chuyên môn và biết chuyển người bệnh đến bác sĩ khi cần."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Dược sĩ"
+    ],
+    [
+      "Tên quốc tế",
+      "Pharmacist"
+    ],
+    [
+      "Lĩnh vực",
+      "Y tế – dược – chăm sóc sức khỏe"
+    ],
+    [
+      "Nhóm tính chất",
+      "Chuyên môn y dược, tư vấn, kiểm soát thuốc, chăm sóc người bệnh"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "25–45"
+    ],
+    [
+      "Môi trường",
+      "Nhà thuốc, bệnh viện, khoa dược, chuỗi bán lẻ dược phẩm, doanh nghiệp dược"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Bác sĩ, điều dưỡng, khoa dược, nhà thuốc, trình dược viên, nhà phân phối, cơ quan quản lý dược, bệnh viện, khách hàng, người bệnh"
+    ]
+  ],
+  "path": [
+    {
+      "key": "pharmacist",
+      "title": "Dược sĩ",
+      "income": "8–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề dược, thường làm tại nhà thuốc, bệnh viện, quầy thuốc hoặc bộ phận dược của cơ sở y tế, phụ trách tư vấn, cấp phát, kiểm tra đơn và quản lý thuốc cơ bản.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần ưu tiên nắm chắc dược lý, dạng bào chế, liều dùng, chống chỉ định, tương tác thuốc, cách giao tiếp với người bệnh và quy trình quản lý thuốc thay vì chỉ học thuộc tên biệt dược.",
+      "tasks": [
+        "Tư vấn sử dụng thuốc theo đơn hoặc thuốc không kê đơn trong phạm vi phù hợp",
+        "Kiểm tra tên thuốc, hàm lượng, liều dùng và cảnh báo cơ bản",
+        "Sắp xếp, bảo quản, kiểm kê và theo dõi hạn dùng thuốc",
+        "Ghi nhận thông tin bán hàng, cấp phát hoặc tồn kho thuốc"
+      ],
+      "skills": [
+        "Kiến thức dược lý cơ bản",
+        "Tư vấn sử dụng thuốc",
+        "Cẩn thận với đơn thuốc",
+        "Giao tiếp với người bệnh"
+      ],
+      "next": [
+        "Nắm chắc nhóm thuốc thường gặp trong nhà thuốc hoặc bệnh viện",
+        "Hiểu nguyên tắc bán thuốc kê đơn và thuốc không kê đơn",
+        "Biết nhận diện tình huống cần chuyển người bệnh đến bác sĩ",
+        "Rèn kỹ năng tư vấn dễ hiểu, chính xác và có trách nhiệm"
+      ],
+      "fdi": {
+        "salary": "12–25 triệu/tháng",
+        "english": "Đọc hiểu tên hoạt chất, tài liệu thuốc, hướng dẫn sử dụng và thuật ngữ dược bằng tiếng Anh là lợi thế.",
+        "skills": "Tư vấn thuốc, quản lý tồn kho, sử dụng phần mềm nhà thuốc, hiểu tiêu chuẩn GPP và quy trình chất lượng.",
+        "discipline": "Yêu cầu tuân thủ quy trình, ghi nhận dữ liệu rõ ràng, kiểm soát sai sót và bảo mật thông tin người bệnh."
+      }
+    },
+    {
+      "key": "senior-pharmacist",
+      "title": "Dược sĩ cấp cao",
+      "income": "15–30 triệu/tháng",
+      "desc": "Dược sĩ có kinh nghiệm, có thể phụ trách nhóm thuốc phức tạp hơn, hướng dẫn dược sĩ mới, kiểm soát sai sót chuyên môn và tham gia cải thiện quy trình tư vấn, cấp phát hoặc quản lý thuốc.",
+      "insight": "Đây là bước chuyển từ làm nghiệp vụ cá nhân sang kiểm soát chất lượng chuyên môn. Dược sĩ cấp cao cần biết phát hiện rủi ro thuốc, hướng dẫn đồng nghiệp và phối hợp tốt với bác sĩ, điều dưỡng hoặc quản lý nhà thuốc.",
+      "tasks": [
+        "Rà soát đơn thuốc và cảnh báo nguy cơ sử dụng thuốc không phù hợp",
+        "Hướng dẫn dược sĩ mới về quy trình chuyên môn",
+        "Theo dõi tồn kho, hạn dùng và thuốc cần kiểm soát đặc biệt",
+        "Xử lý thắc mắc, phản hồi hoặc tình huống khó từ người bệnh"
+      ],
+      "skills": [
+        "Dược lý nâng cao",
+        "Cảnh giác dược",
+        "Đào tạo nội bộ",
+        "Xử lý tình huống chuyên môn"
+      ],
+      "next": [
+        "Hiểu sâu nhóm thuốc điều trị phổ biến và bệnh mạn tính",
+        "Biết kiểm soát sai sót trong tư vấn, cấp phát và bảo quản thuốc",
+        "Có khả năng hướng dẫn đội nhóm nhỏ",
+        "Bắt đầu học quản lý vận hành nhà thuốc hoặc quản trị khoa dược"
+      ],
+      "fdi": {
+        "salary": "22–40 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu sản phẩm, nghiên cứu lâm sàng cơ bản, quy trình chất lượng và trao đổi chuyên môn bằng tiếng Anh khi cần.",
+        "skills": "Quản lý chất lượng, đào tạo đội ngũ, kiểm soát sai sót thuốc, dữ liệu bán hàng hoặc cấp phát.",
+        "discipline": "Yêu cầu chuẩn hóa tư vấn, báo cáo sự cố, bảo quản đúng điều kiện và tuân thủ quy định nội bộ."
+      }
+    },
+    {
+      "key": "pharmacy-manager",
+      "title": "Quản lý nhà thuốc",
+      "income": "20–45 triệu/tháng",
+      "desc": "Quản lý hoạt động của một nhà thuốc hoặc cụm nhà thuốc, bao gồm chuyên môn dược, nhân sự, doanh thu, tồn kho, chăm sóc khách hàng và tuân thủ tiêu chuẩn thực hành tốt nhà thuốc.",
+      "insight": "Quản lý nhà thuốc không chỉ bán thuốc giỏi mà còn phải biết vận hành, đào tạo nhân viên, kiểm soát tồn kho, xử lý khách hàng và đảm bảo tuân thủ chuyên môn. Đây là vị trí có thể tạo bước nhảy thu nhập rõ nếu làm trong chuỗi lớn hoặc tự kinh doanh.",
+      "tasks": [
+        "Quản lý nhân sự và ca làm của nhà thuốc",
+        "Kiểm soát tồn kho, hạn dùng, nhập hàng và bảo quản thuốc",
+        "Đảm bảo tư vấn đúng quy định và duy trì tiêu chuẩn GPP",
+        "Theo dõi doanh thu, chi phí, hàng bán chậm và chất lượng phục vụ"
+      ],
+      "skills": [
+        "Quản lý nhà thuốc",
+        "Quản lý tồn kho dược phẩm",
+        "Đào tạo nhân viên",
+        "Dịch vụ khách hàng"
+      ],
+      "next": [
+        "Nắm vững vận hành nhà thuốc và tiêu chuẩn GPP",
+        "Biết đọc số liệu doanh thu, tồn kho, biên lợi nhuận và tỉ lệ hàng chậm luân chuyển",
+        "Rèn kỹ năng quản lý con người, xử lý khiếu nại và đào tạo tư vấn thuốc",
+        "Mở rộng tư duy từ một nhà thuốc sang chuỗi hoặc cụm nhà thuốc"
+      ],
+      "fdi": {
+        "salary": "35–65 triệu/tháng",
+        "english": "Tiếng Anh là lợi thế khi làm trong chuỗi dược phẩm quốc tế, đọc tài liệu sản phẩm, quy trình vận hành và báo cáo.",
+        "skills": "Quản lý vận hành, quản lý chất lượng, phần mềm bán lẻ dược, phân tích dữ liệu doanh thu và tồn kho.",
+        "discipline": "Yêu cầu kỷ luật vận hành, kiểm soát tuân thủ, đào tạo nhân sự và chịu trách nhiệm kết quả kinh doanh."
+      }
+    },
+    {
+      "key": "head-of-pharmacy-department",
+      "title": "Trưởng khoa dược",
+      "income": "35–80 triệu/tháng",
+      "desc": "Vị trí quản lý cấp khoa trong bệnh viện hoặc cơ sở y tế, chịu trách nhiệm về cung ứng, cấp phát, bảo quản, sử dụng thuốc an toàn, quản lý nhân sự khoa dược và phối hợp chuyên môn với các khoa lâm sàng.",
+      "insight": "Trưởng khoa dược là vai trò quản trị chuyên môn cao. Người đảm nhiệm cần hiểu hệ thống bệnh viện, đấu thầu thuốc, quản lý danh mục thuốc, dược lâm sàng, cảnh giác dược, an toàn người bệnh và quy định pháp lý.",
+      "tasks": [
+        "Quản lý hoạt động của khoa dược bệnh viện",
+        "Tổ chức cung ứng, bảo quản và cấp phát thuốc",
+        "Phối hợp với bác sĩ trong sử dụng thuốc an toàn và hợp lý",
+        "Quản lý nhân sự, quy trình, báo cáo và chất lượng chuyên môn"
+      ],
+      "skills": [
+        "Quản trị khoa dược",
+        "Dược bệnh viện",
+        "Dược lâm sàng",
+        "Quản lý chất lượng và tuân thủ"
+      ],
+      "next": [
+        "Nắm vững quản trị thuốc trong bệnh viện",
+        "Hiểu đấu thầu, cung ứng, tồn kho và sử dụng thuốc hợp lý",
+        "Phát triển năng lực lãnh đạo chuyên môn liên khoa",
+        "Có khả năng xây dựng chính sách sử dụng thuốc, quy trình an toàn và đào tạo đội ngũ"
+      ],
+      "fdi": {
+        "salary": "60–120 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên môn tốt nếu làm trong bệnh viện quốc tế, hệ thống y tế có yếu tố nước ngoài hoặc tham gia hội đồng chuyên môn.",
+        "skills": "Quản trị khoa dược, dược lâm sàng, quản lý chất lượng, an toàn thuốc, kiểm soát chi phí thuốc.",
+        "discipline": "Áp lực cao về an toàn người bệnh, tuân thủ quy định, minh bạch cung ứng và trách nhiệm chuyên môn."
+      }
+    },
+    {
+      "key": "pharmacy-director",
+      "title": "Giám đốc dược",
+      "income": "60–180+ triệu/tháng",
+      "desc": "Cấp quản lý cao trong hệ thống dược của bệnh viện, chuỗi nhà thuốc, doanh nghiệp dược hoặc tổ chức y tế, tập trung vào chiến lược dược, chất lượng, tuân thủ, danh mục thuốc, cung ứng và hiệu quả vận hành.",
+      "insight": "Ở cấp giám đốc dược, năng lực chuyên môn dược là nền tảng. Điều quan trọng hơn là tư duy chiến lược, quản trị hệ thống, kiểm soát rủi ro, phát triển đội ngũ, tuân thủ pháp lý và khả năng cân bằng giữa chuyên môn, an toàn người bệnh và hiệu quả kinh doanh.",
+      "tasks": [
+        "Xây dựng chiến lược quản trị dược cho hệ thống",
+        "Quản lý chất lượng, tuân thủ, danh mục thuốc và chuỗi cung ứng dược",
+        "Làm việc với ban lãnh đạo, đối tác, nhà cung cấp và cơ quan quản lý",
+        "Ra quyết định về chính sách thuốc, vận hành, ngân sách và rủi ro chuyên môn"
+      ],
+      "skills": [
+        "Chiến lược dược",
+        "Quản trị hệ thống",
+        "Lãnh đạo cấp cao",
+        "Quản lý rủi ro và tuân thủ"
+      ],
+      "next": [
+        "Mở rộng sang điều hành hệ thống y tế hoặc chuỗi bán lẻ dược",
+        "Tham gia hội đồng chuyên môn, hội đồng thuốc hoặc quản trị chất lượng cấp cao",
+        "Tư vấn chiến lược dược, quản lý chuỗi nhà thuốc hoặc doanh nghiệp dược",
+        "Phát triển năng lực quản trị tổng thể trong lĩnh vực chăm sóc sức khỏe"
+      ],
+      "fdi": {
+        "salary": "120–300+ triệu/tháng tùy quy mô hệ thống",
+        "english": "Cần tiếng Anh chuyên nghiệp để làm việc với đối tác quốc tế, hãng dược, bệnh viện quốc tế, tài liệu chuyên môn và báo cáo cấp cao.",
+        "skills": "Chiến lược dược, quản trị chất lượng, quản lý chuỗi cung ứng, quản trị rủi ro, lãnh đạo cấp cao.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, chuẩn hóa, tuân thủ pháp lý, trách nhiệm chuyên môn và hiệu quả hệ thống."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "duoc-si-nha-thuoc",
+      "title": "Dược sĩ nhà thuốc",
+      "short": "Tư vấn thuốc, bán thuốc, kiểm tra đơn, quản lý tồn kho và chăm sóc khách hàng tại nhà thuốc.",
+      "subtitle": "Phù hợp người thích giao tiếp trực tiếp với người bệnh và muốn môi trường làm việc ổn định.",
+      "role": "Tư vấn sử dụng thuốc an toàn, phù hợp; cấp phát hoặc bán thuốc đúng quy định; quản lý thuốc, tồn kho và thông tin khách hàng trong phạm vi nhà thuốc.",
+      "responsibilities": [
+        "Đảm bảo tư vấn thuốc rõ ràng, đúng phạm vi và có trách nhiệm.",
+        "Kiểm tra đơn thuốc, liều dùng, hàm lượng, chống chỉ định và cảnh báo cơ bản.",
+        "Bảo quản thuốc đúng điều kiện, theo dõi hạn dùng và duy trì tiêu chuẩn GPP."
+      ],
+      "tasks": [
+        "Tiếp nhận nhu cầu của khách hàng hoặc đơn thuốc.",
+        "Tư vấn cách dùng, thời điểm dùng, lưu ý an toàn và dấu hiệu cần đi khám.",
+        "Sắp xếp, kiểm kê, nhập hàng và theo dõi hạn dùng thuốc.",
+        "Ghi nhận bán hàng, xuất hóa đơn và xử lý đổi trả theo quy định."
+      ],
+      "skills": [
+        "Tư vấn thuốc",
+        "Giao tiếp với khách hàng",
+        "Kiểm tra đơn thuốc",
+        "Quản lý tồn kho"
+      ],
+      "degree": [
+        "Cao đẳng hoặc đại học dược tùy vị trí và phạm vi công việc.",
+        "Vị trí phụ trách chuyên môn nhà thuốc thường cần bằng dược phù hợp, thời gian thực hành và chứng chỉ hành nghề theo quy định hiện hành."
+      ],
+      "day": [
+        "Sáng kiểm tra quầy thuốc, tồn kho, thuốc sắp hết hạn và đơn hàng nhập mới.",
+        "Trong ngày tư vấn thuốc, bán thuốc, kiểm tra đơn và ghi nhận dữ liệu bán hàng.",
+        "Cuối ca bàn giao tiền, đơn, tồn kho, vấn đề khách hàng và thuốc cần đặt thêm."
+      ],
+      "next": "Muốn lên quản lý nhà thuốc cần học thêm GPP, quản lý tồn kho, doanh thu, đào tạo nhân viên và xử lý tình huống khách hàng."
+    },
+    {
+      "key": "duoc-si-benh-vien",
+      "title": "Dược sĩ bệnh viện",
+      "short": "Cấp phát, quản lý, bảo quản thuốc và phối hợp với các khoa trong sử dụng thuốc tại bệnh viện.",
+      "subtitle": "Phù hợp người muốn làm trong hệ thống y tế, quy trình rõ và môi trường chuyên môn cao.",
+      "role": "Đảm bảo thuốc trong bệnh viện được cung ứng, bảo quản, cấp phát và sử dụng đúng quy trình, an toàn và hợp lý.",
+      "responsibilities": [
+        "Đảm bảo thuốc được cấp phát đúng người bệnh, đúng thuốc, đúng liều, đúng đường dùng và đúng thời điểm.",
+        "Quản lý tồn kho, hạn dùng, thuốc kiểm soát đặc biệt và điều kiện bảo quản.",
+        "Phối hợp với bác sĩ, điều dưỡng và các khoa lâm sàng để giảm sai sót dùng thuốc."
+      ],
+      "tasks": [
+        "Tiếp nhận, kiểm tra và cấp phát thuốc theo y lệnh hoặc phiếu lĩnh thuốc.",
+        "Theo dõi tồn kho, nhập xuất, hạn dùng và điều kiện bảo quản.",
+        "Tham gia kiểm soát thuốc gây nghiện, hướng thần, kháng sinh hoặc thuốc cần quản lý đặc biệt.",
+        "Hỗ trợ báo cáo sử dụng thuốc, cảnh giác dược và hoạt động chuyên môn của khoa dược."
+      ],
+      "skills": [
+        "Dược bệnh viện",
+        "Quản lý kho thuốc",
+        "Tuân thủ quy trình",
+        "Phối hợp liên khoa"
+      ],
+      "degree": [
+        "Đại học dược là lợi thế lớn, một số vị trí có thể nhận cao đẳng dược theo phạm vi công việc.",
+        "Cần hiểu quy trình bệnh viện, danh mục thuốc, quản lý thuốc đặc biệt và quy định chuyên môn."
+      ],
+      "day": [
+        "Sáng kiểm tra đơn lĩnh thuốc, tồn kho và thuốc cần cấp phát cho các khoa.",
+        "Trong ngày cấp phát, kiểm tra y lệnh, xử lý yêu cầu từ khoa lâm sàng và cập nhật hệ thống.",
+        "Cuối ngày đối chiếu nhập xuất, thuốc đặc biệt, thuốc trả về và báo cáo tồn."
+      ],
+      "next": "Muốn lên trưởng khoa dược cần học sâu dược bệnh viện, quản lý danh mục thuốc, đấu thầu, dược lâm sàng, chất lượng và quản trị nhân sự."
+    },
+    {
+      "key": "duoc-si-lam-sang",
+      "title": "Dược sĩ lâm sàng",
+      "short": "Tư vấn sử dụng thuốc cho bác sĩ và người bệnh, theo dõi hiệu quả, an toàn, tương tác và phản ứng có hại của thuốc.",
+      "subtitle": "Vai trò chuyên môn cao, ngày càng quan trọng trong bệnh viện và hệ thống chăm sóc sức khỏe hiện đại.",
+      "role": "Phối hợp với bác sĩ, điều dưỡng và người bệnh để tối ưu hóa sử dụng thuốc, giảm sai sót, giảm phản ứng có hại và nâng cao hiệu quả điều trị.",
+      "responsibilities": [
+        "Rà soát đơn thuốc, tương tác thuốc, liều dùng, chống chỉ định và điều chỉnh phù hợp.",
+        "Tư vấn dùng thuốc cho người bệnh, đặc biệt với bệnh mạn tính hoặc phác đồ phức tạp.",
+        "Tham gia cảnh giác dược, quản lý sử dụng kháng sinh và an toàn thuốc."
+      ],
+      "tasks": [
+        "Rà soát hồ sơ thuốc của người bệnh.",
+        "Trao đổi với bác sĩ về lựa chọn thuốc, liều dùng, tương tác hoặc nguy cơ an toàn.",
+        "Tư vấn người bệnh về cách dùng thuốc, tuân thủ điều trị và dấu hiệu cần theo dõi.",
+        "Ghi nhận phản ứng có hại của thuốc và đề xuất biện pháp xử lý."
+      ],
+      "skills": [
+        "Dược lâm sàng",
+        "Dược lý điều trị",
+        "Tra cứu thông tin thuốc",
+        "Giao tiếp chuyên môn với bác sĩ"
+      ],
+      "degree": [
+        "Đại học dược là nền tảng bắt buộc trong phần lớn vị trí dược lâm sàng.",
+        "Ưu tiên người có đào tạo chuyên sâu về dược lâm sàng, dược bệnh viện, cảnh giác dược hoặc sử dụng thuốc hợp lý."
+      ],
+      "day": [
+        "Sáng rà soát hồ sơ thuốc, ca bệnh cần theo dõi và yêu cầu từ bác sĩ.",
+        "Trong ngày tham gia tư vấn đơn thuốc, trao đổi với khoa lâm sàng và hướng dẫn người bệnh.",
+        "Cuối ngày cập nhật ghi chú chuyên môn, phản ứng có hại, can thiệp dược lâm sàng và báo cáo liên quan."
+      ],
+      "next": "Có thể phát triển thành dược sĩ lâm sàng cấp cao, phụ trách dược lâm sàng, trưởng khoa dược hoặc chuyên gia an toàn thuốc."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Dược lý và sử dụng thuốc an toàn",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Tư vấn người bệnh",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Kiểm tra đơn thuốc và tương tác thuốc",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Tuân thủ quy định dược",
+      "level": "86%",
+      "percent": "86%",
+      "url": ""
+    },
+    {
+      "name": "Quản lý tồn kho và bảo quản thuốc",
+      "level": "78%",
+      "percent": "78%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm và nguồn tra cứu",
+      "items": [
+        {
+          "text": "Phần mềm quản lý nhà thuốc",
+          "url": ""
+        },
+        {
+          "text": "Phần mềm quản lý bệnh viện",
+          "url": ""
+        },
+        {
+          "text": "Cơ sở dữ liệu thông tin thuốc",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống quản lý tồn kho dược phẩm",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        },
+        {
+          "text": "Ứng dụng tra cứu tương tác thuốc",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và tiêu chuẩn",
+      "items": [
+        {
+          "text": "Chứng chỉ hành nghề dược",
+          "url": ""
+        },
+        {
+          "text": "GPP – Thực hành tốt cơ sở bán lẻ thuốc",
+          "url": ""
+        },
+        {
+          "text": "GSP – Thực hành tốt bảo quản thuốc",
+          "url": ""
+        },
+        {
+          "text": "GDP – Thực hành tốt phân phối thuốc",
+          "url": ""
+        },
+        {
+          "text": "GMP – Thực hành tốt sản xuất thuốc",
+          "url": ""
+        },
+        {
+          "text": "Đào tạo liên tục chuyên môn dược",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành dược",
+          "url": ""
+        },
+        {
+          "text": "Dược lâm sàng",
+          "url": ""
+        },
+        {
+          "text": "Cảnh giác dược",
+          "url": ""
+        },
+        {
+          "text": "Quản lý chuỗi nhà thuốc",
+          "url": ""
+        },
+        {
+          "text": "Quản lý chất lượng dược",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tra cứu thông tin thuốc",
+      "Trung bình – cao",
+      "AI có thể hỗ trợ tìm nhanh hoạt chất, chỉ định, chống chỉ định, tương tác thuốc và hướng dẫn sử dụng, nhưng dược sĩ vẫn phải kiểm chứng bằng nguồn đáng tin cậy."
+    ],
+    [
+      "Gợi ý tư vấn thuốc phổ thông",
+      "Trung bình",
+      "AI có thể hỗ trợ soạn hướng dẫn dùng thuốc dễ hiểu, nhưng không thay thế được đánh giá chuyên môn theo tình trạng cụ thể của người bệnh."
+    ],
+    [
+      "Quản lý tồn kho và dự báo nhu cầu",
+      "Trung bình – cao",
+      "Phần mềm và AI có thể dự báo thuốc bán nhanh, thuốc chậm luân chuyển, hạn dùng và nhu cầu đặt hàng."
+    ],
+    [
+      "Ra quyết định chuyên môn và chịu trách nhiệm dùng thuốc",
+      "Thấp",
+      "Quyết định liên quan đến an toàn thuốc, tương tác, người bệnh đặc biệt và trách nhiệm pháp lý vẫn cần dược sĩ được đào tạo và có chứng chỉ phù hợp."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Biết dùng AI như công cụ hỗ trợ tra cứu nhưng luôn kiểm chứng bằng tài liệu chuyên môn, hướng dẫn điều trị và quy định hiện hành.",
+      "Nâng cấp từ bán thuốc sang tư vấn dùng thuốc an toàn, quản lý bệnh mạn tính, dược lâm sàng và chăm sóc người bệnh.",
+      "Học phân tích dữ liệu bán hàng, tồn kho, hạn dùng và hành vi mua thuốc nếu làm nhà thuốc hoặc chuỗi bán lẻ.",
+      "Phát triển kỹ năng giao tiếp, giải thích rủi ro và hướng dẫn tuân thủ điều trị cho người bệnh.",
+      "Cập nhật GPP, quản lý chất lượng, cảnh giác dược và các quy định mới trong hành nghề dược."
+    ]
+  },
+  "forecast": [
+    [
+      "Chuỗi nhà thuốc tiếp tục chuyên nghiệp hóa",
+      "Các chuỗi bán lẻ dược phẩm lớn làm tăng nhu cầu dược sĩ có kỹ năng tư vấn, quản lý tồn kho, vận hành cửa hàng và tuân thủ GPP."
+    ],
+    [
+      "Dược lâm sàng ngày càng quan trọng",
+      "Bệnh viện và hệ thống y tế hiện đại cần dược sĩ tham gia sâu hơn vào sử dụng thuốc an toàn, quản lý kháng sinh, cảnh giác dược và giảm sai sót thuốc."
+    ],
+    [
+      "Công việc dược sĩ sẽ được số hóa mạnh hơn",
+      "Phần mềm quản lý thuốc, đơn thuốc điện tử, dữ liệu tồn kho, cảnh báo tương tác và AI tra cứu thuốc sẽ thay đổi cách dược sĩ làm việc."
+    ],
+    [
+      "Dược sĩ chỉ bán thuốc máy móc sẽ giảm lợi thế",
+      "Người không cập nhật chuyên môn, pháp lý, kỹ năng tư vấn và công nghệ sẽ khó cạnh tranh với chuỗi nhà thuốc, hệ thống bệnh viện và công cụ số."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Trình dược viên",
+      "url": "/nghe-nghiep/trinh-duoc-vien",
+      "desc": "Phù hợp dược sĩ có khả năng giao tiếp, hiểu sản phẩm, thích thị trường, bán hàng chuyên môn và làm việc với bác sĩ, nhà thuốc hoặc bệnh viện."
+    },
+    {
+      "title": "Công nghệ thực phẩm",
+      "url": "/nghe-nghiep/cong-nghe-thuc-pham",
+      "desc": "Phù hợp người có nền tảng hóa sinh, kiểm nghiệm, an toàn sản phẩm, chất lượng và muốn chuyển sang ngành thực phẩm, thực phẩm chức năng hoặc dinh dưỡng."
+    }
+  ],
+  "market": [
+    [
+      "Thành phố Hồ Chí Minh mở rộng",
+      "Rất cao",
+      "Sau sắp xếp đơn vị hành chính, TP.HCM mở rộng là trung tâm lớn về bệnh viện, chuỗi nhà thuốc, doanh nghiệp dược, logistics dược và nhu cầu chăm sóc sức khỏe đô thị."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều bệnh viện tuyến trung ương, trường đào tạo y dược, doanh nghiệp dược, chuỗi nhà thuốc và cơ quan quản lý."
+    ],
+    [
+      "Đà Nẵng mới",
+      "Cao",
+      "Là trung tâm y tế, dịch vụ và du lịch khu vực miền Trung; có nhu cầu dược sĩ tại bệnh viện, nhà thuốc, phòng khám và hệ thống bán lẻ."
+    ],
+    [
+      "Cần Thơ mới",
+      "Cao",
+      "Đóng vai trò trung tâm y tế và thương mại dược của vùng Đồng bằng sông Cửu Long sau sắp xếp hành chính."
+    ],
+    [
+      "Hải Phòng mới",
+      "Cao",
+      "Nhu cầu đến từ bệnh viện, khu công nghiệp, dân cư đô thị, chuỗi nhà thuốc và hệ thống phân phối dược tại vùng duyên hải phía Bắc."
+    ],
+    [
+      "Đồng Nai mới",
+      "Trung bình – cao",
+      "Khu vực công nghiệp và dân cư lớn tạo nhu cầu về nhà thuốc, phòng khám, bệnh viện, chăm sóc sức khỏe người lao động và phân phối dược."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực chính đến từ trách nhiệm chuyên môn, sai sót thuốc, tương tác thuốc, khiếu nại khách hàng và quy định pháp lý.",
+        "Dược sĩ nhà thuốc có thể phải đứng nhiều, làm theo ca, làm cuối tuần hoặc ngày lễ.",
+        "Dược sĩ bệnh viện và dược sĩ lâm sàng chịu áp lực cao hơn về an toàn người bệnh, phối hợp liên khoa và hồ sơ chuyên môn."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nhà thuốc và chuỗi bán lẻ thường làm theo ca nên có thể linh hoạt nhưng vẫn có ca tối, cuối tuần hoặc ngày lễ.",
+        "Bệnh viện có môi trường ổn định hơn nhưng tùy khoa và đơn vị có thể có trực, kiểm kê hoặc giai đoạn cao điểm.",
+        "Khi lên quản lý nhà thuốc, trưởng khoa dược hoặc giám đốc dược, thời gian chủ động hơn nhưng trách nhiệm và áp lực tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Đứng lâu, nói nhiều và làm theo ca có thể gây mệt mỏi, đau chân, khàn giọng hoặc rối loạn nhịp sinh hoạt.",
+        "Môi trường bệnh viện có nguy cơ tiếp xúc với bệnh truyền nhiễm, hóa chất hoặc áp lực tinh thần.",
+        "Cần duy trì vệ sinh nghề nghiệp, nghỉ ngơi hợp lý, quản lý stress và tuân thủ an toàn khi xử lý thuốc."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Dược sĩ giỏi không chỉ nhớ tên thuốc mà phải biết hỏi đúng thông tin, phát hiện rủi ro và tư vấn dễ hiểu.",
+        "Bán thuốc không đúng phạm vi có thể tạo rủi ro lớn cho người bệnh và cho chính dược sĩ.",
+        "Muốn thu nhập cao cần đi lên quản lý, dược lâm sàng, chất lượng, chuỗi nhà thuốc, doanh nghiệp dược hoặc vai trò chiến lược hơn."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học thuộc tên biệt dược mà không hiểu hoạt chất, cơ chế, liều dùng và chống chỉ định.",
+    "Tư vấn thuốc quá nhanh, không hỏi đủ thông tin về tuổi, bệnh nền, thai kỳ, dị ứng, thuốc đang dùng hoặc triệu chứng nguy hiểm.",
+    "Không cập nhật quy định GPP, thuốc kê đơn, thuốc kiểm soát đặc biệt và yêu cầu chứng chỉ hành nghề.",
+    "Xem nhẹ kỹ năng giao tiếp, khiến người bệnh không hiểu đúng cách dùng thuốc hoặc không tuân thủ điều trị.",
+    "Không học công nghệ quản lý nhà thuốc, dữ liệu tồn kho, cảnh giác dược và tiếng Anh chuyên ngành."
+  ],
+  "faq": [
+    [
+      "Nghề dược sĩ có dễ xin việc không?",
+      "Có. Dược sĩ có nhiều cơ hội tại nhà thuốc, chuỗi bán lẻ dược phẩm, bệnh viện, phòng khám, doanh nghiệp dược và hệ thống phân phối. Tuy nhiên, vị trí tốt yêu cầu chuyên môn chắc, giao tiếp tốt, tuân thủ quy định và có chứng chỉ phù hợp."
+    ],
+    [
+      "Dược sĩ nhà thuốc và dược sĩ bệnh viện khác nhau thế nào?",
+      "Dược sĩ nhà thuốc tập trung tư vấn trực tiếp, bán thuốc, chăm sóc khách hàng và quản lý tồn kho. Dược sĩ bệnh viện tập trung cấp phát, quản lý thuốc, phối hợp với khoa lâm sàng, quy trình bệnh viện và an toàn sử dụng thuốc."
+    ],
+    [
+      "Dược sĩ lâm sàng có khó không?",
+      "Khó hơn mặt bằng chung vì cần nền tảng dược lý điều trị, khả năng đọc hồ sơ bệnh án, rà soát tương tác thuốc, trao đổi với bác sĩ và tư vấn người bệnh trong các tình huống phức tạp."
+    ],
+    [
+      "Mất bao lâu để lên quản lý nhà thuốc?",
+      "Thông thường cần khoảng 2–5 năm nếu dược sĩ có chuyên môn tốt, tư vấn tốt, hiểu vận hành nhà thuốc, quản lý tồn kho, doanh thu, nhân sự và tiêu chuẩn GPP."
+    ],
+    [
+      "Mất bao lâu để lên trưởng khoa dược?",
+      "Thường cần nhiều năm kinh nghiệm trong dược bệnh viện, năng lực quản lý khoa, hiểu cung ứng thuốc, quản lý danh mục, đấu thầu, chất lượng, dược lâm sàng và có uy tín chuyên môn."
+    ],
+    [
+      "AI có thay thế dược sĩ không?",
+      "AI sẽ hỗ trợ mạnh trong tra cứu thuốc, cảnh báo tương tác, quản lý tồn kho và soạn hướng dẫn dùng thuốc. Tuy nhiên, trách nhiệm tư vấn, đánh giá tình huống người bệnh, quyết định chuyên môn và tuân thủ pháp lý vẫn cần dược sĩ."
+    ],
+    [
+      "Người học cao đẳng dược có phát triển được không?",
+      "Có, đặc biệt ở nhà thuốc, quầy thuốc, bán lẻ dược phẩm và một số vị trí vận hành. Tuy nhiên, để đi xa vào dược lâm sàng, quản lý khoa dược, nghiên cứu, chất lượng hoặc vị trí chuyên môn cao, bằng đại học dược thường có lợi thế lớn."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Dược Hà Nội",
+      "strength": "Một trong những cơ sở đào tạo dược uy tín, mạnh về dược học, dược lâm sàng, quản lý dược, kiểm nghiệm và nghiên cứu dược.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược TP.HCM",
+      "strength": "Mạnh về đào tạo dược sĩ, y dược lâm sàng, bệnh viện, chăm sóc sức khỏe và môi trường thực hành chuyên môn.",
+      "url": ""
+    },
+    {
+      "name": "Khoa Y – Đại học Quốc gia TP.HCM",
+      "strength": "Phù hợp người muốn học dược trong môi trường đại học đa ngành, gắn với khoa học sức khỏe và nghiên cứu.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược Cần Thơ",
+      "strength": "Có vai trò quan trọng trong đào tạo nhân lực y dược cho khu vực Đồng bằng sông Cửu Long.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Y Dược Huế",
+      "strength": "Mạnh về đào tạo y dược khu vực miền Trung, phù hợp người muốn theo dược bệnh viện, nhà thuốc hoặc chăm sóc sức khỏe.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Dược sĩ là nghề ổn định, có ý nghĩa xã hội cao và nhiều hướng phát triển trong nhà thuốc, bệnh viện, dược lâm sàng, chuỗi bán lẻ dược phẩm và quản lý dược. Tuy nhiên, đây là nghề đòi hỏi trách nhiệm chuyên môn và đạo đức rất cao vì sai sót thuốc có thể ảnh hưởng trực tiếp đến sức khỏe người bệnh. Người muốn đi xa cần vượt khỏi việc bán thuốc hoặc cấp phát đơn thuần, nâng cấp lên tư vấn dùng thuốc an toàn, dược lâm sàng, quản lý chất lượng, quản lý nhà thuốc, quản trị khoa dược, công nghệ và tuân thủ pháp lý."
+}

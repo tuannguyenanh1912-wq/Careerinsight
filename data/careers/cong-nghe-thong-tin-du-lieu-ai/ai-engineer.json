@@ -1,0 +1,729 @@
+{
+  "context": {
+    "field": "Công nghệ thông tin – Dữ liệu – AI",
+    "fieldUrl": "/linh-vuc/cong-nghe-thong-tin-du-lieu-ai",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "AI Engineer (Kỹ sư AI)",
+  "lead": "AI Engineer là nghề phù hợp với người có nền tảng lập trình tốt, tư duy toán – dữ liệu vững, thích xây dựng hệ thống thông minh và muốn đưa AI vào sản phẩm thực tế. Đây là nghề có tiềm năng thu nhập cao nhưng cạnh tranh mạnh, đòi hỏi người làm không chỉ biết mô hình AI mà còn phải hiểu dữ liệu, phần mềm, hạ tầng, triển khai, đánh giá chất lượng và rủi ro khi AI vận hành trong doanh nghiệp. Để đi xa, AI Engineer cần vượt khỏi việc thử mô hình, phát triển năng lực xây hệ thống AI ổn định, an toàn, có khả năng mở rộng và tạo giá trị kinh doanh thật.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "10/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "8/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "9/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Tư duy logic mạnh",
+        "ci-good"
+      ],
+      [
+        "Giỏi lập trình",
+        "ci-good"
+      ],
+      [
+        "Thích dữ liệu và mô hình",
+        "ci-good"
+      ],
+      [
+        "Cần học liên tục",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người ngại toán và kỹ thuật sâu",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Logic kỹ thuật",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy nghiên cứu",
+        "Cao"
+      ]
+    ],
+    "success_traits": [
+      "Không chỉ dùng mô hình có sẵn mà hiểu cách dữ liệu, thuật toán và hệ thống vận hành cùng nhau.",
+      "Có nền tảng lập trình tốt, đặc biệt với Python, xử lý dữ liệu, API và triển khai hệ thống.",
+      "Biết đánh giá chất lượng mô hình bằng chỉ số phù hợp thay vì chỉ nhìn kết quả demo.",
+      "Hiểu rủi ro khi AI vận hành thực tế như sai lệch dữ liệu, bảo mật, chi phí, độ trễ và trải nghiệm người dùng.",
+      "Có khả năng làm việc với kỹ sư phần mềm, Data Scientist, sản phẩm, vận hành và lãnh đạo kinh doanh."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "AI Engineer"
+    ],
+    [
+      "Tên quốc tế",
+      "AI Engineer / Machine Learning Engineer"
+    ],
+    [
+      "Lĩnh vực",
+      "Công nghệ thông tin – dữ liệu – AI"
+    ],
+    [
+      "Nhóm tính chất",
+      "Kỹ thuật, dữ liệu, mô hình AI, phần mềm, triển khai hệ thống"
+    ],
+    [
+      "Thời gian ổn định",
+      "3–5 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "24–42"
+    ],
+    [
+      "Môi trường",
+      "Công ty công nghệ, phòng AI, phòng dữ liệu, sản phẩm số, ngân hàng, thương mại điện tử, doanh nghiệp chuyển đổi số"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Cao"
+    ],
+    [
+      "Cập nhật công nghệ",
+      "Rất cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kỹ sư phần mềm, Data Scientist, kỹ sư dữ liệu, DevOps, Product Manager, chuyên gia bảo mật, nhóm vận hành, lãnh đạo sản phẩm và kinh doanh"
+    ]
+  ],
+  "path": [
+    {
+      "key": "ai-engineer",
+      "title": "AI Engineer",
+      "income": "20–45 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề kỹ sư AI, thường phụ trách xây dựng mô hình ứng dụng, xử lý dữ liệu, thử nghiệm thuật toán, tích hợp AI vào sản phẩm hoặc hỗ trợ triển khai các tính năng AI cơ bản.",
+      "insight": "Đây là giai đoạn xây nền. Người mới không nên chỉ chạy mô hình theo hướng dẫn mà cần hiểu dữ liệu đầu vào, chỉ số đánh giá, cách tích hợp vào phần mềm và giới hạn của mô hình trong môi trường thực tế.",
+      "tasks": [
+        "Xử lý và chuẩn bị dữ liệu cho mô hình AI",
+        "Huấn luyện, đánh giá và tinh chỉnh mô hình cơ bản",
+        "Tích hợp mô hình AI vào ứng dụng hoặc hệ thống nội bộ",
+        "Viết mã thử nghiệm, kiểm tra lỗi và ghi lại kết quả",
+        "Phối hợp với Data Scientist, lập trình viên và nhóm sản phẩm"
+      ],
+      "skills": [
+        "Python",
+        "Học máy cơ bản",
+        "Xử lý dữ liệu",
+        "API",
+        "Tư duy kiểm thử mô hình"
+      ],
+      "next": [
+        "Nắm chắc Python, cấu trúc dữ liệu, xử lý dữ liệu và lập trình phần mềm cơ bản",
+        "Hiểu học máy, học sâu, mô hình ngôn ngữ lớn và cách đánh giá mô hình",
+        "Biết triển khai mô hình thành API hoặc dịch vụ có thể sử dụng được",
+        "Hiểu dữ liệu huấn luyện, dữ liệu kiểm thử và nguy cơ sai lệch kết quả",
+        "Rèn khả năng đọc tài liệu kỹ thuật và thử nghiệm công nghệ mới có chọn lọc"
+      ],
+      "fdi": {
+        "salary": "35–70 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu kỹ thuật, nghiên cứu mô hình, hướng dẫn triển khai và trao đổi công việc bằng tiếng Anh.",
+        "skills": "Python, học máy, học sâu, API, Docker, Git, nền tảng đám mây và khả năng làm việc với dữ liệu.",
+        "discipline": "Yêu cầu cao về kiểm thử, bảo mật dữ liệu, tài liệu kỹ thuật, chuẩn mã nguồn và khả năng phối hợp với nhóm quốc tế."
+      }
+    },
+    {
+      "key": "senior-ai-engineer",
+      "title": "AI Engineer cấp cao",
+      "income": "45–90 triệu/tháng",
+      "desc": "Vị trí có khả năng thiết kế giải pháp AI phức tạp hơn, tối ưu mô hình, triển khai hệ thống ổn định và xử lý các vấn đề thực tế như hiệu năng, chi phí, dữ liệu, bảo mật và độ tin cậy.",
+      "insight": "Đây là bước chuyển từ người thử mô hình sang người xây hệ thống AI có thể vận hành thật. AI Engineer cấp cao cần biết chọn giải pháp phù hợp, không chạy theo mô hình mới nếu không tạo giá trị hoặc khó triển khai.",
+      "tasks": [
+        "Thiết kế giải pháp AI cho bài toán sản phẩm hoặc kinh doanh",
+        "Tối ưu mô hình về độ chính xác, tốc độ, chi phí và khả năng mở rộng",
+        "Triển khai mô hình vào hệ thống sản xuất",
+        "Theo dõi chất lượng mô hình sau khi vận hành",
+        "Hướng dẫn kỹ sư mới và rà soát giải pháp kỹ thuật"
+      ],
+      "skills": [
+        "Thiết kế hệ thống AI",
+        "Học sâu",
+        "Triển khai mô hình",
+        "Tối ưu hiệu năng",
+        "Giám sát chất lượng mô hình"
+      ],
+      "next": [
+        "Hiểu sâu kiến trúc hệ thống AI và vòng đời mô hình",
+        "Biết đánh đổi giữa độ chính xác, chi phí, tốc độ và độ ổn định",
+        "Có khả năng hướng dẫn kỹ sư trẻ và thiết lập tiêu chuẩn kỹ thuật",
+        "Biết làm việc với sản phẩm để chuyển yêu cầu kinh doanh thành giải pháp AI",
+        "Rèn kỹ năng đánh giá rủi ro AI trước khi đưa vào vận hành"
+      ],
+      "fdi": {
+        "salary": "70–140 triệu/tháng",
+        "english": "Cần tiếng Anh tốt để đọc tài liệu chuyên sâu, viết tài liệu kỹ thuật, trình bày giải pháp và phối hợp với nhóm quốc tế.",
+        "skills": "Mô hình ngôn ngữ lớn, học sâu, xử lý ngôn ngữ tự nhiên, thị giác máy tính, MLOps, nền tảng đám mây và bảo mật dữ liệu.",
+        "discipline": "Áp lực cao về chất lượng mô hình, độ ổn định hệ thống, chi phí vận hành và trách nhiệm với sản phẩm thực tế."
+      }
+    },
+    {
+      "key": "ai-team-lead",
+      "title": "Trưởng nhóm AI",
+      "income": "80–150 triệu/tháng",
+      "desc": "Quản lý kỹ thuật của một nhóm AI, chịu trách nhiệm định hướng giải pháp, phân công công việc, kiểm soát chất lượng mô hình và đảm bảo dự án AI phục vụ đúng mục tiêu sản phẩm hoặc kinh doanh.",
+      "insight": "Trưởng nhóm AI cần chuyển từ làm kỹ thuật cá nhân sang dẫn dắt nhóm xây giải pháp. Vai trò này đòi hỏi vừa hiểu mô hình, vừa hiểu hệ thống phần mềm, dữ liệu, sản phẩm và cách quản lý kỳ vọng của các bên liên quan.",
+      "tasks": [
+        "Phân công công việc cho nhóm AI",
+        "Định hướng kiến trúc và phương án kỹ thuật",
+        "Kiểm soát chất lượng mô hình, dữ liệu và kết quả thử nghiệm",
+        "Làm việc với sản phẩm, kỹ thuật, dữ liệu và lãnh đạo phòng ban",
+        "Huấn luyện thành viên về phương pháp thử nghiệm và triển khai AI"
+      ],
+      "skills": [
+        "Lãnh đạo kỹ thuật",
+        "Quản lý dự án AI",
+        "Thiết kế giải pháp",
+        "Kiểm soát chất lượng mô hình",
+        "Giao tiếp liên phòng ban"
+      ],
+      "next": [
+        "Biết xây dựng quy trình phát triển và triển khai AI cho nhóm",
+        "Có khả năng quản lý rủi ro dữ liệu, mô hình và vận hành",
+        "Hiểu ưu tiên kinh doanh để chọn bài toán AI có giá trị thật",
+        "Rèn kỹ năng phát triển năng lực đội nhóm và đánh giá hiệu suất kỹ thuật",
+        "Biết làm việc với lãnh đạo để giải thích giới hạn, chi phí và tác động của AI"
+      ],
+      "fdi": {
+        "salary": "130–220 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày giải pháp, viết tài liệu và phối hợp với nhóm AI, dữ liệu hoặc sản phẩm quốc tế.",
+        "skills": "Lãnh đạo kỹ thuật AI, MLOps, quản lý mô hình, quản lý dữ liệu, kiến trúc hệ thống, bảo mật và đánh giá rủi ro.",
+        "discipline": "Yêu cầu cao về chất lượng đầu ra, quản trị thử nghiệm, chuẩn hóa quy trình và trách nhiệm với quyết định kỹ thuật của nhóm."
+      }
+    },
+    {
+      "key": "ai-manager",
+      "title": "Quản lý AI",
+      "income": "120–250 triệu/tháng",
+      "desc": "Vai trò quản lý cấp trung hoặc cấp cao, chịu trách nhiệm chiến lược ứng dụng AI, đội ngũ AI, ngân sách, lộ trình sản phẩm AI, tiêu chuẩn triển khai và tác động thực tế đến doanh nghiệp.",
+      "insight": "Ở cấp quản lý AI, trọng tâm không còn là tự mình xây mô hình mà là chọn đúng bài toán, xây đội phù hợp, quản lý nguồn lực, kiểm soát rủi ro và đảm bảo AI tạo giá trị đo được cho tổ chức.",
+      "tasks": [
+        "Xây dựng lộ trình ứng dụng AI cho sản phẩm hoặc doanh nghiệp",
+        "Quản lý đội ngũ AI Engineer, Data Scientist và kỹ sư dữ liệu liên quan",
+        "Ưu tiên dự án AI theo giá trị kinh doanh, chi phí và rủi ro",
+        "Thiết lập tiêu chuẩn triển khai, kiểm thử và giám sát mô hình",
+        "Phối hợp với lãnh đạo sản phẩm, công nghệ, dữ liệu, bảo mật và pháp chế"
+      ],
+      "skills": [
+        "Chiến lược AI",
+        "Quản lý con người",
+        "Quản trị rủi ro AI",
+        "Quản lý ngân sách kỹ thuật",
+        "Ra quyết định dựa trên dữ liệu"
+      ],
+      "next": [
+        "Hiểu chiến lược doanh nghiệp và cách AI tạo lợi thế cạnh tranh",
+        "Biết quản trị dữ liệu, bảo mật, tuân thủ và rủi ro khi triển khai AI",
+        "Có khả năng làm việc trực tiếp với lãnh đạo cấp cao và các phòng ban không chuyên kỹ thuật",
+        "Phát triển năng lực xây tổ chức AI bền vững thay vì chỉ làm dự án thử nghiệm",
+        "Biết đo lường hiệu quả đầu tư AI bằng chỉ số kinh doanh rõ ràng"
+      ],
+      "fdi": {
+        "salary": "200–400 triệu/tháng",
+        "english": "Cần tiếng Anh chuyên nghiệp để quản lý nhóm quốc tế, báo cáo chiến lược AI và làm việc với lãnh đạo hoặc đối tác nước ngoài.",
+        "skills": "Chiến lược AI, quản trị mô hình, quản trị dữ liệu, bảo mật AI, quản lý đội nhóm, quản lý sản phẩm AI và quản trị thay đổi.",
+        "discipline": "Chuẩn mực làm việc cao, chịu trách nhiệm về ngân sách, chất lượng, rủi ro, bảo mật dữ liệu và hiệu quả kinh doanh của AI."
+      }
+    },
+    {
+      "key": "chief-ai-officer",
+      "title": "Giám đốc AI",
+      "income": "250–800+ triệu/tháng",
+      "desc": "Cấp cao trong lộ trình AI, chịu trách nhiệm định hướng chiến lược AI, năng lực AI toàn doanh nghiệp, quản trị dữ liệu – mô hình, rủi ro, đầu tư công nghệ và tác động của AI đến tăng trưởng, vận hành và sản phẩm.",
+      "insight": "Ở cấp giám đốc AI, mô hình và công cụ chỉ là nền tảng. Điều quan trọng hơn là tầm nhìn chiến lược, năng lực xây tổ chức AI, quản trị rủi ro, đạo đức, dữ liệu, bảo mật và khả năng biến AI thành lợi thế cạnh tranh thật.",
+      "tasks": [
+        "Xây dựng chiến lược AI cấp doanh nghiệp",
+        "Định hướng danh mục dự án AI theo giá trị kinh doanh",
+        "Quản trị dữ liệu, mô hình, rủi ro, bảo mật và tuân thủ liên quan đến AI",
+        "Làm việc với ban lãnh đạo để đưa AI vào sản phẩm, vận hành và mô hình kinh doanh",
+        "Xây dựng văn hóa ứng dụng AI có trách nhiệm trong toàn tổ chức"
+      ],
+      "skills": [
+        "Lãnh đạo AI cấp cao",
+        "Chiến lược công nghệ",
+        "Quản trị dữ liệu và mô hình",
+        "Quản trị rủi ro AI",
+        "Tư duy điều hành"
+      ],
+      "next": [
+        "Mở rộng phạm vi lãnh đạo sang chiến lược AI và dữ liệu toàn doanh nghiệp",
+        "Xây dựng hệ thống quản trị AI, bảo mật dữ liệu, tuân thủ và đạo đức AI cấp tổ chức",
+        "Tham gia hoạch định chiến lược tăng trưởng, sản phẩm, vận hành và năng suất dựa trên AI",
+        "Phát triển năng lực điều hành cấp cao để tạo ảnh hưởng ở ban lãnh đạo hoặc hội đồng tư vấn chiến lược",
+        "Xây dựng năng lực AI bền vững trong tổ chức thay vì phụ thuộc vào dự án thử nghiệm hoặc công cụ ngắn hạn"
+      ],
+      "fdi": {
+        "salary": "400 triệu – 1 tỷ+ /tháng tùy quy mô doanh nghiệp",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức điều hành, có thể trình bày chiến lược AI với tập đoàn, nhà đầu tư, đối tác công nghệ và lãnh đạo quốc tế.",
+        "skills": "Chiến lược AI, quản trị AI, dữ liệu, bảo mật, sản phẩm AI, lãnh đạo tổ chức, đầu tư công nghệ và quản trị thay đổi.",
+        "discipline": "Áp lực rất cao, yêu cầu minh bạch, kiểm soát rủi ro, trách nhiệm với dữ liệu, uy tín doanh nghiệp và tác động dài hạn của AI."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "ky-su-ai",
+      "title": "Kỹ sư AI",
+      "short": "Xây dựng, huấn luyện, đánh giá và tích hợp mô hình AI vào sản phẩm hoặc hệ thống doanh nghiệp.",
+      "subtitle": "Vị trí trung tâm trong nghề AI Engineer.",
+      "role": "Biến các mô hình AI thành tính năng, dịch vụ hoặc giải pháp có thể sử dụng trong thực tế.",
+      "responsibilities": [
+        "Đảm bảo mô hình AI hoạt động đúng với bài toán cần giải quyết.",
+        "Kiểm tra dữ liệu, chất lượng đầu ra và rủi ro sai lệch.",
+        "Phối hợp với kỹ sư phần mềm, dữ liệu, sản phẩm và vận hành để đưa AI vào hệ thống."
+      ],
+      "tasks": [
+        "Chuẩn bị dữ liệu cho mô hình.",
+        "Huấn luyện và đánh giá mô hình AI.",
+        "Tích hợp mô hình vào API hoặc sản phẩm.",
+        "Theo dõi lỗi, độ chính xác, chi phí và phản hồi người dùng."
+      ],
+      "skills": [
+        "Python",
+        "Học máy",
+        "Học sâu",
+        "API",
+        "Kiểm thử mô hình"
+      ],
+      "degree": [
+        "Đại học hoặc cao học ngành công nghệ thông tin, khoa học máy tính, khoa học dữ liệu, AI, toán ứng dụng hoặc ngành kỹ thuật liên quan.",
+        "Có thể đi từ lập trình phần mềm hoặc Data Scientist nếu có nền tảng lập trình, dữ liệu và mô hình tốt."
+      ],
+      "day": [
+        "Sáng kiểm tra kết quả thử nghiệm, lỗi mô hình hoặc yêu cầu mới từ sản phẩm.",
+        "Trong ngày xử lý dữ liệu, huấn luyện mô hình, viết mã tích hợp và kiểm tra đầu ra.",
+        "Cuối ngày ghi lại kết quả thử nghiệm, cập nhật tiến độ và trao đổi với nhóm kỹ thuật."
+      ],
+      "next": "Muốn phát triển cần học sâu hơn về thiết kế hệ thống AI, triển khai mô hình, MLOps, bảo mật dữ liệu và đánh giá chất lượng mô hình."
+    },
+    {
+      "key": "ky-su-hoc-may-ung-dung",
+      "title": "Kỹ sư học máy ứng dụng",
+      "short": "Áp dụng học máy vào các bài toán thực tế như dự đoán, phân loại, gợi ý, phát hiện bất thường hoặc tối ưu vận hành.",
+      "subtitle": "Phù hợp người thích mô hình, dữ liệu và bài toán kinh doanh thực tế.",
+      "role": "Xây dựng các mô hình học máy phục vụ dự báo, phân loại, xếp hạng, gợi ý hoặc tự động hóa quyết định.",
+      "responsibilities": [
+        "Chọn phương pháp học máy phù hợp với dữ liệu và mục tiêu.",
+        "Đánh giá mô hình bằng chỉ số đúng với bài toán.",
+        "Phối hợp với dữ liệu và sản phẩm để đưa mô hình vào quy trình thực tế."
+      ],
+      "tasks": [
+        "Khám phá và làm sạch dữ liệu.",
+        "Xây dựng mô hình dự đoán hoặc phân loại.",
+        "So sánh nhiều phương án mô hình.",
+        "Theo dõi hiệu quả mô hình sau triển khai."
+      ],
+      "skills": [
+        "Học máy",
+        "Thống kê ứng dụng",
+        "Python",
+        "Xử lý dữ liệu",
+        "Đánh giá mô hình"
+      ],
+      "degree": [
+        "Khoa học máy tính, khoa học dữ liệu, toán ứng dụng, thống kê, AI hoặc ngành kỹ thuật liên quan.",
+        "Ưu tiên người có nền tảng xác suất, thống kê và kinh nghiệm làm việc với dữ liệu thực tế."
+      ],
+      "day": [
+        "Sáng kiểm tra dữ liệu và kết quả mô hình đang thử nghiệm.",
+        "Trong ngày xây dựng đặc trưng dữ liệu, huấn luyện mô hình và so sánh chỉ số.",
+        "Cuối ngày tổng hợp phát hiện, ghi chú giới hạn mô hình và đề xuất bước thử nghiệm tiếp theo."
+      ],
+      "next": "Có thể phát triển lên AI Engineer cấp cao, Data Scientist cấp cao, trưởng nhóm AI hoặc chuyên gia mô hình ứng dụng."
+    },
+    {
+      "key": "ky-su-trien-khai-ai",
+      "title": "Kỹ sư triển khai AI",
+      "short": "Đưa mô hình AI từ môi trường thử nghiệm vào hệ thống thật, đảm bảo ổn định, an toàn, có thể giám sát và mở rộng.",
+      "subtitle": "Phù hợp người mạnh về phần mềm, hạ tầng, API và vận hành hệ thống.",
+      "role": "Thiết kế quy trình triển khai mô hình AI để mô hình có thể chạy ổn định trong sản phẩm hoặc hệ thống doanh nghiệp.",
+      "responsibilities": [
+        "Đảm bảo mô hình AI được triển khai an toàn và ổn định.",
+        "Theo dõi hiệu năng, lỗi, độ trễ, chi phí và chất lượng mô hình sau triển khai.",
+        "Phối hợp với DevOps, kỹ sư phần mềm và nhóm dữ liệu."
+      ],
+      "tasks": [
+        "Đóng gói mô hình thành dịch vụ.",
+        "Xây dựng API phục vụ mô hình.",
+        "Thiết lập giám sát chất lượng mô hình.",
+        "Tối ưu tốc độ phản hồi và chi phí hạ tầng."
+      ],
+      "skills": [
+        "API",
+        "Docker",
+        "MLOps",
+        "Điện toán đám mây",
+        "Giám sát hệ thống"
+      ],
+      "degree": [
+        "Công nghệ thông tin, kỹ thuật phần mềm, khoa học máy tính, hệ thống thông tin hoặc ngành kỹ thuật liên quan.",
+        "Ưu tiên người từng làm Backend, DevOps hoặc kỹ sư hạ tầng và muốn chuyển sang AI."
+      ],
+      "day": [
+        "Sáng kiểm tra trạng thái dịch vụ AI, lỗi hệ thống và chi phí vận hành.",
+        "Trong ngày triển khai mô hình, tối ưu API, kiểm tra log và phối hợp với nhóm kỹ thuật.",
+        "Cuối ngày cập nhật tài liệu triển khai, cảnh báo vận hành và kế hoạch tối ưu."
+      ],
+      "next": "Có thể phát triển lên AI Engineer cấp cao, MLOps Engineer, trưởng nhóm AI hoặc kiến trúc sư hệ thống AI."
+    }    
+  ],
+  "skills": [
+    {
+      "name": "Python",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Học máy và học sâu",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Xử lý dữ liệu",
+      "level": "88%",
+      "percent": "88%",
+      "url": ""
+    },
+    {
+      "name": "Triển khai mô hình AI",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Thiết kế hệ thống AI",
+      "level": "82%",
+      "percent": "82%",
+      "url": ""
+    },
+    {
+      "name": "Đánh giá và giám sát mô hình",
+      "level": "80%",
+      "percent": "80%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Ngôn ngữ và thư viện",
+      "items": [
+        {
+          "text": "Python",
+          "url": ""
+        },
+        {
+          "text": "PyTorch",
+          "url": ""
+        },
+        {
+          "text": "TensorFlow",
+          "url": ""
+        },
+        {
+          "text": "scikit-learn",
+          "url": ""
+        },
+        {
+          "text": "Pandas",
+          "url": ""
+        },
+        {
+          "text": "NumPy",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Triển khai và hạ tầng",
+      "items": [
+        {
+          "text": "Docker",
+          "url": ""
+        },
+        {
+          "text": "Kubernetes",
+          "url": ""
+        },
+        {
+          "text": "FastAPI",
+          "url": ""
+        },
+        {
+          "text": "MLflow",
+          "url": ""
+        },
+        {
+          "text": "AWS / Azure / Google Cloud",
+          "url": ""
+        },
+        {
+          "text": "Git",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ và lợi thế thêm",
+      "items": [
+        {
+          "text": "Google Professional Machine Learning Engineer",
+          "url": ""
+        },
+        {
+          "text": "AWS Machine Learning Specialty",
+          "url": ""
+        },
+        {
+          "text": "Microsoft Azure AI Engineer",
+          "url": ""
+        },
+        {
+          "text": "DeepLearning.AI",
+          "url": ""
+        },
+        {
+          "text": "Tiếng Anh kỹ thuật AI",
+          "url": ""
+        },
+        {
+          "text": "Kiến thức bảo mật dữ liệu và quản trị AI",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Viết mã thử nghiệm mô hình",
+      "Cao",
+      "AI có thể hỗ trợ tạo mã mẫu, viết hàm huấn luyện, xử lý dữ liệu và thử nghiệm nhanh nhiều phương án kỹ thuật."
+    ],
+    [
+      "Tạo nguyên mẫu AI",
+      "Cao",
+      "Các công cụ AI giúp tạo demo, chatbot, hệ thống hỏi đáp hoặc phân tích văn bản nhanh hơn nhiều so với trước."
+    ],
+    [
+      "Tinh chỉnh mô hình cơ bản",
+      "Trung bình – cao",
+      "AI có thể gợi ý tham số, cấu trúc thử nghiệm và cách đánh giá, nhưng vẫn cần kỹ sư hiểu dữ liệu và mục tiêu thật."
+    ],
+    [
+      "Thiết kế hệ thống AI vận hành ổn định",
+      "Trung bình",
+      "AI có thể hỗ trợ đề xuất kiến trúc, nhưng việc đánh đổi giữa chi phí, độ trễ, bảo mật, dữ liệu và trải nghiệm người dùng vẫn cần con người."
+    ],
+    [
+      "Quản trị rủi ro và trách nhiệm AI",
+      "Thấp",
+      "Các quyết định về dữ liệu nhạy cảm, tuân thủ, đạo đức, an toàn và tác động kinh doanh cần con người có trách nhiệm và hiểu bối cảnh tổ chức."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Không chỉ học mô hình mà phải hiểu lập trình phần mềm, dữ liệu, API, hạ tầng và triển khai thực tế.",
+      "Biết dùng AI như trợ lý lập trình, nghiên cứu và thử nghiệm, nhưng phải tự kiểm tra chất lượng, bảo mật và logic kết quả.",
+      "Phát triển năng lực đánh giá mô hình bằng chỉ số phù hợp với bài toán, không chỉ nhìn kết quả demo.",
+      "Học MLOps, giám sát mô hình, quản trị dữ liệu và kiểm soát chi phí vận hành AI.",
+      "Hiểu sản phẩm và kinh doanh để chọn bài toán AI có giá trị thay vì chạy theo xu hướng công nghệ.",
+      "Rèn tiếng Anh kỹ thuật để đọc tài liệu, nghiên cứu, mô hình mới và làm việc với nhóm quốc tế."
+    ]
+  },
+  "forecast": [
+    [
+      "AI Engineer chỉ biết gọi API sẽ bị cạnh tranh mạnh",
+      "Các tác vụ tạo chatbot đơn giản, dùng mô hình có sẵn hoặc viết mã mẫu sẽ ngày càng dễ làm hơn nhờ công cụ AI."
+    ],
+    [
+      "Nhu cầu với người triển khai AI thực tế sẽ tăng",
+      "Doanh nghiệp cần người đưa AI vào hệ thống thật, kiểm soát chi phí, bảo mật, chất lượng, dữ liệu và trải nghiệm người dùng."
+    ],
+    [
+      "MLOps và quản trị AI trở thành lợi thế lớn",
+      "Khi nhiều mô hình được đưa vào sản phẩm, doanh nghiệp sẽ cần người quản lý vòng đời mô hình, giám sát chất lượng và kiểm soát rủi ro."
+    ],
+    [
+      "AI ứng dụng sẽ chuyên môn hóa theo ngành",
+      "AI trong tài chính, y tế, giáo dục, sản xuất, bán lẻ và pháp lý sẽ cần kỹ sư vừa hiểu công nghệ vừa hiểu bối cảnh ngành."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Data Scientist (Khoa học dữ liệu)",
+      "url": "/nghe-nghiep/data-scientist",
+      "desc": "Phù hợp người muốn đi sâu hơn vào thống kê, mô hình dự đoán, học máy, nghiên cứu dữ liệu và phân tích nâng cao."
+    },
+    {
+      "title": "Lập trình phần mềm",
+      "url": "/nghe-nghiep/lap-trinh-phan-mem",
+      "desc": "Phù hợp người muốn mở rộng hoặc quay về nền tảng kỹ thuật phần mềm, hệ thống, sản phẩm và kiến trúc ứng dụng."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM",
+      "Rất cao",
+      "Nhu cầu lớn từ công ty công nghệ, ngân hàng, thương mại điện tử, tài chính, giáo dục, bán lẻ, logistics và doanh nghiệp chuyển đổi số."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều tập đoàn công nghệ, ngân hàng, viễn thông, viện nghiên cứu, công ty phần mềm và doanh nghiệp lớn ứng dụng AI."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có cơ hội trong công ty phần mềm, dịch vụ công nghệ, sản phẩm số, làm việc từ xa và dự án AI thuê ngoài."
+    ],
+    [
+      "Làm việc từ xa",
+      "Rất cao",
+      "AI Engineer có khả năng làm việc từ xa tốt nếu có tiếng Anh, kỹ năng kỹ thuật vững và kinh nghiệm triển khai sản phẩm thực tế."
+    ],
+    [
+      "Thị trường quốc tế",
+      "Rất cao",
+      "Người có năng lực AI, phần mềm, tiếng Anh và kinh nghiệm MLOps có cơ hội tham gia dự án toàn cầu hoặc làm cho công ty nước ngoài."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực cao vì công nghệ thay đổi nhanh, mô hình mới xuất hiện liên tục và kỳ vọng của doanh nghiệp với AI thường rất lớn.",
+        "Dự án AI dễ gặp tình trạng demo tốt nhưng triển khai thật khó do dữ liệu, chi phí, độ trễ, bảo mật hoặc trải nghiệm người dùng.",
+        "AI Engineer phải xử lý nhiều vấn đề kỹ thuật cùng lúc: dữ liệu, mô hình, phần mềm, hạ tầng, đánh giá và vận hành.",
+        "Áp lực tăng mạnh khi mô hình AI ảnh hưởng trực tiếp đến khách hàng, doanh thu, quyết định tự động hoặc dữ liệu nhạy cảm."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "Nhiều vị trí AI có thể làm linh hoạt hoặc làm từ xa, đặc biệt trong công ty công nghệ và dự án quốc tế.",
+        "Giai đoạn thử nghiệm, triển khai sản phẩm hoặc xử lý lỗi mô hình có thể phải làm thêm giờ.",
+        "Người làm AI cần dành thời gian học liên tục ngoài công việc để không bị tụt hậu.",
+        "Khi lên quản lý AI, thời gian viết mã giảm nhưng áp lực họp, ra quyết định, quản lý con người và ngân sách tăng."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau lưng, đau cổ và căng thẳng tinh thần.",
+        "Áp lực học công nghệ mới liên tục có thể gây cảm giác quá tải nếu không biết chọn lọc.",
+        "Các giai đoạn chạy thử nghiệm, xử lý lỗi triển khai hoặc tối ưu mô hình có thể kéo dài và ảnh hưởng giấc ngủ.",
+        "Cần quản lý thời gian học, nghỉ ngơi, vận động và tránh chạy theo mọi xu hướng AI mới."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "AI Engineer giỏi không phải người chỉ biết dùng mô hình mới nhất mà là người biết đưa AI vào sản phẩm thật.",
+        "Nhiều dự án AI thất bại không vì mô hình yếu mà vì dữ liệu kém, mục tiêu mơ hồ hoặc không có quy trình triển khai.",
+        "Người có nền tảng phần mềm mạnh thường có lợi thế lớn khi làm AI ứng dụng.",
+        "Khả năng giải thích giới hạn của AI cho lãnh đạo và sản phẩm rất quan trọng, vì không phải bài toán nào cũng nên dùng AI."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ học mô hình AI mà không học lập trình phần mềm, API, cơ sở dữ liệu và triển khai hệ thống.",
+    "Chạy theo mô hình mới nhưng không hiểu dữ liệu, chỉ số đánh giá và mục tiêu bài toán.",
+    "Chỉ làm demo đẹp nhưng không kiểm tra chi phí, độ trễ, bảo mật và khả năng vận hành thật.",
+    "Không ghi lại thử nghiệm, dữ liệu, tham số và kết quả khiến mô hình khó kiểm chứng.",
+    "Không học MLOps, giám sát mô hình và quản lý vòng đời mô hình.",
+    "Phụ thuộc quá nhiều vào AI để viết mã mà không tự kiểm tra logic, bảo mật và chất lượng đầu ra.",
+    "Không rèn tiếng Anh kỹ thuật nên khó theo kịp tài liệu, mô hình mới và cơ hội quốc tế."
+  ],
+  "faq": [
+    [
+      "AI Engineer có dễ xin việc không?",
+      "Nhu cầu đang tăng mạnh, nhưng không dễ với người chỉ học vài công cụ hoặc làm demo cơ bản. Vị trí tốt thường yêu cầu nền tảng lập trình, dữ liệu, học máy, triển khai hệ thống và khả năng giải quyết bài toán thực tế."
+    ],
+    [
+      "AI Engineer khác Data Scientist như thế nào?",
+      "Data Scientist thường tập trung nhiều hơn vào phân tích dữ liệu, mô hình, giả thuyết và insight. AI Engineer tập trung nhiều hơn vào xây dựng, tích hợp, triển khai và vận hành hệ thống AI trong sản phẩm hoặc doanh nghiệp."
+    ],
+    [
+      "AI Engineer có cần giỏi toán không?",
+      "Cần nền tảng toán và thống kê đủ tốt để hiểu mô hình, xác suất, hàm mất mát, đánh giá và sai lệch. Tuy nhiên, với AI ứng dụng, lập trình phần mềm, dữ liệu và triển khai hệ thống cũng quan trọng không kém."
+    ],
+    [
+      "Người trái ngành có học AI Engineer được không?",
+      "Có thể, nhưng khó hơn nhiều nếu chưa có nền tảng lập trình và toán. Người trái ngành nên bắt đầu từ Python, cấu trúc dữ liệu, SQL, thống kê cơ bản, học máy, sau đó mới đi vào học sâu, mô hình ngôn ngữ lớn và triển khai AI."
+    ],
+    [
+      "AI có làm AI Engineer mất việc không?",
+      "AI sẽ hỗ trợ mạnh việc viết mã, tạo demo, đọc tài liệu và thử nghiệm mô hình. Nhưng người biết thiết kế hệ thống, kiểm soát dữ liệu, triển khai, giám sát, bảo mật và chịu trách nhiệm với kết quả AI vẫn rất cần thiết."
+    ],
+    [
+      "Nên học AI Engineer từ đâu?",
+      "Nên bắt đầu từ Python, toán và thống kê cơ bản, xử lý dữ liệu, học máy, học sâu, sau đó học API, Docker, nền tảng đám mây, MLOps và xây dự án AI có thể triển khai thật."
+    ],
+    [
+      "AI Engineer có cần biết phần mềm không?",
+      "Có. AI Engineer ứng dụng rất cần nền tảng phần mềm vì mô hình AI phải được tích hợp vào sản phẩm, API, hệ thống dữ liệu, hạ tầng và quy trình vận hành."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Bách khoa Hà Nội",
+      "strength": "Mạnh về khoa học máy tính, trí tuệ nhân tạo, kỹ thuật phần mềm, dữ liệu và nền tảng kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Công nghệ – Đại học Quốc gia Hà Nội",
+      "strength": "Có thế mạnh về công nghệ thông tin, khoa học máy tính, AI, dữ liệu và nghiên cứu kỹ thuật.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Mạnh về kỹ thuật, khoa học máy tính, hệ thống, dữ liệu, AI và công nghệ ứng dụng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học FPT",
+      "strength": "Phù hợp người muốn học thực hành phần mềm, AI ứng dụng, tiếng Anh và làm dự án sớm.",
+      "url": ""
+    },
+    {
+      "name": "Học viện Công nghệ Bưu chính Viễn thông",
+      "strength": "Có nền tảng tốt về công nghệ thông tin, mạng, dữ liệu, AI, an toàn thông tin và viễn thông.",
+      "url": ""
+    }
+  ],
+  "conclusion": "AI Engineer là nghề có tiềm năng thu nhập và cơ hội quốc tế rất lớn, nhưng cũng là một trong những nghề cạnh tranh và thay đổi nhanh nhất trong lĩnh vực công nghệ. Người muốn đi xa không thể chỉ biết dùng mô hình có sẵn hay tạo demo, mà cần xây nền tảng vững về lập trình, dữ liệu, học máy, học sâu, triển khai hệ thống, MLOps, bảo mật, sản phẩm và tư duy kinh doanh. Giá trị dài hạn của AI Engineer nằm ở khả năng biến AI thành hệ thống thật, an toàn, ổn định và tạo tác động rõ ràng cho người dùng hoặc doanh nghiệp."
+}

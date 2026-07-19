@@ -1,0 +1,656 @@
+{
+  "context": {
+    "field": "Xây dựng – Kiến trúc – Nội thất",
+    "fieldUrl": "/linh-vuc/xay-dung-kien-truc-noi-that",
+    "type": "Hồ sơ nghề nghiệp"
+  },
+  "title": "Quy hoạch đô thị",
+  "lead": "Quy hoạch đô thị là nghề phù hợp với người có tư duy không gian, quan tâm đến thành phố, hạ tầng, dân cư, giao thông, môi trường và sự phát triển dài hạn của đô thị. Đây là nghề kết hợp giữa kiến trúc, xây dựng, kinh tế, xã hội, pháp lý và quản lý đất đai. Người làm quy hoạch không chỉ vẽ mặt bằng hay phân khu, mà còn cần hiểu quy chuẩn, chính sách, dữ liệu đô thị, nhu cầu cộng đồng và khả năng triển khai thực tế của dự án.",
+  "planUrl": "/cong-cu/ke-hoach-thang-tien",
+  "compareUrl": "/cong-cu/so-sanh-nghe",
+  "metrics": [
+    {
+      "icon": "ci-icon-stability",
+      "value": "8/10",
+      "label": "Độ ổn định"
+    },
+    {
+      "icon": "ci-icon-income",
+      "value": "7/10",
+      "label": "Thu nhập dài hạn"
+    },
+    {
+      "icon": "ci-icon-ai",
+      "value": "4/10",
+      "label": "AI ảnh hưởng"
+    },
+    {
+      "icon": "ci-icon-competition",
+      "value": "7/10",
+      "label": "Áp lực công việc"
+    }
+  ],
+  "fit": {
+    "chips": [
+      [
+        "Thích đô thị và không gian",
+        "ci-good"
+      ],
+      [
+        "Tư duy hệ thống",
+        "ci-good"
+      ],
+      [
+        "Kiên nhẫn với hồ sơ",
+        "ci-good"
+      ],
+      [
+        "Cần hiểu pháp lý quy hoạch",
+        "ci-warn"
+      ],
+      [
+        "Không hợp người chỉ thích thiết kế nhanh",
+        "ci-risk"
+      ]
+    ],
+    "scores": [
+      [
+        "Hướng nội",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy không gian",
+        "Rất cao"
+      ],
+      [
+        "Giao tiếp",
+        "Trung bình – cao"
+      ],
+      [
+        "Tư duy hệ thống",
+        "Rất cao"
+      ]
+    ],
+    "success_traits": [
+      "Có khả năng nhìn đô thị như một hệ thống gồm đất đai, dân cư, giao thông, hạ tầng, môi trường và kinh tế.",
+      "Đọc hiểu bản đồ, quy chuẩn, chỉ tiêu quy hoạch và hồ sơ pháp lý tốt.",
+      "Biết cân bằng giữa ý tưởng thiết kế, quy định quản lý và khả năng triển khai thực tế.",
+      "Kiên nhẫn với quy trình hồ sơ, góp ý nhiều vòng và làm việc với nhiều bên liên quan."
+    ]
+  },
+  "profile": [
+    [
+      "Tên nghề",
+      "Quy hoạch đô thị"
+    ],
+    [
+      "Tên quốc tế",
+      "Urban Planning"
+    ],
+    [
+      "Lĩnh vực",
+      "Xây dựng – kiến trúc – nội thất"
+    ],
+    [
+      "Nhóm tính chất",
+      "Không gian, đô thị, hạ tầng, pháp lý quy hoạch"
+    ],
+    [
+      "Thời gian ổn định",
+      "4–6 năm"
+    ],
+    [
+      "Độ tuổi phát triển mạnh",
+      "27–45"
+    ],
+    [
+      "Môi trường",
+      "Văn phòng thiết kế, viện quy hoạch, công ty tư vấn, chủ đầu tư, cơ quan quản lý"
+    ],
+    [
+      "Mức độ căng thẳng",
+      "Trung bình – cao"
+    ],
+    [
+      "Cập nhật pháp luật/chính sách",
+      "Cao"
+    ],
+    [
+      "Mạng lưới quan hệ cần xây dựng",
+      "Kiến trúc sư, kỹ sư hạ tầng, giao thông, môi trường, chủ đầu tư, cơ quan quản lý, chuyên gia pháp lý, chuyên viên đất đai"
+    ]
+  ],
+  "path": [
+    {
+      "key": "planning-specialist",
+      "title": "Chuyên viên quy hoạch",
+      "income": "10–18 triệu/tháng",
+      "desc": "Cấp khởi đầu trong nghề quy hoạch, thường tham gia thu thập dữ liệu, vẽ bản đồ, phân tích hiện trạng, thể hiện phương án và hỗ trợ hồ sơ quy hoạch.",
+      "insight": "Đây là giai đoạn xây nền. Người mới cần học cách đọc bản đồ, hiểu chỉ tiêu quy hoạch, quy chuẩn, hiện trạng sử dụng đất và cách một đồ án quy hoạch được lập từ đầu đến cuối.",
+      "tasks": [
+        "Thu thập và xử lý dữ liệu hiện trạng",
+        "Vẽ bản đồ quy hoạch và bản đồ phân tích",
+        "Hỗ trợ lập phương án sử dụng đất, giao thông, hạ tầng",
+        "Chuẩn bị bảng biểu, thuyết minh và hồ sơ trình bày"
+      ],
+      "skills": [
+        "Đọc bản đồ",
+        "AutoCAD",
+        "Tư duy không gian",
+        "Hiểu quy chuẩn quy hoạch cơ bản"
+      ],
+      "next": [
+        "Nắm chắc cấu trúc một đồ án quy hoạch",
+        "Hiểu chỉ tiêu sử dụng đất, mật độ, tầng cao, dân số và hạ tầng",
+        "Biết phân tích hiện trạng đô thị",
+        "Rèn kỹ năng trình bày bản vẽ và thuyết minh rõ ràng"
+      ],
+      "fdi": {
+        "salary": "15–28 triệu/tháng",
+        "english": "Đọc hiểu tài liệu quy hoạch, bản vẽ, thư điện tử và thuật ngữ chuyên ngành bằng tiếng Anh là lợi thế.",
+        "skills": "AutoCAD, SketchUp, phần mềm bản đồ, trình bày hồ sơ và xử lý dữ liệu cơ bản.",
+        "discipline": "Yêu cầu cao về trình bày hồ sơ, đúng quy chuẩn, đúng tiến độ và phối hợp đa chuyên môn."
+      }
+    },
+    {
+      "key": "principal-planning-specialist",
+      "title": "Chuyên viên quy hoạch chính",
+      "income": "18–32 triệu/tháng",
+      "desc": "Vị trí có khả năng phụ trách các phần việc quan trọng trong đồ án, phân tích chỉ tiêu, đề xuất phương án và phối hợp với các bộ môn kỹ thuật.",
+      "insight": "Ở giai đoạn này, người làm quy hoạch cần chuyển từ vẽ theo hướng dẫn sang biết phân tích, phản biện và đề xuất phương án có cơ sở.",
+      "tasks": [
+        "Phân tích hiện trạng và tiềm năng phát triển khu vực",
+        "Đề xuất cơ cấu sử dụng đất và tổ chức không gian",
+        "Phối hợp với giao thông, hạ tầng kỹ thuật và cảnh quan",
+        "Rà soát chỉ tiêu quy hoạch và tính phù hợp của phương án"
+      ],
+      "skills": [
+        "Phân tích đô thị",
+        "Quy chuẩn quy hoạch",
+        "Tổ chức không gian",
+        "Trình bày và bảo vệ phương án"
+      ],
+      "next": [
+        "Hiểu sâu pháp lý quy hoạch và quy trình phê duyệt",
+        "Có khả năng làm việc trực tiếp với chủ đầu tư hoặc cơ quan quản lý",
+        "Biết cân bằng giữa ý tưởng, chỉ tiêu và khả năng triển khai",
+        "Rèn năng lực hướng dẫn chuyên viên trẻ"
+      ],
+      "fdi": {
+        "salary": "28–50 triệu/tháng",
+        "english": "Cần đọc hiểu tài liệu, trình bày ý tưởng và trao đổi chuyên môn cơ bản bằng tiếng Anh.",
+        "skills": "Phân tích quy hoạch, trình bày phương án, phần mềm bản đồ, mô hình 3D và phối hợp đa bộ môn.",
+        "discipline": "Yêu cầu hồ sơ chặt chẽ, lập luận rõ ràng, kiểm soát chỉ tiêu và tiến độ tốt."
+      }
+    },
+    {
+      "key": "planning-lead",
+      "title": "Chủ trì quy hoạch",
+      "income": "30–55 triệu/tháng",
+      "desc": "Người chịu trách nhiệm chính về định hướng chuyên môn của đồ án, tổ chức phương án, kiểm soát hồ sơ và làm việc với các bên liên quan.",
+      "insight": "Chủ trì quy hoạch không chỉ giỏi thiết kế không gian mà còn phải hiểu quy trình pháp lý, lợi ích của các bên và tính khả thi của phương án.",
+      "tasks": [
+        "Định hướng ý tưởng và cấu trúc quy hoạch",
+        "Kiểm soát chỉ tiêu, bản vẽ và thuyết minh",
+        "Điều phối các bộ môn liên quan",
+        "Trình bày và bảo vệ phương án trước chủ đầu tư hoặc hội đồng"
+      ],
+      "skills": [
+        "Chủ trì đồ án",
+        "Quản lý hồ sơ quy hoạch",
+        "Pháp lý quy hoạch",
+        "Thuyết trình và phản biện"
+      ],
+      "next": [
+        "Có năng lực quản lý nhiều đồ án hoặc nhiều nhóm nhỏ",
+        "Hiểu sâu mối liên hệ giữa quy hoạch, đầu tư, đất đai và hạ tầng",
+        "Rèn kỹ năng đàm phán chuyên môn với chủ đầu tư và cơ quan quản lý",
+        "Xây dựng phong cách tư duy quy hoạch rõ ràng"
+      ],
+      "fdi": {
+        "salary": "45–80 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc khá, có thể họp, trình bày và giải thích phương án với chuyên gia hoặc khách hàng nước ngoài.",
+        "skills": "Quản lý đồ án, điều phối chuyên môn, phân tích dữ liệu đô thị, trình bày chuyên nghiệp và hiểu pháp lý địa phương.",
+        "discipline": "Áp lực cao về chất lượng phương án, tiến độ hồ sơ, điều chỉnh nhiều vòng và phối hợp nhiều bên."
+      }
+    },
+    {
+      "key": "planning-team-leader",
+      "title": "Trưởng nhóm quy hoạch",
+      "income": "45–80 triệu/tháng",
+      "desc": "Quản lý nhóm quy hoạch, phân công chuyên viên, kiểm soát chất lượng hồ sơ, làm việc với khách hàng và điều phối các đồ án.",
+      "insight": "Trưởng nhóm quy hoạch cần chuyển từ năng lực chuyên môn cá nhân sang năng lực quản lý con người, quy trình, chất lượng và kỳ vọng của khách hàng.",
+      "tasks": [
+        "Quản lý nhóm chuyên viên quy hoạch",
+        "Phân công công việc và kiểm tra chất lượng bản vẽ",
+        "Làm việc với khách hàng, tư vấn và cơ quan liên quan",
+        "Kiểm soát tiến độ, hồ sơ, chi phí và nguồn lực nhóm"
+      ],
+      "skills": [
+        "Quản lý nhóm",
+        "Kiểm soát chất lượng hồ sơ",
+        "Giao tiếp khách hàng",
+        "Điều phối đa đồ án"
+      ],
+      "next": [
+        "Nắm vững quản lý phòng chuyên môn",
+        "Biết xây dựng quy trình làm việc và tiêu chuẩn hồ sơ",
+        "Có khả năng phát triển khách hàng hoặc tham gia đề xuất dự án",
+        "Rèn năng lực quản trị nhân sự và tài chính nhóm"
+      ],
+      "fdi": {
+        "salary": "70–120 triệu/tháng",
+        "english": "Cần tiếng Anh làm việc tốt để họp, trình bày, viết báo cáo và điều phối với nhóm quốc tế.",
+        "skills": "Quản lý nhóm thiết kế, kiểm soát hồ sơ, quản lý tiến độ, trình bày chiến lược quy hoạch và phối hợp đa văn hóa.",
+        "discipline": "Yêu cầu cao về trách nhiệm, tiêu chuẩn trình bày, quản lý deadline và chất lượng đầu ra."
+      }
+    },
+    {
+      "key": "planning-department-manager",
+      "title": "Trưởng phòng quy hoạch",
+      "income": "60–150+ triệu/tháng",
+      "desc": "Cấp quản lý phòng ban, chịu trách nhiệm chiến lược chuyên môn, nhân sự, chất lượng đồ án, phát triển khách hàng và định hướng quy hoạch của tổ chức.",
+      "insight": "Ở cấp trưởng phòng, chuyên môn quy hoạch là nền tảng. Điều quan trọng hơn là năng lực quản trị, phát triển đội ngũ, kiểm soát rủi ro pháp lý và kết nối quy hoạch với chiến lược đầu tư.",
+      "tasks": [
+        "Quản lý toàn bộ phòng quy hoạch",
+        "Định hướng chuyên môn và tiêu chuẩn hồ sơ",
+        "Làm việc với ban lãnh đạo, chủ đầu tư và cơ quan liên quan",
+        "Kiểm soát chất lượng, chi phí, tiến độ và rủi ro pháp lý của các đồ án"
+      ],
+      "skills": [
+        "Lãnh đạo phòng ban",
+        "Chiến lược quy hoạch",
+        "Quản trị dự án tư vấn",
+        "Phát triển khách hàng và đối tác"
+      ],
+      "next": [
+        "Giám đốc thiết kế",
+        "Giám đốc quy hoạch",
+        "Tư vấn chiến lược phát triển đô thị",
+        "Chuyển sang phát triển dự án bất động sản hoặc quản lý đầu tư"
+      ],
+      "fdi": {
+        "salary": "120–250+ triệu/tháng tùy quy mô tổ chức",
+        "english": "Cần tiếng Anh chuyên nghiệp ở mức làm việc với tập đoàn, chuyên gia quốc tế, chủ đầu tư nước ngoài và hồ sơ song ngữ.",
+        "skills": "Chiến lược đô thị, quản lý phòng ban, quản trị danh mục dự án, pháp lý quy hoạch, phát triển khách hàng.",
+        "discipline": "Áp lực rất cao về chất lượng chuyên môn, uy tín tổ chức, pháp lý hồ sơ và hiệu quả kinh doanh."
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "key": "chuyen-vien-quy-hoach",
+      "title": "Chuyên viên quy hoạch",
+      "short": "Thu thập dữ liệu, phân tích hiện trạng, vẽ bản đồ và hỗ trợ lập hồ sơ quy hoạch.",
+      "subtitle": "Vị trí nền tảng cho người mới vào nghề quy hoạch đô thị.",
+      "role": "Hỗ trợ nhóm quy hoạch trong việc xử lý dữ liệu, bản vẽ, chỉ tiêu và hồ sơ thuyết minh cho các đồ án quy hoạch.",
+      "responsibilities": [
+        "Đảm bảo bản vẽ và bảng biểu được thể hiện đúng yêu cầu.",
+        "Hỗ trợ phân tích hiện trạng sử dụng đất, dân cư, hạ tầng và giao thông.",
+        "Phối hợp với các bộ môn liên quan để hoàn thiện hồ sơ."
+      ],
+      "tasks": [
+        "Thu thập dữ liệu hiện trạng khu vực nghiên cứu.",
+        "Vẽ bản đồ hiện trạng và bản đồ quy hoạch.",
+        "Cập nhật chỉ tiêu sử dụng đất, dân số, tầng cao, mật độ.",
+        "Hỗ trợ làm thuyết minh, bảng biểu và hồ sơ trình bày."
+      ],
+      "skills": [
+        "AutoCAD",
+        "Đọc bản đồ",
+        "Xử lý dữ liệu cơ bản",
+        "Trình bày hồ sơ"
+      ],
+      "degree": [
+        "Đại học quy hoạch đô thị, kiến trúc, xây dựng, hạ tầng đô thị hoặc ngành liên quan.",
+        "Ưu tiên người có khả năng vẽ bản đồ, trình bày đồ án và hiểu quy chuẩn cơ bản."
+      ],
+      "day": [
+        "Sáng rà soát bản vẽ, dữ liệu và nhiệm vụ được giao.",
+        "Trong ngày xử lý bản đồ, cập nhật chỉ tiêu, chỉnh sửa hồ sơ theo góp ý.",
+        "Cuối ngày kiểm tra lỗi bản vẽ, bảng biểu và gửi tiến độ cho chủ trì hoặc trưởng nhóm."
+      ],
+      "next": "Muốn lên chuyên viên quy hoạch chính cần hiểu cấu trúc đồ án, chỉ tiêu quy hoạch, pháp lý cơ bản và có khả năng tự đề xuất phương án nhỏ."
+    },
+    {
+      "key": "kien-truc-su-quy-hoach",
+      "title": "Kiến trúc sư quy hoạch",
+      "short": "Thiết kế tổ chức không gian đô thị, cơ cấu sử dụng đất, cảnh quan, trục giao thông và hình ảnh đô thị.",
+      "subtitle": "Phù hợp người có nền tảng kiến trúc và muốn mở rộng sang quy mô đô thị.",
+      "role": "Đề xuất ý tưởng không gian, cấu trúc đô thị và giải pháp thiết kế cho khu đô thị, khu dân cư, khu chức năng hoặc trung tâm đô thị.",
+      "responsibilities": [
+        "Đảm bảo phương án quy hoạch có logic không gian và tính khả thi.",
+        "Kết nối giữa ý tưởng thiết kế, chỉ tiêu quy hoạch và yêu cầu quản lý.",
+        "Phối hợp với cảnh quan, hạ tầng, giao thông và chủ đầu tư."
+      ],
+      "tasks": [
+        "Phác thảo ý tưởng tổ chức không gian.",
+        "Thiết kế cơ cấu sử dụng đất, trục chính, quảng trường, công viên và điểm nhấn đô thị.",
+        "Dựng mô hình không gian hoặc phối cảnh quy hoạch.",
+        "Trình bày và bảo vệ phương án thiết kế."
+      ],
+      "skills": [
+        "Tư duy không gian",
+        "Thiết kế đô thị",
+        "SketchUp hoặc phần mềm dựng hình",
+        "Thuyết trình phương án"
+      ],
+      "degree": [
+        "Đại học kiến trúc, quy hoạch đô thị hoặc thiết kế đô thị.",
+        "Ưu tiên người có năng lực thẩm mỹ, bố cục không gian và hiểu quy chuẩn quy hoạch."
+      ],
+      "day": [
+        "Sáng phân tích yêu cầu, hiện trạng và định hướng thiết kế.",
+        "Trong ngày phát triển phương án không gian, chỉnh bản vẽ, dựng mô hình hoặc phối hợp với nhóm kỹ thuật.",
+        "Cuối ngày rà soát chỉ tiêu, tính hợp lý và chuẩn bị nội dung trình bày."
+      ],
+      "next": "Có thể phát triển thành chủ trì quy hoạch, trưởng nhóm quy hoạch hoặc chuyển ngang sang kiến trúc sư, thiết kế cảnh quan."
+    },
+    {
+      "key": "chuyen-vien-phat-trien-do-thi",
+      "title": "Chuyên viên phát triển đô thị",
+      "short": "Phân tích tiềm năng khu vực, định hướng phát triển không gian, hạ tầng, dân cư và khả năng triển khai dự án đô thị.",
+      "subtitle": "Vai trò gần với quy hoạch, đầu tư, phát triển dự án và nghiên cứu đô thị.",
+      "role": "Nghiên cứu và đề xuất hướng phát triển đô thị dựa trên quy hoạch, thị trường, hạ tầng, đất đai và nhu cầu dân cư.",
+      "responsibilities": [
+        "Đánh giá tiềm năng phát triển của khu vực hoặc dự án.",
+        "Kết nối giữa quy hoạch, đầu tư, hạ tầng và nhu cầu thị trường.",
+        "Hỗ trợ chủ đầu tư hoặc tổ chức tư vấn ra quyết định phát triển dự án."
+      ],
+      "tasks": [
+        "Phân tích vị trí, kết nối giao thông và hạ tầng khu vực.",
+        "Nghiên cứu dân số, nhu cầu sử dụng đất và xu hướng phát triển.",
+        "Rà soát định hướng quy hoạch và pháp lý liên quan.",
+        "Lập báo cáo đề xuất phát triển đô thị hoặc phát triển dự án."
+      ],
+      "skills": [
+        "Phân tích đô thị",
+        "Nghiên cứu thị trường",
+        "Đọc quy hoạch",
+        "Viết báo cáo và trình bày"
+      ],
+      "degree": [
+        "Đại học quy hoạch đô thị, kiến trúc, kinh tế đô thị, quản lý đất đai, bất động sản hoặc ngành liên quan.",
+        "Ưu tiên người có tư duy tổng hợp giữa quy hoạch, đầu tư và thị trường."
+      ],
+      "day": [
+        "Sáng cập nhật dữ liệu quy hoạch, thị trường và hạ tầng khu vực.",
+        "Trong ngày phân tích tiềm năng dự án, làm báo cáo và trao đổi với các bộ phận đầu tư, pháp lý, thiết kế.",
+        "Cuối ngày tổng hợp nhận định, rủi ro và đề xuất hướng phát triển."
+      ],
+      "next": "Có thể phát triển sang chủ trì quy hoạch, quản lý phát triển dự án hoặc đầu tư bất động sản."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Tư duy không gian đô thị",
+      "level": "95%",
+      "percent": "95%",
+      "url": ""
+    },
+    {
+      "name": "Đọc bản đồ và hồ sơ quy hoạch",
+      "level": "92%",
+      "percent": "92%",
+      "url": ""
+    },
+    {
+      "name": "Quy chuẩn và chỉ tiêu quy hoạch",
+      "level": "90%",
+      "percent": "90%",
+      "url": ""
+    },
+    {
+      "name": "Trình bày phương án",
+      "level": "85%",
+      "percent": "85%",
+      "url": ""
+    },
+    {
+      "name": "Phân tích dữ liệu đô thị",
+      "level": "75%",
+      "percent": "75%",
+      "url": ""
+    }
+  ],
+  "tools": [
+    {
+      "label": "Phần mềm",
+      "items": [
+        {
+          "text": "AutoCAD",
+          "url": ""
+        },
+        {
+          "text": "SketchUp",
+          "url": ""
+        },
+        {
+          "text": "Photoshop",
+          "url": ""
+        },
+        {
+          "text": "Illustrator",
+          "url": ""
+        },
+        {
+          "text": "QGIS",
+          "url": ""
+        },
+        {
+          "text": "Excel",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Chứng chỉ",
+      "items": [
+        {
+          "text": "Chứng chỉ hành nghề quy hoạch xây dựng",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ hành nghề kiến trúc",
+          "url": ""
+        },
+        {
+          "text": "Chứng chỉ quản lý dự án xây dựng",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "label": "Lợi thế thêm",
+      "items": [
+        {
+          "text": "Tiếng Anh chuyên ngành quy hoạch",
+          "url": ""
+        },
+        {
+          "text": "Phân tích dữ liệu đô thị",
+          "url": ""
+        },
+        {
+          "text": "Hệ thống thông tin địa lý",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    [
+      "Tạo ý tưởng bố cục sơ bộ",
+      "Trung bình",
+      "AI có thể hỗ trợ gợi ý phương án, hình ảnh tham khảo và ý tưởng ban đầu, nhưng không thay thế được hiểu biết về quy chuẩn, pháp lý và bối cảnh đô thị."
+    ],
+    [
+      "Phân tích dữ liệu đô thị",
+      "Trung bình",
+      "Công cụ dữ liệu và AI có thể hỗ trợ xử lý dân số, giao thông, sử dụng đất và bản đồ, nhưng vẫn cần chuyên gia diễn giải và ra quyết định."
+    ],
+    [
+      "Thể hiện bản vẽ và hình ảnh trình bày",
+      "Trung bình – cao",
+      "Một số phần trình bày, phối cảnh ý tưởng và biểu đồ có thể được hỗ trợ mạnh bởi phần mềm và AI."
+    ],
+    [
+      "Chủ trì đồ án và làm việc với cơ quan quản lý",
+      "Thấp",
+      "Các quyết định chuyên môn, pháp lý, cân bằng lợi ích và bảo vệ phương án vẫn cần con người có kinh nghiệm chịu trách nhiệm."
+    ]
+  ],
+  "ai_future": {
+    "survival": [
+      "Học sử dụng công cụ bản đồ, dữ liệu đô thị và phần mềm phân tích thay vì chỉ vẽ bản đồ thủ công.",
+      "Hiểu sâu quy chuẩn, pháp lý quy hoạch, chỉ tiêu sử dụng đất và quy trình phê duyệt.",
+      "Biết kết hợp tư duy thiết kế với dữ liệu dân cư, giao thông, hạ tầng và môi trường.",
+      "Rèn kỹ năng trình bày, phản biện và bảo vệ phương án trước nhiều bên liên quan.",
+      "Phát triển năng lực nghiên cứu đô thị, viết báo cáo và tư duy chiến lược phát triển dài hạn."
+    ]
+  },
+  "forecast": [
+    [
+      "Quy hoạch đô thị ngày càng dựa trên dữ liệu",
+      "Các đô thị lớn sẽ cần nhiều hơn năng lực phân tích dân số, giao thông, môi trường, hạ tầng và sử dụng đất bằng dữ liệu."
+    ],
+    [
+      "Công cụ số sẽ thay đổi cách làm hồ sơ",
+      "Bản đồ số, mô hình 3D, hệ thống thông tin địa lý và AI sẽ hỗ trợ mạnh phần phân tích, trình bày và kiểm tra phương án."
+    ],
+    [
+      "Người hiểu cả quy hoạch và đầu tư sẽ có lợi thế",
+      "Quy hoạch không chỉ là thiết kế không gian mà còn liên quan đến đất đai, tài chính dự án, pháp lý và chiến lược phát triển đô thị."
+    ]
+  ],
+  "transitions": [
+    {
+      "title": "Kiến trúc sư",
+      "url": "/nghe-nghiep/kien-truc-su",
+      "desc": "Phù hợp người muốn đi sâu hơn vào thiết kế công trình, hình khối, công năng và thẩm mỹ kiến trúc."
+    },
+    {
+      "title": "Thiết kế cảnh quan",
+      "url": "/nghe-nghiep/thiet-ke-canh-quan",
+      "desc": "Gần với quy hoạch ở phần không gian mở, công viên, cây xanh, quảng trường và trải nghiệm đô thị."
+    },
+    {
+      "title": "Đầu tư & phát triển dự án bất động sản",
+      "url": "/nghe-nghiep/dau-tu-phat-trien-du-an-bat-dong-san",
+      "desc": "Hướng chuyển tốt cho người hiểu quy hoạch, đất đai, pháp lý, tiềm năng khu vực và chiến lược phát triển dự án."
+    }
+  ],
+  "market": [
+    [
+      "TP.HCM mở rộng",
+      "Rất cao",
+      "Nhu cầu lớn từ chỉnh trang đô thị, khu đô thị mới, giao thông, hạ tầng, nhà ở, bất động sản và phát triển vùng."
+    ],
+    [
+      "Hà Nội",
+      "Rất cao",
+      "Tập trung nhiều viện quy hoạch, công ty tư vấn, cơ quan quản lý, chủ đầu tư và dự án phát triển đô thị."
+    ],
+    [
+      "Đà Nẵng",
+      "Cao",
+      "Có nhu cầu về quy hoạch du lịch, đô thị biển, không gian công cộng, hạ tầng và phát triển bền vững."
+    ],
+    [
+      "Bình Dương mới",
+      "Cao",
+      "Mạnh về đô thị công nghiệp, khu đô thị mới, hạ tầng kết nối và phát triển vùng."
+    ],
+    [
+      "Đồng Nai mới",
+      "Cao",
+      "Nhiều cơ hội từ hạ tầng, sân bay, khu đô thị, logistics, công nghiệp và phát triển bất động sản."
+    ]
+  ],
+  "career_life": [
+    {
+      "title": "Áp lực công việc",
+      "items": [
+        "Áp lực thường đến từ deadline hồ sơ, chỉnh sửa nhiều vòng, thay đổi yêu cầu và quy trình góp ý kéo dài.",
+        "Một phương án quy hoạch có thể phải cân bằng giữa ý tưởng, quy chuẩn, lợi ích chủ đầu tư, yêu cầu quản lý và phản hồi cộng đồng.",
+        "Sai sót trong chỉ tiêu, ranh giới, pháp lý hoặc bản vẽ có thể ảnh hưởng lớn đến quá trình phê duyệt."
+      ]
+    },
+    {
+      "title": "Thời gian cho gia đình",
+      "items": [
+        "So với thi công hiện trường, nghề quy hoạch thường có môi trường văn phòng ổn định hơn.",
+        "Giai đoạn nộp hồ sơ, bảo vệ phương án hoặc chỉnh sửa gấp có thể phải làm thêm giờ.",
+        "Khi lên vai trò chủ trì, trưởng nhóm hoặc trưởng phòng, áp lực họp hành và trách nhiệm tăng rõ."
+      ]
+    },
+    {
+      "title": "Ảnh hưởng sức khỏe",
+      "items": [
+        "Ngồi máy tính lâu dễ gây mỏi mắt, đau cổ, đau lưng và căng thẳng tinh thần.",
+        "Áp lực chỉnh sửa bản vẽ, thuyết minh và bảo vệ phương án có thể gây stress kéo dài.",
+        "Cần chủ động vận động, nghỉ mắt và quản lý thời gian trong giai đoạn cao điểm hồ sơ."
+      ]
+    },
+    {
+      "title": "Sự thật ít người nói",
+      "items": [
+        "Quy hoạch không chỉ là vẽ đẹp mà còn là bài toán pháp lý, chỉ tiêu, hạ tầng và lợi ích nhiều bên.",
+        "Người chỉ giỏi phần mềm nhưng không hiểu quy chuẩn và bối cảnh đô thị sẽ khó lên vai trò chủ trì.",
+        "Nhiều đồ án phải chỉnh sửa rất nhiều vòng nên nghề này cần sự kiên nhẫn và khả năng bảo vệ quan điểm."
+      ]
+    }
+  ],
+  "mistakes": [
+    "Chỉ tập trung vẽ đẹp mà không kiểm tra chỉ tiêu quy hoạch và quy chuẩn.",
+    "Không hiểu mối liên hệ giữa sử dụng đất, dân số, giao thông, hạ tầng và không gian công cộng.",
+    "Không cập nhật pháp lý, quy chuẩn và quy trình phê duyệt quy hoạch.",
+    "Trình bày hồ sơ thiếu logic, bản vẽ đẹp nhưng thuyết minh yếu.",
+    "Không học công cụ bản đồ, dữ liệu đô thị và kỹ năng phân tích ngoài phần mềm vẽ truyền thống."
+  ],
+  "faq": [
+    [
+      "Nghề quy hoạch đô thị có dễ xin việc không?",
+      "Có cơ hội, nhưng không rộng như một số nghề xây dựng phổ thông. Cơ hội tốt thường nằm ở viện quy hoạch, công ty tư vấn, chủ đầu tư bất động sản, công ty thiết kế đô thị và cơ quan quản lý."
+    ],
+    [
+      "Quy hoạch đô thị khác kiến trúc sư như thế nào?",
+      "Kiến trúc sư thường tập trung vào công trình hoặc nhóm công trình. Quy hoạch đô thị làm ở quy mô lớn hơn, liên quan đến đất đai, dân cư, giao thông, hạ tầng, không gian công cộng và định hướng phát triển khu vực."
+    ],
+    [
+      "Người học kiến trúc có làm quy hoạch đô thị được không?",
+      "Có. Người học kiến trúc có lợi thế về tư duy không gian và thẩm mỹ, nhưng cần học thêm quy chuẩn quy hoạch, chỉ tiêu sử dụng đất, hạ tầng, pháp lý và phân tích đô thị."
+    ],
+    [
+      "Mất bao lâu để lên chủ trì quy hoạch?",
+      "Thông thường cần khoảng 5–8 năm nếu có kinh nghiệm nhiều loại đồ án, hiểu quy chuẩn, biết điều phối bộ môn và có khả năng trình bày, bảo vệ phương án."
+    ],
+    [
+      "AI có thay thế nghề quy hoạch đô thị không?",
+      "AI có thể hỗ trợ phân tích dữ liệu, tạo hình ảnh ý tưởng và trình bày hồ sơ. Tuy nhiên, việc chủ trì đồ án, xử lý pháp lý, cân bằng lợi ích và bảo vệ phương án vẫn cần chuyên gia có kinh nghiệm."
+    ]
+  ],
+  "schools": [
+    {
+      "name": "Đại học Kiến trúc Hà Nội",
+      "strength": "Mạnh về quy hoạch đô thị, kiến trúc, thiết kế đô thị và quản lý không gian đô thị.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Kiến trúc TP.HCM",
+      "strength": "Phù hợp người muốn theo quy hoạch, kiến trúc, thiết kế đô thị, cảnh quan và phát triển đô thị.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Xây dựng Hà Nội",
+      "strength": "Có nền tảng tốt về quy hoạch, hạ tầng đô thị, kỹ thuật công trình và quản lý xây dựng.",
+      "url": ""
+    },
+    {
+      "name": "Đại học Bách khoa TP.HCM",
+      "strength": "Phù hợp với người muốn kết hợp quy hoạch, hạ tầng, kỹ thuật đô thị và tư duy hệ thống.",
+      "url": ""
+    }
+  ],
+  "conclusion": "Quy hoạch đô thị là nghề có chiều sâu, phù hợp với người có tư duy không gian, tư duy hệ thống và quan tâm đến sự phát triển dài hạn của thành phố. Đây không phải là nghề chỉ vẽ bản đồ hay thiết kế đẹp, mà là công việc kết hợp giữa quy chuẩn, pháp lý, hạ tầng, dân cư, môi trường, kinh tế và khả năng triển khai thực tế. Người muốn đi xa cần nâng cấp từ kỹ năng thể hiện bản vẽ sang năng lực phân tích đô thị, chủ trì đồ án, làm việc với nhiều bên và kết nối quy hoạch với chiến lược phát triển đô thị."
+}
