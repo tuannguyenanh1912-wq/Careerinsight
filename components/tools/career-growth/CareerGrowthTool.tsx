@@ -75,21 +75,7 @@ function normalizeList(items?: string[] | string) {
   return normalized.map((item) => String(item).trim()).filter(Boolean);
 }
 
-function escapeHtml(value: string) {
-  return value
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
-}
-
-function pdfList(items?: string[] | string) {
-  const normalized = normalizeList(items);
-  if (normalized.length === 0) return "<p>Đang cập nhật.</p>";
-  return `<ul>${normalized.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>`;
-}
-
-function downloadGrowthPdf(_payload?: unknown) {
+function downloadGrowthPdf() {
   const printable = document.getElementById("resultPanel");
 
   if (!printable) {
@@ -571,7 +557,6 @@ export default function CareerGrowthTool({ fields }: { fields: Field[] }) {
           <GrowthResult
             refEl={resultRef}
             field={selectedField}
-            fieldCareer={selectedCareer}
             career={careerData}
             currentIndex={currentIndex}
             targetIndex={targetIndex}
@@ -656,14 +641,12 @@ function Picker({
 function GrowthResult({
   refEl,
   field,
-  fieldCareer,
   career,
   currentIndex,
   targetIndex,
 }: {
   refEl: React.RefObject<HTMLElement | null>;
   field: Field;
-  fieldCareer: FieldCareer;
   career: CareerData;
   currentIndex: number;
   targetIndex: number;
@@ -693,18 +676,7 @@ function GrowthResult({
   const jobsText = getJobsText(career);
 
   function handleDownloadPdf() {
-    downloadGrowthPdf({
-      fieldName: career.context?.field || field.name,
-      careerTitle: career.title,
-      current,
-      target,
-      path,
-      totalText,
-      next,
-      advice,
-      jobsText,
-      transitions: career.transitions,
-    });
+    downloadGrowthPdf();
   }
 
   return (

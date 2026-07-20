@@ -156,6 +156,19 @@ function unique(values: string[]) {
   return Array.from(new Set(values.filter(Boolean)));
 }
 
+function getGroupTags(
+  selected: Record<GroupKey, string[]>,
+  group: GroupKey,
+): string[] {
+  const config = steps.find((item) => item.group === group);
+  if (!config) return [];
+
+  return selected[group].flatMap((label) => {
+    const choice = config.choices.find((item) => item.label === label);
+    return choice?.tags || [];
+  });
+}
+
 function overlapScore(jobTags: Set<string>, tags: string[], weight: number) {
   return unique(tags).reduce((score, tag) => score + (jobTags.has(tag) ? weight : 0), 0);
 }
@@ -273,31 +286,7 @@ export default function CareerDirectionTool() {
   const activeStep = steps.find((item) => item.step === step) || steps[0];
   const activeSelected = selected[activeStep.group];
 
-  const profile = useMemo<Profile>(() => {
-    const all = Object.values(selected).flat();
-    return { ...selected, all };
-  }, [selected]);
-
-  const rankedJobs = useMemo(() => {
-    let ranked = careerDirectionJobs
-      .map((job) => ({ ...job, score: scoreJob(job, profile) }))
-      .filter((job) => job.score > 0);
-
-    if (!ranked.length) {
-      ranked = careerDirectionJobs.map((job, index) => ({
-        ...job,
-        score: Math.max(1, 12 - (index % 8)),
-      }));
-    }
-
-    return ranked
-      .sort((a, b) => b.score - a.score || a.title.localeCompare(b.title, "vi"))
-      .slice(0, 9);
-  }, [profile]);
-
-  const topScore = rankedJobs[0]?.score || 0;
-
-  function toggleChoice(group: GroupKey, choice: Choice, max: number) {
+    function toggleChoice(group: GroupKey, choice: Choice, max: number) {
     setSelected((current) => {
       const currentGroup = current[group];
       const key = choice.label;
@@ -314,20 +303,11 @@ export default function CareerDirectionTool() {
     });
   }
 
-  function getGroupTags(group: GroupKey) {
-    const config = steps.find((item) => item.group === group);
-    if (!config) return [];
-    return selected[group].flatMap((label) => {
-      const choice = config.choices.find((item) => item.label === label);
-      return choice?.tags || [];
-    });
-  }
-
   const selectedTagProfile = useMemo<Profile>(() => {
-    const nature = getGroupTags("nature");
-    const environment = getGroupTags("environment");
-    const strength = getGroupTags("strength");
-    const goal = getGroupTags("goal");
+    const nature = getGroupTags(selected, "nature");
+    const environment = getGroupTags(selected, "environment");
+    const strength = getGroupTags(selected, "strength");
+    const goal = getGroupTags(selected, "goal");
     return { nature, environment, strength, goal, all: [...nature, ...environment, ...strength, ...goal] };
   }, [selected]);
 

@@ -134,7 +134,7 @@ export default function HiringPlanTool({
  // eslint-disable-next-line react-hooks/set-state-in-effect
 setFieldSlug(initialField.slug);
 
-// eslint-disable-next-line react-hooks/set-state-in-effect
+ 
 setRoleSlug(
   initialCareerSlug &&
     initialField.careers.some(
@@ -144,7 +144,7 @@ setRoleSlug(
     : "",
 );
 
-// eslint-disable-next-line react-hooks/set-state-in-effect
+ 
 setGenerated(false);
   }, [initialCareerSlug, initialField]);
 

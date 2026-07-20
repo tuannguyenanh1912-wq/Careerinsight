@@ -32,10 +32,10 @@ export default function CareerChangeTool({ catalog }: { catalog: CareerChangeCat
    // eslint-disable-next-line react-hooks/set-state-in-effect
 setForm(merged);
 
-// eslint-disable-next-line react-hooks/set-state-in-effect
+ 
 setCompletedIds(saved?.completedIds ?? []);
 
-// eslint-disable-next-line react-hooks/set-state-in-effect
+ 
 setGenerated(
   Boolean(
     (saved?.generated || (current && target)) &&
@@ -44,7 +44,7 @@ setGenerated(
   ),
 );
 
-// eslint-disable-next-line react-hooks/set-state-in-effect
+ 
 setHydrated(true);
   }, [allCareers]);
 

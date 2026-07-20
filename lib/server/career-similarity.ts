@@ -604,13 +604,6 @@ function metricSimilarityScore(metrics: MetricComparison[]): number | null {
   return sum / usable.length;
 }
 
-function splitRatio(split: CompareSplit): number {
-  const total =
-    split.common.length + split.leftOnly.length + split.rightOnly.length;
-  if (!total) return 0;
-  return split.common.length / total;
-}
-
 function buildCommonHighlights(
   a: CareerCompareItem,
   b: CareerCompareItem,

@@ -7,11 +7,11 @@ export function listify(value?: string[] | string): string[] {
   return Array.isArray(value) ? value.filter(Boolean) : [value].filter(Boolean);
 }
 
-export function getStepTime(_item?: CareerPathItem): string {
+export function getStepTime(): string {
   return UNKNOWN_TIME;
 }
 
-export function getTotalTime(_steps: CareerPathItem[]): string {
+export function getTotalTime(): string {
   return UNKNOWN_TIME;
 }
 

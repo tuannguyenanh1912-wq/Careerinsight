@@ -104,48 +104,58 @@ export default function JobPlanTool({
     (career) => career.slug === form.careerSlug,
   );
 
-  useEffect(() => {
- if (!form.careerSlug) {
-  // eslint-disable-next-line react-hooks/set-state-in-effect
-  setSource(null);
+ /* eslint-disable react-hooks/set-state-in-effect -- Effect này quản lý vòng đời tải dữ liệu nghề khi careerSlug thay đổi. */
+useEffect(() => {
+  if (!form.careerSlug) {
+    return;
+  }
 
-  // eslint-disable-next-line react-hooks/set-state-in-effect
+  const controller = new AbortController();
+
+  setLoading(true);
+  setLoadError("");
   setResult(null);
 
-  return;
-}
+  fetch(`/api/job-plan/${form.careerSlug}`, {
+    signal: controller.signal,
+  })
+    .then(async (response) => {
+      if (!response.ok) {
+        throw new Error("Không tải được dữ liệu nghề.");
+      }
 
-    const controller = new AbortController();
-    setLoading(true);
-    setLoadError("");
-    setResult(null);
+      return response.json() as Promise<JobPlanData>;
+    })
+    .then((data) => {
+      setSource(data);
 
-    fetch(`/api/job-plan/${form.careerSlug}`, { signal: controller.signal })
-      .then(async (response) => {
-        if (!response.ok) throw new Error("Không tải được dữ liệu nghề.");
-        return response.json() as Promise<JobPlanData>;
-      })
-      .then((data) => {
-        setSource(data);
-        setForm((current) => ({
-          ...current,
-          target: "",
-          targetLabel: "",
-          weaknessKeys: [],
-        }));
-        const saved = window.localStorage.getItem(`ci-job-plan-progress:${data.careerSlug}`);
-        setCompleted(saved ? JSON.parse(saved) : {});
-      })
-      .catch((error: unknown) => {
-        if ((error as Error).name !== "AbortError") {
-          setLoadError("Chưa thể tải dữ liệu kế hoạch của nghề này. Vui lòng thử lại.");
-        }
-      })
-      .finally(() => setLoading(false));
+      setForm((current) => ({
+        ...current,
+        target: "",
+        targetLabel: "",
+        weaknessKeys: [],
+      }));
 
-    return () => controller.abort();
-  }, [form.careerSlug]);
+      const saved = window.localStorage.getItem(
+        `ci-job-plan-progress:${data.careerSlug}`,
+      );
 
+      setCompleted(saved ? JSON.parse(saved) : {});
+    })
+    .catch((error: unknown) => {
+      if ((error as Error).name !== "AbortError") {
+        setLoadError(
+          "Chưa thể tải dữ liệu kế hoạch của nghề này. Vui lòng thử lại.",
+        );
+      }
+    })
+    .finally(() => {
+      setLoading(false);
+    });
+
+  return () => controller.abort();
+}, [form.careerSlug]);
+/* eslint-enable react-hooks/set-state-in-effect */
   function toggleWeakness(key: string) {
     setForm((current) => {
       const exists = current.weaknessKeys.includes(key);
@@ -245,15 +255,14 @@ export default function JobPlanTool({
             placeholder="Chưa chọn lĩnh vực"
             value={form.fieldSlug}
             options={fields.map((field) => ({ value: field.slug, label: field.name }))}
-            onChange={(value, label) => {
-              setForm({
-                ...INITIAL_FORM,
-                fieldSlug: value,
-              });
-              setSource(null);
-              setResult(null);
-              setFormError("");
-            }}
+ onChange={(value) => {
+  setForm({
+    ...INITIAL_FORM,
+    fieldSlug: value,
+  });
+
+  setFormError("");
+}}
           />
 
           <SelectField

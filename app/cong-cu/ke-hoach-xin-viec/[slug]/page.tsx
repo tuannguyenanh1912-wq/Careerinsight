@@ -13,7 +13,7 @@ import {
   buildJobPlanSchemas,
   buildJobPlanSeoView,
 } from "@/lib/job-plan/seo";
-import type { FieldIndexItem, JobPlanData } from "@/types/job-plan";
+import type { FieldIndexItem } from "@/types/job-plan";
 import "@/styles/job-plan-tool.css";
 
 export const dynamicParams = false;
