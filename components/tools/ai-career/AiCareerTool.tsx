@@ -1,9 +1,15 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useRef, useState } from "react";
+import { useRef, useState } from "react";
+
 import { evaluateAiCareer } from "@/lib/ai-career/engine";
-import type { AiCareerField, AiCareerProfile, CareerLevel, WorkType } from "@/lib/ai-career/types";
+import type {
+  AiCareerField,
+  AiCareerProfile,
+  CareerLevel,
+  WorkType,
+} from "@/lib/ai-career/types";
 
 type Props = { fields: AiCareerField[]; profiles: AiCareerProfile[]; initialCareerSlug?: string };
 const workOptions: { value: WorkType; label: string }[] = [
@@ -21,8 +27,14 @@ const levelOptions: { value: CareerLevel; label: string }[] = [
   { value: "lead", label: "Lead / quản lý" },
 ];
 
-export default function AiCareerTool({ fields, profiles, initialCareerSlug }: Props) {
-  const initial = useMemo(() => fields.flatMap((f) => f.careers).find((c) => c.slug === initialCareerSlug), [fields, initialCareerSlug]);
+export default function AiCareerTool({
+  fields,
+  profiles,
+  initialCareerSlug,
+}: Props) {
+  const initial = fields
+    .flatMap((field) => field.careers)
+    .find((career) => career.slug === initialCareerSlug);
   const [fieldSlug, setFieldSlug] = useState(initial?.fieldSlug ?? "");
   const [careerSlug, setCareerSlug] = useState(initial?.slug ?? "");
   const [workType, setWorkType] = useState<WorkType | "">("");
@@ -34,7 +46,15 @@ export default function AiCareerTool({ fields, profiles, initialCareerSlug }: Pr
   const field = fields.find((x) => x.slug === fieldSlug);
   const career = field?.careers.find((x) => x.slug === careerSlug);
   const profile = profiles.find((x) => x.slug === careerSlug);
-  const result = useMemo(() => career && workType && level && mainTask ? evaluateAiCareer({ profile, workType, level, mainTask }) : null, [career, profile, workType, level, mainTask]);
+const result =
+  career && workType && level && mainTask
+    ? evaluateAiCareer({
+        profile,
+        workType,
+        level,
+        mainTask,
+      })
+    : null;
 
   const submit = () => {
     if (!result) return;

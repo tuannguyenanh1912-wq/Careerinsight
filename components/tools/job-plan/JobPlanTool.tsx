@@ -105,11 +105,15 @@ export default function JobPlanTool({
   );
 
   useEffect(() => {
-    if (!form.careerSlug) {
-      setSource(null);
-      setResult(null);
-      return;
-    }
+ if (!form.careerSlug) {
+  // eslint-disable-next-line react-hooks/set-state-in-effect
+  setSource(null);
+
+  // eslint-disable-next-line react-hooks/set-state-in-effect
+  setResult(null);
+
+  return;
+}
 
     const controller = new AbortController();
     setLoading(true);

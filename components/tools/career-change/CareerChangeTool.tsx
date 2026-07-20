@@ -29,10 +29,23 @@ export default function CareerChangeTool({ catalog }: { catalog: CareerChangeCat
     const target = allCareers.find((career) => career.slug === merged.targetJob);
     if (current) merged.currentField = current.fieldSlug;
     if (target) merged.targetField = target.fieldSlug;
-    setForm(merged);
-    setCompletedIds(saved?.completedIds ?? []);
-    setGenerated(Boolean((saved?.generated || (current && target)) && current && target));
-    setHydrated(true);
+   // eslint-disable-next-line react-hooks/set-state-in-effect
+setForm(merged);
+
+// eslint-disable-next-line react-hooks/set-state-in-effect
+setCompletedIds(saved?.completedIds ?? []);
+
+// eslint-disable-next-line react-hooks/set-state-in-effect
+setGenerated(
+  Boolean(
+    (saved?.generated || (current && target)) &&
+      current &&
+      target,
+  ),
+);
+
+// eslint-disable-next-line react-hooks/set-state-in-effect
+setHydrated(true);
   }, [allCareers]);
 
   useEffect(() => {

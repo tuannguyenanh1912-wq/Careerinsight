@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import CareerIcon from "@/components/CareerIcons";
 import type { CareerIconName } from "@/types/field";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "CareerInsight.vn | Hiểu nghề đúng hơn trước khi chọn đường đi",
@@ -231,9 +232,9 @@ export default function Home() {
           </form>
 
           <div className="ci-home-quick">
-            <a href="/nghe-nghiep">Khám phá nghề</a>
-            <a href="/cong-cu/so-sanh-nghe">So sánh nghề</a>
-            <a href="/cong-cu/ke-hoach-thang-tien">Kế hoạch thăng tiến</a>
+            <Link href="/nghe-nghiep">Khám phá nghề</Link>
+            <Link href="/cong-cu/so-sanh-nghe">So sánh nghề</Link>
+            <Link href="/cong-cu/ke-hoach-thang-tien">Kế hoạch thăng tiến</Link>
           </div>
         </div>
 
@@ -274,14 +275,14 @@ export default function Home() {
 
         <div className="ci-hub-grid">
           {hubs.map(([icon, title, desc, url]) => (
-            <a className="ci-hub-card" href={url} key={title}>
+           <Link className="ci-hub-card" href={url} key={url}>
               <b className="ci-card-title">
                 <CardIcon name={icon} />
                 {title}
               </b>
               <p>{desc}</p>
               <small>Khám phá →</small>
-            </a>
+            </Link>
           ))}
         </div>
       </section>
@@ -320,7 +321,7 @@ export default function Home() {
 
           <div className="ci-tool-list">
             {tools.map(([icon, title, desc, url]) => (
-              <a href={url} key={title}>
+              <Link href={url} key={url}>
                 <b className="ci-card-title">
                   <span className="ci-card-icon ci-tool-icon">
                     <CareerIcon name={icon} size={27} />
@@ -328,7 +329,7 @@ export default function Home() {
                   {title}
                 </b>
                 <small>{desc}</small>
-              </a>
+              </Link>
             ))}
           </div>
         </div>
@@ -368,9 +369,9 @@ export default function Home() {
             </div>
           </div>
 
-          <a className="ci-main-btn" href="/nghe-nghiep">
-            Xem 177 hồ sơ nghề
-          </a>
+          <Link className="ci-main-btn" href="/nghe-nghiep">
+  Xem 177 hồ sơ nghề
+</Link>
         </div>
       </section>
 </div>
@@ -387,15 +388,15 @@ export default function Home() {
 
         <div className="ci-career-grid">
           {careers.map(([icon, title, desc, url]) => (
-            <a href={url} className="ci-career-card" key={title}>
-              <b className="ci-card-title">
-                <CardIcon name={icon} />
-                {title}
-              </b>
-              <p>{desc}</p>
-              <small>Xem nghề →</small>
-            </a>
-          ))}
+  <Link href={url} className="ci-career-card" key={url}>
+    <b className="ci-card-title">
+      <CardIcon name={icon} />
+      {title}
+    </b>
+    <p>{desc}</p>
+    <small>Xem nghề →</small>
+  </Link>
+))}
         </div>
       </section>
 
@@ -405,7 +406,7 @@ export default function Home() {
           Chọn một nghề để xem lộ trình thăng tiến, vị trí việc làm, kỹ năng cần
           có, mức độ AI ảnh hưởng và hướng phát triển phù hợp.
         </p>
-        <a href="/nghe-nghiep">Khám phá nghề nghiệp</a>
+       <Link href="/nghe-nghiep">Khám phá nghề nghiệp</Link>
       </section>
     </main>
   );

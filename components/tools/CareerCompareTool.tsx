@@ -90,9 +90,10 @@ export default function CareerCompareTool({
 
   const hasInitialPair = Boolean(initialLeftSlug && initialRightSlug);
 
-  const [selection, setSelection] =
-    useState<CompareSelection>(initialSelection);
-  const [mounted, setMounted] = useState(false);
+const [selection, setSelection] =
+  useState<CompareSelection>(initialSelection);
+
+const storageHydratedRef = useRef(false);
 
   const careersBySlug = useMemo(
     () => new Map(careers.map((career) => [career.slug, career])),
@@ -121,23 +122,26 @@ export default function CareerCompareTool({
     ? careersBySlug.get(selection.jobB)
     : undefined;
 
-  useEffect(() => {
-    setMounted(true);
-  }, []);
+ useEffect(() => {
+  // Selection phải đồng bộ khi cặp nghề trên URL thay đổi.
+  // eslint-disable-next-line react-hooks/set-state-in-effect
+  setSelection(initialSelection);
+}, [initialSelection]);
 
-  useEffect(() => {
-    setSelection(initialSelection);
-  }, [initialSelection]);
+useEffect(() => {
+  if (hasInitialPair) {
+    storageHydratedRef.current = true;
+    return;
+  }
 
-  useEffect(() => {
-    if (!mounted || hasInitialPair) return;
+  try {
+    const saved = sessionStorage.getItem(STORAGE_KEY);
 
-    try {
-      const saved = sessionStorage.getItem(STORAGE_KEY);
-      if (!saved) return;
-
+    if (saved) {
       const parsed = JSON.parse(saved) as Partial<CompareSelection>;
 
+      // sessionStorage chỉ tồn tại trên client nên cần hydrate sau mount.
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setSelection({
         ...EMPTY_SELECTION,
         ...parsed,
@@ -147,16 +151,22 @@ export default function CareerCompareTool({
         jobB: parsed.jobB || "",
         hasResult: false,
       });
-    } catch {
-      sessionStorage.removeItem(STORAGE_KEY);
     }
-  }, [mounted, hasInitialPair]);
+  } catch {
+    sessionStorage.removeItem(STORAGE_KEY);
+  } finally {
+    storageHydratedRef.current = true;
+  }
+}, [hasInitialPair]);
 
-  useEffect(() => {
-    if (!mounted || hasInitialPair) return;
+useEffect(() => {
+  if (!storageHydratedRef.current || hasInitialPair) return;
 
-    sessionStorage.setItem(STORAGE_KEY, JSON.stringify(selection));
-  }, [mounted, hasInitialPair, selection]);
+  sessionStorage.setItem(
+    STORAGE_KEY,
+    JSON.stringify(selection),
+  );
+}, [hasInitialPair, selection]);
 
   function updateSelection(partial: Partial<CompareSelection>) {
     setSelection((current) => ({ ...current, ...partial }));
@@ -777,97 +787,134 @@ function CompareTable({
   comparison: CareerComparison;
   careerLinkMap: Map<string, string>;
 }) {
-  const rows: [string, ReactNode, ReactNode][] = [
-    [
-      "Lĩnh vực",
-      <Link href={a.fieldUrl}>{a.field}</Link>,
-      <Link href={b.fieldUrl}>{b.field}</Link>,
-    ],
-    ["Tổng quan", a.lead, b.lead],
-    [
-      "Các chỉ số so sánh",
-      <MetricCompareGrid metrics={comparison.metrics} side="left" />,
-      <MetricCompareGrid metrics={comparison.metrics} side="right" />,
-    ],
-    ["Các vị trí việc làm", a.positions, b.positions],
-    [
-      "Lộ trình thăng tiến",
-      <SplitChipGroup
-        split={comparison.roadmap}
-        side="left"
-        fallback={pathParts(a.path)}
-      />,
-      <SplitChipGroup
-        split={comparison.roadmap}
-        side="right"
-        fallback={pathParts(b.path)}
-      />,
-    ],
-    [
-      "Kỹ năng quan trọng",
-      <SplitChipGroup
-        split={comparison.skills}
-        side="left"
-        fallback={a.skills}
-      />,
-      <SplitChipGroup
-        split={comparison.skills}
-        side="right"
-        fallback={b.skills}
-      />,
-    ],
-    [
-      "Công cụ / chứng chỉ",
-      <SplitChipGroup
-        split={comparison.tools}
-        side="left"
-        fallback={a.tools}
-        compact
-      />,
-      <SplitChipGroup
-        split={comparison.tools}
-        side="right"
-        fallback={b.tools}
-        compact
-      />,
-    ],
-    [
-      "AI sẽ thay đổi nghề này như thế nào?",
-      <AiCompareList items={a.ai} common={comparison.ai.common} />,
-      <AiCompareList items={b.ai} common={comparison.ai.common} />,
-    ],
-    [
-      "Triển vọng 2026–2030",
-      <PairList items={comparison.forecast.left} />,
-      <PairList items={comparison.forecast.right} />,
-    ],
-    [
-      "Hướng chuyển nghề phù hợp",
-      <SplitChipGroup
-        split={comparison.transitions}
-        side="left"
-        fallback={transitionParts(a.transitions)}
-        linkMap={careerLinkMap}
-      />,
-      <SplitChipGroup
-        split={comparison.transitions}
-        side="right"
-        fallback={transitionParts(b.transitions)}
-        linkMap={careerLinkMap}
-      />,
-    ],
-    [
-      "Môi trường làm việc",
-      <EnvironmentGroups
-        groups={comparison.environment.left}
-        common={comparison.environment.common}
-      />,
-      <EnvironmentGroups
-        groups={comparison.environment.right}
-        common={comparison.environment.common}
-      />,
-    ],
-  ];
+
+ const rows: [string, ReactNode, ReactNode][] = [
+  [
+    "Lĩnh vực",
+    <Link key="field-left" href={a.fieldUrl}>
+      {a.field}
+    </Link>,
+    <Link key="field-right" href={b.fieldUrl}>
+      {b.field}
+    </Link>,
+  ],
+  ["Tổng quan", a.lead, b.lead],
+  [
+    "Các chỉ số so sánh",
+    <MetricCompareGrid
+      key="metrics-left"
+      metrics={comparison.metrics}
+      side="left"
+    />,
+    <MetricCompareGrid
+      key="metrics-right"
+      metrics={comparison.metrics}
+      side="right"
+    />,
+  ],
+  ["Các vị trí việc làm", a.positions, b.positions],
+  [
+    "Lộ trình thăng tiến",
+    <SplitChipGroup
+      key="roadmap-left"
+      split={comparison.roadmap}
+      side="left"
+      fallback={pathParts(a.path)}
+    />,
+    <SplitChipGroup
+      key="roadmap-right"
+      split={comparison.roadmap}
+      side="right"
+      fallback={pathParts(b.path)}
+    />,
+  ],
+  [
+    "Kỹ năng quan trọng",
+    <SplitChipGroup
+      key="skills-left"
+      split={comparison.skills}
+      side="left"
+      fallback={a.skills}
+    />,
+    <SplitChipGroup
+      key="skills-right"
+      split={comparison.skills}
+      side="right"
+      fallback={b.skills}
+    />,
+  ],
+  [
+    "Công cụ / chứng chỉ",
+    <SplitChipGroup
+      key="tools-left"
+      split={comparison.tools}
+      side="left"
+      fallback={a.tools}
+      compact
+    />,
+    <SplitChipGroup
+      key="tools-right"
+      split={comparison.tools}
+      side="right"
+      fallback={b.tools}
+      compact
+    />,
+  ],
+  [
+    "AI sẽ thay đổi nghề này như thế nào?",
+    <AiCompareList
+      key="ai-left"
+      items={a.ai}
+      common={comparison.ai.common}
+    />,
+    <AiCompareList
+      key="ai-right"
+      items={b.ai}
+      common={comparison.ai.common}
+    />,
+  ],
+  [
+    "Triển vọng 2026–2030",
+    <PairList
+      key="forecast-left"
+      items={comparison.forecast.left}
+    />,
+    <PairList
+      key="forecast-right"
+      items={comparison.forecast.right}
+    />,
+  ],
+  [
+    "Hướng chuyển nghề phù hợp",
+    <SplitChipGroup
+      key="transitions-left"
+      split={comparison.transitions}
+      side="left"
+      fallback={transitionParts(a.transitions)}
+      linkMap={careerLinkMap}
+    />,
+    <SplitChipGroup
+      key="transitions-right"
+      split={comparison.transitions}
+      side="right"
+      fallback={transitionParts(b.transitions)}
+      linkMap={careerLinkMap}
+    />,
+  ],
+  [
+    "Môi trường làm việc",
+    <EnvironmentGroups
+      key="environment-left"
+      groups={comparison.environment.left}
+      common={comparison.environment.common}
+    />,
+    <EnvironmentGroups
+      key="environment-right"
+      groups={comparison.environment.right}
+      common={comparison.environment.common}
+    />,
+  ],
+]; 
 
   return (
     <div className="ci-compare-table-wrap">
@@ -881,7 +928,7 @@ function CompareTable({
         </thead>
         <tbody>
           {rows.map(([label, first, second]) => (
-            <tr key={String(label)}>
+            <tr key={label}>
               <td>{label}</td>
               <td>{first}</td>
               <td>{second}</td>

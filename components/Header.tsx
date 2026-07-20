@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 
 import { headerFieldLinks, headerToolLinks } from "@/data/navigation";
@@ -7,67 +8,91 @@ import { headerFieldLinks, headerToolLinks } from "@/data/navigation";
 export default function Header() {
   const [open, setOpen] = useState(false);
 
+  function closeMenu() {
+    setOpen(false);
+  }
+
   return (
     <header className={`ci-header ${open ? "is-open" : ""}`}>
       <div className="ci-header-inner">
-        <a className="ci-brand" href="/">
+        <Link className="ci-brand" href="/" onClick={closeMenu}>
           <span className="ci-brand-main">CareerInsight.vn</span>
-          <span className="ci-brand-sub">Dữ liệu nghề nghiệp Việt Nam</span>
-        </a>
+          <span className="ci-brand-sub">
+            Dữ liệu nghề nghiệp Việt Nam
+          </span>
+        </Link>
 
-        <nav className="ci-nav">
-          <a href="/nghe-nghiep">Nghề nghiệp</a>
+        <nav className="ci-nav" aria-label="Điều hướng chính">
+          <Link href="/nghe-nghiep">Nghề nghiệp</Link>
 
           <div className="ci-nav-dropdown ci-field-dropdown">
-            <a href="/linh-vuc" className="ci-nav-trigger">
-              Lĩnh vực <span>▾</span>
-            </a>
+            <Link href="/linh-vuc" className="ci-nav-trigger">
+              Lĩnh vực <span aria-hidden="true">▾</span>
+            </Link>
 
             <div className="ci-mega-menu ci-field-menu">
               {headerFieldLinks.map(({ label, href }) => (
-                <a key={label} href={href}>
+                <Link key={href} href={href}>
                   {label}
-                </a>
+                </Link>
               ))}
             </div>
           </div>
 
           <div className="ci-nav-dropdown">
-            <a href="/cong-cu" className="ci-nav-trigger">
-              Công cụ <span>▾</span>
-            </a>
+            <Link href="/cong-cu" className="ci-nav-trigger">
+              Công cụ <span aria-hidden="true">▾</span>
+            </Link>
 
             <div className="ci-mega-menu ci-tool-menu">
               {headerToolLinks.map(({ label, href }) => (
-                <a key={label} href={href}>
+                <Link key={href} href={href}>
                   {label}
-                </a>
+                </Link>
               ))}
             </div>
           </div>
 
-          <a href="/nghe-nghiep-va-ai">Nghề nghiệp &amp; AI</a>
+          <Link href="/nghe-nghiep-va-ai">
+            Nghề nghiệp &amp; AI
+          </Link>
         </nav>
 
-        <a className="ci-header-cta" href="/cong-cu/dinh-huong-nghe-nghiep">
+        <Link
+          className="ci-header-cta"
+          href="/cong-cu/dinh-huong-nghe-nghiep"
+        >
           Tìm nghề phù hợp
-        </a>
+        </Link>
 
         <button
           className="ci-mobile-toggle"
           type="button"
-          onClick={() => setOpen(!open)}
+          onClick={() => setOpen((current) => !current)}
+          aria-expanded={open}
+          aria-controls="ci-mobile-menu"
           aria-label={open ? "Đóng menu" : "Mở menu"}
         >
           {open ? "×" : "☰"}
         </button>
       </div>
 
-      <div className="ci-mobile-menu">
-        <a href="/nghe-nghiep">Nghề nghiệp</a>
-        <a href="/linh-vuc">Lĩnh vực nghề nghiệp</a>
-        <a href="/cong-cu">Công cụ nghề nghiệp</a>
-        <a href="/nghe-nghiep-va-ai">Nghề nghiệp &amp; AI</a>
+      <div id="ci-mobile-menu" className="ci-mobile-menu">
+        <Link href="/nghe-nghiep" onClick={closeMenu}>
+          Nghề nghiệp
+        </Link>
+
+        <Link href="/linh-vuc" onClick={closeMenu}>
+          Lĩnh vực nghề nghiệp
+        </Link>
+
+        <Link href="/cong-cu" onClick={closeMenu}>
+          Công cụ nghề nghiệp
+        </Link>
+
+        <Link href="/nghe-nghiep-va-ai" onClick={closeMenu}>
+          Nghề nghiệp &amp; AI
+        </Link>
       </div>
     </header>
   );

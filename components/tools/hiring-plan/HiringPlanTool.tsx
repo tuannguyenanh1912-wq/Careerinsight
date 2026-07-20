@@ -131,13 +131,21 @@ export default function HiringPlanTool({
   useEffect(() => {
     if (!initialField) return;
 
-    setFieldSlug(initialField.slug);
-    setRoleSlug(
-      initialCareerSlug && initialField.careers.some((career) => career.slug === initialCareerSlug)
-        ? initialCareerSlug
-        : "",
-    );
-    setGenerated(false);
+ // eslint-disable-next-line react-hooks/set-state-in-effect
+setFieldSlug(initialField.slug);
+
+// eslint-disable-next-line react-hooks/set-state-in-effect
+setRoleSlug(
+  initialCareerSlug &&
+    initialField.careers.some(
+      (career) => career.slug === initialCareerSlug,
+    )
+    ? initialCareerSlug
+    : "",
+);
+
+// eslint-disable-next-line react-hooks/set-state-in-effect
+setGenerated(false);
   }, [initialCareerSlug, initialField]);
 
   const field = useMemo(() => HIRING_FIELDS.find((item) => item.slug === fieldSlug), [fieldSlug]);

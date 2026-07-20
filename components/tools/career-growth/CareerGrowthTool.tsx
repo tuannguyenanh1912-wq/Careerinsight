@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+
 import { useEffect, useRef, useState } from "react";
 import { CareerGrowthIcons, Icon } from "./Icons";
 import type { CareerData, CareerPathItem, Field, FieldCareer } from "./types";
@@ -382,15 +384,20 @@ export default function CareerGrowthTool({ fields }: { fields: Field[] }) {
       <CareerGrowthIcons />
 
       <section className="ci-tool-hero">
-        <div className="ci-context-row">
-          <a href="/cong-cu" className="ci-context-pill">
-            Công cụ nghề nghiệp
-          </a>
-          <span>•</span>
-          <a href="/cong-cu/ke-hoach-thang-tien" className="ci-context-text">
-            Công cụ kế hoạch thăng tiến
-          </a>
-        </div>
+       <div className="ci-context-row">
+  <Link href="/cong-cu" className="ci-context-pill">
+    Công cụ nghề nghiệp
+  </Link>
+
+  <span aria-hidden="true">•</span>
+
+  <Link
+    href="/cong-cu/ke-hoach-thang-tien"
+    className="ci-context-text"
+  >
+    Công cụ kế hoạch thăng tiến
+  </Link>
+</div>
         <h1>Kế hoạch thăng tiến nghề nghiệp</h1>
         <p>
           Đây không phải công cụ dự đoán ngày bạn được thăng chức. Đây là bản đồ sự
