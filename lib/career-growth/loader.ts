@@ -1,73 +1,139 @@
 import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
-import type { CareerGrowthData, GrowthYearsCompact } from "./types";
 
-async function findCareerFile(dir: string, slug: string): Promise<string | null> {
-  const entries = await readdir(dir, { withFileTypes: true });
+import type {
+  CareerGrowthData,
+  GrowthYearsCompact,
+} from "./types";
 
-  for (const entry of entries) {
-    const fullPath = path.join(dir, entry.name);
+const CAREERS_ROOT = path.join(
+  /* turbopackIgnore: true */
+  process.cwd(),
+  "data",
+  "careers",
+);
 
-    if (entry.isFile() && entry.name === `${slug}.json`) return fullPath;
+const GROWTH_YEARS_PATH = path.join(
+  /* turbopackIgnore: true */
+  process.cwd(),
+  "data",
+  "growth",
+  "growth-years-compact.json",
+);
 
-    if (entry.isDirectory()) {
-      const found = await findCareerFile(fullPath, slug);
-      if (found) return found;
-    }
+let careerFileIndexPromise: Promise<Map<string, string>> | null =
+  null;
+
+let growthYearsPromise: Promise<GrowthYearsCompact> | null =
+  null;
+
+async function buildCareerFileIndex(): Promise<
+  Map<string, string>
+> {
+  if (careerFileIndexPromise) {
+    return careerFileIndexPromise;
   }
 
-  return null;
-}
+  careerFileIndexPromise = (async () => {
+    const index = new Map<string, string>();
 
-export async function getAllCareerGrowthSlugs(): Promise<string[]> {
-  const careersRoot = path.join(/* turbopackIgnore: true */ process.cwd(), "data", "careers");
-  const slugs: string[] = [];
+    async function walk(dir: string): Promise<void> {
+      const entries = await readdir(dir, {
+        withFileTypes: true,
+      });
 
-  async function walk(dir: string) {
-    const entries = await readdir(dir, { withFileTypes: true });
+      for (const entry of entries) {
+        const fullPath = path.join(dir, entry.name);
 
-    for (const entry of entries) {
-      const fullPath = path.join(dir, entry.name);
+        if (entry.isDirectory()) {
+          await walk(fullPath);
+          continue;
+        }
 
-      if (entry.isDirectory()) await walk(fullPath);
+        if (
+          !entry.isFile() ||
+          !entry.name.endsWith(".json")
+        ) {
+          continue;
+        }
 
-      if (entry.isFile() && entry.name.endsWith(".json")) {
-        slugs.push(entry.name.replace(".json", ""));
+        const slug = path.basename(
+          entry.name,
+          ".json",
+        );
+
+        index.set(slug, fullPath);
       }
     }
-  }
 
-  await walk(careersRoot);
-  return slugs;
+    await walk(CAREERS_ROOT);
+
+    return index;
+  })();
+
+  return careerFileIndexPromise;
 }
 
-export async function getCareerGrowthData(slug: string) {
-  const careerFile = await findCareerFile(
-    path.join(/* turbopackIgnore: true */ process.cwd(), "data", "careers"),
-    slug
+async function findCareerFile(
+  slug: string,
+): Promise<string | null> {
+  const index = await buildCareerFileIndex();
+
+  return index.get(slug) ?? null;
+}
+
+async function loadGrowthYears(): Promise<GrowthYearsCompact> {
+  if (growthYearsPromise) {
+    return growthYearsPromise;
+  }
+
+  growthYearsPromise = readFile(
+    GROWTH_YEARS_PATH,
+    "utf8",
+  ).then(
+    (raw) => JSON.parse(raw) as GrowthYearsCompact,
   );
 
-  if (!careerFile) return null;
+  return growthYearsPromise;
+}
 
-  const [careerRaw, yearsRaw] = await Promise.all([
+export async function getAllCareerGrowthSlugs(): Promise<
+  string[]
+> {
+  const index = await buildCareerFileIndex();
+
+  return [...index.keys()];
+}
+
+export async function getCareerGrowthData(
+  slug: string,
+): Promise<
+  (CareerGrowthData & { slug: string }) | null
+> {
+  const careerFile = await findCareerFile(slug);
+
+  if (!careerFile) {
+    return null;
+  }
+
+  const [careerRaw, years] = await Promise.all([
     readFile(careerFile, "utf8"),
-    readFile(
-      path.join(
-        /* turbopackIgnore: true */ process.cwd(),
-        "data",
-        "growth",
-        "growth-years-compact.json"
-      ),
-      "utf8"
-    ),
+    loadGrowthYears(),
   ]);
 
-  const career = JSON.parse(careerRaw) as CareerGrowthData;
-  const years = JSON.parse(yearsRaw) as GrowthYearsCompact;
+  const career = JSON.parse(
+    careerRaw,
+  ) as CareerGrowthData;
 
-  const careerYears = years.careers.find((item) => item.career === slug);
+  const careerYears = years.careers.find(
+    (item) => item.career === slug,
+  );
+
   const yearMap = new Map(
-    careerYears?.path.map((item) => [item.key, item.years]) ?? []
+    careerYears?.path.map((item) => [
+      item.key,
+      item.years,
+    ]) ?? [],
   );
 
   return {
@@ -75,7 +141,9 @@ export async function getCareerGrowthData(slug: string) {
     slug,
     path: career.path.map((item) => ({
       ...item,
-      years: item.years ?? yearMap.get(item.key),
+      years:
+        item.years ??
+        yearMap.get(item.key),
     })),
   };
 }
