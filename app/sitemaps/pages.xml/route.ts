@@ -15,8 +15,9 @@ const staticPages = [
   "/lien-he",
   "/chinh-sach-bien-tap-noi-dung",
   "/tuyen-bo-mien-tru-trach-nhiem",
-  "/chinh-sach-bao-mat",
+  "/chinh-sach-quyen-rieng-tu",
   "/dieu-khoan-su-dung",
+  "/chinh-sach-cookie",
 ];
 
 function escapeXml(value: string) {

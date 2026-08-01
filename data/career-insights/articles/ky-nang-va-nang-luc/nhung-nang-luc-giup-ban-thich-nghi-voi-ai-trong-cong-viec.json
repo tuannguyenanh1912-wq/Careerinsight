@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "nhung-nang-luc-giup-ban-thich-nghi-voi-ai-trong-cong-viec",
+  "category": "ky-nang-va-nang-luc",
+  "title": "Những năng lực giúp bạn thích nghi với AI trong công việc",
+  "summary": "Tìm hiểu các năng lực bền vững giúp sử dụng AI hiệu quả, kiểm chứng đầu ra, thiết kế lại quy trình và duy trì giá trị nghề nghiệp.",
+  "seo": {
+    "title": "Những năng lực giúp bạn thích nghi với AI trong công việc",
+    "description": "Khám phá những năng lực giúp người lao động thích nghi với AI trong công việc một cách hiệu quả và có trách nhiệm."
+  },
+  "publishedAt": "2026-07-29",
+  "updatedAt": "2026-07-29",
+  "reviewedAt": "2026-07-29",
+  "keyFacts": [
+    {
+      "label": "Trọng tâm",
+      "value": "Hiểu khả năng của AI, đặt yêu cầu tốt, kiểm chứng, bảo vệ dữ liệu và tái thiết kế công việc"
+    },
+    {
+      "label": "Năng lực bền vững",
+      "value": "Tư duy phản biện, kiến thức miền, dữ liệu, học hỏi và phối hợp người – AI"
+    },
+    {
+      "label": "Mục tiêu",
+      "value": "Tăng năng suất mà vẫn duy trì chất lượng, trách nhiệm và khả năng phán đoán"
+    },
+    {
+      "label": "Lưu ý",
+      "value": "Không nên phụ thuộc vào một công cụ cụ thể; cần hiểu nguyên tắc và giới hạn"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Thích nghi với AI không chỉ là học cách dùng một công cụ. Giá trị bền vững nằm ở khả năng hiểu công việc, đặt câu hỏi đúng, kiểm chứng đầu ra và thiết kế cách phối hợp giữa con người với hệ thống AI."
+        },
+        {
+          "type": "paragraph",
+          "text": "AI có thể hỗ trợ tìm ý tưởng, tổng hợp, phân tích, soạn thảo và tự động hóa một phần quy trình. Tuy nhiên, đầu ra có thể thiếu chính xác, thiếu bối cảnh hoặc không phù hợp với yêu cầu bảo mật và trách nhiệm nghề nghiệp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:ai-engineer|AI Engineer]], [[career:data-analyst|Data Analyst]], [[career:product-manager|Quản lý sản phẩm]], [[career:digital-marketing|Digital Marketing]], [[career:ke-toan-doanh-nghiep|Kế toán doanh nghiệp]] và [[career:hrbp|HRBP]] đều có thể cần phát triển năng lực làm việc với AI."
+        }
+      ]
+    },
+    {
+      "id": "nhom-ky-nang",
+      "type": "organization-map",
+      "heading": "Các nhóm kỹ năng và năng lực cốt lõi",
+      "groups": [
+        {
+          "name": "Hiểu biết nền tảng về AI",
+          "description": "Hiểu AI có thể làm gì, không thể làm gì và vì sao đầu ra có thể sai.",
+          "responsibilities": [
+            "Phân biệt tạo nội dung, dự đoán và tự động hóa.",
+            "Hiểu khái niệm dữ liệu đầu vào và ngữ cảnh.",
+            "Nhận biết hiện tượng bịa đặt hoặc suy luận sai.",
+            "Biết khi nào cần chuyên gia kỹ thuật."
+          ]
+        },
+        {
+          "name": "Đặt yêu cầu và cung cấp ngữ cảnh",
+          "description": "Biến mục tiêu công việc thành hướng dẫn rõ ràng cho AI.",
+          "responsibilities": [
+            "Nêu vai trò, mục tiêu và đối tượng.",
+            "Cung cấp dữ liệu và ràng buộc.",
+            "Yêu cầu cấu trúc đầu ra.",
+            "Chia nhiệm vụ phức tạp thành bước nhỏ."
+          ]
+        },
+        {
+          "name": "Tư duy phản biện và kiểm chứng",
+          "description": "Đánh giá chất lượng thay vì chấp nhận đầu ra tự động.",
+          "responsibilities": [
+            "Kiểm tra tính đúng và đầy đủ.",
+            "So sánh với nguồn đáng tin cậy.",
+            "Tìm giả định ẩn và điểm mâu thuẫn.",
+            "Yêu cầu con người phê duyệt ở điểm rủi ro cao."
+          ]
+        },
+        {
+          "name": "Hiểu dữ liệu và bảo mật",
+          "description": "Biết dữ liệu nào có thể sử dụng và cách giảm rủi ro thông tin.",
+          "responsibilities": [
+            "Phân loại dữ liệu nhạy cảm.",
+            "Không nhập thông tin vượt quyền hạn.",
+            "Hiểu nguồn gốc và chất lượng dữ liệu.",
+            "Tuân thủ chính sách nội bộ."
+          ]
+        },
+        {
+          "name": "Thiết kế quy trình người – AI",
+          "description": "Xác định phần việc nên tự động hóa và phần việc cần phán đoán của con người.",
+          "responsibilities": [
+            "Phân tích từng bước trong quy trình.",
+            "Chọn điểm AI tạo giá trị rõ.",
+            "Thiết lập bước kiểm tra.",
+            "Theo dõi lỗi và hiệu quả."
+          ]
+        },
+        {
+          "name": "Khả năng học hỏi liên tục",
+          "description": "Cập nhật công cụ, phương pháp và yêu cầu nghề nghiệp khi AI thay đổi.",
+          "responsibilities": [
+            "Thử nghiệm có kiểm soát.",
+            "Ghi lại prompt và quy trình hiệu quả.",
+            "Chia sẻ bài học với đồng nghiệp.",
+            "Nâng cấp kiến thức chuyên môn song song với kỹ năng AI."
+          ]
+        },
+        {
+          "name": "Đạo đức và trách nhiệm",
+          "description": "Sử dụng AI theo cách minh bạch, công bằng và phù hợp vai trò nghề nghiệp.",
+          "responsibilities": [
+            "Nhận diện thiên lệch.",
+            "Không che giấu mức độ sử dụng AI khi cần công khai.",
+            "Giữ trách nhiệm cuối cùng ở con người.",
+            "Tôn trọng quyền riêng tư và sở hữu trí tuệ."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cach-phat-trien",
+      "type": "steps",
+      "heading": "Cách phát triển từng bước",
+      "items": [
+        {
+          "title": "Chọn một nhiệm vụ ít rủi ro",
+          "description": "Bắt đầu với tổng hợp, dàn ý, kiểm tra định dạng hoặc gợi ý."
+        },
+        {
+          "title": "Xác định tiêu chí chất lượng",
+          "description": "Nêu rõ thế nào là đầu ra đúng, đủ và có thể sử dụng."
+        },
+        {
+          "title": "Thiết kế prompt có cấu trúc",
+          "description": "Cung cấp mục tiêu, bối cảnh, dữ liệu, ràng buộc và định dạng."
+        },
+        {
+          "title": "Kiểm chứng đầu ra",
+          "description": "So sánh với nguồn, dữ liệu hoặc chuyên gia phù hợp."
+        },
+        {
+          "title": "Ghi lại quy trình",
+          "description": "Lưu prompt, bước kiểm tra và tình huống không nên sử dụng."
+        },
+        {
+          "title": "Đo hiệu quả",
+          "description": "Theo dõi thời gian tiết kiệm, lỗi, chất lượng và mức độ phải sửa."
+        },
+        {
+          "title": "Mở rộng có kiểm soát",
+          "description": "Chỉ tự động hóa sâu hơn khi quy trình đã ổn định và có cơ chế giám sát."
+        }
+      ]
+    },
+    {
+      "id": "vi-tri-ap-dung",
+      "type": "career-list",
+      "heading": "Các vị trí có thể áp dụng",
+      "items": [
+        {
+          "title": "AI Engineer",
+          "note": "Xây dựng và tích hợp hệ thống AI.",
+          "careerSlug": "ai-engineer"
+        },
+        {
+          "title": "Data Analyst",
+          "note": "Sử dụng AI để hỗ trợ phân tích nhưng vẫn cần kiểm chứng dữ liệu.",
+          "careerSlug": "data-analyst"
+        },
+        {
+          "title": "Quản lý sản phẩm",
+          "note": "Đánh giá cơ hội AI và thiết kế trải nghiệm phù hợp.",
+          "careerSlug": "product-manager"
+        },
+        {
+          "title": "Digital Marketer",
+          "note": "Dùng AI hỗ trợ nội dung, phân tích và tối ưu chiến dịch.",
+          "careerSlug": "digital-marketing"
+        },
+        {
+          "title": "Kế toán doanh nghiệp",
+          "note": "Có thể dùng AI hỗ trợ đối chiếu, phân loại và soạn thảo nhưng cần kiểm soát.",
+          "careerSlug": "ke-toan-doanh-nghiep"
+        },
+        {
+          "title": "HRBP",
+          "note": "Ứng dụng AI trong phân tích và hỗ trợ quyết định nhân sự có trách nhiệm.",
+          "careerSlug": "hrbp"
+        }
+      ]
+    },
+    {
+      "id": "bang-so-sanh",
+      "type": "comparison-table",
+      "heading": "Sử dụng AI hỗ trợ khác tự động hóa hoàn toàn như thế nào?",
+      "columns": [
+        "AI hỗ trợ",
+        "Tự động hóa hoàn toàn"
+      ],
+      "rows": [
+        {
+          "label": "Vai trò con người",
+          "values": [
+            "Con người xem xét và quyết định",
+            "Con người chủ yếu giám sát ngoại lệ"
+          ]
+        },
+        {
+          "label": "Phù hợp",
+          "values": [
+            "Nhiệm vụ có xét đoán hoặc rủi ro",
+            "Nhiệm vụ ổn định, lặp lại và tiêu chí rõ"
+          ]
+        },
+        {
+          "label": "Kiểm soát",
+          "values": [
+            "Kiểm tra từng đầu ra hoặc theo điểm rủi ro",
+            "Giám sát hệ thống, mẫu và ngoại lệ"
+          ]
+        },
+        {
+          "label": "Rủi ro",
+          "values": [
+            "Phụ thuộc quá mức hoặc kiểm chứng không đủ",
+            "Lỗi có thể lan rộng nếu thiết kế kiểm soát kém"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Muốn biết AI sẽ ảnh hưởng đến nghề bạn đang theo đuổi như thế nào? Hãy dùng [[tool:ai-career|AI và nghề nghiệp]] để xem mức độ tác động và những năng lực nên ưu tiên phát triển."
+    }
+  ],
+  "relatedCareers": [
+    "ai-engineer",
+    "data-analyst",
+    "product-manager",
+    "digital-marketing",
+    "ke-toan-doanh-nghiep",
+    "hrbp"
+  ],
+  "relatedFields": [
+    "cong-nghe-thong-tin-du-lieu-ai",
+    "marketing-truyen-thong-kinh-te-so",
+    "tai-chinh-ke-toan-ngan-hang"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [],
+  "faq": [
+    {
+      "question": "Có cần biết lập trình để thích nghi với AI không?",
+      "answer": "Không bắt buộc. Quan trọng hơn là hiểu công việc, dữ liệu, giới hạn và cách kiểm chứng."
+    },
+    {
+      "question": "Prompting có phải năng lực quan trọng nhất không?",
+      "answer": "Không. Prompting hữu ích nhưng cần đi cùng kiến thức chuyên môn, tư duy phản biện và thiết kế quy trình."
+    },
+    {
+      "question": "Công việc nào không nên giao hoàn toàn cho AI?",
+      "answer": "Những việc có rủi ro cao, dữ liệu nhạy cảm, trách nhiệm pháp lý hoặc cần phán đoán sâu."
+    },
+    {
+      "question": "Làm sao tránh phụ thuộc vào một công cụ AI?",
+      "answer": "Tập trung học nguyên tắc, quy trình và tiêu chí chất lượng thay vì chỉ ghi nhớ thao tác của một sản phẩm."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

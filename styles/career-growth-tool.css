@@ -47,16 +47,6 @@
   text-rendering: optimizeLegibility;
 }
 
-#ci-growth-tool *,
-#ci-growth-tool *::before,
-#ci-growth-tool *::after {
-  box-sizing: border-box;
-}
-
-#ci-growth-tool a {
-  color: var(--ci-primary-dark);
-  text-decoration: none;
-}
 
 #ci-growth-tool svg {
   width: 20px;
@@ -114,7 +104,7 @@
 #ci-growth-tool .ci-tool-hero h1 {
   max-width: 920px;
   margin: 0 0 18px;
-  font-size: clamp(40px, 5vw, 50px);
+  font-size: clamp(32px, 4vw, 42px);
   font-weight: 500;
   line-height: 1.1;
 }
@@ -148,7 +138,7 @@
 
 .ci-section-head h2 {
   margin: 0 0 10px;
-  font-size: clamp(30px, 4vw, 36px);
+  font-size: clamp(24px, 3vw, 30px);
   font-weight: 500;
 }
 
@@ -473,7 +463,7 @@
 .ci-module-head h2 {
   margin: 0 0 10px;
   color: var(--ci-black);
-  font-size: clamp(30px, 4vw, 36px);
+  font-size: clamp(24px, 3vw, 30px);
   font-weight: 500;
   letter-spacing: -0.035em;
 }

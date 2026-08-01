@@ -1,0 +1,390 @@
+/* Chuẩn hóa article, breadcrumb, hero, key facts, related careers, FAQ và callout.
+   Tách nguyên trạng từ styles/career-insights.css, dòng 1260-1646. */
+
+/* =========================================================
+   CAREER INSIGHTS — FINAL LAYOUT NORMALIZATION
+   Bắt buộc giữ block này ở cuối file.
+   ========================================================= */
+
+/* ---------- Một chuẩn chiều rộng duy nhất ---------- */
+
+#ci-career-insights .ci-knowledge-article{
+  width:calc(100% - 40px)!important;
+  max-width:var(--ci-container)!important;
+  margin-inline:auto!important;
+  padding:0!important;
+}
+
+#ci-career-insights .ci-knowledge-article > *,
+#ci-career-insights .ci-knowledge-content,
+#ci-career-insights .ci-knowledge-content > *,
+#ci-career-insights .ci-knowledge-section,
+#ci-career-insights .ci-knowledge-callout,
+#ci-career-insights .ci-knowledge-related,
+#ci-career-insights .ci-knowledge-faq,
+#ci-career-insights .ci-knowledge-editorial-note{
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+  margin-left:0!important;
+  margin-right:0!important;
+}
+
+#ci-career-insights .ci-knowledge-content{
+  display:grid;
+  gap:22px;
+}
+
+/* ---------- Breadcrumb chuẩn, không xếp dọc ---------- */
+
+#ci-career-insights .ci-knowledge-breadcrumb{
+  display:block!important;
+  width:100%;
+  margin:0 0 22px!important;
+}
+
+#ci-career-insights .ci-knowledge-breadcrumb ol{
+  display:flex!important;
+  flex-direction:row!important;
+  flex-wrap:wrap!important;
+  align-items:center!important;
+  gap:7px!important;
+  margin:0!important;
+  padding:0!important;
+  list-style:none!important;
+}
+
+#ci-career-insights .ci-knowledge-breadcrumb li{
+  display:inline-flex!important;
+  align-items:center!important;
+  min-width:0;
+  margin:0!important;
+  color:#667085;
+  font-size:13px;
+  line-height:1.35;
+}
+
+#ci-career-insights .ci-knowledge-breadcrumb li::marker{
+  content:"";
+}
+
+#ci-career-insights .ci-knowledge-breadcrumb li:not(:last-child)::after{
+  content:"›"!important;
+  display:inline-block!important;
+  margin-left:7px!important;
+  color:#bdc4ce!important;
+  font-size:15px;
+  line-height:1;
+}
+
+#ci-career-insights .ci-knowledge-breadcrumb a,
+#ci-career-insights .ci-knowledge-breadcrumb span{
+  display:inline-flex!important;
+  align-items:center;
+  max-width:100%;
+}
+
+#ci-career-insights .ci-knowledge-breadcrumb a{
+  padding:7px 11px!important;
+  border:1px solid #edc8d6!important;
+  border-radius:999px!important;
+  background:#fff!important;
+  color:var(--ci-primary-dark)!important;
+  font-weight:800!important;
+  text-decoration:none!important;
+  transition:
+    transform .18s ease,
+    border-color .18s ease,
+    background .18s ease;
+}
+
+#ci-career-insights .ci-knowledge-breadcrumb a:hover{
+  transform:translateY(-1px);
+  border-color:#d986a7!important;
+  background:#fff5f8!important;
+}
+
+#ci-career-insights
+  .ci-knowledge-breadcrumb
+  [aria-current="page"]{
+  max-width:min(460px,46vw);
+  overflow:hidden;
+  color:#5e6a7d;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+
+/* ---------- Hero ---------- */
+
+#ci-career-insights .ci-knowledge-hero{
+  width:100%!important;
+}
+
+#ci-career-insights .ci-knowledge-hero h1{
+  max-width:980px;
+  font-size:clamp(38px,4vw,40px);
+}
+
+/* ---------- 4 card thông tin nhanh ---------- */
+
+#ci-career-insights .ci-knowledge-key-facts{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:14px!important;
+  width:100%!important;
+  margin:18px 0 28px!important;
+}
+
+#ci-career-insights .ci-knowledge-key-facts > article,
+#ci-career-insights .ci-knowledge-key-facts > div{
+  position:relative;
+  min-width:0!important;
+  overflow:hidden;
+  padding:20px 22px 20px 25px!important;
+  border:1px solid #ead7df!important;
+  border-radius:18px!important;
+  background:
+    linear-gradient(145deg,#fff,#fffafd)!important;
+  box-shadow:0 7px 20px rgba(31,42,61,.035);
+}
+
+#ci-career-insights .ci-knowledge-key-facts > article::before,
+#ci-career-insights .ci-knowledge-key-facts > div::before{
+  content:"";
+  position:absolute;
+  inset:0 auto 0 0;
+  width:4px;
+  background:linear-gradient(180deg,#d52d70,#f0a0be);
+}
+
+#ci-career-insights
+  .ci-knowledge-key-facts
+  > :nth-child(2n)::before{
+  background:linear-gradient(180deg,#4578b8,#91b3df);
+}
+
+#ci-career-insights .ci-knowledge-key-facts span{
+  display:block;
+  margin-bottom:7px;
+  color:#68758a;
+  font-size:11px;
+  font-weight:900;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+}
+
+#ci-career-insights .ci-knowledge-key-facts strong{
+  display:block;
+  color:#172033;
+  font-size:15px;
+  line-height:1.55;
+  overflow-wrap:anywhere;
+}
+
+/* ---------- Heading thống nhất cho section ---------- */
+
+#ci-career-insights .ci-knowledge-section > h2,
+#ci-career-insights .ci-knowledge-callout h2,
+#ci-career-insights .ci-knowledge-related h2,
+#ci-career-insights .ci-knowledge-faq h2{
+  margin:0 0 18px!important;
+  color:#142033!important;
+  font-size:clamp(25px,2.35vw,30px)!important;
+  font-weight:800!important;
+  line-height:1.25!important;
+  letter-spacing:-.025em!important;
+}
+
+#ci-career-insights .ci-knowledge-section-title{
+  display:block!important;
+  margin:0 0 20px!important;
+}
+
+#ci-career-insights .ci-knowledge-section-title p{
+  margin:0 0 4px!important;
+  color:var(--ci-primary-dark)!important;
+  font-size:11px!important;
+  font-weight:900!important;
+  letter-spacing:.065em!important;
+  text-transform:uppercase!important;
+}
+
+#ci-career-insights .ci-knowledge-section-title h2{
+  margin:0!important;
+  color:#142033!important;
+  font-size:clamp(25px,2.35vw,30px)!important;
+  font-weight:800!important;
+  line-height:1.25!important;
+  letter-spacing:-.025em!important;
+}
+
+/* ---------- Nghề liên quan: card đúng nghĩa ---------- */
+
+#ci-career-insights .ci-knowledge-related{
+  padding:30px!important;
+  border:1px solid #ead7df!important;
+  border-radius:24px!important;
+  background:
+    radial-gradient(circle at 100% 0,rgba(194,24,91,.065),transparent 34%),
+    #fff!important;
+}
+
+#ci-career-insights .ci-knowledge-related-careers{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:12px!important;
+  margin:0!important;
+  padding:0!important;
+  list-style:none!important;
+}
+
+#ci-career-insights .ci-knowledge-related-careers li{
+  min-width:0;
+  margin:0!important;
+}
+
+#ci-career-insights .ci-knowledge-related-careers a{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  gap:12px!important;
+  min-height:54px!important;
+  padding:13px 15px!important;
+  border:1px solid #dfe6ef!important;
+  border-radius:15px!important;
+  background:linear-gradient(145deg,#f8fbff,#fff)!important;
+  color:#243147!important;
+  font-weight:600!important;
+  text-decoration:none!important;
+  transition:
+    transform .18s ease,
+    border-color .18s ease,
+    color .18s ease,
+    box-shadow .18s ease;
+}
+
+#ci-career-insights .ci-knowledge-related-careers a:hover{
+  transform:translateY(-2px);
+  border-color:#d982a5!important;
+  color:var(--ci-primary-dark)!important;
+  box-shadow:0 10px 24px rgba(31,42,61,.07);
+}
+
+#ci-career-insights
+  .ci-knowledge-related-careers
+  a
+  span:first-child{
+  min-width:0;
+  overflow-wrap:anywhere;
+}
+
+/* ---------- FAQ đồng nhất + dấu cộng mép phải ---------- */
+
+#ci-career-insights .ci-knowledge-faq{
+  padding:30px!important;
+  border:1px solid #ead7df!important;
+  border-radius:24px!important;
+  background:
+    radial-gradient(circle at 0 0,rgba(49,95,155,.055),transparent 30%),
+    #fff!important;
+}
+
+#ci-career-insights .ci-knowledge-faq details{
+  width:100%;
+  margin:0!important;
+  padding:0!important;
+  border-top:1px solid #eadfe4!important;
+}
+
+#ci-career-insights .ci-knowledge-faq details:first-of-type{
+  border-top:0!important;
+}
+
+#ci-career-insights .ci-knowledge-faq summary{
+  position:relative!important;
+  display:block!important;
+  width:100%!important;
+  padding:18px 48px 18px 0!important;
+  cursor:pointer!important;
+  color:#172033!important;
+  font-weight:600!important;
+  line-height:1.5!important;
+  list-style:none!important;
+}
+
+#ci-career-insights .ci-knowledge-faq summary::-webkit-details-marker{
+  display:none!important;
+}
+
+#ci-career-insights .ci-knowledge-faq summary::marker{
+  content:""!important;
+}
+
+#ci-career-insights .ci-knowledge-faq summary::after{
+  content:"+"!important;
+  position:absolute!important;
+  top:50%!important;
+  right:0!important;
+  display:grid!important;
+  place-items:center!important;
+  width:30px!important;
+  height:30px!important;
+  border-radius:50%!important;
+  background:#f5f6f8!important;
+  color:var(--ci-primary-dark)!important;
+  font-size:18px!important;
+  font-weight:900!important;
+  line-height:1!important;
+  transform:translateY(-50%)!important;
+}
+
+#ci-career-insights
+  .ci-knowledge-faq
+  details[open]
+  summary::after{
+  content:"−"!important;
+}
+
+#ci-career-insights .ci-knowledge-faq details p{
+  margin:0 48px 18px 0!important;
+  color:#667085!important;
+  line-height:1.75!important;
+}
+
+/* ---------- Callout không lệch ---------- */
+
+#ci-career-insights .ci-knowledge-callout{
+  width:100%!important;
+  padding:26px 30px!important;
+  border:1px solid #e8adc4!important;
+  border-left:5px solid #d52d70!important;
+  border-radius:22px!important;
+  background:
+    linear-gradient(90deg,#fff4f8,#fff 72%)!important;
+}
+
+/* ---------- Responsive ---------- */
+
+@media(max-width:700px){
+  #ci-career-insights .ci-knowledge-article{
+    width:calc(100% - 24px)!important;
+  }
+
+  #ci-career-insights .ci-knowledge-key-facts,
+  #ci-career-insights .ci-knowledge-related-careers{
+    grid-template-columns:1fr!important;
+  }
+
+  #ci-career-insights
+    .ci-knowledge-breadcrumb
+    [aria-current="page"]{
+    display:none!important;
+  }
+
+  #ci-career-insights .ci-knowledge-related,
+  #ci-career-insights .ci-knowledge-faq,
+  #ci-career-insights .ci-knowledge-callout{
+    padding:22px!important;
+  }
+}
+

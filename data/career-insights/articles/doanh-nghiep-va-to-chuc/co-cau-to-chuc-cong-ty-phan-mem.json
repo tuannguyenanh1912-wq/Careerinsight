@@ -1,0 +1,477 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "co-cau-to-chuc-cong-ty-phan-mem",
+  "category": "doanh-nghiep-va-to-chuc",
+  "title": "Cơ cấu tổ chức công ty phần mềm",
+  "summary": "Tìm hiểu cách một công ty phần mềm được tổ chức, chức năng của từng bộ phận, các vị trí việc làm phổ biến và cách phối hợp trong vòng đời phát triển, triển khai và vận hành sản phẩm số.",
+  "seo": {
+    "title": "Cơ cấu tổ chức công ty phần mềm",
+    "description": "Khám phá sơ đồ tổ chức, phòng ban, vị trí việc làm và quy trình phối hợp trong một công ty phần mềm điển hình."
+  },
+  "publishedAt": "2026-07-28",
+  "updatedAt": "2026-07-28",
+  "reviewedAt": "2026-07-28",
+  "keyFacts": [
+    {
+      "label": "Mô hình phổ biến",
+      "value": "Công ty sản phẩm, outsourcing, triển khai giải pháp hoặc kết hợp nhiều mô hình"
+    },
+    {
+      "label": "Nhóm hoạt động cốt lõi",
+      "value": "Sản phẩm, kỹ thuật, kiểm thử, triển khai, kinh doanh và hỗ trợ khách hàng"
+    },
+    {
+      "label": "Đầu ra chính",
+      "value": "Sản phẩm số, hệ thống phần mềm, bản phát hành, tài liệu và dịch vụ hỗ trợ"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Phối hợp liên chức năng, quản lý thay đổi, bảo đảm chất lượng và phát hành liên tục"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Công ty phần mềm phát triển, triển khai và duy trì các sản phẩm hoặc hệ thống số cho khách hàng bên ngoài hay người dùng nội bộ. Doanh nghiệp có thể hoạt động theo mô hình sản phẩm, gia công phần mềm, tư vấn triển khai hoặc kết hợp nhiều mô hình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cơ cấu thường xoay quanh sản phẩm, kỹ thuật, kiểm thử, triển khai, kinh doanh và hỗ trợ khách hàng. Ở doanh nghiệp lớn, các nhóm còn được chia theo nền tảng, dòng sản phẩm, ngành khách hàng hoặc khu vực thị trường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:product-manager|Product Manager]], [[career:lap-trinh-phan-mem|Lập trình phần mềm]] và [[career:qaqc-phan-mem|QA/QC phần mềm]] thường phối hợp xuyên suốt vòng đời phát triển sản phẩm."
+        }
+      ]
+    },
+    {
+      "id": "so-do-to-chuc",
+      "type": "organization-chart",
+      "heading": "Sơ đồ tổ chức điển hình",
+      "description": "Sơ đồ mang tính minh họa. Công ty sản phẩm, công ty outsourcing và doanh nghiệp triển khai giải pháp có thể phân chia phòng ban khác nhau.",
+      "nodes": [
+        {
+          "id": "ceo",
+          "title": "Ban tổng giám đốc",
+          "icon": "building",
+          "description": "Điều hành chiến lược, danh mục sản phẩm, thị trường và hiệu quả doanh nghiệp.",
+          "tone": "primary",
+          "badge": "Điều hành",
+          "metrics": [
+            "Chiến lược sản phẩm",
+            "Thị trường và doanh thu",
+            "Quản trị nguồn lực"
+          ]
+        },
+        {
+          "id": "product",
+          "title": "Khối sản phẩm",
+          "icon": "briefcase",
+          "parent": "ceo",
+          "description": "Xác định vấn đề người dùng, lộ trình sản phẩm và ưu tiên phát triển.",
+          "tone": "secondary",
+          "badge": "Sản phẩm",
+          "metrics": [
+            "Product Management",
+            "UX/UI",
+            "Phân tích nghiệp vụ"
+          ]
+        },
+        {
+          "id": "engineering",
+          "title": "Khối kỹ thuật",
+          "icon": "file-check",
+          "parent": "ceo",
+          "description": "Thiết kế kiến trúc, phát triển mã nguồn và vận hành nền tảng.",
+          "tone": "secondary",
+          "badge": "Cốt lõi",
+          "metrics": [
+            "Phát triển phần mềm",
+            "Kiến trúc hệ thống",
+            "DevOps và hạ tầng"
+          ]
+        },
+        {
+          "id": "quality",
+          "title": "Khối chất lượng",
+          "icon": "scale",
+          "parent": "ceo",
+          "description": "Kiểm thử, kiểm soát quy trình và giảm rủi ro phát hành.",
+          "tone": "secondary",
+          "badge": "Kiểm soát",
+          "metrics": [
+            "QA/QC",
+            "Kiểm thử tự động",
+            "Quản lý lỗi"
+          ]
+        },
+        {
+          "id": "delivery",
+          "title": "Khối triển khai và dịch vụ",
+          "icon": "users",
+          "parent": "ceo",
+          "description": "Quản lý dự án, triển khai giải pháp và hỗ trợ khách hàng.",
+          "tone": "secondary",
+          "badge": "Bàn giao",
+          "metrics": [
+            "Project Management",
+            "Implementation",
+            "Customer Support"
+          ]
+        },
+        {
+          "id": "commercial",
+          "title": "Khối kinh doanh và marketing",
+          "icon": "briefcase",
+          "parent": "ceo",
+          "description": "Phát triển thị trường, khách hàng và doanh thu.",
+          "tone": "secondary",
+          "badge": "Thị trường",
+          "metrics": [
+            "Marketing",
+            "Sales",
+            "Account Management"
+          ]
+        },
+        {
+          "id": "corporate",
+          "title": "Khối quản trị doanh nghiệp",
+          "icon": "calculator",
+          "parent": "ceo",
+          "description": "Cung cấp nền tảng tài chính, nhân sự, pháp lý và hành chính.",
+          "tone": "secondary",
+          "badge": "Hỗ trợ",
+          "metrics": [
+            "Tài chính kế toán",
+            "Nhân sự",
+            "Pháp lý và hành chính"
+          ]
+        },
+        {
+          "id": "pm",
+          "title": "Product Manager",
+          "icon": "briefcase",
+          "parent": "product",
+          "metrics": [
+            "Nghiên cứu nhu cầu",
+            "Quản lý backlog",
+            "Ưu tiên roadmap"
+          ]
+        },
+        {
+          "id": "ba",
+          "title": "Business Analyst",
+          "icon": "briefcase",
+          "parent": "product",
+          "metrics": [
+            "Phân tích yêu cầu",
+            "Mô hình hóa quy trình",
+            "Đặc tả chức năng"
+          ]
+        },
+        {
+          "id": "dev",
+          "title": "Kỹ sư phần mềm",
+          "icon": "briefcase",
+          "parent": "engineering",
+          "metrics": [
+            "Thiết kế kỹ thuật",
+            "Phát triển tính năng",
+            "Rà soát mã nguồn"
+          ]
+        },
+        {
+          "id": "devops",
+          "title": "DevOps và vận hành hệ thống",
+          "icon": "briefcase",
+          "parent": "engineering",
+          "metrics": [
+            "CI/CD",
+            "Hạ tầng",
+            "Giám sát hệ thống"
+          ]
+        },
+        {
+          "id": "tester",
+          "title": "Kỹ sư kiểm thử phần mềm",
+          "icon": "briefcase",
+          "parent": "quality",
+          "metrics": [
+            "Thiết kế kiểm thử",
+            "Quản lý lỗi",
+            "Kiểm thử hồi quy"
+          ]
+        },
+        {
+          "id": "project-manager",
+          "title": "Quản lý dự án phần mềm",
+          "icon": "briefcase",
+          "parent": "delivery",
+          "metrics": [
+            "Kế hoạch dự án",
+            "Điều phối nguồn lực",
+            "Quản lý rủi ro"
+          ]
+        },
+        {
+          "id": "support",
+          "title": "Hỗ trợ khách hàng",
+          "icon": "briefcase",
+          "parent": "delivery",
+          "metrics": [
+            "Tiếp nhận sự cố",
+            "Hướng dẫn sử dụng",
+            "Theo dõi SLA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vai-tro-cac-bo-phan",
+      "type": "organization-map",
+      "heading": "Vai trò và chức năng của các bộ phận",
+      "groups": [
+        {
+          "name": "Ban tổng giám đốc",
+          "description": "Xác định hướng phát triển sản phẩm, thị trường, mô hình doanh thu và năng lực công nghệ.",
+          "responsibilities": [
+            "Phê duyệt chiến lược và danh mục sản phẩm.",
+            "Phân bổ ngân sách, nhân sự và năng lực kỹ thuật.",
+            "Theo dõi doanh thu, chi phí, tiến độ và rủi ro.",
+            "Xây dựng cơ chế phối hợp giữa sản phẩm, kỹ thuật và thương mại."
+          ]
+        },
+        {
+          "name": "Khối sản phẩm",
+          "description": "Chuyển nhu cầu thị trường và người dùng thành định hướng, yêu cầu và lộ trình phát triển.",
+          "responsibilities": [
+            "Nghiên cứu người dùng và vấn đề cần giải quyết.",
+            "Xây dựng roadmap, backlog và tiêu chí ưu tiên.",
+            "Phối hợp UX/UI và phân tích nghiệp vụ.",
+            "Đánh giá kết quả sau phát hành."
+          ]
+        },
+        {
+          "name": "Khối kỹ thuật",
+          "description": "Biến yêu cầu sản phẩm thành hệ thống phần mềm có khả năng mở rộng, bảo trì và vận hành.",
+          "responsibilities": [
+            "Thiết kế kiến trúc và giải pháp kỹ thuật.",
+            "Phát triển, rà soát và quản lý mã nguồn.",
+            "Xây dựng quy trình tích hợp, triển khai và giám sát.",
+            "Xử lý nợ kỹ thuật, hiệu năng và bảo mật."
+          ]
+        },
+        {
+          "name": "Khối chất lượng",
+          "description": "Bảo đảm sản phẩm đáp ứng yêu cầu chức năng, độ ổn định và tiêu chuẩn phát hành.",
+          "responsibilities": [
+            "Lập chiến lược và kế hoạch kiểm thử.",
+            "Thực hiện kiểm thử thủ công và tự động.",
+            "Theo dõi lỗi, hồi quy và mức độ sẵn sàng phát hành.",
+            "Cải tiến quy trình bảo đảm chất lượng."
+          ]
+        },
+        {
+          "name": "Khối triển khai và dịch vụ",
+          "description": "Đưa phần mềm vào sử dụng và duy trì trải nghiệm khách hàng sau bàn giao.",
+          "responsibilities": [
+            "Lập kế hoạch triển khai và chuyển đổi dữ liệu.",
+            "Đào tạo người dùng và phối hợp nghiệm thu.",
+            "Tiếp nhận, phân loại và xử lý sự cố.",
+            "Theo dõi SLA và phản hồi cải tiến sản phẩm."
+          ]
+        },
+        {
+          "name": "Khối kinh doanh và marketing",
+          "description": "Tạo nhu cầu thị trường, phát triển khách hàng và chuyển giá trị sản phẩm thành doanh thu.",
+          "responsibilities": [
+            "Xây dựng thông điệp và chiến dịch tiếp cận.",
+            "Tìm kiếm, tư vấn và đàm phán với khách hàng.",
+            "Quản lý cơ hội bán hàng và hợp đồng.",
+            "Phản hồi thông tin thị trường cho khối sản phẩm."
+          ]
+        },
+        {
+          "name": "Khối quản trị doanh nghiệp",
+          "description": "Bảo đảm nguồn lực tài chính, nhân sự, pháp lý và hành chính cho hoạt động tăng trưởng.",
+          "responsibilities": [
+            "Lập ngân sách và theo dõi hiệu quả.",
+            "Tuyển dụng, đào tạo và phát triển đội ngũ.",
+            "Quản lý hợp đồng, tuân thủ và tài sản.",
+            "Hỗ trợ vận hành nội bộ và văn hóa doanh nghiệp."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cac-vi-tri-pho-bien",
+      "type": "career-list",
+      "heading": "Các vị trí việc làm phổ biến trong công ty phần mềm",
+      "items": [
+        {
+          "title": "Giám đốc công nghệ",
+          "note": "Định hướng kiến trúc, năng lực kỹ thuật, tiêu chuẩn phát triển và chiến lược công nghệ."
+        },
+        {
+          "title": "Product Manager",
+          "note": "Xác định vấn đề người dùng, quản lý roadmap, backlog và ưu tiên phát triển.",
+          "careerSlug": "product-manager"
+        },
+        {
+          "title": "Business Analyst",
+          "note": "Phân tích yêu cầu, mô hình hóa quy trình và làm rõ phạm vi giải pháp."
+        },
+        {
+          "title": "Kỹ sư phần mềm",
+          "note": "Thiết kế, phát triển, kiểm thử đơn vị và bảo trì các thành phần của hệ thống.",
+          "careerSlug": "lap-trinh-phan-mem"
+        },
+        {
+          "title": "Kỹ sư kiểm thử phần mềm",
+          "note": "Thiết kế kịch bản, thực hiện kiểm thử, quản lý lỗi và xác nhận chất lượng phát hành.",
+          "careerSlug": "qaqc-phan-mem"
+        },
+        {
+          "title": "DevOps Engineer",
+          "note": "Xây dựng CI/CD, quản lý hạ tầng, giám sát và hỗ trợ vận hành hệ thống."
+        },
+        {
+          "title": "Quản lý dự án phần mềm",
+          "note": "Lập kế hoạch, điều phối nguồn lực, quản lý tiến độ, phạm vi và rủi ro dự án."
+        },
+        {
+          "title": "UX/UI Designer",
+          "note": "Nghiên cứu hành vi, thiết kế luồng trải nghiệm và giao diện sản phẩm."
+        },
+        {
+          "title": "Chuyên viên triển khai phần mềm",
+          "note": "Cấu hình giải pháp, chuyển đổi dữ liệu, đào tạo và hỗ trợ nghiệm thu."
+        },
+        {
+          "title": "Chuyên viên hỗ trợ khách hàng",
+          "note": "Tiếp nhận yêu cầu, hướng dẫn sử dụng, theo dõi sự cố và phối hợp xử lý."
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-phoi-hop",
+      "type": "steps",
+      "heading": "Cách các bộ phận phối hợp trong vòng đời phát triển phần mềm",
+      "items": [
+        {
+          "title": "Khám phá nhu cầu",
+          "description": "Sản phẩm, kinh doanh và khách hàng làm rõ vấn đề, người dùng và mục tiêu kinh doanh."
+        },
+        {
+          "title": "Phân tích và lập kế hoạch",
+          "description": "Product, BA, UX/UI và kỹ thuật xác định phạm vi, giải pháp, ước lượng và ưu tiên."
+        },
+        {
+          "title": "Thiết kế và phát triển",
+          "description": "Kỹ thuật phát triển tính năng; sản phẩm và thiết kế giải đáp yêu cầu trong quá trình thực hiện."
+        },
+        {
+          "title": "Kiểm thử và hoàn thiện",
+          "description": "QA/QC kiểm tra sản phẩm, kỹ thuật sửa lỗi và các bên đánh giá điều kiện phát hành."
+        },
+        {
+          "title": "Triển khai và phát hành",
+          "description": "DevOps, triển khai và quản lý dự án đưa phiên bản vào môi trường sử dụng."
+        },
+        {
+          "title": "Vận hành và cải tiến",
+          "description": "Hỗ trợ khách hàng, sản phẩm và kỹ thuật theo dõi phản hồi, sự cố và dữ liệu sử dụng."
+        }
+      ]
+    },
+    {
+      "id": "so-sanh-mo-hinh",
+      "type": "comparison-table",
+      "heading": "Công ty sản phẩm phần mềm khác công ty outsourcing như thế nào?",
+      "columns": [
+        "Công ty sản phẩm",
+        "Công ty outsourcing"
+      ],
+      "rows": [
+        {
+          "label": "Mục tiêu chính",
+          "values": [
+            "Phát triển sản phẩm và giá trị dài hạn cho thị trường",
+            "Cung cấp dịch vụ phát triển theo hợp đồng khách hàng"
+          ]
+        },
+        {
+          "label": "Quyền quyết định sản phẩm",
+          "values": [
+            "Doanh nghiệp chủ động roadmap và ưu tiên",
+            "Khách hàng ảnh hưởng lớn đến phạm vi và yêu cầu"
+          ]
+        },
+        {
+          "label": "Thước đo nổi bật",
+          "values": [
+            "Mức độ sử dụng, giữ chân, doanh thu và tăng trưởng sản phẩm",
+            "Tiến độ, chất lượng bàn giao, biên lợi nhuận và mức hài lòng khách hàng"
+          ]
+        },
+        {
+          "label": "Tổ chức đội ngũ",
+          "values": [
+            "Thường theo sản phẩm hoặc nền tảng",
+            "Thường theo dự án, khách hàng hoặc trung tâm năng lực"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Có thể dùng [[tool:career-compare|So sánh nghề]] để phân biệt Product Manager, Lập trình phần mềm và QA/QC phần mềm; hoặc dùng [[tool:career-growth|Kế hoạch thăng tiến]] để xây dựng lộ trình từ vị trí chuyên môn lên trưởng nhóm, quản lý sản phẩm hoặc quản lý kỹ thuật."
+    }
+  ],
+  "relatedCareers": [
+    "product-manager",
+    "lap-trinh-phan-mem",
+    "qaqc-phan-mem"
+  ],
+  "relatedFields": [
+    "cong-nghe-thong-tin-du-lieu-ai"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [],
+  "faq": [
+    {
+      "question": "Công ty phần mềm thường có những bộ phận nào?",
+      "answer": "Cơ cấu phổ biến gồm sản phẩm, kỹ thuật, chất lượng, triển khai và dịch vụ, kinh doanh và marketing, cùng các bộ phận tài chính, nhân sự và hành chính."
+    },
+    {
+      "question": "Product Manager có quản lý lập trình viên không?",
+      "answer": "Không nhất thiết. Product Manager quản lý định hướng và ưu tiên sản phẩm; quản lý kỹ thuật hoặc trưởng nhóm thường chịu trách nhiệm trực tiếp về tổ chức và chất lượng kỹ thuật của đội phát triển."
+    },
+    {
+      "question": "Công ty phần mềm nhỏ có cần bộ phận QA riêng không?",
+      "answer": "Không bắt buộc phải là phòng riêng, nhưng hoạt động bảo đảm chất lượng vẫn cần được phân công rõ, có tiêu chí kiểm thử và điều kiện phát hành cụ thể."
+    },
+    {
+      "question": "Người mới ra trường có thể bắt đầu ở những vị trí nào?",
+      "answer": "Các vị trí khởi đầu phổ biến gồm lập trình viên, kiểm thử phần mềm, phân tích nghiệp vụ, hỗ trợ triển khai, hỗ trợ khách hàng hoặc thiết kế UX/UI."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

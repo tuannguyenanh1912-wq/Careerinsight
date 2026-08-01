@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "nhung-ky-nang-quan-trong-de-phat-trien-su-nghiep",
+  "category": "ky-nang-va-nang-luc",
+  "title": "Những kỹ năng quan trọng để phát triển sự nghiệp",
+  "summary": "Tìm hiểu các nhóm kỹ năng nền tảng giúp làm việc hiệu quả, mở rộng trách nhiệm và phát triển sự nghiệp bền vững.",
+  "seo": {
+    "title": "Những kỹ năng quan trọng để phát triển sự nghiệp",
+    "description": "Khám phá những kỹ năng quan trọng giúp bạn nâng cao hiệu quả công việc, thích nghi và phát triển sự nghiệp."
+  },
+  "publishedAt": "2026-07-29",
+  "updatedAt": "2026-07-29",
+  "reviewedAt": "2026-07-29",
+  "keyFacts": [
+    {
+      "label": "Nhóm năng lực chính",
+      "value": "Chuyên môn, giao tiếp, giải quyết vấn đề, quản lý bản thân, phối hợp và học hỏi"
+    },
+    {
+      "label": "Mục tiêu",
+      "value": "Nâng cao hiệu quả, khả năng thích nghi và mức độ sẵn sàng cho vai trò lớn hơn"
+    },
+    {
+      "label": "Cách phát triển",
+      "value": "Thực hành trong công việc, nhận phản hồi, đo lường và điều chỉnh"
+    },
+    {
+      "label": "Lưu ý",
+      "value": "Không cần giỏi mọi kỹ năng cùng lúc; nên ưu tiên theo vai trò và giai đoạn nghề nghiệp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Phát triển sự nghiệp không chỉ phụ thuộc vào kiến thức chuyên môn. Khi trách nhiệm tăng lên, khả năng giao tiếp, phối hợp, ra quyết định, học hỏi và quản lý công việc ngày càng quan trọng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mỗi nghề có yêu cầu khác nhau, nhưng một số năng lực có tính chuyển đổi cao và hữu ích trong nhiều môi trường. Chúng giúp người lao động thích nghi khi công việc, công nghệ hoặc tổ chức thay đổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:product-manager|Quản lý sản phẩm]], [[career:hrbp|HRBP]], [[career:quan-ly-san-xuat|Quản lý sản xuất]], [[career:account-management|Account Management]] và [[career:phan-tich-tai-chinh|Phân tích tài chính]] đều cần kết hợp chuyên môn với kỹ năng làm việc liên chức năng."
+        }
+      ]
+    },
+    {
+      "id": "nhom-ky-nang",
+      "type": "organization-map",
+      "heading": "Các nhóm kỹ năng và năng lực cốt lõi",
+      "groups": [
+        {
+          "name": "Năng lực chuyên môn",
+          "description": "Khả năng thực hiện công việc đúng chuẩn và tạo ra kết quả đáng tin cậy.",
+          "responsibilities": [
+            "Hiểu kiến thức nền tảng của nghề.",
+            "Sử dụng công cụ và phương pháp phù hợp.",
+            "Cập nhật thay đổi trong ngành.",
+            "Biết giới hạn chuyên môn và khi nào cần hỗ trợ."
+          ]
+        },
+        {
+          "name": "Giao tiếp và phối hợp",
+          "description": "Khả năng truyền đạt rõ ràng, lắng nghe và làm việc với người khác.",
+          "responsibilities": [
+            "Trình bày vấn đề có cấu trúc.",
+            "Điều chỉnh cách giao tiếp theo đối tượng.",
+            "Làm rõ trách nhiệm và kỳ vọng.",
+            "Phản hồi trên dữ liệu và hành vi."
+          ]
+        },
+        {
+          "name": "Giải quyết vấn đề",
+          "description": "Khả năng xác định nguyên nhân, đánh giá lựa chọn và hành động có căn cứ.",
+          "responsibilities": [
+            "Phân biệt triệu chứng và nguyên nhân.",
+            "Thu thập dữ liệu cần thiết.",
+            "Đánh giá tác động và rủi ro.",
+            "Theo dõi kết quả sau khi xử lý."
+          ]
+        },
+        {
+          "name": "Quản lý bản thân",
+          "description": "Khả năng tổ chức thời gian, ưu tiên và duy trì hiệu suất.",
+          "responsibilities": [
+            "Xác định công việc quan trọng.",
+            "Chia nhỏ mục tiêu.",
+            "Quản lý năng lượng và áp lực.",
+            "Duy trì cam kết và kỷ luật."
+          ]
+        },
+        {
+          "name": "Học hỏi và thích nghi",
+          "description": "Khả năng cập nhật kỹ năng khi công việc và công nghệ thay đổi.",
+          "responsibilities": [
+            "Chủ động tìm phản hồi.",
+            "Thử nghiệm cách làm mới.",
+            "Rút kinh nghiệm từ kết quả.",
+            "Chuyển kiến thức thành hành động."
+          ]
+        },
+        {
+          "name": "Tư duy nghề nghiệp",
+          "description": "Khả năng nhìn thấy mối liên hệ giữa công việc hiện tại và mục tiêu dài hạn.",
+          "responsibilities": [
+            "Hiểu giá trị mình tạo ra.",
+            "Nhận diện năng lực còn thiếu.",
+            "Lựa chọn trải nghiệm có tính tích lũy.",
+            "Xây dựng uy tín và mạng lưới chuyên môn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cach-phat-trien",
+      "type": "steps",
+      "heading": "Cách phát triển từng bước",
+      "items": [
+        {
+          "title": "Đánh giá điểm hiện tại",
+          "description": "Xác định năng lực đang mạnh, năng lực còn thiếu và yêu cầu của vai trò mục tiêu."
+        },
+        {
+          "title": "Chọn một ưu tiên",
+          "description": "Tập trung vào một hoặc hai kỹ năng có tác động lớn nhất trong giai đoạn hiện tại."
+        },
+        {
+          "title": "Thiết kế cơ hội thực hành",
+          "description": "Gắn kỹ năng với nhiệm vụ, dự án hoặc tình huống cụ thể trong công việc."
+        },
+        {
+          "title": "Xin phản hồi",
+          "description": "Thu thập nhận xét từ quản lý, đồng nghiệp hoặc khách hàng nội bộ."
+        },
+        {
+          "title": "Đo lường thay đổi",
+          "description": "Theo dõi chất lượng, thời gian, mức độ tự chủ hoặc kết quả công việc."
+        },
+        {
+          "title": "Nâng độ khó",
+          "description": "Nhận nhiệm vụ phức tạp hơn khi kỹ năng đã ổn định."
+        },
+        {
+          "title": "Ghi nhận bằng chứng",
+          "description": "Lưu lại thành tích, bài học và ví dụ cho hồ sơ nghề nghiệp."
+        }
+      ]
+    },
+    {
+      "id": "vi-tri-ap-dung",
+      "type": "career-list",
+      "heading": "Các vị trí có thể áp dụng",
+      "items": [
+        {
+          "title": "Quản lý sản phẩm",
+          "note": "Cần kết hợp chiến lược, giao tiếp và ưu tiên.",
+          "careerSlug": "product-manager"
+        },
+        {
+          "title": "HRBP",
+          "note": "Cần hiểu con người, tổ chức và phối hợp với quản lý.",
+          "careerSlug": "hrbp"
+        },
+        {
+          "title": "Quản lý sản xuất",
+          "note": "Cần quản lý người, quy trình và vấn đề vận hành.",
+          "careerSlug": "quan-ly-san-xuat"
+        },
+        {
+          "title": "Account Manager",
+          "note": "Cần giao tiếp, quản lý kỳ vọng và điều phối dự án.",
+          "careerSlug": "account-management"
+        },
+        {
+          "title": "Chuyên viên phân tích tài chính",
+          "note": "Cần phân tích, trình bày và đưa ra nhận định.",
+          "careerSlug": "phan-tich-tai-chinh"
+        },
+        {
+          "title": "Chuyên viên logistics",
+          "note": "Cần phối hợp nhiều bên và xử lý ngoại lệ.",
+          "careerSlug": "logistics"
+        }
+      ]
+    },
+    {
+      "id": "bang-so-sanh",
+      "type": "comparison-table",
+      "heading": "Kỹ năng chuyên môn khác kỹ năng chuyển đổi như thế nào?",
+      "columns": [
+        "Kỹ năng chuyên môn",
+        "Kỹ năng chuyển đổi"
+      ],
+      "rows": [
+        {
+          "label": "Phạm vi áp dụng",
+          "values": [
+            "Gắn chặt với một nghề hoặc nghiệp vụ",
+            "Áp dụng trong nhiều vai trò và ngành"
+          ]
+        },
+        {
+          "label": "Cách chứng minh",
+          "values": [
+            "Qua chất lượng đầu ra chuyên môn",
+            "Qua cách làm việc và ảnh hưởng đến kết quả"
+          ]
+        },
+        {
+          "label": "Tốc độ lỗi thời",
+          "values": [
+            "Có thể thay đổi theo công nghệ và tiêu chuẩn",
+            "Thường bền vững hơn nhưng cần nâng cấp"
+          ]
+        },
+        {
+          "label": "Vai trò trong thăng tiến",
+          "values": [
+            "Tạo nền tảng năng lực nghề",
+            "Giúp mở rộng phạm vi và trách nhiệm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Sau khi xác định những kỹ năng còn thiếu, hãy dùng [[tool:career-growth|Kế hoạch thăng tiến]] để xây dựng lộ trình phát triển phù hợp với mục tiêu nghề nghiệp của bạn."
+    }
+  ],
+  "relatedCareers": [
+    "product-manager",
+    "hrbp",
+    "quan-ly-san-xuat",
+    "account-management",
+    "phan-tich-tai-chinh",
+    "logistics"
+  ],
+  "relatedFields": [
+    "marketing-truyen-thong-kinh-te-so",
+    "nhan-su-hanh-chinh-phap-ly-doanh-nghiep",
+    "co-khi-che-tao-san-xuat-cong-nghiep"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [],
+  "faq": [
+    {
+      "question": "Có cần học tất cả kỹ năng cùng lúc không?",
+      "answer": "Không. Nên ưu tiên những kỹ năng đang giới hạn hiệu quả hoặc cơ hội phát triển của bạn."
+    },
+    {
+      "question": "Kỹ năng mềm có thể đo lường không?",
+      "answer": "Có. Có thể đo qua thời gian xử lý, chất lượng phối hợp, mức độ tự chủ, phản hồi và kết quả công việc."
+    },
+    {
+      "question": "Bao lâu thì một kỹ năng cải thiện rõ rệt?",
+      "answer": "Tùy mức độ thực hành và phản hồi; thường cần nhiều vòng áp dụng trong tình huống thực tế."
+    },
+    {
+      "question": "Nên học qua khóa học hay qua công việc?",
+      "answer": "Khóa học giúp tạo khung kiến thức, còn công việc giúp biến kiến thức thành năng lực thực tế."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

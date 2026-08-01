@@ -1,0 +1,265 @@
+.ci-legal-page {
+    --p: #c2185b;
+    --ink: #111827;
+    --muted: #64748b;
+    --line: #efd5e2;
+    --soft: #fff7fb;
+    color: var(--ink);
+    background: #fff
+}
+
+.ci-legal-container {
+    width: min(1160px, calc(100% - 40px));
+    margin-inline: auto
+}
+
+.ci-legal-hero {
+    padding: 38px 0 42px;
+    border-bottom: 1px solid var(--line);
+    background: radial-gradient(circle at 85% 15%, rgba(236, 79, 143, .13), transparent 28%), linear-gradient(135deg, #fff, #fff8fb)
+}
+
+.ci-legal-breadcrumb {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+    color: var(--muted);
+    font-size: 14px
+}
+
+.ci-legal-breadcrumb a {
+    color: var(--p);
+    font-weight: 700;
+    text-decoration: none
+}
+
+.ci-legal-hero h1 {
+    max-width: 920px;
+    margin: 0;
+    font-size: clamp(30px, 4vw, 36px);
+    line-height: 1.08;
+    letter-spacing: -.04em
+}
+
+.ci-legal-lead {
+    max-width: 820px;
+    margin: 18px 0 0;
+    color: var(--muted);
+    font-size: 18px;
+    line-height: 1.75
+}
+
+.ci-legal-updated {
+    margin: 16px 0 0;
+    color: #7a8290;
+    font-size: 14px
+}
+
+.ci-legal-content-wrap {
+    padding: 48px 0 80px
+}
+
+.ci-legal-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 30px;
+    align-items: start
+}
+
+.ci-legal-article {
+    border: 1px solid var(--line);
+    border-radius: 28px;
+    overflow: hidden;
+    background: #fff
+}
+
+.ci-legal-section {
+    padding: 30px 34px;
+    border-bottom: 1px solid var(--line)
+}
+
+.ci-legal-section:last-child {
+    border-bottom: 0
+}
+
+.ci-legal-section h2 {
+    margin: 0 0 16px;
+    font-size: clamp(20px, 2vw, 22px);
+    line-height: 1.25
+}
+
+.ci-legal-body {
+    color: #334155;
+    font-size: 16px;
+    line-height: 1.8
+}
+
+.ci-legal-body p {
+    margin: 0 0 14px
+}
+
+.ci-legal-body p:last-child {
+    margin-bottom: 0
+}
+
+.ci-legal-body h3 {
+    margin: 22px 0 10px;
+    color: var(--ink);
+    font-size: 19px
+}
+
+.ci-legal-body ul,
+.ci-legal-body ol {
+    margin: 12px 0 16px;
+    padding-left: 24px
+}
+
+.ci-legal-body li {
+    margin: 8px 0;
+    padding-left: 4px
+}
+
+.ci-legal-body li::marker {
+    color: var(--p)
+}
+
+.ci-legal-body a {
+    color: var(--p);
+    font-weight: 600
+}
+
+.ci-legal-note {
+    padding: 18px 20px;
+    border: 1px solid #f2cbdc;
+    border-radius: 18px;
+    background: var(--soft)
+}
+
+.ci-legal-sidebar {
+    position: sticky;
+    top: 96px;
+    display: grid;
+    gap: 18px
+}
+
+.ci-legal-sidebar-card {
+    padding: 22px;
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    background: #fff
+}
+
+.ci-legal-sidebar-card h2 {
+    margin: 0 0 14px;
+    font-size: 19px;
+    color: var(--white);
+}
+
+.ci-legal-sidebar-card nav {
+    display: grid
+}
+
+.ci-legal-sidebar-card nav a {
+    padding: 10px 0;
+    border-bottom: 1px solid #f4e4ec;
+    color: #3f4b5f;
+    font-size: 14px;
+    font-weight: 400;
+    text-decoration: none
+}
+
+.ci-legal-sidebar-card nav a:last-child {
+    border-bottom: 0
+}
+
+.ci-legal-sidebar-card nav a:hover {
+    color: var(--p)
+}
+
+.ci-legal-contact {
+    background: linear-gradient(145deg, #1a1424, #3d0d29);
+    color: #fff
+}
+
+.ci-legal-contact p {
+    color: #f7dbe8;
+    line-height: 1.65;
+    padding-bottom: 10px
+}
+
+.ci-legal-contact a {
+    color: #fff;
+    font-weight: 600
+ }
+
+@media(max-width:920px) {
+    .ci-legal-layout {
+        grid-template-columns: 1fr
+    }
+
+    .ci-legal-sidebar {
+        position: static;
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .ci-legal-contact {
+        grid-column: 1/-1
+    }
+}
+
+@media(max-width:640px) {
+    .ci-legal-container {
+        width: min(100% - 24px, 1160px)
+    }
+
+    .ci-legal-hero {
+        padding: 26px 0 32px
+    }
+
+    .ci-legal-hero h1 {
+        font-size: 36px
+    }
+
+    .ci-legal-lead {
+        font-size: 16px
+    }
+
+    .ci-legal-content-wrap {
+        padding: 28px 0 52px
+    }
+
+    .ci-legal-section {
+        padding: 24px 20px
+    }
+
+    .ci-legal-sidebar {
+        grid-template-columns: 1fr
+    }
+
+    .ci-legal-contact {
+        grid-column: auto
+    }
+}
+
+
+.ci-check-list {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0;
+}
+
+.ci-check-list li {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 12px;
+}
+
+.ci-check-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #c2185b;
+  font-weight: 700;
+}

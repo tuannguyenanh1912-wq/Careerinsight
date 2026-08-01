@@ -200,11 +200,28 @@ setGenerated(false);
   return (
     <main id="ci-hiring-plan">
       {showHero && <section className="ci-tool-hero">
-        <nav className="ci-breadcrumb" aria-label="Breadcrumb">
-          <Link href="/cong-cu">Công cụ nghề nghiệp</Link>
-          <span>•</span>
-          <span>Kế hoạch tuyển dụng</span>
-        </nav>
+        <div className="ci-page-breadcrumb" aria-label="Breadcrumb">
+          <Link
+            href="/cong-cu"
+            className="ci-page-breadcrumb__badge"
+          >
+            Công cụ nghề nghiệp
+          </Link>
+
+          <span
+            className="ci-page-breadcrumb__separator"
+            aria-hidden="true"
+          >
+            •
+          </span>
+
+          <span
+            className="ci-page-breadcrumb__current"
+            aria-current="page"
+          >
+            Kế hoạch tuyển dụng
+          </span>
+        </div>
         <h1>Kế hoạch tuyển dụng</h1>
         <p>
           Công cụ dành cho chủ doanh nghiệp, quản lý và HR khi cần tuyển một vị trí cụ thể.

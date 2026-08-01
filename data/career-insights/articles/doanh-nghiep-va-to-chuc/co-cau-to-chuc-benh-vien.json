@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "co-cau-to-chuc-benh-vien",
+  "category": "doanh-nghiep-va-to-chuc",
+  "title": "Cơ cấu tổ chức bệnh viện",
+  "summary": "Tìm hiểu cơ cấu tổ chức, chức năng khoa phòng, vị trí việc làm và cách phối hợp trong một bệnh viện.",
+  "seo": {
+    "title": "Cơ cấu tổ chức bệnh viện",
+    "description": "Tìm hiểu cơ cấu tổ chức, chức năng khoa phòng, vị trí việc làm và cách phối hợp trong một bệnh viện."
+  },
+  "publishedAt": "2026-07-28",
+  "updatedAt": "2026-07-28",
+  "reviewedAt": "2026-07-28",
+  "keyFacts": [
+    {
+      "label": "Hoạt động cốt lõi",
+      "value": "Khám, chẩn đoán, điều trị, chăm sóc, dược và xét nghiệm"
+    },
+    {
+      "label": "Mô hình tổ chức",
+      "value": "Kết hợp lâm sàng, cận lâm sàng, điều dưỡng, dược và quản trị"
+    },
+    {
+      "label": "Đối tượng phục vụ",
+      "value": "Người bệnh ngoại trú, nội trú, cấp cứu và cộng đồng"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "An toàn người bệnh, phối hợp liên khoa và hồ sơ chính xác"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Bệnh viện là tổ chức chuyên môn phức tạp, nơi nhiều khoa phòng phối hợp để khám, chẩn đoán và điều trị."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cơ cấu phải bảo đảm chuyên môn y tế, an toàn người bệnh, thuốc, thiết bị, dữ liệu và vận hành liên tục."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:bac-si|Bác sĩ]], [[career:dieu-duong|Điều dưỡng]], [[career:duoc-si|Dược sĩ]] và [[career:ky-thuat-xet-nghiem|Kỹ thuật xét nghiệm]] thường phối hợp trong cùng chuỗi hoạt động."
+        }
+      ]
+    },
+    {
+      "id": "so-do-to-chuc",
+      "type": "organization-chart",
+      "heading": "Sơ đồ tổ chức điển hình",
+      "description": "Sơ đồ mang tính minh họa. Doanh nghiệp có thể tách, gộp hoặc tổ chức lại các bộ phận tùy quy mô, mô hình kinh doanh, phạm vi dịch vụ và mức độ chuyên môn hóa.",
+      "nodes": [
+        {
+          "id": "board",
+          "title": "Ban giám đốc",
+          "description": "Điều hành chuyên môn, tài chính và chất lượng.",
+          "tone": "primary",
+          "badge": "Điều hành",
+          "icon": "building",
+          "metrics": [
+            "Chiến lược",
+            "Chất lượng",
+            "An toàn"
+          ]
+        },
+        {
+          "id": "clinical",
+          "title": "Khối lâm sàng",
+          "parent": "board",
+          "description": "Khám và điều trị người bệnh.",
+          "tone": "secondary",
+          "badge": "Điều trị",
+          "icon": "briefcase",
+          "metrics": [
+            "Nội khoa",
+            "Ngoại khoa",
+            "Cấp cứu"
+          ]
+        },
+        {
+          "id": "para",
+          "title": "Khối cận lâm sàng",
+          "parent": "board",
+          "description": "Cung cấp xét nghiệm và chẩn đoán.",
+          "tone": "secondary",
+          "badge": "Chẩn đoán",
+          "icon": "file-check",
+          "metrics": [
+            "Xét nghiệm",
+            "Hình ảnh",
+            "Thăm dò"
+          ]
+        },
+        {
+          "id": "nursing",
+          "title": "Điều dưỡng và chăm sóc",
+          "parent": "board",
+          "description": "Tổ chức chăm sóc và theo dõi.",
+          "tone": "secondary",
+          "badge": "Chăm sóc",
+          "icon": "users",
+          "metrics": [
+            "Điều dưỡng",
+            "Theo dõi",
+            "Giáo dục sức khỏe"
+          ]
+        },
+        {
+          "id": "pharmacy",
+          "title": "Dược và vật tư y tế",
+          "parent": "board",
+          "description": "Quản lý thuốc và vật tư.",
+          "tone": "secondary",
+          "badge": "Dược",
+          "icon": "calculator",
+          "metrics": [
+            "Dược bệnh viện",
+            "Kho thuốc",
+            "Vật tư"
+          ]
+        },
+        {
+          "id": "quality",
+          "title": "Chất lượng và hỗ trợ chuyên môn",
+          "parent": "board",
+          "description": "Kiểm soát chất lượng và hồ sơ.",
+          "tone": "secondary",
+          "badge": "Kiểm soát",
+          "icon": "scale",
+          "metrics": [
+            "Chất lượng",
+            "Nhiễm khuẩn",
+            "Kế hoạch"
+          ]
+        },
+        {
+          "id": "admin",
+          "title": "Quản trị bệnh viện",
+          "parent": "board",
+          "description": "Quản lý tài chính, nhân sự và công nghệ.",
+          "tone": "secondary",
+          "badge": "Hỗ trợ",
+          "icon": "building",
+          "metrics": [
+            "Tài chính",
+            "Nhân sự",
+            "Công nghệ"
+          ]
+        },
+        {
+          "id": "doctor",
+          "title": "Bác sĩ",
+          "parent": "clinical",
+          "icon": "briefcase",
+          "metrics": [
+            "Khám",
+            "Chẩn đoán",
+            "Điều trị"
+          ]
+        },
+        {
+          "id": "lab",
+          "title": "Kỹ thuật viên xét nghiệm",
+          "parent": "para",
+          "icon": "briefcase",
+          "metrics": [
+            "Xử lý mẫu",
+            "Phân tích",
+            "Trả kết quả"
+          ]
+        },
+        {
+          "id": "nurse",
+          "title": "Điều dưỡng",
+          "parent": "nursing",
+          "icon": "briefcase",
+          "metrics": [
+            "Chăm sóc",
+            "Theo dõi",
+            "Y lệnh"
+          ]
+        },
+        {
+          "id": "pharmacist",
+          "title": "Dược sĩ bệnh viện",
+          "parent": "pharmacy",
+          "icon": "briefcase",
+          "metrics": [
+            "Cấp phát",
+            "Kiểm soát sử dụng",
+            "Thông tin thuốc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vai-tro-cac-bo-phan",
+      "type": "organization-map",
+      "heading": "Vai trò và chức năng của các bộ phận",
+      "groups": [
+        {
+          "name": "Ban giám đốc",
+          "description": "Điều hành chiến lược và nguồn lực.",
+          "responsibilities": [
+            "Phê duyệt kế hoạch chuyên môn.",
+            "Theo dõi chất lượng và tài chính.",
+            "Quản trị nhân lực.",
+            "Điều phối sự cố."
+          ]
+        },
+        {
+          "name": "Khối lâm sàng",
+          "description": "Khám và điều trị.",
+          "responsibilities": [
+            "Tiếp nhận người bệnh.",
+            "Xây dựng kế hoạch điều trị.",
+            "Thực hiện thủ thuật.",
+            "Phối hợp hội chẩn."
+          ]
+        },
+        {
+          "name": "Khối cận lâm sàng",
+          "description": "Cung cấp dữ liệu chẩn đoán.",
+          "responsibilities": [
+            "Thực hiện xét nghiệm và hình ảnh.",
+            "Kiểm soát chất lượng kết quả.",
+            "Quản lý mẫu và thiết bị.",
+            "Xử lý kết quả bất thường."
+          ]
+        },
+        {
+          "name": "Điều dưỡng và chăm sóc",
+          "description": "Tổ chức chăm sóc liên tục.",
+          "responsibilities": [
+            "Thực hiện y lệnh.",
+            "Chăm sóc và tư vấn.",
+            "Quản lý bàn giao.",
+            "Kiểm soát an toàn."
+          ]
+        },
+        {
+          "name": "Dược và vật tư",
+          "description": "Bảo đảm thuốc và vật tư.",
+          "responsibilities": [
+            "Lập kế hoạch mua sắm.",
+            "Cấp phát và bảo quản.",
+            "Theo dõi sử dụng thuốc.",
+            "Quản lý vật tư."
+          ]
+        },
+        {
+          "name": "Chất lượng và quản trị",
+          "description": "Duy trì chất lượng và nguồn lực.",
+          "responsibilities": [
+            "Xây dựng quy trình.",
+            "Theo dõi sự cố.",
+            "Quản lý tài chính và nhân sự.",
+            "Vận hành công nghệ và cơ sở vật chất."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cac-vi-tri-pho-bien",
+      "type": "career-list",
+      "heading": "Các vị trí việc làm phổ biến trong bệnh viện",
+      "items": [
+        {
+          "title": "Bác sĩ",
+          "note": "Khám, chẩn đoán và điều trị.",
+          "careerSlug": "bac-si"
+        },
+        {
+          "title": "Điều dưỡng",
+          "note": "Chăm sóc và thực hiện y lệnh.",
+          "careerSlug": "dieu-duong"
+        },
+        {
+          "title": "Dược sĩ bệnh viện",
+          "note": "Quản lý cấp phát và sử dụng thuốc.",
+          "careerSlug": "duoc-si"
+        },
+        {
+          "title": "Kỹ thuật viên xét nghiệm",
+          "note": "Phân tích mẫu.",
+          "careerSlug": "ky-thuat-xet-nghiem"
+        },
+        {
+          "title": "Kỹ thuật viên chẩn đoán hình ảnh",
+          "note": "Vận hành thiết bị chẩn đoán.",
+          "careerSlug": "ky-thuat-chan-doan-hinh-anh"
+        },
+        {
+          "title": "Chuyên viên dinh dưỡng",
+          "note": "Tư vấn dinh dưỡng.",
+          "careerSlug": "dinh-duong"
+        },
+        {
+          "title": "Kỹ thuật viên vật lý trị liệu",
+          "note": "Hỗ trợ phục hồi.",
+          "careerSlug": "vat-ly-tri-lieu"
+        },
+        {
+          "title": "Chuyên viên y tế công cộng",
+          "note": "Theo dõi phòng bệnh.",
+          "careerSlug": "y-te-cong-cong"
+        },
+        {
+          "title": "Chuyên viên quản lý chất lượng",
+          "note": "Theo dõi chỉ số và cải tiến."
+        },
+        {
+          "title": "Nhân viên công nghệ thông tin y tế",
+          "note": "Vận hành dữ liệu và phần mềm."
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-phoi-hop",
+      "type": "steps",
+      "heading": "Quy trình phối hợp trong hành trình khám và điều trị",
+      "items": [
+        {
+          "title": "Tiếp nhận",
+          "description": "Đăng ký và phân luồng."
+        },
+        {
+          "title": "Khám và chỉ định",
+          "description": "Bác sĩ thăm khám và chỉ định."
+        },
+        {
+          "title": "Chẩn đoán",
+          "description": "Cận lâm sàng trả kết quả."
+        },
+        {
+          "title": "Điều trị và chăm sóc",
+          "description": "Bác sĩ, điều dưỡng và dược phối hợp."
+        },
+        {
+          "title": "Theo dõi",
+          "description": "Điều chỉnh kế hoạch điều trị."
+        },
+        {
+          "title": "Ra viện",
+          "description": "Hướng dẫn thuốc và tái khám."
+        }
+      ]
+    },
+    {
+      "id": "so-sanh-mo-hinh",
+      "type": "comparison-table",
+      "heading": "Khối lâm sàng khác khối cận lâm sàng như thế nào?",
+      "columns": [
+        "Khối lâm sàng",
+        "Khối cận lâm sàng"
+      ],
+      "rows": [
+        {
+          "label": "Vai trò",
+          "values": [
+            "Khám và điều trị",
+            "Hỗ trợ chẩn đoán"
+          ]
+        },
+        {
+          "label": "Tiếp xúc người bệnh",
+          "values": [
+            "Thường xuyên",
+            "Tùy dịch vụ"
+          ]
+        },
+        {
+          "label": "Đầu ra",
+          "values": [
+            "Kế hoạch điều trị",
+            "Kết quả xét nghiệm, hình ảnh"
+          ]
+        },
+        {
+          "label": "Rủi ro",
+          "values": [
+            "Quyết định điều trị",
+            "Độ chính xác mẫu và kết quả"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Muốn biết mình phù hợp với nhóm nghề khám chữa bệnh, cận lâm sàng, điều dưỡng hay quản trị bệnh viện? Hãy dùng [[tool:career-direction|Định hướng nghề nghiệp]] để khám phá nghề phù hợp với năng lực của bạn."
+    }
+  ],
+  "relatedCareers": [
+    "bac-si",
+    "dieu-duong",
+    "duoc-si",
+    "ky-thuat-xet-nghiem",
+    "ky-thuat-chan-doan-hinh-anh",
+    "dinh-duong",
+    "vat-ly-tri-lieu",
+    "y-te-cong-cong"
+  ],
+  "relatedFields": [
+    "y-te-duoc-cham-soc-suc-khoe"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [],
+  "faq": [
+    {
+      "question": "Bệnh viện thường có những khối nào?",
+      "answer": "Thường gồm lâm sàng, cận lâm sàng, điều dưỡng, dược, chất lượng và quản trị."
+    },
+    {
+      "question": "Điều dưỡng có thuộc từng khoa không?",
+      "answer": "Điều dưỡng làm việc tại khoa nhưng thường theo hệ thống quản lý điều dưỡng."
+    },
+    {
+      "question": "Dược sĩ bệnh viện làm gì?",
+      "answer": "Quản lý thuốc, cấp phát và hỗ trợ sử dụng an toàn."
+    },
+    {
+      "question": "Người mới có thể bắt đầu ở đâu?",
+      "answer": "Tùy chuyên ngành, có thể bắt đầu ở điều dưỡng, xét nghiệm, dược hoặc hỗ trợ quản trị."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "co-cau-to-chuc-khach-san",
+  "category": "doanh-nghiep-va-to-chuc",
+  "title": "Cơ cấu tổ chức khách sạn",
+  "summary": "Tìm hiểu cơ cấu tổ chức, chức năng bộ phận, vị trí việc làm và cách phối hợp trong một khách sạn.",
+  "seo": {
+    "title": "Cơ cấu tổ chức khách sạn",
+    "description": "Tìm hiểu cơ cấu tổ chức, chức năng bộ phận, vị trí việc làm và cách phối hợp trong một khách sạn."
+  },
+  "publishedAt": "2026-07-28",
+  "updatedAt": "2026-07-28",
+  "reviewedAt": "2026-07-28",
+  "keyFacts": [
+    {
+      "label": "Dịch vụ cốt lõi",
+      "value": "Lưu trú, lễ tân, buồng phòng, ẩm thực, hội nghị và chăm sóc khách hàng"
+    },
+    {
+      "label": "Mô hình tổ chức",
+      "value": "Kết hợp tiền sảnh, buồng phòng, F&B, kinh doanh và kỹ thuật"
+    },
+    {
+      "label": "Đối tượng phục vụ",
+      "value": "Khách lẻ, khách đoàn, doanh nghiệp và khách sự kiện"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Dịch vụ liên tục, tiêu chuẩn nhất quán và phối hợp theo ca"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Khách sạn cung cấp trải nghiệm lưu trú và các dịch vụ ẩm thực, hội nghị, giải trí và chăm sóc khách hàng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chất lượng trải nghiệm phụ thuộc vào sự phối hợp giữa tiền sảnh, buồng phòng, F&B, kỹ thuật và kinh doanh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:quan-tri-khach-san|Quản trị khách sạn]], [[career:quan-tri-fb|Quản trị F&B]] và [[career:dieu-hanh-tour|Điều hành tour]] thường phối hợp trong cùng chuỗi hoạt động."
+        }
+      ]
+    },
+    {
+      "id": "so-do-to-chuc",
+      "type": "organization-chart",
+      "heading": "Sơ đồ tổ chức điển hình",
+      "description": "Sơ đồ mang tính minh họa. Doanh nghiệp có thể tách, gộp hoặc tổ chức lại các bộ phận tùy quy mô, mô hình kinh doanh, phạm vi dịch vụ và mức độ chuyên môn hóa.",
+      "nodes": [
+        {
+          "id": "gm",
+          "title": "Tổng quản lý",
+          "description": "Điều hành doanh thu, dịch vụ và nhân sự.",
+          "tone": "primary",
+          "badge": "Điều hành",
+          "icon": "building",
+          "metrics": [
+            "Doanh thu",
+            "Dịch vụ",
+            "Vận hành"
+          ]
+        },
+        {
+          "id": "front",
+          "title": "Tiền sảnh",
+          "parent": "gm",
+          "description": "Đặt phòng, đón tiếp và hỗ trợ khách.",
+          "tone": "secondary",
+          "badge": "Trải nghiệm",
+          "icon": "briefcase",
+          "metrics": [
+            "Đặt phòng",
+            "Lễ tân",
+            "Quan hệ khách"
+          ]
+        },
+        {
+          "id": "rooms",
+          "title": "Buồng phòng",
+          "parent": "gm",
+          "description": "Bảo đảm phòng sạch và sẵn sàng.",
+          "tone": "secondary",
+          "badge": "Lưu trú",
+          "icon": "users",
+          "metrics": [
+            "Làm phòng",
+            "Giặt là",
+            "Khu công cộng"
+          ]
+        },
+        {
+          "id": "fb",
+          "title": "Ẩm thực",
+          "parent": "gm",
+          "description": "Vận hành nhà hàng, bếp và tiệc.",
+          "tone": "secondary",
+          "badge": "Ẩm thực",
+          "icon": "calculator",
+          "metrics": [
+            "Nhà hàng",
+            "Bếp",
+            "Tiệc"
+          ]
+        },
+        {
+          "id": "sales",
+          "title": "Kinh doanh và marketing",
+          "parent": "gm",
+          "description": "Phát triển nguồn khách và doanh thu.",
+          "tone": "secondary",
+          "badge": "Thị trường",
+          "icon": "briefcase",
+          "metrics": [
+            "Kinh doanh phòng",
+            "Marketing",
+            "Sự kiện"
+          ]
+        },
+        {
+          "id": "engineering",
+          "title": "Kỹ thuật và an ninh",
+          "parent": "gm",
+          "description": "Duy trì cơ sở vật chất và an toàn.",
+          "tone": "secondary",
+          "badge": "Kỹ thuật",
+          "icon": "file-check",
+          "metrics": [
+            "Bảo trì",
+            "An ninh",
+            "An toàn"
+          ]
+        },
+        {
+          "id": "reception",
+          "title": "Nhân viên lễ tân",
+          "parent": "front",
+          "icon": "briefcase",
+          "metrics": [
+            "Check-in/out",
+            "Thông tin",
+            "Yêu cầu"
+          ]
+        },
+        {
+          "id": "housekeeping",
+          "title": "Nhân viên buồng phòng",
+          "parent": "rooms",
+          "icon": "briefcase",
+          "metrics": [
+            "Làm phòng",
+            "Minibar",
+            "Tình trạng"
+          ]
+        },
+        {
+          "id": "restaurant",
+          "title": "Nhân viên nhà hàng",
+          "parent": "fb",
+          "icon": "briefcase",
+          "metrics": [
+            "Phục vụ",
+            "Chuẩn bị bàn",
+            "Chăm sóc"
+          ]
+        },
+        {
+          "id": "sales-exec",
+          "title": "Chuyên viên kinh doanh",
+          "parent": "sales",
+          "icon": "briefcase",
+          "metrics": [
+            "Khách đoàn",
+            "Hợp đồng",
+            "Doanh thu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vai-tro-cac-bo-phan",
+      "type": "organization-map",
+      "heading": "Vai trò và chức năng của các bộ phận",
+      "groups": [
+        {
+          "name": "Tổng quản lý",
+          "description": "Điều hành chiến lược và dịch vụ.",
+          "responsibilities": [
+            "Phê duyệt kế hoạch kinh doanh.",
+            "Theo dõi công suất và doanh thu.",
+            "Kiểm soát chất lượng.",
+            "Điều phối sự cố lớn."
+          ]
+        },
+        {
+          "name": "Tiền sảnh",
+          "description": "Quản lý hành trình khách.",
+          "responsibilities": [
+            "Tiếp nhận đặt phòng.",
+            "Check-in và check-out.",
+            "Xử lý yêu cầu.",
+            "Phối hợp dịch vụ."
+          ]
+        },
+        {
+          "name": "Buồng phòng",
+          "description": "Bảo đảm phòng đạt tiêu chuẩn.",
+          "responsibilities": [
+            "Làm sạch phòng.",
+            "Kiểm tra thiết bị.",
+            "Quản lý đồ vải.",
+            "Báo phòng sẵn sàng."
+          ]
+        },
+        {
+          "name": "Ẩm thực",
+          "description": "Cung cấp dịch vụ ăn uống.",
+          "responsibilities": [
+            "Lập thực đơn.",
+            "Vận hành bếp và nhà hàng.",
+            "Kiểm soát vệ sinh.",
+            "Theo dõi chi phí."
+          ]
+        },
+        {
+          "name": "Kinh doanh và marketing",
+          "description": "Phát triển nguồn khách.",
+          "responsibilities": [
+            "Quản lý kênh bán.",
+            "Phát triển khách đoàn.",
+            "Tổ chức truyền thông.",
+            "Theo dõi đối thủ."
+          ]
+        },
+        {
+          "name": "Kỹ thuật và hỗ trợ",
+          "description": "Duy trì cơ sở vật chất và nguồn lực.",
+          "responsibilities": [
+            "Bảo trì thiết bị.",
+            "Theo dõi an ninh.",
+            "Quản lý tài chính.",
+            "Tuyển dụng và đào tạo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cac-vi-tri-pho-bien",
+      "type": "career-list",
+      "heading": "Các vị trí việc làm phổ biến trong khách sạn",
+      "items": [
+        {
+          "title": "Tổng quản lý khách sạn",
+          "note": "Điều hành doanh thu, dịch vụ và nguồn lực.",
+          "careerSlug": "quan-tri-khach-san"
+        },
+        {
+          "title": "Quản lý tiền sảnh",
+          "note": "Điều phối lễ tân và đặt phòng.",
+          "careerSlug": "quan-tri-khach-san"
+        },
+        {
+          "title": "Nhân viên lễ tân",
+          "note": "Thực hiện thủ tục và hỗ trợ khách."
+        },
+        {
+          "title": "Quản lý buồng phòng",
+          "note": "Kiểm soát tiêu chuẩn phòng."
+        },
+        {
+          "title": "Nhân viên buồng phòng",
+          "note": "Làm phòng và báo cáo tình trạng."
+        },
+        {
+          "title": "Quản lý F&B",
+          "note": "Điều hành nhà hàng, bếp và tiệc.",
+          "careerSlug": "quan-tri-fb"
+        },
+        {
+          "title": "Nhân viên nhà hàng",
+          "note": "Phục vụ khách."
+        },
+        {
+          "title": "Chuyên viên kinh doanh khách sạn",
+          "note": "Phát triển khách đoàn."
+        },
+        {
+          "title": "Nhân viên kỹ thuật",
+          "note": "Bảo trì cơ sở vật chất."
+        },
+        {
+          "title": "Chuyên viên nhân sự",
+          "note": "Tuyển dụng và xếp ca."
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-phoi-hop",
+      "type": "steps",
+      "heading": "Cách các bộ phận phối hợp trong hành trình lưu trú",
+      "items": [
+        {
+          "title": "Đặt phòng",
+          "description": "Xác nhận nhu cầu và thông tin."
+        },
+        {
+          "title": "Chuẩn bị trước khi đến",
+          "description": "Chuẩn bị phòng và dịch vụ."
+        },
+        {
+          "title": "Đón tiếp",
+          "description": "Lễ tân làm thủ tục."
+        },
+        {
+          "title": "Phục vụ lưu trú",
+          "description": "Các bộ phận đáp ứng yêu cầu."
+        },
+        {
+          "title": "Xử lý sự cố",
+          "description": "Điều phối kỹ thuật hoặc quản lý."
+        },
+        {
+          "title": "Trả phòng",
+          "description": "Đối soát, thanh toán và ghi nhận phản hồi."
+        }
+      ]
+    },
+    {
+      "id": "so-sanh-mo-hinh",
+      "type": "comparison-table",
+      "heading": "Tiền sảnh khác buồng phòng như thế nào?",
+      "columns": [
+        "Tiền sảnh",
+        "Buồng phòng"
+      ],
+      "rows": [
+        {
+          "label": "Tiếp xúc khách",
+          "values": [
+            "Trực tiếp và thường xuyên",
+            "Chủ yếu gián tiếp"
+          ]
+        },
+        {
+          "label": "Trọng tâm",
+          "values": [
+            "Thông tin, thủ tục, trải nghiệm",
+            "Sạch sẽ và sẵn sàng"
+          ]
+        },
+        {
+          "label": "Nhịp làm việc",
+          "values": [
+            "Theo lượt khách",
+            "Theo kế hoạch phòng"
+          ]
+        },
+        {
+          "label": "Phối hợp",
+          "values": [
+            "Mọi bộ phận dịch vụ",
+            "Tiền sảnh, kỹ thuật, giặt là"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Muốn biết mình phù hợp với lễ tân, buồng phòng, nhà hàng, kinh doanh hay quản lý khách sạn? Hãy dùng [[tool:career-direction|Định hướng nghề nghiệp]] để khám phá nghề phù hợp hoặc [[tool:career-growth|Kế hoạch thăng tiến]] để xây dựng lộ trình phát triển trong ngành khách sạn."
+    }
+  ],
+  "relatedCareers": [
+    "quan-tri-khach-san",
+    "quan-tri-fb"
+  ],
+  "relatedFields": [
+    "khach-san-nha-hang-du-lich-hang-khong"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [],
+  "faq": [
+    {
+      "question": "Khách sạn thường có những bộ phận nào?",
+      "answer": "Thường gồm tiền sảnh, buồng phòng, F&B, kinh doanh, kỹ thuật, tài chính và nhân sự."
+    },
+    {
+      "question": "Lễ tân và đặt phòng có phải cùng vị trí không?",
+      "answer": "Có thể tách hoặc gộp tùy quy mô."
+    },
+    {
+      "question": "Người mới có thể bắt đầu ở đâu?",
+      "answer": "Có thể bắt đầu ở lễ tân, buồng phòng, nhà hàng hoặc đặt phòng."
+    },
+    {
+      "question": "Muốn lên quản lý cần gì?",
+      "answer": "Cần hiểu vận hành nhiều bộ phận, doanh thu, dịch vụ và nhân sự."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

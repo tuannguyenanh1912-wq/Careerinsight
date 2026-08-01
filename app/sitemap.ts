@@ -30,5 +30,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${SITE_URL}/sitemaps/guides.xml`,
       lastModified,
     },
+    {
+      url: `${SITE_URL}/sitemaps/career-insights.xml`,
+      lastModified,
+    },
   ];
 }

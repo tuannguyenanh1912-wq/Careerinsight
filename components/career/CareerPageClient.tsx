@@ -6,7 +6,6 @@ import CareerIcon from "@/components/career/CareerIcon";
 import type { CareerData } from "@/lib/careers";
 import { usePathname } from "next/navigation";
 
-
 type LinkedText =
   | string
   | {
@@ -102,21 +101,23 @@ useEffect(() => {
   return (
     <main id="ci-career-template">
       <section className="ci-hero">
-        {career.context ? (
-          <div className="ci-context-row">
-            {career.context.fieldUrl ? (
-              <Link className="ci-context-pill" href={career.context.fieldUrl}>
-                {career.context.field}
-              </Link>
-            ) : (
-              <span className="ci-context-pill">{career.context.field}</span>
-            )}
-            <span className="ci-context-separator">•</span>
-            <span className="ci-context-text">
-              {career.context.type || "Hồ sơ nghề nghiệp"}
-            </span>
-          </div>
-        ) : (
+          {career.context ? (
+            <div className="ci-context-row">
+              {career.context.fieldUrl ? (
+                <Link className="ci-context-pill" href={career.context.fieldUrl}>
+                  {career.context.field}
+                </Link>
+              ) : (
+                <span className="ci-context-pill">{career.context.field}</span>
+              )}
+
+              <span className="ci-context-separator">•</span>
+
+              <span className="ci-context-text" aria-current="page">
+                {career.title}
+              </span>
+            </div>
+          ) : (
           <div className="ci-kicker">
             {career.kicker || "Cẩm nang nghề nghiệp Việt Nam"}
           </div>
@@ -260,7 +261,7 @@ useEffect(() => {
 
             {career.fit?.success_traits ? (
               <div className="ci-note">
-                <h4>Người đi xa trong nghề này thường:</h4>
+                <h4>Muốn phát triển xa:</h4>
                 <List items={career.fit.success_traits} />
               </div>
             ) : career.fit?.note ? (

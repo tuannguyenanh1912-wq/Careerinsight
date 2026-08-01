@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "nhung-nghe-chiu-anh-huong-nhieu-nhat-boi-ai",
+  "category": "xu-huong-va-thay-doi",
+  "title": "Những nghề chịu ảnh hưởng nhiều nhất bởi AI",
+  "summary": "AI tác động mạnh nhất đến các nghề có nhiều nhiệm vụ lặp lại, dựa trên dữ liệu số và quy trình rõ ràng. Tuy nhiên, phần lớn nghề nghiệp không biến mất mà thay đổi cách làm việc, yêu cầu kỹ năng và tiêu chuẩn tuyển dụng.",
+  "seo": {
+    "title": "Những nghề chịu ảnh hưởng nhiều nhất bởi AI",
+    "description": "Phân tích các nhóm nghề chịu tác động lớn từ AI, mức độ ảnh hưởng, cơ hội và kỹ năng cần chuẩn bị."
+  },
+  "publishedAt": "2026-07-31",
+  "updatedAt": "2026-07-31",
+  "reviewedAt": "2026-07-31",
+  "keyFacts": [
+    {
+      "label": "Tác động lớn nhất",
+      "value": "Các nhiệm vụ lặp lại, có dữ liệu số hóa"
+    },
+    {
+      "label": "Xu hướng",
+      "value": "Nghề thay đổi nhiều hơn là biến mất"
+    },
+    {
+      "label": "Lợi thế",
+      "value": "Biết kết hợp AI với chuyên môn"
+    },
+    {
+      "label": "Chuẩn bị",
+      "value": "Nâng cao kỹ năng khó tự động hóa"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "AI không tác động đồng đều lên mọi nghề. Mức độ ảnh hưởng phụ thuộc vào tỷ lệ nhiệm vụ có thể chuẩn hóa, số hóa và tự động hóa trong từng công việc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nghề có nhiều công việc lặp lại chịu tác động sớm hơn, trong khi những nghề đòi hỏi giao tiếp, trách nhiệm pháp lý, sáng tạo hoặc xử lý tình huống phức tạp thường thay đổi chậm hơn."
+        }
+      ]
+    },
+    {
+      "id": "bang",
+      "type": "comparison-table",
+      "heading": "Nhóm nghề và mức độ ảnh hưởng",
+      "columns": [
+        "Mức ảnh hưởng cao",
+        "Mức ảnh hưởng trung bình"
+      ],
+      "rows": [
+        {
+          "label": "Văn phòng",
+          "values": [
+            "Nhập liệu, xử lý hồ sơ, hỗ trợ khách hàng cơ bản",
+            "Kế toán, nhân sự, hành chính"
+          ]
+        },
+        {
+          "label": "Marketing",
+          "values": [
+            "Content, copywriting theo mẫu",
+            "Digital Marketing, SEO, Performance"
+          ]
+        },
+        {
+          "label": "CNTT",
+          "values": [
+            "Viết mã đơn giản, tạo test cơ bản",
+            "Lập trình, QA, Product"
+          ]
+        },
+        {
+          "label": "Phân tích",
+          "values": [
+            "Tổng hợp báo cáo định kỳ",
+            "Data Analyst, Data Scientist"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chi-tiet",
+      "type": "rich-text",
+      "heading": "Các nghề chịu tác động lớn",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Nhân viên nhập liệu, chăm sóc khách hàng cấp cơ bản, tạo nội dung theo mẫu, dịch thuật đơn giản và một số công việc hành chính đang được AI hỗ trợ mạnh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lập trình viên, marketer, kế toán và chuyên viên phân tích không bị thay thế hoàn toàn nhưng yêu cầu sử dụng AI để nâng cao năng suất ngày càng cao."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nghề như bác sĩ, giáo viên, kiến trúc sư, quản lý dự án hay tư vấn vẫn cần con người chịu trách nhiệm, giao tiếp và đưa ra quyết định cuối cùng."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "type": "steps",
+      "heading": "Người lao động nên làm gì?",
+      "items": [
+        {
+          "title": "Đánh giá công việc",
+          "description": "Xác định nhiệm vụ nào AI có thể hỗ trợ."
+        },
+        {
+          "title": "Học công cụ AI",
+          "description": "Áp dụng AI vào quy trình làm việc hằng ngày."
+        },
+        {
+          "title": "Tăng kỹ năng chuyên môn",
+          "description": "Phát triển năng lực khó tự động hóa."
+        },
+        {
+          "title": "Xây dựng dự án",
+          "description": "Có bằng chứng về năng lực sử dụng AI."
+        },
+        {
+          "title": "Cập nhật liên tục",
+          "description": "Theo dõi thay đổi của nghề và thị trường."
+        }
+      ]
+    },
+    {
+      "id": "co-hoi",
+      "type": "comparison-table",
+      "heading": "Rủi ro và cơ hội",
+      "columns": [
+        "Rủi ro",
+        "Cơ hội"
+      ],
+      "rows": [
+        {
+          "label": "Việc làm",
+          "values": [
+            "Một số nhiệm vụ giảm nhu cầu",
+            "Xuất hiện vai trò mới liên quan AI"
+          ]
+        },
+        {
+          "label": "Thu nhập",
+          "values": [
+            "Người không cập nhật dễ giảm lợi thế",
+            "Người biết AI có thể tăng năng suất và giá trị"
+          ]
+        },
+        {
+          "label": "Tuyển dụng",
+          "values": [
+            "Tiêu chuẩn thay đổi nhanh",
+            "Nhà tuyển dụng đánh giá cao khả năng dùng AI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "note",
+      "type": "callout",
+      "tone": "info",
+      "heading": "Điểm cần nhớ",
+      "content": "AI thường thay thế nhiệm vụ trước khi thay thế cả nghề. Người biết kết hợp AI với chuyên môn sẽ có lợi thế hơn người không sử dụng AI."
+    },
+    {
+      "id": "next",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Nếu nghề bạn đang theo đuổi chịu nhiều tác động từ AI, hãy dùng [[tool:ai-career|AI và nghề nghiệp]] để tìm hiểu những thay đổi sắp tới và cách thích nghi hiệu quả."
+    }
+  ],
+  "relatedCareers": [
+    "ai-engineer",
+    "lap-trinh-phan-mem",
+    "data-analyst",
+    "data-scientist",
+    "digital-marketing",
+    "product-manager",
+    "ky-su-ai-automation"
+  ],
+  "relatedFields": [
+    "cong-nghe-thong-tin-du-lieu-ai",
+    "marketing-kinh-te-so",
+    "nhan-su-hanh-chinh-phap-ly-doanh-nghiep"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [
+    "ai-dang-thay-doi-thi-truong-lao-dong-nhu-the-nao",
+    "nhung-ky-nang-ngay-cang-quan-trong-trong-ky-nguyen-ai"
+  ],
+  "faq": [
+    {
+      "question": "AI sẽ thay thế hoàn toàn những nghề này?",
+      "answer": "Đa số nghề sẽ thay đổi cách làm việc thay vì biến mất hoàn toàn."
+    },
+    {
+      "question": "Nghề nào chịu tác động sớm nhất?",
+      "answer": "Các nghề có nhiều nhiệm vụ lặp lại, dựa trên dữ liệu số và quy trình chuẩn."
+    },
+    {
+      "question": "Có nên chuyển nghề vì AI?",
+      "answer": "Không nên chỉ vì AI. Hãy đánh giá khả năng thích nghi và nhu cầu thị trường."
+    },
+    {
+      "question": "Làm sao giảm rủi ro?",
+      "answer": "Liên tục cập nhật chuyên môn, học AI và phát triển kỹ năng khó tự động hóa."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

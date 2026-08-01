@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "co-cau-to-chuc-cong-ty-logistics",
+  "category": "doanh-nghiep-va-to-chuc",
+  "title": "Cơ cấu tổ chức công ty logistics",
+  "summary": "Tìm hiểu cơ cấu tổ chức, chức năng phòng ban, vị trí việc làm và cách phối hợp trong một công ty logistics.",
+  "seo": {
+    "title": "Cơ cấu tổ chức công ty logistics",
+    "description": "Tìm hiểu cơ cấu tổ chức, chức năng phòng ban, vị trí việc làm và cách phối hợp trong một công ty logistics."
+  },
+  "publishedAt": "2026-07-28",
+  "updatedAt": "2026-07-28",
+  "reviewedAt": "2026-07-28",
+  "keyFacts": [
+    {
+      "label": "Dịch vụ cốt lõi",
+      "value": "Vận tải, kho bãi, giao nhận, phân phối và quản lý chuỗi cung ứng"
+    },
+    {
+      "label": "Mô hình tổ chức",
+      "value": "Kết hợp kinh doanh, điều hành, kho vận, chứng từ và dịch vụ khách hàng"
+    },
+    {
+      "label": "Khách hàng chính",
+      "value": "Doanh nghiệp sản xuất, thương mại, xuất nhập khẩu và bán lẻ"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Đúng thời gian, chính xác chứng từ, tối ưu chi phí và xử lý sự cố nhanh"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Công ty logistics tổ chức dòng hàng, thông tin và chứng từ từ điểm gửi đến điểm nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiệu quả phụ thuộc vào sự phối hợp giữa bán hàng, điều hành, kho, vận tải, chứng từ và khách hàng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:logistics|Logistics]], [[career:kho-van|Kho vận]], [[career:supply-chain-quan-ly-chuoi-cung-ung|Quản lý chuỗi cung ứng]] và [[career:xuat-nhap-khau|Xuất nhập khẩu]] thường phối hợp trong cùng chuỗi hoạt động."
+        }
+      ]
+    },
+    {
+      "id": "so-do-to-chuc",
+      "type": "organization-chart",
+      "heading": "Sơ đồ tổ chức điển hình",
+      "description": "Sơ đồ mang tính minh họa. Doanh nghiệp có thể tách, gộp hoặc tổ chức lại các bộ phận tùy quy mô, mô hình kinh doanh, phạm vi dịch vụ và mức độ chuyên môn hóa.",
+      "nodes": [
+        {
+          "id": "ceo",
+          "title": "Ban giám đốc",
+          "description": "Điều hành chiến lược, mạng lưới và hiệu quả.",
+          "tone": "primary",
+          "badge": "Điều hành",
+          "icon": "building",
+          "metrics": [
+            "Chiến lược",
+            "Mạng lưới",
+            "Rủi ro"
+          ]
+        },
+        {
+          "id": "sales",
+          "title": "Kinh doanh và khách hàng",
+          "parent": "ceo",
+          "description": "Phát triển khách hàng và quản lý hợp đồng.",
+          "tone": "secondary",
+          "badge": "Thị trường",
+          "icon": "briefcase",
+          "metrics": [
+            "Bán hàng",
+            "Báo giá",
+            "Chăm sóc"
+          ]
+        },
+        {
+          "id": "ops",
+          "title": "Điều hành vận tải",
+          "parent": "ceo",
+          "description": "Lập kế hoạch và theo dõi vận chuyển.",
+          "tone": "secondary",
+          "badge": "Vận hành",
+          "icon": "users",
+          "metrics": [
+            "Điều xe",
+            "Theo dõi",
+            "Xử lý sự cố"
+          ]
+        },
+        {
+          "id": "warehouse",
+          "title": "Kho vận và phân phối",
+          "parent": "ceo",
+          "description": "Quản lý nhập xuất tồn và giao nhận.",
+          "tone": "secondary",
+          "badge": "Kho vận",
+          "icon": "building",
+          "metrics": [
+            "Kho",
+            "Soạn hàng",
+            "Phân phối"
+          ]
+        },
+        {
+          "id": "docs",
+          "title": "Chứng từ và hải quan",
+          "parent": "ceo",
+          "description": "Chuẩn bị hồ sơ và kiểm soát tuân thủ.",
+          "tone": "secondary",
+          "badge": "Chứng từ",
+          "icon": "file-check",
+          "metrics": [
+            "Chứng từ",
+            "Khai báo",
+            "Thông quan"
+          ]
+        },
+        {
+          "id": "support",
+          "title": "Tài chính và hỗ trợ",
+          "parent": "ceo",
+          "description": "Kiểm soát chi phí, công nợ và nhân sự.",
+          "tone": "secondary",
+          "badge": "Hỗ trợ",
+          "icon": "calculator",
+          "metrics": [
+            "Tài chính",
+            "Nhân sự",
+            "Công nghệ"
+          ]
+        },
+        {
+          "id": "dispatcher",
+          "title": "Điều phối vận tải",
+          "parent": "ops",
+          "icon": "briefcase",
+          "metrics": [
+            "Lập lịch",
+            "Điều xe",
+            "Theo dõi"
+          ]
+        },
+        {
+          "id": "warehouse-exec",
+          "title": "Nhân viên kho vận",
+          "parent": "warehouse",
+          "icon": "briefcase",
+          "metrics": [
+            "Nhập xuất",
+            "Kiểm kê",
+            "Soạn hàng"
+          ]
+        },
+        {
+          "id": "docs-exec",
+          "title": "Chuyên viên chứng từ",
+          "parent": "docs",
+          "icon": "briefcase",
+          "metrics": [
+            "Lập hồ sơ",
+            "Kiểm tra",
+            "Phối hợp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vai-tro-cac-bo-phan",
+      "type": "organization-map",
+      "heading": "Vai trò và chức năng của các bộ phận",
+      "groups": [
+        {
+          "name": "Ban giám đốc",
+          "description": "Định hướng dịch vụ và mạng lưới.",
+          "responsibilities": [
+            "Phê duyệt chiến lược.",
+            "Theo dõi doanh thu và chất lượng.",
+            "Quản trị rủi ro.",
+            "Phát triển đối tác."
+          ]
+        },
+        {
+          "name": "Kinh doanh và khách hàng",
+          "description": "Chuyển nhu cầu thành giải pháp logistics.",
+          "responsibilities": [
+            "Tìm kiếm khách hàng.",
+            "Khảo sát nhu cầu.",
+            "Lập báo giá và hợp đồng.",
+            "Theo dõi mức độ hài lòng."
+          ]
+        },
+        {
+          "name": "Điều hành vận tải",
+          "description": "Tổ chức phương tiện và lịch trình.",
+          "responsibilities": [
+            "Lập kế hoạch vận chuyển.",
+            "Điều phối phương tiện.",
+            "Theo dõi hành trình.",
+            "Xử lý phát sinh."
+          ]
+        },
+        {
+          "name": "Kho vận và phân phối",
+          "description": "Kiểm soát hàng hóa trong kho.",
+          "responsibilities": [
+            "Quản lý nhập xuất tồn.",
+            "Bố trí bảo quản.",
+            "Soạn và bàn giao hàng.",
+            "Kiểm kê sai lệch."
+          ]
+        },
+        {
+          "name": "Chứng từ và hải quan",
+          "description": "Bảo đảm hồ sơ đúng quy định.",
+          "responsibilities": [
+            "Chuẩn bị chứng từ.",
+            "Kiểm tra dữ liệu.",
+            "Phối hợp khai báo.",
+            "Lưu trữ hồ sơ."
+          ]
+        },
+        {
+          "name": "Tài chính và hỗ trợ",
+          "description": "Cung cấp nguồn lực vận hành.",
+          "responsibilities": [
+            "Theo dõi chi phí và công nợ.",
+            "Quản lý nhân sự.",
+            "Vận hành phần mềm.",
+            "Hỗ trợ pháp lý."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cac-vi-tri-pho-bien",
+      "type": "career-list",
+      "heading": "Các vị trí việc làm phổ biến trong công ty logistics",
+      "items": [
+        {
+          "title": "Giám đốc vận hành logistics",
+          "note": "Chịu trách nhiệm mạng lưới, chất lượng và chi phí."
+        },
+        {
+          "title": "Chuyên viên kinh doanh logistics",
+          "note": "Tư vấn giải pháp và phát triển khách hàng."
+        },
+        {
+          "title": "Điều phối vận tải",
+          "note": "Lập lịch, điều xe và theo dõi giao nhận.",
+          "careerSlug": "logistics"
+        },
+        {
+          "title": "Chuyên viên kho vận",
+          "note": "Quản lý nhập xuất tồn.",
+          "careerSlug": "kho-van"
+        },
+        {
+          "title": "Chuyên viên chuỗi cung ứng",
+          "note": "Cân đối nhu cầu, tồn kho và năng lực.",
+          "careerSlug": "supply-chain-quan-ly-chuoi-cung-ung"
+        },
+        {
+          "title": "Chuyên viên chứng từ",
+          "note": "Chuẩn bị hồ sơ lô hàng.",
+          "careerSlug": "xuat-nhap-khau"
+        },
+        {
+          "title": "Chuyên viên thu mua dịch vụ",
+          "note": "Quản lý nhà cung cấp vận tải.",
+          "careerSlug": "procurement"
+        },
+        {
+          "title": "Chuyên viên chăm sóc khách hàng",
+          "note": "Theo dõi đơn hàng và phản hồi."
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-phoi-hop",
+      "type": "steps",
+      "heading": "Cách các bộ phận phối hợp trong một đơn hàng logistics",
+      "items": [
+        {
+          "title": "Tiếp nhận nhu cầu",
+          "description": "Kinh doanh thu thập thông tin lô hàng."
+        },
+        {
+          "title": "Thiết kế phương án",
+          "description": "Vận hành, kho và chứng từ đánh giá phương án."
+        },
+        {
+          "title": "Báo giá và xác nhận",
+          "description": "Thống nhất phạm vi, giá và thời gian."
+        },
+        {
+          "title": "Tổ chức thực hiện",
+          "description": "Các bộ phận triển khai đơn hàng."
+        },
+        {
+          "title": "Theo dõi và xử lý",
+          "description": "Cập nhật trạng thái và xử lý ngoại lệ."
+        },
+        {
+          "title": "Đối soát",
+          "description": "Kiểm tra chi phí và chất lượng."
+        }
+      ]
+    },
+    {
+      "id": "so-sanh-mo-hinh",
+      "type": "comparison-table",
+      "heading": "Logistics khác quản lý chuỗi cung ứng như thế nào?",
+      "columns": [
+        "Logistics",
+        "Quản lý chuỗi cung ứng"
+      ],
+      "rows": [
+        {
+          "label": "Phạm vi",
+          "values": [
+            "Vận tải, kho và giao nhận",
+            "Bao quát cung ứng, sản xuất, tồn kho và phân phối"
+          ]
+        },
+        {
+          "label": "Mục tiêu",
+          "values": [
+            "Giao hàng đúng cam kết",
+            "Tối ưu toàn bộ dòng hàng"
+          ]
+        },
+        {
+          "label": "Dữ liệu",
+          "values": [
+            "Đơn hàng, tuyến, phương tiện",
+            "Dự báo, tồn kho, nhà cung cấp"
+          ]
+        },
+        {
+          "label": "Phối hợp",
+          "values": [
+            "Vận tải, kho, khách hàng",
+            "Mua hàng, sản xuất, bán hàng"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Muốn biết mình phù hợp với vận hành, kho vận, xuất nhập khẩu hay chuỗi cung ứng? Hãy dùng [[tool:career-direction|Định hướng nghề nghiệp]] để khám phá nhóm nghề phù hợp hoặc [[tool:career-growth|Kế hoạch thăng tiến]] để xây dựng lộ trình phát triển trong ngành logistics."
+    }
+  ],
+  "relatedCareers": [
+    "logistics",
+    "kho-van",
+    "supply-chain-quan-ly-chuoi-cung-ung",
+    "xuat-nhap-khau",
+    "procurement"
+  ],
+  "relatedFields": [
+    "logistics-chuoi-cung-ung-ngoai-thuong"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [
+    "co-cau-to-chuc-doanh-nghiep-xuat-nhap-khau"
+  ],
+  "faq": [
+    {
+      "question": "Công ty logistics thường có những bộ phận nào?",
+      "answer": "Thường gồm kinh doanh, điều hành, kho vận, chứng từ, chăm sóc khách hàng và tài chính."
+    },
+    {
+      "question": "Logistics có phải chỉ là vận tải không?",
+      "answer": "Không. Logistics còn gồm kho bãi, chứng từ, phân phối và quản lý đơn hàng."
+    },
+    {
+      "question": "Người mới có thể bắt đầu ở đâu?",
+      "answer": "Có thể bắt đầu ở điều phối, chứng từ, kho vận hoặc chăm sóc khách hàng."
+    },
+    {
+      "question": "Vị trí nào phối hợp nhiều nhất?",
+      "answer": "Điều phối vận tải và chăm sóc khách hàng thường kết nối nhiều bên nhất."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "co-cau-to-chuc-cong-ty-tu-van-thiet-ke-xay-dung",
+  "category": "doanh-nghiep-va-to-chuc",
+  "title": "Cơ cấu tổ chức công ty tư vấn thiết kế xây dựng",
+  "summary": "Tìm hiểu cách một công ty tư vấn thiết kế xây dựng được tổ chức, chức năng của từng bộ phận, các vị trí việc làm phổ biến và cách phối hợp từ khảo sát, ý tưởng thiết kế đến hồ sơ kỹ thuật và hỗ trợ thi công.",
+  "seo": {
+    "title": "Cơ cấu tổ chức công ty tư vấn thiết kế xây dựng",
+    "description": "Khám phá sơ đồ tổ chức, phòng ban, vị trí việc làm và quy trình phối hợp trong một công ty tư vấn thiết kế xây dựng điển hình."
+  },
+  "publishedAt": "2026-07-28",
+  "updatedAt": "2026-07-28",
+  "reviewedAt": "2026-07-28",
+  "keyFacts": [
+    {
+      "label": "Nhóm dịch vụ cốt lõi",
+      "value": "Quy hoạch, kiến trúc, kết cấu, cơ điện, nội thất, cảnh quan và quản lý hồ sơ thiết kế"
+    },
+    {
+      "label": "Mô hình tổ chức",
+      "value": "Kết hợp các bộ môn chuyên ngành với bộ phận quản lý dự án và kiểm soát chất lượng"
+    },
+    {
+      "label": "Đầu ra chính",
+      "value": "Phương án thiết kế, bản vẽ kỹ thuật, thuyết minh, dự toán và hồ sơ phục vụ thi công"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Phối hợp đa bộ môn, kiểm soát thay đổi, tuân thủ tiêu chuẩn và bảo đảm tính khả thi khi triển khai"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Công ty tư vấn thiết kế xây dựng cung cấp dịch vụ nghiên cứu phương án, lập hồ sơ thiết kế và hỗ trợ kỹ thuật cho các dự án dân dụng, công nghiệp, hạ tầng và phát triển đô thị. Tùy năng lực, doanh nghiệp có thể chỉ chuyên một bộ môn hoặc cung cấp dịch vụ thiết kế tổng hợp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khác với nhà thầu thi công, công ty tư vấn thiết kế tập trung vào việc chuyển yêu cầu của chủ đầu tư thành giải pháp có thể thẩm định, dự toán và triển khai ngoài hiện trường. Chất lượng của hồ sơ phụ thuộc nhiều vào khả năng phối hợp giữa quy hoạch, kiến trúc, kết cấu, cơ điện, nội thất, cảnh quan và quản lý chi phí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:quy-hoach-do-thi|Quy hoạch đô thị]], [[career:kien-truc-su|Kiến trúc sư]], [[career:thiet-ke-ket-cau|Thiết kế kết cấu]], [[career:ky-su-co-dien-cong-trinh|Kỹ sư cơ điện công trình]], [[career:thiet-ke-noi-that|Thiết kế nội thất]], [[career:thiet-ke-canh-quan|Thiết kế cảnh quan]] và [[career:qs-quan-ly-khoi-luong-chi-phi-xay-dung|QS – Quản lý khối lượng và chi phí xây dựng]] thường phối hợp trong cùng một dự án."
+        }
+      ]
+    },
+    {
+      "id": "so-do-to-chuc",
+      "type": "organization-chart",
+      "heading": "Sơ đồ tổ chức điển hình",
+      "description": "Sơ đồ mang tính minh họa. Doanh nghiệp có thể tách riêng từng bộ môn, tổ chức theo studio hoặc lập nhóm dự án liên ngành tùy quy mô, loại công trình và phạm vi dịch vụ.",
+      "nodes": [
+        {
+          "id": "director",
+          "title": "Ban giám đốc",
+          "description": "Điều hành chiến lược, danh mục dự án, chất lượng chuyên môn và hiệu quả kinh doanh.",
+          "tone": "primary",
+          "badge": "Điều hành",
+          "icon": "building",
+          "metrics": [
+            "Chiến lược dịch vụ",
+            "Quản trị dự án",
+            "Kiểm soát rủi ro"
+          ]
+        },
+        {
+          "id": "business",
+          "title": "Khối kinh doanh và quản lý khách hàng",
+          "parent": "director",
+          "description": "Phát triển cơ hội, chuẩn bị đề xuất và duy trì quan hệ với chủ đầu tư.",
+          "tone": "secondary",
+          "badge": "Thị trường",
+          "icon": "briefcase",
+          "metrics": [
+            "Phát triển khách hàng",
+            "Hồ sơ đề xuất",
+            "Quản lý hợp đồng"
+          ]
+        },
+        {
+          "id": "project-management",
+          "title": "Khối quản lý dự án thiết kế",
+          "parent": "director",
+          "description": "Điều phối tiến độ, phạm vi, nguồn lực và thông tin giữa các bộ môn.",
+          "tone": "secondary",
+          "badge": "Điều phối",
+          "icon": "users",
+          "metrics": [
+            "Kế hoạch thiết kế",
+            "Điều phối liên ngành",
+            "Quản lý thay đổi"
+          ]
+        },
+        {
+          "id": "architecture",
+          "title": "Khối quy hoạch và kiến trúc",
+          "parent": "director",
+          "description": "Phát triển ý tưởng không gian, hình thức kiến trúc và giải pháp tổng thể.",
+          "tone": "secondary",
+          "badge": "Thiết kế chính",
+          "icon": "building",
+          "metrics": [
+            "Quy hoạch",
+            "Kiến trúc",
+            "Nội thất và cảnh quan"
+          ]
+        },
+        {
+          "id": "engineering",
+          "title": "Khối kỹ thuật công trình",
+          "parent": "director",
+          "description": "Phát triển giải pháp kết cấu và hệ thống kỹ thuật của công trình.",
+          "tone": "secondary",
+          "badge": "Kỹ thuật",
+          "icon": "file-check",
+          "metrics": [
+            "Kết cấu",
+            "Cơ điện",
+            "Phối hợp kỹ thuật"
+          ]
+        },
+        {
+          "id": "control",
+          "title": "Khối kiểm soát hồ sơ và chi phí",
+          "parent": "director",
+          "description": "Kiểm soát chất lượng hồ sơ, khối lượng, dự toán và tiêu chuẩn áp dụng.",
+          "tone": "secondary",
+          "badge": "Kiểm soát",
+          "icon": "scale",
+          "metrics": [
+            "QA/QC thiết kế",
+            "Khối lượng và dự toán",
+            "Quản lý tiêu chuẩn"
+          ]
+        },
+        {
+          "id": "support",
+          "title": "Khối vận hành và hỗ trợ",
+          "parent": "director",
+          "description": "Cung cấp nền tảng tài chính, nhân sự, công nghệ và hành chính.",
+          "tone": "secondary",
+          "badge": "Hỗ trợ",
+          "icon": "calculator",
+          "metrics": [
+            "Tài chính kế toán",
+            "Nhân sự",
+            "Hạ tầng công nghệ"
+          ]
+        },
+        {
+          "id": "account-manager",
+          "title": "Quản lý khách hàng",
+          "parent": "business",
+          "icon": "briefcase",
+          "metrics": [
+            "Tiếp nhận nhu cầu",
+            "Chuẩn bị đề xuất",
+            "Theo dõi hợp đồng"
+          ]
+        },
+        {
+          "id": "design-manager",
+          "title": "Quản lý thiết kế",
+          "parent": "project-management",
+          "icon": "users",
+          "metrics": [
+            "Điều phối bộ môn",
+            "Kiểm soát tiến độ",
+            "Quản lý thay đổi"
+          ]
+        },
+        {
+          "id": "architect",
+          "title": "Kiến trúc sư",
+          "parent": "architecture",
+          "icon": "building",
+          "metrics": [
+            "Phát triển phương án",
+            "Triển khai hồ sơ",
+            "Phối hợp chủ đầu tư"
+          ]
+        },
+        {
+          "id": "planner",
+          "title": "Kiến trúc sư quy hoạch",
+          "parent": "architecture",
+          "icon": "file-check",
+          "metrics": [
+            "Phân tích hiện trạng",
+            "Tổ chức không gian",
+            "Chỉ tiêu quy hoạch"
+          ]
+        },
+        {
+          "id": "interior-landscape",
+          "title": "Nội thất và cảnh quan",
+          "parent": "architecture",
+          "icon": "building",
+          "metrics": [
+            "Không gian nội thất",
+            "Vật liệu hoàn thiện",
+            "Không gian ngoài nhà"
+          ]
+        },
+        {
+          "id": "structural",
+          "title": "Kỹ sư kết cấu",
+          "parent": "engineering",
+          "icon": "file-check",
+          "metrics": [
+            "Mô hình tính toán",
+            "Thiết kế cấu kiện",
+            "Kiểm soát tải trọng"
+          ]
+        },
+        {
+          "id": "mep",
+          "title": "Kỹ sư MEP",
+          "parent": "engineering",
+          "icon": "briefcase",
+          "metrics": [
+            "Thiết kế cơ điện",
+            "Phối hợp hệ thống",
+            "Kiểm tra xung đột"
+          ]
+        },
+        {
+          "id": "qaqc",
+          "title": "QA/QC hồ sơ thiết kế",
+          "parent": "control",
+          "icon": "file-check",
+          "metrics": [
+            "Rà soát hồ sơ",
+            "Kiểm soát tiêu chuẩn",
+            "Theo dõi lỗi thiết kế"
+          ]
+        },
+        {
+          "id": "qs",
+          "title": "Kỹ sư QS và dự toán",
+          "parent": "control",
+          "icon": "calculator",
+          "metrics": [
+            "Bóc tách khối lượng",
+            "Lập dự toán",
+            "Đánh giá chi phí"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vai-tro-cac-bo-phan",
+      "type": "organization-map",
+      "heading": "Vai trò và chức năng của các bộ phận",
+      "groups": [
+        {
+          "name": "Ban giám đốc",
+          "description": "Xác định định hướng dịch vụ, lĩnh vực chuyên môn, danh mục dự án và chịu trách nhiệm cuối cùng về chất lượng cùng hiệu quả hoạt động.",
+          "responsibilities": [
+            "Phê duyệt chiến lược khách hàng, loại dự án và phạm vi dịch vụ.",
+            "Phân bổ nhân sự chủ chốt và nguồn lực cho từng dự án.",
+            "Theo dõi tiến độ, doanh thu, chi phí, chất lượng và rủi ro hợp đồng.",
+            "Duy trì quan hệ với chủ đầu tư, cơ quan thẩm định và đối tác chuyên môn."
+          ]
+        },
+        {
+          "name": "Khối kinh doanh và quản lý khách hàng",
+          "description": "Chuyển nhu cầu của thị trường và chủ đầu tư thành cơ hội dự án, đề xuất dịch vụ và hợp đồng có phạm vi rõ ràng.",
+          "responsibilities": [
+            "Tìm kiếm khách hàng, dự án và đối tác có nhu cầu tư vấn thiết kế.",
+            "Thu thập yêu cầu, điều kiện đầu vào và mục tiêu đầu tư.",
+            "Chuẩn bị hồ sơ năng lực, đề xuất kỹ thuật, tiến độ và phí dịch vụ.",
+            "Theo dõi hợp đồng, thay đổi phạm vi và mức độ hài lòng của khách hàng."
+          ]
+        },
+        {
+          "name": "Khối quản lý dự án thiết kế",
+          "description": "Điều phối toàn bộ quá trình thiết kế để các bộ môn hoàn thành đúng phạm vi, tiến độ và yêu cầu đầu ra.",
+          "responsibilities": [
+            "Lập kế hoạch thiết kế, mốc phát hành hồ sơ và cơ chế trao đổi thông tin.",
+            "Phân công đầu việc, theo dõi tiến độ và xử lý điểm nghẽn giữa các bộ môn.",
+            "Quản lý yêu cầu thay đổi, lịch họp, biên bản và quyết định thiết kế.",
+            "Kiểm soát việc bàn giao hồ sơ và phản hồi của chủ đầu tư."
+          ]
+        },
+        {
+          "name": "Khối quy hoạch và kiến trúc",
+          "description": "Phát triển ý tưởng tổng thể, tổ chức không gian và định hình trải nghiệm sử dụng của công trình.",
+          "responsibilities": [
+            "Phân tích hiện trạng, chỉ tiêu quy hoạch và yêu cầu sử dụng.",
+            "Xây dựng phương án quy hoạch, kiến trúc và hình thức công trình.",
+            "Triển khai mặt bằng, mặt đứng, mặt cắt và chi tiết kiến trúc.",
+            "Phối hợp nội thất, cảnh quan, kết cấu và MEP để bảo đảm tính thống nhất."
+          ]
+        },
+        {
+          "name": "Khối kỹ thuật công trình",
+          "description": "Chuyển phương án kiến trúc thành các giải pháp kết cấu và hệ thống kỹ thuật có thể tính toán, thẩm định và thi công.",
+          "responsibilities": [
+            "Phân tích tải trọng, lựa chọn sơ đồ kết cấu và thiết kế cấu kiện.",
+            "Thiết kế hệ thống điện, cấp thoát nước, điều hòa và phòng cháy chữa cháy.",
+            "Kiểm tra không gian kỹ thuật và phối hợp xung đột giữa các hệ thống.",
+            "Phản hồi yêu cầu kỹ thuật trong quá trình thẩm định và thi công."
+          ]
+        },
+        {
+          "name": "Khối kiểm soát hồ sơ và chi phí",
+          "description": "Bảo đảm hồ sơ thiết kế nhất quán, đúng tiêu chuẩn, đủ thông tin và có khả năng kiểm soát chi phí đầu tư.",
+          "responsibilities": [
+            "Rà soát tính đầy đủ, đồng bộ và khả năng triển khai của hồ sơ.",
+            "Kiểm tra tiêu chuẩn, quy chuẩn, ghi chú và yêu cầu kỹ thuật.",
+            "Bóc tách khối lượng, lập dự toán và đánh giá tác động chi phí.",
+            "Theo dõi lỗi thiết kế, thay đổi và hành động khắc phục trước khi phát hành."
+          ]
+        },
+        {
+          "name": "Khối vận hành và hỗ trợ",
+          "description": "Cung cấp nguồn lực tài chính, nhân sự, công nghệ và hành chính để các nhóm thiết kế làm việc ổn định.",
+          "responsibilities": [
+            "Theo dõi doanh thu, chi phí, công nợ và hiệu quả từng dự án.",
+            "Tuyển dụng, bố trí và phát triển đội ngũ chuyên môn.",
+            "Quản lý phần mềm, thiết bị, dữ liệu và hệ thống lưu trữ hồ sơ.",
+            "Hỗ trợ pháp lý, hành chính và kiểm soát tài liệu nội bộ."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cac-vi-tri-pho-bien",
+      "type": "career-list",
+      "heading": "Các vị trí việc làm phổ biến trong công ty tư vấn thiết kế xây dựng",
+      "items": [
+        {
+          "title": "Giám đốc thiết kế",
+          "note": "Định hướng chuyên môn, kiểm soát chất lượng tổng thể và chịu trách nhiệm với các quyết định thiết kế quan trọng."
+        },
+        {
+          "title": "Quản lý thiết kế",
+          "note": "Điều phối các bộ môn, kiểm soát tiến độ, phạm vi, thay đổi và chất lượng đầu ra của dự án."
+        },
+        {
+          "title": "Kiến trúc sư",
+          "note": "Phát triển phương án kiến trúc, tổ chức không gian và triển khai hồ sơ thiết kế theo yêu cầu của dự án.",
+          "careerSlug": "kien-truc-su"
+        },
+        {
+          "title": "Kiến trúc sư quy hoạch",
+          "note": "Phân tích hiện trạng, chỉ tiêu sử dụng đất, tổ chức không gian và hạ tầng của khu vực dự án.",
+          "careerSlug": "quy-hoach-do-thi"
+        },
+        {
+          "title": "Kỹ sư kết cấu",
+          "note": "Tính toán, lựa chọn sơ đồ chịu lực và triển khai hồ sơ kết cấu cho móng, khung, sàn và các cấu kiện.",
+          "careerSlug": "thiet-ke-ket-cau"
+        },
+        {
+          "title": "Kỹ sư MEP",
+          "note": "Thiết kế và phối hợp các hệ thống điện, cấp thoát nước, điều hòa, phòng cháy chữa cháy và kỹ thuật công trình.",
+          "careerSlug": "ky-su-co-dien-cong-trinh"
+        },
+        {
+          "title": "Nhà thiết kế nội thất",
+          "note": "Phát triển không gian nội thất, vật liệu, màu sắc, đồ rời và các chi tiết hoàn thiện.",
+          "careerSlug": "thiet-ke-noi-that"
+        },
+        {
+          "title": "Nhà thiết kế cảnh quan",
+          "note": "Thiết kế không gian ngoài nhà, cây xanh, mặt nước, đường dạo và các tiện ích cảnh quan.",
+          "careerSlug": "thiet-ke-canh-quan"
+        },
+        {
+          "title": "Kỹ sư QS và dự toán",
+          "note": "Bóc tách khối lượng, lập dự toán, đánh giá chi phí và hỗ trợ lựa chọn giải pháp phù hợp ngân sách.",
+          "careerSlug": "qs-quan-ly-khoi-luong-chi-phi-xay-dung"
+        },
+        {
+          "title": "Chuyên viên QA/QC hồ sơ thiết kế",
+          "note": "Rà soát tính đầy đủ, đồng bộ, tuân thủ tiêu chuẩn và khả năng triển khai của bộ hồ sơ trước khi phát hành."
+        },
+        {
+          "title": "Điều phối viên BIM",
+          "note": "Quản lý mô hình, quy ước dữ liệu, phát hiện xung đột và hỗ trợ phối hợp giữa các bộ môn."
+        },
+        {
+          "title": "Chuyên viên quản lý dự án thiết kế",
+          "note": "Theo dõi tiến độ, tài liệu, lịch họp, thay đổi phạm vi và quá trình bàn giao hồ sơ."
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-phoi-hop",
+      "type": "steps",
+      "heading": "Cách các bộ phận phối hợp trong một dự án thiết kế xây dựng",
+      "items": [
+        {
+          "title": "Tiếp nhận yêu cầu và khảo sát đầu vào",
+          "description": "Kinh doanh, quản lý dự án và nhóm chuyên môn làm rõ mục tiêu đầu tư, hiện trạng, quy mô, ngân sách và yêu cầu pháp lý."
+        },
+        {
+          "title": "Phát triển phương án ý tưởng",
+          "description": "Quy hoạch và kiến trúc xây dựng phương án tổng thể; kết cấu, MEP, chi phí và các bộ môn liên quan đánh giá tính khả thi."
+        },
+        {
+          "title": "Thiết kế cơ sở",
+          "description": "Các bộ môn xác lập giải pháp chính, kích thước, hệ thống kỹ thuật và cơ sở kiểm soát tổng mức đầu tư."
+        },
+        {
+          "title": "Thiết kế kỹ thuật và phối hợp",
+          "description": "Kiến trúc, kết cấu, MEP, nội thất và cảnh quan triển khai chi tiết, kiểm tra xung đột và cập nhật thay đổi."
+        },
+        {
+          "title": "Kiểm soát và phát hành hồ sơ",
+          "description": "QA/QC, quản lý thiết kế và QS rà soát tính đồng bộ, tiêu chuẩn, khối lượng và khả năng triển khai trước khi phát hành."
+        },
+        {
+          "title": "Hỗ trợ thẩm định và thi công",
+          "description": "Nhóm thiết kế giải trình hồ sơ, xử lý yêu cầu làm rõ, cập nhật thay đổi và hỗ trợ kỹ thuật trong quá trình thi công."
+        }
+      ]
+    },
+    {
+      "id": "so-sanh-moi-truong",
+      "type": "comparison-table",
+      "heading": "Công ty tư vấn thiết kế khác nhà thầu thi công như thế nào?",
+      "columns": [
+        "Công ty tư vấn thiết kế",
+        "Nhà thầu thi công"
+      ],
+      "rows": [
+        {
+          "label": "Trọng tâm công việc",
+          "values": [
+            "Nghiên cứu phương án, tính toán, phối hợp bộ môn và lập hồ sơ thiết kế",
+            "Tổ chức nhân lực, vật tư, thiết bị và biện pháp để xây dựng công trình"
+          ]
+        },
+        {
+          "label": "Đầu ra chính",
+          "values": [
+            "Bản vẽ, thuyết minh, mô hình, dự toán và tài liệu kỹ thuật",
+            "Khối lượng thi công hoàn thành, hồ sơ chất lượng và công trình bàn giao"
+          ]
+        },
+        {
+          "label": "Rủi ro nổi bật",
+          "values": [
+            "Thiếu đồng bộ, xung đột bộ môn, sai giải pháp hoặc hồ sơ khó triển khai",
+            "Chậm tiến độ, sai chất lượng, vượt chi phí, mất an toàn hoặc thiếu nguồn lực"
+          ]
+        },
+        {
+          "label": "Môi trường làm việc",
+          "values": [
+            "Chủ yếu tại văn phòng thiết kế, họp dự án và khảo sát hiện trường theo giai đoạn",
+            "Chủ yếu tại công trường, ban điều hành và khu vực tổ chức thi công"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Nếu quan tâm đến các nghề trong lĩnh vực thiết kế và xây dựng, hãy dùng [[tool:career-direction|Định hướng nghề nghiệp]] để khám phá nhóm nghề phù hợp hoặc [[tool:career-growth|Kế hoạch thăng tiến]] để xây dựng lộ trình phát triển từ chuyên viên đến quản lý dự án."
+    }
+  ],
+  "relatedCareers": [
+    "quy-hoach-do-thi",
+    "kien-truc-su",
+    "thiet-ke-ket-cau",
+    "ky-su-co-dien-cong-trinh",
+    "thiet-ke-noi-that",
+    "thiet-ke-canh-quan",
+    "qs-quan-ly-khoi-luong-chi-phi-xay-dung"
+  ],
+  "relatedFields": [
+    "xay-dung-kien-truc-noi-that"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [
+    "co-cau-to-chuc-cong-ty-xay-dung-dan-dung",
+    "cac-vi-tri-trong-cong-ty-xay-dung-ha-tang"
+  ],
+  "faq": [
+    {
+      "question": "Công ty tư vấn thiết kế xây dựng thường có những bộ phận nào?",
+      "answer": "Cơ cấu phổ biến gồm ban giám đốc, kinh doanh và quản lý khách hàng, quản lý dự án thiết kế, quy hoạch và kiến trúc, kỹ thuật công trình, kiểm soát hồ sơ và chi phí, cùng các bộ phận tài chính, nhân sự và công nghệ."
+    },
+    {
+      "question": "Quản lý thiết kế khác kiến trúc sư chủ trì như thế nào?",
+      "answer": "Quản lý thiết kế tập trung điều phối toàn bộ dự án, tiến độ, phạm vi, thay đổi và phối hợp giữa các bộ môn. Kiến trúc sư chủ trì tập trung sâu hơn vào chất lượng và quyết định chuyên môn của bộ môn kiến trúc."
+    },
+    {
+      "question": "BIM có phải là một phòng ban riêng không?",
+      "answer": "Không nhất thiết. Ở doanh nghiệp lớn, BIM có thể là nhóm hoặc trung tâm riêng. Ở doanh nghiệp nhỏ, nhiệm vụ BIM thường được giao cho điều phối viên hoặc nhân sự thuộc nhóm quản lý thiết kế và kỹ thuật."
+    },
+    {
+      "question": "Người mới ra trường có thể bắt đầu ở những vị trí nào?",
+      "answer": "Tùy chuyên ngành, người mới có thể bắt đầu ở kiến trúc, quy hoạch, kết cấu, MEP, nội thất, cảnh quan, QS, dựng mô hình BIM hoặc hỗ trợ quản lý dự án thiết kế."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

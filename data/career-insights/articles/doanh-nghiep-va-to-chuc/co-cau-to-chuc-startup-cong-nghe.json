@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "co-cau-to-chuc-startup-cong-nghe",
+  "category": "doanh-nghiep-va-to-chuc",
+  "title": "Cơ cấu tổ chức startup công nghệ",
+  "summary": "Tìm hiểu cách một startup công nghệ được tổ chức theo từng giai đoạn, chức năng của các nhóm cốt lõi, các vị trí việc làm phổ biến và cách phối hợp từ xây dựng MVP đến tăng trưởng.",
+  "seo": {
+    "title": "Cơ cấu tổ chức startup công nghệ",
+    "description": "Khám phá sơ đồ tổ chức, nhóm chức năng, vị trí việc làm và cách vận hành của một startup công nghệ điển hình."
+  },
+  "publishedAt": "2026-07-28",
+  "updatedAt": "2026-07-28",
+  "reviewedAt": "2026-07-28",
+  "keyFacts": [
+    {
+      "label": "Đặc điểm tổ chức",
+      "value": "Gọn, đa nhiệm, ít tầng quản lý và thay đổi nhanh theo giai đoạn"
+    },
+    {
+      "label": "Nhóm hoạt động cốt lõi",
+      "value": "Sản phẩm, công nghệ, tăng trưởng, vận hành, khách hàng và quản trị nguồn lực"
+    },
+    {
+      "label": "Mục tiêu ban đầu",
+      "value": "Kiểm chứng vấn đề, sản phẩm, mô hình kinh doanh và khả năng tăng trưởng"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Tốc độ học hỏi, ưu tiên nguồn lực, phối hợp chặt và khả năng thích nghi cao"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Startup công nghệ là doanh nghiệp đang tìm kiếm mô hình kinh doanh có khả năng tăng trưởng nhanh dựa trên sản phẩm, nền tảng hoặc năng lực công nghệ. Khác với doanh nghiệp trưởng thành, cơ cấu startup thường gọn, ít tầng quản lý và thay đổi nhanh theo giai đoạn phát triển."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở giai đoạn đầu, một người có thể đảm nhiệm nhiều vai trò. Khi sản phẩm và doanh thu tăng, doanh nghiệp mới tách rõ các khối sản phẩm, kỹ thuật, tăng trưởng, vận hành và quản trị."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:product-manager|Product Manager]], [[career:lap-trinh-phan-mem|Lập trình phần mềm]] và [[career:kinh-doanh-online|Kinh doanh online]] thường đóng vai trò quan trọng trong quá trình kiểm chứng sản phẩm và mở rộng thị trường."
+        }
+      ]
+    },
+    {
+      "id": "so-do-to-chuc",
+      "type": "organization-chart",
+      "heading": "Sơ đồ tổ chức điển hình",
+      "description": "Sơ đồ phản ánh startup đã có sản phẩm và bắt đầu mở rộng. Ở giai đoạn sớm hơn, nhiều chức năng có thể do nhóm sáng lập trực tiếp đảm nhiệm.",
+      "nodes": [
+        {
+          "id": "founders",
+          "title": "Nhóm sáng lập và CEO",
+          "icon": "building",
+          "description": "Định hình tầm nhìn, sản phẩm, vốn, đội ngũ và tốc độ tăng trưởng.",
+          "tone": "primary",
+          "badge": "Sáng lập",
+          "metrics": [
+            "Tầm nhìn và chiến lược",
+            "Gọi vốn và nhà đầu tư",
+            "Xây dựng đội ngũ"
+          ]
+        },
+        {
+          "id": "product-tech",
+          "title": "Khối sản phẩm và công nghệ",
+          "icon": "file-check",
+          "parent": "founders",
+          "description": "Xây dựng sản phẩm, nền tảng và năng lực kỹ thuật cốt lõi.",
+          "tone": "secondary",
+          "badge": "Sản phẩm cốt lõi",
+          "metrics": [
+            "Product",
+            "Engineering",
+            "Data và hạ tầng"
+          ]
+        },
+        {
+          "id": "growth",
+          "title": "Khối tăng trưởng",
+          "icon": "briefcase",
+          "parent": "founders",
+          "description": "Tìm kiếm người dùng, thúc đẩy chuyển đổi và mở rộng doanh thu.",
+          "tone": "secondary",
+          "badge": "Thị trường",
+          "metrics": [
+            "Growth Marketing",
+            "Sales",
+            "Partnerships"
+          ]
+        },
+        {
+          "id": "operations",
+          "title": "Khối vận hành và khách hàng",
+          "icon": "users",
+          "parent": "founders",
+          "description": "Chuẩn hóa quy trình, cung cấp dịch vụ và duy trì trải nghiệm khách hàng.",
+          "tone": "secondary",
+          "badge": "Vận hành",
+          "metrics": [
+            "Customer Success",
+            "Operations",
+            "Support"
+          ]
+        },
+        {
+          "id": "corporate",
+          "title": "Khối tài chính và con người",
+          "icon": "calculator",
+          "parent": "founders",
+          "description": "Quản lý dòng tiền, nhân sự, pháp lý và nền tảng quản trị.",
+          "tone": "secondary",
+          "badge": "Nền tảng",
+          "metrics": [
+            "Finance",
+            "People",
+            "Legal và Admin"
+          ]
+        },
+        {
+          "id": "pm",
+          "title": "Product Manager",
+          "icon": "briefcase",
+          "parent": "product-tech",
+          "metrics": [
+            "Khám phá vấn đề",
+            "Ưu tiên sản phẩm",
+            "Đo lường kết quả"
+          ]
+        },
+        {
+          "id": "engineer",
+          "title": "Kỹ sư phần mềm",
+          "icon": "briefcase",
+          "parent": "product-tech",
+          "metrics": [
+            "Phát triển MVP",
+            "Xây dựng nền tảng",
+            "Tối ưu hệ thống"
+          ]
+        },
+        {
+          "id": "growth-marketing",
+          "title": "Growth Marketing",
+          "icon": "briefcase",
+          "parent": "growth",
+          "metrics": [
+            "Thu hút người dùng",
+            "Thử nghiệm kênh",
+            "Tối ưu chuyển đổi"
+          ]
+        },
+        {
+          "id": "sales",
+          "title": "Kinh doanh và đối tác",
+          "icon": "briefcase",
+          "parent": "growth",
+          "metrics": [
+            "Phát triển khách hàng",
+            "Đàm phán",
+            "Mở rộng đối tác"
+          ]
+        },
+        {
+          "id": "customer-success",
+          "title": "Customer Success",
+          "icon": "briefcase",
+          "parent": "operations",
+          "metrics": [
+            "Onboarding",
+            "Giữ chân khách hàng",
+            "Phản hồi sản phẩm"
+          ]
+        },
+        {
+          "id": "ops",
+          "title": "Vận hành",
+          "icon": "briefcase",
+          "parent": "operations",
+          "metrics": [
+            "Chuẩn hóa quy trình",
+            "Kiểm soát dịch vụ",
+            "Tối ưu chi phí"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vai-tro-cac-bo-phan",
+      "type": "organization-map",
+      "heading": "Vai trò và chức năng của các bộ phận",
+      "groups": [
+        {
+          "name": "Nhóm sáng lập và CEO",
+          "description": "Chịu trách nhiệm về tầm nhìn, lựa chọn thị trường, mô hình kinh doanh, vốn và đội ngũ nòng cốt.",
+          "responsibilities": [
+            "Xác định vấn đề và thị trường mục tiêu.",
+            "Ra quyết định ưu tiên trong điều kiện nguồn lực hạn chế.",
+            "Gọi vốn và duy trì quan hệ nhà đầu tư.",
+            "Tuyển dụng lãnh đạo và xây dựng văn hóa."
+          ]
+        },
+        {
+          "name": "Khối sản phẩm và công nghệ",
+          "description": "Kiểm chứng nhu cầu, xây dựng sản phẩm và tạo lợi thế công nghệ có thể mở rộng.",
+          "responsibilities": [
+            "Nghiên cứu người dùng và xác định giả thuyết.",
+            "Phát triển MVP và các phiên bản sản phẩm.",
+            "Theo dõi dữ liệu sử dụng và cải tiến nhanh.",
+            "Quản lý kiến trúc, hạ tầng và nợ kỹ thuật."
+          ]
+        },
+        {
+          "name": "Khối tăng trưởng",
+          "description": "Tìm kiếm các kênh có khả năng tạo người dùng, khách hàng và doanh thu với chi phí hợp lý.",
+          "responsibilities": [
+            "Thử nghiệm kênh marketing và bán hàng.",
+            "Tối ưu chuyển đổi và chi phí thu hút.",
+            "Xây dựng quan hệ đối tác và kênh phân phối.",
+            "Phản hồi dữ liệu thị trường cho sản phẩm."
+          ]
+        },
+        {
+          "name": "Khối vận hành và khách hàng",
+          "description": "Chuyển lời hứa sản phẩm thành trải nghiệm thực tế, ổn định và có thể lặp lại.",
+          "responsibilities": [
+            "Onboarding và hỗ trợ khách hàng.",
+            "Theo dõi mức độ sử dụng, giữ chân và phản hồi.",
+            "Chuẩn hóa quy trình cung cấp dịch vụ.",
+            "Xử lý sự cố và điểm nghẽn vận hành."
+          ]
+        },
+        {
+          "name": "Khối tài chính và con người",
+          "description": "Bảo đảm startup duy trì dòng tiền, tuân thủ, tuyển đúng người và xây được hệ thống quản trị tối thiểu.",
+          "responsibilities": [
+            "Lập ngân sách và theo dõi runway.",
+            "Quản lý tuyển dụng, lương thưởng và hiệu suất.",
+            "Rà soát hợp đồng, pháp lý và quyền sở hữu trí tuệ.",
+            "Thiết lập chính sách và quy trình nội bộ."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cac-vi-tri-pho-bien",
+      "type": "career-list",
+      "heading": "Các vị trí việc làm phổ biến trong startup công nghệ",
+      "items": [
+        {
+          "title": "Founder hoặc Co-founder",
+          "note": "Xây dựng tầm nhìn, tìm kiếm mô hình kinh doanh, huy động nguồn lực và chịu trách nhiệm tổng thể."
+        },
+        {
+          "title": "Product Manager",
+          "note": "Khám phá vấn đề, ưu tiên sản phẩm và kết nối nhu cầu thị trường với năng lực phát triển.",
+          "careerSlug": "product-manager"
+        },
+        {
+          "title": "Kỹ sư phần mềm",
+          "note": "Xây dựng MVP, phát triển tính năng và duy trì nền tảng kỹ thuật.",
+          "careerSlug": "lap-trinh-phan-mem"
+        },
+        {
+          "title": "Kỹ sư kiểm thử phần mềm",
+          "note": "Thiết kế kiểm thử, phát hiện lỗi và hỗ trợ duy trì tốc độ phát hành an toàn.",
+          "careerSlug": "qaqc-phan-mem"
+        },
+        {
+          "title": "Growth Marketer",
+          "note": "Thử nghiệm kênh, tối ưu phễu và tìm động lực tăng trưởng có thể mở rộng."
+        },
+        {
+          "title": "Nhân viên kinh doanh công nghệ",
+          "note": "Tìm kiếm khách hàng, tư vấn giải pháp và phản hồi nhu cầu thị trường.",
+          "careerSlug": "kinh-doanh-online"
+        },
+        {
+          "title": "Customer Success",
+          "note": "Hướng dẫn sử dụng, thúc đẩy giá trị nhận được và giảm tỷ lệ rời bỏ."
+        },
+        {
+          "title": "Chuyên viên vận hành",
+          "note": "Chuẩn hóa quy trình, theo dõi chất lượng dịch vụ và xử lý điểm nghẽn."
+        },
+        {
+          "title": "Chuyên viên tài chính startup",
+          "note": "Theo dõi dòng tiền, runway, ngân sách và báo cáo cho lãnh đạo hoặc nhà đầu tư."
+        },
+        {
+          "title": "Talent Acquisition",
+          "note": "Tìm kiếm và tuyển dụng nhân sự phù hợp với tốc độ và văn hóa startup."
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-phoi-hop",
+      "type": "steps",
+      "heading": "Cách startup công nghệ phối hợp từ ý tưởng đến tăng trưởng",
+      "items": [
+        {
+          "title": "Xác định vấn đề",
+          "description": "Nhóm sáng lập làm rõ nhóm khách hàng, vấn đề và giả thuyết giá trị."
+        },
+        {
+          "title": "Xây dựng MVP",
+          "description": "Sản phẩm, thiết kế và kỹ thuật tạo phiên bản đủ nhỏ để kiểm chứng."
+        },
+        {
+          "title": "Thử nghiệm với người dùng",
+          "description": "Growth, sales và customer success thu hút người dùng, quan sát hành vi và thu thập phản hồi."
+        },
+        {
+          "title": "Đo lường và điều chỉnh",
+          "description": "Nhóm sản phẩm đánh giá dữ liệu, cập nhật ưu tiên và quyết định tiếp tục, thay đổi hoặc loại bỏ giả thuyết."
+        },
+        {
+          "title": "Chuẩn hóa mô hình",
+          "description": "Vận hành, tài chính và con người xây quy trình để chất lượng không suy giảm khi quy mô tăng."
+        },
+        {
+          "title": "Mở rộng tăng trưởng",
+          "description": "Doanh nghiệp tăng đầu tư vào sản phẩm, kênh bán, hạ tầng và đội ngũ khi mô hình đã có tín hiệu phù hợp."
+        }
+      ]
+    },
+    {
+      "id": "so-sanh-giai-doan",
+      "type": "comparison-table",
+      "heading": "Startup giai đoạn sớm khác startup đang mở rộng như thế nào?",
+      "columns": [
+        "Giai đoạn sớm",
+        "Giai đoạn mở rộng"
+      ],
+      "rows": [
+        {
+          "label": "Mục tiêu chính",
+          "values": [
+            "Tìm product-market fit và mô hình kinh doanh khả thi",
+            "Mở rộng doanh thu, thị trường và năng lực vận hành"
+          ]
+        },
+        {
+          "label": "Cơ cấu đội ngũ",
+          "values": [
+            "Nhỏ, đa nhiệm, ít tầng quản lý",
+            "Tách rõ chức năng, có quản lý trung gian và quy trình"
+          ]
+        },
+        {
+          "label": "Ra quyết định",
+          "values": [
+            "Nhanh, dựa nhiều vào thử nghiệm và người sáng lập",
+            "Dựa nhiều hơn vào dữ liệu, mục tiêu và cơ chế phối hợp"
+          ]
+        },
+        {
+          "label": "Rủi ro nổi bật",
+          "values": [
+            "Xây sai sản phẩm, hết vốn, không tìm được khách hàng",
+            "Tăng trưởng thiếu kiểm soát, chi phí cao và suy giảm chất lượng"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Làm việc tại startup thường yêu cầu mỗi người đảm nhận nhiều vai trò khác nhau. Hãy dùng [[tool:career-direction|Định hướng nghề nghiệp]] để tìm nhóm nghề phù hợp hoặc [[tool:ai-career|AI và nghề nghiệp]] để khám phá những kỹ năng công nghệ sẽ trở nên quan trọng trong tương lai."
+    }
+  ],
+  "relatedCareers": [
+    "product-manager",
+    "lap-trinh-phan-mem",
+    "qaqc-phan-mem",
+    "kinh-doanh-online"
+  ],
+  "relatedFields": [
+    "cong-nghe-thong-tin-du-lieu-ai"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [
+    "co-cau-to-chuc-cong-ty-phan-mem"
+  ],
+  "faq": [
+    {
+      "question": "Startup công nghệ có cần đầy đủ phòng ban ngay từ đầu không?",
+      "answer": "Không. Giai đoạn sớm thường chỉ cần nhóm sáng lập và một số năng lực cốt lõi. Các phòng ban được tách dần khi sản phẩm, doanh thu và quy mô nhân sự tăng."
+    },
+    {
+      "question": "Một người trong startup có thường làm nhiều vai trò không?",
+      "answer": "Có. Đa nhiệm phổ biến ở giai đoạn đầu, nhưng khi doanh nghiệp mở rộng cần làm rõ trách nhiệm để tránh quá tải và bỏ sót công việc."
+    },
+    {
+      "question": "Khi nào startup nên tuyển quản lý trung gian?",
+      "answer": "Khi số nhóm, nhân sự, dự án và mức độ phụ thuộc lẫn nhau tăng đến mức người sáng lập không thể trực tiếp điều phối hiệu quả mọi hoạt động."
+    },
+    {
+      "question": "Người mới ra trường có phù hợp với startup không?",
+      "answer": "Có thể phù hợp nếu người đó chủ động, học nhanh và chấp nhận phạm vi công việc thay đổi. Tuy nhiên, startup không phải lúc nào cũng có chương trình đào tạo và quy trình hỗ trợ đầy đủ."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

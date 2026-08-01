@@ -25,7 +25,7 @@
 
 .ci-brand-main{
   color:var(--ci-primary-dark);
-  font-size:20px;
+  font-size:21.6px;
   font-weight:900;
   line-height:1.2;
 }
@@ -114,11 +114,11 @@
 
 .ci-mega-menu a{
   display:block;
-  padding:11px 12px;
+  padding:6px 6px;
   border-radius:14px;
   color:#334155;
   font-size:14px;
-  font-weight:650;
+  font-weight:400;
   line-height:1.45;
 }
 

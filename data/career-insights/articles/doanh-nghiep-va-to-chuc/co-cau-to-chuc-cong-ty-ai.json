@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "co-cau-to-chuc-cong-ty-ai",
+  "category": "doanh-nghiep-va-to-chuc",
+  "title": "Cơ cấu tổ chức công ty AI",
+  "summary": "Tìm hiểu cách một công ty AI được tổ chức, chức năng của các khối nghiên cứu, dữ liệu, sản phẩm, kỹ thuật, đánh giá và kinh doanh, cùng những vị trí việc làm phổ biến.",
+  "seo": {
+    "title": "Cơ cấu tổ chức công ty AI",
+    "description": "Khám phá sơ đồ tổ chức, phòng ban, vị trí việc làm và quy trình phối hợp trong một công ty AI điển hình."
+  },
+  "publishedAt": "2026-07-28",
+  "updatedAt": "2026-07-28",
+  "reviewedAt": "2026-07-28",
+  "keyFacts": [
+    {
+      "label": "Nhóm hoạt động cốt lõi",
+      "value": "Nghiên cứu mô hình, dữ liệu, sản phẩm, kỹ thuật, đánh giá, MLOps và triển khai giải pháp"
+    },
+    {
+      "label": "Mô hình kinh doanh",
+      "value": "Sản phẩm AI, nền tảng, API, tư vấn triển khai hoặc giải pháp theo ngành"
+    },
+    {
+      "label": "Đầu ra chính",
+      "value": "Mô hình, dịch vụ AI, ứng dụng, API, bộ đánh giá và hệ thống giám sát"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Chất lượng dữ liệu, độ tin cậy, quản trị rủi ro, chi phí tính toán và khả năng vận hành"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Công ty AI phát triển sản phẩm, nền tảng hoặc dịch vụ dựa trên dữ liệu, mô hình học máy và hệ thống tự động hóa thông minh. Một số doanh nghiệp xây mô hình nền tảng; số khác tập trung vào ứng dụng AI cho từng ngành hoặc triển khai giải pháp cho khách hàng."
+        },
+        {
+          "type": "paragraph",
+          "text": "So với công ty phần mềm thông thường, doanh nghiệp AI cần phối hợp sâu hơn giữa sản phẩm, dữ liệu, nghiên cứu mô hình, kỹ thuật phần mềm, hạ tầng, đánh giá chất lượng và quản trị rủi ro."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:ky-su-ai-automation|Kỹ sư AI và Automation]], [[career:product-manager|Product Manager]], [[career:lap-trinh-phan-mem|Lập trình phần mềm]] và [[career:qaqc-phan-mem|QA/QC phần mềm]] thường cùng tham gia từ thử nghiệm mô hình đến đưa giải pháp vào vận hành."
+        }
+      ]
+    },
+    {
+      "id": "so-do-to-chuc",
+      "type": "organization-chart",
+      "heading": "Sơ đồ tổ chức điển hình",
+      "description": "Sơ đồ phù hợp với công ty AI đã có sản phẩm hoặc dịch vụ thương mại. Doanh nghiệp nghiên cứu thuần túy hoặc startup rất sớm có thể có cơ cấu gọn hơn.",
+      "nodes": [
+        {
+          "id": "ceo",
+          "title": "Ban tổng giám đốc",
+          "icon": "building",
+          "description": "Điều hành chiến lược AI, sản phẩm, thị trường, vốn và quản trị rủi ro.",
+          "tone": "primary",
+          "badge": "Điều hành",
+          "metrics": [
+            "Chiến lược AI",
+            "Danh mục sản phẩm",
+            "Quản trị rủi ro"
+          ]
+        },
+        {
+          "id": "research",
+          "title": "Khối nghiên cứu và mô hình",
+          "icon": "file-check",
+          "parent": "ceo",
+          "description": "Nghiên cứu thuật toán, huấn luyện, đánh giá và cải tiến mô hình.",
+          "tone": "secondary",
+          "badge": "Nghiên cứu",
+          "metrics": [
+            "Machine Learning",
+            "Model Evaluation",
+            "Applied Research"
+          ]
+        },
+        {
+          "id": "data",
+          "title": "Khối dữ liệu",
+          "icon": "calculator",
+          "parent": "ceo",
+          "description": "Thu thập, quản trị, xử lý và cung cấp dữ liệu cho sản phẩm AI.",
+          "tone": "secondary",
+          "badge": "Dữ liệu",
+          "metrics": [
+            "Data Platform",
+            "Data Quality",
+            "Data Governance"
+          ]
+        },
+        {
+          "id": "product-engineering",
+          "title": "Khối sản phẩm và kỹ thuật",
+          "icon": "briefcase",
+          "parent": "ceo",
+          "description": "Chuyển năng lực AI thành sản phẩm, API và quy trình sử dụng thực tế.",
+          "tone": "secondary",
+          "badge": "Sản phẩm",
+          "metrics": [
+            "Product",
+            "Software Engineering",
+            "MLOps"
+          ]
+        },
+        {
+          "id": "trust",
+          "title": "Khối chất lượng, an toàn và quản trị AI",
+          "icon": "scale",
+          "parent": "ceo",
+          "description": "Đánh giá hiệu năng, rủi ro, bảo mật và mức độ phù hợp của hệ thống AI.",
+          "tone": "secondary",
+          "badge": "Kiểm soát",
+          "metrics": [
+            "AI Evaluation",
+            "Security",
+            "Responsible AI"
+          ]
+        },
+        {
+          "id": "commercial",
+          "title": "Khối kinh doanh và giải pháp",
+          "icon": "users",
+          "parent": "ceo",
+          "description": "Phát triển thị trường, tư vấn giải pháp và triển khai cho khách hàng.",
+          "tone": "secondary",
+          "badge": "Thị trường",
+          "metrics": [
+            "Solution Consulting",
+            "Sales",
+            "Customer Success"
+          ]
+        },
+        {
+          "id": "corporate",
+          "title": "Khối quản trị doanh nghiệp",
+          "icon": "calculator",
+          "parent": "ceo",
+          "description": "Quản lý tài chính, nhân sự, pháp lý, sở hữu trí tuệ và hành chính.",
+          "tone": "secondary",
+          "badge": "Hỗ trợ",
+          "metrics": [
+            "Finance",
+            "People",
+            "Legal và IP"
+          ]
+        },
+        {
+          "id": "ml-engineer",
+          "title": "Kỹ sư AI/ML",
+          "icon": "briefcase",
+          "parent": "research",
+          "metrics": [
+            "Huấn luyện mô hình",
+            "Tối ưu thuật toán",
+            "Đánh giá hiệu năng"
+          ]
+        },
+        {
+          "id": "data-platform",
+          "title": "Kỹ sư nền tảng dữ liệu",
+          "icon": "briefcase",
+          "parent": "data",
+          "metrics": [
+            "Pipeline dữ liệu",
+            "Kho dữ liệu",
+            "Chất lượng dữ liệu"
+          ]
+        },
+        {
+          "id": "ai-product",
+          "title": "Product Manager AI",
+          "icon": "briefcase",
+          "parent": "product-engineering",
+          "metrics": [
+            "Bài toán người dùng",
+            "Định nghĩa chỉ số",
+            "Roadmap sản phẩm"
+          ]
+        },
+        {
+          "id": "mlops",
+          "title": "MLOps Engineer",
+          "icon": "briefcase",
+          "parent": "product-engineering",
+          "metrics": [
+            "Triển khai mô hình",
+            "Giám sát drift",
+            "Quản lý phiên bản"
+          ]
+        },
+        {
+          "id": "evaluation",
+          "title": "Chuyên viên đánh giá AI",
+          "icon": "briefcase",
+          "parent": "trust",
+          "metrics": [
+            "Thiết kế bộ đánh giá",
+            "Kiểm tra độ tin cậy",
+            "Theo dõi rủi ro"
+          ]
+        },
+        {
+          "id": "solution",
+          "title": "Kỹ sư giải pháp AI",
+          "icon": "briefcase",
+          "parent": "commercial",
+          "metrics": [
+            "Phân tích bài toán",
+            "Thiết kế giải pháp",
+            "Hỗ trợ triển khai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vai-tro-cac-bo-phan",
+      "type": "organization-map",
+      "heading": "Vai trò và chức năng của các bộ phận",
+      "groups": [
+        {
+          "name": "Ban tổng giám đốc",
+          "description": "Xác định lĩnh vực AI ưu tiên, mô hình kinh doanh, mức đầu tư và nguyên tắc quản trị rủi ro.",
+          "responsibilities": [
+            "Phê duyệt chiến lược sản phẩm, dữ liệu và công nghệ.",
+            "Quyết định đầu tư hạ tầng, nghiên cứu và đội ngũ.",
+            "Theo dõi doanh thu, chi phí tính toán, chất lượng và rủi ro.",
+            "Thiết lập trách nhiệm về an toàn, pháp lý và đạo đức AI."
+          ]
+        },
+        {
+          "name": "Khối nghiên cứu và mô hình",
+          "description": "Phát triển năng lực mô hình và biến các tiến bộ kỹ thuật thành giải pháp có thể ứng dụng.",
+          "responsibilities": [
+            "Lựa chọn phương pháp, kiến trúc và dữ liệu huấn luyện.",
+            "Huấn luyện, tinh chỉnh và tối ưu mô hình.",
+            "Thiết kế thí nghiệm và đánh giá hiệu năng.",
+            "Tài liệu hóa giới hạn và điều kiện sử dụng."
+          ]
+        },
+        {
+          "name": "Khối dữ liệu",
+          "description": "Bảo đảm dữ liệu đủ chất lượng, có nguồn gốc rõ ràng và sẵn sàng cho huấn luyện, đánh giá, vận hành.",
+          "responsibilities": [
+            "Xây dựng pipeline và nền tảng dữ liệu.",
+            "Làm sạch, gắn nhãn và kiểm soát chất lượng.",
+            "Quản lý quyền truy cập, bảo mật và vòng đời dữ liệu.",
+            "Theo dõi lineage, phiên bản và tuân thủ."
+          ]
+        },
+        {
+          "name": "Khối sản phẩm và kỹ thuật",
+          "description": "Đưa mô hình vào sản phẩm thực tế, kết nối với hệ thống và tạo trải nghiệm ổn định cho người dùng.",
+          "responsibilities": [
+            "Xác định bài toán, chỉ số sản phẩm và tiêu chí thành công.",
+            "Phát triển ứng dụng, API và tích hợp hệ thống.",
+            "Xây dựng MLOps, triển khai và giám sát mô hình.",
+            "Quản lý hiệu năng, độ trễ, chi phí và khả năng mở rộng."
+          ]
+        },
+        {
+          "name": "Khối chất lượng, an toàn và quản trị AI",
+          "description": "Kiểm soát độ tin cậy, hành vi không mong muốn và rủi ro trong toàn vòng đời AI.",
+          "responsibilities": [
+            "Thiết kế bộ đánh giá kỹ thuật và nghiệp vụ.",
+            "Kiểm tra bảo mật, riêng tư và khả năng lạm dụng.",
+            "Theo dõi drift, sai lệch và sự cố sau triển khai.",
+            "Xây dựng quy trình phê duyệt và xử lý rủi ro."
+          ]
+        },
+        {
+          "name": "Khối kinh doanh và giải pháp",
+          "description": "Chuyển năng lực AI thành giá trị cụ thể cho từng khách hàng và ngành.",
+          "responsibilities": [
+            "Khám phá bài toán và mức độ sẵn sàng dữ liệu.",
+            "Thiết kế phương án thử nghiệm và triển khai.",
+            "Tư vấn giá trị, chi phí và giới hạn giải pháp.",
+            "Theo dõi mức độ sử dụng, kết quả và cơ hội mở rộng."
+          ]
+        },
+        {
+          "name": "Khối quản trị doanh nghiệp",
+          "description": "Bảo đảm nguồn lực tài chính, nhân sự, pháp lý và sở hữu trí tuệ cho hoạt động AI.",
+          "responsibilities": [
+            "Lập ngân sách nghiên cứu, hạ tầng và vận hành.",
+            "Tuyển dụng, phát triển và giữ chân nhân tài kỹ thuật.",
+            "Quản lý hợp đồng, dữ liệu, IP và tuân thủ.",
+            "Hỗ trợ quản trị nội bộ và quan hệ nhà đầu tư."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cac-vi-tri-pho-bien",
+      "type": "career-list",
+      "heading": "Các vị trí việc làm phổ biến trong công ty AI",
+      "items": [
+        {
+          "title": "Giám đốc AI",
+          "note": "Định hướng chiến lược nghiên cứu, sản phẩm, dữ liệu và năng lực AI của doanh nghiệp."
+        },
+        {
+          "title": "Product Manager AI",
+          "note": "Xác định bài toán, chỉ số thành công, roadmap và cách tích hợp AI vào trải nghiệm người dùng.",
+          "careerSlug": "product-manager"
+        },
+        {
+          "title": "Kỹ sư AI/ML",
+          "note": "Phát triển, huấn luyện, tinh chỉnh và tối ưu mô hình cho bài toán cụ thể.",
+          "careerSlug": "ky-su-ai-automation"
+        },
+        {
+          "title": "Kỹ sư phần mềm AI",
+          "note": "Xây dựng ứng dụng, dịch vụ và API để đưa mô hình vào sản phẩm thực tế.",
+          "careerSlug": "lap-trinh-phan-mem"
+        },
+        {
+          "title": "Kỹ sư MLOps",
+          "note": "Triển khai, quản lý phiên bản, giám sát và tối ưu vòng đời mô hình."
+        },
+        {
+          "title": "Kỹ sư dữ liệu",
+          "note": "Xây dựng pipeline, nền tảng và quy trình xử lý dữ liệu cho huấn luyện và vận hành."
+        },
+        {
+          "title": "Chuyên viên đánh giá AI",
+          "note": "Thiết kế bộ kiểm thử, đánh giá độ tin cậy, theo dõi sai lệch và hành vi không mong muốn."
+        },
+        {
+          "title": "Kỹ sư kiểm thử phần mềm AI",
+          "note": "Kiểm thử ứng dụng, tích hợp, dữ liệu đầu vào và các tình huống lỗi của hệ thống.",
+          "careerSlug": "qaqc-phan-mem"
+        },
+        {
+          "title": "Kỹ sư giải pháp AI",
+          "note": "Phân tích bài toán khách hàng, thiết kế kiến trúc và hỗ trợ triển khai giải pháp."
+        },
+        {
+          "title": "Chuyên viên quản trị dữ liệu",
+          "note": "Quản lý chất lượng, quyền truy cập, lineage và yêu cầu tuân thủ dữ liệu."
+        },
+        {
+          "title": "Chuyên viên an toàn và quản trị AI",
+          "note": "Xây dựng quy trình kiểm soát rủi ro, đánh giá tác động và theo dõi sự cố."
+        },
+        {
+          "title": "Customer Success AI",
+          "note": "Hỗ trợ khách hàng áp dụng giải pháp, đo lường kết quả và mở rộng phạm vi sử dụng."
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-phoi-hop",
+      "type": "steps",
+      "heading": "Cách các bộ phận phối hợp để đưa một giải pháp AI vào vận hành",
+      "items": [
+        {
+          "title": "Xác định bài toán",
+          "description": "Sản phẩm, kinh doanh và chuyên gia nghiệp vụ làm rõ mục tiêu, dữ liệu và chỉ số thành công."
+        },
+        {
+          "title": "Chuẩn bị dữ liệu",
+          "description": "Nhóm dữ liệu thu thập, làm sạch, gắn nhãn và thiết lập quyền sử dụng phù hợp."
+        },
+        {
+          "title": "Thử nghiệm mô hình",
+          "description": "Nhóm nghiên cứu và AI xây baseline, huấn luyện và đánh giá nhiều phương án."
+        },
+        {
+          "title": "Tích hợp sản phẩm",
+          "description": "Kỹ thuật phần mềm và MLOps đưa mô hình vào ứng dụng, API và quy trình vận hành."
+        },
+        {
+          "title": "Đánh giá an toàn và chất lượng",
+          "description": "Nhóm đánh giá kiểm tra độ tin cậy, bảo mật, sai lệch và các tình huống rủi ro."
+        },
+        {
+          "title": "Triển khai có kiểm soát",
+          "description": "Giải pháp được phát hành theo phạm vi phù hợp, có giám sát, fallback và cơ chế xử lý sự cố."
+        },
+        {
+          "title": "Theo dõi và cải tiến",
+          "description": "Dữ liệu sử dụng, phản hồi và drift được theo dõi để cập nhật mô hình và sản phẩm."
+        }
+      ]
+    },
+    {
+      "id": "so-sanh-mo-hinh",
+      "type": "comparison-table",
+      "heading": "Công ty AI khác công ty phần mềm thông thường như thế nào?",
+      "columns": [
+        "Công ty AI",
+        "Công ty phần mềm thông thường"
+      ],
+      "rows": [
+        {
+          "label": "Năng lực cốt lõi",
+          "values": [
+            "Dữ liệu, mô hình, đánh giá, MLOps và quản trị rủi ro AI",
+            "Sản phẩm, kiến trúc phần mềm, phát triển, kiểm thử và vận hành"
+          ]
+        },
+        {
+          "label": "Tính xác định của đầu ra",
+          "values": [
+            "Có thể mang tính xác suất và thay đổi theo dữ liệu hoặc ngữ cảnh",
+            "Thường tuân theo logic chức năng được xác định rõ hơn"
+          ]
+        },
+        {
+          "label": "Kiểm soát chất lượng",
+          "values": [
+            "Cần đánh giá mô hình, dữ liệu, drift, sai lệch và hành vi ngoài dự kiến",
+            "Tập trung vào chức năng, hiệu năng, bảo mật và tính ổn định"
+          ]
+        },
+        {
+          "label": "Chi phí vận hành",
+          "values": [
+            "Có thể phụ thuộc lớn vào tính toán, dữ liệu và tần suất suy luận",
+            "Thường phụ thuộc hạ tầng ứng dụng, lưu lượng và quy mô hệ thống"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Muốn biết AI đang tạo ra những vị trí việc làm mới và yêu cầu năng lực ra sao? Hãy dùng [[tool:ai-career|AI và nghề nghiệp]] để khám phá tác động của AI hoặc [[tool:career-direction|Định hướng nghề nghiệp]] để tìm nhóm nghề phù hợp."
+    }
+  ],
+  "relatedCareers": [
+    "ky-su-ai-automation",
+    "product-manager",
+    "lap-trinh-phan-mem",
+    "qaqc-phan-mem"
+  ],
+  "relatedFields": [
+    "cong-nghe-thong-tin-du-lieu-ai"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [
+    "co-cau-to-chuc-cong-ty-phan-mem",
+    "co-cau-to-chuc-startup-cong-nghe"
+  ],
+  "faq": [
+    {
+      "question": "Công ty AI có khác công ty phần mềm không?",
+      "answer": "Có. Công ty AI vẫn cần năng lực phần mềm nhưng phải bổ sung dữ liệu, huấn luyện mô hình, đánh giá, MLOps và quản trị các rủi ro đặc thù của hệ thống AI."
+    },
+    {
+      "question": "Data Scientist và kỹ sư AI có phải là một vị trí không?",
+      "answer": "Không hoàn toàn. Data Scientist thường tập trung phân tích và mô hình hóa dữ liệu; kỹ sư AI thường tập trung xây dựng, tối ưu, tích hợp và đưa mô hình vào môi trường vận hành."
+    },
+    {
+      "question": "Tại sao công ty AI cần bộ phận đánh giá riêng?",
+      "answer": "Vì chất lượng AI không chỉ là phần mềm chạy đúng mà còn liên quan đến độ chính xác, ổn định, sai lệch, bảo mật, khả năng lạm dụng và hành vi trong nhiều ngữ cảnh."
+    },
+    {
+      "question": "Người mới ra trường có thể bắt đầu ở vị trí nào?",
+      "answer": "Tùy nền tảng, người mới có thể bắt đầu ở kỹ sư AI/ML, kỹ sư dữ liệu, kỹ sư phần mềm, kiểm thử, gắn nhãn và kiểm soát dữ liệu, hoặc hỗ trợ triển khai giải pháp AI."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

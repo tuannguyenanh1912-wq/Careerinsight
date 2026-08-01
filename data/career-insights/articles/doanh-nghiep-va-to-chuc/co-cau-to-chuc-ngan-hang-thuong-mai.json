@@ -1,0 +1,475 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "co-cau-to-chuc-ngan-hang-thuong-mai",
+  "category": "doanh-nghiep-va-to-chuc",
+  "title": "Cơ cấu tổ chức ngân hàng thương mại",
+  "summary": "Tìm hiểu cách một ngân hàng thương mại được tổ chức, chức năng của các khối kinh doanh, tín dụng, vận hành, quản trị rủi ro và những vị trí việc làm phổ biến.",
+  "seo": {
+    "title": "Cơ cấu tổ chức ngân hàng thương mại",
+    "description": "Khám phá sơ đồ tổ chức, phòng ban, vị trí việc làm và cách phối hợp trong một ngân hàng thương mại điển hình."
+  },
+  "publishedAt": "2026-07-28",
+  "updatedAt": "2026-07-28",
+  "reviewedAt": "2026-07-28",
+  "keyFacts": [
+    {
+      "label": "Hoạt động cốt lõi",
+      "value": "Huy động vốn, cấp tín dụng, thanh toán, dịch vụ tài chính và quản lý rủi ro"
+    },
+    {
+      "label": "Mô hình tổ chức",
+      "value": "Hội sở điều hành kết hợp mạng lưới chi nhánh, phòng giao dịch và kênh số"
+    },
+    {
+      "label": "Nhóm khách hàng",
+      "value": "Cá nhân, hộ kinh doanh, doanh nghiệp và tổ chức"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Tuân thủ chặt chẽ, kiểm soát rủi ro, bảo mật dữ liệu và chất lượng dịch vụ"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Ngân hàng thương mại cung cấp dịch vụ tiền gửi, tín dụng, thanh toán, ngoại hối, ngân hàng số và nhiều giải pháp tài chính cho cá nhân cùng doanh nghiệp."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cơ cấu ngân hàng cần duy trì sự phân tách giữa đơn vị kinh doanh, thẩm định, vận hành, quản trị rủi ro, tuân thủ và kiểm toán nội bộ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:ngan-hang-thuong-mai|Ngân hàng thương mại]], [[career:compliance-kiem-soat-tuan-thu|Compliance – Kiểm soát tuân thủ]], [[career:phan-tich-tai-chinh|Phân tích tài chính]] và [[career:kiem-toan|Kiểm toán]] thường phối hợp trong hoạt động ngân hàng."
+        }
+      ]
+    },
+    {
+      "id": "so-do-to-chuc",
+      "type": "organization-chart",
+      "heading": "Sơ đồ tổ chức điển hình",
+      "description": "Sơ đồ mang tính minh họa. Tên khối và mức độ phân tách có thể khác nhau tùy quy mô và chiến lược của từng ngân hàng.",
+      "nodes": [
+        {
+          "id": "board",
+          "title": "Hội đồng quản trị và Ban điều hành",
+          "description": "Định hướng chiến lược, vốn, tăng trưởng và quản trị rủi ro.",
+          "tone": "primary",
+          "badge": "Điều hành",
+          "icon": "building",
+          "metrics": [
+            "Chiến lược và vốn",
+            "Quản trị rủi ro",
+            "Hiệu quả kinh doanh"
+          ]
+        },
+        {
+          "id": "retail",
+          "title": "Khối ngân hàng bán lẻ",
+          "parent": "board",
+          "description": "Phát triển sản phẩm cho khách hàng cá nhân.",
+          "tone": "secondary",
+          "badge": "Kinh doanh",
+          "icon": "users",
+          "metrics": [
+            "Tiền gửi",
+            "Cho vay cá nhân",
+            "Thẻ và ngân hàng số"
+          ]
+        },
+        {
+          "id": "corporate",
+          "title": "Khối khách hàng doanh nghiệp",
+          "parent": "board",
+          "description": "Cung cấp tín dụng và giải pháp tài chính cho doanh nghiệp.",
+          "tone": "secondary",
+          "badge": "Kinh doanh",
+          "icon": "briefcase",
+          "metrics": [
+            "Tín dụng doanh nghiệp",
+            "Quản lý quan hệ",
+            "Tài trợ thương mại"
+          ]
+        },
+        {
+          "id": "credit",
+          "title": "Khối tín dụng và thẩm định",
+          "parent": "board",
+          "description": "Đánh giá hồ sơ và điều kiện cấp tín dụng.",
+          "tone": "secondary",
+          "badge": "Thẩm định",
+          "icon": "file-check",
+          "metrics": [
+            "Phân tích tín dụng",
+            "Phê duyệt",
+            "Tài sản bảo đảm"
+          ]
+        },
+        {
+          "id": "risk",
+          "title": "Khối quản trị rủi ro và tuân thủ",
+          "parent": "board",
+          "description": "Thiết lập giới hạn và kiểm soát tuân thủ.",
+          "tone": "secondary",
+          "badge": "Kiểm soát",
+          "icon": "scale",
+          "metrics": [
+            "Rủi ro tín dụng",
+            "Rủi ro vận hành",
+            "Compliance"
+          ]
+        },
+        {
+          "id": "operations",
+          "title": "Khối vận hành và công nghệ",
+          "parent": "board",
+          "description": "Xử lý giao dịch, thanh toán và nền tảng công nghệ.",
+          "tone": "secondary",
+          "badge": "Vận hành",
+          "icon": "calculator",
+          "metrics": [
+            "Thanh toán",
+            "Back office",
+            "Công nghệ ngân hàng"
+          ]
+        },
+        {
+          "id": "finance",
+          "title": "Khối tài chính và nguồn vốn",
+          "parent": "board",
+          "description": "Quản lý vốn, thanh khoản và ngân sách.",
+          "tone": "secondary",
+          "badge": "Tài chính",
+          "icon": "calculator",
+          "metrics": [
+            "Treasury",
+            "ALM",
+            "Kế toán và kế hoạch"
+          ]
+        },
+        {
+          "id": "audit",
+          "title": "Kiểm toán nội bộ",
+          "parent": "board",
+          "description": "Đánh giá độc lập hệ thống kiểm soát.",
+          "tone": "secondary",
+          "badge": "Đảm bảo",
+          "icon": "file-check",
+          "metrics": [
+            "Kiểm toán hoạt động",
+            "Kiểm toán công nghệ",
+            "Theo dõi khắc phục"
+          ]
+        },
+        {
+          "id": "rm-retail",
+          "title": "Chuyên viên quan hệ khách hàng cá nhân",
+          "parent": "retail",
+          "icon": "users",
+          "metrics": [
+            "Tư vấn sản phẩm",
+            "Phát triển khách hàng",
+            "Theo dõi hồ sơ"
+          ]
+        },
+        {
+          "id": "rm-corporate",
+          "title": "Chuyên viên quan hệ khách hàng doanh nghiệp",
+          "parent": "corporate",
+          "icon": "briefcase",
+          "metrics": [
+            "Phân tích nhu cầu",
+            "Đề xuất tín dụng",
+            "Quản lý quan hệ"
+          ]
+        },
+        {
+          "id": "credit-analyst",
+          "title": "Chuyên viên phân tích tín dụng",
+          "parent": "credit",
+          "icon": "file-check",
+          "metrics": [
+            "Phân tích tài chính",
+            "Đánh giá dòng tiền",
+            "Đề xuất hạn mức"
+          ]
+        },
+        {
+          "id": "compliance",
+          "title": "Chuyên viên tuân thủ",
+          "parent": "risk",
+          "icon": "scale",
+          "metrics": [
+            "Cập nhật quy định",
+            "Giám sát tuân thủ",
+            "Tư vấn kiểm soát"
+          ]
+        },
+        {
+          "id": "operations-officer",
+          "title": "Chuyên viên vận hành ngân hàng",
+          "parent": "operations",
+          "icon": "calculator",
+          "metrics": [
+            "Xử lý giao dịch",
+            "Đối soát",
+            "Kiểm soát chứng từ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vai-tro-cac-bo-phan",
+      "type": "organization-map",
+      "heading": "Vai trò và chức năng của các bộ phận",
+      "groups": [
+        {
+          "name": "Hội đồng quản trị và Ban điều hành",
+          "description": "Quyết định chiến lược, khẩu vị rủi ro, kế hoạch vốn và mục tiêu kinh doanh.",
+          "responsibilities": [
+            "Phê duyệt chiến lược và ngân sách.",
+            "Thiết lập mô hình quản trị và phân quyền.",
+            "Theo dõi vốn, thanh khoản, lợi nhuận và rủi ro.",
+            "Bảo đảm cơ chế kiểm soát độc lập."
+          ]
+        },
+        {
+          "name": "Khối kinh doanh",
+          "description": "Phát triển khách hàng, sản phẩm và doanh thu ở phân khúc cá nhân, doanh nghiệp.",
+          "responsibilities": [
+            "Tư vấn sản phẩm và giải pháp tài chính.",
+            "Thu thập thông tin khách hàng.",
+            "Phối hợp chuẩn bị hồ sơ tín dụng.",
+            "Theo dõi doanh số và chất lượng danh mục."
+          ]
+        },
+        {
+          "name": "Khối tín dụng và thẩm định",
+          "description": "Đánh giá khả năng trả nợ và điều kiện cấp tín dụng.",
+          "responsibilities": [
+            "Phân tích tài chính và dòng tiền.",
+            "Đánh giá phương án kinh doanh.",
+            "Đề xuất hạn mức và điều kiện.",
+            "Theo dõi chất lượng tín dụng."
+          ]
+        },
+        {
+          "name": "Khối quản trị rủi ro và tuân thủ",
+          "description": "Nhận diện, đo lường và giám sát các rủi ro trọng yếu.",
+          "responsibilities": [
+            "Thiết lập chính sách và giới hạn.",
+            "Giám sát tuân thủ.",
+            "Đánh giá sản phẩm và quy trình mới.",
+            "Theo dõi sự cố và khắc phục."
+          ]
+        },
+        {
+          "name": "Khối vận hành và công nghệ",
+          "description": "Bảo đảm giao dịch được xử lý chính xác, an toàn và liên tục.",
+          "responsibilities": [
+            "Xử lý thanh toán và đối soát.",
+            "Quản lý hệ thống ngân hàng.",
+            "Kiểm soát quyền truy cập.",
+            "Duy trì chất lượng dịch vụ."
+          ]
+        },
+        {
+          "name": "Khối tài chính và nguồn vốn",
+          "description": "Quản lý vốn, thanh khoản, ngân sách và hiệu quả tài chính.",
+          "responsibilities": [
+            "Lập kế hoạch tài chính.",
+            "Quản lý thanh khoản và nguồn vốn.",
+            "Thực hiện kế toán và báo cáo.",
+            "Đánh giá hiệu quả sản phẩm."
+          ]
+        },
+        {
+          "name": "Kiểm toán nội bộ",
+          "description": "Cung cấp đánh giá độc lập về quản trị, rủi ro và kiểm soát.",
+          "responsibilities": [
+            "Lập kế hoạch kiểm toán theo rủi ro.",
+            "Kiểm tra hoạt động và công nghệ.",
+            "Báo cáo phát hiện.",
+            "Theo dõi khắc phục."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cac-vi-tri-pho-bien",
+      "type": "career-list",
+      "heading": "Các vị trí việc làm phổ biến trong ngân hàng thương mại",
+      "items": [
+        {
+          "title": "Giao dịch viên ngân hàng",
+          "note": "Thực hiện giao dịch tại quầy và kiểm tra chứng từ.",
+          "careerSlug": "ngan-hang-thuong-mai"
+        },
+        {
+          "title": "Chuyên viên quan hệ khách hàng cá nhân",
+          "note": "Tư vấn tiền gửi, tín dụng và thẻ.",
+          "careerSlug": "ngan-hang-thuong-mai"
+        },
+        {
+          "title": "Chuyên viên quan hệ khách hàng doanh nghiệp",
+          "note": "Cung cấp giải pháp tài chính cho doanh nghiệp.",
+          "careerSlug": "ngan-hang-thuong-mai"
+        },
+        {
+          "title": "Chuyên viên phân tích tín dụng",
+          "note": "Phân tích tài chính, dòng tiền và khả năng trả nợ.",
+          "careerSlug": "phan-tich-tai-chinh"
+        },
+        {
+          "title": "Chuyên viên quản trị rủi ro",
+          "note": "Theo dõi danh mục và giới hạn rủi ro."
+        },
+        {
+          "title": "Chuyên viên tuân thủ",
+          "note": "Cập nhật quy định và kiểm soát tuân thủ.",
+          "careerSlug": "compliance-kiem-soat-tuan-thu"
+        },
+        {
+          "title": "Chuyên viên vận hành ngân hàng",
+          "note": "Xử lý giao dịch và đối soát."
+        },
+        {
+          "title": "Chuyên viên nguồn vốn",
+          "note": "Quản lý thanh khoản và chi phí vốn."
+        },
+        {
+          "title": "Chuyên viên tài chính ngân hàng",
+          "note": "Lập kế hoạch và phân tích hiệu quả.",
+          "careerSlug": "tai-chinh-doanh-nghiep"
+        },
+        {
+          "title": "Kiểm toán viên nội bộ",
+          "note": "Đánh giá quy trình và kiểm soát.",
+          "careerSlug": "kiem-toan"
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-phoi-hop",
+      "type": "steps",
+      "heading": "Cách các bộ phận phối hợp khi cấp một khoản tín dụng",
+      "items": [
+        {
+          "title": "Tiếp nhận nhu cầu",
+          "description": "Đơn vị kinh doanh thu thập thông tin khách hàng."
+        },
+        {
+          "title": "Phân tích hồ sơ",
+          "description": "Quan hệ khách hàng và tín dụng phân tích tài chính và dòng tiền."
+        },
+        {
+          "title": "Thẩm định và phê duyệt",
+          "description": "Bộ phận độc lập đánh giá rủi ro và điều kiện."
+        },
+        {
+          "title": "Hoàn thiện điều kiện",
+          "description": "Pháp lý, vận hành và kinh doanh hoàn thiện hợp đồng."
+        },
+        {
+          "title": "Giải ngân",
+          "description": "Vận hành kiểm tra điều kiện và thực hiện giao dịch."
+        },
+        {
+          "title": "Giám sát sau cấp tín dụng",
+          "description": "Các bên theo dõi sử dụng vốn và khả năng trả nợ."
+        }
+      ]
+    },
+    {
+      "id": "so-sanh-khoi",
+      "type": "comparison-table",
+      "heading": "Khối kinh doanh khác khối quản trị rủi ro như thế nào?",
+      "columns": [
+        "Khối kinh doanh",
+        "Khối quản trị rủi ro"
+      ],
+      "rows": [
+        {
+          "label": "Mục tiêu chính",
+          "values": [
+            "Phát triển khách hàng và doanh thu",
+            "Bảo đảm tăng trưởng trong giới hạn rủi ro"
+          ]
+        },
+        {
+          "label": "Vai trò trong tín dụng",
+          "values": [
+            "Đề xuất và quản lý quan hệ khách hàng",
+            "Thiết lập chính sách và giám sát rủi ro"
+          ]
+        },
+        {
+          "label": "Thước đo nổi bật",
+          "values": [
+            "Doanh số, dư nợ và thu nhập",
+            "Chất lượng danh mục và mức độ tuân thủ"
+          ]
+        },
+        {
+          "label": "Nguyên tắc tổ chức",
+          "values": [
+            "Gần thị trường và khách hàng",
+            "Độc lập tương đối với đơn vị kinh doanh"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Có thể dùng [[tool:career-compare|So sánh nghề]] để phân biệt Ngân hàng thương mại, Phân tích tài chính, Kiểm toán và Compliance; hoặc dùng [[tool:career-growth|Kế hoạch thăng tiến]] để xây dựng lộ trình phát triển."
+    }
+  ],
+  "relatedCareers": [
+    "ngan-hang-thuong-mai",
+    "compliance-kiem-soat-tuan-thu",
+    "phan-tich-tai-chinh",
+    "kiem-toan",
+    "tai-chinh-doanh-nghiep"
+  ],
+  "relatedFields": [
+    "tai-chinh-ke-toan-ngan-hang"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [],
+  "faq": [
+    {
+      "question": "Ngân hàng thương mại thường có những khối nào?",
+      "answer": "Cơ cấu phổ biến gồm kinh doanh, tín dụng, rủi ro, vận hành, công nghệ, tài chính và kiểm toán nội bộ."
+    },
+    {
+      "question": "Bộ phận kinh doanh có tự phê duyệt tín dụng không?",
+      "answer": "Thông thường không tự quyết định toàn bộ; việc phê duyệt cần phân quyền và đánh giá độc lập."
+    },
+    {
+      "question": "Compliance khác kiểm toán nội bộ như thế nào?",
+      "answer": "Compliance theo dõi tuân thủ thường xuyên; kiểm toán nội bộ đánh giá độc lập theo kế hoạch."
+    },
+    {
+      "question": "Người mới ra trường có thể bắt đầu ở đâu?",
+      "answer": "Các vị trí phổ biến gồm giao dịch viên, quan hệ khách hàng, vận hành và phân tích tín dụng."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

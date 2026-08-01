@@ -44,6 +44,7 @@ export const footerSections = [
       { label: "Lĩnh vực nghề nghiệp", href: "/linh-vuc" },
       { label: "Nghề nghiệp & AI", href: "/nghe-nghiep-va-ai" },
       { label: "Công cụ nghề nghiệp", href: "/cong-cu" },
+      { label: "Kiến thức nghề nghiệp", href: "/kien-thuc-nghe-nghiep" },
     ],
   },
   {
@@ -59,14 +60,15 @@ export const footerSections = [
     ],
   },
   {
-    title: "Pháp lý",
+    title: "Thông tin & Pháp lý",
     links: [
       { label: "Giới thiệu", href: "/gioi-thieu" },
       { label: "Liên hệ", href: "/lien-he" },
       { label: "Chính sách biên tập nội dung", href: "/chinh-sach-bien-tap-noi-dung" },
       { label: "Tuyên bố miễn trừ trách nhiệm", href: "/tuyen-bo-mien-tru-trach-nhiem" },
-      { label: "Chính sách bảo mật", href: "/chinh-sach-bao-mat" },
+      { label: "Chính sách quyền riêng tư", href: "/chinh-sach-quyen-rieng-tu" },
       { label: "Điều khoản sử dụng", href: "/dieu-khoan-su-dung" },
+      { label: "Chính sách Cookie", href: "/chinh-sach-cookie" },
     ],
   },
 ] as const;

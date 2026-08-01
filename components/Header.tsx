@@ -18,7 +18,7 @@ export default function Header() {
         <Link className="ci-brand" href="/" onClick={closeMenu}>
           <span className="ci-brand-main">CareerInsight.vn</span>
           <span className="ci-brand-sub">
-            Dữ liệu nghề nghiệp Việt Nam
+            Hiểu nghề • Rõ hướng • Tiến xa
           </span>
         </Link>
 
@@ -56,6 +56,11 @@ export default function Header() {
           <Link href="/nghe-nghiep-va-ai">
             Nghề nghiệp &amp; AI
           </Link>
+
+          <Link href="/kien-thuc-nghe-nghiep">
+            Kiến thức nghề nghiệp
+          </Link>
+
         </nav>
 
         <Link

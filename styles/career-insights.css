@@ -1,0 +1,10 @@
+/* CareerInsight.vn — Kiến thức nghề nghiệp
+   Giữ nguyên thứ tự import để bảo toàn cascade của file CSS gốc. */
+@import "./career-insights/01-base-article.css";
+@import "./career-insights/02-organization-chart.css";
+@import "./career-insights/03-content-structure.css";
+@import "./career-insights/04-landing-cards-tables.css";
+@import "./career-insights/05-article-ui.css";
+@import "./career-insights/06-documentation-sidebar.css";
+@import "./career-insights/07-container-alignment.css";
+@import "./career-insights/08-organization-chart-viewer.css";

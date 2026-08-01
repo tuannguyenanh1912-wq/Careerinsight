@@ -1,0 +1,7 @@
+{
+  "scripts": {
+    "sync:career-insights": "node scripts/sync-career-insights.mjs",
+    "predev": "npm run sync:career-insights",
+    "prebuild": "npm run sync:career-insights"
+  }
+}

@@ -39,3 +39,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Lighthouse reports
+lighthouse-*.report.html
+lighthouse-*.report.json
+
+internal-link-audit.json
+sitemap-audit.json
+seo-package-audit-v2.json
+seo-careerinsight-audit.json
+
+seo-audit.json
+seo-package-audit.json

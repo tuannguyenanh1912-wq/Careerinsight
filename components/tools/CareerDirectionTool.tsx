@@ -360,12 +360,27 @@ export default function CareerDirectionTool() {
     <main id="ci-career-tool">
       <section className="ci-tool-hero">
         <div>
-          <div className="ci-context-row">
-            <Link href="/cong-cu" className="ci-context-pill">Công cụ nghề nghiệp</Link>
-            <span>•</span>
-            <Link href="/cong-cu/dinh-huong-nghe-nghiep" className="ci-context-text">
-              Định hướng nghề nghiệp
+          <div className="ci-page-breadcrumb" aria-label="Breadcrumb">
+            <Link
+              href="/cong-cu"
+              className="ci-page-breadcrumb__badge"
+            >
+              Công cụ nghề nghiệp
             </Link>
+
+            <span
+              className="ci-page-breadcrumb__separator"
+              aria-hidden="true"
+            >
+              •
+            </span>
+
+            <span
+              className="ci-page-breadcrumb__current"
+              aria-current="page"
+            >
+              Định hướng nghề nghiệp
+            </span>
           </div>
 
           <h1>Tìm nghề phù hợp với bạn</h1>

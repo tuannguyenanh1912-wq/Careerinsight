@@ -156,6 +156,7 @@ useEffect(() => {
   return () => controller.abort();
 }, [form.careerSlug]);
 /* eslint-enable react-hooks/set-state-in-effect */
+
   function toggleWeakness(key: string) {
     setForm((current) => {
       const exists = current.weaknessKeys.includes(key);
@@ -227,10 +228,27 @@ useEffect(() => {
     <div id="ci-job-plan">
       {showHero && (
         <section className="ci-tool-hero">
-          <div className="ci-breadcrumb">
-            <Link href="/cong-cu">Công cụ nghề nghiệp</Link>
-            <span>•</span>
-            <span>Kế hoạch xin việc</span>
+          <div className="ci-page-breadcrumb" aria-label="Breadcrumb">
+            <Link
+              href="/cong-cu"
+              className="ci-page-breadcrumb__badge"
+            >
+              Công cụ nghề nghiệp
+            </Link>
+
+            <span
+              className="ci-page-breadcrumb__separator"
+              aria-hidden="true"
+            >
+              •
+            </span>
+
+            <span
+              className="ci-page-breadcrumb__current"
+              aria-current="page"
+            >
+              Kế hoạch xin việc
+            </span>
           </div>
           <h1>Kế hoạch xin việc</h1>
           <p>
@@ -406,8 +424,11 @@ useEffect(() => {
               Đây là chỉ số định hướng dựa trên kinh nghiệm, cấp độ mục tiêu,
               những gì bạn đã chuẩn bị và điểm yếu tự đánh giá.
             </p>
-            <div className="ci-readiness">
-              <div className="ci-readiness-score" data-level={getReadinessLevel(result.readiness.score)}>
+            <div className="ci-job-readiness-layout">
+  <div
+    className="ci-job-readiness-card"
+    data-level={getReadinessLevel(result.readiness.score)}
+  >
                 <span>Mức sẵn sàng</span>
                 <b>{result.readiness.label}</b>
                 <strong>{result.readiness.score}/100</strong>
@@ -416,7 +437,7 @@ useEffect(() => {
                 </div>
                 <p>{result.readiness.summary}</p>
               </div>
-              <div className="ci-immediate-actions">
+              <div className="ci-job-immediate-actions">
                 <span className="ci-eyebrow">3 việc nên làm trước</span>
                 {result.immediateActions.map((task, index) => (
                   <div key={task.key}>

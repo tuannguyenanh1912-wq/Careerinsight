@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { GoogleAnalytics } from "@next/third-parties/google";
 
 import "./globals.css";
 import "../styles/variables.css";
@@ -22,7 +23,8 @@ import "@/styles/ai-career-tool.css";
 import "@/styles/guide.css";
 import "@/styles/search.css";
 import "@/styles/not-found.css";
-
+import "@/styles/breadcrumb.css";
+import "@/styles/career-insights.css";
 
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -32,7 +34,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://careerinsight.vn"),
   title: "CareerInsight.vn",
   description:
-    "Nền tảng định hướng nghề nghiệp, lộ trình thăng tiến và dữ liệu nghề nghiệp Việt Nam.",
+    "Hệ thống tri thức nghề nghiệp chuyên sâu, hỗ trợ định hướng, thích nghi và phát triển sự nghiệp cho người Việt.",
 };
 
 export default function RootLayout({
@@ -41,15 +43,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="vi">
+    <html lang="vi" data-scroll-behavior="smooth">
       <body>
         <Header />
         {children}
         <Footer />
         <ExternalLinkPatcher />
+
+        {/* Google Analytics */}
+        <GoogleAnalytics gaId="G-V60LBNLT5J" />
       </body>
     </html>
   );
 }
-
-

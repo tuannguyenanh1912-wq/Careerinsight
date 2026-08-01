@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "chon-phat-trien-theo-huong-chuyen-gia-hay-quan-ly",
+  "category": "phat-trien-su-nghiep",
+  "title": "Chọn phát triển theo hướng chuyên gia hay quản lý",
+  "summary": "Tìm hiểu sự khác nhau giữa lộ trình chuyên gia và quản lý, các dấu hiệu phù hợp và cách lựa chọn hướng phát triển nghề nghiệp.",
+  "seo": {
+    "title": "Chọn phát triển theo hướng chuyên gia hay quản lý",
+    "description": "So sánh lộ trình chuyên gia và quản lý để lựa chọn hướng phát triển phù hợp với năng lực, động lực và mục tiêu dài hạn."
+  },
+  "publishedAt": "2026-07-29",
+  "updatedAt": "2026-07-29",
+  "reviewedAt": "2026-07-29",
+  "keyFacts": [
+    {
+      "label": "Hướng chuyên gia",
+      "value": "Đào sâu chuyên môn, giải quyết vấn đề phức tạp và tạo ảnh hưởng qua tri thức"
+    },
+    {
+      "label": "Hướng quản lý",
+      "value": "Dẫn dắt con người, phân bổ nguồn lực và chịu trách nhiệm về kết quả của đội ngũ"
+    },
+    {
+      "label": "Điểm chung",
+      "value": "Đều cần ảnh hưởng, giao tiếp, ra quyết định và tạo giá trị cho tổ chức"
+    },
+    {
+      "label": "Nguyên tắc",
+      "value": "Không nên chọn quản lý chỉ vì chức danh hoặc thu nhập"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Lộ trình chuyên gia và lộ trình quản lý đều có thể dẫn đến mức độ ảnh hưởng cao, nhưng cách tạo giá trị khác nhau."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chuyên gia tạo ảnh hưởng chủ yếu qua chiều sâu chuyên môn, tiêu chuẩn, giải pháp và năng lực cố vấn. Quản lý tạo ảnh hưởng qua con người, ưu tiên, nguồn lực và hệ thống."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhiều người phù hợp với cả hai hướng ở những thời điểm khác nhau. Quyết định nên dựa trên loại công việc bạn muốn làm thường xuyên, không chỉ dựa trên chức danh."
+        }
+      ]
+    },
+    {
+      "id": "khung-danh-gia",
+      "type": "organization-map",
+      "heading": "Khung đánh giá và các yếu tố cần xem xét",
+      "groups": [
+        {
+          "name": "Động lực nghề nghiệp",
+          "description": "Xem loại hoạt động nào tạo cho bạn nhiều năng lượng hơn.",
+          "responsibilities": [
+            "Thích đào sâu vấn đề hay điều phối người khác.",
+            "Muốn trực tiếp tạo đầu ra hay xây dựng năng lực đội ngũ.",
+            "Hứng thú với chuyên môn hay với tổ chức và con người.",
+            "Chấp nhận mức độ gián đoạn và trách nhiệm đến đâu."
+          ]
+        },
+        {
+          "name": "Năng lực hiện tại",
+          "description": "Đánh giá nền tảng phù hợp với từng hướng.",
+          "responsibilities": [
+            "Chiều sâu chuyên môn và khả năng giải quyết vấn đề.",
+            "Khả năng giao tiếp và tạo ảnh hưởng.",
+            "Năng lực phản hồi, giao việc và phát triển người khác.",
+            "Khả năng định hình tiêu chuẩn và dẫn dắt chuyên môn."
+          ]
+        },
+        {
+          "name": "Cách tạo giá trị",
+          "description": "Xác định bạn muốn đóng góp qua chuyên môn hay qua hệ thống và đội ngũ.",
+          "responsibilities": [
+            "Giải quyết bài toán khó.",
+            "Xây dựng phương pháp và tiêu chuẩn.",
+            "Tổ chức nguồn lực.",
+            "Nâng hiệu suất của nhiều người."
+          ]
+        },
+        {
+          "name": "Môi trường tổ chức",
+          "description": "Xem doanh nghiệp có hỗ trợ cả hai lộ trình hay không.",
+          "responsibilities": [
+            "Có cấp bậc chuyên gia rõ ràng hay không.",
+            "Quyền hạn và đãi ngộ của chuyên gia.",
+            "Cơ hội dẫn dắt dự án mà không quản lý trực tiếp.",
+            "Chất lượng đào tạo quản lý mới."
+          ]
+        },
+        {
+          "name": "Mức độ chịu trách nhiệm",
+          "description": "Hiểu loại trách nhiệm đi kèm với mỗi hướng.",
+          "responsibilities": [
+            "Chuyên gia chịu trách nhiệm về chất lượng chuyên môn.",
+            "Quản lý chịu trách nhiệm về kết quả đội ngũ.",
+            "Quản lý phải xử lý xung đột và hiệu suất.",
+            "Chuyên gia phải duy trì năng lực cập nhật liên tục."
+          ]
+        },
+        {
+          "name": "Khả năng thử nghiệm",
+          "description": "Tạo trải nghiệm trước khi lựa chọn dài hạn.",
+          "responsibilities": [
+            "Dẫn dắt dự án nhỏ.",
+            "Hướng dẫn nhân viên mới.",
+            "Đảm nhận vai trò chuyên gia nội bộ.",
+            "Thử quản lý nhóm tạm thời."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cach-thuc-hien",
+      "type": "steps",
+      "heading": "Cách lựa chọn hướng phát triển",
+      "items": [
+        {
+          "title": "Quan sát công việc tạo năng lượng",
+          "description": "Ghi lại những nhiệm vụ khiến bạn hứng thú và những nhiệm vụ làm bạn kiệt sức."
+        },
+        {
+          "title": "Đánh giá bằng chứng năng lực",
+          "description": "Xem bạn đang được tin cậy về chuyên môn hay về khả năng dẫn dắt."
+        },
+        {
+          "title": "Tìm hiểu lộ trình trong tổ chức",
+          "description": "Làm rõ cấp bậc, trách nhiệm và tiêu chí của cả hai hướng."
+        },
+        {
+          "title": "Thử vai trò trung gian",
+          "description": "Dẫn dự án, cố vấn hoặc quản lý nhóm nhỏ để kiểm chứng."
+        },
+        {
+          "title": "Xin phản hồi",
+          "description": "Hỏi quản lý và đồng nghiệp về điểm mạnh, điểm mù và mức độ sẵn sàng."
+        },
+        {
+          "title": "Chọn hướng trong 1–2 năm",
+          "description": "Không cần coi quyết định là vĩnh viễn; có thể lựa chọn theo giai đoạn."
+        },
+        {
+          "title": "Xây dựng kế hoạch năng lực",
+          "description": "Xác định kỹ năng cần phát triển cho hướng đã chọn."
+        }
+      ]
+    },
+    {
+      "id": "vi-tri-tham-khao",
+      "type": "career-list",
+      "heading": "Một số vị trí và hướng phát triển tham khảo",
+      "items": [
+        {
+          "title": "Senior Specialist",
+          "note": "Đào sâu chuyên môn và xử lý vấn đề khó."
+        },
+        {
+          "title": "Technical Lead",
+          "note": "Dẫn dắt chuyên môn mà chưa nhất thiết quản lý trực tiếp."
+        },
+        {
+          "title": "Team Leader",
+          "note": "Bước chuyển tiếp từ chuyên môn sang quản lý nhóm."
+        },
+        {
+          "title": "Engineering Manager",
+          "note": "Quản lý con người và kết quả trong đội kỹ thuật."
+        },
+        {
+          "title": "Product Manager",
+          "note": "Vai trò liên chức năng, kết hợp ảnh hưởng và định hướng.",
+          "careerSlug": "product-manager"
+        },
+        {
+          "title": "HRBP",
+          "note": "Vai trò cần ảnh hưởng, tư vấn và phối hợp với quản lý.",
+          "careerSlug": "hrbp"
+        }
+      ]
+    },
+    {
+      "id": "bang-so-sanh",
+      "type": "comparison-table",
+      "heading": "Lộ trình chuyên gia khác lộ trình quản lý như thế nào?",
+      "columns": [
+        "Chuyên gia",
+        "Quản lý"
+      ],
+      "rows": [
+        {
+          "label": "Trọng tâm",
+          "values": [
+            "Chiều sâu chuyên môn",
+            "Con người, nguồn lực và kết quả"
+          ]
+        },
+        {
+          "label": "Đầu ra",
+          "values": [
+            "Giải pháp, tiêu chuẩn, cố vấn",
+            "Hiệu suất và sự phát triển của đội ngũ"
+          ]
+        },
+        {
+          "label": "Thời gian làm việc",
+          "values": [
+            "Nhiều thời gian cho vấn đề chuyên môn",
+            "Nhiều thời gian cho họp, phản hồi và quyết định"
+          ]
+        },
+        {
+          "label": "Thước đo",
+          "values": [
+            "Chất lượng và ảnh hưởng chuyên môn",
+            "Kết quả đội ngũ và năng lực tổ chức"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Chưa biết nên theo con đường chuyên gia hay quản lý? Hãy dùng [[tool:career-growth|Kế hoạch thăng tiến]] để hình dung lộ trình phát triển của từng lựa chọn."
+    }
+  ],
+  "relatedCareers": [
+    "product-manager",
+    "hrbp",
+    "ai-engineer",
+    "data-analyst",
+    "quan-ly-san-xuat"
+  ],
+  "relatedFields": [
+    "cong-nghe-thong-tin-du-lieu-ai",
+    "nhan-su-hanh-chinh-phap-ly-doanh-nghiep",
+    "co-khi-che-tao-san-xuat-cong-nghiep"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [
+    "lo-trinh-phat-trien-tu-nhan-vien-len-quan-ly"
+  ],
+  "faq": [
+    {
+      "question": "Làm quản lý có phải là bước thăng tiến bắt buộc không?",
+      "answer": "Không. Nhiều tổ chức có lộ trình chuyên gia với mức ảnh hưởng và đãi ngộ cao."
+    },
+    {
+      "question": "Chuyên gia có cần kỹ năng giao tiếp không?",
+      "answer": "Có. Chuyên gia cấp cao cần truyền đạt, cố vấn và tạo ảnh hưởng rộng."
+    },
+    {
+      "question": "Có thể chuyển từ quản lý về chuyên gia không?",
+      "answer": "Có, nếu tổ chức có lộ trình phù hợp và bạn vẫn duy trì năng lực chuyên môn."
+    },
+    {
+      "question": "Nên chọn hướng nào để thu nhập cao hơn?",
+      "answer": "Thu nhập phụ thuộc ngành, tổ chức và mức độ ảnh hưởng; không nên chọn chỉ dựa trên chức danh."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

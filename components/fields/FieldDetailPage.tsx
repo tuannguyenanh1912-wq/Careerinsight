@@ -153,11 +153,24 @@ export default function FieldDetailPage({ field }: { field: FieldItem }) {
 
   return (
     <main id="ci-field-page">
-      <section className="ci-field-hero">
-        <div className="ci-field-hero-left">
-          <h1>{field.name}</h1>
+     <section className="ci-field-hero">
+  <div className="ci-field-hero-left">
 
-          <p>{getFieldDescription(field)}</p>
+    <div className="ci-page-breadcrumb">
+      <Link href="/linh-vuc" className="ci-page-breadcrumb-badge">
+        Lĩnh vực nghề nghiệp
+      </Link>
+
+      <span className="ci-page-breadcrumb-dot">•</span>
+
+      <span className="ci-page-breadcrumb-current">
+        {field.name}
+      </span>
+    </div>
+
+    <h1>{field.name}</h1>
+
+    <p>{getFieldDescription(field)}</p>
 
           <div className="ci-hero-actions">
             <Link href="/cong-cu/dinh-huong-nghe-nghiep" className="ci-main-btn">

@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "co-cau-to-chuc-agency-marketing",
+  "category": "doanh-nghiep-va-to-chuc",
+  "title": "Cơ cấu tổ chức agency marketing",
+  "summary": "Tìm hiểu cơ cấu tổ chức, chức năng phòng ban, vị trí việc làm và cách phối hợp trong một agency marketing.",
+  "seo": {
+    "title": "Cơ cấu tổ chức agency marketing",
+    "description": "Tìm hiểu cơ cấu tổ chức, chức năng phòng ban, vị trí việc làm và cách phối hợp trong một agency marketing."
+  },
+  "publishedAt": "2026-07-28",
+  "updatedAt": "2026-07-28",
+  "reviewedAt": "2026-07-28",
+  "keyFacts": [
+    {
+      "label": "Dịch vụ cốt lõi",
+      "value": "Chiến lược, sáng tạo, nội dung, quảng cáo, social và đo lường"
+    },
+    {
+      "label": "Mô hình tổ chức",
+      "value": "Kết hợp account, strategy, creative, media, content và production"
+    },
+    {
+      "label": "Khách hàng chính",
+      "value": "Doanh nghiệp, thương hiệu và tổ chức cần dịch vụ marketing"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Hiểu brief, sáng tạo đúng mục tiêu, quản lý tiến độ và đo lường"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Agency marketing phục vụ nhiều khách hàng và chiến dịch cùng lúc, từ nghiên cứu, chiến lược đến sáng tạo và triển khai."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mô hình thường theo nhóm dự án, trong đó account giữ liên hệ khách hàng còn các bộ phận chuyên môn tạo đầu ra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:account-management|Account Management]], [[career:digital-marketing|Digital Marketing]], [[career:content-marketing|Content Marketing]], [[career:performance-marketing|Performance Marketing]] và [[career:seo|SEO]] thường phối hợp trong cùng chuỗi hoạt động."
+        }
+      ]
+    },
+    {
+      "id": "so-do-to-chuc",
+      "type": "organization-chart",
+      "heading": "Sơ đồ tổ chức điển hình",
+      "description": "Sơ đồ mang tính minh họa. Doanh nghiệp có thể tách, gộp hoặc tổ chức lại các bộ phận tùy quy mô, mô hình kinh doanh, phạm vi dịch vụ và mức độ chuyên môn hóa.",
+      "nodes": [
+        {
+          "id": "md",
+          "title": "Ban giám đốc",
+          "description": "Điều hành định vị dịch vụ và hiệu quả agency.",
+          "tone": "primary",
+          "badge": "Điều hành",
+          "icon": "building",
+          "metrics": [
+            "Chiến lược",
+            "Khách hàng lớn",
+            "Hiệu quả"
+          ]
+        },
+        {
+          "id": "account",
+          "title": "Account và khách hàng",
+          "parent": "md",
+          "description": "Tiếp nhận brief và điều phối dự án.",
+          "tone": "secondary",
+          "badge": "Khách hàng",
+          "icon": "briefcase",
+          "metrics": [
+            "Brief",
+            "Tiến độ",
+            "Ngân sách"
+          ]
+        },
+        {
+          "id": "strategy",
+          "title": "Chiến lược",
+          "parent": "md",
+          "description": "Nghiên cứu và xây dựng định hướng.",
+          "tone": "secondary",
+          "badge": "Chiến lược",
+          "icon": "file-check",
+          "metrics": [
+            "Nghiên cứu",
+            "Insight",
+            "Kế hoạch"
+          ]
+        },
+        {
+          "id": "creative",
+          "title": "Sáng tạo và nội dung",
+          "parent": "md",
+          "description": "Phát triển ý tưởng, hình ảnh và nội dung.",
+          "tone": "secondary",
+          "badge": "Sáng tạo",
+          "icon": "users",
+          "metrics": [
+            "Concept",
+            "Content",
+            "Design"
+          ]
+        },
+        {
+          "id": "media",
+          "title": "Media và hiệu suất",
+          "parent": "md",
+          "description": "Lập kế hoạch kênh và tối ưu quảng cáo.",
+          "tone": "secondary",
+          "badge": "Hiệu suất",
+          "icon": "calculator",
+          "metrics": [
+            "Media",
+            "Performance",
+            "Analytics"
+          ]
+        },
+        {
+          "id": "production",
+          "title": "Sản xuất",
+          "parent": "md",
+          "description": "Sản xuất hình ảnh, video và tài sản.",
+          "tone": "secondary",
+          "badge": "Sản xuất",
+          "icon": "building",
+          "metrics": [
+            "Thiết kế",
+            "Video",
+            "Nội dung"
+          ]
+        },
+        {
+          "id": "ae",
+          "title": "Account Executive",
+          "parent": "account",
+          "icon": "briefcase",
+          "metrics": [
+            "Nhận brief",
+            "Điều phối",
+            "Báo cáo"
+          ]
+        },
+        {
+          "id": "planner",
+          "title": "Strategic Planner",
+          "parent": "strategy",
+          "icon": "briefcase",
+          "metrics": [
+            "Nghiên cứu",
+            "Insight",
+            "Chiến lược"
+          ]
+        },
+        {
+          "id": "content",
+          "title": "Content Marketer",
+          "parent": "creative",
+          "icon": "briefcase",
+          "metrics": [
+            "Ý tưởng",
+            "Nội dung",
+            "Kế hoạch"
+          ]
+        },
+        {
+          "id": "performance",
+          "title": "Performance Marketer",
+          "parent": "media",
+          "icon": "briefcase",
+          "metrics": [
+            "Thiết lập",
+            "Tối ưu",
+            "Báo cáo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vai-tro-cac-bo-phan",
+      "type": "organization-map",
+      "heading": "Vai trò và chức năng của các bộ phận",
+      "groups": [
+        {
+          "name": "Ban giám đốc",
+          "description": "Định hướng dịch vụ và khách hàng.",
+          "responsibilities": [
+            "Phê duyệt chiến lược.",
+            "Theo dõi doanh thu và chất lượng.",
+            "Phát triển khách hàng lớn.",
+            "Xây dựng đội ngũ."
+          ]
+        },
+        {
+          "name": "Account và khách hàng",
+          "description": "Quản lý quan hệ, brief và tiến độ.",
+          "responsibilities": [
+            "Làm rõ brief.",
+            "Lập timeline và ngân sách.",
+            "Điều phối bộ phận.",
+            "Quản lý kỳ vọng."
+          ]
+        },
+        {
+          "name": "Chiến lược",
+          "description": "Chuyển dữ liệu thành định hướng marketing.",
+          "responsibilities": [
+            "Nghiên cứu thị trường.",
+            "Xác định insight.",
+            "Xây dựng chiến lược.",
+            "Đề xuất chỉ số."
+          ]
+        },
+        {
+          "name": "Sáng tạo và nội dung",
+          "description": "Phát triển ý tưởng và tài sản nội dung.",
+          "responsibilities": [
+            "Xây dựng concept.",
+            "Viết nội dung.",
+            "Phát triển hình ảnh.",
+            "Phối hợp chỉnh sửa."
+          ]
+        },
+        {
+          "name": "Media và hiệu suất",
+          "description": "Phân phối nội dung và tối ưu kết quả.",
+          "responsibilities": [
+            "Lập kế hoạch kênh.",
+            "Thiết lập quảng cáo.",
+            "Theo dõi dữ liệu.",
+            "Báo cáo hiệu quả."
+          ]
+        },
+        {
+          "name": "Sản xuất và vận hành",
+          "description": "Sản xuất tài sản và cung cấp nguồn lực.",
+          "responsibilities": [
+            "Thiết kế hình ảnh.",
+            "Quay dựng video.",
+            "Quản lý nhà cung cấp.",
+            "Theo dõi hợp đồng và chi phí."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cac-vi-tri-pho-bien",
+      "type": "career-list",
+      "heading": "Các vị trí việc làm phổ biến trong agency marketing",
+      "items": [
+        {
+          "title": "Account Manager",
+          "note": "Quản lý khách hàng và chất lượng dự án.",
+          "careerSlug": "account-management"
+        },
+        {
+          "title": "Account Executive",
+          "note": "Nhận brief và điều phối.",
+          "careerSlug": "account-management"
+        },
+        {
+          "title": "Strategic Planner",
+          "note": "Nghiên cứu và xây dựng chiến lược."
+        },
+        {
+          "title": "Digital Marketing Specialist",
+          "note": "Triển khai marketing số.",
+          "careerSlug": "digital-marketing"
+        },
+        {
+          "title": "Content Marketer",
+          "note": "Lập kế hoạch và sản xuất nội dung.",
+          "careerSlug": "content-marketing"
+        },
+        {
+          "title": "Performance Marketer",
+          "note": "Chạy quảng cáo và tối ưu.",
+          "careerSlug": "performance-marketing"
+        },
+        {
+          "title": "SEO Specialist",
+          "note": "Tối ưu tìm kiếm.",
+          "careerSlug": "seo"
+        },
+        {
+          "title": "Social Media Specialist",
+          "note": "Quản lý nội dung và cộng đồng.",
+          "careerSlug": "social-media-marketing"
+        },
+        {
+          "title": "Graphic Designer",
+          "note": "Thiết kế tài sản truyền thông.",
+          "careerSlug": "thiet-ke-do-hoa"
+        },
+        {
+          "title": "Video Editor",
+          "note": "Dựng và hậu kỳ video.",
+          "careerSlug": "quay-dung-video"
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-phoi-hop",
+      "type": "steps",
+      "heading": "Cách các bộ phận phối hợp trong một chiến dịch",
+      "items": [
+        {
+          "title": "Tiếp nhận brief",
+          "description": "Làm rõ mục tiêu, đối tượng, ngân sách."
+        },
+        {
+          "title": "Nghiên cứu và chiến lược",
+          "description": "Phân tích dữ liệu và insight."
+        },
+        {
+          "title": "Phát triển ý tưởng",
+          "description": "Xây dựng concept và nội dung."
+        },
+        {
+          "title": "Lập kế hoạch triển khai",
+          "description": "Xác định kênh, lịch và ngân sách."
+        },
+        {
+          "title": "Thực thi và tối ưu",
+          "description": "Triển khai và điều chỉnh."
+        },
+        {
+          "title": "Báo cáo",
+          "description": "Tổng hợp kết quả và bài học."
+        }
+      ]
+    },
+    {
+      "id": "so-sanh-mo-hinh",
+      "type": "comparison-table",
+      "heading": "Agency marketing khác phòng marketing nội bộ như thế nào?",
+      "columns": [
+        "Agency marketing",
+        "Phòng marketing nội bộ"
+      ],
+      "rows": [
+        {
+          "label": "Thương hiệu",
+          "values": [
+            "Nhiều khách hàng",
+            "Một doanh nghiệp hoặc nhóm thương hiệu"
+          ]
+        },
+        {
+          "label": "Góc nhìn",
+          "values": [
+            "Đa ngành, nhiều chiến dịch",
+            "Hiểu sâu sản phẩm nội bộ"
+          ]
+        },
+        {
+          "label": "Tổ chức",
+          "values": [
+            "Theo account và dự án",
+            "Theo chức năng doanh nghiệp"
+          ]
+        },
+        {
+          "label": "Áp lực",
+          "values": [
+            "Deadline và kỳ vọng nhiều khách hàng",
+            "Doanh thu và mục tiêu nội bộ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Có thể dùng [[tool:career-compare|So sánh nghề]] để phân biệt các vị trí gần nhau hoặc dùng [[tool:career-growth|Kế hoạch thăng tiến]] để xây dựng lộ trình từ chuyên môn lên quản lý."
+    }
+  ],
+  "relatedCareers": [
+    "account-management",
+    "digital-marketing",
+    "content-marketing",
+    "performance-marketing",
+    "seo",
+    "social-media-marketing",
+    "thiet-ke-do-hoa",
+    "quay-dung-video"
+  ],
+  "relatedFields": [
+    "marketing-truyen-thong-kinh-te-so"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [],
+  "faq": [
+    {
+      "question": "Agency marketing thường có những bộ phận nào?",
+      "answer": "Thường gồm account, strategy, creative, content, media, performance và production."
+    },
+    {
+      "question": "Account có phải sales không?",
+      "answer": "Account quản lý quan hệ và dự án; sales tập trung tìm khách hàng mới."
+    },
+    {
+      "question": "Người mới có thể bắt đầu ở đâu?",
+      "answer": "Có thể bắt đầu ở account executive, content, social media, performance hoặc thiết kế."
+    },
+    {
+      "question": "Agency và in-house khác nhau thế nào?",
+      "answer": "Agency phục vụ nhiều khách hàng; in-house tập trung vào một doanh nghiệp."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

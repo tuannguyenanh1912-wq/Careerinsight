@@ -97,20 +97,29 @@ export default function CareerGrowthTool({ fields }: { fields: Field[] }) {
       <CareerGrowthIcons />
 
       <section className="ci-tool-hero">
-       <div className="ci-context-row">
-  <Link href="/cong-cu" className="ci-context-pill">
-    Công cụ nghề nghiệp
-  </Link>
+        <div className="ci-page-breadcrumb" aria-label="Breadcrumb">
+          <Link
+            href="/cong-cu"
+            className="ci-page-breadcrumb__badge"
+          >
+            Công cụ nghề nghiệp
+          </Link>
 
-  <span aria-hidden="true">•</span>
+          <span
+            className="ci-page-breadcrumb__separator"
+            aria-hidden="true"
+          >
+            •
+          </span>
 
-  <Link
-    href="/cong-cu/ke-hoach-thang-tien"
-    className="ci-context-text"
-  >
-    Công cụ kế hoạch thăng tiến
-  </Link>
-</div>
+          <span
+            className="ci-page-breadcrumb__current"
+            aria-current="page"
+          >
+            Kế hoạch thăng tiến
+          </span>
+        </div>
+
         <h1>Kế hoạch thăng tiến nghề nghiệp</h1>
         <p>
           Đây không phải công cụ dự đoán ngày bạn được thăng chức. Đây là bản đồ sự

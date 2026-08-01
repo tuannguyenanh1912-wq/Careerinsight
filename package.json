@@ -3,12 +3,16 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "sync:career-insights": "node scripts/sync-career-insights.mjs",
+    "predev": "npm run sync:career-insights",
+    "prebuild": "npm run sync:career-insights",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"
   },
   "dependencies": {
+    "@next/third-parties": "^16.2.12",
     "lucide-react": "^1.21.0",
     "next": "16.2.9",
     "react": "19.2.4",

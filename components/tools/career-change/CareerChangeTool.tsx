@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { buildCareerChangePlan } from "@/lib/career-change/engine";
-import { clearSavedPlan, loadSavedPlan, parsePlanFromUrl, savePlan, updatePlanUrl } from "@/lib/career-change/persistence";
+import { clearPlanUrl, parsePlanFromUrl, updatePlanUrl } from "@/lib/career-change/persistence";
 import type { CareerChangeCatalog, CareerChangeFormState } from "@/lib/career-change/types";
 import CareerChangeForm from "./CareerChangeForm";
 import CareerChangeResult from "./CareerChangeResult";
@@ -15,54 +15,68 @@ export default function CareerChangeTool({ catalog }: { catalog: CareerChangeCat
   const [form, setForm] = useState(INITIAL_FORM);
   const [completedIds, setCompletedIds] = useState<string[]>([]);
   const [generated, setGenerated] = useState(false);
-  const [hydrated, setHydrated] = useState(false);
   const [error, setError] = useState("");
   const resultRef = useRef<HTMLDivElement>(null);
   const allCareers = useMemo(() => catalog.flatMap((field) => field.careers), [catalog]);
 
   useEffect(() => {
     const slugs = new Set(allCareers.map((career) => career.slug));
-    const saved = loadSavedPlan();
     const urlData = parsePlanFromUrl(slugs);
-    const merged = { ...INITIAL_FORM, ...(saved?.form ?? {}), ...Object.fromEntries(Object.entries(urlData).filter(([, value]) => value !== undefined && value !== "")) } as CareerChangeFormState;
-    const current = allCareers.find((career) => career.slug === merged.currentJob);
-    const target = allCareers.find((career) => career.slug === merged.targetJob);
+
+    const merged = {
+      ...INITIAL_FORM,
+      ...Object.fromEntries(
+        Object.entries(urlData).filter(
+          ([, value]) => value !== undefined && value !== "",
+        ),
+      ),
+    } as CareerChangeFormState;
+
+    const current = allCareers.find(
+      (career) => career.slug === merged.currentJob,
+    );
+    const target = allCareers.find(
+      (career) => career.slug === merged.targetJob,
+    );
+
     if (current) merged.currentField = current.fieldSlug;
     if (target) merged.targetField = target.fieldSlug;
-   // eslint-disable-next-line react-hooks/set-state-in-effect
-setForm(merged);
 
- 
-setCompletedIds(saved?.completedIds ?? []);
-
- 
-setGenerated(
-  Boolean(
-    (saved?.generated || (current && target)) &&
+    const hasSharedPlan = Boolean(
       current &&
-      target,
-  ),
-);
+        target &&
+        merged.experience &&
+        merged.buffer &&
+        merged.reason,
+    );
 
- 
-setHydrated(true);
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setForm(merged);
+    setCompletedIds([]);
+    setGenerated(hasSharedPlan);
   }, [allCareers]);
-
-  useEffect(() => {
-    if (!hydrated) return;
-    updatePlanUrl(form);
-    savePlan({ version: 1, form, completedIds, generated, updatedAt: new Date().toISOString() });
-  }, [completedIds, form, generated, hydrated]);
 
   const currentCareer = allCareers.find((career) => career.slug === form.currentJob);
   const targetCareer = allCareers.find((career) => career.slug === form.targetJob);
   const plan = generated && currentCareer && targetCareer ? buildCareerChangePlan(form, currentCareer, targetCareer) : null;
 
   function updateForm(patch: Partial<CareerChangeFormState>) {
-    const changesCareer = Object.prototype.hasOwnProperty.call(patch, "currentJob") || Object.prototype.hasOwnProperty.call(patch, "targetJob");
+    const changesCareer =
+      Object.prototype.hasOwnProperty.call(patch, "currentJob") ||
+      Object.prototype.hasOwnProperty.call(patch, "targetJob");
+
     setForm((current) => ({ ...current, ...patch }));
+
+    if (generated) {
+      clearPlanUrl();
+    }
+
     setGenerated(false);
-    if (changesCareer) setCompletedIds([]);
+
+    if (changesCareer) {
+      setCompletedIds([]);
+    }
+
     setError("");
   }
 
@@ -77,11 +91,20 @@ setHydrated(true);
     }
     setGenerated(true);
     setError("");
-    window.setTimeout(() => resultRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }), 50);
+    updatePlanUrl(form);
+
+    window.setTimeout(
+      () =>
+        resultRef.current?.scrollIntoView({
+          behavior: "smooth",
+          block: "start",
+        }),
+      50,
+    );
   }
 
   function reset() {
-    clearSavedPlan();
+    clearPlanUrl();
     setForm(INITIAL_FORM);
     setCompletedIds([]);
     setGenerated(false);
@@ -91,8 +114,28 @@ setHydrated(true);
   return (
     <div id="ci-career-change">
       <section className="ci-tool-hero">
-        <nav className="ci-breadcrumb" aria-label="Breadcrumb"><Link href="/cong-cu">Công cụ nghề nghiệp</Link><span aria-hidden="true">•</span><span aria-current="page">Kế hoạch chuyển nghề</span></nav>
-        <span className="ci-kicker">Từ quyết định đến hành động</span>
+        <div className="ci-page-breadcrumb" aria-label="Breadcrumb">
+          <Link
+            href="/cong-cu"
+            className="ci-page-breadcrumb__badge"
+          >
+            Công cụ nghề nghiệp
+          </Link>
+
+          <span
+            className="ci-page-breadcrumb__separator"
+            aria-hidden="true"
+          >
+            •
+          </span>
+
+          <span
+            className="ci-page-breadcrumb__current"
+            aria-current="page"
+          >
+            Kế hoạch chuyển nghề
+          </span>
+        </div>
         <h1>Kế hoạch chuyển nghề</h1>
         <p>Xây lộ trình theo tháng, xác định kỹ năng cần bổ sung, lập danh sách việc cần làm và theo dõi mức sẵn sàng ứng tuyển. Bạn có thể quay lại tiếp tục kế hoạch bất cứ lúc nào.</p>
       </section>

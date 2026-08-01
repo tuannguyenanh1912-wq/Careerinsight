@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "quy-trinh-xu-ly-don-hang-trong-doanh-nghiep",
+  "category": "quy-trinh-va-nghiep-vu",
+  "title": "Quy trình xử lý đơn hàng trong doanh nghiệp",
+  "summary": "Tìm hiểu các bước xử lý đơn hàng từ tiếp nhận, xác nhận, chuẩn bị hàng đến giao nhận, thanh toán và hậu mãi.",
+  "seo": {
+    "title": "Quy trình xử lý đơn hàng trong doanh nghiệp",
+    "description": "Tìm hiểu các bước xử lý đơn hàng từ tiếp nhận, xác nhận, chuẩn bị hàng đến giao nhận, thanh toán và hậu mãi."
+  },
+  "publishedAt": "2026-07-29",
+  "updatedAt": "2026-07-29",
+  "reviewedAt": "2026-07-29",
+  "keyFacts": [
+    {
+      "label": "Điểm bắt đầu",
+      "value": "Yêu cầu mua hàng có đủ sản phẩm, số lượng, giá và thời gian"
+    },
+    {
+      "label": "Giai đoạn chính",
+      "value": "Tiếp nhận, xác nhận, chuẩn bị, giao hàng, thanh toán và hậu mãi"
+    },
+    {
+      "label": "Bộ phận tham gia",
+      "value": "Kinh doanh, chăm sóc khách hàng, kho, logistics và kế toán"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Dữ liệu chính xác, tồn kho rõ, giao đúng hẹn và xử lý ngoại lệ nhanh"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Xử lý đơn hàng là quá trình chuyển yêu cầu mua thành hàng hóa hoặc dịch vụ được cung cấp và thanh toán đúng cam kết."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quy trình có thể đơn giản hoặc tích hợp nhiều hệ thống, nhưng mọi bộ phận cần sử dụng dữ liệu đơn hàng nhất quán."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:ban-hang-doanh-nghiep-b2b|Bán hàng B2B]], [[career:cham-soc-khach-hang|Chăm sóc khách hàng]], [[career:kho-van|Kho vận]], [[career:logistics|Logistics]] và [[career:ke-toan-doanh-nghiep|Kế toán doanh nghiệp]] thường tham gia."
+        }
+      ]
+    },
+    {
+      "id": "bo-phan-tham-gia",
+      "type": "organization-map",
+      "heading": "Các bộ phận tham gia và trách nhiệm chính",
+      "groups": [
+        {
+          "name": "Kinh doanh",
+          "description": "Tiếp nhận nhu cầu và xác nhận điều kiện bán.",
+          "responsibilities": [
+            "Làm rõ sản phẩm.",
+            "Kiểm tra giá.",
+            "Tạo đơn hàng.",
+            "Thông báo thay đổi."
+          ]
+        },
+        {
+          "name": "Chăm sóc khách hàng",
+          "description": "Theo dõi trạng thái và hỗ trợ khách hàng.",
+          "responsibilities": [
+            "Xác nhận giao nhận.",
+            "Cập nhật trạng thái.",
+            "Tiếp nhận thay đổi.",
+            "Xử lý khiếu nại."
+          ]
+        },
+        {
+          "name": "Kế hoạch và tồn kho",
+          "description": "Xác định khả năng đáp ứng.",
+          "responsibilities": [
+            "Kiểm tra tồn kho.",
+            "Xác nhận lịch sản xuất.",
+            "Phân bổ hàng.",
+            "Cập nhật ngày giao."
+          ]
+        },
+        {
+          "name": "Kho vận",
+          "description": "Chuẩn bị hàng đúng yêu cầu.",
+          "responsibilities": [
+            "Nhận lệnh xuất.",
+            "Soạn và kiểm đếm.",
+            "Đóng gói.",
+            "Bàn giao vận chuyển."
+          ]
+        },
+        {
+          "name": "Logistics",
+          "description": "Tổ chức giao hàng.",
+          "responsibilities": [
+            "Lập tuyến.",
+            "Theo dõi hành trình.",
+            "Thu bằng chứng giao hàng.",
+            "Xử lý giao thất bại."
+          ]
+        },
+        {
+          "name": "Kế toán",
+          "description": "Kiểm soát hóa đơn và công nợ.",
+          "responsibilities": [
+            "Kiểm tra tín dụng.",
+            "Phát hành hóa đơn.",
+            "Theo dõi thanh toán.",
+            "Đối soát hàng trả."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-chi-tiet",
+      "type": "steps",
+      "heading": "Các bước trong quy trình",
+      "items": [
+        {
+          "title": "Tiếp nhận yêu cầu",
+          "description": "Ghi nhận thông tin khách hàng và sản phẩm."
+        },
+        {
+          "title": "Kiểm tra điều kiện bán",
+          "description": "Xác nhận giá, tín dụng, tồn kho và khả năng đáp ứng."
+        },
+        {
+          "title": "Xác nhận đơn",
+          "description": "Chốt ngày giao và điều kiện."
+        },
+        {
+          "title": "Chuẩn bị hàng",
+          "description": "Phân bổ tồn kho hoặc sản xuất bổ sung."
+        },
+        {
+          "title": "Soạn và đóng gói",
+          "description": "Kiểm tra và chuẩn bị chứng từ."
+        },
+        {
+          "title": "Giao hàng",
+          "description": "Theo dõi và xác nhận giao nhận."
+        },
+        {
+          "title": "Hóa đơn và thanh toán",
+          "description": "Ghi nhận doanh thu và công nợ."
+        },
+        {
+          "title": "Hậu mãi",
+          "description": "Xử lý đổi trả, khiếu nại và sai lệch."
+        }
+      ]
+    },
+    {
+      "id": "vi-tri-tham-gia",
+      "type": "career-list",
+      "heading": "Các vị trí thường tham gia quy trình",
+      "items": [
+        {
+          "title": "Nhân viên kinh doanh B2B",
+          "note": "Tư vấn và xác nhận đơn hàng.",
+          "careerSlug": "ban-hang-doanh-nghiep-b2b"
+        },
+        {
+          "title": "Nhân viên bán hàng B2C",
+          "note": "Tiếp nhận đơn bán lẻ.",
+          "careerSlug": "ban-hang-tieu-dung-b2c"
+        },
+        {
+          "title": "Chuyên viên chăm sóc khách hàng",
+          "note": "Cập nhật trạng thái và xử lý yêu cầu.",
+          "careerSlug": "cham-soc-khach-hang"
+        },
+        {
+          "title": "Chuyên viên kho vận",
+          "note": "Soạn và bàn giao hàng.",
+          "careerSlug": "kho-van"
+        },
+        {
+          "title": "Chuyên viên logistics",
+          "note": "Tổ chức giao nhận.",
+          "careerSlug": "logistics"
+        },
+        {
+          "title": "Kế toán bán hàng",
+          "note": "Phát hành hóa đơn và theo dõi công nợ.",
+          "careerSlug": "ke-toan-doanh-nghiep"
+        }
+      ]
+    },
+    {
+      "id": "bang-so-sanh",
+      "type": "comparison-table",
+      "heading": "Đơn hàng B2B khác đơn hàng bán lẻ như thế nào?",
+      "columns": [
+        "B2B",
+        "Bán lẻ"
+      ],
+      "rows": [
+        {
+          "label": "Quy mô",
+          "values": [
+            "Lớn và có điều kiện riêng",
+            "Nhỏ và tiêu chuẩn hóa"
+          ]
+        },
+        {
+          "label": "Giá",
+          "values": [
+            "Có thể đàm phán",
+            "Thường theo giá niêm yết"
+          ]
+        },
+        {
+          "label": "Giao nhận",
+          "values": [
+            "Phức tạp hơn",
+            "Thường giao nhanh"
+          ]
+        },
+        {
+          "label": "Thanh toán",
+          "values": [
+            "Có thể thanh toán sau",
+            "Thường thanh toán ngay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Nếu bạn quan tâm đến các công việc trong vận hành, logistics hoặc chăm sóc khách hàng, hãy dùng [[tool:career-direction|Định hướng nghề nghiệp]] để khám phá những nhóm nghề phù hợp với sở thích và năng lực của mình."
+    }
+  ],
+  "relatedCareers": [
+    "ban-hang-doanh-nghiep-b2b",
+    "ban-hang-tieu-dung-b2c",
+    "cham-soc-khach-hang",
+    "kho-van",
+    "logistics",
+    "ke-toan-doanh-nghiep"
+  ],
+  "relatedFields": [
+    "ban-hang-phat-trien-kinh-doanh-dich-vu-khach-hang",
+    "logistics-chuoi-cung-ung-ngoai-thuong"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [
+    "co-cau-to-chuc-cong-ty-logistics"
+  ],
+  "faq": [
+    {
+      "question": "Khi nào đơn hàng hoàn tất?",
+      "answer": "Khi đã giao, chứng từ hoàn chỉnh và thanh toán được ghi nhận."
+    },
+    {
+      "question": "Ai chịu trách nhiệm khi giao sai?",
+      "answer": "Cần xác định điểm phát sinh ở bán hàng, kho, dữ liệu hoặc vận chuyển."
+    },
+    {
+      "question": "Có nên sửa đơn sau xác nhận?",
+      "answer": "Có thể, nhưng cần quy định thời điểm khóa và phê duyệt."
+    },
+    {
+      "question": "Thiếu tồn kho xử lý thế nào?",
+      "answer": "Xác nhận lại ngày giao, phân bổ, sản xuất hoặc mua bổ sung."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

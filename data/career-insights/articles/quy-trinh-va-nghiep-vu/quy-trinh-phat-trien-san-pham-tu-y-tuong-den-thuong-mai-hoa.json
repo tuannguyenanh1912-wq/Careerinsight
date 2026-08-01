@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "quy-trinh-phat-trien-san-pham-tu-y-tuong-den-thuong-mai-hoa",
+  "category": "quy-trinh-va-nghiep-vu",
+  "title": "Quy trình phát triển sản phẩm từ ý tưởng đến thương mại hóa",
+  "summary": "Tìm hiểu các giai đoạn phát triển sản phẩm, bộ phận tham gia và cách phối hợp từ phát hiện nhu cầu đến ra mắt và cải tiến.",
+  "seo": {
+    "title": "Quy trình phát triển sản phẩm từ ý tưởng đến thương mại hóa",
+    "description": "Tìm hiểu các giai đoạn phát triển sản phẩm, bộ phận tham gia và cách phối hợp từ phát hiện nhu cầu đến ra mắt và cải tiến."
+  },
+  "publishedAt": "2026-07-29",
+  "updatedAt": "2026-07-29",
+  "reviewedAt": "2026-07-29",
+  "keyFacts": [
+    {
+      "label": "Điểm bắt đầu",
+      "value": "Nhu cầu khách hàng, vấn đề thị trường hoặc cơ hội cải tiến"
+    },
+    {
+      "label": "Giai đoạn chính",
+      "value": "Khám phá, xác định, phát triển, thử nghiệm, ra mắt và cải tiến"
+    },
+    {
+      "label": "Bộ phận tham gia",
+      "value": "Sản phẩm, R&D, marketing, tài chính, chuỗi cung ứng và chất lượng"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Kiểm chứng nhu cầu sớm, quản lý phạm vi, chi phí và phối hợp đa chức năng"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Phát triển sản phẩm là quá trình chuyển một nhu cầu hoặc cơ hội thành sản phẩm có thể cung cấp và tạo giá trị kinh doanh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Không phải mọi ý tưởng đều đi đến thương mại hóa; doanh nghiệp cần đánh giá nhu cầu, khả năng kỹ thuật, chi phí và rủi ro."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:product-manager|Quản lý sản phẩm]], [[career:rd-nghien-cuu-phat-trien|R&D]], [[career:nghien-cuu-thi-truong|Nghiên cứu thị trường]] và [[career:digital-marketing|Digital Marketing]] thường cùng tham gia."
+        }
+      ]
+    },
+    {
+      "id": "bo-phan-tham-gia",
+      "type": "organization-map",
+      "heading": "Các bộ phận tham gia và trách nhiệm chính",
+      "groups": [
+        {
+          "name": "Quản lý sản phẩm",
+          "description": "Xác định bài toán, phạm vi và tiêu chí thành công.",
+          "responsibilities": [
+            "Thu thập nhu cầu.",
+            "Ưu tiên yêu cầu.",
+            "Quản lý thay đổi.",
+            "Điều phối quyết định."
+          ]
+        },
+        {
+          "name": "Nghiên cứu và marketing",
+          "description": "Cung cấp dữ liệu thị trường và kế hoạch thương mại hóa.",
+          "responsibilities": [
+            "Nghiên cứu khách hàng.",
+            "Đánh giá đối thủ.",
+            "Thử nghiệm thông điệp.",
+            "Lập kế hoạch ra mắt."
+          ]
+        },
+        {
+          "name": "R&D và kỹ thuật",
+          "description": "Chuyển yêu cầu thành giải pháp khả thi.",
+          "responsibilities": [
+            "Phát triển mẫu thử.",
+            "Kiểm tra kỹ thuật.",
+            "Xử lý lỗi.",
+            "Chuyển giao tài liệu."
+          ]
+        },
+        {
+          "name": "Tài chính và pháp lý",
+          "description": "Đánh giá hiệu quả và yêu cầu tuân thủ.",
+          "responsibilities": [
+            "Ước tính chi phí.",
+            "Xây dựng kịch bản doanh thu.",
+            "Rà soát pháp lý.",
+            "Theo dõi ngân sách."
+          ]
+        },
+        {
+          "name": "Chuỗi cung ứng và vận hành",
+          "description": "Chuẩn bị năng lực sản xuất và phân phối.",
+          "responsibilities": [
+            "Tìm nguồn cung.",
+            "Lập kế hoạch công suất.",
+            "Tổ chức sản xuất thử.",
+            "Chuẩn hóa vận hành."
+          ]
+        },
+        {
+          "name": "Chất lượng và dịch vụ khách hàng",
+          "description": "Kiểm soát đầu ra và phản hồi thị trường.",
+          "responsibilities": [
+            "Thiết lập tiêu chuẩn.",
+            "Theo dõi lỗi.",
+            "Phân tích khiếu nại.",
+            "Đề xuất cải tiến."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-chi-tiet",
+      "type": "steps",
+      "heading": "Các bước trong quy trình",
+      "items": [
+        {
+          "title": "Phát hiện cơ hội",
+          "description": "Thu thập vấn đề, dữ liệu và ý tưởng."
+        },
+        {
+          "title": "Sàng lọc",
+          "description": "Đánh giá chiến lược, nhu cầu, kỹ thuật và hiệu quả."
+        },
+        {
+          "title": "Lập kế hoạch",
+          "description": "Xác định phạm vi, nguồn lực, ngân sách và tiến độ."
+        },
+        {
+          "title": "Phát triển mẫu",
+          "description": "Tạo mẫu thử hoặc phiên bản thử nghiệm."
+        },
+        {
+          "title": "Kiểm chứng",
+          "description": "Đánh giá kỹ thuật, trải nghiệm, chi phí và thị trường."
+        },
+        {
+          "title": "Chuẩn bị thương mại hóa",
+          "description": "Hoàn thiện nguồn cung, định giá, kênh và tài liệu."
+        },
+        {
+          "title": "Ra mắt",
+          "description": "Triển khai bán hàng, marketing và hỗ trợ."
+        },
+        {
+          "title": "Cải tiến",
+          "description": "Theo dõi dữ liệu và điều chỉnh sản phẩm."
+        }
+      ]
+    },
+    {
+      "id": "vi-tri-tham-gia",
+      "type": "career-list",
+      "heading": "Các vị trí thường tham gia quy trình",
+      "items": [
+        {
+          "title": "Quản lý sản phẩm",
+          "note": "Định hướng và ưu tiên sản phẩm.",
+          "careerSlug": "product-manager"
+        },
+        {
+          "title": "Chuyên viên R&D",
+          "note": "Nghiên cứu và thử nghiệm.",
+          "careerSlug": "rd-nghien-cuu-phat-trien"
+        },
+        {
+          "title": "Chuyên viên nghiên cứu thị trường",
+          "note": "Phân tích khách hàng và đối thủ.",
+          "careerSlug": "nghien-cuu-thi-truong"
+        },
+        {
+          "title": "Chuyên viên marketing",
+          "note": "Xây dựng định vị và kế hoạch ra mắt.",
+          "careerSlug": "digital-marketing"
+        },
+        {
+          "title": "Chuyên viên tài chính",
+          "note": "Đánh giá chi phí và hiệu quả.",
+          "careerSlug": "tai-chinh-doanh-nghiep"
+        },
+        {
+          "title": "Chuyên viên chuỗi cung ứng",
+          "note": "Chuẩn bị nguồn cung và phân phối.",
+          "careerSlug": "supply-chain-quan-ly-chuoi-cung-ung"
+        }
+      ]
+    },
+    {
+      "id": "bang-so-sanh",
+      "type": "comparison-table",
+      "heading": "Phát triển sản phẩm mới khác cải tiến sản phẩm hiện có như thế nào?",
+      "columns": [
+        "Sản phẩm mới",
+        "Cải tiến sản phẩm"
+      ],
+      "rows": [
+        {
+          "label": "Mức độ bất định",
+          "values": [
+            "Cao hơn",
+            "Thấp hơn"
+          ]
+        },
+        {
+          "label": "Phạm vi đầu tư",
+          "values": [
+            "Có thể cần năng lực mới",
+            "Thường tận dụng năng lực hiện có"
+          ]
+        },
+        {
+          "label": "Thời gian",
+          "values": [
+            "Thường dài hơn",
+            "Có thể nhanh hơn"
+          ]
+        },
+        {
+          "label": "Rủi ro",
+          "values": [
+            "Sai nhu cầu hoặc giải pháp",
+            "Cải tiến không đủ giá trị"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Muốn biết những nghề nào tham gia vào quá trình phát triển sản phẩm và vai trò của từng vị trí? Hãy dùng [[tool:career-direction|Định hướng nghề nghiệp]] để khám phá các nhóm nghề phù hợp hoặc [[tool:ai-career|AI và nghề nghiệp]] để xem AI đang hỗ trợ từng giai đoạn của quy trình này như thế nào."
+    }
+  ],
+  "relatedCareers": [
+    "product-manager",
+    "rd-nghien-cuu-phat-trien",
+    "nghien-cuu-thi-truong",
+    "digital-marketing",
+    "tai-chinh-doanh-nghiep",
+    "supply-chain-quan-ly-chuoi-cung-ung"
+  ],
+  "relatedFields": [
+    "marketing-truyen-thong-kinh-te-so",
+    "co-khi-che-tao-san-xuat-cong-nghiep"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [
+    "co-cau-to-chuc-doanh-nghiep-san-xuat-hang-tieu-dung"
+  ],
+  "faq": [
+    {
+      "question": "Quy trình có luôn bắt đầu từ ý tưởng không?",
+      "answer": "Không, có thể bắt đầu từ vấn đề khách hàng hoặc dữ liệu."
+    },
+    {
+      "question": "MVP có bắt buộc không?",
+      "answer": "Không, nhưng hữu ích để kiểm chứng sớm."
+    },
+    {
+      "question": "Bộ phận nào chịu trách nhiệm chính?",
+      "answer": "Tùy doanh nghiệp, thường là quản lý sản phẩm hoặc R&D."
+    },
+    {
+      "question": "Khi nào nên dừng?",
+      "answer": "Khi nhu cầu, hiệu quả hoặc tính khả thi không đủ rõ."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "quy-trinh-tuyen-dung-trong-doanh-nghiep",
+  "category": "quy-trinh-va-nghiep-vu",
+  "title": "Quy trình tuyển dụng trong doanh nghiệp",
+  "summary": "Tìm hiểu các bước tuyển dụng từ xác định nhu cầu, tìm ứng viên, phỏng vấn đến đề nghị và tiếp nhận nhân sự.",
+  "seo": {
+    "title": "Quy trình tuyển dụng trong doanh nghiệp",
+    "description": "Tìm hiểu các bước tuyển dụng từ xác định nhu cầu, tìm ứng viên, phỏng vấn đến đề nghị và tiếp nhận nhân sự."
+  },
+  "publishedAt": "2026-07-29",
+  "updatedAt": "2026-07-29",
+  "reviewedAt": "2026-07-29",
+  "keyFacts": [
+    {
+      "label": "Điểm bắt đầu",
+      "value": "Nhu cầu nhân sự được xác nhận về mục tiêu, ngân sách và thời gian"
+    },
+    {
+      "label": "Giai đoạn chính",
+      "value": "Yêu cầu, tìm nguồn, sàng lọc, phỏng vấn, đề nghị và tiếp nhận"
+    },
+    {
+      "label": "Bên tham gia",
+      "value": "Tuyển dụng, quản lý trực tiếp, HRBP, tài chính và ứng viên"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Tiêu chí rõ, đánh giá nhất quán và trải nghiệm ứng viên"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Tuyển dụng là quy trình tìm kiếm, đánh giá và lựa chọn người phù hợp với công việc và tổ chức."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quy trình cần bắt đầu từ nhu cầu kinh doanh và tiêu chí rõ ràng để hạn chế đánh giá cảm tính."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:tuyen-dung-talent-acquisition|Tuyển dụng]], [[career:hrbp|HRBP]], [[career:compensation-benefits|C&B]] và [[career:ld-dao-tao-phat-trien|L&D]] có thể tham gia."
+        }
+      ]
+    },
+    {
+      "id": "bo-phan-tham-gia",
+      "type": "organization-map",
+      "heading": "Các bộ phận tham gia và trách nhiệm chính",
+      "groups": [
+        {
+          "name": "Quản lý tuyển dụng",
+          "description": "Xác định yêu cầu chuyên môn.",
+          "responsibilities": [
+            "Làm rõ kết quả kỳ vọng.",
+            "Xác định năng lực.",
+            "Phỏng vấn chuyên môn.",
+            "Chuẩn bị tiếp nhận."
+          ]
+        },
+        {
+          "name": "Talent Acquisition",
+          "description": "Quản lý luồng ứng viên.",
+          "responsibilities": [
+            "Tư vấn mô tả công việc.",
+            "Tìm nguồn.",
+            "Sàng lọc.",
+            "Điều phối lịch và phản hồi."
+          ]
+        },
+        {
+          "name": "HRBP",
+          "description": "Kết nối nhu cầu với cơ cấu và chính sách.",
+          "responsibilities": [
+            "Đánh giá ưu tiên.",
+            "Rà soát cấp bậc.",
+            "Tư vấn văn hóa.",
+            "Theo dõi thử việc."
+          ]
+        },
+        {
+          "name": "Tài chính",
+          "description": "Kiểm soát ngân sách.",
+          "responsibilities": [
+            "Xác nhận ngân sách.",
+            "Đánh giá chi phí.",
+            "Phê duyệt biên chế.",
+            "Theo dõi kế hoạch."
+          ]
+        },
+        {
+          "name": "Hội đồng phỏng vấn",
+          "description": "Đánh giá ứng viên theo tiêu chí.",
+          "responsibilities": [
+            "Sử dụng câu hỏi chuẩn.",
+            "Ghi nhận bằng chứng.",
+            "So sánh kết quả.",
+            "Đưa ra khuyến nghị."
+          ]
+        },
+        {
+          "name": "Đơn vị tiếp nhận",
+          "description": "Chuẩn bị hội nhập.",
+          "responsibilities": [
+            "Chuẩn bị thiết bị.",
+            "Chỉ định người hướng dẫn.",
+            "Xác định mục tiêu đầu kỳ.",
+            "Theo dõi thử việc."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-chi-tiet",
+      "type": "steps",
+      "heading": "Các bước trong quy trình",
+      "items": [
+        {
+          "title": "Xác nhận nhu cầu",
+          "description": "Làm rõ lý do tuyển, số lượng, ngân sách và thời gian."
+        },
+        {
+          "title": "Phân tích vị trí",
+          "description": "Xác định nhiệm vụ, năng lực và tiêu chí."
+        },
+        {
+          "title": "Lập kế hoạch tìm nguồn",
+          "description": "Chọn kênh, thông điệp và phương pháp đánh giá."
+        },
+        {
+          "title": "Thu hút ứng viên",
+          "description": "Đăng tuyển, tìm kiếm và khai thác giới thiệu."
+        },
+        {
+          "title": "Sàng lọc",
+          "description": "Kiểm tra điều kiện, kinh nghiệm và động lực."
+        },
+        {
+          "title": "Phỏng vấn",
+          "description": "Đánh giá theo tiêu chí thống nhất."
+        },
+        {
+          "title": "Đề nghị",
+          "description": "Tổng hợp kết quả và thống nhất điều kiện."
+        },
+        {
+          "title": "Tiếp nhận",
+          "description": "Chuẩn bị hội nhập và mục tiêu thử việc."
+        }
+      ]
+    },
+    {
+      "id": "vi-tri-tham-gia",
+      "type": "career-list",
+      "heading": "Các vị trí thường tham gia quy trình",
+      "items": [
+        {
+          "title": "Chuyên viên tuyển dụng",
+          "note": "Tìm nguồn và điều phối tuyển chọn.",
+          "careerSlug": "tuyen-dung-talent-acquisition"
+        },
+        {
+          "title": "HRBP",
+          "note": "Tư vấn nhu cầu và cơ cấu.",
+          "careerSlug": "hrbp"
+        },
+        {
+          "title": "Chuyên viên C&B",
+          "note": "Tư vấn khung lương và phúc lợi.",
+          "careerSlug": "compensation-benefits"
+        },
+        {
+          "title": "Chuyên viên L&D",
+          "note": "Hỗ trợ hội nhập và phát triển.",
+          "careerSlug": "ld-dao-tao-phat-trien"
+        },
+        {
+          "title": "Quản lý trực tiếp",
+          "note": "Đánh giá chuyên môn."
+        }
+      ]
+    },
+    {
+      "id": "bang-so-sanh",
+      "type": "comparison-table",
+      "heading": "Tuyển dụng nội bộ khác tuyển dụng bên ngoài như thế nào?",
+      "columns": [
+        "Nội bộ",
+        "Bên ngoài"
+      ],
+      "rows": [
+        {
+          "label": "Nguồn",
+          "values": [
+            "Nhân sự hiện có",
+            "Thị trường lao động"
+          ]
+        },
+        {
+          "label": "Dữ liệu đánh giá",
+          "values": [
+            "Có dữ liệu hiệu suất",
+            "Phụ thuộc hồ sơ và phỏng vấn"
+          ]
+        },
+        {
+          "label": "Hội nhập",
+          "values": [
+            "Thường nhanh hơn",
+            "Thường lâu hơn"
+          ]
+        },
+        {
+          "label": "Rủi ro",
+          "values": [
+            "Tạo khoảng trống vị trí cũ",
+            "Không phù hợp văn hóa hoặc kỳ vọng"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Nếu bạn đang tìm hiểu cách doanh nghiệp xây dựng đội ngũ nhân sự, hãy dùng [[tool:hiring-plan|Kế hoạch tuyển dụng]] để khám phá quy trình tuyển dụng, kế hoạch nhân sự và các tiêu chí đánh giá ứng viên."
+    }
+  ],
+  "relatedCareers": [
+    "tuyen-dung-talent-acquisition",
+    "hrbp",
+    "compensation-benefits",
+    "ld-dao-tao-phat-trien"
+  ],
+  "relatedFields": [
+    "nhan-su-hanh-chinh-phap-ly-doanh-nghiep"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [],
+  "faq": [
+    {
+      "question": "Nên có bao nhiêu vòng phỏng vấn?",
+      "answer": "Đủ để đánh giá yêu cầu quan trọng nhưng không tạo độ trễ."
+    },
+    {
+      "question": "Ai quyết định tuyển?",
+      "answer": "Thường là quản lý tuyển dụng với tư vấn của nhân sự."
+    },
+    {
+      "question": "Có nên dùng câu hỏi giống nhau?",
+      "answer": "Nên có nhóm câu hỏi cốt lõi để so sánh công bằng."
+    },
+    {
+      "question": "Khi nào kiểm tra tham chiếu?",
+      "answer": "Với vị trí nhạy cảm, quản lý hoặc cần xác minh thêm."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

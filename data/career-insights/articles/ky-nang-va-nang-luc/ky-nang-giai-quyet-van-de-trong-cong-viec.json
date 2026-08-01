@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "ky-nang-giai-quyet-van-de-trong-cong-viec",
+  "category": "ky-nang-va-nang-luc",
+  "title": "Kỹ năng giải quyết vấn đề trong công việc",
+  "summary": "Tìm hiểu cách xác định đúng vấn đề, tìm nguyên nhân, đánh giá phương án và kiểm tra hiệu quả sau khi xử lý.",
+  "seo": {
+    "title": "Kỹ năng giải quyết vấn đề trong công việc",
+    "description": "Khám phá kỹ năng giải quyết vấn đề trong công việc từ xác định nguyên nhân đến lựa chọn và kiểm chứng giải pháp."
+  },
+  "publishedAt": "2026-07-29",
+  "updatedAt": "2026-07-29",
+  "reviewedAt": "2026-07-29",
+  "keyFacts": [
+    {
+      "label": "Mục tiêu",
+      "value": "Giải quyết nguyên nhân có tác động thay vì chỉ xử lý triệu chứng"
+    },
+    {
+      "label": "Các bước chính",
+      "value": "Xác định, thu thập dữ liệu, phân tích, lựa chọn, thực hiện và kiểm chứng"
+    },
+    {
+      "label": "Công cụ hỗ trợ",
+      "value": "5 Why, sơ đồ nguyên nhân, Pareto, giả thuyết và thử nghiệm"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Tách dữ kiện khỏi giả định và theo dõi kết quả sau hành động"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Giải quyết vấn đề là năng lực nhận diện khoảng cách giữa hiện trạng và kết quả mong muốn, sau đó tìm cách thu hẹp khoảng cách đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhiều vấn đề kéo dài vì tổ chức xử lý triệu chứng, ra quyết định quá sớm hoặc không kiểm tra hiệu quả sau khi hành động."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:data-analyst|Data Analyst]], [[career:qaqc-nha-may|QA/QC nhà máy]], [[career:bao-tri-cong-nghiep|Bảo trì công nghiệp]], [[career:cham-soc-khach-hang|Chăm sóc khách hàng]] và [[career:business-analyst|Business Analyst]] thường sử dụng kỹ năng này."
+        }
+      ]
+    },
+    {
+      "id": "nhom-ky-nang",
+      "type": "organization-map",
+      "heading": "Các nhóm kỹ năng và năng lực cốt lõi",
+      "groups": [
+        {
+          "name": "Xác định vấn đề",
+          "description": "Mô tả rõ điều gì đang xảy ra, ở đâu, khi nào và ảnh hưởng thế nào.",
+          "responsibilities": [
+            "So sánh hiện trạng với tiêu chuẩn.",
+            "Khoanh vùng phạm vi.",
+            "Xác định mức độ ảnh hưởng.",
+            "Tránh mô tả bằng giải pháp có sẵn."
+          ]
+        },
+        {
+          "name": "Thu thập dữ liệu",
+          "description": "Tìm bằng chứng đủ để hiểu vấn đề.",
+          "responsibilities": [
+            "Xác định dữ liệu cần thiết.",
+            "Kiểm tra độ tin cậy của nguồn.",
+            "Quan sát quy trình thực tế.",
+            "Tách dữ kiện khỏi nhận định."
+          ]
+        },
+        {
+          "name": "Phân tích nguyên nhân",
+          "description": "Xác định điều kiện tạo ra vấn đề.",
+          "responsibilities": [
+            "Liệt kê nguyên nhân tiềm năng.",
+            "Nhóm nguyên nhân theo hệ thống.",
+            "Kiểm tra giả thuyết.",
+            "Phân biệt nguyên nhân gốc và yếu tố góp phần."
+          ]
+        },
+        {
+          "name": "Đánh giá phương án",
+          "description": "So sánh giải pháp theo hiệu quả, chi phí, thời gian và rủi ro.",
+          "responsibilities": [
+            "Tạo nhiều lựa chọn.",
+            "Xác định tiêu chí đánh giá.",
+            "Ước tính tác động.",
+            "Chọn phương án có thể kiểm chứng."
+          ]
+        },
+        {
+          "name": "Thực hiện",
+          "description": "Chuyển giải pháp thành kế hoạch hành động.",
+          "responsibilities": [
+            "Xác định người phụ trách.",
+            "Thiết lập thời hạn.",
+            "Chuẩn bị nguồn lực.",
+            "Truyền thông thay đổi."
+          ]
+        },
+        {
+          "name": "Kiểm chứng và chuẩn hóa",
+          "description": "Đánh giá xem vấn đề có thực sự được giải quyết hay không.",
+          "responsibilities": [
+            "So sánh kết quả trước và sau.",
+            "Theo dõi tác dụng phụ.",
+            "Chuẩn hóa cách làm mới.",
+            "Ghi lại bài học."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cach-phat-trien",
+      "type": "steps",
+      "heading": "Cách phát triển từng bước",
+      "items": [
+        {
+          "title": "Viết vấn đề bằng dữ kiện",
+          "description": "Mô tả điều gì, ở đâu, khi nào, mức độ và tác động."
+        },
+        {
+          "title": "Xác định dữ liệu tối thiểu",
+          "description": "Chỉ thu thập dữ liệu cần để kiểm tra giả thuyết quan trọng."
+        },
+        {
+          "title": "Tạo bản đồ nguyên nhân",
+          "description": "Liệt kê con người, quy trình, công cụ, dữ liệu và môi trường."
+        },
+        {
+          "title": "Ưu tiên nguyên nhân",
+          "description": "Tập trung vào nguyên nhân có bằng chứng và tác động lớn."
+        },
+        {
+          "title": "Thử nghiệm nhỏ",
+          "description": "Kiểm tra giải pháp ở quy mô giới hạn trước khi triển khai rộng."
+        },
+        {
+          "title": "Theo dõi chỉ số",
+          "description": "Đặt chỉ số thành công và thời gian quan sát."
+        },
+        {
+          "title": "Chuẩn hóa",
+          "description": "Cập nhật quy trình, hướng dẫn hoặc hệ thống để ngăn vấn đề lặp lại."
+        }
+      ]
+    },
+    {
+      "id": "vi-tri-ap-dung",
+      "type": "career-list",
+      "heading": "Các vị trí có thể áp dụng",
+      "items": [
+        {
+          "title": "Data Analyst",
+          "note": "Phân tích dữ liệu để nhận diện xu hướng và nguyên nhân.",
+          "careerSlug": "data-analyst"
+        },
+        {
+          "title": "Business Analyst",
+          "note": "Phân tích vấn đề nghiệp vụ và đề xuất cải tiến.",
+          "careerSlug": "business-analyst"
+        },
+        {
+          "title": "Kỹ sư QA/QC",
+          "note": "Điều tra sai lỗi và hành động khắc phục.",
+          "careerSlug": "qaqc-nha-may"
+        },
+        {
+          "title": "Kỹ sư bảo trì",
+          "note": "Phân tích nguyên nhân sự cố thiết bị.",
+          "careerSlug": "bao-tri-cong-nghiep"
+        },
+        {
+          "title": "Chuyên viên chăm sóc khách hàng",
+          "note": "Xử lý vấn đề và khiếu nại của khách hàng.",
+          "careerSlug": "cham-soc-khach-hang"
+        },
+        {
+          "title": "Quản lý sản xuất",
+          "note": "Xử lý sai lệch về chất lượng, sản lượng và tiến độ.",
+          "careerSlug": "quan-ly-san-xuat"
+        }
+      ]
+    },
+    {
+      "id": "bang-so-sanh",
+      "type": "comparison-table",
+      "heading": "Xử lý triệu chứng khác giải quyết nguyên nhân như thế nào?",
+      "columns": [
+        "Xử lý triệu chứng",
+        "Giải quyết nguyên nhân"
+      ],
+      "rows": [
+        {
+          "label": "Mục tiêu",
+          "values": [
+            "Khôi phục nhanh tình trạng tạm thời",
+            "Ngăn vấn đề lặp lại"
+          ]
+        },
+        {
+          "label": "Thời gian",
+          "values": [
+            "Thường nhanh hơn",
+            "Cần thêm thời gian phân tích"
+          ]
+        },
+        {
+          "label": "Dữ liệu",
+          "values": [
+            "Có thể dựa trên biểu hiện trước mắt",
+            "Cần bằng chứng và kiểm chứng"
+          ]
+        },
+        {
+          "label": "Kết quả",
+          "values": [
+            "Vấn đề có thể quay lại",
+            "Quy trình hoặc hệ thống được cải thiện"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Kỹ năng giải quyết vấn đề quan trọng ở hầu hết mọi nghề. Hãy dùng [[tool:career-direction|Định hướng nghề nghiệp]] để khám phá những nhóm nghề phù hợp với thế mạnh của bạn."
+    }
+  ],
+  "relatedCareers": [
+    "data-analyst",
+    "business-analyst",
+    "qaqc-nha-may",
+    "bao-tri-cong-nghiep",
+    "cham-soc-khach-hang",
+    "quan-ly-san-xuat"
+  ],
+  "relatedFields": [
+    "cong-nghe-thong-tin-du-lieu-ai",
+    "co-khi-che-tao-san-xuat-cong-nghiep",
+    "ban-hang-phat-trien-kinh-doanh-dich-vu-khach-hang"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [
+    "quy-trinh-san-xuat-trong-nha-may"
+  ],
+  "faq": [
+    {
+      "question": "Có phải mọi vấn đề đều cần phân tích nguyên nhân gốc?",
+      "answer": "Không. Vấn đề nhỏ, ít rủi ro có thể xử lý nhanh; vấn đề lặp lại hoặc ảnh hưởng lớn cần phân tích sâu."
+    },
+    {
+      "question": "Khi dữ liệu không đầy đủ nên làm gì?",
+      "answer": "Xác định giả thuyết, thu thập dữ liệu tối thiểu và thử nghiệm có kiểm soát."
+    },
+    {
+      "question": "5 Why có luôn tìm ra nguyên nhân đúng không?",
+      "answer": "Không. Đây là công cụ gợi mở và cần được kiểm chứng bằng dữ liệu."
+    },
+    {
+      "question": "Khi nào nên nhờ người khác tham gia?",
+      "answer": "Khi vấn đề liên quan nhiều bộ phận, cần chuyên môn khác hoặc có rủi ro cao."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

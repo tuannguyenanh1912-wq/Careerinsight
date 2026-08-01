@@ -42,13 +42,28 @@ export default function HiringPlanCareerPage({ data }: { data: StaticHiringCaree
   return (
     <main id="ci-hiring-career-page">
       <section className="ci-hiring-seo-hero">
-        <nav className="ci-hiring-seo-breadcrumb" aria-label="Breadcrumb">
-          <Link href="/cong-cu">Công cụ nghề nghiệp</Link>
-          <span>•</span>
-          <Link href="/cong-cu/ke-hoach-tuyen-dung">Kế hoạch tuyển dụng</Link>
-          <span>•</span>
-          <span>{profile.title}</span>
-        </nav>
+        <div className="ci-breadcrumb" aria-label="Breadcrumb">
+          <Link
+            href="/cong-cu"
+            className="ci-breadcrumb-badge"
+          >
+            Công cụ nghề nghiệp
+          </Link>
+
+          <span
+            className="ci-breadcrumb-separator"
+            aria-hidden="true"
+          >
+            •
+          </span>
+
+          <span
+            className="ci-breadcrumb-current"
+            aria-current="page"
+          >
+            Kế hoạch tuyển dụng
+          </span>
+        </div>
 
         <span className="ci-hiring-seo-eyebrow">Kế hoạch tuyển dụng theo nghề</span>
         <h1>Kế hoạch tuyển dụng {profile.title}</h1>

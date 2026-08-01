@@ -1,60 +1,23 @@
-import { ImageResponse } from "next/og";
-import { notFound } from "next/navigation";
-import { getGuide } from "@/lib/guides/registry";
+import { createOgImage, OG_SIZE } from "@/lib/seo/og-image";
+import { getGuideTitle } from "@/lib/seo/og-data";
 
-export const runtime = "edge";
-export const alt = "Hướng dẫn quản trị nhân sự CareerInsight.vn";
-export const size = { width: 1200, height: 630 };
+export const runtime = "nodejs";
+export const size = OG_SIZE;
 export const contentType = "image/png";
 
-type Props = {
+export default async function Image({
+  params,
+}: {
   params: Promise<{ slug: string }>;
-};
-
-export default async function OpenGraphImage({ params }: Props) {
+}) {
   const { slug } = await params;
-  const guide = getGuide("sep-va-hr", slug);
 
-  if (!guide) {
-    notFound();
-  }
-
-  return new ImageResponse(
-    (
-      <div
-        style={{
-          width: "100%",
-          height: "100%",
-          display: "flex",
-          flexDirection: "column",
-          justifyContent: "space-between",
-          padding: "64px 72px",
-          background:
-            "linear-gradient(135deg, #fffafd 0%, #fff0f7 62%, #f4c2d7 100%)",
-          color: "#182233",
-          fontFamily: "sans-serif",
-        }}
-      >
-        <div style={{ display: "flex", color: "#9f2958", fontSize: 28, fontWeight: 700 }}>
-          SẾP &amp; HR
-        </div>
-
-        <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
-          <div style={{ display: "flex", maxWidth: 1020, fontSize: 64, lineHeight: 1.08, fontWeight: 800 }}>
-            {guide.title}
-          </div>
-
-          <div style={{ display: "flex", maxWidth: 980, fontSize: 27, lineHeight: 1.45, color: "#334155" }}>
-            {guide.summary}
-          </div>
-        </div>
-
-        <div style={{ display: "flex", justifyContent: "space-between", fontSize: 24, color: "#5b6779" }}>
-          <span>CareerInsight.vn</span>
-          <span>Quản trị nhân sự thực tế</span>
-        </div>
-      </div>
-    ),
-    size,
-  );
+  return createOgImage({
+    eyebrow: "Sếp & HR",
+    title: getGuideTitle(slug),
+    description:
+      "Hướng dẫn thực tế, có cấu trúc rõ ràng và liên kết với dữ liệu nghề nghiệp.",
+    badge: "CareerInsight.vn",
+    accent: "#9b174f",
+  });
 }

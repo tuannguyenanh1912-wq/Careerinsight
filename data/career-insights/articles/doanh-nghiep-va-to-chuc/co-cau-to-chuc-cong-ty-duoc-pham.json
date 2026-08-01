@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "co-cau-to-chuc-cong-ty-duoc-pham",
+  "category": "doanh-nghiep-va-to-chuc",
+  "title": "Cơ cấu tổ chức công ty dược phẩm",
+  "summary": "Tìm hiểu cơ cấu tổ chức, chức năng phòng ban, vị trí việc làm và cách phối hợp trong công ty dược phẩm.",
+  "seo": {
+    "title": "Cơ cấu tổ chức công ty dược phẩm",
+    "description": "Tìm hiểu cơ cấu tổ chức, chức năng phòng ban, vị trí việc làm và cách phối hợp trong công ty dược phẩm."
+  },
+  "publishedAt": "2026-07-28",
+  "updatedAt": "2026-07-28",
+  "reviewedAt": "2026-07-28",
+  "keyFacts": [
+    {
+      "label": "Chuỗi hoạt động cốt lõi",
+      "value": "Nghiên cứu, đăng ký, sản xuất, chất lượng, phân phối và kinh doanh"
+    },
+    {
+      "label": "Mô hình tổ chức",
+      "value": "Kết hợp R&D, đăng ký, nhà máy, chất lượng, thương mại và chuỗi cung ứng"
+    },
+    {
+      "label": "Đầu ra chính",
+      "value": "Thuốc và sản phẩm chăm sóc sức khỏe đáp ứng tiêu chuẩn"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Tuân thủ chặt chẽ, truy xuất đầy đủ và chất lượng ổn định"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Công ty dược phẩm có thể nghiên cứu, sản xuất, nhập khẩu, phân phối hoặc kinh doanh thuốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Do ảnh hưởng trực tiếp đến sức khỏe, doanh nghiệp phải duy trì hệ thống chất lượng và hồ sơ pháp lý chặt chẽ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:duoc-si|Dược sĩ]], [[career:rd-nghien-cuu-phat-trien|R&D]], [[career:qaqc-nha-may|QA/QC nhà máy]] và [[career:logistics|Logistics]] thường phối hợp trong cùng chuỗi hoạt động."
+        }
+      ]
+    },
+    {
+      "id": "so-do-to-chuc",
+      "type": "organization-chart",
+      "heading": "Sơ đồ tổ chức điển hình",
+      "description": "Sơ đồ mang tính minh họa. Doanh nghiệp có thể tách, gộp hoặc tổ chức lại các bộ phận tùy quy mô, mô hình kinh doanh, phạm vi dịch vụ và mức độ chuyên môn hóa.",
+      "nodes": [
+        {
+          "id": "ceo",
+          "title": "Ban tổng giám đốc",
+          "description": "Điều hành danh mục sản phẩm và tuân thủ.",
+          "tone": "primary",
+          "badge": "Điều hành",
+          "icon": "building",
+          "metrics": [
+            "Chiến lược",
+            "Đầu tư",
+            "Rủi ro"
+          ]
+        },
+        {
+          "id": "rd",
+          "title": "R&D và đăng ký",
+          "parent": "ceo",
+          "description": "Phát triển sản phẩm và hồ sơ pháp lý.",
+          "tone": "secondary",
+          "badge": "Phát triển",
+          "icon": "file-check",
+          "metrics": [
+            "Nghiên cứu",
+            "Đăng ký",
+            "Chuyển giao"
+          ]
+        },
+        {
+          "id": "factory",
+          "title": "Sản xuất",
+          "parent": "ceo",
+          "description": "Tổ chức sản xuất và đóng gói.",
+          "tone": "secondary",
+          "badge": "Vận hành",
+          "icon": "building",
+          "metrics": [
+            "Sản xuất",
+            "Đóng gói",
+            "Bảo trì"
+          ]
+        },
+        {
+          "id": "quality",
+          "title": "Chất lượng",
+          "parent": "ceo",
+          "description": "Kiểm soát hệ thống và thành phẩm.",
+          "tone": "secondary",
+          "badge": "Kiểm soát",
+          "icon": "scale",
+          "metrics": [
+            "QA",
+            "QC",
+            "Thẩm định"
+          ]
+        },
+        {
+          "id": "supply",
+          "title": "Chuỗi cung ứng",
+          "parent": "ceo",
+          "description": "Quản lý mua hàng, kho và phân phối.",
+          "tone": "secondary",
+          "badge": "Cung ứng",
+          "icon": "users",
+          "metrics": [
+            "Thu mua",
+            "Kho",
+            "Logistics"
+          ]
+        },
+        {
+          "id": "commercial",
+          "title": "Kinh doanh và marketing",
+          "parent": "ceo",
+          "description": "Phát triển thị trường và kênh phân phối.",
+          "tone": "secondary",
+          "badge": "Thị trường",
+          "icon": "briefcase",
+          "metrics": [
+            "Marketing",
+            "Bán hàng",
+            "Phân phối"
+          ]
+        },
+        {
+          "id": "researcher",
+          "title": "Chuyên viên R&D",
+          "parent": "rd",
+          "icon": "briefcase",
+          "metrics": [
+            "Công thức",
+            "Thử nghiệm",
+            "Chuyển giao"
+          ]
+        },
+        {
+          "id": "production",
+          "title": "Quản lý sản xuất",
+          "parent": "factory",
+          "icon": "briefcase",
+          "metrics": [
+            "Điều hành ca",
+            "Sản lượng",
+            "Tuân thủ"
+          ]
+        },
+        {
+          "id": "qaqc",
+          "title": "Chuyên viên QA/QC",
+          "parent": "quality",
+          "icon": "briefcase",
+          "metrics": [
+            "Kiểm nghiệm",
+            "Hồ sơ",
+            "Sai lệch"
+          ]
+        },
+        {
+          "id": "pharmacist",
+          "title": "Dược sĩ kinh doanh",
+          "parent": "commercial",
+          "icon": "briefcase",
+          "metrics": [
+            "Thông tin sản phẩm",
+            "Hỗ trợ chuyên môn",
+            "Thị trường"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vai-tro-cac-bo-phan",
+      "type": "organization-map",
+      "heading": "Vai trò và chức năng của các bộ phận",
+      "groups": [
+        {
+          "name": "Ban tổng giám đốc",
+          "description": "Định hướng sản phẩm và đầu tư.",
+          "responsibilities": [
+            "Phê duyệt chiến lược.",
+            "Theo dõi chất lượng và doanh thu.",
+            "Quyết định đầu tư.",
+            "Duy trì tuân thủ."
+          ]
+        },
+        {
+          "name": "R&D và đăng ký",
+          "description": "Phát triển sản phẩm và hồ sơ.",
+          "responsibilities": [
+            "Nghiên cứu công thức.",
+            "Thử nghiệm và chuyển giao.",
+            "Chuẩn bị hồ sơ đăng ký.",
+            "Theo dõi thay đổi."
+          ]
+        },
+        {
+          "name": "Sản xuất",
+          "description": "Sản xuất và đóng gói.",
+          "responsibilities": [
+            "Lập kế hoạch ca.",
+            "Vận hành thiết bị.",
+            "Theo dõi năng suất.",
+            "Phối hợp bảo trì."
+          ]
+        },
+        {
+          "name": "Chất lượng",
+          "description": "Bảo đảm sản phẩm đáp ứng yêu cầu.",
+          "responsibilities": [
+            "Kiểm nghiệm nguyên liệu.",
+            "Duy trì hệ thống QA.",
+            "Quản lý sai lệch.",
+            "Thẩm định quy trình."
+          ]
+        },
+        {
+          "name": "Chuỗi cung ứng",
+          "description": "Bảo đảm nguyên liệu và phân phối.",
+          "responsibilities": [
+            "Mua hàng.",
+            "Lập kế hoạch cung ứng.",
+            "Quản lý kho.",
+            "Tổ chức logistics."
+          ]
+        },
+        {
+          "name": "Kinh doanh và hỗ trợ",
+          "description": "Đưa sản phẩm ra thị trường và cung cấp nguồn lực.",
+          "responsibilities": [
+            "Nghiên cứu thị trường.",
+            "Phát triển kênh bán.",
+            "Quản lý ngân sách.",
+            "Tuyển dụng và đào tạo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cac-vi-tri-pho-bien",
+      "type": "career-list",
+      "heading": "Các vị trí việc làm phổ biến trong công ty dược phẩm",
+      "items": [
+        {
+          "title": "Giám đốc nhà máy dược",
+          "note": "Chịu trách nhiệm sản xuất và tuân thủ."
+        },
+        {
+          "title": "Dược sĩ R&D",
+          "note": "Nghiên cứu công thức và hồ sơ.",
+          "careerSlug": "duoc-si"
+        },
+        {
+          "title": "Chuyên viên R&D",
+          "note": "Thử nghiệm và chuyển giao.",
+          "careerSlug": "rd-nghien-cuu-phat-trien"
+        },
+        {
+          "title": "Chuyên viên đăng ký thuốc",
+          "note": "Chuẩn bị hồ sơ pháp lý."
+        },
+        {
+          "title": "Quản lý sản xuất",
+          "note": "Điều hành sản xuất.",
+          "careerSlug": "quan-ly-san-xuat"
+        },
+        {
+          "title": "Chuyên viên QA/QC",
+          "note": "Kiểm soát hệ thống và kiểm nghiệm.",
+          "careerSlug": "qaqc-nha-may"
+        },
+        {
+          "title": "Chuyên viên thu mua",
+          "note": "Quản lý nguyên liệu.",
+          "careerSlug": "procurement"
+        },
+        {
+          "title": "Chuyên viên kho vận dược",
+          "note": "Quản lý bảo quản.",
+          "careerSlug": "kho-van"
+        },
+        {
+          "title": "Chuyên viên logistics",
+          "note": "Tổ chức phân phối.",
+          "careerSlug": "logistics"
+        },
+        {
+          "title": "Dược sĩ kinh doanh",
+          "note": "Hỗ trợ thông tin sản phẩm.",
+          "careerSlug": "duoc-si"
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-phoi-hop",
+      "type": "steps",
+      "heading": "Cách các bộ phận phối hợp từ nghiên cứu đến phân phối",
+      "items": [
+        {
+          "title": "Nghiên cứu nhu cầu",
+          "description": "Xác định cơ hội sản phẩm."
+        },
+        {
+          "title": "Phát triển và đăng ký",
+          "description": "Hoàn thiện công thức, quy trình và hồ sơ."
+        },
+        {
+          "title": "Chuẩn bị sản xuất",
+          "description": "Chuỗi cung ứng và nhà máy chuẩn bị đầu vào."
+        },
+        {
+          "title": "Sản xuất và kiểm nghiệm",
+          "description": "Sản xuất thực hiện, QC kiểm nghiệm."
+        },
+        {
+          "title": "Phê duyệt và phân phối",
+          "description": "QA giải phóng lô, kho và logistics phân phối."
+        },
+        {
+          "title": "Theo dõi sau thị trường",
+          "description": "Tổng hợp phản hồi và dữ liệu chất lượng."
+        }
+      ]
+    },
+    {
+      "id": "so-sanh-mo-hinh",
+      "type": "comparison-table",
+      "heading": "Công ty dược phẩm khác nhà máy thực phẩm như thế nào?",
+      "columns": [
+        "Công ty dược phẩm",
+        "Nhà máy thực phẩm"
+      ],
+      "rows": [
+        {
+          "label": "Tuân thủ",
+          "values": [
+            "Hồ sơ sản phẩm và quy trình rất chặt",
+            "Tập trung an toàn thực phẩm"
+          ]
+        },
+        {
+          "label": "Đầu ra",
+          "values": [
+            "Thuốc và sản phẩm sức khỏe",
+            "Thực phẩm và đồ uống"
+          ]
+        },
+        {
+          "label": "Hồ sơ",
+          "values": [
+            "Đăng ký, kiểm nghiệm, lô sản xuất",
+            "An toàn thực phẩm và truy xuất"
+          ]
+        },
+        {
+          "label": "Kênh bán",
+          "values": [
+            "Nhà thuốc, bệnh viện",
+            "Bán lẻ và phân phối"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Có thể dùng [[tool:career-compare|So sánh nghề]] để phân biệt các vị trí gần nhau hoặc dùng [[tool:career-growth|Kế hoạch thăng tiến]] để xây dựng lộ trình từ chuyên môn lên quản lý."
+    }
+  ],
+  "relatedCareers": [
+    "duoc-si",
+    "rd-nghien-cuu-phat-trien",
+    "qaqc-nha-may",
+    "quan-ly-san-xuat",
+    "procurement",
+    "kho-van",
+    "logistics"
+  ],
+  "relatedFields": [
+    "y-te-duoc-cham-soc-suc-khoe"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [
+    "co-cau-to-chuc-nha-may-thuc-pham"
+  ],
+  "faq": [
+    {
+      "question": "Công ty dược phẩm thường có những khối nào?",
+      "answer": "Thường gồm R&D, đăng ký, sản xuất, chất lượng, chuỗi cung ứng và kinh doanh."
+    },
+    {
+      "question": "Dược sĩ có thể làm ngoài nhà thuốc không?",
+      "answer": "Có thể làm R&D, đăng ký, QA/QC, sản xuất, kho hoặc kinh doanh."
+    },
+    {
+      "question": "QA và QC khác nhau thế nào?",
+      "answer": "QA quản lý hệ thống; QC thực hiện lấy mẫu và kiểm nghiệm."
+    },
+    {
+      "question": "Người mới có thể bắt đầu ở đâu?",
+      "answer": "Có thể bắt đầu ở R&D, QA/QC, sản xuất, đăng ký hoặc kho."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "quy-trinh-tu-van-va-ke-khai-thue-cho-doanh-nghiep",
+  "category": "quy-trinh-va-nghiep-vu",
+  "title": "Quy trình tư vấn và kê khai thuế cho doanh nghiệp",
+  "summary": "Tìm hiểu các bước tiếp nhận, rà soát, tư vấn, kê khai và theo dõi nghĩa vụ thuế của doanh nghiệp.",
+  "seo": {
+    "title": "Quy trình tư vấn và kê khai thuế cho doanh nghiệp",
+    "description": "Tìm hiểu các bước tiếp nhận, rà soát, tư vấn, kê khai và theo dõi nghĩa vụ thuế của doanh nghiệp."
+  },
+  "publishedAt": "2026-07-29",
+  "updatedAt": "2026-07-29",
+  "reviewedAt": "2026-07-29",
+  "keyFacts": [
+    {
+      "label": "Điểm bắt đầu",
+      "value": "Dữ liệu kế toán, giao dịch, hợp đồng và kỳ kê khai cần xử lý"
+    },
+    {
+      "label": "Giai đoạn chính",
+      "value": "Tiếp nhận, rà soát, xác định nghĩa vụ, lập hồ sơ, phê duyệt và theo dõi"
+    },
+    {
+      "label": "Bên tham gia",
+      "value": "Doanh nghiệp, kế toán, tư vấn thuế, pháp lý và người phê duyệt"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Đúng dữ liệu, đúng kỳ, có căn cứ, lưu hồ sơ và theo dõi thời hạn"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Tư vấn và kê khai thuế là quá trình thu thập dữ liệu, xác định nghĩa vụ, lập hồ sơ và hỗ trợ doanh nghiệp thực hiện yêu cầu thuế."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kê khai thuế không chỉ là nhập số liệu vào biểu mẫu; người thực hiện cần đối chiếu sổ sách, hóa đơn, hợp đồng và căn cứ áp dụng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:ke-toan-doanh-nghiep|Kế toán doanh nghiệp]], [[career:kiem-toan|Kiểm toán]], [[career:phap-che-doanh-nghiep|Pháp chế doanh nghiệp]] và [[career:tai-chinh-doanh-nghiep|Tài chính doanh nghiệp]] có thể phối hợp."
+        }
+      ]
+    },
+    {
+      "id": "bo-phan-tham-gia",
+      "type": "organization-map",
+      "heading": "Các bộ phận tham gia và trách nhiệm chính",
+      "groups": [
+        {
+          "name": "Ban giám đốc",
+          "description": "Chịu trách nhiệm về quyết định, dữ liệu và nghĩa vụ.",
+          "responsibilities": [
+            "Phê duyệt phương án trọng yếu.",
+            "Xác nhận giao dịch.",
+            "Quyết định điều chỉnh.",
+            "Bảo đảm nguồn lực."
+          ]
+        },
+        {
+          "name": "Kế toán",
+          "description": "Chuẩn bị dữ liệu, chứng từ và sổ sách.",
+          "responsibilities": [
+            "Tổng hợp hóa đơn.",
+            "Đối chiếu tài khoản.",
+            "Giải thích giao dịch.",
+            "Theo dõi điều chỉnh."
+          ]
+        },
+        {
+          "name": "Tư vấn thuế",
+          "description": "Phân tích quy định và đề xuất xử lý.",
+          "responsibilities": [
+            "Rà soát dữ liệu.",
+            "Nghiên cứu căn cứ.",
+            "Tính toán nghĩa vụ.",
+            "Cảnh báo rủi ro."
+          ]
+        },
+        {
+          "name": "Pháp chế",
+          "description": "Làm rõ bản chất giao dịch và hợp đồng.",
+          "responsibilities": [
+            "Rà soát điều khoản.",
+            "Xác định quyền và nghĩa vụ.",
+            "Hỗ trợ giải trình.",
+            "Theo dõi thay đổi pháp lý."
+          ]
+        },
+        {
+          "name": "Tài chính",
+          "description": "Chuẩn bị dòng tiền và thanh toán.",
+          "responsibilities": [
+            "Lập kế hoạch tiền.",
+            "Kiểm tra số tiền.",
+            "Thực hiện nộp.",
+            "Đối chiếu chứng từ."
+          ]
+        },
+        {
+          "name": "Kiểm soát hồ sơ",
+          "description": "Bảo đảm tài liệu có thể truy xuất.",
+          "responsibilities": [
+            "Lưu tờ khai và phụ lục.",
+            "Quản lý phiên bản.",
+            "Theo dõi thời hạn.",
+            "Chuẩn bị hồ sơ kiểm tra."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-chi-tiet",
+      "type": "steps",
+      "heading": "Các bước trong quy trình",
+      "items": [
+        {
+          "title": "Xác định phạm vi",
+          "description": "Làm rõ loại thuế, kỳ, giao dịch và trách nhiệm."
+        },
+        {
+          "title": "Thu thập dữ liệu",
+          "description": "Tiếp nhận sổ sách, hóa đơn, hợp đồng và chứng từ."
+        },
+        {
+          "title": "Kiểm tra và đối chiếu",
+          "description": "Đối chiếu dữ liệu kế toán và báo cáo."
+        },
+        {
+          "title": "Xác định nghĩa vụ",
+          "description": "Phân tích giao dịch, căn cứ và cách tính."
+        },
+        {
+          "title": "Lập hồ sơ",
+          "description": "Chuẩn bị biểu mẫu, phụ lục và bảng tính."
+        },
+        {
+          "title": "Rà soát và phê duyệt",
+          "description": "Kiểm tra tính đầy đủ và vấn đề cần quyết định."
+        },
+        {
+          "title": "Nộp hồ sơ",
+          "description": "Gửi tờ khai, thực hiện nghĩa vụ và lưu chứng từ."
+        },
+        {
+          "title": "Theo dõi phát sinh",
+          "description": "Xử lý yêu cầu bổ sung, điều chỉnh hoặc giải trình."
+        }
+      ]
+    },
+    {
+      "id": "vi-tri-tham-gia",
+      "type": "career-list",
+      "heading": "Các vị trí thường tham gia quy trình",
+      "items": [
+        {
+          "title": "Kế toán thuế",
+          "note": "Tổng hợp dữ liệu và lập tờ khai.",
+          "careerSlug": "ke-toan-doanh-nghiep"
+        },
+        {
+          "title": "Chuyên viên tư vấn thuế",
+          "note": "Phân tích quy định và phương án."
+        },
+        {
+          "title": "Kế toán tổng hợp",
+          "note": "Đối chiếu sổ sách và dữ liệu.",
+          "careerSlug": "ke-toan-doanh-nghiep"
+        },
+        {
+          "title": "Chuyên viên pháp chế",
+          "note": "Rà soát hợp đồng và căn cứ pháp lý.",
+          "careerSlug": "phap-che-doanh-nghiep"
+        },
+        {
+          "title": "Chuyên viên tài chính",
+          "note": "Theo dõi dòng tiền và tác động tài chính.",
+          "careerSlug": "tai-chinh-doanh-nghiep"
+        },
+        {
+          "title": "Kiểm toán viên",
+          "note": "Rà soát dữ liệu và kiểm soát.",
+          "careerSlug": "kiem-toan"
+        }
+      ]
+    },
+    {
+      "id": "bang-so-sanh",
+      "type": "comparison-table",
+      "heading": "Tư vấn thuế khác dịch vụ kê khai thuế như thế nào?",
+      "columns": [
+        "Tư vấn thuế",
+        "Kê khai thuế"
+      ],
+      "rows": [
+        {
+          "label": "Trọng tâm",
+          "values": [
+            "Phân tích giao dịch và phương án",
+            "Chuẩn bị và nộp hồ sơ theo kỳ"
+          ]
+        },
+        {
+          "label": "Mức độ xét đoán",
+          "values": [
+            "Thường cao hơn",
+            "Tập trung dữ liệu và thời hạn"
+          ]
+        },
+        {
+          "label": "Đầu ra",
+          "values": [
+            "Ý kiến, báo cáo hoặc khuyến nghị",
+            "Tờ khai, phụ lục và chứng từ"
+          ]
+        },
+        {
+          "label": "Tần suất",
+          "values": [
+            "Theo vấn đề phát sinh",
+            "Theo kỳ luật định"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Nếu chưa biết nên theo hướng kế toán thuế, tư vấn thuế hay kiểm toán, hãy dùng [[tool:career-compare|So sánh nghề]] để lựa chọn hướng đi phù hợp với mục tiêu của bạn."
+    }
+  ],
+  "relatedCareers": [
+    "ke-toan-doanh-nghiep",
+    "phap-che-doanh-nghiep",
+    "tai-chinh-doanh-nghiep",
+    "kiem-toan"
+  ],
+  "relatedFields": [
+    "tai-chinh-ke-toan-ngan-hang",
+    "nhan-su-hanh-chinh-phap-ly-doanh-nghiep"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [
+    "co-cau-to-chuc-cong-ty-tu-van-thue"
+  ],
+  "faq": [
+    {
+      "question": "Doanh nghiệp có thể tự kê khai không?",
+      "answer": "Có, nếu có đủ dữ liệu, quy trình và năng lực."
+    },
+    {
+      "question": "Kê khai đúng hạn có hết rủi ro không?",
+      "answer": "Không, hồ sơ vẫn có thể sai về dữ liệu hoặc cách áp dụng."
+    },
+    {
+      "question": "Khi nào nên dùng tư vấn thuế?",
+      "answer": "Khi giao dịch phức tạp, chưa rõ hoặc rủi ro đáng kể."
+    },
+    {
+      "question": "Hồ sơ nên lưu thế nào?",
+      "answer": "Nên lưu có cấu trúc, phiên bản, phê duyệt và liên kết chứng từ nguồn."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

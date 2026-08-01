@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "lo-trinh-phat-trien-tu-nhan-vien-len-quan-ly",
+  "category": "phat-trien-su-nghiep",
+  "title": "Lộ trình phát triển từ nhân viên lên quản lý",
+  "summary": "Tìm hiểu những năng lực, trải nghiệm và bước chuẩn bị cần thiết để chuyển từ vai trò chuyên môn sang quản lý đội ngũ.",
+  "seo": {
+    "title": "Lộ trình phát triển từ nhân viên lên quản lý",
+    "description": "Khám phá lộ trình từ nhân viên lên quản lý, từ làm tốt chuyên môn đến dẫn dắt công việc, con người và kết quả đội ngũ."
+  },
+  "publishedAt": "2026-07-29",
+  "updatedAt": "2026-07-29",
+  "reviewedAt": "2026-07-29",
+  "keyFacts": [
+    {
+      "label": "Giai đoạn chuyển đổi",
+      "value": "Từ tự quản lý công việc sang chịu trách nhiệm về kết quả của người khác"
+    },
+    {
+      "label": "Năng lực cốt lõi",
+      "value": "Giao việc, phản hồi, ưu tiên, ra quyết định, xử lý xung đột và phát triển đội ngũ"
+    },
+    {
+      "label": "Sai lầm phổ biến",
+      "value": "Tiếp tục làm thay nhân viên hoặc chỉ tập trung vào chuyên môn"
+    },
+    {
+      "label": "Nguyên tắc",
+      "value": "Chứng minh năng lực dẫn dắt trước khi có chức danh"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Chuyển từ nhân viên lên quản lý là thay đổi về bản chất công việc. Thành công không còn chỉ dựa trên đầu ra cá nhân mà phụ thuộc vào khả năng giúp cả nhóm tạo kết quả."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người giỏi chuyên môn chưa chắc đã sẵn sàng làm quản lý. Vai trò mới đòi hỏi khả năng giao việc, phản hồi, xử lý xung đột, ưu tiên nguồn lực và xây dựng năng lực cho người khác."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lộ trình tốt thường bắt đầu bằng những trải nghiệm dẫn dắt nhỏ trước khi nhận trách nhiệm quản lý chính thức."
+        }
+      ]
+    },
+    {
+      "id": "khung-danh-gia",
+      "type": "organization-map",
+      "heading": "Khung đánh giá và các yếu tố cần xem xét",
+      "groups": [
+        {
+          "name": "Nền tảng chuyên môn",
+          "description": "Tạo độ tin cậy đủ để hướng dẫn và đánh giá công việc.",
+          "responsibilities": [
+            "Hiểu tiêu chuẩn đầu ra.",
+            "Biết xử lý vấn đề phổ biến.",
+            "Có kết quả ổn định.",
+            "Biết giới hạn và khi nào cần hỗ trợ."
+          ]
+        },
+        {
+          "name": "Tự quản lý",
+          "description": "Chứng minh khả năng tổ chức công việc của chính mình.",
+          "responsibilities": [
+            "Quản lý ưu tiên.",
+            "Đảm bảo cam kết.",
+            "Báo cáo minh bạch.",
+            "Chủ động xử lý rủi ro."
+          ]
+        },
+        {
+          "name": "Dẫn dắt không chức danh",
+          "description": "Tạo ảnh hưởng trước khi có quyền quản lý chính thức.",
+          "responsibilities": [
+            "Hướng dẫn người mới.",
+            "Dẫn dự án nhỏ.",
+            "Điều phối công việc chung.",
+            "Chia sẻ kiến thức."
+          ]
+        },
+        {
+          "name": "Quản lý con người",
+          "description": "Phát triển khả năng giao việc, phản hồi và xây dựng động lực.",
+          "responsibilities": [
+            "Giao nhiệm vụ phù hợp năng lực.",
+            "Đặt kỳ vọng rõ.",
+            "Phản hồi thường xuyên.",
+            "Xử lý hiệu suất không đạt."
+          ]
+        },
+        {
+          "name": "Quản lý kết quả",
+          "description": "Chuyển mục tiêu tổ chức thành kế hoạch của đội ngũ.",
+          "responsibilities": [
+            "Thiết lập chỉ tiêu.",
+            "Phân bổ nguồn lực.",
+            "Theo dõi tiến độ.",
+            "Ra quyết định khi có xung đột ưu tiên."
+          ]
+        },
+        {
+          "name": "Tư duy hệ thống",
+          "description": "Nhìn vượt ra ngoài công việc cá nhân.",
+          "responsibilities": [
+            "Hiểu mối liên hệ giữa các bộ phận.",
+            "Nhận diện điểm nghẽn quy trình.",
+            "Cân bằng ngắn hạn và dài hạn.",
+            "Xây dựng cơ chế thay vì xử lý từng việc."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cach-thuc-hien",
+      "type": "steps",
+      "heading": "Các giai đoạn từ nhân viên lên quản lý",
+      "items": [
+        {
+          "title": "Làm tốt vai trò hiện tại",
+          "description": "Tạo kết quả ổn định và xây dựng uy tín chuyên môn."
+        },
+        {
+          "title": "Nhận trách nhiệm mở rộng",
+          "description": "Đảm nhận dự án, quy trình hoặc đầu việc liên chức năng."
+        },
+        {
+          "title": "Hướng dẫn người khác",
+          "description": "Kèm cặp nhân viên mới hoặc chia sẻ chuyên môn."
+        },
+        {
+          "title": "Dẫn dắt nhóm nhỏ",
+          "description": "Điều phối một nhóm tạm thời hoặc một mục tiêu cụ thể."
+        },
+        {
+          "title": "Học kỹ năng quản lý",
+          "description": "Phát triển giao việc, phản hồi, ưu tiên và xử lý xung đột."
+        },
+        {
+          "title": "Nhận vai trò quản lý đầu tiên",
+          "description": "Chịu trách nhiệm chính thức về người và kết quả."
+        },
+        {
+          "title": "Ổn định hệ thống quản trị",
+          "description": "Thiết lập nhịp họp, mục tiêu, phản hồi và theo dõi."
+        },
+        {
+          "title": "Mở rộng phạm vi",
+          "description": "Quản lý nhiều nhóm, ngân sách hoặc chiến lược khi đã sẵn sàng."
+        }
+      ]
+    },
+    {
+      "id": "vi-tri-tham-khao",
+      "type": "career-list",
+      "heading": "Một số vị trí và hướng phát triển tham khảo",
+      "items": [
+        {
+          "title": "Senior Specialist",
+          "note": "Bước nền tảng trước khi mở rộng sang dẫn dắt."
+        },
+        {
+          "title": "Team Leader",
+          "note": "Vai trò chuyển tiếp giữa chuyên môn và quản lý."
+        },
+        {
+          "title": "Supervisor",
+          "note": "Quản lý vận hành và hiệu suất hằng ngày."
+        },
+        {
+          "title": "Department Manager",
+          "note": "Chịu trách nhiệm về đội ngũ, nguồn lực và mục tiêu phòng ban."
+        },
+        {
+          "title": "HRBP",
+          "note": "Có thể hỗ trợ nhà quản lý về con người và tổ chức.",
+          "careerSlug": "hrbp"
+        },
+        {
+          "title": "Quản lý sản xuất",
+          "note": "Ví dụ vai trò quản lý tuyến đầu trong nhà máy.",
+          "careerSlug": "quan-ly-san-xuat"
+        }
+      ]
+    },
+    {
+      "id": "bang-so-sanh",
+      "type": "comparison-table",
+      "heading": "Nhân viên giỏi khác quản lý giỏi như thế nào?",
+      "columns": [
+        "Nhân viên giỏi",
+        "Quản lý giỏi"
+      ],
+      "rows": [
+        {
+          "label": "Đầu ra",
+          "values": [
+            "Kết quả cá nhân",
+            "Kết quả của đội ngũ"
+          ]
+        },
+        {
+          "label": "Cách làm",
+          "values": [
+            "Tự thực hiện",
+            "Giao việc và tạo điều kiện"
+          ]
+        },
+        {
+          "label": "Phản hồi",
+          "values": [
+            "Chủ yếu tiếp nhận",
+            "Cần chủ động cung cấp"
+          ]
+        },
+        {
+          "label": "Trách nhiệm",
+          "values": [
+            "Cam kết cá nhân",
+            "Con người, nguồn lực và hệ thống"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Xây dựng kế hoạch phát triển từng giai đoạn với [[tool:career-growth|Kế hoạch thăng tiến]] để xác định kỹ năng, kinh nghiệm và mục tiêu cần đạt trước mỗi bước tiến trong sự nghiệp."
+    }
+  ],
+  "relatedCareers": [
+    "hrbp",
+    "quan-ly-san-xuat",
+    "product-manager",
+    "account-management"
+  ],
+  "relatedFields": [
+    "nhan-su-hanh-chinh-phap-ly-doanh-nghiep",
+    "co-khi-che-tao-san-xuat-cong-nghiep"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [
+    "chon-phat-trien-theo-huong-chuyen-gia-hay-quan-ly"
+  ],
+  "faq": [
+    {
+      "question": "Cần bao nhiêu năm kinh nghiệm để lên quản lý?",
+      "answer": "Không có mốc cố định. Quan trọng là bằng chứng về năng lực dẫn dắt và mức độ phức tạp của vai trò."
+    },
+    {
+      "question": "Có nên làm thay nhân viên để đảm bảo tiến độ?",
+      "answer": "Chỉ nên hỗ trợ trong tình huống đặc biệt; làm thay thường xuyên làm giảm năng lực đội ngũ."
+    },
+    {
+      "question": "Quản lý mới nên ưu tiên điều gì?",
+      "answer": "Làm rõ mục tiêu, hiểu đội ngũ, thiết lập nhịp giao tiếp và xây dựng niềm tin."
+    },
+    {
+      "question": "Làm sao biết mình đã sẵn sàng?",
+      "answer": "Khi bạn đã tạo kết quả qua người khác, xử lý được ưu tiên và nhận phản hồi tích cực về khả năng dẫn dắt."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "status": "published",
+  "slug": "co-cau-to-chuc-cong-ty-tu-van-thue",
+  "category": "doanh-nghiep-va-to-chuc",
+  "title": "Cơ cấu tổ chức một công ty tư vấn thuế điển hình",
+  "summary": "Tìm hiểu cách một công ty tư vấn thuế được tổ chức, vai trò của từng bộ phận, các vị trí việc làm phổ biến và cách phối hợp trong quá trình cung cấp dịch vụ cho doanh nghiệp.",
+  "seo": {
+    "title": "Cơ cấu tổ chức công ty tư vấn thuế",
+    "description": "Tìm hiểu sơ đồ tổ chức, phòng ban, vị trí việc làm và cách phối hợp trong một công ty tư vấn thuế điển hình."
+  },
+  "publishedAt": "2026-07-26",
+  "updatedAt": "2026-07-26",
+  "reviewedAt": "2026-07-26",
+  "keyFacts": [
+    {
+      "label": "Nhóm hoạt động cốt lõi",
+      "value": "Tư vấn thuế, kế toán, pháp lý và hỗ trợ khách hàng"
+    },
+    {
+      "label": "Mô hình tổ chức",
+      "value": "Theo khối chức năng và cấp bậc chuyên môn"
+    },
+    {
+      "label": "Đối tượng khách hàng",
+      "value": "Doanh nghiệp trong nước và doanh nghiệp có vốn đầu tư nước ngoài"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Kiến thức pháp luật, độ chính xác và khả năng làm việc với khách hàng"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Công ty tư vấn thuế cung cấp các dịch vụ như tư vấn chính sách thuế, kê khai, quyết toán, rà soát rủi ro và hỗ trợ doanh nghiệp làm việc với cơ quan quản lý. Tùy quy mô, doanh nghiệp có thể chỉ tập trung vào thuế hoặc mở rộng sang kế toán, pháp lý và tư vấn giao dịch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khác với bộ phận [[career:ke-toan-doanh-nghiep|Kế toán doanh nghiệp]] chỉ phục vụ một tổ chức, đội ngũ tư vấn thường xử lý nhiều khách hàng cùng lúc. Vì vậy, công việc đòi hỏi khả năng nghiên cứu quy định, quản lý hồ sơ, giao tiếp và kiểm soát thời hạn."
+        }
+      ]
+    },
+    {
+      "id": "so-do-to-chuc",
+      "type": "organization-chart",
+      "heading": "Sơ đồ tổ chức điển hình",
+      "description": "Sơ đồ dưới đây mang tính minh họa. Tên phòng ban, số cấp quản lý và phạm vi công việc có thể thay đổi theo quy mô doanh nghiệp.",
+      "nodes": [
+        {
+          "id": "director",
+          "title": "Giám đốc điều hành",
+          "description": "Chịu trách nhiệm về chiến lược, chất lượng dịch vụ và hoạt động kinh doanh.",
+          "tone": "primary",
+          "badge": "Điều hành",
+          "icon": "building",
+          "metrics": [
+            "Định hướng chiến lược",
+            "Quản trị rủi ro",
+            "Phát triển khách hàng"
+          ]
+        },
+        {
+          "id": "tax",
+          "title": "Khối tư vấn thuế",
+          "parent": "director",
+          "description": "Phân tích chính sách, tư vấn giải pháp và làm việc trực tiếp với khách hàng.",
+          "tone": "secondary",
+          "badge": "Cốt lõi",
+          "icon": "briefcase",
+          "metrics": [
+            "Thuế doanh nghiệp",
+            "Thuế giao dịch",
+            "Thanh tra và quyết toán"
+          ]
+        },
+        {
+          "id": "accounting",
+          "title": "Khối kế toán và tuân thủ",
+          "parent": "director",
+          "description": "Xử lý số liệu, kê khai định kỳ và hoàn thiện hồ sơ tuân thủ.",
+          "tone": "secondary",
+          "badge": "Vận hành",
+          "icon": "calculator",
+          "metrics": [
+            "Kê khai thuế",
+            "Sổ sách kế toán",
+            "Báo cáo định kỳ"
+          ]
+        },
+        {
+          "id": "legal",
+          "title": "Khối pháp lý và chính sách",
+          "parent": "director",
+          "description": "Theo dõi quy định, nghiên cứu căn cứ pháp lý và hỗ trợ kiểm soát tuân thủ.",
+          "tone": "secondary",
+          "badge": "Chuyên môn",
+          "icon": "scale",
+          "metrics": [
+            "Cập nhật pháp luật",
+            "Phân tích chính sách",
+            "Kiểm soát tuân thủ"
+          ]
+        },
+        {
+          "id": "client-service",
+          "title": "Khối khách hàng và vận hành",
+          "parent": "director",
+          "description": "Quản lý hợp đồng, điều phối dự án và duy trì quan hệ khách hàng.",
+          "tone": "secondary",
+          "badge": "Hỗ trợ",
+          "icon": "users",
+          "metrics": [
+            "Điều phối hồ sơ",
+            "Quản lý hợp đồng",
+            "Chăm sóc khách hàng"
+          ]
+        },
+        {
+          "id": "tax-manager",
+          "title": "Quản lý tư vấn thuế",
+          "parent": "tax",
+          "careerSlug": "quan-ly-tu-van-thue",
+          "icon": "file-check",
+          "metrics": [
+            "Rà soát phương án",
+            "Quản lý nhóm",
+            "Làm việc với khách hàng"
+          ]
+        },
+        {
+          "id": "tax-consultant",
+          "title": "Chuyên viên tư vấn thuế",
+          "parent": "tax",
+          "careerSlug": "chuyen-vien-tu-van-thue",
+          "icon": "briefcase",
+          "metrics": [
+            "Nghiên cứu quy định",
+            "Phân tích hồ sơ",
+            "Soạn báo cáo tư vấn"
+          ]
+        },
+        {
+          "id": "tax-accountant",
+          "title": "Kế toán thuế",
+          "parent": "accounting",
+          "careerSlug": "ke-toan-thue",
+          "icon": "calculator",
+          "metrics": [
+            "Kê khai định kỳ",
+            "Đối chiếu số liệu",
+            "Chuẩn bị hồ sơ thuế"
+          ]
+        },
+        {
+          "id": "legal-specialist",
+          "title": "Chuyên viên pháp chế",
+          "parent": "legal",
+          "careerSlug": "chuyen-vien-phap-che",
+          "icon": "scale",
+          "metrics": [
+            "Nghiên cứu pháp luật",
+            "Rà soát hợp đồng",
+            "Tư vấn tuân thủ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vai-tro-cac-bo-phan",
+      "type": "organization-map",
+      "heading": "Vai trò của các bộ phận",
+      "groups": [
+        {
+          "name": "Khối tư vấn",
+          "description": "Đánh giá vấn đề, nghiên cứu căn cứ pháp lý và đề xuất phương án xử lý.",
+          "careerSlugs": [
+            "chuyen-vien-tu-van-thue",
+            "quan-ly-tu-van-thue"
+          ]
+        },
+        {
+          "name": "Khối kế toán và tuân thủ",
+          "description": "Chuẩn bị số liệu, kê khai và duy trì hồ sơ theo yêu cầu pháp luật.",
+          "careerSlugs": [
+            "ke-toan-thue",
+            "ke-toan-doanh-nghiep"
+          ]
+        },
+        {
+          "name": "Khối pháp lý",
+          "description": "Theo dõi thay đổi chính sách và hỗ trợ xử lý các vấn đề có yếu tố pháp luật.",
+          "careerSlugs": [
+            "chuyen-vien-phap-che"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-xu-ly",
+      "type": "steps",
+      "heading": "Quy trình xử lý một hồ sơ tư vấn thuế",
+      "items": [
+        {
+          "title": "Tiếp nhận nhu cầu",
+          "description": "Thu thập thông tin về hoạt động, giao dịch và vấn đề doanh nghiệp đang gặp phải."
+        },
+        {
+          "title": "Phân tích hồ sơ",
+          "description": "Đối chiếu dữ liệu, xác định rủi ro và nghiên cứu căn cứ pháp lý liên quan."
+        },
+        {
+          "title": "Xây dựng phương án",
+          "description": "Đề xuất cách xử lý, đánh giá tác động và chuẩn bị báo cáo tư vấn."
+        },
+        {
+          "title": "Triển khai",
+          "description": "Hỗ trợ doanh nghiệp điều chỉnh hồ sơ, kê khai hoặc làm việc với cơ quan quản lý."
+        },
+        {
+          "title": "Theo dõi sau tư vấn",
+          "description": "Cập nhật thay đổi, kiểm tra kết quả và xử lý các vấn đề phát sinh."
+        }
+      ]
+    },
+    {
+      "id": "cac-vi-tri-pho-bien",
+      "type": "career-list",
+      "heading": "Các vị trí việc làm phổ biến",
+      "items": [
+        {
+          "careerSlug": "ke-toan-thue",
+          "note": "Thực hiện kê khai, đối chiếu số liệu và chuẩn bị hồ sơ thuế."
+        },
+        {
+          "careerSlug": "chuyen-vien-tu-van-thue",
+          "note": "Nghiên cứu chính sách, phân tích hồ sơ và đề xuất giải pháp."
+        },
+        {
+          "careerSlug": "kiem-toan",
+          "note": "Phối hợp rà soát báo cáo tài chính và đánh giá rủi ro liên quan."
+        },
+        {
+          "careerSlug": "chuyen-vien-phap-che",
+          "note": "Nghiên cứu pháp luật và hỗ trợ kiểm soát tuân thủ."
+        }
+      ]
+    },
+    {
+      "id": "so-sanh-moi-truong",
+      "type": "comparison-table",
+      "heading": "Công ty tư vấn thuế khác phòng kế toán doanh nghiệp như thế nào?",
+      "columns": [
+        "Công ty tư vấn thuế",
+        "Phòng kế toán doanh nghiệp"
+      ],
+      "rows": [
+        {
+          "label": "Phạm vi phục vụ",
+          "values": [
+            "Nhiều khách hàng và nhiều ngành",
+            "Một doanh nghiệp"
+          ]
+        },
+        {
+          "label": "Tính chất công việc",
+          "values": [
+            "Tư vấn, nghiên cứu và xử lý tình huống",
+            "Ghi nhận, kiểm soát và báo cáo nội bộ"
+          ]
+        },
+        {
+          "label": "Áp lực thời hạn",
+          "values": [
+            "Theo hợp đồng, hồ sơ và yêu cầu khách hàng",
+            "Theo kỳ kế toán và lịch báo cáo"
+          ]
+        },
+        {
+          "label": "Mức độ cập nhật pháp luật",
+          "values": [
+            "Rất cao",
+            "Cao nhưng tập trung vào hoạt động của doanh nghiệp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-phat-trien",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Có thể dùng [[tool:career-compare|So sánh nghề]] để phân biệt tư vấn thuế, kế toán thuế và kiểm toán; hoặc dùng [[tool:career-growth|Kế hoạch thăng tiến]] để xây dựng lộ trình từ chuyên viên lên quản lý."
+    }
+  ],
+  "relatedCareers": [
+    "ke-toan-doanh-nghiep",
+    "ke-toan-thue",
+    "kiem-toan",
+    "chuyen-vien-tu-van-thue",
+    "quan-ly-tu-van-thue",
+    "chuyen-vien-phap-che"
+  ],
+  "relatedFields": [
+    "tai-chinh-ke-toan-ngan-hang"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth",
+    "ai-career"
+  ],
+  "relatedArticles": [],
+  "faq": [
+    {
+      "question": "Muốn làm tư vấn thuế có bắt buộc phải học kế toán không?",
+      "answer": "Nền tảng kế toán, kiểm toán, tài chính hoặc luật đều có thể phù hợp tùy vị trí. Tuy nhiên, người làm tư vấn thuế cần hiểu báo cáo tài chính, nguyên tắc kế toán và hệ thống pháp luật thuế."
+    },
+    {
+      "question": "Công ty tư vấn thuế có giống công ty kiểm toán không?",
+      "answer": "Hai loại hình có thể cung cấp một số dịch vụ liên quan nhưng mục tiêu chính khác nhau. Tư vấn thuế tập trung vào chính sách, tuân thủ và giải pháp thuế; kiểm toán tập trung vào việc đưa ra ý kiến về báo cáo tài chính."
+    },
+    {
+      "question": "Lộ trình phổ biến trong khối tư vấn thuế là gì?",
+      "answer": "Lộ trình thường đi từ trợ lý hoặc chuyên viên, lên chuyên viên cao cấp, quản lý, giám đốc bộ phận và có thể tiến tới vai trò lãnh đạo hoặc chuyên gia tư vấn độc lập."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

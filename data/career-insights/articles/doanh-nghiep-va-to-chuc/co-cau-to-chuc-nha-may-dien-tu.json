@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "co-cau-to-chuc-nha-may-dien-tu",
+  "category": "doanh-nghiep-va-to-chuc",
+  "title": "Cơ cấu tổ chức nhà máy điện tử",
+  "summary": "Tìm hiểu cơ cấu tổ chức, chức năng phòng ban, vị trí việc làm và cách phối hợp trong nhà máy điện tử.",
+  "seo": {
+    "title": "Cơ cấu tổ chức nhà máy điện tử",
+    "description": "Tìm hiểu cơ cấu tổ chức, chức năng phòng ban, vị trí việc làm và cách phối hợp trong nhà máy điện tử."
+  },
+  "publishedAt": "2026-07-28",
+  "updatedAt": "2026-07-28",
+  "reviewedAt": "2026-07-28",
+  "keyFacts": [
+    {
+      "label": "Chuỗi hoạt động cốt lõi",
+      "value": "Kế hoạch, mua hàng, sản xuất, chất lượng, bảo trì và phân phối linh kiện, bo mạch và thiết bị điện tử"
+    },
+    {
+      "label": "Mô hình tổ chức",
+      "value": "Kết hợp chuỗi cung ứng, nhà máy, chất lượng, kỹ thuật và hỗ trợ"
+    },
+    {
+      "label": "Đầu ra chính",
+      "value": "Sản phẩm linh kiện, bo mạch và thiết bị điện tử đạt sản lượng, chất lượng và chi phí mục tiêu"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Ổn định quy trình, kiểm soát lỗi, duy trì thiết bị và đáp ứng kế hoạch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Doanh nghiệp tổ chức nguồn lực để biến nguyên liệu và linh kiện thành linh kiện, bo mạch và thiết bị điện tử."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hoạt động phụ thuộc vào sự phối hợp giữa kế hoạch, mua hàng, kho, sản xuất, chất lượng và bảo trì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:quan-ly-san-xuat|Quản lý sản xuất]], [[career:qaqc-nha-may|QA/QC nhà máy]], [[career:ky-su-dien-tu|Kỹ sư điện tử]] và [[career:plc-engineer|Kỹ sư PLC]] thường phối hợp trong cùng chuỗi hoạt động."
+        }
+      ]
+    },
+    {
+      "id": "so-do-to-chuc",
+      "type": "organization-chart",
+      "heading": "Sơ đồ tổ chức điển hình",
+      "description": "Sơ đồ mang tính minh họa. Doanh nghiệp có thể tách, gộp hoặc tổ chức lại các bộ phận tùy quy mô, mô hình kinh doanh, phạm vi dịch vụ và mức độ chuyên môn hóa.",
+      "nodes": [
+        {
+          "id": "ceo",
+          "title": "Ban điều hành",
+          "description": "Điều hành chiến lược và hiệu quả nhà máy.",
+          "tone": "primary",
+          "badge": "Điều hành",
+          "icon": "building",
+          "metrics": [
+            "Chiến lược",
+            "Đầu tư",
+            "Hiệu quả"
+          ]
+        },
+        {
+          "id": "supply",
+          "title": "Chuỗi cung ứng",
+          "parent": "ceo",
+          "description": "Cân đối nhu cầu, nguyên liệu và tồn kho.",
+          "tone": "secondary",
+          "badge": "Điều phối",
+          "icon": "users",
+          "metrics": [
+            "Kế hoạch",
+            "Thu mua",
+            "Kho vận"
+          ]
+        },
+        {
+          "id": "factory",
+          "title": "Sản xuất",
+          "parent": "ceo",
+          "description": "Tổ chức dây chuyền, nhân lực và sản lượng.",
+          "tone": "secondary",
+          "badge": "Vận hành",
+          "icon": "building",
+          "metrics": [
+            "Sản xuất",
+            "Năng suất",
+            "Ca làm"
+          ]
+        },
+        {
+          "id": "quality",
+          "title": "Chất lượng",
+          "parent": "ceo",
+          "description": "Kiểm soát nguyên liệu, quá trình và thành phẩm.",
+          "tone": "secondary",
+          "badge": "Kiểm soát",
+          "icon": "file-check",
+          "metrics": [
+            "QA/QC",
+            "Hệ thống",
+            "Cải tiến"
+          ]
+        },
+        {
+          "id": "engineering",
+          "title": "Kỹ thuật và bảo trì",
+          "parent": "ceo",
+          "description": "Duy trì thiết bị và cải tiến công nghệ.",
+          "tone": "secondary",
+          "badge": "Kỹ thuật",
+          "icon": "scale",
+          "metrics": [
+            "Bảo trì",
+            "Tự động hóa",
+            "Cải tiến"
+          ]
+        },
+        {
+          "id": "support",
+          "title": "Tài chính và nhân sự",
+          "parent": "ceo",
+          "description": "Cung cấp tài chính, nhân sự và hành chính.",
+          "tone": "secondary",
+          "badge": "Hỗ trợ",
+          "icon": "calculator",
+          "metrics": [
+            "Tài chính",
+            "Nhân sự",
+            "Hành chính"
+          ]
+        },
+        {
+          "id": "planner",
+          "title": "Chuyên viên kế hoạch",
+          "parent": "supply",
+          "icon": "briefcase",
+          "metrics": [
+            "Dự báo",
+            "Vật tư",
+            "Công suất"
+          ]
+        },
+        {
+          "id": "manager",
+          "title": "Quản lý sản xuất",
+          "parent": "factory",
+          "icon": "briefcase",
+          "metrics": [
+            "Điều hành ca",
+            "Năng suất",
+            "Hao hụt"
+          ]
+        },
+        {
+          "id": "qaqc",
+          "title": "Kỹ sư QA/QC",
+          "parent": "quality",
+          "icon": "briefcase",
+          "metrics": [
+            "Kiểm tra",
+            "Phân tích lỗi",
+            "Hồ sơ"
+          ]
+        },
+        {
+          "id": "maintenance",
+          "title": "Kỹ sư bảo trì",
+          "parent": "engineering",
+          "icon": "briefcase",
+          "metrics": [
+            "Bảo trì",
+            "Sự cố",
+            "Cải tiến"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vai-tro-cac-bo-phan",
+      "type": "organization-map",
+      "heading": "Vai trò và chức năng của các bộ phận",
+      "groups": [
+        {
+          "name": "Ban điều hành",
+          "description": "Quyết định chiến lược và mục tiêu vận hành.",
+          "responsibilities": [
+            "Phê duyệt sản lượng và ngân sách.",
+            "Theo dõi chất lượng và chi phí.",
+            "Quản trị an toàn và tuân thủ.",
+            "Phát triển đội ngũ."
+          ]
+        },
+        {
+          "name": "Chuỗi cung ứng",
+          "description": "Cân đối nhu cầu, nguyên liệu, công suất và tồn kho.",
+          "responsibilities": [
+            "Tổng hợp dự báo.",
+            "Mua nguyên liệu.",
+            "Quản lý tồn kho.",
+            "Theo dõi nhà cung cấp."
+          ]
+        },
+        {
+          "name": "Sản xuất",
+          "description": "Biến kế hoạch thành sản lượng thực tế.",
+          "responsibilities": [
+            "Bố trí ca và nhân lực.",
+            "Vận hành dây chuyền.",
+            "Theo dõi năng suất.",
+            "Phối hợp xử lý bất thường."
+          ]
+        },
+        {
+          "name": "Chất lượng",
+          "description": "Bảo đảm đầu vào, quá trình và thành phẩm đạt yêu cầu.",
+          "responsibilities": [
+            "Thiết lập tiêu chuẩn.",
+            "Kiểm soát công đoạn.",
+            "Quản lý sai lỗi.",
+            "Duy trì hồ sơ."
+          ]
+        },
+        {
+          "name": "Kỹ thuật và bảo trì",
+          "description": "Duy trì độ sẵn sàng của thiết bị.",
+          "responsibilities": [
+            "Lập kế hoạch bảo trì.",
+            "Xử lý sự cố.",
+            "Quản lý phụ tùng.",
+            "Cải tiến tự động hóa."
+          ]
+        },
+        {
+          "name": "Tài chính và nhân sự",
+          "description": "Cung cấp nguồn lực cho nhà máy.",
+          "responsibilities": [
+            "Theo dõi giá thành.",
+            "Tuyển dụng và đào tạo.",
+            "Quản lý hành chính.",
+            "Hỗ trợ kiểm soát nội bộ."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cac-vi-tri-pho-bien",
+      "type": "career-list",
+      "heading": "Các vị trí việc làm phổ biến trong nhà máy điện tử",
+      "items": [
+        {
+          "title": "Giám đốc nhà máy",
+          "note": "Điều hành sản lượng, công nghệ và chi phí."
+        },
+        {
+          "title": "Quản lý sản xuất",
+          "note": "Điều hành dây chuyền.",
+          "careerSlug": "quan-ly-san-xuat"
+        },
+        {
+          "title": "Chuyên viên kế hoạch",
+          "note": "Lập kế hoạch linh kiện và công suất.",
+          "careerSlug": "ke-hoach-san-xuat"
+        },
+        {
+          "title": "Kỹ sư điện tử",
+          "note": "Hỗ trợ kỹ thuật sản phẩm.",
+          "careerSlug": "ky-su-dien-tu"
+        },
+        {
+          "title": "Kỹ sư QA/QC",
+          "note": "Kiểm soát chất lượng.",
+          "careerSlug": "qaqc-nha-may"
+        },
+        {
+          "title": "Kỹ sư PLC",
+          "note": "Duy trì hệ thống điều khiển.",
+          "careerSlug": "plc-engineer"
+        },
+        {
+          "title": "Kỹ sư bảo trì",
+          "note": "Bảo trì thiết bị.",
+          "careerSlug": "bao-tri-cong-nghiep"
+        },
+        {
+          "title": "Kỹ thuật viên vận hành máy",
+          "note": "Vận hành thiết bị.",
+          "careerSlug": "van-hanh-may-cong-nghiep"
+        },
+        {
+          "title": "Chuyên viên thu mua",
+          "note": "Quản lý nguồn linh kiện.",
+          "careerSlug": "procurement"
+        },
+        {
+          "title": "Chuyên viên kho vận",
+          "note": "Quản lý linh kiện và thành phẩm.",
+          "careerSlug": "kho-van"
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-phoi-hop",
+      "type": "steps",
+      "heading": "Cách các bộ phận phối hợp trong kế hoạch sản xuất",
+      "items": [
+        {
+          "title": "Dự báo nhu cầu",
+          "description": "Xác định sản lượng cần đáp ứng."
+        },
+        {
+          "title": "Lập kế hoạch",
+          "description": "Cân đối nguyên liệu, công suất và tồn kho."
+        },
+        {
+          "title": "Chuẩn bị sản xuất",
+          "description": "Mua hàng, kho, kỹ thuật và chất lượng chuẩn bị đầu vào."
+        },
+        {
+          "title": "Tổ chức vận hành",
+          "description": "Sản xuất thực hiện kế hoạch."
+        },
+        {
+          "title": "Kiểm soát chất lượng",
+          "description": "QA/QC kiểm tra và xử lý sai lệch."
+        },
+        {
+          "title": "Nhập kho và giao hàng",
+          "description": "Kho vận tiếp nhận thành phẩm."
+        }
+      ]
+    },
+    {
+      "id": "so-sanh-mo-hinh",
+      "type": "comparison-table",
+      "heading": "Nhà máy điện tử khác nhà máy cơ khí như thế nào?",
+      "columns": [
+        "Nhà máy điện tử",
+        "Nhà máy cơ khí"
+      ],
+      "rows": [
+        {
+          "label": "Sản phẩm",
+          "values": [
+            "linh kiện, bo mạch và thiết bị điện tử",
+            "nhà máy cơ khí"
+          ]
+        },
+        {
+          "label": "Trọng tâm",
+          "values": [
+            "Sản lượng, chất lượng, chi phí",
+            "Phụ thuộc mô hình so sánh"
+          ]
+        },
+        {
+          "label": "Rủi ro",
+          "values": [
+            "Thiếu nguyên liệu, lỗi, dừng máy",
+            "Rủi ro chuyên ngành tương ứng"
+          ]
+        },
+        {
+          "label": "Năng lực",
+          "values": [
+            "Kế hoạch, vận hành, chất lượng",
+            "Năng lực theo mô hình còn lại"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Có thể dùng [[tool:career-compare|So sánh nghề]] để phân biệt các vị trí gần nhau hoặc dùng [[tool:career-growth|Kế hoạch thăng tiến]] để xây dựng lộ trình từ chuyên môn lên quản lý."
+    }
+  ],
+  "relatedCareers": [
+    "quan-ly-san-xuat",
+    "qaqc-nha-may",
+    "ky-su-dien-tu",
+    "plc-engineer"
+  ],
+  "relatedFields": [
+    "dien-dien-tu-ban-dan-tu-dong-hoa"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [],
+  "faq": [
+    {
+      "question": "Nhà máy thường có những bộ phận nào?",
+      "answer": "Thường gồm kế hoạch, mua hàng, sản xuất, chất lượng, bảo trì, kho vận, tài chính và nhân sự."
+    },
+    {
+      "question": "Người mới có thể bắt đầu ở đâu?",
+      "answer": "Có thể bắt đầu ở sản xuất, QA/QC, kế hoạch, bảo trì, kho hoặc mua hàng."
+    },
+    {
+      "question": "QA và QC có giống nhau không?",
+      "answer": "QA thiên về hệ thống phòng ngừa; QC tập trung kiểm tra và phát hiện sai lỗi."
+    },
+    {
+      "question": "Muốn lên quản lý sản xuất cần gì?",
+      "answer": "Cần hiểu quy trình, chất lượng, năng suất, nhân sự, an toàn và cải tiến."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

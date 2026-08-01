@@ -22,15 +22,6 @@
   background: var(--ci-bg);
 }
 
-#ci-compare-tool *,
-#ci-compare-tool *::before,
-#ci-compare-tool *::after {
-  box-sizing: border-box;
-}
-
-#ci-compare-tool a {
-  text-decoration: none;
-}
 
 #ci-compare-tool svg {
   width: 20px;
@@ -87,7 +78,7 @@
 }
 
 #ci-compare-tool h1 {
-  font-size: clamp(42px, 5vw, 50px);
+  font-size: clamp(32px, 4vw, 42px);
   margin: 0 0 18px;
 }
 
@@ -1763,7 +1754,7 @@
 }
 
 #ci-compare-tool .ci-result-head h1 {
-  font-size: clamp(34px, 5vw, 50px);
+  font-size: clamp(32px, 4vw, 42px);
   margin: 8px 0 12px;
   color: var(--ci-black);
   letter-spacing: -0.03em;
@@ -1792,7 +1783,7 @@
   gap: 8px;
   justify-items: center;
   margin-bottom: 16px;
-  font-size: clamp(34px, 5vw, 50px);
+  font-size: clamp(32px, 4vw, 42px);
   line-height: 1.08;
 }
 
@@ -2473,7 +2464,7 @@ html {
 }
 
 #ci-compare-tool-picker h1 {
-  font-size: clamp(42px, 5vw, 50px);
+  font-size: clamp(32px, 4vw, 42px);
   margin: 0 0 18px;
 }
 
@@ -4149,7 +4140,7 @@ html {
 }
 
 #ci-compare-tool-picker .ci-result-head h1 {
-  font-size: clamp(34px, 5vw, 50px);
+  font-size: clamp(32px, 4vw, 42px);
   margin: 8px 0 12px;
   color: var(--ci-black);
   letter-spacing: -0.03em;
@@ -4178,7 +4169,7 @@ html {
   gap: 8px;
   justify-items: center;
   margin-bottom: 16px;
-  font-size: clamp(34px, 5vw, 50px);
+  font-size: clamp(32px, 4vw, 42px);
   line-height: 1.08;
 }
 

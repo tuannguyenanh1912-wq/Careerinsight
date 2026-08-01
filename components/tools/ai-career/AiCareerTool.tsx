@@ -46,15 +46,15 @@ export default function AiCareerTool({
   const field = fields.find((x) => x.slug === fieldSlug);
   const career = field?.careers.find((x) => x.slug === careerSlug);
   const profile = profiles.find((x) => x.slug === careerSlug);
-const result =
-  career && workType && level && mainTask
-    ? evaluateAiCareer({
+  const result =
+    career && workType && level && mainTask
+      ? evaluateAiCareer({
         profile,
         workType,
         level,
         mainTask,
       })
-    : null;
+      : null;
 
   const submit = () => {
     if (!result) return;
@@ -65,7 +65,28 @@ const result =
 
   return <div id="ci-ai-career">
     <section className="ci-tool-hero">
-      <div className="ci-breadcrumb"><Link href="/cong-cu">Công cụ nghề nghiệp</Link><span>•</span><Link href="/cong-cu/ai-va-nghe-nghiep">AI và nghề nghiệp</Link></div>
+      <div className="ci-page-breadcrumb" aria-label="Breadcrumb">
+        <Link
+          href="/cong-cu"
+          className="ci-page-breadcrumb__badge"
+        >
+          Công cụ nghề nghiệp
+        </Link>
+
+        <span
+          className="ci-page-breadcrumb__separator"
+          aria-hidden="true"
+        >
+          •
+        </span>
+
+        <span
+          className="ci-page-breadcrumb__current"
+          aria-current="page"
+        >
+          AI và nghề nghiệp
+        </span>
+      </div>
       <h1>AI ảnh hưởng nghề của bạn như thế nào?</h1>
       <p>Chọn nghề, cấp độ và phần việc chính để xem AI có thể hỗ trợ điều gì, giá trị nào vẫn cần con người và bạn nên nâng cấp kỹ năng ra sao.</p>
     </section>
@@ -84,7 +105,7 @@ const result =
 
     {submitted && result && career ? <div ref={resultRef} className="ci-result">
       <section className="ci-result-hero"><span className="ci-eyebrow">AI Career Intelligence</span><h2>{career.title}</h2><p>{result.summary}</p><div className="ci-score-grid">
-        {[ ["AI Impact Score", result.impactScore, result.impactLabel], ["AI Opportunity", result.opportunityScore, "Cơ hội tăng năng suất"], ["AI Readiness", result.readinessScore, `Độ tin cậy: ${result.confidenceLabel}`] ].map(([label, score, text]) => <article className="ci-score-card" key={String(label)}><span>{label}</span><strong>{score}/100</strong><b>{text}</b><div className="ci-meter"><i style={{ width: `${score}%` }} /></div></article>)}
+        {[["AI Impact Score", result.impactScore, result.impactLabel], ["AI Opportunity", result.opportunityScore, "Cơ hội tăng năng suất"], ["AI Readiness", result.readinessScore, `Độ tin cậy: ${result.confidenceLabel}`]].map(([label, score, text]) => <article className="ci-score-card" key={String(label)}><span>{label}</span><strong>{score}/100</strong><b>{text}</b><div className="ci-meter"><i style={{ width: `${score}%` }} /></div></article>)}
       </div></section>
 
       <section className="ci-result-module"><h2>Vì sao AI cho điểm này?</h2><div className="ci-grid-2"><article className="ci-info-card"><h3>Cơ sở đánh giá</h3><ul>{result.reasons.map((x) => <li key={x}>{x}</li>)}</ul></article><article className="ci-info-card"><h3>Cách hiểu đúng</h3><p>Điểm cao không có nghĩa nghề sẽ biến mất. Nó cho thấy tiêu chuẩn năng suất, cách làm việc và phạm vi trách nhiệm sẽ thay đổi.</p></article></div></section>

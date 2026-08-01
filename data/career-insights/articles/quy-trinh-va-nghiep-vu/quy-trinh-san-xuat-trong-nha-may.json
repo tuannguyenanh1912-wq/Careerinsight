@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "quy-trinh-san-xuat-trong-nha-may",
+  "category": "quy-trinh-va-nghiep-vu",
+  "title": "Quy trình sản xuất trong nhà máy",
+  "summary": "Tìm hiểu các bước sản xuất từ lập kế hoạch, chuẩn bị nguyên liệu, vận hành, kiểm tra chất lượng đến nhập kho thành phẩm.",
+  "seo": {
+    "title": "Quy trình sản xuất trong nhà máy",
+    "description": "Tìm hiểu các bước sản xuất từ lập kế hoạch, chuẩn bị nguyên liệu, vận hành, kiểm tra chất lượng đến nhập kho thành phẩm."
+  },
+  "publishedAt": "2026-07-29",
+  "updatedAt": "2026-07-29",
+  "reviewedAt": "2026-07-29",
+  "keyFacts": [
+    {
+      "label": "Điểm bắt đầu",
+      "value": "Đơn hàng, dự báo và tồn kho mục tiêu"
+    },
+    {
+      "label": "Giai đoạn chính",
+      "value": "Lập kế hoạch, chuẩn bị, sản xuất, kiểm tra, đóng gói và nhập kho"
+    },
+    {
+      "label": "Bộ phận tham gia",
+      "value": "Kế hoạch, mua hàng, kho, sản xuất, QA/QC, bảo trì và logistics"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Đúng sản lượng, ổn định chất lượng, kiểm soát hao hụt và an toàn"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Quy trình sản xuất biến nguyên liệu, linh kiện hoặc bán thành phẩm thành sản phẩm đáp ứng yêu cầu về số lượng, chất lượng, thời gian và chi phí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tùy ngành, nhà máy có thể sản xuất liên tục, theo lô, theo đơn hàng hoặc lắp ráp, nhưng đều cần phối hợp kế hoạch, nguồn cung, vận hành, chất lượng và bảo trì."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:ke-hoach-san-xuat|Kế hoạch sản xuất]], [[career:quan-ly-san-xuat|Quản lý sản xuất]], [[career:qaqc-nha-may|QA/QC nhà máy]], [[career:bao-tri-cong-nghiep|Bảo trì công nghiệp]] và [[career:kho-van|Kho vận]] thường tham gia."
+        }
+      ]
+    },
+    {
+      "id": "bo-phan-tham-gia",
+      "type": "organization-map",
+      "heading": "Các bộ phận tham gia và trách nhiệm chính",
+      "groups": [
+        {
+          "name": "Kế hoạch sản xuất",
+          "description": "Chuyển nhu cầu thành kế hoạch công suất và nguyên liệu.",
+          "responsibilities": [
+            "Tổng hợp dự báo.",
+            "Cân đối công suất.",
+            "Phát hành kế hoạch.",
+            "Theo dõi tiến độ."
+          ]
+        },
+        {
+          "name": "Thu mua",
+          "description": "Bảo đảm nguyên liệu và linh kiện sẵn sàng.",
+          "responsibilities": [
+            "Lập kế hoạch đặt hàng.",
+            "Theo dõi giao hàng.",
+            "Quản lý nhà cung cấp.",
+            "Xử lý thiếu hàng."
+          ]
+        },
+        {
+          "name": "Kho nguyên liệu",
+          "description": "Tiếp nhận, bảo quản và cấp phát.",
+          "responsibilities": [
+            "Kiểm tra số lượng.",
+            "Bố trí bảo quản.",
+            "Cấp phát theo lệnh.",
+            "Kiểm kê và truy xuất."
+          ]
+        },
+        {
+          "name": "Sản xuất",
+          "description": "Tổ chức nhân lực, thiết bị và thao tác.",
+          "responsibilities": [
+            "Chuẩn bị máy.",
+            "Vận hành theo hướng dẫn.",
+            "Theo dõi sản lượng và hao hụt.",
+            "Báo cáo bất thường."
+          ]
+        },
+        {
+          "name": "QA/QC",
+          "description": "Kiểm soát chất lượng đầu vào, quá trình và đầu ra.",
+          "responsibilities": [
+            "Kiểm tra nguyên liệu.",
+            "Theo dõi điểm kiểm soát.",
+            "Đánh giá thành phẩm.",
+            "Quản lý sai lỗi."
+          ]
+        },
+        {
+          "name": "Bảo trì",
+          "description": "Duy trì độ sẵn sàng của thiết bị.",
+          "responsibilities": [
+            "Bảo trì phòng ngừa.",
+            "Xử lý sự cố.",
+            "Quản lý phụ tùng.",
+            "Cải tiến năng suất."
+          ]
+        },
+        {
+          "name": "Kho thành phẩm",
+          "description": "Tiếp nhận và tổ chức giao hàng.",
+          "responsibilities": [
+            "Nhập kho.",
+            "Quản lý lô.",
+            "Soạn hàng.",
+            "Phối hợp vận chuyển."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-chi-tiet",
+      "type": "steps",
+      "heading": "Các bước trong quy trình",
+      "items": [
+        {
+          "title": "Xác nhận nhu cầu",
+          "description": "Tổng hợp đơn hàng, dự báo và tồn kho."
+        },
+        {
+          "title": "Lập kế hoạch",
+          "description": "Cân đối công suất, nhân lực và nguyên liệu."
+        },
+        {
+          "title": "Chuẩn bị đầu vào",
+          "description": "Chuẩn bị nguyên liệu, máy và tài liệu."
+        },
+        {
+          "title": "Thiết lập và chạy thử",
+          "description": "Kiểm tra thông số và mẫu đầu."
+        },
+        {
+          "title": "Sản xuất chính thức",
+          "description": "Theo dõi sản lượng, lỗi và dừng máy."
+        },
+        {
+          "title": "Kiểm tra chất lượng",
+          "description": "Đánh giá trong quá trình và thành phẩm."
+        },
+        {
+          "title": "Đóng gói và nhập kho",
+          "description": "Ghi nhãn, xác nhận lô và bàn giao."
+        },
+        {
+          "title": "Đối soát và cải tiến",
+          "description": "Phân tích năng suất, chất lượng và chi phí."
+        }
+      ]
+    },
+    {
+      "id": "vi-tri-tham-gia",
+      "type": "career-list",
+      "heading": "Các vị trí thường tham gia quy trình",
+      "items": [
+        {
+          "title": "Chuyên viên kế hoạch sản xuất",
+          "note": "Lập kế hoạch vật tư và công suất.",
+          "careerSlug": "ke-hoach-san-xuat"
+        },
+        {
+          "title": "Quản lý sản xuất",
+          "note": "Điều hành ca và năng suất.",
+          "careerSlug": "quan-ly-san-xuat"
+        },
+        {
+          "title": "Nhân viên vận hành máy",
+          "note": "Vận hành thiết bị.",
+          "careerSlug": "van-hanh-may-cong-nghiep"
+        },
+        {
+          "title": "Kỹ sư QA/QC",
+          "note": "Kiểm soát chất lượng.",
+          "careerSlug": "qaqc-nha-may"
+        },
+        {
+          "title": "Kỹ sư bảo trì",
+          "note": "Duy trì thiết bị.",
+          "careerSlug": "bao-tri-cong-nghiep"
+        },
+        {
+          "title": "Kỹ sư PLC",
+          "note": "Cải tiến hệ thống điều khiển.",
+          "careerSlug": "plc-engineer"
+        },
+        {
+          "title": "Chuyên viên thu mua",
+          "note": "Quản lý nguồn nguyên liệu.",
+          "careerSlug": "procurement"
+        },
+        {
+          "title": "Chuyên viên kho vận",
+          "note": "Quản lý nhập xuất tồn.",
+          "careerSlug": "kho-van"
+        }
+      ]
+    },
+    {
+      "id": "bang-so-sanh",
+      "type": "comparison-table",
+      "heading": "Sản xuất theo kế hoạch khác sản xuất theo đơn hàng như thế nào?",
+      "columns": [
+        "Theo kế hoạch",
+        "Theo đơn hàng"
+      ],
+      "rows": [
+        {
+          "label": "Cơ sở",
+          "values": [
+            "Dự báo và tồn kho",
+            "Đơn hàng xác nhận"
+          ]
+        },
+        {
+          "label": "Tồn kho",
+          "values": [
+            "Có thể duy trì thành phẩm",
+            "Thường hạn chế thành phẩm"
+          ]
+        },
+        {
+          "label": "Đáp ứng",
+          "values": [
+            "Nhanh khi dự báo đúng",
+            "Phụ thuộc thời gian sản xuất"
+          ]
+        },
+        {
+          "label": "Rủi ro",
+          "values": [
+            "Dư hoặc thiếu hàng",
+            "Chậm giao khi thiếu công suất"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "AI và tự động hóa đang thay đổi nhiều công đoạn trong sản xuất. Hãy dùng [[tool:ai-career|AI và nghề nghiệp]] để xem những vị trí nào sẽ thay đổi và kỹ năng nào cần chuẩn bị."
+    }
+  ],
+  "relatedCareers": [
+    "ke-hoach-san-xuat",
+    "quan-ly-san-xuat",
+    "van-hanh-may-cong-nghiep",
+    "qaqc-nha-may",
+    "bao-tri-cong-nghiep",
+    "plc-engineer",
+    "procurement",
+    "kho-van"
+  ],
+  "relatedFields": [
+    "co-khi-che-tao-san-xuat-cong-nghiep"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [
+    "co-cau-to-chuc-doanh-nghiep-san-xuat-hang-tieu-dung",
+    "co-cau-to-chuc-nha-may-dien-tu",
+    "co-cau-to-chuc-nha-may-thuc-pham"
+  ],
+  "faq": [
+    {
+      "question": "Quy trình có giống nhau ở mọi nhà máy?",
+      "answer": "Không, thay đổi theo công nghệ và sản phẩm."
+    },
+    {
+      "question": "Ai được quyền dừng dây chuyền?",
+      "answer": "Cần quy định rõ; thường quản lý, chất lượng hoặc an toàn."
+    },
+    {
+      "question": "Kế hoạch có thay đổi hằng ngày?",
+      "answer": "Có thể khi nhu cầu, vật tư hoặc thiết bị biến động."
+    },
+    {
+      "question": "OEE dùng để làm gì?",
+      "answer": "Đánh giá độ sẵn sàng, hiệu suất và chất lượng thiết bị."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

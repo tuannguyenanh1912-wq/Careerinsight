@@ -1,0 +1,103 @@
+/* =========================================
+   Shared breadcrumb for all tool pages
+   ========================================= */
+
+[class^="ci-"] .ci-page-breadcrumb,
+[class*=" ci-"] .ci-page-breadcrumb,
+main .ci-page-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 20px;
+  padding: 0;
+  font-family: "Be Vietnam Pro", "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+[class^="ci-"] .ci-page-breadcrumb > .ci-page-breadcrumb__badge,
+[class*=" ci-"] .ci-page-breadcrumb > .ci-page-breadcrumb__badge,
+main .ci-page-breadcrumb > .ci-page-breadcrumb__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  margin: 0;
+  padding: 8px 16px;
+  border: 1px solid #f2c9d8;
+  border-radius: 999px;
+  background: #fff;
+  color: #c2185b;
+  font-family: "Be Vietnam Pro", "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  text-decoration: none;
+  box-shadow: none;
+}
+
+[class^="ci-"] .ci-page-breadcrumb > .ci-page-breadcrumb__badge:hover,
+[class*=" ci-"] .ci-page-breadcrumb > .ci-page-breadcrumb__badge:hover,
+main .ci-page-breadcrumb > .ci-page-breadcrumb__badge:hover {
+  border-color: #e79abb;
+  background: #fff5f9;
+  color: #a9134d;
+  text-decoration: none;
+}
+
+[class^="ci-"] .ci-page-breadcrumb > .ci-page-breadcrumb__separator,
+[class*=" ci-"] .ci-page-breadcrumb > .ci-page-breadcrumb__separator,
+main .ci-page-breadcrumb > .ci-page-breadcrumb__separator {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  color: #2b3240;
+  font-family: "Be Vietnam Pro", "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+[class^="ci-"] .ci-page-breadcrumb > .ci-page-breadcrumb__current,
+[class*=" ci-"] .ci-page-breadcrumb > .ci-page-breadcrumb__current,
+main .ci-page-breadcrumb > .ci-page-breadcrumb__current {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  color: #253041;
+  font-family: "Be Vietnam Pro", "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: normal;
+  text-transform: none;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  main .ci-page-breadcrumb {
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  main .ci-page-breadcrumb > .ci-page-breadcrumb__badge {
+    min-height: 34px;
+    padding: 7px 14px;
+    font-size: 13px;
+  }
+
+  main .ci-page-breadcrumb > .ci-page-breadcrumb__current {
+    font-size: 14px;
+  }
+}

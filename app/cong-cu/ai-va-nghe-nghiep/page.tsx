@@ -3,8 +3,8 @@ import AiCareerTool from "@/components/tools/ai-career/AiCareerTool";
 import { loadAiCareerFields, loadAllAiCareerProfiles } from "@/lib/ai-career/loaders";
 
 export const metadata: Metadata = {
-  title: "AI ảnh hưởng nghề nghiệp như thế nào? | CareerInsight.vn",
-  description: "Đánh giá tác động, cơ hội tăng năng suất và kỹ năng cần chuẩn bị khi AI thay đổi nghề nghiệp.",
+  title: "AI và nghề nghiệp | Đánh giá mức độ AI thay thế từng nghề | CareerInsight.vn",
+  description: "Đánh giá AI có thể thay thế bao nhiêu phần trăm công việc, những kỹ năng cần bổ sung và cách thích nghi với AI theo từng nghề.",
   alternates: { canonical: "/cong-cu/ai-va-nghe-nghiep" },
   openGraph: { title: "AI ảnh hưởng nghề nghiệp như thế nào?", description: "Nhận báo cáo AI nghề nghiệp theo nghề, cấp độ và phần việc chính.", url: "/cong-cu/ai-va-nghe-nghiep", type: "website" },
   twitter: { card: "summary_large_image", title: "AI và nghề nghiệp", description: "Đánh giá tác động, cơ hội và lộ trình thích nghi với AI." },

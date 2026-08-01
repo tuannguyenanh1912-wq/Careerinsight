@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "co-cau-to-chuc-cong-ty-kiem-toan",
+  "category": "doanh-nghiep-va-to-chuc",
+  "title": "Cơ cấu tổ chức công ty kiểm toán",
+  "summary": "Tìm hiểu cách một công ty kiểm toán được tổ chức, chức năng của các bộ phận, các cấp bậc nghề nghiệp và cách phối hợp trong một cuộc kiểm toán báo cáo tài chính.",
+  "seo": {
+    "title": "Cơ cấu tổ chức công ty kiểm toán",
+    "description": "Khám phá sơ đồ tổ chức, phòng ban, vị trí việc làm và quy trình phối hợp trong một công ty kiểm toán điển hình."
+  },
+  "publishedAt": "2026-07-28",
+  "updatedAt": "2026-07-28",
+  "reviewedAt": "2026-07-28",
+  "keyFacts": [
+    {
+      "label": "Dịch vụ cốt lõi",
+      "value": "Kiểm toán báo cáo tài chính, soát xét, kiểm toán nội bộ và dịch vụ đảm bảo"
+    },
+    {
+      "label": "Mô hình tổ chức",
+      "value": "Theo khối dịch vụ, ngành khách hàng và cấp bậc chuyên môn"
+    },
+    {
+      "label": "Đầu ra chính",
+      "value": "Ý kiến kiểm toán, báo cáo phát hiện, hồ sơ làm việc và khuyến nghị"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Độc lập, hoài nghi nghề nghiệp, bằng chứng đầy đủ và kiểm soát chất lượng"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Công ty kiểm toán cung cấp dịch vụ đảm bảo về báo cáo tài chính, thông tin tài chính hoặc hệ thống kiểm soát. Đội ngũ thường làm việc theo hợp đồng, mùa vụ và nhóm dự án."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một cuộc kiểm toán cần sự phối hợp giữa nhóm phụ trách khách hàng, chuyên gia ngành, chuyên gia thuế, công nghệ, định giá và bộ phận kiểm soát chất lượng."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nghề [[career:kiem-toan|Kiểm toán]], [[career:ke-toan-doanh-nghiep|Kế toán doanh nghiệp]], [[career:thue|Thuế]] và [[career:phan-tich-tai-chinh|Phân tích tài chính]] có nhiều điểm giao nhau nhưng khác về mục tiêu."
+        }
+      ]
+    },
+    {
+      "id": "so-do-to-chuc",
+      "type": "organization-chart",
+      "heading": "Sơ đồ tổ chức điển hình",
+      "description": "Sơ đồ mang tính minh họa. Công ty lớn có thể chia theo ngành, địa điểm hoặc dòng dịch vụ; công ty nhỏ thường gộp nhiều chức năng.",
+      "nodes": [
+        {
+          "id": "partners",
+          "title": "Hội đồng thành viên và Ban điều hành",
+          "description": "Định hướng chiến lược, chất lượng, khách hàng và rủi ro nghề nghiệp.",
+          "tone": "primary",
+          "badge": "Điều hành",
+          "icon": "building",
+          "metrics": [
+            "Chiến lược dịch vụ",
+            "Chất lượng kiểm toán",
+            "Quản trị khách hàng"
+          ]
+        },
+        {
+          "id": "audit-service",
+          "title": "Khối kiểm toán báo cáo tài chính",
+          "parent": "partners",
+          "description": "Thực hiện các hợp đồng kiểm toán và soát xét.",
+          "tone": "secondary",
+          "badge": "Cốt lõi",
+          "icon": "file-check",
+          "metrics": [
+            "Lập kế hoạch",
+            "Thực hiện kiểm toán",
+            "Phát hành báo cáo"
+          ]
+        },
+        {
+          "id": "advisory",
+          "title": "Khối tư vấn rủi ro và kiểm toán nội bộ",
+          "parent": "partners",
+          "description": "Đánh giá kiểm soát, quy trình và rủi ro hoạt động.",
+          "tone": "secondary",
+          "badge": "Tư vấn",
+          "icon": "scale",
+          "metrics": [
+            "Internal Audit",
+            "Risk Advisory",
+            "Control Review"
+          ]
+        },
+        {
+          "id": "specialists",
+          "title": "Khối chuyên gia hỗ trợ",
+          "parent": "partners",
+          "description": "Hỗ trợ thuế, định giá, công nghệ và giao dịch.",
+          "tone": "secondary",
+          "badge": "Chuyên gia",
+          "icon": "briefcase",
+          "metrics": [
+            "Thuế",
+            "Định giá",
+            "IT Audit"
+          ]
+        },
+        {
+          "id": "quality",
+          "title": "Khối kiểm soát chất lượng và tuân thủ",
+          "parent": "partners",
+          "description": "Duy trì chuẩn mực, độc lập và quy trình soát xét.",
+          "tone": "secondary",
+          "badge": "Kiểm soát",
+          "icon": "scale",
+          "metrics": [
+            "Independence",
+            "Quality Review",
+            "Methodology"
+          ]
+        },
+        {
+          "id": "corporate",
+          "title": "Khối quản trị doanh nghiệp",
+          "parent": "partners",
+          "description": "Quản lý tài chính, nhân sự, công nghệ và hành chính.",
+          "tone": "secondary",
+          "badge": "Hỗ trợ",
+          "icon": "calculator",
+          "metrics": [
+            "Finance",
+            "People",
+            "Technology"
+          ]
+        },
+        {
+          "id": "partner",
+          "title": "Partner phụ trách hợp đồng",
+          "parent": "audit-service",
+          "icon": "briefcase",
+          "metrics": [
+            "Chấp nhận khách hàng",
+            "Phê duyệt ý kiến",
+            "Quan hệ cấp cao"
+          ]
+        },
+        {
+          "id": "manager",
+          "title": "Audit Manager",
+          "parent": "audit-service",
+          "icon": "users",
+          "metrics": [
+            "Lập kế hoạch",
+            "Quản lý nhóm",
+            "Soát xét hồ sơ"
+          ]
+        },
+        {
+          "id": "senior",
+          "title": "Senior Auditor",
+          "parent": "audit-service",
+          "icon": "file-check",
+          "metrics": [
+            "Điều phối hiện trường",
+            "Thực hiện phần hành",
+            "Hướng dẫn trợ lý"
+          ]
+        },
+        {
+          "id": "assistant",
+          "title": "Trợ lý kiểm toán",
+          "parent": "audit-service",
+          "icon": "file-check",
+          "metrics": [
+            "Thu thập bằng chứng",
+            "Kiểm tra chứng từ",
+            "Lập hồ sơ làm việc"
+          ]
+        },
+        {
+          "id": "it-audit",
+          "title": "Chuyên gia kiểm toán công nghệ",
+          "parent": "specialists",
+          "icon": "file-check",
+          "metrics": [
+            "Kiểm soát CNTT",
+            "Dữ liệu",
+            "Hệ thống"
+          ]
+        },
+        {
+          "id": "quality-reviewer",
+          "title": "Chuyên viên kiểm soát chất lượng",
+          "parent": "quality",
+          "icon": "scale",
+          "metrics": [
+            "Soát xét độc lập",
+            "Theo dõi tuân thủ",
+            "Cập nhật phương pháp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vai-tro-cac-bo-phan",
+      "type": "organization-map",
+      "heading": "Vai trò và chức năng của các bộ phận",
+      "groups": [
+        {
+          "name": "Hội đồng thành viên và Ban điều hành",
+          "description": "Định hướng dịch vụ, khách hàng, chất lượng và rủi ro nghề nghiệp.",
+          "responsibilities": [
+            "Phê duyệt chiến lược và danh mục dịch vụ.",
+            "Thiết lập hệ thống quản lý chất lượng.",
+            "Quyết định chấp nhận khách hàng rủi ro cao.",
+            "Quản lý độc lập và uy tín nghề nghiệp."
+          ]
+        },
+        {
+          "name": "Khối kiểm toán báo cáo tài chính",
+          "description": "Lập kế hoạch, thu thập bằng chứng và hình thành ý kiến kiểm toán.",
+          "responsibilities": [
+            "Hiểu doanh nghiệp và đánh giá rủi ro.",
+            "Thiết kế thủ tục kiểm toán.",
+            "Thu thập và đánh giá bằng chứng.",
+            "Hoàn thiện hồ sơ và báo cáo."
+          ]
+        },
+        {
+          "name": "Khối tư vấn rủi ro và kiểm toán nội bộ",
+          "description": "Hỗ trợ khách hàng đánh giá quản trị, quy trình và kiểm soát.",
+          "responsibilities": [
+            "Lập bản đồ rủi ro.",
+            "Đánh giá thiết kế và vận hành kiểm soát.",
+            "Thực hiện kiểm toán nội bộ thuê ngoài.",
+            "Đề xuất cải tiến quy trình."
+          ]
+        },
+        {
+          "name": "Khối chuyên gia hỗ trợ",
+          "description": "Cung cấp ý kiến chuyên sâu cho các vấn đề đặc thù.",
+          "responsibilities": [
+            "Hỗ trợ thuế và giao dịch.",
+            "Đánh giá định giá và mô hình tài chính.",
+            "Kiểm tra kiểm soát công nghệ.",
+            "Tư vấn vấn đề kỹ thuật phức tạp."
+          ]
+        },
+        {
+          "name": "Khối kiểm soát chất lượng và tuân thủ",
+          "description": "Bảo đảm hợp đồng tuân thủ chuẩn mực, chính sách và yêu cầu độc lập.",
+          "responsibilities": [
+            "Cập nhật phương pháp và biểu mẫu.",
+            "Kiểm tra độc lập và xung đột lợi ích.",
+            "Soát xét chất lượng hợp đồng.",
+            "Theo dõi khắc phục phát hiện."
+          ]
+        },
+        {
+          "name": "Khối quản trị doanh nghiệp",
+          "description": "Cung cấp nhân lực, tài chính, công nghệ và hành chính cho mùa kiểm toán.",
+          "responsibilities": [
+            "Phân bổ nguồn lực.",
+            "Quản lý hợp đồng và công nợ.",
+            "Vận hành hệ thống hồ sơ và bảo mật.",
+            "Tuyển dụng và đào tạo nhân sự."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cac-vi-tri-pho-bien",
+      "type": "career-list",
+      "heading": "Các vị trí việc làm phổ biến trong công ty kiểm toán",
+      "items": [
+        {
+          "title": "Partner kiểm toán",
+          "note": "Chịu trách nhiệm cuối cùng về hợp đồng, ý kiến kiểm toán và quan hệ khách hàng."
+        },
+        {
+          "title": "Audit Manager",
+          "note": "Quản lý kế hoạch, nguồn lực, rủi ro và việc soát xét hồ sơ.",
+          "careerSlug": "kiem-toan"
+        },
+        {
+          "title": "Senior Auditor",
+          "note": "Điều phối hiện trường, thực hiện phần hành trọng yếu và hướng dẫn trợ lý.",
+          "careerSlug": "kiem-toan"
+        },
+        {
+          "title": "Trợ lý kiểm toán",
+          "note": "Thu thập bằng chứng, kiểm tra chứng từ và lập hồ sơ làm việc.",
+          "careerSlug": "kiem-toan"
+        },
+        {
+          "title": "Chuyên gia kiểm toán công nghệ",
+          "note": "Đánh giá kiểm soát CNTT, dữ liệu và hệ thống."
+        },
+        {
+          "title": "Chuyên viên kiểm soát chất lượng",
+          "note": "Soát xét phương pháp, độc lập và chất lượng hợp đồng."
+        },
+        {
+          "title": "Chuyên viên tư vấn rủi ro",
+          "note": "Đánh giá quy trình và kiểm soát nội bộ.",
+          "careerSlug": "compliance-kiem-soat-tuan-thu"
+        },
+        {
+          "title": "Chuyên gia thuế hỗ trợ kiểm toán",
+          "note": "Phân tích vấn đề thuế ảnh hưởng báo cáo tài chính.",
+          "careerSlug": "thue"
+        },
+        {
+          "title": "Chuyên viên định giá",
+          "note": "Đánh giá mô hình định giá và giả định tài chính.",
+          "careerSlug": "phan-tich-tai-chinh"
+        },
+        {
+          "title": "Chuyên viên kế toán kỹ thuật",
+          "note": "Nghiên cứu chuẩn mực và xử lý vấn đề kế toán phức tạp.",
+          "careerSlug": "ke-toan-doanh-nghiep"
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-phoi-hop",
+      "type": "steps",
+      "heading": "Cách các bộ phận phối hợp trong một cuộc kiểm toán báo cáo tài chính",
+      "items": [
+        {
+          "title": "Chấp nhận và lập kế hoạch",
+          "description": "Partner, manager và kiểm soát chất lượng đánh giá khách hàng, độc lập và phạm vi."
+        },
+        {
+          "title": "Hiểu doanh nghiệp",
+          "description": "Nhóm kiểm toán tìm hiểu hoạt động, hệ thống và rủi ro sai sót trọng yếu."
+        },
+        {
+          "title": "Thiết kế thủ tục",
+          "description": "Nhóm xác định phần hành, mẫu kiểm tra và nhu cầu chuyên gia."
+        },
+        {
+          "title": "Thực hiện kiểm toán",
+          "description": "Senior và trợ lý thu thập bằng chứng; chuyên gia hỗ trợ vấn đề đặc thù."
+        },
+        {
+          "title": "Soát xét và xử lý phát hiện",
+          "description": "Manager, partner và bộ phận chất lượng đánh giá hồ sơ và kết luận."
+        },
+        {
+          "title": "Phát hành và hoàn thiện",
+          "description": "Ý kiến được phê duyệt, báo cáo phát hành và hồ sơ được lưu trữ."
+        }
+      ]
+    },
+    {
+      "id": "so-sanh-moi-truong",
+      "type": "comparison-table",
+      "heading": "Kiểm toán độc lập khác kiểm toán nội bộ như thế nào?",
+      "columns": [
+        "Kiểm toán độc lập",
+        "Kiểm toán nội bộ"
+      ],
+      "rows": [
+        {
+          "label": "Mục tiêu chính",
+          "values": [
+            "Đưa ra ý kiến hoặc kết luận đảm bảo",
+            "Đánh giá quản trị, rủi ro và kiểm soát"
+          ]
+        },
+        {
+          "label": "Đối tượng phục vụ",
+          "values": [
+            "Cổ đông, nhà đầu tư và chủ nợ",
+            "Hội đồng quản trị và ban điều hành"
+          ]
+        },
+        {
+          "label": "Phạm vi",
+          "values": [
+            "Thường tập trung báo cáo tài chính",
+            "Có thể bao phủ vận hành, tuân thủ và công nghệ"
+          ]
+        },
+        {
+          "label": "Vị trí tổ chức",
+          "values": [
+            "Đơn vị dịch vụ độc lập bên ngoài",
+            "Chức năng bên trong hoặc thuê ngoài"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Có thể dùng [[tool:career-compare|So sánh nghề]] để phân biệt Kiểm toán, Kế toán doanh nghiệp, Thuế và Compliance; hoặc dùng [[tool:career-growth|Kế hoạch thăng tiến]] để xây dựng lộ trình từ trợ lý lên senior, manager và partner."
+    }
+  ],
+  "relatedCareers": [
+    "kiem-toan",
+    "ke-toan-doanh-nghiep",
+    "thue",
+    "phan-tich-tai-chinh",
+    "compliance-kiem-soat-tuan-thu"
+  ],
+  "relatedFields": [
+    "tai-chinh-ke-toan-ngan-hang"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [
+    "co-cau-to-chuc-ngan-hang-thuong-mai"
+  ],
+  "faq": [
+    {
+      "question": "Công ty kiểm toán thường tổ chức theo cấp bậc nào?",
+      "answer": "Lộ trình phổ biến gồm trợ lý, senior, manager, director và partner."
+    },
+    {
+      "question": "Kiểm toán viên có chỉ làm việc với số liệu không?",
+      "answer": "Không. Công việc còn bao gồm hiểu hoạt động, phỏng vấn, đánh giá kiểm soát và trao đổi với khách hàng."
+    },
+    {
+      "question": "Tại sao cần bộ phận kiểm soát chất lượng?",
+      "answer": "Bộ phận này giúp duy trì phương pháp, độc lập và giảm rủi ro nghề nghiệp."
+    },
+    {
+      "question": "Người mới ra trường thường bắt đầu ở đâu?",
+      "answer": "Vị trí phổ biến nhất là trợ lý kiểm toán."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

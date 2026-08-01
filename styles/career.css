@@ -556,6 +556,10 @@
 }
 
 #ci-career-template .ci-transition-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+
   border-radius: 20px;
   background: #fff;
   transition: 0.2s ease;
@@ -580,7 +584,8 @@
 
 #ci-career-template .ci-transition-card small {
   display: inline-flex;
-  margin-top: 12px;
+  margin-top: auto;
+  padding-top: 12px;
   color: #c2185b;
   font-weight: 800;
 }

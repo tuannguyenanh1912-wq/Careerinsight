@@ -1,0 +1,500 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "co-cau-to-chuc-cong-ty-chung-khoan",
+  "category": "doanh-nghiep-va-to-chuc",
+  "title": "Cơ cấu tổ chức công ty chứng khoán",
+  "summary": "Tìm hiểu cách một công ty chứng khoán được tổ chức, chức năng của môi giới, ngân hàng đầu tư, phân tích, tự doanh, vận hành và quản trị rủi ro.",
+  "seo": {
+    "title": "Cơ cấu tổ chức công ty chứng khoán",
+    "description": "Khám phá sơ đồ tổ chức, phòng ban, vị trí việc làm và cách phối hợp trong một công ty chứng khoán điển hình."
+  },
+  "publishedAt": "2026-07-28",
+  "updatedAt": "2026-07-28",
+  "reviewedAt": "2026-07-28",
+  "keyFacts": [
+    {
+      "label": "Hoạt động cốt lõi",
+      "value": "Môi giới, tư vấn đầu tư, ngân hàng đầu tư, tự doanh, lưu ký và dịch vụ tài chính"
+    },
+    {
+      "label": "Mô hình tổ chức",
+      "value": "Kết hợp các khối kinh doanh thị trường vốn với vận hành, rủi ro và tuân thủ độc lập"
+    },
+    {
+      "label": "Nhóm khách hàng",
+      "value": "Nhà đầu tư cá nhân, tổ chức, doanh nghiệp phát hành và quỹ đầu tư"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Tốc độ thị trường, quản trị xung đột lợi ích, bảo mật và kiểm soát rủi ro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Công ty chứng khoán cung cấp dịch vụ môi giới, tư vấn đầu tư, ngân hàng đầu tư, lưu ký, cho vay ký quỹ và một số hoạt động đầu tư theo phạm vi được phép."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cơ cấu cần phân tách rõ các đơn vị tạo doanh thu với quản trị rủi ro, tuân thủ, vận hành và kiểm soát nội bộ để hạn chế xung đột lợi ích."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nghề [[career:chung-khoan|Chứng khoán]], [[career:dau-tu-tai-chinh|Đầu tư tài chính]], [[career:phan-tich-tai-chinh|Phân tích tài chính]] và [[career:compliance-kiem-soat-tuan-thu|Compliance – Kiểm soát tuân thủ]] thường xuất hiện trong doanh nghiệp này."
+        }
+      ]
+    },
+    {
+      "id": "so-do-to-chuc",
+      "type": "organization-chart",
+      "heading": "Sơ đồ tổ chức điển hình",
+      "description": "Sơ đồ mang tính minh họa. Phạm vi hoạt động và tên khối có thể khác tùy giấy phép, chiến lược khách hàng và quy mô công ty.",
+      "nodes": [
+        {
+          "id": "board",
+          "title": "Hội đồng quản trị và Ban điều hành",
+          "description": "Định hướng chiến lược, vốn, danh mục dịch vụ và quản trị rủi ro.",
+          "tone": "primary",
+          "badge": "Điều hành",
+          "icon": "building",
+          "metrics": [
+            "Chiến lược thị trường vốn",
+            "Quản trị vốn",
+            "Rủi ro và tuân thủ"
+          ]
+        },
+        {
+          "id": "brokerage",
+          "title": "Khối môi giới và dịch vụ khách hàng",
+          "parent": "board",
+          "description": "Phát triển tài khoản, giao dịch và dịch vụ cho nhà đầu tư.",
+          "tone": "secondary",
+          "badge": "Môi giới",
+          "icon": "users",
+          "metrics": [
+            "Môi giới cá nhân",
+            "Khách hàng tổ chức",
+            "Margin"
+          ]
+        },
+        {
+          "id": "investment-banking",
+          "title": "Khối ngân hàng đầu tư",
+          "parent": "board",
+          "description": "Tư vấn huy động vốn, phát hành, M&A và cấu trúc giao dịch.",
+          "tone": "secondary",
+          "badge": "Tư vấn",
+          "icon": "briefcase",
+          "metrics": [
+            "ECM/DCM",
+            "M&A",
+            "Corporate Finance"
+          ]
+        },
+        {
+          "id": "research",
+          "title": "Khối phân tích và tư vấn đầu tư",
+          "parent": "board",
+          "description": "Nghiên cứu doanh nghiệp, ngành và thị trường.",
+          "tone": "secondary",
+          "badge": "Nghiên cứu",
+          "icon": "file-check",
+          "metrics": [
+            "Equity Research",
+            "Market Strategy",
+            "Investment Advisory"
+          ]
+        },
+        {
+          "id": "proprietary",
+          "title": "Khối tự doanh và đầu tư",
+          "parent": "board",
+          "description": "Quản lý danh mục và giao dịch bằng nguồn vốn công ty.",
+          "tone": "secondary",
+          "badge": "Đầu tư",
+          "icon": "calculator",
+          "metrics": [
+            "Equity",
+            "Fixed Income",
+            "Trading"
+          ]
+        },
+        {
+          "id": "risk",
+          "title": "Khối quản trị rủi ro và tuân thủ",
+          "parent": "board",
+          "description": "Giám sát giới hạn, tuân thủ và xung đột lợi ích.",
+          "tone": "secondary",
+          "badge": "Kiểm soát",
+          "icon": "scale",
+          "metrics": [
+            "Market Risk",
+            "Credit Risk",
+            "Compliance"
+          ]
+        },
+        {
+          "id": "operations",
+          "title": "Khối vận hành và công nghệ",
+          "parent": "board",
+          "description": "Xử lý giao dịch, lưu ký, thanh toán và nền tảng giao dịch.",
+          "tone": "secondary",
+          "badge": "Vận hành",
+          "icon": "calculator",
+          "metrics": [
+            "Back Office",
+            "Custody",
+            "Technology"
+          ]
+        },
+        {
+          "id": "finance",
+          "title": "Khối tài chính và quản trị",
+          "parent": "board",
+          "description": "Quản lý vốn, kế toán, nhân sự và hành chính.",
+          "tone": "secondary",
+          "badge": "Hỗ trợ",
+          "icon": "calculator",
+          "metrics": [
+            "Finance",
+            "Accounting",
+            "People"
+          ]
+        },
+        {
+          "id": "broker",
+          "title": "Chuyên viên môi giới chứng khoán",
+          "parent": "brokerage",
+          "icon": "users",
+          "metrics": [
+            "Phát triển khách hàng",
+            "Hỗ trợ giao dịch",
+            "Tư vấn sản phẩm"
+          ]
+        },
+        {
+          "id": "ib",
+          "title": "Chuyên viên ngân hàng đầu tư",
+          "parent": "investment-banking",
+          "icon": "briefcase",
+          "metrics": [
+            "Phân tích giao dịch",
+            "Định giá",
+            "Chuẩn bị hồ sơ"
+          ]
+        },
+        {
+          "id": "analyst",
+          "title": "Chuyên viên phân tích chứng khoán",
+          "parent": "research",
+          "icon": "file-check",
+          "metrics": [
+            "Phân tích doanh nghiệp",
+            "Định giá cổ phiếu",
+            "Báo cáo nghiên cứu"
+          ]
+        },
+        {
+          "id": "trader",
+          "title": "Chuyên viên tự doanh",
+          "parent": "proprietary",
+          "icon": "calculator",
+          "metrics": [
+            "Quản lý vị thế",
+            "Giao dịch",
+            "Theo dõi rủi ro"
+          ]
+        },
+        {
+          "id": "compliance",
+          "title": "Chuyên viên tuân thủ",
+          "parent": "risk",
+          "icon": "scale",
+          "metrics": [
+            "Giám sát giao dịch",
+            "Kiểm soát xung đột",
+            "Báo cáo tuân thủ"
+          ]
+        },
+        {
+          "id": "operations-officer",
+          "title": "Chuyên viên vận hành chứng khoán",
+          "parent": "operations",
+          "icon": "calculator",
+          "metrics": [
+            "Đối soát",
+            "Lưu ký",
+            "Thanh toán"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vai-tro-cac-bo-phan",
+      "type": "organization-map",
+      "heading": "Vai trò và chức năng của các bộ phận",
+      "groups": [
+        {
+          "name": "Hội đồng quản trị và Ban điều hành",
+          "description": "Quyết định chiến lược, vốn, khẩu vị rủi ro và danh mục dịch vụ.",
+          "responsibilities": [
+            "Phê duyệt kế hoạch kinh doanh và vốn.",
+            "Thiết lập phân quyền và giới hạn rủi ro.",
+            "Theo dõi hiệu quả và tuân thủ.",
+            "Quản lý xung đột lợi ích."
+          ]
+        },
+        {
+          "name": "Khối môi giới và dịch vụ khách hàng",
+          "description": "Phát triển nhà đầu tư và hỗ trợ sử dụng dịch vụ giao dịch.",
+          "responsibilities": [
+            "Mở và quản lý tài khoản.",
+            "Hỗ trợ giao dịch và sản phẩm.",
+            "Theo dõi dư nợ và tài sản khách hàng.",
+            "Duy trì chất lượng dịch vụ."
+          ]
+        },
+        {
+          "name": "Khối ngân hàng đầu tư",
+          "description": "Tư vấn doanh nghiệp huy động vốn và thực hiện giao dịch chiến lược.",
+          "responsibilities": [
+            "Phân tích doanh nghiệp và nhu cầu vốn.",
+            "Định giá và cấu trúc giao dịch.",
+            "Chuẩn bị hồ sơ phát hành hoặc M&A.",
+            "Điều phối nhà đầu tư và đối tác."
+          ]
+        },
+        {
+          "name": "Khối phân tích và tư vấn đầu tư",
+          "description": "Cung cấp nghiên cứu độc lập và góc nhìn thị trường.",
+          "responsibilities": [
+            "Phân tích ngành và doanh nghiệp.",
+            "Xây dựng mô hình và định giá.",
+            "Phát hành báo cáo nghiên cứu.",
+            "Hỗ trợ tư vấn đầu tư."
+          ]
+        },
+        {
+          "name": "Khối tự doanh và đầu tư",
+          "description": "Quản lý danh mục bằng vốn của công ty trong giới hạn được phê duyệt.",
+          "responsibilities": [
+            "Xây dựng chiến lược đầu tư.",
+            "Thực hiện giao dịch và quản lý vị thế.",
+            "Theo dõi lợi nhuận và rủi ro.",
+            "Báo cáo danh mục và giới hạn."
+          ]
+        },
+        {
+          "name": "Khối quản trị rủi ro và tuân thủ",
+          "description": "Kiểm soát rủi ro thị trường, tín dụng, vận hành và tuân thủ.",
+          "responsibilities": [
+            "Thiết lập giới hạn và cảnh báo.",
+            "Giám sát giao dịch và dư nợ.",
+            "Kiểm soát thông tin nhạy cảm.",
+            "Theo dõi vi phạm và khắc phục."
+          ]
+        },
+        {
+          "name": "Khối vận hành và công nghệ",
+          "description": "Bảo đảm giao dịch được ghi nhận, thanh toán và lưu ký chính xác.",
+          "responsibilities": [
+            "Đối soát lệnh, tiền và chứng khoán.",
+            "Quản lý lưu ký và quyền chứng khoán.",
+            "Vận hành hệ thống giao dịch.",
+            "Bảo đảm liên tục dịch vụ."
+          ]
+        },
+        {
+          "name": "Khối tài chính và quản trị",
+          "description": "Quản lý vốn, kế toán, nhân sự và nền tảng vận hành.",
+          "responsibilities": [
+            "Theo dõi vốn khả dụng và ngân sách.",
+            "Thực hiện kế toán và báo cáo.",
+            "Tuyển dụng và phát triển nhân sự.",
+            "Hỗ trợ pháp lý và hành chính."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cac-vi-tri-pho-bien",
+      "type": "career-list",
+      "heading": "Các vị trí việc làm phổ biến trong công ty chứng khoán",
+      "items": [
+        {
+          "title": "Chuyên viên môi giới chứng khoán",
+          "note": "Phát triển khách hàng, hỗ trợ giao dịch và tư vấn sản phẩm.",
+          "careerSlug": "chung-khoan"
+        },
+        {
+          "title": "Chuyên viên phân tích chứng khoán",
+          "note": "Phân tích doanh nghiệp, ngành, định giá và viết báo cáo.",
+          "careerSlug": "phan-tich-tai-chinh"
+        },
+        {
+          "title": "Chuyên viên tư vấn đầu tư",
+          "note": "Xây dựng khuyến nghị và hỗ trợ khách hàng quản lý danh mục.",
+          "careerSlug": "dau-tu-tai-chinh"
+        },
+        {
+          "title": "Chuyên viên ngân hàng đầu tư",
+          "note": "Tư vấn huy động vốn, phát hành và giao dịch M&A.",
+          "careerSlug": "tai-chinh-doanh-nghiep"
+        },
+        {
+          "title": "Chuyên viên tự doanh",
+          "note": "Quản lý vị thế và thực hiện giao dịch.",
+          "careerSlug": "dau-tu-tai-chinh"
+        },
+        {
+          "title": "Chuyên viên quản trị rủi ro",
+          "note": "Giám sát giới hạn, danh mục và dư nợ."
+        },
+        {
+          "title": "Chuyên viên tuân thủ",
+          "note": "Theo dõi giao dịch, quy định và xung đột lợi ích.",
+          "careerSlug": "compliance-kiem-soat-tuan-thu"
+        },
+        {
+          "title": "Chuyên viên vận hành chứng khoán",
+          "note": "Đối soát, lưu ký, thanh toán và xử lý quyền."
+        },
+        {
+          "title": "Chuyên viên quản lý tài sản khách hàng",
+          "note": "Theo dõi tài khoản, tài sản và yêu cầu dịch vụ."
+        },
+        {
+          "title": "Kiểm toán viên nội bộ",
+          "note": "Đánh giá quy trình, kiểm soát và tuân thủ.",
+          "careerSlug": "kiem-toan"
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-phoi-hop",
+      "type": "steps",
+      "heading": "Cách các bộ phận phối hợp trong một giao dịch phát hành chứng khoán",
+      "items": [
+        {
+          "title": "Tiếp nhận nhu cầu",
+          "description": "Ngân hàng đầu tư làm rõ mục tiêu vốn và phương án giao dịch."
+        },
+        {
+          "title": "Phân tích và cấu trúc",
+          "description": "Các nhóm đánh giá doanh nghiệp, định giá và cấu trúc."
+        },
+        {
+          "title": "Chuẩn bị hồ sơ",
+          "description": "Các bên hoàn thiện tài liệu, thẩm tra và yêu cầu công bố."
+        },
+        {
+          "title": "Tiếp cận nhà đầu tư",
+          "description": "Ngân hàng đầu tư và môi giới tổ chức giới thiệu cơ hội."
+        },
+        {
+          "title": "Phân phối và hoàn tất",
+          "description": "Giao dịch được phân phối, ghi nhận và thanh toán."
+        },
+        {
+          "title": "Báo cáo và theo dõi",
+          "description": "Vận hành, tuân thủ và tài chính hoàn thiện nghĩa vụ sau giao dịch."
+        }
+      ]
+    },
+    {
+      "id": "so-sanh-khoi",
+      "type": "comparison-table",
+      "heading": "Môi giới chứng khoán khác tự doanh như thế nào?",
+      "columns": [
+        "Môi giới chứng khoán",
+        "Tự doanh"
+      ],
+      "rows": [
+        {
+          "label": "Nguồn vốn giao dịch",
+          "values": [
+            "Tài sản và lệnh của khách hàng",
+            "Nguồn vốn của công ty chứng khoán"
+          ]
+        },
+        {
+          "label": "Mục tiêu chính",
+          "values": [
+            "Cung cấp dịch vụ và tạo doanh thu phí",
+            "Tạo lợi nhuận đầu tư trong giới hạn rủi ro"
+          ]
+        },
+        {
+          "label": "Quan hệ khách hàng",
+          "values": [
+            "Trực tiếp phát triển và hỗ trợ khách hàng",
+            "Không nhất thiết trực tiếp phục vụ khách hàng"
+          ]
+        },
+        {
+          "label": "Rủi ro trọng yếu",
+          "values": [
+            "Tuân thủ tư vấn và bảo vệ thông tin",
+            "Rủi ro thị trường, thanh khoản và tập trung danh mục"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Có thể dùng [[tool:career-compare|So sánh nghề]] để phân biệt Chứng khoán, Đầu tư tài chính, Phân tích tài chính và Compliance; hoặc dùng [[tool:career-growth|Kế hoạch thăng tiến]] để xây dựng lộ trình phát triển."
+    }
+  ],
+  "relatedCareers": [
+    "chung-khoan",
+    "dau-tu-tai-chinh",
+    "phan-tich-tai-chinh",
+    "compliance-kiem-soat-tuan-thu",
+    "tai-chinh-doanh-nghiep",
+    "kiem-toan"
+  ],
+  "relatedFields": [
+    "tai-chinh-ke-toan-ngan-hang"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [
+    "co-cau-to-chuc-ngan-hang-thuong-mai",
+    "co-cau-to-chuc-cong-ty-kiem-toan"
+  ],
+  "faq": [
+    {
+      "question": "Công ty chứng khoán thường có những khối nào?",
+      "answer": "Cơ cấu phổ biến gồm môi giới, ngân hàng đầu tư, phân tích, tự doanh, rủi ro, tuân thủ, vận hành và tài chính."
+    },
+    {
+      "question": "Chuyên viên phân tích có trực tiếp bán sản phẩm không?",
+      "answer": "Vai trò chính là nghiên cứu; mức độ tham gia tiếp thị phụ thuộc mô hình và quy định nội bộ."
+    },
+    {
+      "question": "Tại sao phải tách tự doanh và môi giới?",
+      "answer": "Việc phân tách giúp quản lý xung đột lợi ích và thông tin nhạy cảm."
+    },
+    {
+      "question": "Người mới ra trường có thể bắt đầu ở đâu?",
+      "answer": "Các vị trí phổ biến gồm môi giới, phân tích, vận hành, ngân hàng đầu tư và tuân thủ."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

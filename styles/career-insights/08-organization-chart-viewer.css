@@ -1,0 +1,259 @@
+/* =========================================================
+   CAREER INSIGHTS — ORGANIZATION CHART VIEWER
+   Dán block này vào CUỐI styles/career-insights.css
+   ========================================================= */
+
+#ci-career-insights .ci-org-chart-section-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:18px;
+  margin-bottom:18px;
+}
+
+#ci-career-insights .ci-org-chart-section-head > h2{
+  margin:0;
+}
+
+#ci-career-insights .ci-org-chart-open-button{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  flex:0 0 auto;
+  min-height:40px;
+  padding:9px 13px;
+  border:1px solid #e2c2cf;
+  border-radius:12px;
+  background:#fff7fa;
+  color:var(--ci-primary-dark);
+  font-size:13px;
+  font-weight:850;
+  line-height:1.2;
+  text-decoration:none!important;
+  transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;
+}
+
+#ci-career-insights .ci-org-chart-open-button:hover{
+  transform:translateY(-1px);
+  border-color:#d97da1;
+  box-shadow:0 8px 20px rgba(109,25,59,.09);
+}
+
+#ci-career-insights .ci-org-chart-open-button svg{
+  width:17px;
+  height:17px;
+  flex:0 0 auto;
+}
+
+#ci-career-insights.ci-org-viewer-page{
+  width:calc(100% - 40px);
+  max-width:var(--ci-container);
+  margin:28px auto 60px;
+}
+
+#ci-career-insights .ci-org-viewer-header{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  gap:28px;
+  align-items:end;
+  margin-bottom:20px;
+  padding:26px 28px;
+  border:1px solid var(--ci-border);
+  border-radius:24px;
+  background:linear-gradient(145deg,#fff7fa,#fff 62%,#f7faff);
+}
+
+#ci-career-insights .ci-org-viewer-back{
+  display:inline-flex;
+  margin-bottom:18px;
+  color:var(--ci-primary-dark);
+  font-size:13px;
+  font-weight:800;
+  text-decoration:none!important;
+}
+
+#ci-career-insights .ci-org-viewer-kicker{
+  margin:0 0 7px;
+  color:var(--ci-primary-dark)!important;
+  font-size:11px;
+  font-weight:900;
+  letter-spacing:.07em;
+  text-transform:uppercase;
+}
+
+#ci-career-insights .ci-org-viewer-header h1{
+  margin:0 0 10px;
+  font-size:clamp(28px,3vw,42px);
+  line-height:1.12;
+  letter-spacing:-.035em;
+}
+
+#ci-career-insights .ci-org-viewer-header p:last-child{
+  max-width:780px;
+  margin:0;
+  color:var(--ci-muted);
+  line-height:1.7;
+}
+
+#ci-career-insights .ci-org-viewer-toolbar{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:flex-end;
+  gap:8px;
+  max-width:460px;
+}
+
+#ci-career-insights .ci-org-viewer-toolbar button,
+#ci-career-insights .ci-org-viewer-toolbar span{
+  min-height:38px;
+  padding:8px 12px;
+  border:1px solid #dfe5ed;
+  border-radius:11px;
+  background:#fff;
+  color:#344054;
+  font:inherit;
+  font-size:12px;
+  font-weight:800;
+}
+
+#ci-career-insights .ci-org-viewer-toolbar button{
+  cursor:pointer;
+}
+
+#ci-career-insights .ci-org-viewer-toolbar button:hover{
+  border-color:#d486a5;
+  color:var(--ci-primary-dark);
+}
+
+#ci-career-insights .ci-org-viewer-toolbar span{
+  display:grid;
+  place-items:center;
+  min-width:58px;
+  background:#f8fafc;
+}
+
+#ci-career-insights .ci-org-viewer-stage{
+  position:relative;
+  overflow:auto;
+  min-height:520px;
+  padding:16px;
+  border:1px solid var(--ci-border);
+  border-radius:24px;
+  background:
+    linear-gradient(#eef1f5 1px,transparent 1px),
+    linear-gradient(90deg,#eef1f5 1px,transparent 1px),
+    #fff;
+  background-size:24px 24px;
+  scrollbar-width:thin;
+}
+
+#ci-career-insights .ci-org-viewer-scale{
+  width:max-content;
+  min-width:100%;
+  transform-origin:top left;
+  transition:transform .18s ease;
+}
+
+#ci-career-insights .ci-org-viewer-stage .ci-org-v3-viewport{
+  overflow:visible;
+}
+
+#ci-career-insights .ci-org-viewer-stage .ci-org-v3-mobile-tree{
+  display:none!important;
+}
+
+#ci-career-insights .ci-org-viewer-mobile-note{
+  display:none;
+}
+
+@media(max-width:900px){
+  #ci-career-insights .ci-org-viewer-header{
+    grid-template-columns:1fr;
+    align-items:start;
+  }
+
+  #ci-career-insights .ci-org-viewer-toolbar{
+    justify-content:flex-start;
+    max-width:none;
+  }
+}
+
+@media(max-width:700px){
+  #ci-career-insights .ci-org-chart-section-head{
+    align-items:flex-start;
+    flex-direction:column;
+  }
+
+  #ci-career-insights .ci-org-chart-open-button{
+    width:100%;
+  }
+
+  #ci-career-insights.ci-org-viewer-page{
+    width:calc(100% - 24px);
+    margin-top:18px;
+  }
+
+  #ci-career-insights .ci-org-viewer-header{
+    padding:21px;
+    border-radius:20px;
+  }
+
+  #ci-career-insights .ci-org-viewer-toolbar button{
+    flex:1 1 auto;
+  }
+
+  #ci-career-insights .ci-org-viewer-mobile-note{
+    display:block;
+    margin:0 0 12px;
+    padding:11px 13px;
+    border:1px solid #ead7df;
+    border-radius:13px;
+    background:#fff8fb;
+    color:#667085;
+    font-size:12px;
+    font-style:italic;
+    line-height:1.65;
+  }
+
+  #ci-career-insights .ci-org-viewer-stage{
+    min-height:420px;
+    border-radius:18px;
+  }
+
+  /* Trang xem riêng luôn giữ sơ đồ desktop để có thể zoom và kéo ngang. */
+  #ci-career-insights .ci-org-viewer-stage .ci-org-v3-viewport{
+    display:block!important;
+  }
+}
+
+@media print{
+  header,
+  footer,
+  #ci-career-insights .ci-org-viewer-back,
+  #ci-career-insights .ci-org-viewer-toolbar,
+  #ci-career-insights .ci-org-viewer-mobile-note{
+    display:none!important;
+  }
+
+  #ci-career-insights.ci-org-viewer-page{
+    width:100%;
+    max-width:none;
+    margin:0;
+  }
+
+  #ci-career-insights .ci-org-viewer-header{
+    display:block;
+    padding:0 0 16px;
+    border:0;
+    background:none;
+  }
+
+  #ci-career-insights .ci-org-viewer-stage{
+    overflow:visible;
+    min-height:0!important;
+    padding:0;
+    border:0;
+    background:#fff;
+  }
+}

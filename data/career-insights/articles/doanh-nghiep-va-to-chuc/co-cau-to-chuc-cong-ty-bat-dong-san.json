@@ -1,0 +1,531 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "co-cau-to-chuc-cong-ty-bat-dong-san",
+  "category": "doanh-nghiep-va-to-chuc",
+  "title": "Cơ cấu tổ chức công ty bất động sản",
+  "summary": "Tìm hiểu cách một công ty bất động sản được tổ chức, chức năng của từng bộ phận, các vị trí việc làm phổ biến và cách phối hợp từ phát triển dự án đến kinh doanh, bàn giao và vận hành tài sản.",
+  "seo": {
+    "title": "Cơ cấu tổ chức công ty bất động sản",
+    "description": "Khám phá sơ đồ tổ chức, phòng ban, vị trí việc làm và quy trình phối hợp trong một công ty bất động sản điển hình."
+  },
+  "publishedAt": "2026-07-28",
+  "updatedAt": "2026-07-28",
+  "reviewedAt": "2026-07-28",
+  "keyFacts": [
+    {
+      "label": "Chuỗi hoạt động cốt lõi",
+      "value": "Tìm kiếm quỹ đất, phát triển dự án, huy động vốn, xây dựng, kinh doanh, bàn giao và vận hành"
+    },
+    {
+      "label": "Mô hình tổ chức",
+      "value": "Kết hợp các khối phát triển dự án, đầu tư, xây dựng, kinh doanh và quản lý tài sản"
+    },
+    {
+      "label": "Loại sản phẩm phổ biến",
+      "value": "Nhà ở, căn hộ, khu đô thị, văn phòng, trung tâm thương mại, khu công nghiệp và bất động sản nghỉ dưỡng"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Kiểm soát pháp lý, tài chính, tiến độ, thị trường và trải nghiệm khách hàng trong toàn vòng đời dự án"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Công ty bất động sản có thể hoạt động ở nhiều vai trò khác nhau như phát triển dự án, đầu tư, phân phối, môi giới, quản lý vận hành hoặc quản lý danh mục tài sản. Do đó, cơ cấu tổ chức phụ thuộc mạnh vào việc doanh nghiệp có trực tiếp sở hữu và phát triển dự án hay chỉ cung cấp dịch vụ trên thị trường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Với doanh nghiệp phát triển dự án, quá trình làm việc thường bắt đầu từ tìm kiếm quỹ đất, nghiên cứu thị trường, chuẩn bị pháp lý và phương án tài chính, sau đó chuyển sang thiết kế, xây dựng, kinh doanh, bàn giao và vận hành."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:moi-gioi-bat-dong-san|Môi giới bất động sản]], [[career:tham-dinh-gia|Thẩm định giá]], [[career:tai-chinh-doanh-nghiep|Tài chính doanh nghiệp]], [[career:quan-ly-tai-san|Quản lý tài sản]] và [[career:quan-ly-van-hanh-bat-dong-san|Quản lý vận hành bất động sản]] thường tham gia ở những giai đoạn khác nhau của vòng đời dự án."
+        }
+      ]
+    },
+    {
+      "id": "so-do-to-chuc",
+      "type": "organization-chart",
+      "heading": "Sơ đồ tổ chức điển hình",
+      "description": "Sơ đồ mang tính minh họa. Một số doanh nghiệp có thể tách riêng công ty phát triển dự án, công ty xây dựng, đơn vị phân phối và đơn vị vận hành; doanh nghiệp nhỏ thường gộp nhiều chức năng trong cùng một khối.",
+      "nodes": [
+        {
+          "id": "board",
+          "title": "Hội đồng quản trị và Ban tổng giám đốc",
+          "description": "Định hướng chiến lược, danh mục đầu tư, nguồn vốn và hiệu quả toàn doanh nghiệp.",
+          "tone": "primary",
+          "badge": "Điều hành",
+          "icon": "building",
+          "metrics": [
+            "Chiến lược đầu tư",
+            "Danh mục dự án",
+            "Quản trị vốn và rủi ro"
+          ]
+        },
+        {
+          "id": "investment",
+          "title": "Khối đầu tư và phát triển dự án",
+          "parent": "board",
+          "description": "Tìm kiếm cơ hội, đánh giá quỹ đất và chuẩn bị phương án phát triển dự án.",
+          "tone": "secondary",
+          "badge": "Đầu vào dự án",
+          "icon": "briefcase",
+          "metrics": [
+            "Tìm kiếm quỹ đất",
+            "Nghiên cứu khả thi",
+            "Phát triển dự án"
+          ]
+        },
+        {
+          "id": "legal-finance",
+          "title": "Khối pháp lý và tài chính",
+          "parent": "board",
+          "description": "Kiểm soát pháp lý dự án, cấu trúc vốn, ngân sách và hiệu quả đầu tư.",
+          "tone": "secondary",
+          "badge": "Nền tảng",
+          "icon": "scale",
+          "metrics": [
+            "Pháp lý dự án",
+            "Tài chính đầu tư",
+            "Ngân sách và dòng tiền"
+          ]
+        },
+        {
+          "id": "project",
+          "title": "Khối quản lý dự án và xây dựng",
+          "parent": "board",
+          "description": "Tổ chức thiết kế, lựa chọn nhà thầu và kiểm soát tiến độ, chất lượng, chi phí.",
+          "tone": "secondary",
+          "badge": "Triển khai",
+          "icon": "file-check",
+          "metrics": [
+            "Thiết kế",
+            "Quản lý xây dựng",
+            "QS và hợp đồng"
+          ]
+        },
+        {
+          "id": "commercial",
+          "title": "Khối marketing và kinh doanh",
+          "parent": "board",
+          "description": "Định vị sản phẩm, tạo nhu cầu, phát triển kênh bán và quản lý doanh thu.",
+          "tone": "secondary",
+          "badge": "Thị trường",
+          "icon": "users",
+          "metrics": [
+            "Marketing dự án",
+            "Bán hàng",
+            "Quản lý đại lý"
+          ]
+        },
+        {
+          "id": "customer",
+          "title": "Khối khách hàng và bàn giao",
+          "parent": "board",
+          "description": "Quản lý hợp đồng mua bán, chăm sóc khách hàng, thu tiền và bàn giao sản phẩm.",
+          "tone": "secondary",
+          "badge": "Trải nghiệm",
+          "icon": "briefcase",
+          "metrics": [
+            "Dịch vụ khách hàng",
+            "Thu hồi công nợ",
+            "Bàn giao"
+          ]
+        },
+        {
+          "id": "asset",
+          "title": "Khối quản lý tài sản và vận hành",
+          "parent": "board",
+          "description": "Khai thác, vận hành và tối ưu giá trị tài sản sau khi dự án đi vào sử dụng.",
+          "tone": "secondary",
+          "badge": "Sau đầu tư",
+          "icon": "building",
+          "metrics": [
+            "Quản lý tài sản",
+            "Vận hành tòa nhà",
+            "Khai thác thương mại"
+          ]
+        },
+        {
+          "id": "support",
+          "title": "Khối quản trị doanh nghiệp",
+          "parent": "board",
+          "description": "Cung cấp nền tảng nhân sự, kế toán, công nghệ và hành chính.",
+          "tone": "secondary",
+          "badge": "Hỗ trợ",
+          "icon": "calculator",
+          "metrics": [
+            "Nhân sự",
+            "Kế toán",
+            "Công nghệ và hành chính"
+          ]
+        },
+        {
+          "id": "development",
+          "title": "Chuyên viên phát triển dự án",
+          "parent": "investment",
+          "icon": "briefcase",
+          "metrics": [
+            "Tìm kiếm cơ hội",
+            "Phân tích quỹ đất",
+            "Lập phương án đầu tư"
+          ]
+        },
+        {
+          "id": "valuation",
+          "title": "Chuyên viên thẩm định và phân tích đầu tư",
+          "parent": "investment",
+          "icon": "calculator",
+          "metrics": [
+            "Phân tích thị trường",
+            "Định giá tài sản",
+            "Đánh giá hiệu quả"
+          ]
+        },
+        {
+          "id": "legal",
+          "title": "Chuyên viên pháp lý dự án",
+          "parent": "legal-finance",
+          "icon": "scale",
+          "metrics": [
+            "Hồ sơ pháp lý",
+            "Thủ tục dự án",
+            "Kiểm soát tuân thủ"
+          ]
+        },
+        {
+          "id": "finance",
+          "title": "Chuyên viên tài chính dự án",
+          "parent": "legal-finance",
+          "icon": "calculator",
+          "metrics": [
+            "Mô hình tài chính",
+            "Kế hoạch vốn",
+            "Theo dõi dòng tiền"
+          ]
+        },
+        {
+          "id": "project-manager",
+          "title": "Quản lý dự án",
+          "parent": "project",
+          "icon": "users",
+          "metrics": [
+            "Điều phối thiết kế",
+            "Kiểm soát tiến độ",
+            "Quản lý nhà thầu"
+          ]
+        },
+        {
+          "id": "sales",
+          "title": "Kinh doanh bất động sản",
+          "parent": "commercial",
+          "icon": "briefcase",
+          "metrics": [
+            "Tư vấn sản phẩm",
+            "Quản lý khách hàng",
+            "Theo dõi giao dịch"
+          ]
+        },
+        {
+          "id": "handover",
+          "title": "Chăm sóc khách hàng và bàn giao",
+          "parent": "customer",
+          "icon": "file-check",
+          "metrics": [
+            "Quản lý hợp đồng",
+            "Tiếp nhận yêu cầu",
+            "Tổ chức bàn giao"
+          ]
+        },
+        {
+          "id": "operations",
+          "title": "Quản lý vận hành bất động sản",
+          "parent": "asset",
+          "icon": "building",
+          "metrics": [
+            "Vận hành kỹ thuật",
+            "Dịch vụ cư dân",
+            "Kiểm soát chi phí"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vai-tro-cac-bo-phan",
+      "type": "organization-map",
+      "heading": "Vai trò và chức năng của các bộ phận",
+      "groups": [
+        {
+          "name": "Hội đồng quản trị và Ban tổng giám đốc",
+          "description": "Xác định chiến lược đầu tư, phân bổ vốn, lựa chọn phân khúc và chịu trách nhiệm cuối cùng về hiệu quả danh mục dự án.",
+          "responsibilities": [
+            "Phê duyệt định hướng thị trường, loại sản phẩm và khu vực phát triển.",
+            "Quyết định mua bán tài sản, đầu tư dự án và huy động vốn.",
+            "Theo dõi doanh thu, lợi nhuận, dòng tiền, pháp lý và các rủi ro trọng yếu.",
+            "Thiết lập cơ chế phối hợp giữa đầu tư, xây dựng, kinh doanh và vận hành."
+          ]
+        },
+        {
+          "name": "Khối đầu tư và phát triển dự án",
+          "description": "Tìm kiếm và chuyển hóa cơ hội bất động sản thành dự án có cơ sở thị trường, pháp lý và tài chính.",
+          "responsibilities": [
+            "Tìm kiếm quỹ đất, đối tác và cơ hội mua bán hoặc hợp tác đầu tư.",
+            "Phân tích thị trường, sản phẩm, mức giá và nhu cầu của khu vực.",
+            "Lập báo cáo nghiên cứu khả thi và phương án phát triển dự án.",
+            "Phối hợp thẩm định giá, pháp lý, tài chính và quy hoạch trước khi đề xuất đầu tư."
+          ]
+        },
+        {
+          "name": "Khối pháp lý và tài chính",
+          "description": "Bảo đảm dự án có cơ sở pháp lý, cấu trúc vốn và kế hoạch tài chính phù hợp trong toàn bộ vòng đời.",
+          "responsibilities": [
+            "Theo dõi thủ tục đất đai, quy hoạch, đầu tư, xây dựng và điều kiện kinh doanh.",
+            "Rà soát hợp đồng, giao dịch và nghĩa vụ tuân thủ của doanh nghiệp.",
+            "Xây dựng mô hình tài chính, kế hoạch vốn, ngân sách và dòng tiền.",
+            "Theo dõi hiệu quả đầu tư, công nợ, nghĩa vụ tài chính và rủi ro thanh khoản."
+          ]
+        },
+        {
+          "name": "Khối quản lý dự án và xây dựng",
+          "description": "Chuyển phương án đầu tư thành sản phẩm bất động sản được thiết kế, xây dựng và bàn giao đúng mục tiêu.",
+          "responsibilities": [
+            "Quản lý thiết kế, hồ sơ kỹ thuật, lựa chọn nhà thầu và tiến độ thi công.",
+            "Kiểm soát chất lượng, khối lượng, chi phí, hợp đồng và thay đổi dự án.",
+            "Điều phối tư vấn, nhà thầu, cơ quan quản lý và các bộ phận nội bộ.",
+            "Chuẩn bị nghiệm thu, hoàn công, điều kiện bàn giao và vận hành."
+          ]
+        },
+        {
+          "name": "Khối marketing và kinh doanh",
+          "description": "Định vị sản phẩm, phát triển nhu cầu thị trường và chuyển nguồn khách hàng thành giao dịch.",
+          "responsibilities": [
+            "Nghiên cứu khách hàng, đối thủ, mức giá và thông điệp sản phẩm.",
+            "Xây dựng kế hoạch truyền thông, sự kiện, bán hàng và mở bán.",
+            "Quản lý đội ngũ kinh doanh, sàn liên kết, đại lý và dữ liệu khách hàng.",
+            "Theo dõi doanh số, tỷ lệ chuyển đổi, chính sách bán hàng và phản hồi thị trường."
+          ]
+        },
+        {
+          "name": "Khối khách hàng và bàn giao",
+          "description": "Quản lý trải nghiệm khách hàng từ sau giao dịch đến thanh toán, bàn giao và xử lý yêu cầu hậu mãi.",
+          "responsibilities": [
+            "Quản lý hợp đồng mua bán, tiến độ thanh toán và hồ sơ khách hàng.",
+            "Tiếp nhận, giải đáp và theo dõi các yêu cầu phát sinh.",
+            "Phối hợp kiểm tra sản phẩm, tổ chức bàn giao và xử lý tồn tại.",
+            "Duy trì dữ liệu khách hàng và hỗ trợ các thủ tục sau bàn giao."
+          ]
+        },
+        {
+          "name": "Khối quản lý tài sản và vận hành",
+          "description": "Tối ưu giá trị tài sản, chất lượng vận hành và nguồn thu sau khi dự án đi vào sử dụng.",
+          "responsibilities": [
+            "Lập kế hoạch vận hành kỹ thuật, an ninh, vệ sinh và dịch vụ người sử dụng.",
+            "Quản lý ngân sách vận hành, hợp đồng dịch vụ và nhà cung cấp.",
+            "Theo dõi công suất khai thác, doanh thu cho thuê và hiệu quả tài sản.",
+            "Bảo trì, cải tạo và đề xuất giải pháp nâng cao giá trị dài hạn."
+          ]
+        },
+        {
+          "name": "Khối quản trị doanh nghiệp",
+          "description": "Cung cấp nguồn lực nhân sự, kế toán, công nghệ và hành chính cho các đơn vị dự án.",
+          "responsibilities": [
+            "Tuyển dụng, bố trí và phát triển đội ngũ theo nhu cầu từng dự án.",
+            "Thực hiện kế toán, báo cáo, kiểm soát nội bộ và quản trị chi phí.",
+            "Vận hành hệ thống dữ liệu khách hàng, dự án và quản trị doanh nghiệp.",
+            "Hỗ trợ hành chính, truyền thông nội bộ và quản lý tài liệu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cac-vi-tri-pho-bien",
+      "type": "career-list",
+      "heading": "Các vị trí việc làm phổ biến trong công ty bất động sản",
+      "items": [
+        {
+          "title": "Giám đốc đầu tư",
+          "note": "Định hướng danh mục đầu tư, đánh giá cơ hội, trình phê duyệt và chịu trách nhiệm về hiệu quả các thương vụ hoặc dự án."
+        },
+        {
+          "title": "Chuyên viên phát triển dự án",
+          "note": "Tìm kiếm quỹ đất, phân tích cơ hội, phối hợp nghiên cứu khả thi và theo dõi quá trình chuẩn bị đầu tư."
+        },
+        {
+          "title": "Chuyên viên thẩm định giá",
+          "note": "Thu thập dữ liệu, phân tích thị trường và xác định giá trị tài sản hoặc cơ sở giá cho quyết định đầu tư.",
+          "careerSlug": "tham-dinh-gia"
+        },
+        {
+          "title": "Chuyên viên tài chính dự án",
+          "note": "Xây dựng mô hình tài chính, kế hoạch vốn, ngân sách, dòng tiền và đánh giá hiệu quả đầu tư.",
+          "careerSlug": "tai-chinh-doanh-nghiep"
+        },
+        {
+          "title": "Chuyên viên pháp lý dự án",
+          "note": "Theo dõi hồ sơ đất đai, quy hoạch, đầu tư, xây dựng, hợp đồng và các yêu cầu tuân thủ của dự án."
+        },
+        {
+          "title": "Quản lý dự án bất động sản",
+          "note": "Điều phối thiết kế, xây dựng, tiến độ, chi phí và các bên liên quan để đưa dự án đến giai đoạn bàn giao."
+        },
+        {
+          "title": "Chuyên viên kinh doanh bất động sản",
+          "note": "Tư vấn sản phẩm, phát triển khách hàng, hỗ trợ giao dịch và theo dõi tiến trình ký kết.",
+          "careerSlug": "moi-gioi-bat-dong-san"
+        },
+        {
+          "title": "Chuyên viên marketing bất động sản",
+          "note": "Nghiên cứu khách hàng, xây dựng thông điệp, quản lý chiến dịch và hỗ trợ hoạt động mở bán dự án."
+        },
+        {
+          "title": "Chuyên viên chăm sóc khách hàng",
+          "note": "Quản lý thông tin hợp đồng, lịch thanh toán, yêu cầu của khách hàng và quá trình bàn giao."
+        },
+        {
+          "title": "Chuyên viên quản lý tài sản",
+          "note": "Theo dõi hiệu quả khai thác, doanh thu, chi phí và kế hoạch nâng cao giá trị danh mục tài sản.",
+          "careerSlug": "quan-ly-tai-san"
+        },
+        {
+          "title": "Quản lý vận hành bất động sản",
+          "note": "Tổ chức vận hành kỹ thuật, dịch vụ, ngân sách và nhà cung cấp tại tòa nhà hoặc khu đô thị.",
+          "careerSlug": "quan-ly-van-hanh-bat-dong-san"
+        },
+        {
+          "title": "Chuyên viên cho thuê",
+          "note": "Tìm kiếm khách thuê, đàm phán điều kiện, theo dõi hợp đồng và hỗ trợ duy trì công suất khai thác tài sản."
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-phoi-hop",
+      "type": "steps",
+      "heading": "Cách các bộ phận phối hợp trong vòng đời một dự án bất động sản",
+      "items": [
+        {
+          "title": "Tìm kiếm và sàng lọc cơ hội",
+          "description": "Đầu tư, thị trường, thẩm định, pháp lý và tài chính cùng đánh giá quỹ đất, nhu cầu, giá trị và rủi ro ban đầu."
+        },
+        {
+          "title": "Nghiên cứu khả thi và phê duyệt đầu tư",
+          "description": "Doanh nghiệp xác lập sản phẩm, quy mô, tổng vốn, doanh thu kỳ vọng, tiến độ và phương án triển khai."
+        },
+        {
+          "title": "Chuẩn bị pháp lý và thiết kế",
+          "description": "Pháp lý, phát triển dự án và quản lý xây dựng phối hợp hoàn thiện thủ tục, quy hoạch, thiết kế và điều kiện triển khai."
+        },
+        {
+          "title": "Xây dựng và kiểm soát dự án",
+          "description": "Quản lý dự án điều phối tư vấn, nhà thầu, tiến độ, chất lượng, chi phí và thay đổi trong quá trình thi công."
+        },
+        {
+          "title": "Marketing và kinh doanh",
+          "description": "Marketing, bán hàng, pháp lý, tài chính và dịch vụ khách hàng phối hợp chuẩn bị sản phẩm, chính sách, hợp đồng và kế hoạch thu tiền."
+        },
+        {
+          "title": "Bàn giao và vận hành",
+          "description": "Dự án được nghiệm thu, bàn giao cho khách hàng hoặc đơn vị vận hành; các tồn tại và nghĩa vụ hậu mãi tiếp tục được theo dõi."
+        },
+        {
+          "title": "Khai thác và tối ưu tài sản",
+          "description": "Quản lý tài sản và vận hành theo dõi công suất, doanh thu, chi phí, bảo trì và phương án nâng cao giá trị dài hạn."
+        }
+      ]
+    },
+    {
+      "id": "so-sanh-mo-hinh",
+      "type": "comparison-table",
+      "heading": "Công ty phát triển dự án khác công ty môi giới bất động sản như thế nào?",
+      "columns": [
+        "Công ty phát triển dự án",
+        "Công ty môi giới bất động sản"
+      ],
+      "rows": [
+        {
+          "label": "Vai trò chính",
+          "values": [
+            "Đầu tư, phát triển, xây dựng và đưa sản phẩm bất động sản ra thị trường",
+            "Kết nối sản phẩm với khách hàng và hỗ trợ thực hiện giao dịch"
+          ]
+        },
+        {
+          "label": "Nguồn lực trọng yếu",
+          "values": [
+            "Quỹ đất, vốn, pháp lý, thiết kế, xây dựng và quản lý dự án",
+            "Đội ngũ bán hàng, dữ liệu khách hàng, marketing và mạng lưới phân phối"
+          ]
+        },
+        {
+          "label": "Chu kỳ công việc",
+          "values": [
+            "Dài, thường kéo dài qua nhiều giai đoạn chuẩn bị, xây dựng và bàn giao",
+            "Ngắn hơn, tập trung theo chiến dịch bán hàng và chu kỳ giao dịch"
+          ]
+        },
+        {
+          "label": "Rủi ro nổi bật",
+          "values": [
+            "Pháp lý, vốn, tiến độ, chi phí, thị trường và khả năng hấp thụ sản phẩm",
+            "Nguồn hàng, chất lượng dữ liệu, tỷ lệ chuyển đổi và biến động nhu cầu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Muốn biết mình phù hợp với kinh doanh, phát triển dự án, pháp lý hay marketing bất động sản? Hãy dùng [[tool:career-direction|Định hướng nghề nghiệp]] để khám phá nghề phù hợp hoặc [[tool:career-growth|Kế hoạch thăng tiến]] để xây dựng lộ trình phát triển."
+    }
+  ],
+  "relatedCareers": [
+    "moi-gioi-bat-dong-san",
+    "tham-dinh-gia",
+    "tai-chinh-doanh-nghiep",
+    "quan-ly-tai-san",
+    "quan-ly-van-hanh-bat-dong-san"
+  ],
+  "relatedFields": [
+    "bat-dong-san-quan-ly-tai-san"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [
+    "co-cau-to-chuc-cong-ty-xay-dung-dan-dung",
+    "co-cau-to-chuc-cong-ty-tu-van-thiet-ke-xay-dung"
+  ],
+  "faq": [
+    {
+      "question": "Công ty bất động sản thường có những bộ phận nào?",
+      "answer": "Cơ cấu phổ biến gồm đầu tư và phát triển dự án, pháp lý và tài chính, quản lý dự án và xây dựng, marketing và kinh doanh, dịch vụ khách hàng, quản lý tài sản và vận hành, cùng các bộ phận quản trị doanh nghiệp."
+    },
+    {
+      "question": "Công ty bất động sản có nhất thiết phải có bộ phận xây dựng không?",
+      "answer": "Không. Nhiều doanh nghiệp chỉ đóng vai trò chủ đầu tư và thuê tư vấn cùng nhà thầu bên ngoài. Tuy nhiên, họ vẫn cần bộ phận quản lý dự án để kiểm soát thiết kế, tiến độ, chất lượng, chi phí và hợp đồng."
+    },
+    {
+      "question": "Môi giới bất động sản và phát triển dự án khác nhau như thế nào?",
+      "answer": "Môi giới tập trung tìm kiếm khách hàng và hỗ trợ giao dịch. Phát triển dự án bao gồm tìm kiếm quỹ đất, chuẩn bị pháp lý, tài chính, thiết kế, xây dựng, kinh doanh và bàn giao sản phẩm."
+    },
+    {
+      "question": "Người mới ra trường có thể bắt đầu ở những vị trí nào?",
+      "answer": "Tùy chuyên ngành, người mới có thể bắt đầu ở phân tích đầu tư, phát triển dự án, pháp lý, tài chính dự án, kinh doanh, marketing, chăm sóc khách hàng, quản lý vận hành hoặc hỗ trợ quản lý dự án."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

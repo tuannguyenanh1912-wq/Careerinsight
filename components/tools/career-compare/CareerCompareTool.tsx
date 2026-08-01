@@ -317,14 +317,27 @@ useEffect(() => {
     <main id="ci-compare-tool">
       <section className="ci-tool-hero">
         <div className="ci-hero-copy">
-          <div className="ci-context-row">
-            <Link href="/cong-cu" className="ci-context-pill">
+          <div className="ci-page-breadcrumb" aria-label="Breadcrumb">
+            <Link
+              href="/cong-cu"
+              className="ci-page-breadcrumb__badge"
+            >
               Công cụ nghề nghiệp
             </Link>
-            <span>•</span>
-            <Link href="/cong-cu/so-sanh-nghe" className="ci-context-text">
-              Công cụ so sánh nghề
-            </Link>
+
+            <span
+              className="ci-page-breadcrumb__separator"
+              aria-hidden="true"
+            >
+              •
+            </span>
+
+            <span
+              className="ci-page-breadcrumb__current"
+              aria-current="page"
+            >
+              So sánh nghề
+            </span>
           </div>
 
           <h1>So sánh nghề</h1>

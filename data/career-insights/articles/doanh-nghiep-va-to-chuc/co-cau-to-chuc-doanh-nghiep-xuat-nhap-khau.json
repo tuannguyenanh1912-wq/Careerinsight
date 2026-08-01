@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "co-cau-to-chuc-doanh-nghiep-xuat-nhap-khau",
+  "category": "doanh-nghiep-va-to-chuc",
+  "title": "Cơ cấu tổ chức doanh nghiệp xuất nhập khẩu",
+  "summary": "Tìm hiểu cơ cấu tổ chức, chức năng phòng ban, vị trí việc làm và cách phối hợp trong doanh nghiệp xuất nhập khẩu.",
+  "seo": {
+    "title": "Cơ cấu tổ chức doanh nghiệp xuất nhập khẩu",
+    "description": "Tìm hiểu cơ cấu tổ chức, chức năng phòng ban, vị trí việc làm và cách phối hợp trong doanh nghiệp xuất nhập khẩu."
+  },
+  "publishedAt": "2026-07-28",
+  "updatedAt": "2026-07-28",
+  "reviewedAt": "2026-07-28",
+  "keyFacts": [
+    {
+      "label": "Hoạt động cốt lõi",
+      "value": "Tìm nguồn hàng, hợp đồng, thanh toán, chứng từ, vận chuyển và thông quan"
+    },
+    {
+      "label": "Mô hình tổ chức",
+      "value": "Kết hợp kinh doanh quốc tế, mua hàng, chứng từ, logistics và tài chính"
+    },
+    {
+      "label": "Đối tác chính",
+      "value": "Nhà cung cấp, khách hàng, ngân hàng, hãng vận tải và hải quan"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Chính xác chứng từ, hiểu điều kiện thương mại, ngoại ngữ và kiểm soát rủi ro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Doanh nghiệp xuất nhập khẩu mua bán hàng hóa qua biên giới và phải quản lý đồng thời hợp đồng, chứng từ, thanh toán và vận tải."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sai lệch nhỏ về điều kiện giao hàng hoặc chứng từ có thể làm chậm thông quan và phát sinh chi phí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:xuat-nhap-khau|Xuất nhập khẩu]], [[career:ngoai-thuong|Ngoại thương]], [[career:logistics|Logistics]] và [[career:procurement|Procurement – Thu mua]] thường phối hợp trong cùng chuỗi hoạt động."
+        }
+      ]
+    },
+    {
+      "id": "so-do-to-chuc",
+      "type": "organization-chart",
+      "heading": "Sơ đồ tổ chức điển hình",
+      "description": "Sơ đồ mang tính minh họa. Doanh nghiệp có thể tách, gộp hoặc tổ chức lại các bộ phận tùy quy mô, mô hình kinh doanh, phạm vi dịch vụ và mức độ chuyên môn hóa.",
+      "nodes": [
+        {
+          "id": "ceo",
+          "title": "Ban giám đốc",
+          "description": "Điều hành thị trường, nguồn hàng và hiệu quả.",
+          "tone": "primary",
+          "badge": "Điều hành",
+          "icon": "building",
+          "metrics": [
+            "Thị trường",
+            "Hợp đồng",
+            "Tỷ giá"
+          ]
+        },
+        {
+          "id": "sales",
+          "title": "Kinh doanh quốc tế",
+          "parent": "ceo",
+          "description": "Phát triển khách hàng và quản lý hợp đồng.",
+          "tone": "secondary",
+          "badge": "Thị trường",
+          "icon": "briefcase",
+          "metrics": [
+            "Khách hàng",
+            "Báo giá",
+            "Hợp đồng"
+          ]
+        },
+        {
+          "id": "sourcing",
+          "title": "Mua hàng và nguồn cung",
+          "parent": "ceo",
+          "description": "Tìm nhà cung cấp và theo dõi giao hàng.",
+          "tone": "secondary",
+          "badge": "Nguồn cung",
+          "icon": "users",
+          "metrics": [
+            "Tìm nguồn",
+            "Đàm phán",
+            "Theo dõi"
+          ]
+        },
+        {
+          "id": "docs",
+          "title": "Chứng từ và hải quan",
+          "parent": "ceo",
+          "description": "Chuẩn bị hồ sơ và khai báo.",
+          "tone": "secondary",
+          "badge": "Chứng từ",
+          "icon": "file-check",
+          "metrics": [
+            "Bộ chứng từ",
+            "Khai báo",
+            "Thông quan"
+          ]
+        },
+        {
+          "id": "log",
+          "title": "Logistics và kho vận",
+          "parent": "ceo",
+          "description": "Tổ chức vận chuyển và lưu kho.",
+          "tone": "secondary",
+          "badge": "Vận hành",
+          "icon": "building",
+          "metrics": [
+            "Đặt chỗ",
+            "Theo dõi",
+            "Kho vận"
+          ]
+        },
+        {
+          "id": "finance",
+          "title": "Tài chính và thanh toán",
+          "parent": "ceo",
+          "description": "Kiểm soát thanh toán, tỷ giá và công nợ.",
+          "tone": "secondary",
+          "badge": "Tài chính",
+          "icon": "calculator",
+          "metrics": [
+            "Thanh toán",
+            "Tỷ giá",
+            "Công nợ"
+          ]
+        },
+        {
+          "id": "buyer",
+          "title": "Chuyên viên thu mua quốc tế",
+          "parent": "sourcing",
+          "icon": "briefcase",
+          "metrics": [
+            "Tìm nguồn",
+            "Đánh giá",
+            "Theo dõi đơn"
+          ]
+        },
+        {
+          "id": "docs-exec",
+          "title": "Chuyên viên chứng từ",
+          "parent": "docs",
+          "icon": "briefcase",
+          "metrics": [
+            "Lập hồ sơ",
+            "Kiểm tra",
+            "Thông quan"
+          ]
+        },
+        {
+          "id": "log-exec",
+          "title": "Chuyên viên logistics",
+          "parent": "log",
+          "icon": "briefcase",
+          "metrics": [
+            "Đặt chỗ",
+            "Theo dõi",
+            "Giao nhận"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vai-tro-cac-bo-phan",
+      "type": "organization-map",
+      "heading": "Vai trò và chức năng của các bộ phận",
+      "groups": [
+        {
+          "name": "Ban giám đốc",
+          "description": "Định hướng thị trường và nguồn vốn.",
+          "responsibilities": [
+            "Lựa chọn thị trường.",
+            "Phê duyệt giao dịch.",
+            "Theo dõi biên lợi nhuận.",
+            "Quản trị đối tác."
+          ]
+        },
+        {
+          "name": "Kinh doanh quốc tế",
+          "description": "Tìm khách hàng và quản lý bán hàng xuyên biên giới.",
+          "responsibilities": [
+            "Nghiên cứu thị trường.",
+            "Báo giá và đàm phán.",
+            "Theo dõi đơn hàng.",
+            "Xử lý khiếu nại."
+          ]
+        },
+        {
+          "name": "Mua hàng và nguồn cung",
+          "description": "Bảo đảm hàng đúng chất lượng, giá và thời hạn.",
+          "responsibilities": [
+            "Tìm nhà cung cấp.",
+            "Đàm phán điều kiện.",
+            "Theo dõi sản xuất.",
+            "Kiểm soát rủi ro."
+          ]
+        },
+        {
+          "name": "Chứng từ và hải quan",
+          "description": "Bảo đảm bộ hồ sơ phù hợp.",
+          "responsibilities": [
+            "Chuẩn bị chứng từ.",
+            "Kiểm tra mã hàng.",
+            "Phối hợp thông quan.",
+            "Lưu trữ hồ sơ."
+          ]
+        },
+        {
+          "name": "Logistics và kho vận",
+          "description": "Tổ chức dòng hàng.",
+          "responsibilities": [
+            "Đặt chỗ vận chuyển.",
+            "Theo dõi lịch trình.",
+            "Quản lý kho.",
+            "Xử lý chậm trễ."
+          ]
+        },
+        {
+          "name": "Tài chính và thanh toán",
+          "description": "Quản lý dòng tiền.",
+          "responsibilities": [
+            "Theo dõi công nợ.",
+            "Chuẩn bị hồ sơ ngân hàng.",
+            "Kiểm soát tỷ giá.",
+            "Đối soát chi phí."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cac-vi-tri-pho-bien",
+      "type": "career-list",
+      "heading": "Các vị trí việc làm phổ biến trong doanh nghiệp xuất nhập khẩu",
+      "items": [
+        {
+          "title": "Trưởng phòng xuất nhập khẩu",
+          "note": "Điều hành giao dịch, chứng từ và logistics."
+        },
+        {
+          "title": "Chuyên viên xuất nhập khẩu",
+          "note": "Theo dõi hợp đồng, chứng từ và lô hàng.",
+          "careerSlug": "xuat-nhap-khau"
+        },
+        {
+          "title": "Chuyên viên ngoại thương",
+          "note": "Phân tích thị trường và giao dịch.",
+          "careerSlug": "ngoai-thuong"
+        },
+        {
+          "title": "Chuyên viên thu mua quốc tế",
+          "note": "Tìm nguồn và quản lý nhà cung cấp.",
+          "careerSlug": "procurement"
+        },
+        {
+          "title": "Chuyên viên logistics",
+          "note": "Tổ chức vận chuyển.",
+          "careerSlug": "logistics"
+        },
+        {
+          "title": "Chuyên viên kho vận",
+          "note": "Quản lý nhập xuất tồn.",
+          "careerSlug": "kho-van"
+        },
+        {
+          "title": "Chuyên viên thanh toán quốc tế",
+          "note": "Theo dõi hồ sơ và thanh toán."
+        },
+        {
+          "title": "Chuyên viên kinh doanh quốc tế",
+          "note": "Phát triển khách hàng và hợp đồng."
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-phoi-hop",
+      "type": "steps",
+      "heading": "Quy trình phối hợp trong một giao dịch xuất nhập khẩu",
+      "items": [
+        {
+          "title": "Xác lập nhu cầu",
+          "description": "Xác định sản phẩm, số lượng và thời gian."
+        },
+        {
+          "title": "Đàm phán hợp đồng",
+          "description": "Thống nhất giá, giao hàng và thanh toán."
+        },
+        {
+          "title": "Chuẩn bị hàng và hồ sơ",
+          "description": "Hoàn thiện đầu vào và chứng từ."
+        },
+        {
+          "title": "Tổ chức vận chuyển",
+          "description": "Đặt chỗ và theo dõi lịch trình."
+        },
+        {
+          "title": "Thông quan và bàn giao",
+          "description": "Khai báo và xử lý yêu cầu."
+        },
+        {
+          "title": "Thanh toán và đối soát",
+          "description": "Kiểm tra công nợ và chi phí."
+        }
+      ]
+    },
+    {
+      "id": "so-sanh-mo-hinh",
+      "type": "comparison-table",
+      "heading": "Xuất nhập khẩu khác logistics như thế nào?",
+      "columns": [
+        "Xuất nhập khẩu",
+        "Logistics"
+      ],
+      "rows": [
+        {
+          "label": "Trọng tâm",
+          "values": [
+            "Giao dịch thương mại qua biên giới",
+            "Vận chuyển, kho và giao nhận"
+          ]
+        },
+        {
+          "label": "Đầu ra",
+          "values": [
+            "Hợp đồng, chứng từ, thông quan",
+            "Lô hàng giao đúng cam kết"
+          ]
+        },
+        {
+          "label": "Năng lực",
+          "values": [
+            "Ngoại thương, pháp lý, ngoại ngữ",
+            "Điều phối, vận tải, kho"
+          ]
+        },
+        {
+          "label": "Đối tác",
+          "values": [
+            "Khách hàng, nhà cung cấp, ngân hàng",
+            "Hãng vận tải, kho, đại lý"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Nếu quan tâm đến logistics, xuất nhập khẩu, mua hàng quốc tế hay chứng từ ngoại thương, hãy dùng [[tool:career-direction|Định hướng nghề nghiệp]] để khám phá nghề phù hợp hoặc [[tool:career-compare|So sánh nghề]] để hiểu rõ từng lựa chọn."
+    }
+  ],
+  "relatedCareers": [
+    "xuat-nhap-khau",
+    "ngoai-thuong",
+    "logistics",
+    "procurement",
+    "kho-van"
+  ],
+  "relatedFields": [
+    "logistics-chuoi-cung-ung-ngoai-thuong"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [
+    "co-cau-to-chuc-cong-ty-logistics"
+  ],
+  "faq": [
+    {
+      "question": "Doanh nghiệp xuất nhập khẩu thường có bộ phận nào?",
+      "answer": "Thường có kinh doanh quốc tế, mua hàng, chứng từ, logistics, kho vận và tài chính."
+    },
+    {
+      "question": "Chuyên viên xuất nhập khẩu có làm khai báo hải quan không?",
+      "answer": "Tùy doanh nghiệp; có nơi tự khai báo, có nơi thuê đại lý."
+    },
+    {
+      "question": "Ngoại ngữ quan trọng thế nào?",
+      "answer": "Rất quan trọng vì hợp đồng, chứng từ và trao đổi đối tác thường dùng ngoại ngữ."
+    },
+    {
+      "question": "Người mới có thể bắt đầu ở đâu?",
+      "answer": "Có thể bắt đầu ở chứng từ, logistics, mua hàng hoặc hỗ trợ kinh doanh."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

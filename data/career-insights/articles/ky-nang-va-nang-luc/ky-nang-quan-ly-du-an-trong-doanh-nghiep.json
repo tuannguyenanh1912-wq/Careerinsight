@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "ky-nang-quan-ly-du-an-trong-doanh-nghiep",
+  "category": "ky-nang-va-nang-luc",
+  "title": "Kỹ năng quản lý dự án trong doanh nghiệp",
+  "summary": "Tìm hiểu những năng lực cần thiết để lập kế hoạch, điều phối nguồn lực, kiểm soát tiến độ và đưa dự án đến kết quả.",
+  "seo": {
+    "title": "Kỹ năng quản lý dự án trong doanh nghiệp",
+    "description": "Khám phá các kỹ năng quản lý dự án quan trọng trong doanh nghiệp từ lập kế hoạch đến kiểm soát và bàn giao."
+  },
+  "publishedAt": "2026-07-29",
+  "updatedAt": "2026-07-29",
+  "reviewedAt": "2026-07-29",
+  "keyFacts": [
+    {
+      "label": "Trọng tâm",
+      "value": "Phạm vi, tiến độ, nguồn lực, rủi ro, chất lượng và giao tiếp"
+    },
+    {
+      "label": "Môi trường áp dụng",
+      "value": "Dự án công nghệ, xây dựng, marketing, sản phẩm, vận hành và chuyển đổi"
+    },
+    {
+      "label": "Đầu ra mong đợi",
+      "value": "Kết quả đúng mục tiêu, được bàn giao rõ ràng và kiểm soát được rủi ro"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Biết ưu tiên, cập nhật minh bạch và xử lý thay đổi có kỷ luật"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Quản lý dự án là khả năng biến một mục tiêu có thời hạn thành kế hoạch, đầu việc, trách nhiệm và kết quả cụ thể."
+        },
+        {
+          "type": "paragraph",
+          "text": "Người quản lý dự án không nhất thiết phải là chuyên gia sâu nhất ở mọi lĩnh vực, nhưng cần hiểu đủ để đặt câu hỏi, kết nối các bên và nhận diện rủi ro."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các nhóm nghề như [[career:product-manager|Quản lý sản phẩm]], [[career:account-management|Account Management]], [[career:thi-cong-hien-truong|Thi công hiện trường]] và [[career:event-manager|Event Manager]] thường sử dụng nhiều kỹ năng quản lý dự án."
+        }
+      ]
+    },
+    {
+      "id": "nhom-ky-nang",
+      "type": "organization-map",
+      "heading": "Các nhóm kỹ năng và năng lực cốt lõi",
+      "groups": [
+        {
+          "name": "Xác định phạm vi",
+          "description": "Làm rõ mục tiêu, đầu ra, giới hạn và tiêu chí hoàn thành.",
+          "responsibilities": [
+            "Xác định vấn đề cần giải quyết.",
+            "Chuyển mục tiêu thành đầu ra cụ thể.",
+            "Làm rõ phần nằm ngoài phạm vi.",
+            "Thống nhất tiêu chí nghiệm thu."
+          ]
+        },
+        {
+          "name": "Lập kế hoạch",
+          "description": "Biến phạm vi thành mốc thời gian, đầu việc và nguồn lực.",
+          "responsibilities": [
+            "Chia dự án thành các gói công việc.",
+            "Ước tính thời gian và phụ thuộc.",
+            "Xác định nguồn lực và ngân sách.",
+            "Thiết lập mốc kiểm soát."
+          ]
+        },
+        {
+          "name": "Điều phối",
+          "description": "Bảo đảm các bên hiểu vai trò và phối hợp đúng thời điểm.",
+          "responsibilities": [
+            "Giao việc rõ người, rõ hạn.",
+            "Duy trì nhịp cập nhật.",
+            "Giải quyết phụ thuộc giữa các nhóm.",
+            "Theo dõi cam kết."
+          ]
+        },
+        {
+          "name": "Quản lý rủi ro",
+          "description": "Nhận diện điều có thể ảnh hưởng đến mục tiêu và chuẩn bị phản ứng.",
+          "responsibilities": [
+            "Liệt kê rủi ro và giả định.",
+            "Đánh giá khả năng và tác động.",
+            "Xác định người sở hữu rủi ro.",
+            "Chuẩn bị phương án dự phòng."
+          ]
+        },
+        {
+          "name": "Quản lý thay đổi",
+          "description": "Kiểm soát tác động khi yêu cầu, nguồn lực hoặc thời gian thay đổi.",
+          "responsibilities": [
+            "Ghi nhận yêu cầu thay đổi.",
+            "Phân tích tác động.",
+            "Trình phê duyệt.",
+            "Cập nhật kế hoạch và truyền thông."
+          ]
+        },
+        {
+          "name": "Báo cáo và bàn giao",
+          "description": "Duy trì tính minh bạch và bảo đảm kết quả được tiếp nhận.",
+          "responsibilities": [
+            "Báo cáo theo dữ liệu.",
+            "Nêu rõ vấn đề cần quyết định.",
+            "Chuẩn bị tài liệu bàn giao.",
+            "Tổng kết bài học."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cach-phat-trien",
+      "type": "steps",
+      "heading": "Cách phát triển từng bước",
+      "items": [
+        {
+          "title": "Làm rõ mục tiêu",
+          "description": "Viết lại mục tiêu, đầu ra và tiêu chí thành công bằng ngôn ngữ cụ thể."
+        },
+        {
+          "title": "Chia nhỏ công việc",
+          "description": "Tạo cấu trúc đầu việc đủ chi tiết để có thể giao và theo dõi."
+        },
+        {
+          "title": "Thiết lập nhịp quản trị",
+          "description": "Quy định cách cập nhật, họp, báo cáo và xử lý vấn đề."
+        },
+        {
+          "title": "Theo dõi bằng dữ liệu",
+          "description": "Sử dụng mốc, tiến độ, ngân sách và chỉ số chất lượng thay vì cảm nhận."
+        },
+        {
+          "title": "Quản lý ngoại lệ",
+          "description": "Tập trung vào công việc trễ, rủi ro cao và quyết định chưa được giải quyết."
+        },
+        {
+          "title": "Kiểm soát thay đổi",
+          "description": "Không cập nhật phạm vi âm thầm; mọi thay đổi cần được đánh giá tác động."
+        },
+        {
+          "title": "Tổng kết sau dự án",
+          "description": "Ghi lại nguyên nhân thành công, sai lệch và bài học có thể tái sử dụng."
+        }
+      ]
+    },
+    {
+      "id": "vi-tri-ap-dung",
+      "type": "career-list",
+      "heading": "Các vị trí có thể áp dụng",
+      "items": [
+        {
+          "title": "Quản lý sản phẩm",
+          "note": "Điều phối phát triển và ra mắt sản phẩm.",
+          "careerSlug": "product-manager"
+        },
+        {
+          "title": "Account Manager",
+          "note": "Quản lý dự án khách hàng và nhiều bên liên quan.",
+          "careerSlug": "account-management"
+        },
+        {
+          "title": "Kỹ sư hiện trường",
+          "note": "Theo dõi tiến độ, nguồn lực và chất lượng thi công.",
+          "careerSlug": "thi-cong-hien-truong"
+        },
+        {
+          "title": "Event Manager",
+          "note": "Điều phối thời gian, nhà cung cấp và trải nghiệm sự kiện.",
+          "careerSlug": "event-manager"
+        },
+        {
+          "title": "Chuyên viên chuyển đổi số",
+          "note": "Điều phối thay đổi quy trình và hệ thống."
+        },
+        {
+          "title": "Quản lý dự án nội bộ",
+          "note": "Theo dõi phạm vi, tiến độ, rủi ro và bàn giao."
+        }
+      ]
+    },
+    {
+      "id": "bang-so-sanh",
+      "type": "comparison-table",
+      "heading": "Quản lý dự án khác quản lý vận hành như thế nào?",
+      "columns": [
+        "Quản lý dự án",
+        "Quản lý vận hành"
+      ],
+      "rows": [
+        {
+          "label": "Tính chất",
+          "values": [
+            "Có mục tiêu và thời hạn xác định",
+            "Lặp lại và duy trì liên tục"
+          ]
+        },
+        {
+          "label": "Trọng tâm",
+          "values": [
+            "Thay đổi và tạo ra đầu ra mới",
+            "Ổn định, năng suất và chất lượng hằng ngày"
+          ]
+        },
+        {
+          "label": "Cách đo",
+          "values": [
+            "Mốc tiến độ, ngân sách và bàn giao",
+            "SLA, sản lượng, chi phí và lỗi"
+          ]
+        },
+        {
+          "label": "Rủi ro",
+          "values": [
+            "Phạm vi, phụ thuộc và thay đổi",
+            "Gián đoạn, sai lệch và năng lực phục vụ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Nếu muốn phát triển lên các vị trí quản lý dự án hoặc quản lý nhóm, hãy dùng [[tool:career-growth|Kế hoạch thăng tiến]] để xác định các cột mốc cần đạt trong từng giai đoạn."
+    }
+  ],
+  "relatedCareers": [
+    "product-manager",
+    "account-management",
+    "thi-cong-hien-truong",
+    "event-manager"
+  ],
+  "relatedFields": [
+    "cong-nghe-thong-tin-du-lieu-ai",
+    "xay-dung-kien-truc-noi-that",
+    "marketing-truyen-thong-kinh-te-so"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [
+    "quy-trinh-trien-khai-mot-du-an-xay-dung"
+  ],
+  "faq": [
+    {
+      "question": "Quản lý dự án có cần chứng chỉ không?",
+      "answer": "Không bắt buộc trong mọi vai trò, nhưng chứng chỉ có thể giúp hệ thống hóa phương pháp và tăng độ tin cậy."
+    },
+    {
+      "question": "Dự án nhỏ có cần lập kế hoạch không?",
+      "answer": "Có, nhưng mức độ chi tiết nên phù hợp với quy mô và rủi ro."
+    },
+    {
+      "question": "Khi dự án trễ nên làm gì trước?",
+      "answer": "Xác định đường găng, nguyên nhân, tác động và quyết định cần thiết thay vì chỉ yêu cầu làm nhanh hơn."
+    },
+    {
+      "question": "Quản lý dự án có cần quyền lực trực tiếp không?",
+      "answer": "Không nhất thiết. Nhiều dự án được điều phối bằng ảnh hưởng, cam kết và cơ chế quản trị."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

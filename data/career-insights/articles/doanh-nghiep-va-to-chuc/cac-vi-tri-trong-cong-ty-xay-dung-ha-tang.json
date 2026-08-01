@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "slug": "cac-vi-tri-trong-cong-ty-xay-dung-ha-tang",
+  "category": "doanh-nghiep-va-to-chuc",
+  "title": "Các vị trí việc làm trong công ty xây dựng hạ tầng",
+  "summary": "Tìm hiểu cơ cấu tổ chức, chức năng các bộ phận, những vị trí việc làm thường gặp và cách phối hợp trong một công ty thi công công trình giao thông, hạ tầng kỹ thuật và công trình tuyến.",
+  "seo": {
+    "title": "Các vị trí trong công ty xây dựng hạ tầng",
+    "description": "Khám phá cơ cấu tổ chức, phòng ban, vị trí việc làm và cách phối hợp trong một công ty xây dựng hạ tầng điển hình."
+  },
+  "publishedAt": "2026-07-27",
+  "updatedAt": "2026-07-27",
+  "reviewedAt": "2026-07-27",
+  "keyFacts": [
+    {
+      "label": "Loại dự án phổ biến",
+      "value": "Đường bộ, cầu, hầm, san nền, cấp thoát nước và hạ tầng đô thị"
+    },
+    {
+      "label": "Nhóm hoạt động cốt lõi",
+      "value": "Đấu thầu, quản lý dự án, thi công, kiểm soát chất lượng, chi phí và an toàn"
+    },
+    {
+      "label": "Môi trường làm việc",
+      "value": "Văn phòng, công trường và phối hợp với chủ đầu tư, tư vấn, nhà thầu phụ"
+    },
+    {
+      "label": "Yêu cầu nổi bật",
+      "value": "Kỷ luật tiến độ, hiểu kỹ thuật, kiểm soát hồ sơ và khả năng phối hợp đa bên"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan",
+      "type": "rich-text",
+      "heading": "Tổng quan",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Công ty xây dựng hạ tầng thường tham gia khảo sát, chuẩn bị hồ sơ dự thầu, tổ chức thi công và bàn giao các công trình như đường giao thông, cầu, hầm, hệ thống cấp thoát nước, san nền, hạ tầng khu công nghiệp và hạ tầng đô thị."
+        },
+        {
+          "type": "paragraph",
+          "text": "Khác với doanh nghiệp chỉ làm thiết kế hoặc tư vấn, nhà thầu thi công phải đồng thời kiểm soát tiến độ, nguồn lực, vật tư, thiết bị, chất lượng, an toàn và hồ sơ thanh quyết toán. Vì vậy, cơ cấu nhân sự thường kết hợp giữa khối văn phòng và các ban điều hành dự án tại công trường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong giai đoạn thi công, [[career:thi-cong-hien-truong|Thi công hiện trường]], [[career:giam-sat-cong-trinh|Giám sát công trình]], [[career:qaqc-xay-dung|QA/QC xây dựng]], [[career:qs-quan-ly-khoi-luong-chi-phi-xay-dung|QS – Quản lý khối lượng và chi phí xây dựng]], [[career:hse-cong-trinh|HSE công trình]] và [[career:trac-dia|Trắc địa]] là những nhóm nghề có quan hệ phối hợp chặt chẽ."
+        }
+      ]
+    },
+    {
+      "id": "so-do-to-chuc",
+      "type": "organization-chart",
+      "heading": "Sơ đồ tổ chức điển hình",
+      "description": "Sơ đồ mang tính minh họa. Doanh nghiệp có thể tổ chức theo phòng ban cố định, theo ban điều hành dự án hoặc kết hợp cả hai mô hình tùy quy mô và số lượng công trình đang triển khai.",
+      "nodes": [
+        {
+          "id": "director",
+          "title": "Ban giám đốc",
+          "description": "Điều hành chiến lược, danh mục dự án, nguồn lực và hiệu quả hoạt động.",
+          "tone": "primary",
+          "badge": "Điều hành",
+          "icon": "building",
+          "metrics": [
+            "Chiến lược và đầu tư",
+            "Quản trị hợp đồng",
+            "Kiểm soát rủi ro"
+          ]
+        },
+        {
+          "id": "business",
+          "title": "Khối kinh doanh và đấu thầu",
+          "parent": "director",
+          "description": "Tìm kiếm cơ hội, chuẩn bị hồ sơ dự thầu và thương thảo hợp đồng.",
+          "tone": "secondary",
+          "badge": "Đầu vào dự án",
+          "icon": "briefcase",
+          "metrics": [
+            "Phát triển dự án",
+            "Hồ sơ dự thầu",
+            "Thương thảo hợp đồng"
+          ]
+        },
+        {
+          "id": "project",
+          "title": "Khối quản lý dự án và hiện trường",
+          "parent": "director",
+          "description": "Tổ chức thi công, điều phối nguồn lực và kiểm soát tiến độ tại dự án.",
+          "tone": "secondary",
+          "badge": "Thi công",
+          "icon": "users",
+          "metrics": [
+            "Ban chỉ huy công trường",
+            "Kế hoạch tiến độ",
+            "Điều phối nhà thầu phụ"
+          ]
+        },
+        {
+          "id": "control",
+          "title": "Khối kỹ thuật và kiểm soát",
+          "parent": "director",
+          "description": "Kiểm soát kỹ thuật, chất lượng, khối lượng, chi phí và an toàn.",
+          "tone": "secondary",
+          "badge": "Kiểm soát",
+          "icon": "file-check",
+          "metrics": [
+            "QA/QC",
+            "QS và hợp đồng",
+            "HSE và trắc địa"
+          ]
+        },
+        {
+          "id": "support",
+          "title": "Khối cung ứng và hỗ trợ",
+          "parent": "director",
+          "description": "Bảo đảm vật tư, thiết bị, tài chính, nhân sự và hành chính cho dự án.",
+          "tone": "secondary",
+          "badge": "Hỗ trợ",
+          "icon": "calculator",
+          "metrics": [
+            "Vật tư và thiết bị",
+            "Tài chính kế toán",
+            "Nhân sự hành chính"
+          ]
+        },
+        {
+          "id": "bid",
+          "title": "Chuyên viên đấu thầu",
+          "parent": "business",
+          "icon": "file-check",
+          "metrics": [
+            "Phân tích hồ sơ mời thầu",
+            "Tổng hợp hồ sơ dự thầu",
+            "Theo dõi làm rõ và thương thảo"
+          ]
+        },
+        {
+          "id": "site-command",
+          "title": "Chỉ huy trưởng công trường",
+          "parent": "project",
+          "icon": "users",
+          "metrics": [
+            "Điều hành công trường",
+            "Kiểm soát tiến độ",
+            "Phối hợp các bên"
+          ]
+        },
+        {
+          "id": "site-engineer",
+          "title": "Kỹ sư hiện trường",
+          "parent": "project",
+          "icon": "briefcase",
+          "metrics": [
+            "Triển khai biện pháp thi công",
+            "Theo dõi tổ đội",
+            "Kiểm soát khối lượng thực hiện"
+          ]
+        },
+        {
+          "id": "qaqc",
+          "title": "Kỹ sư QA/QC",
+          "parent": "control",
+          "icon": "file-check",
+          "metrics": [
+            "Kiểm soát vật liệu",
+            "Nghiệm thu công việc",
+            "Quản lý hồ sơ chất lượng"
+          ]
+        },
+        {
+          "id": "qs",
+          "title": "Kỹ sư QS",
+          "parent": "control",
+          "icon": "calculator",
+          "metrics": [
+            "Bóc tách khối lượng",
+            "Kiểm soát chi phí",
+            "Thanh quyết toán"
+          ]
+        },
+        {
+          "id": "hse-survey",
+          "title": "HSE và trắc địa",
+          "parent": "control",
+          "icon": "scale",
+          "metrics": [
+            "An toàn và môi trường",
+            "Định vị và cao độ",
+            "Kiểm soát rủi ro hiện trường"
+          ]
+        },
+        {
+          "id": "supply",
+          "title": "Vật tư và thiết bị",
+          "parent": "support",
+          "icon": "building",
+          "metrics": [
+            "Kế hoạch cung ứng",
+            "Quản lý kho bãi",
+            "Điều phối máy móc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vai-tro-cac-bo-phan",
+      "type": "organization-map",
+      "heading": "Vai trò và chức năng của các bộ phận",
+      "groups": [
+        {
+          "name": "Ban giám đốc",
+          "description": "Quyết định chiến lược kinh doanh, lựa chọn dự án, phân bổ nguồn lực và chịu trách nhiệm cuối cùng về hiệu quả, chất lượng và rủi ro của doanh nghiệp.",
+          "responsibilities": [
+            "Phê duyệt định hướng thị trường, danh mục dự án và kế hoạch đầu tư.",
+            "Quyết định cơ cấu tổ chức, nhân sự chủ chốt và hạn mức nguồn lực cho từng dự án.",
+            "Theo dõi doanh thu, chi phí, dòng tiền, tiến độ và các rủi ro hợp đồng.",
+            "Duy trì quan hệ với chủ đầu tư, đối tác, tổ chức tín dụng và cơ quan quản lý."
+          ]
+        },
+        {
+          "name": "Khối kinh doanh và đấu thầu",
+          "description": "Tìm kiếm dự án phù hợp, đánh giá cơ hội và chuẩn bị phương án dự thầu có khả năng cạnh tranh nhưng vẫn kiểm soát được rủi ro.",
+          "responsibilities": [
+            "Theo dõi kế hoạch đầu tư, thông tin mời thầu và nhu cầu của chủ đầu tư.",
+            "Phân tích hồ sơ mời thầu, điều kiện hợp đồng và yêu cầu kỹ thuật.",
+            "Phối hợp lập giá dự thầu, biện pháp thi công, tiến độ và hồ sơ năng lực.",
+            "Tham gia làm rõ hồ sơ, thương thảo và bàn giao thông tin cho bộ phận thực hiện dự án."
+          ]
+        },
+        {
+          "name": "Khối quản lý dự án và hiện trường",
+          "description": "Chuyển kế hoạch và cam kết hợp đồng thành hoạt động thi công thực tế tại công trường.",
+          "responsibilities": [
+            "Lập kế hoạch huy động nhân lực, vật tư, thiết bị và nhà thầu phụ.",
+            "Tổ chức mặt bằng, biện pháp thi công và kế hoạch tiến độ chi tiết.",
+            "Điều phối các mũi thi công, xử lý vướng mắc và báo cáo tình trạng dự án.",
+            "Phối hợp nghiệm thu, bàn giao và hoàn thiện các đầu việc còn tồn tại."
+          ]
+        },
+        {
+          "name": "Khối kỹ thuật và kiểm soát",
+          "description": "Bảo đảm công trình được thi công đúng thiết kế, tiêu chuẩn, khối lượng, ngân sách và yêu cầu an toàn.",
+          "responsibilities": [
+            "Rà soát bản vẽ, biện pháp thi công và các yêu cầu kỹ thuật.",
+            "Kiểm soát vật liệu, quy trình thi công, thí nghiệm và hồ sơ nghiệm thu.",
+            "Theo dõi khối lượng, giá trị thực hiện, phát sinh và hồ sơ thanh quyết toán.",
+            "Tổ chức quản lý an toàn, môi trường, định vị, cao độ và dữ liệu trắc địa."
+          ]
+        },
+        {
+          "name": "Khối cung ứng vật tư và thiết bị",
+          "description": "Bảo đảm công trường có đủ vật tư, máy móc và dịch vụ hỗ trợ theo đúng thời điểm, chất lượng và ngân sách.",
+          "responsibilities": [
+            "Lập kế hoạch mua sắm và lựa chọn nhà cung cấp phù hợp.",
+            "Theo dõi giao nhận, kiểm tra chứng từ, chất lượng và tồn kho.",
+            "Điều phối máy móc, phương tiện và kế hoạch bảo trì sửa chữa.",
+            "Kiểm soát hao hụt, chi phí vận chuyển và sử dụng tài sản tại công trường."
+          ]
+        },
+        {
+          "name": "Khối tài chính, nhân sự và hành chính",
+          "description": "Cung cấp nền tảng tài chính, nhân lực và thủ tục nội bộ để các dự án vận hành liên tục.",
+          "responsibilities": [
+            "Theo dõi thu chi, công nợ, dòng tiền và nghĩa vụ tài chính của dự án.",
+            "Tuyển dụng, bố trí, chấm công và thực hiện chế độ cho nhân sự công trường.",
+            "Quản lý hồ sơ lao động, hành chính, lưu trú và điều kiện làm việc.",
+            "Hỗ trợ kiểm soát nội bộ, bảo hiểm, pháp lý và các thủ tục doanh nghiệp."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cac-vi-tri-pho-bien",
+      "type": "career-list",
+      "heading": "Các vị trí việc làm phổ biến trong công ty xây dựng hạ tầng",
+      "items": [
+        {
+          "title": "Giám đốc dự án",
+          "note": "Chịu trách nhiệm tổng thể về phạm vi, tiến độ, ngân sách, hợp đồng và quan hệ giữa doanh nghiệp với chủ đầu tư cùng các bên liên quan."
+        },
+        {
+          "title": "Chỉ huy trưởng công trường",
+          "note": "Điều hành hoạt động thi công hằng ngày, phân bổ nguồn lực, kiểm soát tiến độ và xử lý các vấn đề phát sinh tại công trường.",
+          "careerSlug": "thi-cong-hien-truong"
+        },
+        {
+          "title": "Kỹ sư hiện trường",
+          "note": "Triển khai bản vẽ và biện pháp thi công, hướng dẫn tổ đội, theo dõi khối lượng và ghi nhận tình trạng thực hiện tại hiện trường.",
+          "careerSlug": "thi-cong-hien-truong"
+        },
+        {
+          "title": "Kỹ sư giám sát công trình",
+          "note": "Theo dõi việc tuân thủ thiết kế, tiêu chuẩn, tiến độ và điều kiện nghiệm thu trong phạm vi được giao.",
+          "careerSlug": "giam-sat-cong-trinh"
+        },
+        {
+          "title": "Kỹ sư QA/QC xây dựng",
+          "note": "Kiểm soát vật liệu, quy trình thi công, thí nghiệm, nghiệm thu và hệ thống hồ sơ chất lượng của dự án.",
+          "careerSlug": "qaqc-xay-dung"
+        },
+        {
+          "title": "Kỹ sư QS",
+          "note": "Bóc tách và kiểm soát khối lượng, theo dõi chi phí, phát sinh, thanh toán và hồ sơ quyết toán.",
+          "careerSlug": "qs-quan-ly-khoi-luong-chi-phi-xay-dung"
+        },
+        {
+          "title": "Kỹ sư HSE",
+          "note": "Nhận diện rủi ro, kiểm tra điều kiện an toàn, tổ chức đào tạo, giám sát tuân thủ và tham gia xử lý sự cố.",
+          "careerSlug": "hse-cong-trinh"
+        },
+        {
+          "title": "Kỹ sư trắc địa",
+          "note": "Thiết lập mốc, kiểm soát tọa độ và cao độ, đo đạc hiện trạng và cung cấp dữ liệu phục vụ thi công, nghiệm thu.",
+          "careerSlug": "trac-dia"
+        },
+        {
+          "title": "Chuyên viên đấu thầu",
+          "note": "Phân tích hồ sơ mời thầu, tổng hợp tài liệu, phối hợp lập giá và chuẩn bị hồ sơ dự thầu."
+        },
+        {
+          "title": "Chuyên viên vật tư và thiết bị",
+          "note": "Lập kế hoạch cung ứng, theo dõi mua sắm, giao nhận, kho bãi và điều phối máy móc phục vụ công trường."
+        }
+      ]
+    },
+    {
+      "id": "quy-trinh-phoi-hop",
+      "type": "steps",
+      "heading": "Cách các bộ phận phối hợp trong một dự án hạ tầng",
+      "items": [
+        {
+          "title": "Đánh giá cơ hội và dự thầu",
+          "description": "Kinh doanh, đấu thầu, kỹ thuật, QS và cung ứng phối hợp đánh giá hồ sơ, xây dựng biện pháp, tiến độ và giá dự thầu."
+        },
+        {
+          "title": "Bàn giao và chuẩn bị dự án",
+          "description": "Thông tin hợp đồng được bàn giao cho ban dự án; các bộ phận cùng lập kế hoạch nhân lực, vật tư, thiết bị, dòng tiền và hồ sơ triển khai."
+        },
+        {
+          "title": "Tổ chức thi công",
+          "description": "Ban chỉ huy và kỹ sư hiện trường điều phối tổ đội; QA/QC, HSE, trắc địa, QS và cung ứng kiểm soát từng phần việc theo chức năng."
+        },
+        {
+          "title": "Nghiệm thu và thanh toán",
+          "description": "Kỹ thuật, QA/QC, trắc địa và QS phối hợp hoàn thiện khối lượng, hồ sơ chất lượng, biên bản nghiệm thu và hồ sơ thanh toán."
+        },
+        {
+          "title": "Bàn giao và quyết toán",
+          "description": "Doanh nghiệp xử lý tồn tại, hoàn thiện hồ sơ hoàn công, bàn giao công trình, thu hồi công nợ và tổng kết hiệu quả dự án."
+        }
+      ]
+    },
+    {
+      "id": "so-sanh-moi-truong",
+      "type": "comparison-table",
+      "heading": "Khác biệt giữa khối văn phòng và khối công trường",
+      "columns": [
+        "Khối văn phòng",
+        "Khối công trường"
+      ],
+      "rows": [
+        {
+          "label": "Trọng tâm công việc",
+          "values": [
+            "Kinh doanh, đấu thầu, hợp đồng, tài chính, nhân sự và quản trị nguồn lực",
+            "Thi công, tiến độ, chất lượng, an toàn, khối lượng và xử lý hiện trường"
+          ]
+        },
+        {
+          "label": "Nhịp làm việc",
+          "values": [
+            "Theo kế hoạch doanh nghiệp, lịch thầu, hợp đồng và báo cáo",
+            "Theo tiến độ dự án, điều kiện mặt bằng, thời tiết và tình huống phát sinh"
+          ]
+        },
+        {
+          "label": "Đối tượng phối hợp",
+          "values": [
+            "Ban lãnh đạo, chủ đầu tư, đối tác, nhà cung cấp và các phòng chức năng",
+            "Ban quản lý dự án, tư vấn, tổ đội, nhà thầu phụ và cơ quan địa phương"
+          ]
+        },
+        {
+          "label": "Năng lực nổi bật",
+          "values": [
+            "Phân tích hồ sơ, quản trị hợp đồng, tài chính và phối hợp liên phòng ban",
+            "Hiểu kỹ thuật, tổ chức hiện trường, phản ứng nhanh và kiểm soát rủi ro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goi-y-tiep-theo",
+      "type": "callout",
+      "tone": "action",
+      "heading": "Gợi ý tiếp theo",
+      "content": "Muốn biết vị trí nào trong doanh nghiệp xây dựng phù hợp với năng lực và định hướng của bạn? Hãy dùng [[tool:career-direction|Định hướng nghề nghiệp]] để khám phá nhóm nghề phù hợp hoặc [[tool:career-growth|Kế hoạch thăng tiến]] để xây dựng lộ trình phát triển từ kỹ sư, giám sát đến quản lý dự án."
+    }
+  ],
+  "relatedCareers": [
+    "thi-cong-hien-truong",
+    "giam-sat-cong-trinh",
+    "qaqc-xay-dung",
+    "qs-quan-ly-khoi-luong-chi-phi-xay-dung",
+    "hse-cong-trinh",
+    "trac-dia"
+  ],
+  "relatedFields": [
+    "xay-dung-kien-truc-noi-that"
+  ],
+  "relatedTools": [
+    "career-compare",
+    "career-growth"
+  ],
+  "relatedArticles": [
+    "co-cau-to-chuc-cong-ty-tu-van-thue"
+  ],
+  "faq": [
+    {
+      "question": "Công ty xây dựng hạ tầng khác công ty xây dựng dân dụng ở điểm nào?",
+      "answer": "Công ty xây dựng hạ tầng thường thực hiện các công trình tuyến hoặc hệ thống có phạm vi lớn như đường, cầu, hầm, san nền và cấp thoát nước. Công việc phụ thuộc nhiều vào mặt bằng, địa chất, thiết bị, điều phối giao thông, cơ quan địa phương và khả năng tổ chức nhiều mũi thi công."
+    },
+    {
+      "question": "Một người mới ra trường thường bắt đầu ở vị trí nào?",
+      "answer": "Tùy chuyên ngành, người mới có thể bắt đầu ở vị trí kỹ sư hiện trường, kỹ sư QA/QC, kỹ sư QS, kỹ sư HSE, trắc địa hoặc trợ lý đấu thầu. Giai đoạn đầu thường tập trung vào đọc hồ sơ, theo dõi hiện trường, lập biên bản và làm quen quy trình phối hợp."
+    },
+    {
+      "question": "Kỹ sư hiện trường và giám sát công trình có giống nhau không?",
+      "answer": "Hai vị trí đều làm việc gần công trường nhưng mục tiêu khác nhau. Kỹ sư hiện trường thường thuộc phía nhà thầu và tập trung tổ chức thi công; giám sát công trình thường tập trung kiểm tra việc tuân thủ thiết kế, tiêu chuẩn, chất lượng và điều kiện nghiệm thu."
+    },
+    {
+      "question": "Muốn lên chỉ huy trưởng cần phát triển những năng lực nào?",
+      "answer": "Ngoài nền tảng kỹ thuật và kinh nghiệm thi công, người hướng tới vai trò chỉ huy trưởng cần nâng cao năng lực lập kế hoạch, điều phối nhân lực và nhà thầu phụ, kiểm soát tiến độ, hồ sơ, chi phí, an toàn, giao tiếp với các bên và xử lý tình huống tại công trường."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biên tập nội bộ CareerInsight.vn",
+      "type": "editorial"
+    }
+  ]
+}

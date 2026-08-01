@@ -32,15 +32,6 @@
   -webkit-font-smoothing: antialiased
 }
 
-#ci-job-plan *,
-#ci-job-plan *::before,
-#ci-job-plan *::after {
-  box-sizing: border-box
-}
-
-#ci-job-plan a {
-  text-decoration: none
-}
 
 #ci-job-plan button,
 #ci-job-plan input {
@@ -78,7 +69,7 @@
 }
 
 #ci-job-plan h2 {
-  font-size: 32px;
+  font-size: 30px;
   font-weight: 600;
   line-height: 1.16;
   margin: 0 0 10px
@@ -851,11 +842,11 @@
   }
 
   #ci-job-plan h1 {
-    font-size: 30px
+    font-size: 42px
   }
 
   #ci-job-plan h2 {
-    font-size: 22px
+    font-size: 30px
   }
 
   #ci-job-plan .ci-tool-hero,
@@ -1282,7 +1273,7 @@
 
 .ci-job-plan-seo h2 {
   margin-bottom: 12px;
-  font-size: 32px;
+  font-size: 30px;
   font-weight: 600;
   line-height: 1.16;
 }
@@ -1535,7 +1526,7 @@
   }
 
   .ci-job-plan-seo h2 {
-    font-size: 22px;
+    font-size: 30px;
   }
 
   .ci-job-plan-seo .ci-seo-section,
@@ -1596,7 +1587,7 @@
 
 .ci-job-plan-static h2 {
   margin-bottom: 12px;
-  font-size: 32px;
+  font-size: 30px;
   font-weight: 600;
   line-height: 1.16;
 }
@@ -1934,11 +1925,11 @@
   }
 
   .ci-job-plan-static h1 {
-    font-size: 30px;
+    font-size: 42px;
   }
 
   .ci-job-plan-static h2 {
-    font-size: 22px;
+    font-size: 30px;
   }
 
   .ci-static-hero,
