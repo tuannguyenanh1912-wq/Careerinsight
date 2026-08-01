@@ -9,8 +9,8 @@
     "description": "Tìm hiểu sơ đồ tổ chức, phòng ban, vị trí việc làm và cách phối hợp trong một công ty tư vấn thuế điển hình."
   },
   "publishedAt": "2026-07-26",
-  "updatedAt": "2026-07-26",
-  "reviewedAt": "2026-07-26",
+  "updatedAt": "2026-08-02",
+  "reviewedAt": "2026-08-02",
   "keyFacts": [
     {
       "label": "Nhóm hoạt động cốt lõi",
@@ -124,7 +124,6 @@
           "id": "tax-manager",
           "title": "Quản lý tư vấn thuế",
           "parent": "tax",
-          "careerSlug": "quan-ly-tu-van-thue",
           "icon": "file-check",
           "metrics": [
             "Rà soát phương án",
@@ -136,7 +135,6 @@
           "id": "tax-consultant",
           "title": "Chuyên viên tư vấn thuế",
           "parent": "tax",
-          "careerSlug": "chuyen-vien-tu-van-thue",
           "icon": "briefcase",
           "metrics": [
             "Nghiên cứu quy định",
@@ -148,7 +146,6 @@
           "id": "tax-accountant",
           "title": "Kế toán thuế",
           "parent": "accounting",
-          "careerSlug": "ke-toan-thue",
           "icon": "calculator",
           "metrics": [
             "Kê khai định kỳ",
@@ -160,7 +157,6 @@
           "id": "legal-specialist",
           "title": "Chuyên viên pháp chế",
           "parent": "legal",
-          "careerSlug": "chuyen-vien-phap-che",
           "icon": "scale",
           "metrics": [
             "Nghiên cứu pháp luật",
@@ -177,26 +173,18 @@
       "groups": [
         {
           "name": "Khối tư vấn",
-          "description": "Đánh giá vấn đề, nghiên cứu căn cứ pháp lý và đề xuất phương án xử lý.",
-          "careerSlugs": [
-            "chuyen-vien-tu-van-thue",
-            "quan-ly-tu-van-thue"
-          ]
+          "description": "Đánh giá vấn đề, nghiên cứu căn cứ pháp lý và đề xuất phương án xử lý."
         },
         {
           "name": "Khối kế toán và tuân thủ",
           "description": "Chuẩn bị số liệu, kê khai và duy trì hồ sơ theo yêu cầu pháp luật.",
           "careerSlugs": [
-            "ke-toan-thue",
             "ke-toan-doanh-nghiep"
           ]
         },
         {
           "name": "Khối pháp lý",
-          "description": "Theo dõi thay đổi chính sách và hỗ trợ xử lý các vấn đề có yếu tố pháp luật.",
-          "careerSlugs": [
-            "chuyen-vien-phap-che"
-          ]
+          "description": "Theo dõi thay đổi chính sách và hỗ trợ xử lý các vấn đề có yếu tố pháp luật."
         }
       ]
     },
@@ -230,23 +218,15 @@
     {
       "id": "cac-vi-tri-pho-bien",
       "type": "career-list",
-      "heading": "Các vị trí việc làm phổ biến",
+      "heading": "Các vị trí việc làm phổ biến trong công ty tư vấn thuế",
       "items": [
         {
-          "careerSlug": "ke-toan-thue",
-          "note": "Thực hiện kê khai, đối chiếu số liệu và chuẩn bị hồ sơ thuế."
-        },
-        {
-          "careerSlug": "chuyen-vien-tu-van-thue",
-          "note": "Nghiên cứu chính sách, phân tích hồ sơ và đề xuất giải pháp."
+          "careerSlug": "ke-toan-doanh-nghiep",
+          "note": "Phụ trách số liệu kế toán, chứng từ và hồ sơ tuân thủ phục vụ công việc kê khai, rà soát và tư vấn thuế."
         },
         {
           "careerSlug": "kiem-toan",
           "note": "Phối hợp rà soát báo cáo tài chính và đánh giá rủi ro liên quan."
-        },
-        {
-          "careerSlug": "chuyen-vien-phap-che",
-          "note": "Nghiên cứu pháp luật và hỗ trợ kiểm soát tuân thủ."
         }
       ]
     },
@@ -299,19 +279,14 @@
   ],
   "relatedCareers": [
     "ke-toan-doanh-nghiep",
-    "ke-toan-thue",
-    "kiem-toan",
-    "chuyen-vien-tu-van-thue",
-    "quan-ly-tu-van-thue",
-    "chuyen-vien-phap-che"
+    "kiem-toan"
   ],
   "relatedFields": [
     "tai-chinh-ke-toan-ngan-hang"
   ],
   "relatedTools": [
     "career-compare",
-    "career-growth",
-    "ai-career"
+    "career-growth"
   ],
   "relatedArticles": [],
   "faq": [

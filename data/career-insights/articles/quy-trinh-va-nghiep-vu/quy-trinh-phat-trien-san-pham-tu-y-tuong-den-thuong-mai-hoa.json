@@ -10,8 +10,8 @@
     "description": "Tìm hiểu các giai đoạn phát triển sản phẩm, bộ phận tham gia và cách phối hợp từ phát hiện nhu cầu đến ra mắt và cải tiến."
   },
   "publishedAt": "2026-07-29",
-  "updatedAt": "2026-07-29",
-  "reviewedAt": "2026-07-29",
+  "updatedAt": "2026-08-02",
+  "reviewedAt": "2026-08-02",
   "keyFacts": [
     {
       "label": "Điểm bắt đầu",
@@ -46,7 +46,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Các nhóm nghề như [[career:product-manager|Quản lý sản phẩm]], [[career:rd-nghien-cuu-phat-trien|R&D]], [[career:nghien-cuu-thi-truong|Nghiên cứu thị trường]] và [[career:digital-marketing|Digital Marketing]] thường cùng tham gia."
+          "text": "Các nhóm nghề như [[career:product-manager|Quản lý sản phẩm]], [[career:rd-nghien-cuu-phat-trien|R&D]], [[career:digital-marketing|Digital Marketing]] thường cùng tham gia."
         }
       ]
     },
@@ -172,11 +172,6 @@
           "careerSlug": "rd-nghien-cuu-phat-trien"
         },
         {
-          "title": "Chuyên viên nghiên cứu thị trường",
-          "note": "Phân tích khách hàng và đối thủ.",
-          "careerSlug": "nghien-cuu-thi-truong"
-        },
-        {
           "title": "Chuyên viên marketing",
           "note": "Xây dựng định vị và kế hoạch ra mắt.",
           "careerSlug": "digital-marketing"
@@ -243,7 +238,6 @@
   "relatedCareers": [
     "product-manager",
     "rd-nghien-cuu-phat-trien",
-    "nghien-cuu-thi-truong",
     "digital-marketing",
     "tai-chinh-doanh-nghiep",
     "supply-chain-quan-ly-chuoi-cung-ung"
@@ -253,8 +247,8 @@
     "co-khi-che-tao-san-xuat-cong-nghiep"
   ],
   "relatedTools": [
-    "career-compare",
-    "career-growth"
+    "career-direction",
+    "ai-career"
   ],
   "relatedArticles": [
     "co-cau-to-chuc-doanh-nghiep-san-xuat-hang-tieu-dung"

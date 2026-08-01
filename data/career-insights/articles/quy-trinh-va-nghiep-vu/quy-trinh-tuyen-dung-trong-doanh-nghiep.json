@@ -10,8 +10,8 @@
     "description": "Tìm hiểu các bước tuyển dụng từ xác định nhu cầu, tìm ứng viên, phỏng vấn đến đề nghị và tiếp nhận nhân sự."
   },
   "publishedAt": "2026-07-29",
-  "updatedAt": "2026-07-29",
-  "reviewedAt": "2026-07-29",
+  "updatedAt": "2026-08-02",
+  "reviewedAt": "2026-08-02",
   "keyFacts": [
     {
       "label": "Điểm bắt đầu",
@@ -46,7 +46,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Các nhóm nghề như [[career:tuyen-dung-talent-acquisition|Tuyển dụng]], [[career:hrbp|HRBP]], [[career:compensation-benefits|C&B]] và [[career:ld-dao-tao-phat-trien|L&D]] có thể tham gia."
+          "text": "Các nhóm nghề như [[career:tuyen-dung-talent-acquisition|Tuyển dụng]], [[career:hrbp|HRBP]], [[career:ld-dao-tao-phat-trien|L&D]] có thể tham gia."
         }
       ]
     },
@@ -172,11 +172,6 @@
           "careerSlug": "hrbp"
         },
         {
-          "title": "Chuyên viên C&B",
-          "note": "Tư vấn khung lương và phúc lợi.",
-          "careerSlug": "compensation-benefits"
-        },
-        {
           "title": "Chuyên viên L&D",
           "note": "Hỗ trợ hội nhập và phát triển.",
           "careerSlug": "ld-dao-tao-phat-trien"
@@ -237,15 +232,13 @@
   "relatedCareers": [
     "tuyen-dung-talent-acquisition",
     "hrbp",
-    "compensation-benefits",
     "ld-dao-tao-phat-trien"
   ],
   "relatedFields": [
     "nhan-su-hanh-chinh-phap-ly-doanh-nghiep"
   ],
   "relatedTools": [
-    "career-compare",
-    "career-growth"
+    "hiring-plan"
   ],
   "relatedArticles": [],
   "faq": [

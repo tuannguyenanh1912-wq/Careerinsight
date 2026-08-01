@@ -13,6 +13,9 @@ import { getSearchCatalog } from "@/lib/search/catalog";
 import { searchSite } from "@/lib/search/engine";
 import type { SearchItemType } from "@/lib/search/types";
 
+export const runtime = "nodejs";
+export const dynamic = "force-dynamic";
+
 export const metadata: Metadata = {
   title: "Tìm kiếm | CareerInsight.vn",
   description:

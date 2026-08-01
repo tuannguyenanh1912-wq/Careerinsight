@@ -10,8 +10,8 @@
     "description": "Khám phá các kỹ năng quản lý dự án quan trọng trong doanh nghiệp từ lập kế hoạch đến kiểm soát và bàn giao."
   },
   "publishedAt": "2026-07-29",
-  "updatedAt": "2026-07-29",
-  "reviewedAt": "2026-07-29",
+  "updatedAt": "2026-08-02",
+  "reviewedAt": "2026-08-02",
   "keyFacts": [
     {
       "label": "Trọng tâm",
@@ -173,11 +173,6 @@
           "careerSlug": "thi-cong-hien-truong"
         },
         {
-          "title": "Event Manager",
-          "note": "Điều phối thời gian, nhà cung cấp và trải nghiệm sự kiện.",
-          "careerSlug": "event-manager"
-        },
-        {
           "title": "Chuyên viên chuyển đổi số",
           "note": "Điều phối thay đổi quy trình và hệ thống."
         },
@@ -237,8 +232,7 @@
   "relatedCareers": [
     "product-manager",
     "account-management",
-    "thi-cong-hien-truong",
-    "event-manager"
+    "thi-cong-hien-truong"
   ],
   "relatedFields": [
     "cong-nghe-thong-tin-du-lieu-ai",

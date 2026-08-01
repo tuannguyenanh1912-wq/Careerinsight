@@ -25,7 +25,11 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
-poweredByHeader: false,
+  poweredByHeader: false,
+
+  // Project tạo hơn 1.200 trang tĩnh và sitemap lớn.
+  // Tăng ngưỡng để tránh Next.js retry khi máy build đang tải cao.
+  staticPageGenerationTimeout: 180,
 
   async headers() {
     return [
