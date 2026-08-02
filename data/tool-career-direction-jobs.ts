@@ -648,10 +648,10 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
   },
   {
     "title": "Digital Marketing",
-    "field": "Marketing – Truyền thông – Kinh tế số",
+    "field": "Marketing – Kinh tế số",
     "roles": "Chuyên viên Digital Marketing, chuyên viên quảng cáo số, chuyên viên truyền thông số",
     "path": "Chuyên viên Digital Marketing → Chuyên viên cấp cao → Trưởng nhóm Digital → Trưởng phòng Digital Marketing → Giám đốc Marketing",
-    "related": "SEO, Performance Marketing, Content Marketing, Thương mại điện tử",
+    "related": "SEO, Performance Marketing, Content Marketing (Tiếp thị nội dung), Thương mại điện tử",
     "tags": [
       "business",
       "content",
@@ -661,14 +661,14 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "people"
     ],
     "url": "/nghe-nghiep/digital-marketing",
-    "fieldUrl": "/linh-vuc/marketing-truyen-thong-kinh-te-so"
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so"
   },
   {
     "title": "SEO",
-    "field": "Marketing – Truyền thông – Kinh tế số",
+    "field": "Marketing – Kinh tế số",
     "roles": "SEO Executive, SEO Specialist, SEO Technical",
     "path": "SEO → SEO cấp cao → Trưởng nhóm SEO → Trưởng phòng SEO → Giám đốc tăng trưởng tìm kiếm",
-    "related": "Content Marketing, Digital Marketing, Performance Marketing",
+    "related": "Content Marketing (Tiếp thị nội dung), Digital Marketing, Performance Marketing",
     "tags": [
       "business",
       "content",
@@ -678,11 +678,11 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "people"
     ],
     "url": "/nghe-nghiep/seo",
-    "fieldUrl": "/linh-vuc/marketing-truyen-thong-kinh-te-so"
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so"
   },
   {
     "title": "Performance Marketing",
-    "field": "Marketing – Truyền thông – Kinh tế số",
+    "field": "Marketing – Kinh tế số",
     "roles": "Chuyên viên quảng cáo Facebook, chuyên viên Google Ads, Media Buyer",
     "path": "Chuyên viên Performance → Chuyên viên cấp cao → Trưởng nhóm quảng cáo → Trưởng phòng Performance → Giám đốc tăng trưởng",
     "related": "Digital Marketing, SEO, Data Analyst",
@@ -697,14 +697,14 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "people"
     ],
     "url": "/nghe-nghiep/performance-marketing",
-    "fieldUrl": "/linh-vuc/marketing-truyen-thong-kinh-te-so"
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so"
   },
   {
-    "title": "Content Marketing",
-    "field": "Marketing – Truyền thông – Kinh tế số",
-    "roles": "Content Writer, Content Creator, Copywriter",
-    "path": "Chuyên viên Content → Chuyên viên Content cấp cao → Trưởng nhóm Content → Trưởng phòng nội dung → Giám đốc sáng tạo nội dung",
-    "related": "SEO, Copywriting, Digital Marketing, Creator Economy",
+    "title": "Content Marketing (Tiếp thị nội dung)",
+    "field": "Marketing – Kinh tế số",
+    "roles": "Viết nội dung, Sáng tạo nội dung, Viết quảng cáo",
+    "path": "Chuyên viên nội dung → Chuyên viên nội dung cấp cao → Trưởng nhóm nội dung → Trưởng phòng nội dung → Giám đốc sáng tạo nội dung",
+    "related": "SEO, Viết quảng cáo, Digital Marketing (Tiếp thị số), Sáng tạo nội dung số",
     "tags": [
       "business",
       "content",
@@ -714,14 +714,14 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "people"
     ],
     "url": "/nghe-nghiep/content-marketing",
-    "fieldUrl": "/linh-vuc/marketing-truyen-thong-kinh-te-so"
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so"
   },
   {
-    "title": "Copywriting",
-    "field": "Marketing – Truyền thông – Kinh tế số",
+    "title": "Copywriting (Viết nội dung quảng cáo",
+    "field": "Marketing – Kinh tế số",
     "roles": "Copywriter quảng cáo, Copywriter thương hiệu, Copywriter chuyển đổi",
     "path": "Copywriter → Copywriter cấp cao → Trưởng nhóm nội dung quảng cáo → Trưởng phòng sáng tạo nội dung → Giám đốc sáng tạo",
-    "related": "Content Marketing, Branding, PR – Quan hệ công chúng",
+    "related": "Content Marketing (Tiếp thị nội dung), Branding, PR – Quan hệ công chúng",
     "tags": [
       "business",
       "content",
@@ -731,14 +731,14 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "people"
     ],
     "url": "/nghe-nghiep/copywriting",
-    "fieldUrl": "/linh-vuc/marketing-truyen-thong-kinh-te-so"
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so"
   },
   {
     "title": "Social Media Marketing",
-    "field": "Marketing – Truyền thông – Kinh tế số",
+    "field": "Marketing – Kinh tế số",
     "roles": "Chuyên viên mạng xã hội, chuyên viên phát triển cộng đồng, Social Executive",
     "path": "Chuyên viên Social → Chuyên viên Social cấp cao → Trưởng nhóm Social → Trưởng phòng Social Media → Giám đốc truyền thông số",
-    "related": "Content Marketing, Digital Marketing, Creator Economy",
+    "related": "Content Marketing (Tiếp thị nội dung), Digital Marketing, Creator Economy",
     "tags": [
       "business",
       "content",
@@ -748,11 +748,11 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "people"
     ],
     "url": "/nghe-nghiep/social-media-marketing",
-    "fieldUrl": "/linh-vuc/marketing-truyen-thong-kinh-te-so"
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so"
   },
   {
     "title": "Branding",
-    "field": "Marketing – Truyền thông – Kinh tế số",
+    "field": "Marketing – Kinh tế số",
     "roles": "Chuyên viên thương hiệu, Brand Executive, Brand Specialist",
     "path": "Chuyên viên thương hiệu → Brand Manager → Trưởng ngành hàng → Giám đốc thương hiệu → Giám đốc Marketing",
     "related": "PR – Quan hệ công chúng, Digital Marketing, Product Manager",
@@ -767,14 +767,14 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "people"
     ],
     "url": "/nghe-nghiep/branding",
-    "fieldUrl": "/linh-vuc/marketing-truyen-thong-kinh-te-so"
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so"
   },
   {
     "title": "PR – Quan hệ công chúng",
-    "field": "Marketing – Truyền thông – Kinh tế số",
+    "field": "Marketing – Kinh tế số",
     "roles": "Chuyên viên PR, chuyên viên truyền thông đối ngoại, chuyên viên xử lý khủng hoảng",
     "path": "Chuyên viên PR → Chuyên viên PR cấp cao → Trưởng nhóm PR → Trưởng phòng truyền thông → Giám đốc truyền thông",
-    "related": "Branding, Content Marketing, Tổ chức sự kiện",
+    "related": "Branding, Content Marketing (Tiếp thị nội dung), Tổ chức sự kiện",
     "tags": [
       "business",
       "content",
@@ -784,14 +784,14 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "people"
     ],
     "url": "/nghe-nghiep/pr-quan-he-cong-chung",
-    "fieldUrl": "/linh-vuc/marketing-truyen-thong-kinh-te-so"
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so"
   },
   {
     "title": "Truyền thông doanh nghiệp",
-    "field": "Marketing – Truyền thông – Kinh tế số",
+    "field": "Marketing – Kinh tế số",
     "roles": "Chuyên viên truyền thông nội bộ, chuyên viên thương hiệu tuyển dụng",
     "path": "Chuyên viên truyền thông doanh nghiệp → Chuyên viên cấp cao → Trưởng nhóm truyền thông → Trưởng phòng truyền thông doanh nghiệp → Giám đốc truyền thông doanh nghiệp",
-    "related": "PR – Quan hệ công chúng, Content Marketing, HRBP",
+    "related": "PR – Quan hệ công chúng, Content Marketing (Tiếp thị nội dung), HRBP",
     "tags": [
       "business",
       "content",
@@ -802,14 +802,14 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "people"
     ],
     "url": "/nghe-nghiep/truyen-thong-doanh-nghiep",
-    "fieldUrl": "/linh-vuc/marketing-truyen-thong-kinh-te-so"
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so"
   },
   {
-    "title": "Media Planning",
-    "field": "Marketing – Truyền thông – Kinh tế số",
+    "title": "Hoạch định truyền thông",
+    "field": "Marketing – Kinh tế số",
     "roles": "Chuyên viên hoạch định truyền thông, chuyên viên media plan",
-    "path": "Chuyên viên Media Planning → Chuyên viên cấp cao → Trưởng nhóm hoạch định truyền thông → Trưởng phòng media → Giám đốc media",
-    "related": "Performance Marketing, Digital Marketing",
+    "path": "Chuyên viên Hoạch định truyền thông → Chuyên viên cấp cao → Trưởng nhóm hoạch định truyền thông → Trưởng phòng media → Giám đốc media",
+    "related": "Performance Marketing (Tiếp thị hiệu suất), Digital Marketing (Tiếp thị số)",
     "tags": [
       "business",
       "content",
@@ -818,12 +818,12 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "fast",
       "people"
     ],
-    "url": "/nghe-nghiep/media-planning",
-    "fieldUrl": "/linh-vuc/marketing-truyen-thong-kinh-te-so"
+    "url": "/nghe-nghiep/hoach-dinh-truyen-thong",
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so"
   },
   {
     "title": "Thương mại điện tử",
-    "field": "Marketing – Truyền thông – Kinh tế số",
+    "field": "Marketing – Kinh tế số",
     "roles": "Chuyên viên vận hành sàn, quản lý gian hàng TMĐT, chuyên viên tăng trưởng sàn",
     "path": "Chuyên viên TMĐT → Chuyên viên TMĐT cấp cao → Trưởng nhóm TMĐT → Trưởng phòng TMĐT → Giám đốc thương mại điện tử",
     "related": "Digital Marketing, Logistics, Kinh doanh online",
@@ -838,14 +838,14 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "people"
     ],
     "url": "/nghe-nghiep/thuong-mai-dien-tu",
-    "fieldUrl": "/linh-vuc/marketing-truyen-thong-kinh-te-so"
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so"
   },
   {
     "title": "Livestream bán hàng",
-    "field": "Marketing – Truyền thông – Kinh tế số",
+    "field": "Marketing – Kinh tế số",
     "roles": "Host livestream, chuyên viên livestream bán hàng, quản lý livestream",
     "path": "Host livestream → Host livestream cấp cao → Trưởng nhóm livestream → Quản lý livestream thương mại → Giám đốc bán hàng trực tuyến",
-    "related": "Kinh doanh online, Creator Economy, Thương mại điện tử",
+    "related": "Kinh doanh online, Sáng tạo nội dung số, Thương mại điện tử",
     "tags": [
       "business",
       "content",
@@ -857,14 +857,14 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "people"
     ],
     "url": "/nghe-nghiep/livestream-ban-hang",
-    "fieldUrl": "/linh-vuc/marketing-truyen-thong-kinh-te-so"
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so"
   },
   {
-    "title": "Creator Economy",
-    "field": "Marketing – Truyền thông – Kinh tế số",
+    "title": "Sáng tạo nội dung số",
+    "field": "Marketing – Kinh tế số",
     "roles": "Nhà sáng tạo nội dung, KOC, Influencer, Producer cá nhân",
     "path": "Nhà sáng tạo nội dung → Nhà sáng tạo nội dung cấp cao → Quản lý thương hiệu cá nhân → Chủ hệ thống nội dung → Chủ doanh nghiệp truyền thông cá nhân",
-    "related": "Content Marketing, Social Media Marketing, Livestream bán hàng",
+    "related": "Content Marketing (Tiếp thị nội dung), Social Media Marketing, Livestream bán hàng",
     "tags": [
       "business",
       "content",
@@ -875,12 +875,12 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "leadership",
       "people"
     ],
-    "url": "/nghe-nghiep/creator-economy",
-    "fieldUrl": "/linh-vuc/marketing-truyen-thong-kinh-te-so"
+    "url": "/nghe-nghiep/sang-tao-noi-dung-so",
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so"
   },
   {
     "title": "Kinh doanh online",
-    "field": "Marketing – Truyền thông – Kinh tế số",
+    "field": "Marketing – Kinh tế số",
     "roles": "Chủ shop online, chuyên viên vận hành bán hàng online, quản lý kênh online",
     "path": "Chuyên viên kinh doanh online → Quản lý vận hành online → Trưởng nhóm kinh doanh online → Giám đốc bán hàng trực tuyến → Chủ doanh nghiệp online",
     "related": "Thương mại điện tử, Livestream bán hàng, Digital Marketing",
@@ -895,7 +895,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "people"
     ],
     "url": "/nghe-nghiep/kinh-doanh-online",
-    "fieldUrl": "/linh-vuc/marketing-truyen-thong-kinh-te-so"
+    "fieldUrl": "/linh-vuc/marketing-kinh-te-so"
   },
   {
     "title": "B2B Sales",
@@ -912,7 +912,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "pressure",
       "sales"
     ],
-    "url": "/nghe-nghiep/b2b-sales",
+    "url": "/nghe-nghiep/ban-hang-doanh-nghiep-b2b",
     "fieldUrl": "/linh-vuc/ban-hang-phat-trien-kinh-doanh-dich-vu-khach-hang"
   },
   {
@@ -930,7 +930,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "pressure",
       "sales"
     ],
-    "url": "/nghe-nghiep/b2c-sales",
+    "url": "/nghe-nghiep/ban-hang-tieu-dung-b2c",
     "fieldUrl": "/linh-vuc/ban-hang-phat-trien-kinh-doanh-dich-vu-khach-hang"
   },
   {
@@ -1044,7 +1044,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
     "field": "Tài chính – Kế toán – Ngân hàng",
     "roles": "Chuyên viên tài chính, chuyên viên phân tích tài chính nội bộ, chuyên viên ngân sách",
     "path": "Chuyên viên tài chính → Chuyên viên tài chính cấp cao → Trưởng nhóm tài chính → Trưởng phòng tài chính → Giám đốc tài chính",
-    "related": "Kế toán doanh nghiệp, Financial Analyst, Đầu tư tài chính",
+    "related": "Kế toán doanh nghiệp, Phân tích tài chính, Đầu tư tài chính",
     "tags": [
       "data",
       "detail",
@@ -1057,10 +1057,10 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
     "fieldUrl": "/linh-vuc/tai-chinh-ke-toan-ngan-hang"
   },
   {
-    "title": "Financial Analyst",
+    "title": "Phân tích tài chính",
     "field": "Tài chính – Kế toán – Ngân hàng",
     "roles": "Chuyên viên phân tích tài chính, chuyên viên phân tích đầu tư, chuyên viên định giá doanh nghiệp",
-    "path": "Financial Analyst → Financial Analyst cấp cao → Trưởng nhóm phân tích tài chính → Quản lý phân tích tài chính → Giám đốc phân tích tài chính",
+    "path": "Phân tích tài chính → Phân tích tài chính cấp cao → Trưởng nhóm phân tích tài chính → Quản lý phân tích tài chính → Giám đốc phân tích tài chính",
     "related": "Tài chính doanh nghiệp, Đầu tư tài chính, Chứng khoán",
     "tags": [
       "data",
@@ -1071,7 +1071,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "rules",
       "stable"
     ],
-    "url": "/nghe-nghiep/financial-analyst",
+    "url": "/nghe-nghiep/phan-tich-tai-chinh",
     "fieldUrl": "/linh-vuc/tai-chinh-ke-toan-ngan-hang"
   },
   {
@@ -1115,7 +1115,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
     "field": "Tài chính – Kế toán – Ngân hàng",
     "roles": "Môi giới chứng khoán, chuyên viên phân tích chứng khoán, chuyên viên tư vấn đầu tư",
     "path": "Môi giới chứng khoán → Chuyên viên phân tích chứng khoán → Chuyên viên cấp cao → Trưởng phòng đầu tư → Giám đốc đầu tư",
-    "related": "Đầu tư tài chính, Financial Analyst, Ngân hàng thương mại",
+    "related": "Đầu tư tài chính, Phân tích tài chính, Ngân hàng thương mại",
     "tags": [
       "data",
       "detail",
@@ -1133,7 +1133,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
     "field": "Tài chính – Kế toán – Ngân hàng",
     "roles": "Chuyên viên đầu tư, chuyên viên quản lý danh mục đầu tư, chuyên viên phân tích đầu tư",
     "path": "Chuyên viên đầu tư → Chuyên viên đầu tư cấp cao → Trưởng nhóm đầu tư → Giám đốc đầu tư → Giám đốc quỹ",
-    "related": "Financial Analyst, Chứng khoán, Tài chính doanh nghiệp",
+    "related": "Phân tích tài chính, Chứng khoán, Tài chính doanh nghiệp",
     "tags": [
       "data",
       "detail",
@@ -1170,7 +1170,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
     "field": "Tài chính – Kế toán – Ngân hàng",
     "roles": "Chuyên viên định phí bảo hiểm, chuyên viên phân tích rủi ro bảo hiểm",
     "path": "Chuyên viên định phí → Chuyên viên định phí cấp cao → Trưởng nhóm định phí → Trưởng phòng định phí → Giám đốc định phí bảo hiểm",
-    "related": "Bảo hiểm, Financial Analyst",
+    "related": "Bảo hiểm, Phân tích tài chính",
     "tags": [
       "data",
       "detail",
@@ -1217,7 +1217,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "pressure",
       "process"
     ],
-    "url": "/nghe-nghiep/supply-chain",
+    "url": "/nghe-nghiep/supply-chain-quan-ly-chuoi-cung-ung",
     "fieldUrl": "/linh-vuc/logistics-chuoi-cung-ung-ngoai-thuong"
   },
   {
@@ -1384,7 +1384,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "process",
       "rules"
     ],
-    "url": "/nghe-nghiep/c-b-luong-thuong-phuc-loi",
+    "url": "/nghe-nghiep/cb-luong-thuong-phuc-loi",
     "fieldUrl": "/linh-vuc/nhan-su-hanh-chinh-phap-ly-doanh-nghiep"
   },
   {
@@ -1401,7 +1401,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "process",
       "rules"
     ],
-    "url": "/nghe-nghiep/l-d-dao-tao-phat-trien",
+    "url": "/nghe-nghiep/ld-dao-tao-phat-trien",
     "fieldUrl": "/linh-vuc/nhan-su-hanh-chinh-phap-ly-doanh-nghiep"
   },
   {
@@ -1609,7 +1609,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "process",
       "technical"
     ],
-    "url": "/nghe-nghiep/lean-manufacturing",
+    "url": "/nghe-nghiep/cai-tien-san-xuat",
     "fieldUrl": "/linh-vuc/co-khi-che-tao-san-xuat-cong-nghiep"
   },
   {
@@ -2116,7 +2116,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
     "field": "Giáo dục – Đào tạo",
     "roles": "Chuyên viên thiết kế học liệu, chuyên viên E-learning, chuyên viên phát triển chương trình học",
     "path": "Chuyên viên thiết kế học liệu → Chuyên viên cấp cao → Trưởng nhóm phát triển học liệu → Trưởng phòng phát triển chương trình → Giám đốc phát triển học liệu",
-    "related": "Đào tạo doanh nghiệp, Content Marketing",
+    "related": "Đào tạo doanh nghiệp, Content Marketing (Tiếp thị nội dung)",
     "tags": [
       "communication",
       "creative",
@@ -2162,7 +2162,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "service",
       "shift"
     ],
-    "url": "/nghe-nghiep/quan-tri-f-b",
+    "url": "/nghe-nghiep/quan-tri-fb",
     "fieldUrl": "/linh-vuc/khach-san-nha-hang-du-lich-hang-khong"
   },
   {
@@ -2327,7 +2327,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
   },
   {
     "title": "Báo chí",
-    "field": "Nghệ thuật – Media – Giải trí",
+    "field": "Nghệ thuật – Truyền thông – Giải trí",
     "roles": "Phóng viên, biên tập viên, phóng viên hiện trường",
     "path": "Phóng viên → Phóng viên cấp cao → Trưởng ban biên tập → Phó tổng biên tập → Tổng biên tập",
     "related": "Truyền hình, Sản xuất nội dung",
@@ -2341,11 +2341,11 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "project"
     ],
     "url": "/nghe-nghiep/bao-chi",
-    "fieldUrl": "/linh-vuc/nghe-thuat-media-giai-tri"
+    "fieldUrl": "/linh-vuc/nghe-thuat-truyen-thong-giai-tri"
   },
   {
     "title": "Truyền hình",
-    "field": "Nghệ thuật – Media – Giải trí",
+    "field": "Nghệ thuật – Truyền thông – Giải trí",
     "roles": "Biên tập viên truyền hình, đạo diễn hình, điều phối sản xuất",
     "path": "Nhân viên truyền hình → Chuyên viên sản xuất truyền hình → Trưởng nhóm sản xuất → Giám đốc sản xuất → Giám đốc nội dung truyền hình",
     "related": "Báo chí, Producer",
@@ -2358,11 +2358,11 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "project"
     ],
     "url": "/nghe-nghiep/truyen-hinh",
-    "fieldUrl": "/linh-vuc/nghe-thuat-media-giai-tri"
+    "fieldUrl": "/linh-vuc/nghe-thuat-truyen-thong-giai-tri"
   },
   {
     "title": "Điện ảnh",
-    "field": "Nghệ thuật – Media – Giải trí",
+    "field": "Nghệ thuật – Truyền thông – Giải trí",
     "roles": "Trợ lý đạo diễn, điều phối đoàn phim, đạo diễn hình ảnh",
     "path": "Trợ lý đoàn phim → Chuyên viên sản xuất phim → Trưởng nhóm sản xuất → Đạo diễn sản xuất → Giám đốc sản xuất phim",
     "related": "Producer, Quay dựng video",
@@ -2374,11 +2374,11 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "project"
     ],
     "url": "/nghe-nghiep/dien-anh",
-    "fieldUrl": "/linh-vuc/nghe-thuat-media-giai-tri"
+    "fieldUrl": "/linh-vuc/nghe-thuat-truyen-thong-giai-tri"
   },
   {
     "title": "MC – Dẫn chương trình",
-    "field": "Nghệ thuật – Media – Giải trí",
+    "field": "Nghệ thuật – Truyền thông – Giải trí",
     "roles": "MC sự kiện, MC truyền hình, MC livestream",
     "path": "MC → MC cấp cao → MC chính → Quản lý nội dung dẫn chương trình → Giám đốc nội dung dẫn chương trình",
     "related": "Tổ chức sự kiện, Livestream bán hàng",
@@ -2392,14 +2392,14 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "project"
     ],
     "url": "/nghe-nghiep/mc-dan-chuong-trinh",
-    "fieldUrl": "/linh-vuc/nghe-thuat-media-giai-tri"
+    "fieldUrl": "/linh-vuc/nghe-thuat-truyen-thong-giai-tri"
   },
   {
     "title": "Sản xuất nội dung",
-    "field": "Nghệ thuật – Media – Giải trí",
-    "roles": "Content Creator, biên tập nội dung, phát triển nội dung số",
+    "field": "Nghệ thuật – Truyền thông – Giải trí",
+    "roles": "Sáng tạo nội dung, biên tập nội dung, phát triển nội dung số",
     "path": "Chuyên viên nội dung → Chuyên viên nội dung cấp cao → Trưởng nhóm nội dung → Trưởng phòng nội dung → Giám đốc nội dung",
-    "related": "Content Marketing, Creator Economy",
+    "related": "Content Marketing (Tiếp thị nội dung), Sáng tạo nội dung số",
     "tags": [
       "content",
       "creative",
@@ -2409,11 +2409,11 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "project"
     ],
     "url": "/nghe-nghiep/san-xuat-noi-dung",
-    "fieldUrl": "/linh-vuc/nghe-thuat-media-giai-tri"
+    "fieldUrl": "/linh-vuc/nghe-thuat-truyen-thong-giai-tri"
   },
   {
     "title": "Producer",
-    "field": "Nghệ thuật – Media – Giải trí",
+    "field": "Nghệ thuật – Truyền thông – Giải trí",
     "roles": "Producer quảng cáo, Producer chương trình, Producer media",
     "path": "Producer → Producer cấp cao → Executive Producer → Giám đốc sản xuất → Giám đốc điều hành sản xuất",
     "related": "Truyền hình, Điện ảnh",
@@ -2426,11 +2426,11 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "project"
     ],
     "url": "/nghe-nghiep/producer",
-    "fieldUrl": "/linh-vuc/nghe-thuat-media-giai-tri"
+    "fieldUrl": "/linh-vuc/nghe-thuat-truyen-thong-giai-tri"
   },
   {
     "title": "Âm nhạc",
-    "field": "Nghệ thuật – Media – Giải trí",
+    "field": "Nghệ thuật – Truyền thông – Giải trí",
     "roles": "Ca sĩ, nhà sản xuất âm nhạc, nhạc công",
     "path": "Nghệ sĩ âm nhạc → Nghệ sĩ cấp cao → Quản lý sản xuất âm nhạc → Giám đốc âm nhạc → Giám đốc sản xuất âm nhạc",
     "related": "Producer",
@@ -2443,11 +2443,11 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "project"
     ],
     "url": "/nghe-nghiep/am-nhac",
-    "fieldUrl": "/linh-vuc/nghe-thuat-media-giai-tri"
+    "fieldUrl": "/linh-vuc/nghe-thuat-truyen-thong-giai-tri"
   },
   {
     "title": "Nghệ thuật biểu diễn",
-    "field": "Nghệ thuật – Media – Giải trí",
+    "field": "Nghệ thuật – Truyền thông – Giải trí",
     "roles": "Diễn viên sân khấu, diễn viên điện ảnh, nghệ sĩ biểu diễn",
     "path": "Nghệ sĩ biểu diễn → Nghệ sĩ cấp cao → Trưởng nhóm biểu diễn → Giám đốc biểu diễn → Giám đốc nghệ thuật",
     "related": "Điện ảnh, MC – Dẫn chương trình",
@@ -2460,11 +2460,11 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "project"
     ],
     "url": "/nghe-nghiep/nghe-thuat-bieu-dien",
-    "fieldUrl": "/linh-vuc/nghe-thuat-media-giai-tri"
+    "fieldUrl": "/linh-vuc/nghe-thuat-truyen-thong-giai-tri"
   },
   {
     "title": "Nhiếp ảnh",
-    "field": "Nghệ thuật – Media – Giải trí",
+    "field": "Nghệ thuật – Truyền thông – Giải trí",
     "roles": "Nhiếp ảnh gia sự kiện, nhiếp ảnh gia thương mại, nhiếp ảnh gia studio",
     "path": "Nhiếp ảnh gia → Nhiếp ảnh gia cấp cao → Trưởng nhóm hình ảnh → Giám đốc hình ảnh → Giám đốc sáng tạo hình ảnh",
     "related": "Quay dựng video, Sản xuất nội dung",
@@ -2476,11 +2476,11 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "project"
     ],
     "url": "/nghe-nghiep/nhiep-anh",
-    "fieldUrl": "/linh-vuc/nghe-thuat-media-giai-tri"
+    "fieldUrl": "/linh-vuc/nghe-thuat-truyen-thong-giai-tri"
   },
   {
     "title": "Quay dựng video",
-    "field": "Nghệ thuật – Media – Giải trí",
+    "field": "Nghệ thuật – Truyền thông – Giải trí",
     "roles": "Quay phim, dựng phim, biên tập video",
     "path": "Quay dựng video → Quay dựng video cấp cao → Trưởng nhóm hậu kỳ → Giám đốc hậu kỳ → Giám đốc sản xuất video",
     "related": "Nhiếp ảnh, Điện ảnh, Producer",
@@ -2493,11 +2493,11 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "project"
     ],
     "url": "/nghe-nghiep/quay-dung-video",
-    "fieldUrl": "/linh-vuc/nghe-thuat-media-giai-tri"
+    "fieldUrl": "/linh-vuc/nghe-thuat-truyen-thong-giai-tri"
   },
   {
     "title": "Thiết kế đồ họa",
-    "field": "Thiết kế – Multimedia – Sáng tạo số",
+    "field": "Thiết kế – Đa phương tiện – Sáng tạo số",
     "roles": "Graphic Designer, thiết kế nhận diện thương hiệu, thiết kế ấn phẩm",
     "path": "Thiết kế đồ họa → Thiết kế đồ họa cấp cao → Trưởng nhóm thiết kế → Giám đốc thiết kế → Giám đốc sáng tạo",
     "related": "Motion Graphic, Multimedia Design, UI UX Design",
@@ -2509,11 +2509,11 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "visual"
     ],
     "url": "/nghe-nghiep/thiet-ke-do-hoa",
-    "fieldUrl": "/linh-vuc/thiet-ke-multimedia-sang-tao-so"
+    "fieldUrl": "/linh-vuc/thiet-ke-da-phuong-tien-sang-tao-so"
   },
   {
     "title": "Motion Graphic",
-    "field": "Thiết kế – Multimedia – Sáng tạo số",
+    "field": "Thiết kế – Đa phương tiện – Sáng tạo số",
     "roles": "Motion Designer, thiết kế animation, thiết kế video motion",
     "path": "Motion Designer → Motion Designer cấp cao → Trưởng nhóm Motion → Giám đốc Motion → Giám đốc sáng tạo hình ảnh",
     "related": "Quay dựng video, Multimedia Design",
@@ -2525,11 +2525,11 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "visual"
     ],
     "url": "/nghe-nghiep/motion-graphic",
-    "fieldUrl": "/linh-vuc/thiet-ke-multimedia-sang-tao-so"
+    "fieldUrl": "/linh-vuc/thiet-ke-da-phuong-tien-sang-tao-so"
   },
   {
     "title": "3D Design",
-    "field": "Thiết kế – Multimedia – Sáng tạo số",
+    "field": "Thiết kế – Đa phương tiện – Sáng tạo số",
     "roles": "Nhà thiết kế 3D, dựng hình 3D, diễn họa 3D",
     "path": "Nhà thiết kế 3D → Nhà thiết kế 3D cấp cao → Trưởng nhóm 3D → Giám đốc 3D → Giám đốc sáng tạo 3D",
     "related": "Game Art, Thiết kế nội thất",
@@ -2541,11 +2541,11 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "visual"
     ],
     "url": "/nghe-nghiep/3d-design",
-    "fieldUrl": "/linh-vuc/thiet-ke-multimedia-sang-tao-so"
+    "fieldUrl": "/linh-vuc/thiet-ke-da-phuong-tien-sang-tao-so"
   },
   {
     "title": "Multimedia Design",
-    "field": "Thiết kế – Multimedia – Sáng tạo số",
+    "field": "Thiết kế – Đa phương tiện – Sáng tạo số",
     "roles": "Nhà thiết kế multimedia, thiết kế tương tác, thiết kế truyền thông số",
     "path": "Nhà thiết kế multimedia → Nhà thiết kế multimedia cấp cao → Trưởng nhóm multimedia → Giám đốc multimedia → Giám đốc sáng tạo multimedia",
     "related": "Thiết kế đồ họa, Motion Graphic, Quay dựng video",
@@ -2556,12 +2556,12 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "project",
       "visual"
     ],
-    "url": "/nghe-nghiep/multimedia-design",
-    "fieldUrl": "/linh-vuc/thiet-ke-multimedia-sang-tao-so"
+    "url": "/nghe-nghiep/thiet-ke-da-phuong-tien",
+    "fieldUrl": "/linh-vuc/thiet-ke-da-phuong-tien-sang-tao-so"
   },
   {
     "title": "Illustration",
-    "field": "Thiết kế – Multimedia – Sáng tạo số",
+    "field": "Thiết kế – Đa phương tiện – Sáng tạo số",
     "roles": "Họa sĩ minh họa, họa sĩ concept, họa sĩ truyện tranh",
     "path": "Họa sĩ minh họa → Họa sĩ cấp cao → Trưởng nhóm minh họa → Giám đốc minh họa → Giám đốc nghệ thuật minh họa",
     "related": "Game Art, Thiết kế đồ họa",
@@ -2572,12 +2572,12 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "project",
       "visual"
     ],
-    "url": "/nghe-nghiep/illustration",
-    "fieldUrl": "/linh-vuc/thiet-ke-multimedia-sang-tao-so"
+    "url": "/nghe-nghiep/hoa-si-minh-hoa",
+    "fieldUrl": "/linh-vuc/thiet-ke-da-phuong-tien-sang-tao-so"
   },
   {
     "title": "Game Art",
-    "field": "Thiết kế – Multimedia – Sáng tạo số",
+    "field": "Thiết kế – Đa phương tiện – Sáng tạo số",
     "roles": "Họa sĩ game, thiết kế nhân vật game, thiết kế môi trường game",
     "path": "Họa sĩ game → Họa sĩ game cấp cao → Trưởng nhóm Game Art → Giám đốc mỹ thuật game → Giám đốc sáng tạo game",
     "related": "3D Design, Illustration, Phát triển game",
@@ -2590,7 +2590,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "visual"
     ],
     "url": "/nghe-nghiep/game-art",
-    "fieldUrl": "/linh-vuc/thiet-ke-multimedia-sang-tao-so"
+    "fieldUrl": "/linh-vuc/thiet-ke-da-phuong-tien-sang-tao-so"
   },
   {
     "title": "Spa",
@@ -2606,7 +2606,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "people",
       "service"
     ],
-    "url": "/nghe-nghiep/spa",
+    "url": "/nghe-nghiep/spa-cham-soc-da",
     "fieldUrl": "/linh-vuc/lam-dep-thoi-trang-tham-my"
   },
   {
@@ -2625,7 +2625,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "people",
       "service"
     ],
-    "url": "/nghe-nghiep/nail",
+    "url": "/nghe-nghiep/nail-cham-soc-mong",
     "fieldUrl": "/linh-vuc/lam-dep-thoi-trang-tham-my"
   },
   {
@@ -2641,7 +2641,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "people",
       "service"
     ],
-    "url": "/nghe-nghiep/makeup-artist",
+    "url": "/nghe-nghiep/trang-diem",
     "fieldUrl": "/linh-vuc/lam-dep-thoi-trang-tham-my"
   },
   {
@@ -2658,7 +2658,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "people",
       "service"
     ],
-    "url": "/nghe-nghiep/barber",
+    "url": "/nghe-nghiep/cat-toc-nam",
     "fieldUrl": "/linh-vuc/lam-dep-thoi-trang-tham-my"
   },
   {
@@ -2847,7 +2847,7 @@ export const careerDirectionJobs: CareerDirectionJob[] = [
       "research",
       "science"
     ],
-    "url": "/nghe-nghiep/r-d",
+    "url": "/nghe-nghiep/rd-nghien-cuu-phat-trien",
     "fieldUrl": "/linh-vuc/khoa-hoc-nghien-cuu-cong-nghe-sinh-hoc"
   },
   {
